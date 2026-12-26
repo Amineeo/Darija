@@ -7,7 +7,7 @@ import { demanderStockagePersistant } from '../donnees/fichiers.ts';
 import { validerQuetes } from '../donnees/quetes.ts';
 import { GAINS } from '../domaine/quetes.ts';
 import { estJouable, telechargerSons, useSons } from '../donnees/sons.ts';
-import { useEtatPwa } from '../pwa/etat.ts';
+import { pretHorsLigne, useEtatPwa } from '../pwa/etat.ts';
 import { typographier } from '../domaine/phrase.ts';
 import type { Reglages } from '../schemas/index.ts';
 import { Cadre } from '../ui/Cadre.tsx';
@@ -29,7 +29,7 @@ const precharges = new Set<string>();
 
 export function Aujourdhui() {
   const { base, ctx, contenu, entier, reglages, regler } = useOutils();
-  const { pret } = useEtatPwa();
+  const pret = pretHorsLigne(useEtatPwa());
   const { lu: sonsLus, gardes } = useSons();
   const [s, setS] = useState<Situation | 'erreur' | null>(null);
   const [occupe, setOccupe] = useState(false);

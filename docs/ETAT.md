@@ -63,9 +63,9 @@
   - chacune : 3 fiches, 5 leçons, dialogue, texte, mise en situation, 30 et 34 enregistrements réels ;
   - contrôlées par `relecteur-darija`, puis de nouveau pour les exercices ; corrections faites ; choix dans `docs/DECISIONS.md` ;
   - `npm run parcours` joué en entier sur chacune.
+- « Prêt hors ligne » attend maintenant la fin du chargement des unités, en plus de la mise en cache (`src/pwa/etat.ts`). `npm run parcours:suivi` passe sans attente ajoutée.
 
 ## Reste
-- **À faire en premier à la prochaine étape, demandé par l'utilisateur** : corriger « Prêt hors ligne » affiché trop tôt (`src/pwa/enregistrer.ts`, voir « Points connus »), puis vérifier que `npm run parcours:suivi` passe sans attente ajoutée.
 - Phase 9 seulement si l'utilisateur la demande. Contenu suivant : unités A1 11 à 16, puis les unités A2.
 - Textes sans enregistrement : `docs/AUDIO_MANQUANT.md`. Surtout les dialogues, les textes et les phrases de leçon.
 
@@ -73,7 +73,6 @@
 - `relecture:export` et `relecture:import` : reportées sans date.
 
 ## Points connus
-- « Prêt hors ligne » s'affiche à la toute première ouverture avant la fin du chargement des unités. Réseau coupé dans la seconde qui suit : « Chargement interrompu ». `npm run parcours:suivi` échoue pour cette raison, sur `main` aussi ; il passe si on attend la fin du chargement. Non corrigé : voir « Reste ».
 - Les enregistrements des unités 9 et 10 ont été comparés à leur texte par deux transcriptions automatiques ; personne ne les a écoutés.
 - `/bilan-progression` enregistre ses bilans dans `docs/bilans/`, donc dans un dépôt public : demander à l'utilisateur avant le premier vrai bilan.
 - Le test de positionnement grandira avec les unités : `src/domaine/positionnement.ts` garde 15 à 25 questions jusqu'à 16 unités, vérifié par un test.

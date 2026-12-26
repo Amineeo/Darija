@@ -4,6 +4,7 @@ import { contexteReel } from './donnees/contexte.ts';
 import { baseLocale } from './donnees/locale.ts';
 import { lireSons } from './donnees/sons.ts';
 import { enregistrerPwa } from './pwa/enregistrer.ts';
+import { changerEtatPwa } from './pwa/etat.ts';
 import { sommaire } from './sommaire.ts';
 import { Application } from './ui/Application.tsx';
 import './styles/index.css';
@@ -20,6 +21,7 @@ async function charger() {
   }
   const suite = await import('./suite.ts');
   await souffler();
+  changerEtatPwa({ charge: true });
   return suite;
 }
 createRoot(racine).render(
