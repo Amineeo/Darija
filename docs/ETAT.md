@@ -1,6 +1,6 @@
 # État du projet
 
-**Phase 5 : unités 1 et 2 en ligne ; unités 3, 4 et 5 rédigées le 26 décembre 2026 sur `claude/dreamy-franklin-cbeca0`, en attente de l'accord de l'utilisateur pour la fusion.** Prochaine action : fusion et publication après son accord, puis Phase 6. Application en ligne : https://amineeo.github.io/Darija/
+**Phase 5 terminée : unités 1 à 5 validées par l'utilisateur et fusionnées dans `main` le 26 décembre 2026.** Prochaine action : Phase 6 (section 16 de `SPEC.md`). Application en ligne : https://amineeo.github.io/Darija/
 
 **La version 1 de la base est figée** : l'utilisateur y a sa vraie progression. Tout changement de `src/donnees/base.ts` ajoute une version et un test de migration.
 
@@ -26,14 +26,14 @@
   - « il » et « elle » dans l'atelier ; un temps s'ouvre verbe par verbe ;
   - une phrase ou un exercice ne sert en révision qu'une fois sa leçon ouverte ;
   - `npm run parcours -- <dossier> a1-02-famille` joue l'unité 2 après avoir ouvert la première par son bilan.
-- Phase 5, unités 3 « Au café », 4 « Les nombres et le souk », 5 « En taxi », pas encore fusionnées :
+- Phase 5, unités 3 « Au café », 4 « Les nombres et le souk », 5 « En taxi », validées et fusionnées le 26 décembre 2026 :
   - chacune : 28 mots, 2 verbes, 3 fiches, 5 leçons, 54 exercices, dialogue, texte, mise en situation ; contenu contrôlé par `relecteur-darija`, exercices écrits par `concepteur-exercices` puis relus ;
   - verbes : `bgha`, `chreb` ; `chra`, `kla` ; `mcha`, `ja` : tous ceux du contenu initial sont placés ;
   - l'application publiée a un fichier par unité, tous gardés hors ligne ;
   - `npm run parcours` joué en entier sur chacune, aucun défaut mesuré.
 
 ## Reste
-- Phase 5 : fusion des unités 3 à 5, avec accord. Puis Phases 6 à 10 (section 16 de `SPEC.md`).
+- Phases 6 à 10 (section 16 de `SPEC.md`).
 - Textes des unités 1 à 5 : rédigés, affichés en Phase 6.
 - Dirhams, étoiles, niveaux, badges et récompense des quêtes : Phase 8.
 - Exercices d'écoute, de dictée et d'oral : Phase 7, avec l'audio.
