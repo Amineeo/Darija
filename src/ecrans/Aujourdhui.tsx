@@ -1,14 +1,15 @@
 import { useCallback, useEffect, useState } from 'react';
 import { expliquerSuspension } from '../domaine/file.ts';
 import { MS_JOUR_VALIDE } from '../domaine/recompenses.ts';
-import { commencerSeance, lireSituation, type Situation } from '../donnees/seances.ts';
+import { commencerBilan, commencerDefi, commencerSeance, lireSituation, type Situation } from '../donnees/seances.ts';
 import { demanderStockagePersistant } from '../donnees/fichiers.ts';
 import { useEtatPwa } from '../pwa/etat.ts';
+import { typographier } from '../domaine/phrase.ts';
 import type { Reglages } from '../schemas/index.ts';
 import { Cadre } from '../ui/Cadre.tsx';
 import { Bouton } from '../ui/composants/Bouton.tsx';
 import { Icone } from '../ui/composants/Icone.tsx';
-import { Serie } from '../ui/composants/Progres.tsx';
+import { Quete, Serie } from '../ui/composants/Progres.tsx';
 import { Interrupteur, Segments } from '../ui/composants/Saisies.tsx';
 import { Carte, Etat } from '../ui/composants/Structure.tsx';
 import { Zellige } from '../ui/composants/Zellige.tsx';
@@ -29,13 +30,12 @@ export function Aujourdhui() {
   // Le quota réglé change ce qui est proposé.
   useEffect(() => void lire(), [lire, reglages]);
 
-  const commencer = async (continuer = false) => {
+  const lancer = async (preparer: () => Promise<unknown>) => {
     setOccupe(true);
     // Demandé au premier geste utile ; la réponse n'empêche jamais d'étudier.
     void demanderStockagePersistant();
     try {
-      const seance = await commencerSeance(base, ctx, contenu, { minutes: reglages.minutes_seance, continuer });
-      if (seance) window.location.hash = '#/seance';
+      if (await preparer()) window.location.hash = '#/seance';
       else setVide(true);
     } catch {
       setS('erreur');
@@ -44,15 +44,16 @@ export function Aujourdhui() {
     }
   };
 
+  const commencer = (continuer = false) => lancer(() => commencerSeance(base, ctx, contenu, { minutes: reglages.minutes_seance, continuer }));
+
   if (s === null) return <Cadre onglet="aujourdhui" titre="Aujourd’hui"><Etat type="chargement" titre="Préparation" /></Cadre>;
   if (s === 'erreur') {
     return <Cadre onglet="aujourdhui" titre="Aujourd’hui"><Etat type="erreur" titre="Séance indisponible" detail="Ta progression n’a pas changé." action="Réessayer" onAction={() => void lire()} /></Cadre>;
   }
 
-  const { enCours, file, lecon, permise } = s;
-  const dues = file.apprentissage.length + file.revisions.length + file.nouveaux.filter((e) => e.variante === 'fr_dar').length;
-  const derniere = contenu.lecons.at(-1);
-  const affichee = lecon ?? derniere;
+  const { enCours, file, lecon, permise, dues, unite, finale } = s;
+  const lancerFinale = () => void lancer(() => (finale === 'bilan' ? commencerBilan : commencerDefi)(base, ctx, contenu, unite?.entree.id ?? ''));
+  const nomFinale = finale === 'bilan' ? 'Passer le bilan de l’unité' : 'Jouer le défi final';
   const minutes = Math.floor(s.serie.ms_du_jour / 60_000);
 
   const action = enCours ? (
@@ -60,10 +61,16 @@ export function Aujourdhui() {
       <Bouton onClick={() => { window.location.hash = '#/seance'; }}>Reprendre ma séance</Bouton>
       <Bouton variante="discret" className="w-full" disabled={occupe} onClick={() => void commencer()}>En préparer une nouvelle</Bouton>
     </>
+  ) : finale && dues === 0 ? (
+    <>
+      <Bouton chargement={occupe} onClick={lancerFinale}>{nomFinale}</Bouton>
+      <Bouton variante="discret" className="w-full" disabled={occupe} onClick={() => void commencer()}>Réviser librement</Bouton>
+    </>
   ) : (
     <>
       <Bouton chargement={occupe} onClick={() => void commencer()}>{permise || dues > 0 || s.elements === 0 ? 'Commencer ma séance' : 'Réviser librement'}</Bouton>
       {lecon && !permise && <Bouton variante="discret" className="w-full" disabled={occupe} onClick={() => void commencer(true)}>Continuer avec la leçon suivante</Bouton>}
+      {finale && <Bouton variante="discret" className="w-full" disabled={occupe} onClick={lancerFinale}>{nomFinale}</Bouton>}
     </>
   );
 
@@ -79,24 +86,24 @@ export function Aujourdhui() {
       }
       action={action}
     >
-      {affichee && (
+      {unite && (
         <Carte>
           <div className="flex items-center gap-4">
-            <Zellige poses={Math.round((s.terminees / affichee.total) * 8)} className="size-24 shrink-0" />
+            <Zellige poses={unite.carreaux} className="size-24 shrink-0" />
             <div className="min-w-0">
-              <p className="text-petit font-semibold text-doux">{affichee.unite.etape} · {affichee.unite.titre}</p>
+              <p className="text-petit font-semibold text-doux">{unite.entree.etape} · {unite.entree.titre}</p>
               {lecon ? (
                 <>
                   <h2 className="text-titre2 font-bold">{lecon.lecon.titre}</h2>
                   <p className="text-petit text-doux">Leçon {lecon.rang} sur {lecon.total}{s.commencee ? ', commencée' : ''}</p>
                 </>
               ) : (
-                <h2 className="text-titre2 font-bold">Unité terminée</h2>
+                <h2 className="text-titre2 font-bold">{finale === 'bilan' ? 'Bilan de l’unité' : finale === 'defi' ? 'Défi final' : 'Unité terminée'}</h2>
               )}
             </div>
           </div>
           <p className="mt-3">
-            {!lecon ? 'La suite du parcours arrive. En attendant, tes révisions continuent.' : permise ? lecon.lecon.objectif : 'La leçon suivante t’attend demain, pour laisser le temps de mémoriser.'}
+            {finale === 'bilan' ? 'Les leçons sont faites. 20 questions, et l’unité suivante s’ouvre à partir de 16 sur 20.' : finale === 'defi' ? unite.entree.objectif : !lecon ? 'La suite du parcours arrive. En attendant, tes révisions continuent.' : permise ? lecon.lecon.objectif : 'La leçon suivante t’attend demain, pour laisser le temps de mémoriser.'}
           </p>
         </Carte>
       )}
@@ -110,6 +117,13 @@ export function Aujourdhui() {
         {file.suspension?.raison === 'retard' && <p className="mt-1">{expliquerSuspension(file.suspension)}</p>}
         {vide && <p role="status" className="mt-1 font-semibold">Rien à préparer pour l’instant. Commence une leçon.</p>}
       </div>
+
+      <section>
+        <h2 className="text-titre3 font-bold">Quêtes du jour</h2>
+        {s.quetes.jour.map((q) => <Quete key={q.id} texte={typographier(q.texte)} valeur={q.valeur} total={q.total} />)}
+        <h2 className="mt-3 text-titre3 font-bold">Cette semaine</h2>
+        <Quete texte={typographier(s.quetes.semaine.texte)} valeur={s.quetes.semaine.valeur} total={s.quetes.semaine.total} />
+      </section>
 
       {!enCours && (
         <div className="space-y-1">

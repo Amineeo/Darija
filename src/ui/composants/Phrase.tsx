@@ -1,4 +1,5 @@
 import type { ReactNode } from 'react';
+import { NOMS_NATURES } from '../../domaine/natures.ts';
 import { decouperFrancais, decouperLigne, typographier } from '../../domaine/phrase.ts';
 import type { Nature, Phrase, Segment } from '../../schemas/index.ts';
 import { Icone } from './Icone.tsx';
@@ -10,22 +11,6 @@ export const VUES = [
   { valeur: 'analyse', texte: 'Analyse' },
   { valeur: 'aucune', texte: 'Sans couleur' },
 ] as const satisfies readonly { valeur: Vue; texte: string }[];
-
-export const NOMS_NATURES: Record<Nature, string> = {
-  verbe: 'Verbe',
-  nom: 'Nom',
-  adjectif: 'Adjectif',
-  pronom: 'Pronom',
-  preposition: 'Préposition',
-  connecteur: 'Connecteur',
-  negation: 'Négation',
-  interrogatif: 'Mot interrogatif',
-  adverbe: 'Adverbe',
-  article: 'Article',
-  nombre: 'Nombre',
-  expression: 'Expression',
-  autre: 'Autre',
-};
 
 export function ChoixVue({ vue, onChange }: { vue: Vue; onChange: (v: Vue) => void }) {
   return <Segments nom="Couleurs des mots" options={VUES} valeur={vue} onChange={onChange} />;

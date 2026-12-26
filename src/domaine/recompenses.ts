@@ -1,4 +1,5 @@
 import type { Evenement, Reponse, TypeExercice } from '../schemas/index.ts';
+import { estReussi } from './contenu.ts';
 import { reponsesActives } from './journal.ts';
 import { cleElement } from './planificateur.ts';
 import { ajouterJours, jourEtude } from './temps.ts';
@@ -15,12 +16,17 @@ export const BAREME = {
   erreur_corrigee: 5,
   etape: 5,
   lecon: 30,
+  /** Une étape déjà faite rapporte peu. */
+  etape_refaite: 1,
+  bilan: 50,
+  defi: 30,
+  defi_refait: 5,
 } as const;
 /** Activité utile qui valide une journée. */
 export const MS_JOUR_VALIDE = 3 * 60_000;
 export const GELS_PAR_MOIS = 2;
 
-const reussie = (r: Reponse) => r.effets.every((e) => e.resultat === 'exact' || e.resultat === 'variante');
+export const reussie = (r: Reponse) => r.effets.every((e) => e.resultat === 'exact' || e.resultat === 'variante');
 const cleExercice = (r: Reponse) => `${r.seance_id}|${r.phrase_id}|${r.exercice}`;
 
 /** Points de chaque entrée du journal, recalculés à la demande : rien n'est stocké. */
@@ -28,8 +34,12 @@ export function points(journal: readonly Evenement[]): Map<string, number> {
   const actives = new Set(reponsesActives(journal).map((r) => r.id));
   const ratees = new Set<string>();
   const sortie = new Map<string, number>();
+  const acquis = new Set<string>();
+  const premiere = (cle: string) => !acquis.has(cle) && Boolean(acquis.add(cle));
   for (const e of journal) {
-    if (e.type === 'etape') sortie.set(e.id, BAREME.etape + (e.fin ? BAREME.lecon : 0));
+    if (e.type === 'etape') sortie.set(e.id, (premiere(`${e.lecon_id}:${e.etape}`) ? BAREME.etape : BAREME.etape_refaite) + (e.fin && premiere(e.lecon_id) ? BAREME.lecon : 0));
+    if (e.type === 'test' && estReussi(e) && premiere(e.unite_id)) sortie.set(e.id, BAREME.bilan);
+    if (e.type === 'situation' && e.reussie) sortie.set(e.id, premiere(e.situation_id) ? BAREME.defi : BAREME.defi_refait);
     if (e.type !== 'reponse' || !actives.has(e.id)) continue;
     if (!reussie(e)) {
       ratees.add(cleExercice(e));
@@ -43,6 +53,26 @@ export function points(journal: readonly Evenement[]): Map<string, number> {
   return sortie;
 }
 export const total = (p: ReadonlyMap<string, number>) => [...p.values()].reduce((a, b) => a + b, 0);
+
+/** Activité utile par journée d'étude. */
+export function msParJour(journal: readonly Evenement[]): Map<string, number> {
+  const parJour = new Map<string, number>();
+  const actives = new Set(reponsesActives(journal).map((r) => r.id));
+  for (const e of journal) {
+    if (e.type !== 'etape' && e.type !== 'situation' && !(e.type === 'reponse' && actives.has(e.id))) continue;
+    const jour = jourEtude(e.instant, e.fuseau);
+    parJour.set(jour, (parJour.get(jour) ?? 0) + e.duree_ms);
+  }
+  return parJour;
+}
+
+/** Plus longue suite de bonnes réponses. */
+export function meilleurCombo(reponses: readonly Reponse[]): number {
+  let suite = 0;
+  let record = 0;
+  for (const r of reponses) record = Math.max(record, (suite = reussie(r) ? suite + 1 : 0));
+  return record;
+}
 
 export interface Serie {
   jours: number;
@@ -59,13 +89,7 @@ export interface Serie {
  * civil, et seulement s'ils suffisent à combler l'absence : aucun n'est dépensé pour rien.
  */
 export function serie(journal: readonly Evenement[], aujourdhui: string): Serie {
-  const parJour = new Map<string, number>();
-  const actives = new Set(reponsesActives(journal).map((r) => r.id));
-  for (const e of journal) {
-    if (e.type !== 'etape' && !(e.type === 'reponse' && actives.has(e.id))) continue;
-    const jour = jourEtude(e.instant, e.fuseau);
-    parJour.set(jour, (parJour.get(jour) ?? 0) + e.duree_ms);
-  }
+  const parJour = msParJour(journal);
   const valides = [...parJour].filter(([, ms]) => ms >= MS_JOUR_VALIDE).map(([jour]) => jour).filter((j) => j <= aujourdhui).sort();
   const gels = new Map<string, number>();
   const combler = (de: string, a: string): boolean => {
@@ -103,6 +127,7 @@ export interface BilanSeance {
   notions: number;
   verbes: number;
   corrigees: number;
+  combo: number;
   lecons: string[];
 }
 
@@ -122,6 +147,7 @@ export function bilanSeance(journal: readonly Evenement[], seance_id: string): B
     notions: compter('notion'),
     verbes: compter('conjugaison'),
     corrigees: new Set(reponses.filter((r) => reussie(r) && ratees.has(cleExercice(r))).map(cleExercice)).size,
+    combo: meilleurCombo(reponses),
     lecons: etapes.filter((e) => e.fin).map((e) => e.lecon_id),
   };
 }

@@ -33,6 +33,13 @@
 }
 [data-animations='reduites'] *, [data-animations='reduites'] *::before { animation: none !important; transition: none !important; }
 
+/* Impression ou PDF : toujours en clair, sans couper une fiche. */
+@media print {
+  :root, :root[data-theme] { color-scheme: light; }
+  html, body { background: none; }
+  .fiche { break-inside: avoid; }
+}
+
 @keyframes pose { from { transform: scale(0.4); opacity: 0; } }
 @keyframes monte { from { transform: translateY(100%); } }
 @keyframes tourne { to { transform: rotate(1turn); } }

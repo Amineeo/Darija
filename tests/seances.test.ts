@@ -127,7 +127,7 @@ describe('erreurs', () => {
     expect(apres.activites).toHaveLength(s.activites.length);
     expect(apres.position).toBe(s.position + 1);
     expect(await lireJournal(base)).toContainEqual(expect.objectContaining({ type: 'signalement', reponse_id: reponse.id }));
-    const { bilan } = await lireBilan(base, t.ctx, apres);
+    const { bilan } = await lireBilan(base, t.ctx, contenu, apres);
     expect(bilan).toMatchObject({ justes: 1, reponses: 1, corrigees: 0 });
   });
 });
@@ -136,7 +136,7 @@ describe('rythme des leçons', () => {
   it('une leçon par jour avec le quota normal ; « Continuer » passe outre', async () => {
     let s = await terminer(await commencer({ minutes: 15 }));
     for (let i = 0; i < 6 && !(await lireSituation(base, t.ctx, contenu)).avancement.terminees.size; i++) s = await terminer(await commencer({ minutes: 15 }));
-    expect((await lireBilan(base, t.ctx, s)).bilan.lecons).toHaveLength(1);
+    expect((await lireBilan(base, t.ctx, contenu, s)).bilan.lecons).toHaveLength(1);
     const situation = await lireSituation(base, t.ctx, contenu);
     expect(situation.permise).toBe(false);
     expect((await commencer({ continuer: true })).activites.some((a) => a.type === 'ouverture')).toBe(true);

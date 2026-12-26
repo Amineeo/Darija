@@ -1,4 +1,4 @@
-import type { Dialogue, ElementRef, EntreeCurriculum, Etape, EtapeFaite, Exercice, Lecon, Mot, NotionEnseignee, Phrase, Texte, Unite, Verbe } from '../schemas/index.ts';
+import type { Dialogue, ElementRef, EntreeCurriculum, Etape, Evenement, Exercice, Lecon, Mot, NotionCarte, NotionEnseignee, Phrase, Situation, Texte, Unite, Verbe } from '../schemas/index.ts';
 
 /** Contenu d'une unité rédigée, tel qu'il est dans /content. */
 export interface ContenuUnite {
@@ -9,6 +9,7 @@ export interface ContenuUnite {
   lecons: Lecon[];
   dialogue: Dialogue;
   texte: Texte;
+  situation: Situation;
   exercices: Exercice[];
 }
 
@@ -34,13 +35,19 @@ export interface Contenu {
   fiches: Map<string, NotionEnseignee>;
   exercices: Map<string, Exercice>;
   dialogues: Map<string, Dialogue>;
+  /** Par identifiant d'unité. */
+  situations: Map<string, Situation>;
+  presentations: Map<string, Unite>;
+  /** Titres et prérequis, pour toutes les notions du parcours. */
+  notions: Map<string, NotionCarte>;
   /** Phrases utilisables en révision ; l'exemple d'un mot porte l'identifiant du mot. */
   phrases: Map<string, Phrase>;
 }
 
-export function indexer(curriculum: readonly EntreeCurriculum[], contenus: ReadonlyMap<string, ContenuUnite>): Contenu {
+export function indexer(curriculum: readonly EntreeCurriculum[], contenus: ReadonlyMap<string, ContenuUnite>, notions: readonly NotionCarte[] = []): Contenu {
   const c: Contenu = {
     unites: [...curriculum], lecons: [], mots: new Map(), verbes: new Map(), fiches: new Map(), exercices: new Map(), dialogues: new Map(), phrases: new Map(),
+    situations: new Map(), presentations: new Map(), notions: new Map(notions.map((n) => [n.id, n])),
   };
   for (const unite of curriculum) {
     const u = contenus.get(unite.id);
@@ -55,6 +62,8 @@ export function indexer(curriculum: readonly EntreeCurriculum[], contenus: Reado
     for (const f of u.grammaire) if (!c.fiches.has(f.notion_id)) c.fiches.set(f.notion_id, f);
     for (const e of u.exercices) if (!e.retire) c.exercices.set(e.id, e);
     c.dialogues.set(u.dialogue.id, u.dialogue);
+    if (!u.situation.retire) c.situations.set(unite.id, u.situation);
+    c.presentations.set(unite.id, u.unite);
     const { verbes, grammaire, dialogue, texte } = u;
     for (const p of [...verbes, ...grammaire, texte].flatMap((x) => x.phrases).concat(dialogue.repliques)) if (!p.retire) c.phrases.set(p.id, p);
   }
@@ -72,28 +81,51 @@ export interface Avancement {
   terminees: ReadonlySet<string>;
   /** Étapes faites d'une leçon encore ouverte, par identifiant de leçon. */
   etapes: ReadonlyMap<string, ReadonlySet<number>>;
+  /** Unités dont le bilan a été réussi au moins une fois. */
+  reussies: ReadonlySet<string>;
+  /** Mises en situation menées à une fin réussie. */
+  defis: ReadonlySet<string>;
 }
 
-export function avancement(etapes: readonly EtapeFaite[]): Avancement {
+/** Le bilan s'obtient à 80 %, soit 16 sur 20. Calcul en entiers : 79 % ne passe jamais par arrondi. */
+export const SEUIL = 80;
+export const estReussi = ({ justes, total }: { justes: number; total: number }) => total > 0 && justes * 100 >= SEUIL * total;
+
+export function avancement(journal: readonly Evenement[]): Avancement {
   const terminees = new Set<string>();
   const faites = new Map<string, Set<number>>();
-  for (const e of etapes) {
+  const reussies = new Set<string>();
+  const defis = new Set<string>();
+  for (const e of journal) {
+    if (e.type === 'test' && estReussi(e)) reussies.add(e.unite_id);
+    if (e.type === 'situation' && e.reussie) defis.add(e.situation_id);
+    if (e.type !== 'etape') continue;
     if (e.fin) terminees.add(e.lecon_id);
     faites.set(e.lecon_id, (faites.get(e.lecon_id) ?? new Set()).add(e.etape));
   }
-  return { terminees, etapes: faites };
+  return { terminees, etapes: faites, reussies, defis };
 }
 
 export const etapesRestantes = (lecon: Lecon, a: Avancement): { etape: Etape; rang: number }[] =>
   a.terminees.has(lecon.id) ? [] : lecon.etapes.map((etape, rang) => ({ etape, rang })).filter(({ rang }) => !a.etapes.get(lecon.id)?.has(rang));
 
-export const prochaineLecon = (c: Contenu, a: Avancement): LeconSituee | null => c.lecons.find((l) => !a.terminees.has(l.lecon.id)) ?? null;
+/** La première unité est ouverte ; chaque suivante s'ouvre quand le bilan de la précédente est réussi. */
+export function estOuverte(c: Contenu, a: Avancement, unite_id: string): boolean {
+  const i = c.unites.findIndex((u) => u.id === unite_id);
+  const precedente = c.unites[i - 1];
+  return i === 0 || (precedente !== undefined && a.reussies.has(precedente.id));
+}
+
+/** Leçon suivie, ou dispensée par la réussite du bilan (« Je connais déjà »). */
+export const estFaite = (a: Avancement, l: LeconSituee) => a.terminees.has(l.lecon.id) || a.reussies.has(l.unite.id);
+
+export const prochaineLecon = (c: Contenu, a: Avancement): LeconSituee | null => c.lecons.find((l) => !estFaite(a, l) && estOuverte(c, a, l.unite.id)) ?? null;
 
 /** Mots et verbes déjà présentés : seuls leurs phrases et exercices peuvent servir en révision. */
 export function connus(c: Contenu, a: Avancement): Set<string> {
   return new Set(
-    c.lecons.flatMap(({ lecon }) =>
-      lecon.etapes.flatMap((e, i) => (e.temps === 'mots' && (a.terminees.has(lecon.id) || a.etapes.get(lecon.id)?.has(i)) ? e.mots : [])),
+    c.lecons.flatMap((l) =>
+      l.lecon.etapes.flatMap((e, i) => (e.temps === 'mots' && (estFaite(a, l) || a.etapes.get(l.lecon.id)?.has(i)) ? e.mots : [])),
     ),
   );
 }
@@ -114,4 +146,14 @@ export function elementsLecon(c: Contenu, lecon: Lecon): ElementRef[] {
     }
   }
   return [...elements.values()];
+}
+
+/** Éléments des leçons dispensées : ils entrent dans les révisions au rythme du quota, sans leçon. */
+export const elementsDispenses = (c: Contenu, a: Avancement): ElementRef[] =>
+  c.lecons.filter((l) => a.reussies.has(l.unite.id) && !a.terminees.has(l.lecon.id)).flatMap((l) => elementsLecon(c, l.lecon));
+
+/** Tous les mots présentés jusqu'à une unité comprise : la matière de son bilan. */
+export function motsJusqua(c: Contenu, unite_id: string): Set<string> {
+  const numero = c.unites.find((u) => u.id === unite_id)?.numero ?? 0;
+  return new Set(c.lecons.filter((l) => l.unite.numero <= numero).flatMap((l) => l.lecon.nouveaux));
 }

@@ -1,4 +1,5 @@
 import type { ReactNode } from 'react';
+import type { EtatUnite } from '../../domaine/parcours.ts';
 import { Bouton } from './Bouton.tsx';
 import { Icone, type NomIcone } from './Icone.tsx';
 import { Zellige } from './Zellige.tsx';
@@ -26,7 +27,7 @@ export type Onglet = (typeof ONGLETS)[number]['id'];
 /** `visibles` : seuls les onglets dont l'écran existe sont montrés. */
 export function Navigation({ actif, onChange, visibles }: { actif: Onglet; onChange: (o: Onglet) => void; visibles?: readonly Onglet[] }) {
   return (
-    <nav aria-label="Navigation principale" className="flex border-t border-trait bg-surface pb-[env(safe-area-inset-bottom)]">
+    <nav aria-label="Navigation principale" className="flex border-t border-trait bg-surface print:hidden pb-[env(safe-area-inset-bottom)]">
       {ONGLETS.filter((o) => visibles?.includes(o.id) ?? true).map((o) => (
         <button key={o.id} type="button" aria-current={o.id === actif ? 'page' : undefined} onClick={() => onChange(o.id)} className={`flex min-h-15 flex-1 flex-col items-center justify-center gap-0.5 text-petit ${o.id === actif ? 'font-bold text-action' : 'text-doux'}`}>
           <Icone nom={o.icone} pleine={o.id === actif} />
@@ -77,7 +78,6 @@ export function Etat({ type, titre, detail, action, onAction }: { type: 'chargem
   );
 }
 
-export type EtatUnite = 'terminee' | 'encours' | 'verrouillee' | 'avenir';
 export interface UniteChemin { id: string; nom: string; note: string; etat: EtatUnite; carreaux: number }
 
 /** Chemin illustré du Parcours. Les étoiles alternent de gauche à droite. */

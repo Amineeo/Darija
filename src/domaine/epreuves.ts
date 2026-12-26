@@ -1,5 +1,7 @@
 import type { ElementRef, Exercice, Mot, Nature, NatureErreur, Phrase, Segment, TypeExercice } from '../schemas/index.ts';
+import { NOMS_NATURES } from './natures.ts';
 import type { Attendue } from './comparer.ts';
+import { DEFINITIONS } from './grammaire.ts';
 import { accessible, type Contenu } from './contenu.ts';
 import type { Hasard } from './hasard.ts';
 import type { Matiere } from './matiere.ts';
@@ -23,7 +25,9 @@ export type Forme =
   | { type: 'choix'; phrase: Phrase | null; texte: string | null; trou: number | null; surligne: number | null; options: OptionChoix[]; bonne: number }
   | { type: 'ordre'; francais: string; jetons: Attendue[]; solutions: string[] }
   | { type: 'ecrire'; question: string | null; phrase: Phrase | null; trou: number | null; attendues: Attendue[] }
-  | { type: 'relier'; paires: Paire[]; droite: number[] }
+  | { type: 'relier'; paires: Paire[]; droite: number[]; phrase?: Phrase }
+  /** Désigner dans la phrase tous les mots d'une nature. */
+  | { type: 'reperer'; phrase: Phrase; nature: Nature; bonnes: number[] }
   | { type: 'carte'; phrase: Phrase; segment: number };
 
 /** Exercice prêt à jouer, entièrement décrit : il s'enregistre et se reprend tel quel. */
@@ -52,6 +56,8 @@ export const SONORES: readonly TypeExercice[] = ['ecoute', 'dictee', 'oral'];
 export const estProduction = (t: TypeExercice) => !COMPRENDRE.includes(t);
 
 function elementsDe(e: Exercice): ElementRef[] {
+  // Chaque paire est notée séparément : les éléments suivent l'ordre des paires.
+  if (e.type === 'association') return e.paires.map((p) => ({ sorte: 'mot', id: p.mot_id, variante: 'dar_fr' }));
   return e.cibles.map((c): ElementRef => {
     if (c.sorte === 'mot') return { sorte: 'mot', id: c.id, variante: estProduction(e.type) ? 'fr_dar' : 'dar_fr' };
     if (c.sorte === 'notion') return { sorte: 'notion', id: c.id, variante: null };
@@ -78,8 +84,12 @@ function formeChoix(options: readonly OptionChoix[], hasard: Hasard, plus: Parti
   return { type: 'choix', phrase: null, texte: null, trou: null, surligne: null, options: ordre.flatMap((i) => options[i] ?? []), bonne: ordre.indexOf(0), ...plus };
 }
 
-/** Prépare un exercice écrit dans le contenu. Renvoie null pour un type que l'application ne joue pas encore. */
-export function depuisExercice(e: Exercice, hasard: Hasard): Epreuve | null {
+/** Segments d'une nature, y compris quand elle n'est portée que par une partie du mot (préposition collée). */
+export const segmentsDe = (phrase: Phrase, nature: Nature): number[] =>
+  phrase.segments.flatMap((s, i) => (s.parties?.some((p) => p.nature) ? s.parties.some((p) => (p.nature ?? s.nature) === nature) : s.nature === nature) ? [i] : []);
+
+/** Prépare un exercice écrit dans le contenu. Renvoie null pour un type qui exige un fichier audio (Phase 7). */
+export function depuisExercice(e: Exercice, hasard: Hasard, contenu?: Contenu): Epreuve | null {
   const base = { phrase_id: e.id, exercice: e.type, consigne: e.consigne, elements: elementsDe(e), nature_erreur: e.erreur_visee, explication: e.explication };
   switch (e.type) {
     case 'qcm': {
@@ -112,9 +122,49 @@ export function depuisExercice(e: Exercice, hasard: Hasard): Epreuve | null {
       if (!s) return null;
       return { ...base, correction: e.phrase, forme: { type: 'ecrire', question: s.glose, phrase: e.phrase, trou, attendues: [{ arabe: s.arabe, latin: s.latin }] } };
     }
+    case 'analyse':
+      return { ...base, correction: e.phrase, forme: { type: 'reperer', phrase: e.phrase, nature: e.nature, bonnes: segmentsDe(e.phrase, e.nature) } };
+    case 'association': {
+      const paires = e.paires.flatMap(({ mot_id, francais }) => {
+        const m = contenu?.mots.get(mot_id);
+        return m ? [{ id: m.id, arabe: m.arabe, latin: m.latin, francais }] : [];
+      });
+      if (paires.length !== e.paires.length) return null;
+      return { ...base, correction: null, forme: { type: 'relier', paires, droite: melanger(paires.map((_, i) => i), hasard) } };
+    }
     default:
       return null;
   }
+}
+
+/** Natures que l'on demande de repérer, et celles que l'on relie à leur nom. */
+const REPERABLES = ['verbe', 'preposition', 'connecteur'] as const satisfies readonly Nature[];
+const RELIABLES: readonly Nature[] = [...REPERABLES, 'nom', 'adjectif', 'pronom', 'negation', 'interrogatif', 'adverbe'];
+const PLURIELS = { verbe: 'verbes', preposition: 'prépositions', connecteur: 'connecteurs' } as const;
+const SINGULIERS = { verbe: 'le verbe', preposition: 'la préposition', connecteur: 'le connecteur' } as const;
+
+/** Exercices d'analyse d'une phrase : repérer une nature, ou relier chaque mot à la sienne. */
+function analyses(id: string, phrase: Phrase, elements: ElementRef[], explication: string | null, hasard: Hasard): Possible[] {
+  const sortie: Possible[] = [];
+  const base = { phrase_id: id, exercice: 'analyse' as const, elements, nature_erreur: null, correction: phrase };
+  if (phrase.segments.length >= 3) {
+    for (const nature of REPERABLES) {
+      const bonnes = segmentsDe(phrase, nature);
+      if (bonnes.length === 0) continue;
+      const consigne = bonnes.length > 1 ? `Trouver les ${bonnes.length} ${PLURIELS[nature]}` : `Trouver ${SINGULIERS[nature]}`;
+      sortie.push({ phrase_id: id, exercice: 'analyse', creer: () => ({ ...base, consigne, explication, forme: { type: 'reperer', phrase, nature, bonnes } }) });
+    }
+  }
+  const natures = new Map<Nature, Segment>();
+  for (const s of phrase.segments) if (RELIABLES.includes(s.nature) && !s.parties?.some((p) => p.nature) && !natures.has(s.nature)) natures.set(s.nature, s);
+  if (natures.size >= 3) {
+    const paires = [...natures].map(([nature, s]): Paire => ({ id: nature, arabe: s.arabe, latin: s.latin, francais: NOMS_NATURES[nature] }));
+    sortie.push({
+      phrase_id: id, exercice: 'analyse',
+      creer: () => ({ ...base, consigne: 'Relier chaque mot à sa nature', explication: null, forme: { type: 'relier', phrase, paires, droite: melanger(paires.map((_, i) => i), hasard) } }),
+    });
+  }
+  return sortie;
 }
 
 /** Relier les mots qui viennent d'être présentés : c'est leur première révision. */
@@ -158,12 +208,48 @@ export function possibles(element: ElementRef, contenu: Contenu, connus: Readonl
     const vises = elementsDe(e);
     if (!vises.some((x) => x.sorte === element.sorte && x.id === element.id && x.variante === element.variante)) continue;
     if (!phrasesDe(e).every((p) => accessible(p, connus))) continue;
-    const pret = depuisExercice(e, hasard);
+    const pret = depuisExercice(e, hasard, contenu);
     if (pret) sortie.push({ phrase_id: e.id, exercice: e.type, creer: () => pret });
   }
 
+  /** Choisir la traduction, parmi celles d'autres phrases connues. */
+  const traduction = (id: string, phrase: Phrase, explication: string | null) => {
+    const vus = new Set([sansPrecision(phrase.francais)]);
+    const autres = melanger(phrases, hasard).flatMap(([, p]) => {
+      const cle = sansPrecision(p.francais);
+      if (vus.has(cle)) return [];
+      vus.add(cle);
+      return [p.francais];
+    });
+    if (autres.length < 2) return;
+    sortie.push({
+      phrase_id: id,
+      exercice: 'qcm',
+      creer: () => ({
+        phrase_id: id, exercice: 'qcm', consigne: 'Choisir la bonne traduction', elements: [element], nature_erreur: 'vocabulaire', explication, correction: phrase,
+        forme: formeChoix([phrase.francais, ...autres.slice(0, 2)].map((francais) => ({ francais })), hasard, { phrase }),
+      }),
+    });
+  };
+
   if (element.sorte === 'notion') {
     const fiche = contenu.fiches.get(element.id);
+    const regle = fiche?.regle[0] ?? null;
+    for (const p of fiche?.phrases ?? []) {
+      if (p.retire || p.segments.length < 2 || !accessible(p, connus)) continue;
+      traduction(p.id, p, regle);
+      sortie.push(...analyses(p.id, p, [element], regle, hasard));
+      // Une même phrase française peut avoir plusieurs traductions dans le contenu : toutes sont acceptées.
+      const attendues = [p, ...phrases.flatMap(([, x]) => (x.latin !== p.latin && x.francais === p.francais ? [x] : []))].map(({ arabe, latin }) => ({ arabe, latin }));
+      sortie.push({
+        phrase_id: p.id,
+        exercice: 'saisie',
+        creer: () => ({
+          phrase_id: p.id, exercice: 'saisie', consigne: 'Écrire en darija', elements: [element], nature_erreur: 'vocabulaire', explication: regle, correction: p,
+          forme: { type: 'ecrire', question: p.francais, phrase: null, trou: null, attendues },
+        }),
+      });
+    }
     for (const p of fiche?.phrases ?? []) {
       if (p.retire || p.segments.length < 3 || !accessible(p, connus)) continue;
       sortie.push({
@@ -206,6 +292,7 @@ export function possibles(element: ElementRef, contenu: Contenu, connus: Readonl
       continue;
     }
 
+    if (element.variante === 'dar_fr' && DEFINITIONS[s.nature]) sortie.push(...analyses(id, phrase, [element], base.explication, hasard));
     const autres = voisins(s, s.nature, false);
     if (element.variante === 'dar_fr') {
       if (autres.length === 2) {
@@ -220,24 +307,13 @@ export function possibles(element: ElementRef, contenu: Contenu, connus: Readonl
     }
   }
   if (element.sorte === 'mot' && element.variante === 'dar_fr') {
-    for (const [id, phrase] of phrases) {
-      if (!phrase.segments.some((s) => s.mot_id === element.id) || phrase.segments.length < 2) continue;
-      const vus = new Set([sansPrecision(phrase.francais)]);
-      const autres = melanger(phrases, hasard).flatMap(([, p]) => {
-        const cle = sansPrecision(p.francais);
-        if (vus.has(cle)) return [];
-        vus.add(cle);
-        return [p.francais];
-      });
-      if (autres.length < 2) continue;
-      sortie.push({
-        phrase_id: id,
-        exercice: 'qcm',
-        creer: () => ({
-          phrase_id: id, exercice: 'qcm', consigne: 'Choisir la bonne traduction', elements: [element], nature_erreur: 'vocabulaire', explication: null, correction: phrase,
-          forme: formeChoix([phrase.francais, ...autres.slice(0, 2)].map((francais) => ({ francais })), hasard, { phrase }),
-        }),
-      });
+    for (const [id, phrase] of phrases) if (phrase.segments.length > 1 && phrase.segments.some((s) => s.mot_id === element.id)) traduction(id, phrase, null);
+    const mot = contenu.mots.get(element.id);
+    const sens = new Set([mot?.francais[0]]);
+    const compagnons = melanger([...contenu.mots.values()].filter((m) => !m.retire && connus.has(m.id)), hasard).filter((m) => !m.francais.some((f) => mot?.francais.includes(f)) && !sens.has(m.francais[0]) && sens.add(m.francais[0]));
+    if (mot && connus.has(mot.id) && compagnons.length >= 4) {
+      // Seul le mot à réviser est noté : les quatre autres l'accompagnent.
+      sortie.push({ phrase_id: mot.id, exercice: 'association', creer: () => ({ ...associer([mot, ...compagnons.slice(0, 4)], hasard), elements: [element] }) });
     }
   }
   return sortie;

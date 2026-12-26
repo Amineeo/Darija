@@ -1,10 +1,11 @@
-// Joue l'application comme un utilisateur : première séance, reprise après fermeture, séances suivantes en mode avion.
+// Joue l'application comme un utilisateur : leçons, reprise après fermeture, bilan, défi final, atelier et révisions, en mode avion.
 // Usage : npm run parcours -- <dossier de captures>
 import { mkdirSync, readFileSync } from 'node:fs';
 import path from 'node:path';
 import { chromium, type Page } from 'playwright';
 import { preview } from 'vite';
 import type { Seance } from '../src/domaine/seance.ts';
+import type { Situation } from '../src/schemas/index.ts';
 import { controler } from './lib/controle-ecran.ts';
 
 const dossier = process.argv[2] ?? 'test-results/parcours';
@@ -15,6 +16,17 @@ const url = serveur.resolvedUrls?.local[0] ?? `http://localhost:4181${base}`;
 const navigateur = await chromium.launch();
 const defauts = new Set<string>();
 const signaler = (d: string) => defauts.add(d);
+const UNITE = 'a1-01-saluer';
+const { noeuds } = JSON.parse(readFileSync(`content/unites/${UNITE}/situation.json`, 'utf8')) as Situation;
+/** Rang de la réplique qui mène à la fin voulue. */
+function versFin(noeud: string, fin: 'reussie' | 'maladroite') {
+  const mene = (id: string, vus: string[]): boolean => {
+    const n = noeuds.find((x) => x.id === id);
+    if (!n || vus.includes(id)) return false;
+    return n.fin ? n.fin.type === fin : n.choix.some((c) => mene(c.suivant, [...vus, id]));
+  };
+  return noeuds.find((x) => x.id === noeud)?.choix.findIndex((c) => mene(c.suivant, [noeud])) ?? -1;
+}
 
 /** Lit la séance là où l'application l'enregistre : le parcours connaît ainsi la bonne réponse. */
 const lireSeance = (page: Page) =>
@@ -42,7 +54,7 @@ const compter = (page: Page, table: string) =>
     table,
   );
 
-async function jouer(largeur: number, hauteur: number, theme: 'light' | 'dark') {
+async function jouer(largeur: number, hauteur: number, theme: 'light' | 'dark', deja = false) {
   const contexte = await navigateur.newContext({ viewport: { width: largeur, height: hauteur }, colorScheme: theme, deviceScaleFactor: 2, reducedMotion: 'reduce', hasTouch: true });
   const page = await contexte.newPage();
   page.setDefaultTimeout(5000);
@@ -70,8 +82,9 @@ async function jouer(largeur: number, hauteur: number, theme: 'light' | 'dark') 
       await photo('lecon-decouverte-reponse');
       return bouton('Continuer').click();
     }
+    if (a.type === 'scene') throw new Error('scène hors du défi');
     if (a.type !== 'epreuve') {
-      await bouton(/^(Continuer|Commencer la mission)$/).waitFor();
+      await bouton(/^(Continuer|Commencer la mission|M’entraîner.*)$/).waitFor();
       await photo(`lecon-${a.type}`);
       if (a.type === 'dialogue' && !vus.has('lecon-dialogue-aide')) {
         await bouton('Voir le français').click();
@@ -79,7 +92,7 @@ async function jouer(largeur: number, hauteur: number, theme: 'light' | 'dark') 
         await photo('lecon-dialogue-aide');
         await bouton('Fermer').click();
       }
-      return bouton(/^(Continuer|Commencer la mission)$/).click();
+      return bouton(/^(Continuer|Commencer la mission|M’entraîner.*)$/).click();
     }
     const { forme, exercice } = a.epreuve;
     const nom = `exercice-${exercice}`;
@@ -106,6 +119,10 @@ async function jouer(largeur: number, hauteur: number, theme: 'light' | 'dark') 
       for (const i of rater ? [...pris].reverse() : pris) await jetons.nth(i).click();
     } else if (forme.type === 'ecrire') {
       await page.getByRole('textbox').fill(rater ? 'zzz' : (forme.attendues[0]?.latin ?? ''));
+    } else if (forme.type === 'reperer') {
+      const segments = page.locator('main section button[aria-pressed]');
+      const autres = forme.phrase.segments.map((_, i) => i).filter((i) => !forme.bonnes.includes(i));
+      for (const i of rater ? autres.slice(0, 1) : forme.bonnes) await segments.nth(i).click();
     } else {
       const colonnes = page.locator('main .grid-cols-2 > div');
       for (const i of forme.paires.keys()) {
@@ -130,74 +147,171 @@ async function jouer(largeur: number, hauteur: number, theme: 'light' | 'dark') 
   await page.getByText('Prêt hors ligne').waitFor({ timeout: 15_000 });
   await photo('accueil-debut');
 
-  let lecons = 0;
-  let avion = false;
-  let finies = false;
-  /** Révisions, quelques jours après la dernière leçon : cartes et exercices tirés du contenu connu. */
-  const JOURS = [2, 6, 13, 25];
-  let revisions = 0;
-  for (let tour = 1; tour <= 18; tour++) {
-    if (finies) {
-      const jours = JOURS[revisions++];
-      if (jours === undefined) break;
-      await page.clock.setFixedTime(new Date(Date.now() + jours * 86_400_000));
-      await page.reload();
-      await photo(`accueil-j${jours}`);
-    }
-    const depart = page.getByRole('button', { name: /^(Commencer ma séance|Continuer avec la leçon suivante|Réviser librement)$/ });
-    await depart.first().waitFor();
-    await depart.last().click();
+  /** Joue la séance ouverte jusqu'à son écran de fin ; `rater` choisit les questions manquées. */
+  async function derouler(rater: (s: Seance) => boolean, aChaque?: (s: Seance) => Promise<void>) {
     await page.waitForURL(/#\/seance$/);
-    let coupee = false;
     for (let pas = 0; pas < 120; pas++) {
-      await page.getByRole('progressbar').or(bouton('Terminer')).first().waitFor();
+      await page.getByRole('progressbar').or(bouton(/^(Terminer|Plus tard)$/)).first().waitFor();
       const s = await lireSeance(page);
       if (!s) throw new Error('séance perdue');
-      if (s.position >= s.activites.length) break;
-      if (tour === 1 && !coupee && s.position === 5) {
-        // Application fermée au milieu d'une séance, puis rouverte sans réseau.
-        coupee = true;
-        await contexte.setOffline(true);
-        avion = true;
-        await page.goto('about:blank');
-        await page.goto(url);
-        await bouton('Reprendre ma séance').waitFor();
-        await photo('accueil-reprise');
-        await bouton('Reprendre ma séance').click();
-        await page.getByRole('progressbar').waitFor();
-        const apres = await lireSeance(page);
-        if (apres?.position !== s.position || apres.id !== s.id) signaler('la séance ne reprend pas à la même question');
-      }
+      if (s.position >= s.activites.length) return s;
+      await aChaque?.(s);
       const a = s.activites[s.position];
-      const rater = a?.type === 'epreuve' && a.reprise === 0 && a.epreuve.forme.type !== 'relier' && a.epreuve.forme.type !== 'carte' && s.position % 5 === 4;
-      await activite(s, rater);
+      const ratable = a?.type === 'epreuve' && a.reprise === 0 && a.epreuve.forme.type !== 'relier' && a.epreuve.forme.type !== 'carte';
+      await activite(s, ratable && rater(s));
       // L'écran suivant est affiché quand la barre a bougé.
-      await page.waitForFunction((n) => document.querySelector('[role=progressbar]')?.getAttribute('aria-valuenow') !== String(n) || [...document.querySelectorAll('button')].some((b) => b.textContent === 'Terminer'), s.position);
+      await page.waitForFunction((n) => document.querySelector('[role=progressbar]')?.getAttribute('aria-valuenow') !== String(n) || [...document.querySelectorAll('button')].some((b) => b.textContent === 'Terminer' || b.textContent === 'Plus tard'), s.position);
     }
-    const fin = (await page.getByRole('heading', { level: 1 }).textContent()) ?? '';
+    throw new Error('séance sans fin');
+  }
+  const uneSurCinq = (s: Seance) => s.position % 5 === 4;
+  const titre = async () => (await page.getByRole('heading', { level: 1 }).textContent()) ?? '';
+  const ecran = async (route: string, nom: string) => {
+    await page.goto(`${url}${route}`);
+    await page.getByRole('heading', { level: 1 }).waitFor();
+    await page.getByText(/^(Préparation|Lecture)$/).waitFor({ state: 'hidden' });
+    await photo(nom);
+  };
+
+  async function defi(fin: 'reussie' | 'maladroite') {
+    for (;;) {
+      await bouton('Répondre').or(bouton('Terminer')).first().waitFor();
+      const s = await lireSeance(page);
+      const a = s?.activites[s.position];
+      if (a?.type !== 'scene') throw new Error('défi perdu');
+      if (noeuds.find((n) => n.id === a.noeud)?.fin) break;
+      if (s?.position === 1) await photo('defi');
+      await page.locator('main button[aria-pressed]').filter({ hasNotText: 'français' }).nth(versFin(a.noeud, fin)).click();
+      await bouton('Répondre').click();
+      await page.waitForFunction((n) => document.querySelectorAll('main button[aria-pressed]').length >= 0 && !document.querySelector(`main button[aria-pressed=true]`) && n >= 0, s?.position ?? 0);
+    }
+    await photo(`defi-${fin}`);
+  }
+
+  if (deja) {
+    // « Je connais déjà » : le bilan d'abord, sans une seule leçon.
+    await ecran(`#/unite/${UNITE}`, 'unite-debut');
+    await bouton(/Je connais déjà/).click();
+    await derouler(() => false);
+    if ((await titre()) !== 'Bilan réussi') signaler('bilan sans faute refusé');
+    await photo('bilan-reussi-direct');
+    await bouton('Terminer').click();
+    await page.waitForURL(/#\/unite\//);
+    await bouton('Jouer le défi final').waitFor();
+    await photo('unite-dispensee');
+    await ecran('#/atelier', 'atelier');
+    await bouton('Défi : une minute chrono').click();
+    await derouler((s) => s.position === 2);
+    await photo('fin-chrono');
+    console.log(`${largeur} × ${hauteur} ${theme} : unité ouverte par le bilan seul, ${vus.size} écrans vus`);
+    return contexte.close();
+  }
+
+  await ecran('#/parcours', 'parcours-debut');
+  await ecran('#/cahier', 'cahier-vide');
+  await ecran('#/atelier', 'atelier-vide');
+  await page.goto(`${url}#/`);
+
+  let lecons = 0;
+  let avion = false;
+  for (let tour = 1; tour <= 14 && lecons < 5; tour++) {
+    const depart = page.getByRole('button', { name: /^(Commencer ma séance|Continuer avec la leçon suivante)$/ });
+    await depart.first().waitFor();
+    await depart.last().click();
+    let coupee = false;
+    await derouler(uneSurCinq, async (s) => {
+      if (tour !== 1 || coupee || s.position !== 5) return;
+      // Application fermée au milieu d'une séance, puis rouverte sans réseau.
+      coupee = true;
+      await contexte.setOffline(true);
+      avion = true;
+      await page.goto('about:blank');
+      await page.goto(url);
+      await bouton('Reprendre ma séance').waitFor();
+      await photo('accueil-reprise');
+      await bouton('Reprendre ma séance').click();
+      await page.getByRole('progressbar').waitFor();
+      const apres = await lireSeance(page);
+      if (apres?.position !== s.position || apres.id !== s.id) signaler('la séance ne reprend pas à la même question');
+    });
+    const fin = await titre();
     if (fin === 'Leçon terminée') lecons++;
     await photo(fin === 'Leçon terminée' ? 'fin-lecon' : 'fin-seance');
     await bouton('Terminer').click();
-    await bouton(/^(Commencer ma séance|Réviser librement)$/).waitFor();
+    await page.getByRole('heading', { name: 'Quêtes du jour' }).waitFor();
     if ((await lireSeance(page)) !== null) signaler('séance terminée encore enregistrée');
     if (tour === 1) await photo('accueil-apres');
-    if (!finies && (await page.getByText('Unité terminée').count())) {
-      finies = true;
-      await photo('accueil-fin');
-    }
   }
   if (lecons < 5) signaler(`${lecons} leçons terminées sur 5`);
+
+  // Bilan raté, erreurs revues, bilan réussi, puis défi final : la fin de l'unité.
+  await bouton('Passer le bilan de l’unité').waitFor();
+  await photo('accueil-bilan');
+  await bouton('Passer le bilan de l’unité').click();
+  await derouler((s) => s.position % 3 === 0);
+  if ((await titre()) !== 'Encore un effort') signaler('bilan insuffisant accepté');
+  await photo('bilan-rate');
+  await bouton('Revoir mes erreurs').click();
+  await page.getByRole('progressbar', { name: 'Avancement de la séance' }).waitFor();
+  await derouler(() => false);
+  await photo('fin-rattrapage');
+  await bouton('Terminer').click();
+  await page.waitForURL(/#\/unite\//);
+  await bouton('Passer le bilan').waitFor();
+  await photo('unite-bilan-a-refaire');
+  await bouton('Passer le bilan').click();
+  await derouler((s) => s.position === 7);
+  if ((await titre()) !== 'Bilan réussi') signaler('bilan réussi refusé');
+  await photo('bilan-reussi');
+  await bouton('Terminer').click();
+  await bouton('Jouer le défi final').click();
+  await defi('maladroite');
+  await bouton('Rejouer').click();
+  await page.waitForFunction(() => ![...document.querySelectorAll('button')].some((b) => b.textContent === 'Rejouer'));
+  await defi('reussie');
+  await bouton('Terminer').click();
+  await page.waitForURL(/#\/unite\//);
+  await page.getByText('Réussi · toucher pour rejouer').waitFor();
+  await photo('unite-terminee');
+  await ecran('#/parcours', 'parcours');
+  await ecran('#/unite/a1-02-famille', 'unite-a-venir');
+  await ecran('#/cahier', 'cahier-regles');
+  for (const page_ of ['Verbes', 'Mots']) {
+    await page.getByText(page_, { exact: true }).click();
+    await photo(`cahier-${page_.toLowerCase()}`);
+  }
+  await ecran('#/atelier', 'atelier');
+  await bouton('Commencer').click();
+  await derouler((s) => s.position < 3);
+  await photo('fin-atelier');
+
+  /** Révisions, quelques jours plus tard : cartes et exercices tirés du contenu connu. */
+  let revisions = 0;
+  for (const jours of [2, 6, 13, 25]) {
+    await page.clock.setFixedTime(new Date(Date.now() + jours * 86_400_000));
+    await page.goto(`${url}#/`);
+    await page.reload();
+    const depart = bouton(/^(Commencer ma séance|Réviser librement)$/);
+    await depart.waitFor();
+    await photo(`accueil-j${jours}`);
+    await depart.click();
+    await derouler(uneSurCinq);
+    await photo('fin-seance');
+    await bouton('Terminer').click();
+    await page.getByRole('heading', { name: 'Quêtes du jour' }).waitFor();
+    revisions++;
+  }
   await page.goto(`${url}#/moi`);
   await page.getByRole('heading', { level: 1 }).waitFor();
   await photo('moi');
   const reponses = await compter(page, 'journal');
-  console.log(`${largeur} × ${hauteur} ${theme} : ${lecons} leçons terminées, ${reponses} entrées au journal, ${avion ? 'sans réseau dès la 6e activité' : 'EN LIGNE'}, ${revisions - 1} séances de révision, ${vus.size} écrans vus`);
+  console.log(`${largeur} × ${hauteur} ${theme} : ${lecons} leçons terminées, ${reponses} entrées au journal, ${avion ? 'sans réseau dès la 6e activité' : 'EN LIGNE'}, ${revisions} séances de révision, ${vus.size} écrans vus`);
   await contexte.close();
 }
 
 try {
   readFileSync('dist/sw.js');
-  await Promise.all([jouer(390, 844, 'light'), jouer(360, 740, 'dark')]);
+  await Promise.all([jouer(390, 844, 'light'), jouer(360, 740, 'dark'), jouer(390, 844, 'dark', true), jouer(360, 740, 'light', true)]);
 } catch (e) {
   signaler(String(e));
 }

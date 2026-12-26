@@ -26,6 +26,26 @@ export function Segments<T extends string | number>({ nom, options, valeur, onCh
   );
 }
 
+/** Choix multiples : toucher ajoute ou retire. */
+export function Pastilles<T extends string>({ nom, options, valeurs, onChange }: { nom: string; options: readonly { valeur: T; texte: string }[]; valeurs: readonly T[]; onChange: (v: readonly T[]) => void }) {
+  const id = useId();
+  return (
+    <div role="group" aria-labelledby={id}>
+      <h2 id={id} className="mb-2 font-semibold">{nom}</h2>
+      <div className="flex flex-wrap gap-2">
+        {options.map((o) => {
+          const actif = valeurs.includes(o.valeur);
+          return (
+            <button key={o.valeur} type="button" aria-pressed={actif} onClick={() => onChange(actif ? valeurs.filter((v) => v !== o.valeur) : [...valeurs, o.valeur])} className="inline-flex min-h-11 items-center gap-1.5 rounded-moyen border-2 border-contour bg-surface px-3 font-medium aria-pressed:border-action aria-pressed:text-action">
+              {actif && <Icone nom="coche" taille="petite" />}{o.texte}
+            </button>
+          );
+        })}
+      </div>
+    </div>
+  );
+}
+
 export function Interrupteur({ nom, detail, actif, onChange }: { nom: string; detail?: string; actif: boolean; onChange: (v: boolean) => void }) {
   return (
     <button type="button" role="switch" aria-checked={actif} onClick={() => onChange(!actif)} className="flex min-h-14 w-full items-center justify-between gap-4 text-left">
@@ -81,7 +101,7 @@ export function ChampTexte({ libelle, aide, erreur, valeur, onChange, desactive 
 }
 
 export type EtatChoix = 'repos' | 'choisi' | 'juste' | 'revoir';
-const CHOIX = {
+export const CHOIX = {
   repos: 'border-contour bg-surface',
   choisi: 'border-action bg-surface ring-1 ring-action',
   juste: 'border-action bg-action text-sur-action',
