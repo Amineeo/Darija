@@ -1,0 +1,1089 @@
+{
+  "id": "a1-11-situation",
+  "titre": "Acheter une djellaba",
+  "mission": "Tu veux une djellaba. Choisis la couleur et la taille, puis demande un meilleur prix à Driss.",
+  "depart": "debut",
+  "noeuds": [
+    {
+      "id": "debut",
+      "personnage": "Driss",
+      "replique": {
+        "arabe": "مرحبا! شنو بغيتي؟",
+        "latin": "mer7ba! chnou bghiti?",
+        "francais": "Bienvenue ! Que veux-tu ?",
+        "audio": null,
+        "segments": [
+          {
+            "arabe": "مرحبا",
+            "latin": "mer7ba",
+            "mot_id": null,
+            "nature": "expression",
+            "glose": "bienvenue",
+            "francais_indices": [
+              0
+            ]
+          },
+          {
+            "arabe": "شنو",
+            "latin": "chnou",
+            "mot_id": "a1-01-chnou",
+            "nature": "interrogatif",
+            "glose": "quoi",
+            "francais_indices": [
+              1
+            ]
+          },
+          {
+            "arabe": "بغيتي",
+            "latin": "bghiti",
+            "mot_id": "a1-03-bgha",
+            "nature": "verbe",
+            "parties": [
+              {
+                "latin": "bghi",
+                "arabe": "بغي",
+                "role": "radical"
+              },
+              {
+                "latin": "ti",
+                "arabe": "تي",
+                "role": "suffixe"
+              }
+            ],
+            "glose": "tu veux",
+            "francais_indices": [
+              2
+            ]
+          }
+        ]
+      },
+      "choix": [
+        {
+          "phrase": {
+            "arabe": "بغيت جلّابة، عافاك.",
+            "latin": "bghit jellaba, 3afak.",
+            "francais": "Je veux une djellaba, s’il te plaît.",
+            "audio": null,
+            "segments": [
+              {
+                "arabe": "بغيت",
+                "latin": "bghit",
+                "mot_id": "a1-03-bgha",
+                "nature": "verbe",
+                "parties": [
+                  {
+                    "latin": "bghi",
+                    "arabe": "بغي",
+                    "role": "radical"
+                  },
+                  {
+                    "latin": "t",
+                    "arabe": "ت",
+                    "role": "suffixe"
+                  }
+                ],
+                "glose": "je veux",
+                "francais_indices": [
+                  0,
+                  1
+                ]
+              },
+              {
+                "arabe": "جلّابة",
+                "latin": "jellaba",
+                "mot_id": "a1-11-jellaba",
+                "nature": "nom",
+                "glose": "djellaba",
+                "francais_indices": [
+                  2,
+                  3
+                ]
+              },
+              {
+                "arabe": "عافاك",
+                "latin": "3afak",
+                "mot_id": "a1-03-3afak",
+                "nature": "expression",
+                "glose": "s’il te plaît",
+                "francais_indices": [
+                  4,
+                  5,
+                  6,
+                  7
+                ]
+              }
+            ]
+          },
+          "suivant": "couleur"
+        },
+        {
+          "phrase": {
+            "arabe": "والو، غير كنشوف.",
+            "latin": "walou, ghir kanchouf.",
+            "francais": "Rien, je regarde seulement.",
+            "audio": null,
+            "segments": [
+              {
+                "arabe": "والو",
+                "latin": "walou",
+                "mot_id": null,
+                "nature": "pronom",
+                "glose": "rien",
+                "francais_indices": [
+                  0
+                ]
+              },
+              {
+                "arabe": "غير",
+                "latin": "ghir",
+                "mot_id": "a1-04-ghir",
+                "nature": "adverbe",
+                "glose": "seulement",
+                "francais_indices": [
+                  3
+                ]
+              },
+              {
+                "arabe": "كنشوف",
+                "latin": "kanchouf",
+                "mot_id": "a1-02-chaf",
+                "nature": "verbe",
+                "parties": [
+                  {
+                    "latin": "kan",
+                    "arabe": "كن",
+                    "role": "prefixe"
+                  },
+                  {
+                    "latin": "chouf",
+                    "arabe": "شوف",
+                    "role": "radical"
+                  }
+                ],
+                "glose": "je vois",
+                "francais_indices": [
+                  1,
+                  2
+                ]
+              }
+            ]
+          },
+          "suivant": "fin-seul"
+        }
+      ],
+      "fin": null
+    },
+    {
+      "id": "couleur",
+      "personnage": "Driss",
+      "replique": {
+        "arabe": "أشمن لون بغيتي؟",
+        "latin": "achmen loun bghiti?",
+        "francais": "Quelle couleur veux-tu ?",
+        "audio": null,
+        "segments": [
+          {
+            "arabe": "أشمن",
+            "latin": "achmen",
+            "mot_id": "a1-11-achmen",
+            "nature": "interrogatif",
+            "glose": "quel, quelle",
+            "francais_indices": [
+              0
+            ]
+          },
+          {
+            "arabe": "لون",
+            "latin": "loun",
+            "mot_id": "a1-11-loun",
+            "nature": "nom",
+            "glose": "couleur",
+            "francais_indices": [
+              1
+            ]
+          },
+          {
+            "arabe": "بغيتي",
+            "latin": "bghiti",
+            "mot_id": "a1-03-bgha",
+            "nature": "verbe",
+            "parties": [
+              {
+                "latin": "bghi",
+                "arabe": "بغي",
+                "role": "radical"
+              },
+              {
+                "latin": "ti",
+                "arabe": "تي",
+                "role": "suffixe"
+              }
+            ],
+            "glose": "tu veux",
+            "francais_indices": [
+              2
+            ]
+          }
+        ]
+      },
+      "choix": [
+        {
+          "phrase": {
+            "arabe": "بغيت جلّابة زرقا.",
+            "latin": "bghit jellaba zer9a.",
+            "francais": "Je veux une djellaba bleue.",
+            "audio": null,
+            "segments": [
+              {
+                "arabe": "بغيت",
+                "latin": "bghit",
+                "mot_id": "a1-03-bgha",
+                "nature": "verbe",
+                "parties": [
+                  {
+                    "latin": "bghi",
+                    "arabe": "بغي",
+                    "role": "radical"
+                  },
+                  {
+                    "latin": "t",
+                    "arabe": "ت",
+                    "role": "suffixe"
+                  }
+                ],
+                "glose": "je veux",
+                "francais_indices": [
+                  0,
+                  1
+                ]
+              },
+              {
+                "arabe": "جلّابة",
+                "latin": "jellaba",
+                "mot_id": "a1-11-jellaba",
+                "nature": "nom",
+                "glose": "djellaba",
+                "francais_indices": [
+                  2,
+                  3
+                ]
+              },
+              {
+                "arabe": "زرقا",
+                "latin": "zer9a",
+                "mot_id": "a1-11-zre9",
+                "nature": "adjectif",
+                "glose": "bleue",
+                "francais_indices": [
+                  4
+                ]
+              }
+            ]
+          },
+          "suivant": "essai"
+        },
+        {
+          "phrase": {
+            "arabe": "بغيت سروال زرق.",
+            "latin": "bghit serwal zre9.",
+            "francais": "Je veux un pantalon bleu.",
+            "audio": null,
+            "segments": [
+              {
+                "arabe": "بغيت",
+                "latin": "bghit",
+                "mot_id": "a1-03-bgha",
+                "nature": "verbe",
+                "parties": [
+                  {
+                    "latin": "bghi",
+                    "arabe": "بغي",
+                    "role": "radical"
+                  },
+                  {
+                    "latin": "t",
+                    "arabe": "ت",
+                    "role": "suffixe"
+                  }
+                ],
+                "glose": "je veux",
+                "francais_indices": [
+                  0,
+                  1
+                ]
+              },
+              {
+                "arabe": "سروال",
+                "latin": "serwal",
+                "mot_id": "a1-11-serwal",
+                "nature": "nom",
+                "glose": "pantalon",
+                "francais_indices": [
+                  2,
+                  3
+                ]
+              },
+              {
+                "arabe": "زرق",
+                "latin": "zre9",
+                "mot_id": "a1-11-zre9",
+                "nature": "adjectif",
+                "glose": "bleu",
+                "francais_indices": [
+                  4
+                ]
+              }
+            ]
+          },
+          "suivant": "corrige"
+        }
+      ],
+      "fin": null
+    },
+    {
+      "id": "corrige",
+      "personnage": "Driss",
+      "replique": {
+        "arabe": "سروال؟ ماشي جلّابة؟",
+        "latin": "serwal? machi jellaba?",
+        "francais": "Un pantalon ? Pas une djellaba ?",
+        "audio": null,
+        "segments": [
+          {
+            "arabe": "سروال",
+            "latin": "serwal",
+            "mot_id": "a1-11-serwal",
+            "nature": "nom",
+            "glose": "pantalon",
+            "francais_indices": [
+              0,
+              1
+            ]
+          },
+          {
+            "arabe": "ماشي",
+            "latin": "machi",
+            "mot_id": "a1-01-machi",
+            "nature": "negation",
+            "glose": "ne… pas",
+            "francais_indices": [
+              2
+            ]
+          },
+          {
+            "arabe": "جلّابة",
+            "latin": "jellaba",
+            "mot_id": "a1-11-jellaba",
+            "nature": "nom",
+            "glose": "djellaba",
+            "francais_indices": [
+              3,
+              4
+            ]
+          }
+        ]
+      },
+      "choix": [
+        {
+          "phrase": {
+            "arabe": "سمح ليا! جلّابة زرقا، عافاك.",
+            "latin": "sm7 liya! jellaba zer9a, 3afak.",
+            "francais": "Pardon ! Une djellaba bleue, s’il te plaît.",
+            "audio": null,
+            "segments": [
+              {
+                "arabe": "سمح ليا",
+                "latin": "sm7 liya",
+                "mot_id": null,
+                "nature": "expression",
+                "glose": "pardon, à un homme",
+                "francais_indices": [
+                  0
+                ]
+              },
+              {
+                "arabe": "جلّابة",
+                "latin": "jellaba",
+                "mot_id": "a1-11-jellaba",
+                "nature": "nom",
+                "glose": "djellaba",
+                "francais_indices": [
+                  1,
+                  2
+                ]
+              },
+              {
+                "arabe": "زرقا",
+                "latin": "zer9a",
+                "mot_id": "a1-11-zre9",
+                "nature": "adjectif",
+                "glose": "bleue",
+                "francais_indices": [
+                  3
+                ]
+              },
+              {
+                "arabe": "عافاك",
+                "latin": "3afak",
+                "mot_id": "a1-03-3afak",
+                "nature": "expression",
+                "glose": "s’il te plaît",
+                "francais_indices": [
+                  4,
+                  5,
+                  6,
+                  7
+                ]
+              }
+            ]
+          },
+          "suivant": "essai"
+        },
+        {
+          "phrase": {
+            "arabe": "لا، بغيت سروال.",
+            "latin": "lla, bghit serwal.",
+            "francais": "Non, je veux un pantalon.",
+            "audio": null,
+            "segments": [
+              {
+                "arabe": "لا",
+                "latin": "lla",
+                "mot_id": "a1-01-lla",
+                "nature": "expression",
+                "glose": "non",
+                "francais_indices": [
+                  0
+                ]
+              },
+              {
+                "arabe": "بغيت",
+                "latin": "bghit",
+                "mot_id": "a1-03-bgha",
+                "nature": "verbe",
+                "parties": [
+                  {
+                    "latin": "bghi",
+                    "arabe": "بغي",
+                    "role": "radical"
+                  },
+                  {
+                    "latin": "t",
+                    "arabe": "ت",
+                    "role": "suffixe"
+                  }
+                ],
+                "glose": "je veux",
+                "francais_indices": [
+                  1,
+                  2
+                ]
+              },
+              {
+                "arabe": "سروال",
+                "latin": "serwal",
+                "mot_id": "a1-11-serwal",
+                "nature": "nom",
+                "glose": "pantalon",
+                "francais_indices": [
+                  3,
+                  4
+                ]
+              }
+            ]
+          },
+          "suivant": "fin-serwal"
+        }
+      ],
+      "fin": null
+    },
+    {
+      "id": "essai",
+      "personnage": "Driss",
+      "replique": {
+        "arabe": "هاك، جرّب هادي. واش جات معاك؟",
+        "latin": "hak, jerreb hadi. wach jat m3ak?",
+        "francais": "Tiens, essaie celle-ci. Est-ce qu’elle te va bien ?",
+        "audio": null,
+        "segments": [
+          {
+            "arabe": "هاك",
+            "latin": "hak",
+            "mot_id": null,
+            "nature": "expression",
+            "glose": "tiens, voici",
+            "francais_indices": [
+              0
+            ]
+          },
+          {
+            "arabe": "جرّب",
+            "latin": "jerreb",
+            "mot_id": "a1-11-jerreb",
+            "nature": "verbe",
+            "glose": "essaie",
+            "francais_indices": [
+              1
+            ]
+          },
+          {
+            "arabe": "هادي",
+            "latin": "hadi",
+            "mot_id": "a1-02-hadi",
+            "nature": "pronom",
+            "glose": "celle-ci, c’est",
+            "francais_indices": [
+              2
+            ]
+          },
+          {
+            "arabe": "واش",
+            "latin": "wach",
+            "mot_id": "a1-01-wach",
+            "nature": "interrogatif",
+            "glose": "est-ce que",
+            "francais_indices": [
+              3,
+              4
+            ]
+          },
+          {
+            "arabe": "جات معاك",
+            "latin": "jat m3ak",
+            "mot_id": "a1-11-ja-m3ak",
+            "nature": "expression",
+            "glose": "elle te va bien",
+            "francais_indices": [
+              5,
+              6,
+              7,
+              8
+            ]
+          }
+        ]
+      },
+      "choix": [
+        {
+          "phrase": {
+            "arabe": "لا، مزيّرة عليا بزاف.",
+            "latin": "lla, mzeyyra 3liya bezzaf.",
+            "francais": "Non, elle est trop serrée pour moi.",
+            "audio": null,
+            "segments": [
+              {
+                "arabe": "لا",
+                "latin": "lla",
+                "mot_id": "a1-01-lla",
+                "nature": "expression",
+                "glose": "non",
+                "francais_indices": [
+                  0
+                ]
+              },
+              {
+                "arabe": "مزيّرة",
+                "latin": "mzeyyra",
+                "mot_id": "a1-11-mzeyyer",
+                "nature": "adjectif",
+                "glose": "serrée",
+                "francais_indices": [
+                  1,
+                  2,
+                  4
+                ]
+              },
+              {
+                "arabe": "عليا",
+                "latin": "3liya",
+                "mot_id": null,
+                "nature": "preposition",
+                "parties": [
+                  {
+                    "latin": "3li",
+                    "arabe": "علي",
+                    "role": "preposition",
+                    "nature": "preposition",
+                    "francais_indices": [
+                      5
+                    ]
+                  },
+                  {
+                    "latin": "ya",
+                    "arabe": "ا",
+                    "role": "pronom",
+                    "nature": "pronom"
+                  }
+                ],
+                "glose": "sur moi, pour moi",
+                "francais_indices": [
+                  5,
+                  6
+                ]
+              },
+              {
+                "arabe": "بزاف",
+                "latin": "bezzaf",
+                "mot_id": "a1-03-bezzaf",
+                "nature": "adverbe",
+                "glose": "beaucoup, très",
+                "francais_indices": [
+                  3
+                ]
+              }
+            ]
+          },
+          "suivant": "echange"
+        },
+        {
+          "phrase": {
+            "arabe": "إيه، جات معايا. نقص ليا شوية، عافاك.",
+            "latin": "iyeh, jat m3aya. ne99eS liya chwiya, 3afak.",
+            "francais": "Oui, elle me va bien. Baisse-moi un peu le prix, s’il te plaît.",
+            "audio": null,
+            "segments": [
+              {
+                "arabe": "إيه",
+                "latin": "iyeh",
+                "mot_id": "a1-01-iyeh",
+                "nature": "expression",
+                "glose": "oui",
+                "francais_indices": [
+                  0
+                ]
+              },
+              {
+                "arabe": "جات معايا",
+                "latin": "jat m3aya",
+                "mot_id": "a1-11-ja-m3ak",
+                "nature": "expression",
+                "glose": "elle me va bien",
+                "francais_indices": [
+                  1,
+                  2,
+                  3,
+                  4
+                ]
+              },
+              {
+                "arabe": "نقص ليا",
+                "latin": "ne99eS liya",
+                "mot_id": "a1-04-n9es",
+                "nature": "expression",
+                "glose": "baisse-moi le prix",
+                "francais_indices": [
+                  5,
+                  8,
+                  9
+                ]
+              },
+              {
+                "arabe": "شوية",
+                "latin": "chwiya",
+                "mot_id": "a1-01-chwiya",
+                "nature": "adverbe",
+                "glose": "un peu",
+                "francais_indices": [
+                  6,
+                  7
+                ]
+              },
+              {
+                "arabe": "عافاك",
+                "latin": "3afak",
+                "mot_id": "a1-03-3afak",
+                "nature": "expression",
+                "glose": "s’il te plaît",
+                "francais_indices": [
+                  10,
+                  11,
+                  12,
+                  13
+                ]
+              }
+            ]
+          },
+          "suivant": "fin-reussie"
+        }
+      ],
+      "fin": null
+    },
+    {
+      "id": "echange",
+      "personnage": "Driss",
+      "replique": {
+        "arabe": "ماشي مشكل. جرّب هادي، واسعة شوية.",
+        "latin": "machi mouchkil. jerreb hadi, was3a chwiya.",
+        "francais": "Pas de problème. Essaie celle-ci, elle est un peu large.",
+        "audio": null,
+        "segments": [
+          {
+            "arabe": "ماشي",
+            "latin": "machi",
+            "mot_id": "a1-01-machi",
+            "nature": "negation",
+            "glose": "ne… pas",
+            "francais_indices": [
+              0
+            ]
+          },
+          {
+            "arabe": "مشكل",
+            "latin": "mouchkil",
+            "mot_id": null,
+            "nature": "nom",
+            "glose": "problème",
+            "francais_indices": [
+              1,
+              2
+            ]
+          },
+          {
+            "arabe": "جرّب",
+            "latin": "jerreb",
+            "mot_id": "a1-11-jerreb",
+            "nature": "verbe",
+            "glose": "essaie",
+            "francais_indices": [
+              3
+            ]
+          },
+          {
+            "arabe": "هادي",
+            "latin": "hadi",
+            "mot_id": "a1-02-hadi",
+            "nature": "pronom",
+            "glose": "celle-ci, c’est",
+            "francais_indices": [
+              4
+            ]
+          },
+          {
+            "arabe": "واسعة",
+            "latin": "was3a",
+            "mot_id": "a1-07-wase3",
+            "nature": "adjectif",
+            "glose": "spacieuse",
+            "francais_indices": [
+              5,
+              6,
+              9
+            ]
+          },
+          {
+            "arabe": "شوية",
+            "latin": "chwiya",
+            "mot_id": "a1-01-chwiya",
+            "nature": "adverbe",
+            "glose": "un peu",
+            "francais_indices": [
+              7,
+              8
+            ]
+          }
+        ]
+      },
+      "choix": [
+        {
+          "phrase": {
+            "arabe": "زوينة! جات معايا. نقص ليا شوية، عافاك.",
+            "latin": "zwina! jat m3aya. ne99eS liya chwiya, 3afak.",
+            "francais": "Jolie ! Elle me va bien. Baisse-moi un peu le prix, s’il te plaît.",
+            "audio": null,
+            "segments": [
+              {
+                "arabe": "زوينة",
+                "latin": "zwina",
+                "mot_id": "a1-11-zwin",
+                "nature": "adjectif",
+                "parties": [
+                  {
+                    "latin": "zwin",
+                    "arabe": "زوين",
+                    "role": "radical"
+                  },
+                  {
+                    "latin": "a",
+                    "arabe": "ة",
+                    "role": "suffixe"
+                  }
+                ],
+                "glose": "belle",
+                "francais_indices": [
+                  0
+                ]
+              },
+              {
+                "arabe": "جات معايا",
+                "latin": "jat m3aya",
+                "mot_id": "a1-11-ja-m3ak",
+                "nature": "expression",
+                "glose": "elle me va bien",
+                "francais_indices": [
+                  1,
+                  2,
+                  3,
+                  4
+                ]
+              },
+              {
+                "arabe": "نقص ليا",
+                "latin": "ne99eS liya",
+                "mot_id": "a1-04-n9es",
+                "nature": "expression",
+                "glose": "baisse-moi le prix",
+                "francais_indices": [
+                  5,
+                  8,
+                  9
+                ]
+              },
+              {
+                "arabe": "شوية",
+                "latin": "chwiya",
+                "mot_id": "a1-01-chwiya",
+                "nature": "adverbe",
+                "glose": "un peu",
+                "francais_indices": [
+                  6,
+                  7
+                ]
+              },
+              {
+                "arabe": "عافاك",
+                "latin": "3afak",
+                "mot_id": "a1-03-3afak",
+                "nature": "expression",
+                "glose": "s’il te plaît",
+                "francais_indices": [
+                  10,
+                  11,
+                  12,
+                  13
+                ]
+              }
+            ]
+          },
+          "suivant": "fin-reussie"
+        },
+        {
+          "phrase": {
+            "arabe": "ما بغيتش. بسلامة!",
+            "latin": "ma bghitch. bslama!",
+            "francais": "Je ne veux pas. Au revoir !",
+            "audio": null,
+            "segments": [
+              {
+                "arabe": "ما بغيتش",
+                "latin": "ma bghitch",
+                "mot_id": "a1-03-bgha",
+                "nature": "verbe",
+                "glose": "je ne veux pas",
+                "francais_indices": [
+                  0,
+                  1,
+                  2,
+                  3
+                ]
+              },
+              {
+                "arabe": "بسلامة",
+                "latin": "bslama",
+                "mot_id": "a1-01-bslama",
+                "nature": "expression",
+                "glose": "au revoir",
+                "francais_indices": [
+                  4,
+                  5
+                ]
+              }
+            ]
+          },
+          "suivant": "fin-seul"
+        }
+      ],
+      "fin": null
+    },
+    {
+      "id": "fin-reussie",
+      "personnage": "Driss",
+      "replique": {
+        "arabe": "واخا، مرحبا. بصحتك!",
+        "latin": "wa5a, mer7ba. bSe7tek!",
+        "francais": "D’accord, avec plaisir. Profites-en bien !",
+        "audio": null,
+        "segments": [
+          {
+            "arabe": "واخا",
+            "latin": "wa5a",
+            "mot_id": "a1-03-wa5a",
+            "nature": "expression",
+            "glose": "d’accord",
+            "francais_indices": [
+              0,
+              1
+            ]
+          },
+          {
+            "arabe": "مرحبا",
+            "latin": "mer7ba",
+            "mot_id": null,
+            "nature": "expression",
+            "glose": "bienvenue",
+            "francais_indices": [
+              2,
+              3
+            ]
+          },
+          {
+            "arabe": "بصحتك",
+            "latin": "bSe7tek",
+            "mot_id": "a1-03-bse7tek",
+            "nature": "expression",
+            "glose": "à ta santé, bon appétit",
+            "francais_indices": [
+              4,
+              5
+            ]
+          }
+        ]
+      },
+      "choix": [],
+      "fin": {
+        "type": "reussie",
+        "explication": "Tu as choisi, essayé et négocié. « bSe7tek » se dit aussi à quelqu’un qui a un vêtement neuf."
+      }
+    },
+    {
+      "id": "fin-serwal",
+      "personnage": "Driss",
+      "replique": {
+        "arabe": "واخا، شوف هاد السروال.",
+        "latin": "wa5a, chouf had sserwal.",
+        "francais": "D’accord, regarde ce pantalon.",
+        "audio": null,
+        "segments": [
+          {
+            "arabe": "واخا",
+            "latin": "wa5a",
+            "mot_id": "a1-03-wa5a",
+            "nature": "expression",
+            "glose": "d’accord",
+            "francais_indices": [
+              0,
+              1
+            ]
+          },
+          {
+            "arabe": "شوف",
+            "latin": "chouf",
+            "mot_id": "a1-02-chaf",
+            "nature": "verbe",
+            "parties": [
+              {
+                "latin": "chouf",
+                "arabe": "شوف",
+                "role": "radical"
+              }
+            ],
+            "glose": "regarde",
+            "francais_indices": [
+              2
+            ]
+          },
+          {
+            "arabe": "هاد",
+            "latin": "had",
+            "mot_id": null,
+            "nature": "pronom",
+            "glose": "ce, cette",
+            "francais_indices": [
+              3
+            ]
+          },
+          {
+            "arabe": "السروال",
+            "latin": "sserwal",
+            "mot_id": "a1-11-serwal",
+            "nature": "nom",
+            "parties": [
+              {
+                "latin": "s",
+                "arabe": "ال",
+                "role": "article"
+              },
+              {
+                "latin": "serwal",
+                "arabe": "سروال",
+                "role": "radical"
+              }
+            ],
+            "glose": "le pantalon",
+            "francais_indices": [
+              4
+            ]
+          }
+        ]
+      },
+      "choix": [],
+      "fin": {
+        "type": "maladroite",
+        "explication": "Tu voulais une djellaba. Le mot est « jellaba », et sa couleur est au féminin : « jellaba zer9a »."
+      }
+    },
+    {
+      "id": "fin-seul",
+      "personnage": "Driss",
+      "replique": {
+        "arabe": "ماشي مشكل، بسلامة!",
+        "latin": "machi mouchkil, bslama!",
+        "francais": "Pas de problème, au revoir !",
+        "audio": null,
+        "segments": [
+          {
+            "arabe": "ماشي",
+            "latin": "machi",
+            "mot_id": "a1-01-machi",
+            "nature": "negation",
+            "glose": "ne… pas",
+            "francais_indices": [
+              0
+            ]
+          },
+          {
+            "arabe": "مشكل",
+            "latin": "mouchkil",
+            "mot_id": null,
+            "nature": "nom",
+            "glose": "problème",
+            "francais_indices": [
+              1,
+              2
+            ]
+          },
+          {
+            "arabe": "بسلامة",
+            "latin": "bslama",
+            "mot_id": "a1-01-bslama",
+            "nature": "expression",
+            "glose": "au revoir",
+            "francais_indices": [
+              3,
+              4
+            ]
+          }
+        ]
+      },
+      "choix": [],
+      "fin": {
+        "type": "maladroite",
+        "explication": "Tu repars sans djellaba. Dis « bghit jellaba », puis essaie : « wach jat m3aya? »."
+      }
+    }
+  ],
+  "source": {
+    "type": "modele",
+    "ref": null
+  },
+  "doute": null,
+  "review_status": "a_relire"
+}

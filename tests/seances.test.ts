@@ -1,9 +1,10 @@
 import 'fake-indexeddb/auto';
 import { afterEach, beforeEach, describe, expect, it } from 'vitest';
 import { contenu } from '../src/contenu.ts';
-import { avancement, prochaineLecon } from '../src/domaine/contenu.ts';
+import { avancement, motsJusqua, prochaineLecon } from '../src/domaine/contenu.ts';
 import { comparerReponse } from '../src/domaine/comparer.ts';
 import { cleJetons, depuisExercice, estProduction, formesConnues, SONORES } from '../src/domaine/epreuves.ts';
+import { creerHasard } from '../src/domaine/hasard.ts';
 import type { ReponseDonnee } from '../src/domaine/journal.ts';
 import { composerActivites, estFinie, PART_CARTES, varier, type Seance } from '../src/domaine/seance.ts';
 import { BaseDarija } from '../src/donnees/base.ts';
@@ -195,4 +196,16 @@ it('jamais trois exercices du même type à la suite quand un autre est disponib
 it('rien à apprendre ni à réviser : aucune activité', () => {
   const vide = { apprentissage: [], revisions: [], nouveaux: [] } as unknown as Parameters<typeof composerActivites>[0]['file'];
   expect(composerActivites({ contenu, connus: new Set(), file: vide, suivis: [], lecon: null, minutes: 10, secondes: 15, silencieux: true, passees: () => [], hasard: () => 0.5 })).toEqual([]);
+});
+
+it('une révision ne ressert pas à ses autres cibles la phrase qu’elles viennent de voir', () => {
+  const connus = motsJusqua(contenu, 'a1-02-famille');
+  const file = { apprentissage: [], revisions: [{ element: { sorte: 'mot', id: 'a1-02-ddar', variante: 'fr_dar' } }], nouveaux: [] } as unknown as Parameters<typeof composerActivites>[0]['file'];
+  const phrases = (vue: string | null) =>
+    Array.from({ length: 60 }, (_, i) => composerActivites({
+      contenu, connus, file, suivis: [], lecon: null, minutes: 10, secondes: 15, silencieux: true, hasard: creerHasard(i),
+      passees: (cle) => (vue !== null && cle === 'notion:notion-possession-dyal:' ? [{ phrase_id: vue, exercice: 'replique' }] : []),
+    }).map((a) => (a.type === 'epreuve' ? a.epreuve.phrase_id : null))).flat();
+  expect(phrases(null)).toContain('a1-02-l3-ex10');
+  expect(phrases('a1-02-l3-ex10')).not.toContain('a1-02-l3-ex10');
 });

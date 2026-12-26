@@ -1,6 +1,6 @@
 import type { Competence, ElementRef, Etape, Lecon, NatureErreur, TypeExercice } from '../schemas/index.ts';
 import { phrasesAudibles, type Contenu, type LeconSituee } from './contenu.ts';
-import { associer, depuisExercice, epreuveOrale, estProduction, melanger, possibles, SONORES, type Epreuve } from './epreuves.ts';
+import { associer, depuisExercice, elementsDe, epreuveOrale, estProduction, melanger, possibles, SONORES, type Epreuve } from './epreuves.ts';
 import type { FileDuJour } from './file.ts';
 import type { Hasard } from './hasard.ts';
 import type { ElementSuivi } from './journal.ts';
@@ -109,6 +109,12 @@ export interface DemandeSeance {
   dispenses?: ReadonlySet<string>;
 }
 
+/** Un exercice écrit vise plusieurs éléments : vrai s'il est la dernière phrase vue par l'un d'eux. */
+const resservie = (contenu: Contenu, id: string, derniere: (cle: string) => string | null | undefined) => {
+  const e = contenu.exercices.get(id);
+  return e !== undefined && elementsDe(e).some((x) => derniere(cleElement(x)) === id);
+};
+
 /** Compose une séance : échauffement, leçon, puis un dernier temps de production. */
 export function composerActivites(d: DemandeSeance): Activite[] {
   const budget = d.minutes * 60;
@@ -150,7 +156,9 @@ export function composerActivites(d: DemandeSeance): Activite[] {
     const sonores = revisions.length % RYTHME_SONORE === 1 ? admises.filter((p) => SONORES.includes(p.exercice)) : [];
     const tous = sonores.length > 0 ? sonores : admises;
     const varies = tous.filter((p) => !(recents.length === 2 && recents.every((r) => r === p.exercice)));
-    const choix = choisirMatiere(varies.length > 0 ? varies : tous, d.passees(cle), d.hasard);
+    // Un exercice écrit révise aussi ses autres cibles : ne pas leur resservir leur dernière phrase.
+    const neuves = varies.filter((p) => !resservie(d.contenu, p.phrase_id, (x) => d.passees(x)[0]?.phrase_id));
+    const choix = choisirMatiere([neuves, varies, tous].find((l) => l.length > 0) ?? [], d.passees(cle), d.hasard);
     if (!choix) continue;
     const epreuve = choix.creer();
     if (epreuve.exercice === 'carte') cartes++;
@@ -224,8 +232,9 @@ export function chronometrer(s: Seance, duree_ms: number): Seance {
 /**
  * Compte une erreur ; à la deuxième de même nature, insère un rappel et deux exercices ciblés juste après.
  * Le vocabulaire n'est pas concerné : ses erreurs reviennent déjà en fin de séance.
+ * `derniere` : dernière phrase vue pour un élément, à ne pas resservir quand c'est possible.
  */
-export function remedier(s: Seance, epreuve: Epreuve, nature: NatureErreur | null, contenu: Contenu, connus: ReadonlySet<string>, hasard: Hasard): Seance {
+export function remedier(s: Seance, epreuve: Epreuve, nature: NatureErreur | null, contenu: Contenu, connus: ReadonlySet<string>, hasard: Hasard, derniere: (cle: string) => string | null | undefined = () => undefined): Seance {
   if (nature === null || nature === 'vocabulaire' || s.genre === 'bilan' || s.chrono) return s;
   const n = (s.erreurs?.[nature] ?? 0) + 1;
   const compte = { ...s, erreurs: { ...s.erreurs, [nature]: n } };
@@ -239,7 +248,8 @@ export function remedier(s: Seance, epreuve: Epreuve, nature: NatureErreur | nul
   const candidats = uniques.flatMap((e) => possibles(e, contenu, connus, hasard)).filter((p) => !SONORES.includes(p.exercice) && p.exercice !== 'carte');
   const cibles: Epreuve[] = [];
   // D'abord ce qui vise exactement cette erreur, ensuite la même notion ; de préférence des phrases neuves.
-  const essais = [(id: string) => vises.has(id) && !deja.has(id), (id: string) => !deja.has(id), () => true];
+  const neuve = (id: string) => !deja.has(id) && !resservie(contenu, id, derniere);
+  const essais = [(id: string) => vises.has(id) && neuve(id), neuve, (id: string) => !deja.has(id), () => true];
   for (const essai of essais) {
     for (const p of melanger(candidats.filter((c) => essai(c.phrase_id)), hasard)) {
       if (cibles.length >= EXERCICES_CIBLES) break;
