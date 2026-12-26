@@ -48,3 +48,19 @@ Elles priment sur `SPEC.md` en cas d'écart.
 | Réponse à revoir en bleu | le rouge est réservé au verbe |
 | Icônes `@phosphor-icons/core` | un seul jeu, embarqué, sans bibliothèque à l'exécution |
 | Playwright 1.63.0 | version du navigateur installé dans la session cloud |
+
+## Phase 2
+
+| Décision | Raison |
+|---|---|
+| Base version 1 réduite à `journal`, `elements`, `reglages`, `copies_securite` | **écart avec l'architecture validée** : chaque autre table arrive avec la fonction qui l'écrit, sans forme inventée d'avance |
+| Une réponse = une entrée de journal, avec un effet par élément travaillé | un exercice porte souvent sur un mot et une notion ; sinon la durée serait comptée deux fois et l'annulation incomplète |
+| La sauvegarde contient le journal et les réglages, pas les cartes | les cartes s'y reconstituent exactement ; pas de contradiction possible |
+| Restaurer reprend l'état noté dans le journal ; FSRS ne recalcule que les cartes étudiées sur deux appareils | une mise à jour de l'algorithme ne déplace aucune carte |
+| Jours comptés de 4 h à 4 h heure locale, y compris dans FSRS | ts-fsrs compte en dates UTC |
+| Dispersion propre à chaque carte et reproductible | celle de ts-fsrs dépend de l'heure, donc le recalcul différerait |
+| Révisions : 2/3 du temps quotidien ; découvertes : 1/3, à 70 s l'une | la leçon garde sa place ; sans cette borne, la simulation dépassait (36 min pour 30) |
+| Au plus 1 notion et 2 conjugaisons nouvelles par jour | rythme d'une unité ; en plus du quota de mots |
+| `fr_dar` suit le même quota que `dar_fr` | sinon produire les mots connus bloquerait toute découverte |
+| 15 s par révision au départ, puis moyenne des réponses récentes + 4 s | à confirmer avec l'usage réel |
+| 5 copies de sécurité locales au plus | place occupée ; la plus ancienne est effacée |

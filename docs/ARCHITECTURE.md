@@ -13,26 +13,33 @@ journal → cartes, maîtrise, points, série, badges
 | `content/` | curriculum, notions, relectures, unités |
 | `src/schemas/` | schémas Zod, source unique des types |
 | `src/domaine/` | fonctions pures, horloge et hasard injectés |
-| `src/donnees/` | Dexie, migrations, sauvegarde (Phase 2) |
+| `src/donnees/` | Dexie, migrations, sauvegarde |
 | `src/ui/`, `src/ecrans/` | composants, écrans |
 | `src/pwa/` | cache, audio, mise à jour (Phase 3) |
 | `scripts/` | validation, sources, puis relecture, audio, bilan |
 
-## Base locale (Phase 2, version 1)
+## Base locale (version 1, non publiée)
 
 | Table | Clé | Index | Contenu |
 |---|---|---|---|
-| `journal` | id | instant, élément, séance, type | événements, ajout seul |
-| `elements` | type + id + variante | échéance, état | état FSRS |
-| `maitrise` | type + id | degré | degré 1 à 5, jours réussis |
-| `unites` | id | statut | tests, étoiles, déblocage |
-| `seances` | id | statut, début | file, position, graine |
-| `recompenses` | id | type | points, badges, dirhams |
-| `reglages` | clé | – | préférences |
-| `signalements` | id | élément, date | erreurs signalées |
-| `bilans` | id | date | bilans de 30 jours |
-| `enregistrements` | id | élément | audio local |
-| `copies_securite` | id | date | copie avant import |
+| `journal` | rang | id, instant, type, éléments | événements, ajout seul (la base refuse toute modification) |
+| `elements` | sorte + id + variante | échéance, état | état FSRS |
+| `reglages` | clé | – | préférences, date de dernière sauvegarde |
+| `copies_securite` | id | date | copie avant restauration |
 
-Événements du journal : réponse, annulation, test d'unité, dépense, jour de gel, changement de réglage.
-Champs d'une réponse : fin de la section 12 de `SPEC.md`.
+À ajouter avec leur fonction : `seances`, `unites`, `maitrise`, `recompenses`, `signalements` (Phases 3 et 4), `enregistrements` (Phase 7), `bilans` (Phase 8).
+
+Événements du journal : réponse, annulation, réglages ; puis test d'unité, dépense et jour de gel. Forme exacte : `src/schemas/progression.ts`.
+
+## Révision (Phase 2)
+
+| Fichier de `src/domaine/` | Rôle |
+|---|---|
+| `temps.ts` | journée d'étude de 4 h à 4 h |
+| `planificateur.ts`, `fsrs.ts` | interface, et son unique réalisation avec ts-fsrs |
+| `journal.ts` | réponse → effets, recalcul, fusion de deux journaux |
+| `file.ts` | priorités, quota, surcharge |
+| `matiere.ts` | phrase et exercice différents de la fois précédente |
+| `sauvegarde.ts` | lecture prudente d'un fichier, aperçu |
+
+`src/donnees/` écrit dans la base ; l'horloge, le fuseau et les identifiants viennent d'un `Contexte` injecté.

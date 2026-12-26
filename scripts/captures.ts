@@ -6,7 +6,7 @@ import { chromium } from 'playwright';
 import { preview } from 'vite';
 
 const [dossier = 'test-results/captures', ...demandees] = process.argv.slice(2);
-const routes = demandees.length > 0 ? demandees : ['#/', '#/composants'];
+const routes = demandees.length > 0 ? demandees : ['#/', '#/donnees', '#/composants'];
 mkdirSync(dossier, { recursive: true });
 const serveur = await preview({ preview: { port: 4179 } });
 const url = serveur.resolvedUrls?.local[0] ?? 'http://localhost:4179/';

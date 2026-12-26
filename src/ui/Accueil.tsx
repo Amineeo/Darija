@@ -11,7 +11,10 @@ export function Accueil() {
       <Zellige poses={0} className="mx-auto my-8 size-48" />
       <h1 className="text-titre1 font-bold">Darija</h1>
       <p className="mt-2 text-doux">En construction : {curriculum.unites.length} unités au programme.</p>
-      <a href="#/composants" className="mt-4 inline-flex min-h-11 items-center font-bold text-action underline">Voir les composants</a>
+      <nav aria-label="Écrans disponibles" className="mt-4 flex flex-col items-center">
+        <a href="#/donnees" className="inline-flex min-h-11 items-center font-bold text-action underline">Mes données</a>
+        <a href="#/composants" className="inline-flex min-h-11 items-center font-bold text-action underline">Voir les composants</a>
+      </nav>
     </main>
   );
 }
