@@ -20,8 +20,10 @@
     "captures": "vite build --logLevel warn && node scripts/captures.ts"
   },
   "dependencies": {
+    "dexie": "4.4.7",
     "react": "19.3.1",
     "react-dom": "19.3.1",
+    "ts-fsrs": "5.4.2",
     "zod": "4.6.7"
   },
   "devDependencies": {
@@ -38,6 +40,7 @@
     "@vitejs/plugin-react": "6.4.0",
     "eslint": "10.17.0",
     "eslint-plugin-react-hooks": "7.1.1",
+    "fake-indexeddb": "6.2.9",
     "jsdom": "31.3.0",
     "playwright": "1.63.0",
     "tailwindcss": "4.3.5",

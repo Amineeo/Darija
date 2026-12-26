@@ -1,5 +1,5 @@
 import type { ReactNode } from 'react';
-import type { Segment } from '../../schemas/index.ts';
+import type { Resultat, Segment } from '../../schemas/index.ts';
 import { Bouton, BoutonIcone } from './Bouton.tsx';
 import { Icone } from './Icone.tsx';
 import { NOMS_NATURES } from './Phrase.tsx';
@@ -10,7 +10,7 @@ export function Panneau({ nom, place = 'fixe', children }: { nom: string; place?
     <section
       aria-label={nom}
       aria-live="polite"
-      className={`rounded-t-carte bg-surface px-5 pt-5 pb-[max(1.25rem,env(safe-area-inset-bottom))] shadow-panneau ${place === 'fixe' ? 'anim-monte fixed inset-x-0 bottom-0 z-20 mx-auto max-w-cadre' : ''}`}
+      className={`rounded-t-carte bg-surface px-5 pt-5 pb-[max(1.25rem,env(safe-area-inset-bottom))] shadow-panneau ${place === 'fixe' ? 'anim-monte fixed inset-x-0 bottom-0 z-20 mx-auto max-h-dvh max-w-cadre overflow-y-auto' : ''}`}
     >
       {children}
     </section>
@@ -33,7 +33,6 @@ export function FicheMot({ segment, onFermer, ...reste }: { segment: Segment; on
   );
 }
 
-export type Resultat = 'exact' | 'variante' | 'presque' | 'faux';
 const TITRES: Record<Resultat, string> = {
   exact: 'Exact',
   variante: 'Exact, autre écriture',
