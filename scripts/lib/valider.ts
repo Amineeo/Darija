@@ -160,8 +160,8 @@ export function validerContenu(
         statuts[o.review_status] = (statuts[o.review_status] ?? 0) + 1;
         relisibles.set(String(o.id), o);
       }
-      // Les nœuds d'une situation ont un identifiant local.
-      if (typeof o.id !== 'string' || 'fin' in o) return;
+      // Les nœuds d'une situation ont un identifiant local ; une cible d'exercice est une référence.
+      if (typeof o.id !== 'string' || 'fin' in o || 'sorte' in o) return;
       if (prefixe && o.id !== source && !o.id.startsWith(prefixe)) {
         erreurs.push(`${source} : ${o.id} devrait commencer par ${prefixe}`);
       }
@@ -279,7 +279,7 @@ export function validerContenu(
         const reponse = e.phrase.segments[e.segment];
         if (!reponse) faute(`${e.id} : le segment ${e.segment} n'existe pas`);
         else {
-          const tous = [reponse.latin, ...e.distracteurs].map((t) => t.trim());
+          const tous = [reponse, ...e.distracteurs].map((t) => t.latin.trim());
           if (new Set(tous).size !== tous.length) faute(`${e.id} : un distracteur est identique à la réponse`);
         }
       }
@@ -304,11 +304,28 @@ export function validerContenu(
 
     // Leçons
     const temps = new Set<string>();
+    const introduits = new Set<string>();
     for (const l of c['lecons.json'] ?? []) {
+      const presentes = l.etapes.flatMap((e) => (e.temps === 'mots' ? e.mots : []));
+      if (normaliser([...presentes].sort().join()) !== normaliser([...l.nouveaux].sort().join())) {
+        faute(`${l.id} : « nouveaux » diffère des mots présentés dans ses étapes`);
+      }
+      for (const n of presentes) {
+        if (introduits.has(n)) faute(`${n} : présenté deux fois`);
+        introduits.add(n);
+      }
       for (const n of l.nouveaux) existe(mots, n, l.id, 'mot');
       for (const e of l.etapes) {
         temps.add(e.temps);
-        if ('exercices' in e) for (const x of e.exercices) existe(exercices, x, l.id, 'exercice');
+        if ('exercices' in e) {
+          for (const x of e.exercices) {
+            existe(exercices, x, l.id, 'exercice');
+            for (const cible of exercices.get(x)?.cibles ?? []) {
+              const ici = cible.id.startsWith(id.slice(0, 6));
+              if (cible.sorte !== 'notion' && ici && !introduits.has(cible.id)) faute(`${x} travaille ${cible.id} avant sa présentation`);
+            }
+          }
+        }
         if (e.temps === 'emploi') {
           if (e.situation_id) reference(e.situation_id, l.id);
           if (!e.situation_id && e.exercices.length === 0) faute(`${l.id} : emploi réel vide`);
@@ -327,6 +344,7 @@ export function validerContenu(
     if (c['lecons.json']) {
       const n = c['lecons.json'].length;
       if (n < 4 || n > 6) manque(`${n} leçons au lieu de 4 à 6`);
+      for (const m of [...(c['mots.json'] ?? []), ...(c['verbes.json'] ?? [])]) if (!m.retire && !introduits.has(m.id)) manque(`${m.id} n'est présenté dans aucune leçon`);
       for (const t of ['production', 'emploi']) if (!temps.has(t)) manque(`aucun temps « ${t} » dans l'unité`);
     }
 

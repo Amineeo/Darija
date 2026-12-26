@@ -1,5 +1,5 @@
 import { z } from 'zod';
-import { Audio, IdContenu, IdNotion, Nature, Phrase, PhraseIdentifiee, TexteFr, champsRelecture } from './communs.ts';
+import { Arabe, Audio, IdContenu, IdNotion, Latin, Nature, Phrase, PhraseIdentifiee, TexteFr, champsRelecture } from './communs.ts';
 import { NatureErreur, Personne, Polarite, Temps } from './lexique.ts';
 
 const PhraseAvecAudio = Phrase.extend({ audio: Audio.unwrap() });
@@ -35,7 +35,7 @@ export const Exercice = z.discriminatedUnion('type', [
   z.object({ ...base, type: z.literal('saisie'), enonce: TexteFr, reponses: z.array(Phrase).min(1) }).strict(),
   z.object({ ...base, type: z.literal('association'), paires: z.array(z.object({ mot_id: IdContenu, francais: TexteFr }).strict()).length(5) }).strict(),
   z.object({ ...base, type: z.literal('ordre'), phrase: Phrase, autres_ordres: z.array(z.array(z.int().nonnegative())) }).strict(),
-  z.object({ ...base, type: z.literal('trou'), phrase: Phrase, segment: z.int().nonnegative(), distracteurs: z.array(z.string().min(1)) }).strict(),
+  z.object({ ...base, type: z.literal('trou'), phrase: Phrase, segment: z.int().nonnegative(), distracteurs: z.array(z.object({ arabe: Arabe, latin: Latin }).strict()).min(1) }).strict(),
   z.object({ ...base, type: z.literal('conjugaison'), verbe_id: IdContenu, temps: Temps, personne: Personne, polarite: Polarite, phrase: Phrase }).strict(),
   z.object({ ...base, type: z.literal('transformation'), depart: Phrase, reponses: z.array(Phrase).min(1) }).strict(),
   z.object({ ...base, type: z.literal('analyse'), phrase: Phrase, nature: Nature }).strict(),
@@ -96,9 +96,10 @@ export const Situation = z
   })
   .strict();
 
-/** Les sept temps d'une leçon (section 5 bis) ; l'encadré scolaire s'en déduit. */
+/** Les sept temps d'une leçon (section 5 bis), plus la présentation des mots ; l'encadré scolaire s'en déduit. */
 export const Etape = z.discriminatedUnion('temps', [
   z.object({ temps: z.literal('situation'), dialogue_id: IdContenu, de: z.int().nonnegative(), a: z.int().nonnegative() }).strict(),
+  z.object({ temps: z.literal('mots'), mots: z.array(IdContenu).min(1).max(5) }).strict(),
   z.object({ temps: z.literal('observation'), consigne: TexteFr, phrases: z.array(IdContenu).min(2) }).strict(),
   z.object({ temps: z.literal('decouverte'), question: Question }).strict(),
   z.object({ temps: z.literal('regle'), notion_id: IdNotion }).strict(),
@@ -109,6 +110,7 @@ export const Etape = z.discriminatedUnion('temps', [
 
 export const ENCADRES = {
   situation: 'J’observe',
+  mots: 'J’observe',
   observation: 'J’observe',
   decouverte: 'Je comprends',
   regle: 'Je retiens',
@@ -130,4 +132,8 @@ export const Lecon = z
 
 export type Exercice = z.infer<typeof Exercice>;
 export type Situation = z.infer<typeof Situation>;
+export type Etape = z.infer<typeof Etape>;
+export type Question = z.infer<typeof Question>;
+export type Dialogue = z.infer<typeof Dialogue>;
+export type Texte = z.infer<typeof Texte>;
 export type Lecon = z.infer<typeof Lecon>;

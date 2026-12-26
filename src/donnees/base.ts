@@ -1,6 +1,7 @@
 import Dexie, { type EntityTable, type Table, type Transaction } from 'dexie';
 import { cleElement } from '../domaine/planificateur.ts';
 import type { ElementSuivi } from '../domaine/journal.ts';
+import type { Seance } from '../domaine/seance.ts';
 import type { Evenement, Reglages } from '../schemas/index.ts';
 
 /** `rang` donne l'ordre d'écriture ; `cles` permet de retrouver l'historique d'un élément. */
@@ -22,6 +23,8 @@ export class BaseDarija extends Dexie {
   elements!: Table<ElementSuivi, string>;
   reglages!: Table<LigneReglage, LigneReglage['cle']>;
   copies_securite!: EntityTable<CopieSecurite, 'id'>;
+  /** Au plus une ligne : la séance en cours, pour la reprendre à la question exacte. */
+  seances!: Table<Seance, string>;
   private readonly restaurations = new WeakSet<Transaction>();
 
   constructor(nom = 'darija') {
@@ -32,6 +35,7 @@ export class BaseDarija extends Dexie {
       elements: 'cle, carte.echeance, carte.etat',
       reglages: 'cle',
       copies_securite: '++id, date',
+      seances: 'id',
     });
     this.journal.hook('updating', () => {
       throw new Error('Le journal ne se modifie pas');

@@ -3,7 +3,17 @@ import { estIntroductible, reponsesActives, type ElementSuivi } from './journal.
 import { cleElement, estDue, type Moment, type Planificateur } from './planificateur.ts';
 import { jourEtude } from './temps.ts';
 
-export const REGLAGES_DEFAUT: Reglages = { retention: 0.9, nouveaux_par_jour: 7, minutes_par_jour: 30 };
+export const REGLAGES_DEFAUT: Reglages = {
+  retention: 0.9,
+  nouveaux_par_jour: 7,
+  minutes_par_jour: 30,
+  minutes_seance: 10,
+  silencieux: true,
+  ecriture: 'les_deux',
+  vue: 'essentiel',
+  taille: 'normale',
+  animations_reduites: false,
+};
 
 /** Le reste du temps quotidien appartient à la leçon guidée. */
 export const PART_REVISIONS = 2 / 3;

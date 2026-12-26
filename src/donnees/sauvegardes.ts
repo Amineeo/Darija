@@ -24,7 +24,7 @@ export const previsualiser = async (base: BaseDarija, s: Sauvegarde): Promise<Ap
 
 /** Copie de sécurité, puis écriture, dans une seule transaction : un échec ne laisse aucune trace. */
 export async function restaurer(base: BaseDarija, ctx: Contexte, s: Sauvegarde, mode: 'fusionner' | 'remplacer'): Promise<void> {
-  await base.transaction('rw', base.journal, base.elements, base.reglages, base.copies_securite, async (tx) => {
+  await base.transaction('rw', base.journal, base.elements, base.reglages, base.copies_securite, base.seances, async (tx) => {
     const actuel = await exporter(base, ctx);
     if (actuel.journal.length > 0) {
       await base.copies_securite.add({ date: actuel.exporte_le, contenu: JSON.stringify(actuel) });
@@ -35,6 +35,8 @@ export async function restaurer(base: BaseDarija, ctx: Contexte, s: Sauvegarde, 
     base.autoriserRemplacement(Dexie.currentTransaction ?? tx);
     await base.journal.clear();
     await base.journal.bulkAdd(journal.map(versLigne));
+    // La séance en cours appartenait à l'ancienne progression.
+    await base.seances.clear();
     await base.elements.clear();
     await base.elements.bulkAdd([...rejouer(journal, ctx.fabrique).values()]);
     if (mode === 'remplacer') {

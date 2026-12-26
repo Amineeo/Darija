@@ -25,6 +25,9 @@
   }
 }
 
+/* Écriture choisie dans les réglages. Un champ de saisie n'est jamais masqué. */
+[data-ecriture='arabe'] :is(p, span)[lang='ary-Latn'], [data-ecriture='latin'] :is(p, span)[lang='ary'] { display: none; }
+
 @media (prefers-reduced-motion: reduce) {
   *, *::before, *::after { animation: none !important; transition: none !important; }
 }
