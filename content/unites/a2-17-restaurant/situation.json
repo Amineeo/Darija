@@ -1,0 +1,1679 @@
+{
+  "id": "a2-17-situation",
+  "titre": "Un plat qui n’est pas le tien",
+  "mission": "Tu es au restaurant. Le serveur t’apporte le mauvais plat, puis une addition fausse. Règle les deux problèmes poliment.",
+  "depart": "debut",
+  "noeuds": [
+    {
+      "id": "debut",
+      "personnage": "Le serveur",
+      "replique": {
+        "arabe": "هاك واحد الطبسيل ديال السردين!",
+        "latin": "hak wa7ed TTebSil dyal sserdin!",
+        "francais": "Voici une assiette de sardines !",
+        "audio": null,
+        "segments": [
+          {
+            "arabe": "هاك",
+            "latin": "hak",
+            "mot_id": null,
+            "nature": "expression",
+            "glose": "tiens, voici",
+            "francais_indices": [
+              0
+            ]
+          },
+          {
+            "arabe": "واحد",
+            "latin": "wa7ed",
+            "mot_id": "a1-14-wa7ed",
+            "nature": "nombre",
+            "glose": "un",
+            "francais_indices": [
+              1
+            ]
+          },
+          {
+            "arabe": "الطبسيل",
+            "latin": "TTebSil",
+            "mot_id": "a1-08-tebsil",
+            "nature": "nom",
+            "parties": [
+              {
+                "latin": "T",
+                "arabe": "ال",
+                "role": "article"
+              },
+              {
+                "latin": "TebSil",
+                "arabe": "طبسيل",
+                "role": "radical"
+              }
+            ],
+            "glose": "l’assiette",
+            "francais_indices": [
+              2
+            ]
+          },
+          {
+            "arabe": "ديال",
+            "latin": "dyal",
+            "mot_id": "a1-02-dyal",
+            "nature": "preposition",
+            "glose": "de",
+            "francais_indices": [
+              3
+            ]
+          },
+          {
+            "arabe": "السردين",
+            "latin": "sserdin",
+            "mot_id": "a2-17-serdin",
+            "nature": "nom",
+            "parties": [
+              {
+                "latin": "s",
+                "arabe": "ال",
+                "role": "article"
+              },
+              {
+                "latin": "serdin",
+                "arabe": "سردين",
+                "role": "radical"
+              }
+            ],
+            "glose": "les sardines",
+            "francais_indices": [
+              4
+            ]
+          }
+        ]
+      },
+      "choix": [
+        {
+          "phrase": {
+            "arabe": "سمح ليا، ماشي هادشي اللي طلبت. طلبت طاجين ديال الكفتة.",
+            "latin": "sme7 liya, machi hadchi lli Tlebt. Tlebt Tajin dyal lkefta.",
+            "francais": "Pardon, ce n’est pas ce que j’ai commandé. J’ai commandé un tajine de viande hachée.",
+            "audio": null,
+            "segments": [
+              {
+                "arabe": "سمح ليا",
+                "latin": "sme7 liya",
+                "mot_id": null,
+                "nature": "expression",
+                "glose": "pardon, à un homme",
+                "francais_indices": [
+                  0
+                ]
+              },
+              {
+                "arabe": "ماشي",
+                "latin": "machi",
+                "mot_id": "a1-01-machi",
+                "nature": "negation",
+                "glose": "ne… pas",
+                "francais_indices": [
+                  1,
+                  2,
+                  3,
+                  4
+                ]
+              },
+              {
+                "arabe": "هادشي اللي",
+                "latin": "hadchi lli",
+                "mot_id": "a2-17-hadchi-lli",
+                "nature": "pronom",
+                "glose": "ce que, ce qui",
+                "francais_indices": [
+                  5,
+                  6
+                ]
+              },
+              {
+                "arabe": "طلبت",
+                "latin": "Tlebt",
+                "mot_id": "a2-17-tleb",
+                "nature": "verbe",
+                "parties": [
+                  {
+                    "latin": "Tleb",
+                    "arabe": "طلب",
+                    "role": "radical"
+                  },
+                  {
+                    "latin": "t",
+                    "arabe": "ت",
+                    "role": "suffixe"
+                  }
+                ],
+                "glose": "j’ai commandé",
+                "francais_indices": [
+                  7,
+                  8,
+                  9
+                ]
+              },
+              {
+                "arabe": "طلبت",
+                "latin": "Tlebt",
+                "mot_id": "a2-17-tleb",
+                "nature": "verbe",
+                "parties": [
+                  {
+                    "latin": "Tleb",
+                    "arabe": "طلب",
+                    "role": "radical"
+                  },
+                  {
+                    "latin": "t",
+                    "arabe": "ت",
+                    "role": "suffixe"
+                  }
+                ],
+                "glose": "j’ai commandé",
+                "francais_indices": [
+                  10,
+                  11,
+                  12
+                ]
+              },
+              {
+                "arabe": "طاجين",
+                "latin": "Tajin",
+                "mot_id": "a1-08-tajin",
+                "nature": "nom",
+                "glose": "tajine",
+                "francais_indices": [
+                  13,
+                  14
+                ]
+              },
+              {
+                "arabe": "ديال",
+                "latin": "dyal",
+                "mot_id": "a1-02-dyal",
+                "nature": "preposition",
+                "glose": "de",
+                "francais_indices": [
+                  15
+                ]
+              },
+              {
+                "arabe": "الكفتة",
+                "latin": "lkefta",
+                "mot_id": "a2-17-kefta",
+                "nature": "nom",
+                "parties": [
+                  {
+                    "latin": "l",
+                    "arabe": "ال",
+                    "role": "article"
+                  },
+                  {
+                    "latin": "kefta",
+                    "arabe": "كفتة",
+                    "role": "radical"
+                  }
+                ],
+                "glose": "la viande hachée",
+                "francais_indices": [
+                  16,
+                  17
+                ]
+              }
+            ]
+          },
+          "suivant": "change"
+        },
+        {
+          "phrase": {
+            "arabe": "شكرا، السردين مزيان.",
+            "latin": "choukran, sserdin mezyan.",
+            "francais": "Merci, les sardines, c’est bien.",
+            "audio": null,
+            "segments": [
+              {
+                "arabe": "شكرا",
+                "latin": "choukran",
+                "mot_id": "a1-01-choukran",
+                "nature": "expression",
+                "glose": "merci",
+                "francais_indices": [
+                  0
+                ]
+              },
+              {
+                "arabe": "السردين",
+                "latin": "sserdin",
+                "mot_id": "a2-17-serdin",
+                "nature": "nom",
+                "parties": [
+                  {
+                    "latin": "s",
+                    "arabe": "ال",
+                    "role": "article"
+                  },
+                  {
+                    "latin": "serdin",
+                    "arabe": "سردين",
+                    "role": "radical"
+                  }
+                ],
+                "glose": "les sardines",
+                "francais_indices": [
+                  1,
+                  2
+                ]
+              },
+              {
+                "arabe": "مزيان",
+                "latin": "mezyan",
+                "mot_id": "a1-01-mezyan",
+                "nature": "adverbe",
+                "glose": "bien",
+                "francais_indices": [
+                  3,
+                  4,
+                  5
+                ]
+              }
+            ]
+          },
+          "suivant": "garde"
+        },
+        {
+          "phrase": {
+            "arabe": "باراكا! ما بغيتش!",
+            "latin": "baraka! ma bghitch!",
+            "francais": "Ça suffit ! Je n’en veux pas !",
+            "audio": null,
+            "segments": [
+              {
+                "arabe": "باراكا",
+                "latin": "baraka",
+                "mot_id": "a2-17-baraka",
+                "nature": "expression",
+                "glose": "ça suffit",
+                "francais_indices": [
+                  0,
+                  1
+                ]
+              },
+              {
+                "arabe": "ما بغيتش",
+                "latin": "ma bghitch",
+                "mot_id": "a1-03-bgha",
+                "nature": "verbe",
+                "glose": "je ne veux pas",
+                "francais_indices": [
+                  2,
+                  3,
+                  4,
+                  5,
+                  6
+                ]
+              }
+            ]
+          },
+          "suivant": "sec"
+        }
+      ],
+      "fin": null
+    },
+    {
+      "id": "sec",
+      "personnage": "Le serveur",
+      "replique": {
+        "arabe": "مالك؟ شنو المشكل؟",
+        "latin": "malek? chnou lmouchkil?",
+        "francais": "Qu’est-ce que tu as ? Quel est le problème ?",
+        "audio": null,
+        "segments": [
+          {
+            "arabe": "مالك",
+            "latin": "malek",
+            "mot_id": "a1-09-malek",
+            "nature": "interrogatif",
+            "glose": "qu’est-ce que tu as ?",
+            "francais_indices": [
+              0,
+              1,
+              2,
+              3,
+              4
+            ]
+          },
+          {
+            "arabe": "شنو",
+            "latin": "chnou",
+            "mot_id": "a1-01-chnou",
+            "nature": "interrogatif",
+            "glose": "quoi",
+            "francais_indices": [
+              5,
+              6
+            ]
+          },
+          {
+            "arabe": "المشكل",
+            "latin": "lmouchkil",
+            "mot_id": "a1-14-mouchkil",
+            "nature": "nom",
+            "parties": [
+              {
+                "latin": "l",
+                "arabe": "ال",
+                "role": "article"
+              },
+              {
+                "latin": "mouchkil",
+                "arabe": "مشكل",
+                "role": "radical"
+              }
+            ],
+            "glose": "le problème",
+            "francais_indices": [
+              7,
+              8
+            ]
+          }
+        ]
+      },
+      "choix": [
+        {
+          "phrase": {
+            "arabe": "سمح ليا. طلبت طاجين، ماشي سردين.",
+            "latin": "sme7 liya. Tlebt Tajin, machi serdin.",
+            "francais": "Pardon. J’ai commandé un tajine, pas des sardines.",
+            "audio": null,
+            "segments": [
+              {
+                "arabe": "سمح ليا",
+                "latin": "sme7 liya",
+                "mot_id": null,
+                "nature": "expression",
+                "glose": "pardon, à un homme",
+                "francais_indices": [
+                  0
+                ]
+              },
+              {
+                "arabe": "طلبت",
+                "latin": "Tlebt",
+                "mot_id": "a2-17-tleb",
+                "nature": "verbe",
+                "parties": [
+                  {
+                    "latin": "Tleb",
+                    "arabe": "طلب",
+                    "role": "radical"
+                  },
+                  {
+                    "latin": "t",
+                    "arabe": "ت",
+                    "role": "suffixe"
+                  }
+                ],
+                "glose": "j’ai commandé",
+                "francais_indices": [
+                  1,
+                  2,
+                  3
+                ]
+              },
+              {
+                "arabe": "طاجين",
+                "latin": "Tajin",
+                "mot_id": "a1-08-tajin",
+                "nature": "nom",
+                "glose": "tajine",
+                "francais_indices": [
+                  4,
+                  5
+                ]
+              },
+              {
+                "arabe": "ماشي",
+                "latin": "machi",
+                "mot_id": "a1-01-machi",
+                "nature": "negation",
+                "glose": "ne… pas",
+                "francais_indices": [
+                  6
+                ]
+              },
+              {
+                "arabe": "سردين",
+                "latin": "serdin",
+                "mot_id": "a2-17-serdin",
+                "nature": "nom",
+                "glose": "sardines",
+                "francais_indices": [
+                  7,
+                  8
+                ]
+              }
+            ]
+          },
+          "suivant": "change"
+        },
+        {
+          "phrase": {
+            "arabe": "والو، بسلامة.",
+            "latin": "walou, bslama.",
+            "francais": "Rien, au revoir.",
+            "audio": null,
+            "segments": [
+              {
+                "arabe": "والو",
+                "latin": "walou",
+                "mot_id": "a1-15-walou",
+                "nature": "pronom",
+                "glose": "rien",
+                "francais_indices": [
+                  0
+                ]
+              },
+              {
+                "arabe": "بسلامة",
+                "latin": "bslama",
+                "mot_id": "a1-01-bslama",
+                "nature": "expression",
+                "glose": "au revoir",
+                "francais_indices": [
+                  1,
+                  2
+                ]
+              }
+            ]
+          },
+          "suivant": "fin-parti"
+        }
+      ],
+      "fin": null
+    },
+    {
+      "id": "change",
+      "personnage": "Le serveur",
+      "replique": {
+        "arabe": "أه، سمح ليا! دابا نبدّل ليك الطبسيل. بغيتي شي حاجة أخرى؟",
+        "latin": "ah, sme7 liya! daba nbeddel lik TTebSil. bghiti chi 7aja ou5ra?",
+        "francais": "Ah, pardon ! Je te change l’assiette maintenant. Tu veux quelque chose d’autre ?",
+        "audio": null,
+        "segments": [
+          {
+            "arabe": "أه",
+            "latin": "ah",
+            "mot_id": null,
+            "nature": "expression",
+            "glose": "ah",
+            "francais_indices": [
+              0
+            ]
+          },
+          {
+            "arabe": "سمح ليا",
+            "latin": "sme7 liya",
+            "mot_id": null,
+            "nature": "expression",
+            "glose": "pardon, à un homme",
+            "francais_indices": [
+              1
+            ]
+          },
+          {
+            "arabe": "دابا",
+            "latin": "daba",
+            "mot_id": "a1-02-daba",
+            "nature": "adverbe",
+            "glose": "maintenant",
+            "francais_indices": [
+              7
+            ]
+          },
+          {
+            "arabe": "نبدّل",
+            "latin": "nbeddel",
+            "mot_id": "a1-11-beddel",
+            "nature": "verbe",
+            "parties": [
+              {
+                "latin": "n",
+                "arabe": "ن",
+                "role": "prefixe"
+              },
+              {
+                "latin": "beddel",
+                "arabe": "بدّل",
+                "role": "radical"
+              }
+            ],
+            "glose": "changer, avec « je »",
+            "francais_indices": [
+              4
+            ]
+          },
+          {
+            "arabe": "ليك",
+            "latin": "lik",
+            "mot_id": "a1-14-liya",
+            "nature": "preposition",
+            "parties": [
+              {
+                "latin": "l",
+                "arabe": "ل",
+                "role": "preposition",
+                "nature": "preposition"
+              },
+              {
+                "latin": "ik",
+                "arabe": "يك",
+                "role": "pronom",
+                "nature": "pronom"
+              }
+            ],
+            "glose": "à toi, te",
+            "francais_indices": [
+              2,
+              3
+            ]
+          },
+          {
+            "arabe": "الطبسيل",
+            "latin": "TTebSil",
+            "mot_id": "a1-08-tebsil",
+            "nature": "nom",
+            "parties": [
+              {
+                "latin": "T",
+                "arabe": "ال",
+                "role": "article"
+              },
+              {
+                "latin": "TebSil",
+                "arabe": "طبسيل",
+                "role": "radical"
+              }
+            ],
+            "glose": "l’assiette",
+            "francais_indices": [
+              5,
+              6
+            ]
+          },
+          {
+            "arabe": "بغيتي",
+            "latin": "bghiti",
+            "mot_id": "a1-03-bgha",
+            "nature": "verbe",
+            "parties": [
+              {
+                "latin": "bghi",
+                "arabe": "بغي",
+                "role": "radical"
+              },
+              {
+                "latin": "ti",
+                "arabe": "تي",
+                "role": "suffixe"
+              }
+            ],
+            "glose": "tu veux",
+            "francais_indices": [
+              8,
+              9
+            ]
+          },
+          {
+            "arabe": "شي حاجة",
+            "latin": "chi 7aja",
+            "mot_id": "a1-03-chi-7aja",
+            "nature": "expression",
+            "glose": "quelque chose",
+            "francais_indices": [
+              10,
+              11
+            ]
+          },
+          {
+            "arabe": "أخرى",
+            "latin": "ou5ra",
+            "mot_id": "a2-17-ou5ra",
+            "nature": "adjectif",
+            "glose": "autre, pour un nom féminin",
+            "francais_indices": [
+              12,
+              13
+            ]
+          }
+        ]
+      },
+      "choix": [
+        {
+          "phrase": {
+            "arabe": "إيه، خاصّني فرشيطة، عافاك.",
+            "latin": "iyeh, 5aSSni frchiTa, 3afak.",
+            "francais": "Oui, il me manque une fourchette, s’il te plaît.",
+            "audio": null,
+            "segments": [
+              {
+                "arabe": "إيه",
+                "latin": "iyeh",
+                "mot_id": "a1-01-iyeh",
+                "nature": "expression",
+                "glose": "oui",
+                "francais_indices": [
+                  0
+                ]
+              },
+              {
+                "arabe": "خاصّني",
+                "latin": "5aSSni",
+                "mot_id": "a1-16-5assni",
+                "nature": "verbe",
+                "parties": [
+                  {
+                    "latin": "5aSS",
+                    "arabe": "خاصّ",
+                    "role": "radical"
+                  },
+                  {
+                    "latin": "ni",
+                    "arabe": "ني",
+                    "role": "pronom",
+                    "nature": "pronom"
+                  }
+                ],
+                "glose": "il me faut : je dois",
+                "francais_indices": [
+                  1,
+                  2,
+                  3
+                ]
+              },
+              {
+                "arabe": "فرشيطة",
+                "latin": "frchiTa",
+                "mot_id": "a2-17-frchita",
+                "nature": "nom",
+                "glose": "fourchette",
+                "francais_indices": [
+                  4,
+                  5
+                ]
+              },
+              {
+                "arabe": "عافاك",
+                "latin": "3afak",
+                "mot_id": "a1-03-3afak",
+                "nature": "expression",
+                "glose": "s’il te plaît",
+                "francais_indices": [
+                  6,
+                  7,
+                  8,
+                  9
+                ]
+              }
+            ]
+          },
+          "suivant": "fourchette"
+        },
+        {
+          "phrase": {
+            "arabe": "لا، شكرا. الحساب، عافاك.",
+            "latin": "lla, choukran. l7sab, 3afak.",
+            "francais": "Non, merci. L’addition, s’il te plaît.",
+            "audio": null,
+            "segments": [
+              {
+                "arabe": "لا",
+                "latin": "lla",
+                "mot_id": "a1-01-lla",
+                "nature": "expression",
+                "glose": "non",
+                "francais_indices": [
+                  0
+                ]
+              },
+              {
+                "arabe": "شكرا",
+                "latin": "choukran",
+                "mot_id": "a1-01-choukran",
+                "nature": "expression",
+                "glose": "merci",
+                "francais_indices": [
+                  1
+                ]
+              },
+              {
+                "arabe": "الحساب",
+                "latin": "l7sab",
+                "mot_id": "a1-03-7sab",
+                "nature": "nom",
+                "parties": [
+                  {
+                    "latin": "l",
+                    "arabe": "ال",
+                    "role": "article"
+                  },
+                  {
+                    "latin": "7sab",
+                    "arabe": "حساب",
+                    "role": "radical"
+                  }
+                ],
+                "glose": "l’addition",
+                "francais_indices": [
+                  2,
+                  3
+                ]
+              },
+              {
+                "arabe": "عافاك",
+                "latin": "3afak",
+                "mot_id": "a1-03-3afak",
+                "nature": "expression",
+                "glose": "s’il te plaît",
+                "francais_indices": [
+                  4,
+                  5,
+                  6,
+                  7
+                ]
+              }
+            ]
+          },
+          "suivant": "addition"
+        }
+      ],
+      "fin": null
+    },
+    {
+      "id": "garde",
+      "personnage": "Le serveur",
+      "replique": {
+        "arabe": "بصحتك! و هاك الحساب: جوج طباسل.",
+        "latin": "bSe7tek! w hak l7sab: jouj TbaSel.",
+        "francais": "Bon appétit ! Et voici l’addition : deux assiettes.",
+        "audio": null,
+        "segments": [
+          {
+            "arabe": "بصحتك",
+            "latin": "bSe7tek",
+            "mot_id": "a1-03-bse7tek",
+            "nature": "expression",
+            "glose": "à ta santé, bon appétit",
+            "francais_indices": [
+              0,
+              1
+            ]
+          },
+          {
+            "arabe": "و",
+            "latin": "w",
+            "mot_id": "a1-01-w",
+            "nature": "connecteur",
+            "glose": "et",
+            "francais_indices": [
+              2
+            ]
+          },
+          {
+            "arabe": "هاك",
+            "latin": "hak",
+            "mot_id": null,
+            "nature": "expression",
+            "glose": "tiens, voici",
+            "francais_indices": [
+              3
+            ]
+          },
+          {
+            "arabe": "الحساب",
+            "latin": "l7sab",
+            "mot_id": "a1-03-7sab",
+            "nature": "nom",
+            "parties": [
+              {
+                "latin": "l",
+                "arabe": "ال",
+                "role": "article"
+              },
+              {
+                "latin": "7sab",
+                "arabe": "حساب",
+                "role": "radical"
+              }
+            ],
+            "glose": "l’addition",
+            "francais_indices": [
+              4,
+              5
+            ]
+          },
+          {
+            "arabe": "جوج",
+            "latin": "jouj",
+            "mot_id": "a1-04-jouj",
+            "nature": "nombre",
+            "glose": "deux",
+            "francais_indices": [
+              6
+            ]
+          },
+          {
+            "arabe": "طباسل",
+            "latin": "TbaSel",
+            "mot_id": "a1-08-tebsil",
+            "nature": "nom",
+            "glose": "assiettes",
+            "francais_indices": [
+              7
+            ]
+          }
+        ]
+      },
+      "choix": [
+        {
+          "phrase": {
+            "arabe": "كاين غلط فالحساب، عافاك: أنا طلبت غير طبسيل واحد.",
+            "latin": "kayn ghalaT fl7sab, 3afak: ana Tlebt ghir TebSil wa7ed.",
+            "francais": "Il y a une erreur dans l’addition, s’il te plaît : moi, j’ai commandé seulement une assiette.",
+            "audio": null,
+            "segments": [
+              {
+                "arabe": "كاين",
+                "latin": "kayn",
+                "mot_id": "a1-07-kayn",
+                "nature": "expression",
+                "glose": "il y a",
+                "francais_indices": [
+                  0,
+                  1,
+                  2
+                ]
+              },
+              {
+                "arabe": "غلط",
+                "latin": "ghalaT",
+                "mot_id": "a1-14-ghalat",
+                "nature": "nom",
+                "glose": "erreur ; ici : faux",
+                "francais_indices": [
+                  3,
+                  4
+                ]
+              },
+              {
+                "arabe": "فالحساب",
+                "latin": "fl7sab",
+                "mot_id": "a1-03-7sab",
+                "nature": "nom",
+                "parties": [
+                  {
+                    "latin": "f",
+                    "arabe": "ف",
+                    "role": "preposition",
+                    "nature": "preposition",
+                    "francais_indices": [
+                      5
+                    ]
+                  },
+                  {
+                    "latin": "l",
+                    "arabe": "ال",
+                    "role": "article"
+                  },
+                  {
+                    "latin": "7sab",
+                    "arabe": "حساب",
+                    "role": "radical"
+                  }
+                ],
+                "glose": "dans l’addition",
+                "francais_indices": [
+                  5,
+                  6,
+                  7
+                ]
+              },
+              {
+                "arabe": "عافاك",
+                "latin": "3afak",
+                "mot_id": "a1-03-3afak",
+                "nature": "expression",
+                "glose": "s’il te plaît",
+                "francais_indices": [
+                  8,
+                  9,
+                  10,
+                  11
+                ]
+              },
+              {
+                "arabe": "أنا",
+                "latin": "ana",
+                "mot_id": "a1-01-ana",
+                "nature": "pronom",
+                "glose": "moi, je",
+                "francais_indices": [
+                  12
+                ]
+              },
+              {
+                "arabe": "طلبت",
+                "latin": "Tlebt",
+                "mot_id": "a2-17-tleb",
+                "nature": "verbe",
+                "parties": [
+                  {
+                    "latin": "Tleb",
+                    "arabe": "طلب",
+                    "role": "radical"
+                  },
+                  {
+                    "latin": "t",
+                    "arabe": "ت",
+                    "role": "suffixe"
+                  }
+                ],
+                "glose": "j’ai commandé",
+                "francais_indices": [
+                  13,
+                  14,
+                  15
+                ]
+              },
+              {
+                "arabe": "غير",
+                "latin": "ghir",
+                "mot_id": "a1-04-ghir",
+                "nature": "adverbe",
+                "glose": "seulement",
+                "francais_indices": [
+                  16
+                ]
+              },
+              {
+                "arabe": "طبسيل",
+                "latin": "TebSil",
+                "mot_id": "a1-08-tebsil",
+                "nature": "nom",
+                "glose": "assiette",
+                "francais_indices": [
+                  18
+                ]
+              },
+              {
+                "arabe": "واحد",
+                "latin": "wa7ed",
+                "mot_id": "a1-14-wa7ed",
+                "nature": "nombre",
+                "glose": "un",
+                "francais_indices": [
+                  17
+                ]
+              }
+            ]
+          },
+          "suivant": "fin-reussie"
+        },
+        {
+          "phrase": {
+            "arabe": "واخا، أنا نخلّص.",
+            "latin": "wa5a, ana n5elleS.",
+            "francais": "D’accord, moi, je paie.",
+            "audio": null,
+            "segments": [
+              {
+                "arabe": "واخا",
+                "latin": "wa5a",
+                "mot_id": "a1-03-wa5a",
+                "nature": "expression",
+                "glose": "d’accord",
+                "francais_indices": [
+                  0,
+                  1
+                ]
+              },
+              {
+                "arabe": "أنا",
+                "latin": "ana",
+                "mot_id": "a1-01-ana",
+                "nature": "pronom",
+                "glose": "moi, je",
+                "francais_indices": [
+                  2
+                ]
+              },
+              {
+                "arabe": "نخلّص",
+                "latin": "n5elleS",
+                "mot_id": "a2-17-kan5elles",
+                "nature": "verbe",
+                "parties": [
+                  {
+                    "latin": "n",
+                    "arabe": "ن",
+                    "role": "prefixe"
+                  },
+                  {
+                    "latin": "5elleS",
+                    "arabe": "خلّص",
+                    "role": "radical"
+                  }
+                ],
+                "glose": "payer, avec « je »",
+                "francais_indices": [
+                  3,
+                  4
+                ]
+              }
+            ]
+          },
+          "suivant": "fin-paye"
+        }
+      ],
+      "fin": null
+    },
+    {
+      "id": "fourchette",
+      "personnage": "Le serveur",
+      "replique": {
+        "arabe": "هاك الفرشيطة! بصحتك!",
+        "latin": "hak lfrchiTa! bSe7tek!",
+        "francais": "Voici la fourchette ! Bon appétit !",
+        "audio": null,
+        "segments": [
+          {
+            "arabe": "هاك",
+            "latin": "hak",
+            "mot_id": null,
+            "nature": "expression",
+            "glose": "tiens, voici",
+            "francais_indices": [
+              0
+            ]
+          },
+          {
+            "arabe": "الفرشيطة",
+            "latin": "lfrchiTa",
+            "mot_id": "a2-17-frchita",
+            "nature": "nom",
+            "parties": [
+              {
+                "latin": "l",
+                "arabe": "ال",
+                "role": "article"
+              },
+              {
+                "latin": "frchiTa",
+                "arabe": "فرشيطة",
+                "role": "radical"
+              }
+            ],
+            "glose": "la fourchette",
+            "francais_indices": [
+              1,
+              2
+            ]
+          },
+          {
+            "arabe": "بصحتك",
+            "latin": "bSe7tek",
+            "mot_id": "a1-03-bse7tek",
+            "nature": "expression",
+            "glose": "à ta santé, bon appétit",
+            "francais_indices": [
+              3,
+              4
+            ]
+          }
+        ]
+      },
+      "choix": [
+        {
+          "phrase": {
+            "arabe": "شكرا! الماكلة لديدة. الحساب، عافاك!",
+            "latin": "choukran! lmakla ldida. l7sab, 3afak!",
+            "francais": "Merci ! Le repas est délicieux. L’addition, s’il te plaît !",
+            "audio": null,
+            "segments": [
+              {
+                "arabe": "شكرا",
+                "latin": "choukran",
+                "mot_id": "a1-01-choukran",
+                "nature": "expression",
+                "glose": "merci",
+                "francais_indices": [
+                  0
+                ]
+              },
+              {
+                "arabe": "الماكلة",
+                "latin": "lmakla",
+                "mot_id": "a1-08-makla",
+                "nature": "nom",
+                "parties": [
+                  {
+                    "latin": "l",
+                    "arabe": "ال",
+                    "role": "article"
+                  },
+                  {
+                    "latin": "makla",
+                    "arabe": "ماكلة",
+                    "role": "radical"
+                  }
+                ],
+                "glose": "la nourriture, le repas",
+                "francais_indices": [
+                  1,
+                  2
+                ]
+              },
+              {
+                "arabe": "لديدة",
+                "latin": "ldida",
+                "mot_id": "a2-17-ldid",
+                "nature": "adjectif",
+                "parties": [
+                  {
+                    "latin": "ldid",
+                    "arabe": "لديد",
+                    "role": "radical"
+                  },
+                  {
+                    "latin": "a",
+                    "arabe": "ة",
+                    "role": "suffixe"
+                  }
+                ],
+                "glose": "délicieuse",
+                "francais_indices": [
+                  3,
+                  4
+                ]
+              },
+              {
+                "arabe": "الحساب",
+                "latin": "l7sab",
+                "mot_id": "a1-03-7sab",
+                "nature": "nom",
+                "parties": [
+                  {
+                    "latin": "l",
+                    "arabe": "ال",
+                    "role": "article"
+                  },
+                  {
+                    "latin": "7sab",
+                    "arabe": "حساب",
+                    "role": "radical"
+                  }
+                ],
+                "glose": "l’addition",
+                "francais_indices": [
+                  5,
+                  6
+                ]
+              },
+              {
+                "arabe": "عافاك",
+                "latin": "3afak",
+                "mot_id": "a1-03-3afak",
+                "nature": "expression",
+                "glose": "s’il te plaît",
+                "francais_indices": [
+                  7,
+                  8,
+                  9,
+                  10
+                ]
+              }
+            ]
+          },
+          "suivant": "addition"
+        },
+        {
+          "phrase": {
+            "arabe": "شكرا. الحساب، عافاك.",
+            "latin": "choukran. l7sab, 3afak.",
+            "francais": "Merci. L’addition, s’il te plaît.",
+            "audio": null,
+            "segments": [
+              {
+                "arabe": "شكرا",
+                "latin": "choukran",
+                "mot_id": "a1-01-choukran",
+                "nature": "expression",
+                "glose": "merci",
+                "francais_indices": [
+                  0
+                ]
+              },
+              {
+                "arabe": "الحساب",
+                "latin": "l7sab",
+                "mot_id": "a1-03-7sab",
+                "nature": "nom",
+                "parties": [
+                  {
+                    "latin": "l",
+                    "arabe": "ال",
+                    "role": "article"
+                  },
+                  {
+                    "latin": "7sab",
+                    "arabe": "حساب",
+                    "role": "radical"
+                  }
+                ],
+                "glose": "l’addition",
+                "francais_indices": [
+                  1,
+                  2
+                ]
+              },
+              {
+                "arabe": "عافاك",
+                "latin": "3afak",
+                "mot_id": "a1-03-3afak",
+                "nature": "expression",
+                "glose": "s’il te plaît",
+                "francais_indices": [
+                  3,
+                  4,
+                  5,
+                  6
+                ]
+              }
+            ]
+          },
+          "suivant": "addition"
+        }
+      ],
+      "fin": null
+    },
+    {
+      "id": "addition",
+      "personnage": "Le serveur",
+      "replique": {
+        "arabe": "هاك الحساب: جوج طواجن.",
+        "latin": "hak l7sab: jouj Twajen.",
+        "francais": "Voici l’addition : deux tajines.",
+        "audio": null,
+        "segments": [
+          {
+            "arabe": "هاك",
+            "latin": "hak",
+            "mot_id": null,
+            "nature": "expression",
+            "glose": "tiens, voici",
+            "francais_indices": [
+              0
+            ]
+          },
+          {
+            "arabe": "الحساب",
+            "latin": "l7sab",
+            "mot_id": "a1-03-7sab",
+            "nature": "nom",
+            "parties": [
+              {
+                "latin": "l",
+                "arabe": "ال",
+                "role": "article"
+              },
+              {
+                "latin": "7sab",
+                "arabe": "حساب",
+                "role": "radical"
+              }
+            ],
+            "glose": "l’addition",
+            "francais_indices": [
+              1,
+              2
+            ]
+          },
+          {
+            "arabe": "جوج",
+            "latin": "jouj",
+            "mot_id": "a1-04-jouj",
+            "nature": "nombre",
+            "glose": "deux",
+            "francais_indices": [
+              3
+            ]
+          },
+          {
+            "arabe": "طواجن",
+            "latin": "Twajen",
+            "mot_id": "a1-08-tajin",
+            "nature": "nom",
+            "glose": "tajines",
+            "francais_indices": [
+              4
+            ]
+          }
+        ]
+      },
+      "choix": [
+        {
+          "phrase": {
+            "arabe": "سمح ليا، كاين غلط: طلبت غير واحد.",
+            "latin": "sme7 liya, kayn ghalaT: Tlebt ghir wa7ed.",
+            "francais": "Pardon, il y a une erreur : j’en ai commandé seulement un.",
+            "audio": null,
+            "segments": [
+              {
+                "arabe": "سمح ليا",
+                "latin": "sme7 liya",
+                "mot_id": null,
+                "nature": "expression",
+                "glose": "pardon, à un homme",
+                "francais_indices": [
+                  0
+                ]
+              },
+              {
+                "arabe": "كاين",
+                "latin": "kayn",
+                "mot_id": "a1-07-kayn",
+                "nature": "expression",
+                "glose": "il y a",
+                "francais_indices": [
+                  1,
+                  2,
+                  3
+                ]
+              },
+              {
+                "arabe": "غلط",
+                "latin": "ghalaT",
+                "mot_id": "a1-14-ghalat",
+                "nature": "nom",
+                "glose": "erreur ; ici : faux",
+                "francais_indices": [
+                  4,
+                  5
+                ]
+              },
+              {
+                "arabe": "طلبت",
+                "latin": "Tlebt",
+                "mot_id": "a2-17-tleb",
+                "nature": "verbe",
+                "parties": [
+                  {
+                    "latin": "Tleb",
+                    "arabe": "طلب",
+                    "role": "radical"
+                  },
+                  {
+                    "latin": "t",
+                    "arabe": "ت",
+                    "role": "suffixe"
+                  }
+                ],
+                "glose": "j’ai commandé",
+                "francais_indices": [
+                  6,
+                  7,
+                  8,
+                  9
+                ]
+              },
+              {
+                "arabe": "غير",
+                "latin": "ghir",
+                "mot_id": "a1-04-ghir",
+                "nature": "adverbe",
+                "glose": "seulement",
+                "francais_indices": [
+                  10
+                ]
+              },
+              {
+                "arabe": "واحد",
+                "latin": "wa7ed",
+                "mot_id": "a1-14-wa7ed",
+                "nature": "nombre",
+                "glose": "un",
+                "francais_indices": [
+                  11
+                ]
+              }
+            ]
+          },
+          "suivant": "fin-reussie"
+        },
+        {
+          "phrase": {
+            "arabe": "واخا، أنا نخلّص.",
+            "latin": "wa5a, ana n5elleS.",
+            "francais": "D’accord, moi, je paie.",
+            "audio": null,
+            "segments": [
+              {
+                "arabe": "واخا",
+                "latin": "wa5a",
+                "mot_id": "a1-03-wa5a",
+                "nature": "expression",
+                "glose": "d’accord",
+                "francais_indices": [
+                  0,
+                  1
+                ]
+              },
+              {
+                "arabe": "أنا",
+                "latin": "ana",
+                "mot_id": "a1-01-ana",
+                "nature": "pronom",
+                "glose": "moi, je",
+                "francais_indices": [
+                  2
+                ]
+              },
+              {
+                "arabe": "نخلّص",
+                "latin": "n5elleS",
+                "mot_id": "a2-17-kan5elles",
+                "nature": "verbe",
+                "parties": [
+                  {
+                    "latin": "n",
+                    "arabe": "ن",
+                    "role": "prefixe"
+                  },
+                  {
+                    "latin": "5elleS",
+                    "arabe": "خلّص",
+                    "role": "radical"
+                  }
+                ],
+                "glose": "payer, avec « je »",
+                "francais_indices": [
+                  3,
+                  4
+                ]
+              }
+            ]
+          },
+          "suivant": "fin-paye"
+        }
+      ],
+      "fin": null
+    },
+    {
+      "id": "fin-reussie",
+      "personnage": "Le serveur",
+      "replique": {
+        "arabe": "عندك الحق، سمح ليا! أتاي فابور!",
+        "latin": "3endek l7e99, sme7 liya! atay fabour!",
+        "francais": "Tu as raison, pardon ! Le thé est gratuit !",
+        "audio": null,
+        "segments": [
+          {
+            "arabe": "عندك",
+            "latin": "3endek",
+            "mot_id": "a1-02-3endi",
+            "nature": "expression",
+            "parties": [
+              {
+                "latin": "3end",
+                "arabe": "عند",
+                "role": "radical"
+              },
+              {
+                "latin": "ek",
+                "arabe": "ك",
+                "role": "pronom"
+              }
+            ],
+            "glose": "tu as",
+            "francais_indices": [
+              0,
+              1
+            ]
+          },
+          {
+            "arabe": "الحق",
+            "latin": "l7e99",
+            "mot_id": null,
+            "nature": "nom",
+            "glose": "le droit, la raison",
+            "francais_indices": [
+              2
+            ]
+          },
+          {
+            "arabe": "سمح ليا",
+            "latin": "sme7 liya",
+            "mot_id": null,
+            "nature": "expression",
+            "glose": "pardon, à un homme",
+            "francais_indices": [
+              3
+            ]
+          },
+          {
+            "arabe": "أتاي",
+            "latin": "atay",
+            "mot_id": "a1-03-atay",
+            "nature": "nom",
+            "glose": "thé",
+            "francais_indices": [
+              4,
+              5
+            ]
+          },
+          {
+            "arabe": "فابور",
+            "latin": "fabour",
+            "mot_id": "a2-17-fabour",
+            "nature": "adverbe",
+            "glose": "gratuit, gratuitement",
+            "francais_indices": [
+              6,
+              7
+            ]
+          }
+        ]
+      },
+      "choix": [],
+      "fin": {
+        "type": "reussie",
+        "explication": "Tu as signalé l’erreur poliment, et le serveur l’a corrigée."
+      }
+    },
+    {
+      "id": "fin-paye",
+      "personnage": "Le serveur",
+      "replique": {
+        "arabe": "شكرا، بسلامة!",
+        "latin": "choukran, bslama!",
+        "francais": "Merci, au revoir !",
+        "audio": null,
+        "segments": [
+          {
+            "arabe": "شكرا",
+            "latin": "choukran",
+            "mot_id": "a1-01-choukran",
+            "nature": "expression",
+            "glose": "merci",
+            "francais_indices": [
+              0
+            ]
+          },
+          {
+            "arabe": "بسلامة",
+            "latin": "bslama",
+            "mot_id": "a1-01-bslama",
+            "nature": "expression",
+            "glose": "au revoir",
+            "francais_indices": [
+              1,
+              2
+            ]
+          }
+        ]
+      },
+      "choix": [],
+      "fin": {
+        "type": "maladroite",
+        "explication": "Tu as payé un plat de trop. Dis : « kayn ghalaT fl7sab »."
+      }
+    },
+    {
+      "id": "fin-parti",
+      "personnage": "Le serveur",
+      "replique": {
+        "arabe": "واخا، بسلامة...",
+        "latin": "wa5a, bslama...",
+        "francais": "D’accord, au revoir...",
+        "audio": null,
+        "segments": [
+          {
+            "arabe": "واخا",
+            "latin": "wa5a",
+            "mot_id": "a1-03-wa5a",
+            "nature": "expression",
+            "glose": "d’accord",
+            "francais_indices": [
+              0,
+              1
+            ]
+          },
+          {
+            "arabe": "بسلامة",
+            "latin": "bslama",
+            "mot_id": "a1-01-bslama",
+            "nature": "expression",
+            "glose": "au revoir",
+            "francais_indices": [
+              2,
+              3
+            ]
+          }
+        ]
+      },
+      "choix": [],
+      "fin": {
+        "type": "maladroite",
+        "explication": "Tu es parti sans manger. Dis ce que tu as commandé : « Tlebt… »."
+      }
+    }
+  ],
+  "source": {
+    "type": "modele",
+    "ref": null
+  },
+  "doute": null,
+  "review_status": "a_relire"
+}

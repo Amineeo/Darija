@@ -174,7 +174,7 @@ it('trente jours d’étude : unité terminée, cartes ≤ 20 %, types variés, 
 it('chaque exercice de l’unité accepte sa propre réponse, et une seule option est juste', () => {
   const corpus = formesConnues(contenu);
   for (const e of contenu.exercices.values()) {
-    const epreuve = depuisExercice(e, () => 0.4);
+    const epreuve = depuisExercice(e, () => 0.4, contenu);
     if (!epreuve) throw new Error(`${e.id} : type non joué`);
     const { forme } = epreuve;
     if (forme.type === 'choix') {

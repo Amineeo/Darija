@@ -239,7 +239,8 @@ describe('carte des notions', () => {
     const c = carteNotions(contenu, avancement([]), new Map());
     expect(c).toHaveLength(contenu.notions.size);
     expect(c.filter((n) => n.etat === 'prete').every((n) => n.unite_id === 'a1-01-saluer')).toBe(true);
-    expect(c.find((n) => n.notion.id === 'notion-passe')).toMatchObject({ etat: 'avenir' });
+    expect(c.find((n) => n.notion.id === 'notion-passe')).toMatchObject({ etat: 'bloquee', unite_id: 'a2-18-hier' });
+    expect(c.find((n) => n.notion.id === 'notion-futur')).toMatchObject({ etat: 'avenir' });
     expect(c.some((n) => n.etat === 'etudiee')).toBe(false);
   });
   it('le bilan de l’unité 1 remplit ses prérequis et ouvre ceux de l’unité 2', async () => {
