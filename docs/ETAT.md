@@ -72,7 +72,7 @@
   - chacune : 3 fiches, 5 leçons, dialogue, texte, mise en situation, 38 et 40 enregistrements réels ;
   - contrôlées par `relecteur-darija`, puis de nouveau pour les exercices et les phrases d'écoute ; corrections faites ; choix dans `docs/DECISIONS.md` ;
   - `npm run parcours` joué en entier sur chacune.
-- Unités 15 « Goûts et envies » (30 mots, verbes `feDDel`, `l3eb`, 54 exercices) et 16 « Bilan A1 » (21 mots, verbes `Tle3`, `wSel`, 54 exercices), écrites le 26 décembre 2026, sur la branche, en attente de l'accord pour la fusion :
+- Unités 15 « Goûts et envies » (30 mots, verbes `feDDel`, `l3eb`, 54 exercices) et 16 « Bilan A1 » (21 mots, verbes `Tle3`, `wSel`, 54 exercices), écrites le 26 décembre 2026, validées et fusionnées le même jour avec l'accord de l'utilisateur :
   - chacune : 3 fiches, 5 leçons, dialogue, texte, mise en situation, 44 et 37 enregistrements réels ;
   - contrôlées par `relecteur-darija`, puis de nouveau pour les exercices et les phrases d'écoute ; corrections faites ; choix dans `docs/DECISIONS.md` ;
   - `npm run parcours` joué en entier sur chacune ;
