@@ -1,6 +1,6 @@
 # État du projet
 
-**Phase 6 développée sur sa branche, en attente de validation avant fusion.** Phase 5 (unités 1 à 5) en ligne depuis le 26 décembre 2026. Prochaine action après la fusion : unités 6 à 8, puis Phase 7. Application en ligne : https://amineeo.github.io/Darija/
+**Phase 6 validée par l'utilisateur et fusionnée dans `main` le 26 décembre 2026.** Prochaine action : unités 6 à 8, puis Phase 7 (section 16 de `SPEC.md`). Application en ligne : https://amineeo.github.io/Darija/
 
 **La version 1 de la base est figée** : l'utilisateur y a sa vraie progression. Tout changement de `src/donnees/base.ts` ajoute une version et un test de migration.
 
