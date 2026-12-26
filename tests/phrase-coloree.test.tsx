@@ -2,6 +2,7 @@
 import { cleanup, fireEvent, render } from '@testing-library/react';
 import { afterEach, describe, expect, it, vi } from 'vitest';
 import essais from '../content/essais.json';
+import { contenu } from '../src/contenu.ts';
 import { typographier } from '../src/domaine/phrase.ts';
 import { Essais } from '../src/schemas/index.ts';
 import { PanneauCorrection } from '../src/ui/composants/Panneaux.tsx';
@@ -56,4 +57,15 @@ it('la correction dit l’erreur par un titre et permet de la contester', () => 
   expect(getByText('À revoir')).toBeTruthy();
   fireEvent.click(getByText('Ma réponse était correcte aussi'));
   expect(contester).toHaveBeenCalledOnce();
+});
+
+it('en français, les morceaux d’une même négation partagent un seul repère, sans rien perdre', () => {
+  const phrase = contenu.fiches.get('notion-kayn')?.schema;
+  if (!phrase) throw new Error('fiche absente');
+  const { container } = render(<PhraseColoree phrase={phrase} vue="analyse" />);
+  const ligne = container.querySelectorAll('p')[2];
+  expect(ligne?.textContent).toBe(typographier(phrase.francais));
+  const negations = [...(ligne?.querySelectorAll('.nature-negation') ?? [])].map((e) => e.textContent);
+  expect(negations).toHaveLength(1);
+  expect(negations[0]).toMatch(/^il n’y a pas/);
 });

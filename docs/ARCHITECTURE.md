@@ -50,7 +50,8 @@ journal → cartes, maîtrise, points, série, badges
 
 | Fichier | Rôle |
 |---|---|
-| `src/contenu.ts` | charge `/content` et l'indexe |
+| `src/sommaire.ts` | résumé du contenu, fabriqué à la construction (`scripts/lib/sommaire.ts`) : de quoi afficher l'accueil tout de suite |
+| `src/suite.ts` | chargé juste après l'accueil : contenu entier (`src/contenu.ts`) et autres écrans (`src/ui/ecrans.tsx`) |
 | `src/domaine/contenu.ts` | leçon suivante, mots connus, phrases accessibles |
 | `src/domaine/epreuves.ts` | exercice du contenu ou élément à réviser → question prête à afficher |
 | `src/domaine/seance.ts` | composition : échauffement, leçon, production ; reprise des erreurs |

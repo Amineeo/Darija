@@ -233,3 +233,13 @@ Plan et trois choix acceptés par l'utilisateur le 26 décembre 2026 : ceux marq
 | Réussite comptée au premier essai seulement | les reprises dans la séance gonfleraient les chiffres |
 | Paysages dessinés en SVG avec les couleurs du décor | ni image à télécharger, ni droit d'auteur |
 | `npm run simuler` fabrique une progression fictive avec les vraies fonctions | essayer le bilan sans la vraie progression |
+
+## Phase 10 : recette
+
+Plan accepté par l'utilisateur le 26 décembre 2026, corrections comprises. La Phase 9 (tuteur IA) est écartée à sa demande.
+
+| Décision | Raison |
+|---|---|
+| L'accueil s'affiche avec un résumé du contenu, le reste se charge juste après | performance mesurée de 74 à plus de 90 ; `tests/sommaire.test.ts` prouve que l'accueil dit la même chose avec les deux |
+| Une leçon dont la règle porte sur une négation ou un mot interrogatif les encadre aussi en vue « Essentiel » | demandé par la section 4 bis, prévu dans les styles mais jamais activé |
+| Délai des tests porté de 5 à 30 secondes | sur une machine chargée, six tests justes échouaient |

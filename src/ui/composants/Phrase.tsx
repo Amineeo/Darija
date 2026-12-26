@@ -80,14 +80,30 @@ export function PhraseColoree({ phrase, vue, trou, francais = true, grande = fal
       );
     });
 
-  const ligneFrancaise = () =>
-    decouperFrancais(typographier(phrase.francais)).map((m, k) => {
+  const ligneFrancaise = () => {
+    // « il n’y a pas » traduit un seul mot : un seul cadre pour ses morceaux qui se suivent.
+    const groupes: { texte: string; i: number; nature: string | null }[] = [];
+    let blanc = '';
+    for (const m of decouperFrancais(typographier(phrase.francais))) {
       const i = m.segment === null ? -1 : phrase.segments.findIndex((s) => s.francais_indices.includes(m.segment ?? -1));
       const s = phrase.segments[i];
-      if (!s) return <span key={k}>{m.texte}</span>;
-      const nature = s.parties?.find((p) => p.nature && p.francais_indices?.includes(m.segment ?? -1))?.nature ?? s.nature;
-      return <span key={k} className={`${classeMot(i)} nature-${nature}`} onClick={onMot && (() => onMot(i))}>{m.texte}</span>;
-    });
+      const nature = s ? (s.parties?.find((p) => p.nature && p.francais_indices?.includes(m.segment ?? -1))?.nature ?? s.nature) : null;
+      const dernier = groupes.at(-1);
+      if (m.segment === null && /^[\s’']*$/.test(m.texte)) blanc += m.texte;
+      else if ((nature === 'negation' || nature === 'interrogatif') && dernier?.i === i && dernier.nature === nature) {
+        dernier.texte += blanc + m.texte;
+        blanc = '';
+      } else {
+        if (blanc) groupes.push({ texte: blanc, i: -1, nature: null });
+        blanc = '';
+        groupes.push({ texte: m.texte, i, nature });
+      }
+    }
+    if (blanc) groupes.push({ texte: blanc, i: -1, nature: null });
+    return groupes.map(({ texte, i, nature }, k) =>
+      nature === null ? <span key={k}>{texte}</span> : <span key={k} className={`${classeMot(i)} nature-${nature}`} onClick={onMot && (() => onMot(i))}>{texte}</span>,
+    );
+  };
 
   return (
     <div data-vue={trou === undefined ? vue : 'aucune'}>
