@@ -23,11 +23,12 @@ const ONGLETS = [
 ] as const satisfies readonly { id: string; nom: string; icone: NomIcone }[];
 export type Onglet = (typeof ONGLETS)[number]['id'];
 
-export function Navigation({ actif, onChange }: { actif: Onglet; onChange: (o: Onglet) => void }) {
+/** `visibles` : seuls les onglets dont l'écran existe sont montrés. */
+export function Navigation({ actif, onChange, visibles }: { actif: Onglet; onChange: (o: Onglet) => void; visibles?: readonly Onglet[] }) {
   return (
-    <nav aria-label="Navigation principale" className="grid grid-cols-4 border-t border-trait bg-surface pb-[env(safe-area-inset-bottom)]">
-      {ONGLETS.map((o) => (
-        <button key={o.id} type="button" aria-current={o.id === actif ? 'page' : undefined} onClick={() => onChange(o.id)} className={`flex min-h-15 flex-col items-center justify-center gap-0.5 text-petit ${o.id === actif ? 'font-bold text-action' : 'text-doux'}`}>
+    <nav aria-label="Navigation principale" className="flex border-t border-trait bg-surface pb-[env(safe-area-inset-bottom)]">
+      {ONGLETS.filter((o) => visibles?.includes(o.id) ?? true).map((o) => (
+        <button key={o.id} type="button" aria-current={o.id === actif ? 'page' : undefined} onClick={() => onChange(o.id)} className={`flex min-h-15 flex-1 flex-col items-center justify-center gap-0.5 text-petit ${o.id === actif ? 'font-bold text-action' : 'text-doux'}`}>
           <Icone nom={o.icone} pleine={o.id === actif} />
           {o.nom}
         </button>

@@ -68,8 +68,19 @@ export const Reglages = z
     retention: z.number().min(0.8).max(0.95),
     nouveaux_par_jour: z.int().min(0).max(30),
     minutes_par_jour: z.int().min(3).max(120),
+    /** Durée proposée pour la prochaine séance. */
+    minutes_seance: z.union([z.literal(3), z.literal(5), z.literal(10), z.literal(15)]),
+    /** Ni exercice sonore, ni son d'interface. */
+    silencieux: z.boolean(),
+    ecriture: z.enum(['les_deux', 'arabe', 'latin']),
+    vue: z.enum(['essentiel', 'analyse', 'aucune']),
+    taille: z.enum(['normale', 'grande', 'tres_grande']),
+    animations_reduites: z.boolean(),
   })
   .strict();
+
+/** Une étape de leçon peut demander de lire un dialogue entier. */
+export const DUREE_ETAPE_MAX_MS = 180_000;
 
 const base = { id: z.string().min(1), instant: Instant, fuseau: Fuseau };
 
@@ -90,6 +101,20 @@ export const Evenement = z.discriminatedUnion('type', [
       effets: z.array(Effet).min(1),
     })
     .strict(),
+  /** Étape de leçon terminée. `fin` : la leçon l'est aussi, et le reste même si son contenu change. */
+  z
+    .object({
+      ...base,
+      type: z.literal('etape'),
+      seance_id: z.string().min(1),
+      lecon_id: IdContenu,
+      etape: z.int().min(0),
+      fin: z.boolean(),
+      duree_ms: z.int().min(0).max(DUREE_ETAPE_MAX_MS),
+    })
+    .strict(),
+  /** « Ma réponse était correcte aussi » : la réponse contestée reste lisible dans le journal. */
+  z.object({ ...base, type: z.literal('signalement'), reponse_id: z.string().min(1) }).strict(),
   z.object({ ...base, type: z.literal('annulation'), reponse_id: z.string().min(1) }).strict(),
   z.object({ ...base, type: z.literal('reglages'), reglages: Reglages }).strict(),
 ]);
@@ -114,5 +139,6 @@ export type TypeExercice = z.infer<typeof TypeExercice>;
 export type Effet = z.infer<typeof Effet>;
 export type Reglages = z.infer<typeof Reglages>;
 export type Evenement = z.infer<typeof Evenement>;
+export type EtapeFaite = Extract<Evenement, { type: 'etape' }>;
 export type Reponse = Extract<Evenement, { type: 'reponse' }>;
 export type Sauvegarde = z.infer<typeof Sauvegarde>;

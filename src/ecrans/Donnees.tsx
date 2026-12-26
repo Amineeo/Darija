@@ -82,7 +82,7 @@ export function Donnees({ base, ctx }: { base: BaseDarija; ctx: Contexte }) {
   return (
     <main className={`mx-auto max-w-cadre space-y-4 px-5 pt-[max(1rem,env(safe-area-inset-top))] ${choisie ? 'pb-110' : 'pb-10'}`}>
       <div>
-        <a href="#/" className="inline-flex min-h-11 items-center font-semibold text-action underline">Accueil</a>
+        <a href="#/moi" className="inline-flex min-h-11 min-w-11 items-center font-semibold text-action underline">Moi</a>
         <h1 className="text-titre1 font-bold">Mes données</h1>
         <p className="text-doux">Ta progression reste sur cet appareil. Une sauvegarde la protège.</p>
       </div>

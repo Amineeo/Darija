@@ -64,6 +64,7 @@ export const Unite = z
   })
   .strict();
 
+export type Unite = z.infer<typeof Unite>;
 export type Curriculum = z.infer<typeof Curriculum>;
 export type EntreeCurriculum = z.infer<typeof EntreeCurriculum>;
 export type CarteGrammaire = z.infer<typeof CarteGrammaire>;

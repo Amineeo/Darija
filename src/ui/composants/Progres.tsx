@@ -1,11 +1,12 @@
 import { BarreProgression } from './Structure.tsx';
 import { Icone } from './Icone.tsx';
 
-export function Serie({ jours }: { jours: number }) {
+/** `court` : le nombre seul à l'écran, pour l'en-tête. */
+export function Serie({ jours, court = false }: { jours: number; court?: boolean }) {
   return (
     <p className="flex items-center gap-1.5 font-bold">
       <span className="text-soleil"><Icone nom="serie" pleine /></span>
-      {jours} {jours > 1 ? 'jours' : 'jour'}
+      {jours}<span className={court ? 'sr-only' : ''}> {jours > 1 ? 'jours' : 'jour'}</span>
     </p>
   );
 }

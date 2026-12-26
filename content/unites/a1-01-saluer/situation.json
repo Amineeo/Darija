@@ -1,0 +1,901 @@
+{
+  "id": "a1-01-situation",
+  "titre": "La voisine de palier",
+  "mission": "Fais connaissance avec Salma, sans te tromper de pronom.",
+  "depart": "debut",
+  "noeuds": [
+    {
+      "id": "debut",
+      "personnage": "Salma",
+      "replique": {
+        "arabe": "سلام! لاباس؟",
+        "latin": "salam! labas?",
+        "francais": "Salut ! Ça va ?",
+        "audio": null,
+        "segments": [
+          {
+            "arabe": "سلام",
+            "latin": "salam",
+            "mot_id": "a1-01-salam",
+            "nature": "expression",
+            "glose": "salut",
+            "francais_indices": [
+              0
+            ]
+          },
+          {
+            "arabe": "لاباس",
+            "latin": "labas",
+            "mot_id": "a1-01-labas",
+            "nature": "expression",
+            "glose": "ça va",
+            "francais_indices": [
+              1,
+              2
+            ]
+          }
+        ]
+      },
+      "choix": [
+        {
+          "phrase": {
+            "arabe": "لاباس، الحمد لله. و نتي؟",
+            "latin": "labas, l7emdoullah. w nti?",
+            "francais": "Ça va, Dieu merci. Et toi ? (à une femme)",
+            "audio": null,
+            "segments": [
+              {
+                "arabe": "لاباس",
+                "latin": "labas",
+                "mot_id": "a1-01-labas",
+                "nature": "expression",
+                "glose": "ça va",
+                "francais_indices": [
+                  0,
+                  1
+                ]
+              },
+              {
+                "arabe": "الحمد لله",
+                "latin": "l7emdoullah",
+                "mot_id": "a1-01-l7emdoullah",
+                "nature": "expression",
+                "glose": "Dieu merci",
+                "francais_indices": [
+                  2,
+                  3
+                ]
+              },
+              {
+                "arabe": "و",
+                "latin": "w",
+                "mot_id": "a1-01-w",
+                "nature": "connecteur",
+                "glose": "et",
+                "francais_indices": [
+                  4
+                ]
+              },
+              {
+                "arabe": "نتي",
+                "latin": "nti",
+                "mot_id": "a1-01-nti",
+                "nature": "pronom",
+                "glose": "toi, à une femme",
+                "francais_indices": [
+                  5
+                ]
+              }
+            ]
+          },
+          "suivant": "nom"
+        },
+        {
+          "phrase": {
+            "arabe": "لاباس، و نتا؟",
+            "latin": "labas, w nta?",
+            "francais": "Ça va, et toi ? (à un homme)",
+            "audio": null,
+            "segments": [
+              {
+                "arabe": "لاباس",
+                "latin": "labas",
+                "mot_id": "a1-01-labas",
+                "nature": "expression",
+                "glose": "ça va",
+                "francais_indices": [
+                  0,
+                  1
+                ]
+              },
+              {
+                "arabe": "و",
+                "latin": "w",
+                "mot_id": "a1-01-w",
+                "nature": "connecteur",
+                "glose": "et",
+                "francais_indices": [
+                  2
+                ]
+              },
+              {
+                "arabe": "نتا",
+                "latin": "nta",
+                "mot_id": "a1-01-nta",
+                "nature": "pronom",
+                "glose": "toi, à un homme",
+                "francais_indices": [
+                  3
+                ]
+              }
+            ]
+          },
+          "suivant": "confusion"
+        }
+      ],
+      "fin": null
+    },
+    {
+      "id": "confusion",
+      "personnage": "Salma",
+      "replique": {
+        "arabe": "نتا؟ أنا ماشي يوسف!",
+        "latin": "nta? ana machi youssef!",
+        "francais": "Toi ? (à un homme) Je ne suis pas Youssef !",
+        "audio": null,
+        "segments": [
+          {
+            "arabe": "نتا",
+            "latin": "nta",
+            "mot_id": "a1-01-nta",
+            "nature": "pronom",
+            "glose": "toi, à un homme",
+            "francais_indices": [
+              0
+            ]
+          },
+          {
+            "arabe": "أنا",
+            "latin": "ana",
+            "mot_id": "a1-01-ana",
+            "nature": "pronom",
+            "glose": "moi, je",
+            "francais_indices": [
+              4
+            ]
+          },
+          {
+            "arabe": "ماشي",
+            "latin": "machi",
+            "mot_id": "a1-01-machi",
+            "nature": "negation",
+            "glose": "ne… pas",
+            "francais_indices": [
+              5,
+              7
+            ]
+          },
+          {
+            "arabe": "يوسف",
+            "latin": "youssef",
+            "mot_id": null,
+            "nature": "nom",
+            "glose": "Youssef",
+            "francais_indices": [
+              8
+            ]
+          }
+        ]
+      },
+      "choix": [
+        {
+          "phrase": {
+            "arabe": "سمحي ليا! و نتي، لاباس؟",
+            "latin": "sm7i liya! w nti, labas?",
+            "francais": "Pardon ! Et toi, ça va ? (à une femme)",
+            "audio": null,
+            "segments": [
+              {
+                "arabe": "سمحي ليا",
+                "latin": "sm7i liya",
+                "mot_id": null,
+                "nature": "expression",
+                "glose": "pardon, à une femme",
+                "francais_indices": [
+                  0
+                ]
+              },
+              {
+                "arabe": "و",
+                "latin": "w",
+                "mot_id": "a1-01-w",
+                "nature": "connecteur",
+                "glose": "et",
+                "francais_indices": [
+                  1
+                ]
+              },
+              {
+                "arabe": "نتي",
+                "latin": "nti",
+                "mot_id": "a1-01-nti",
+                "nature": "pronom",
+                "glose": "toi, à une femme",
+                "francais_indices": [
+                  2
+                ]
+              },
+              {
+                "arabe": "لاباس",
+                "latin": "labas",
+                "mot_id": "a1-01-labas",
+                "nature": "expression",
+                "glose": "ça va",
+                "francais_indices": [
+                  3,
+                  4
+                ]
+              }
+            ]
+          },
+          "suivant": "nom"
+        },
+        {
+          "phrase": {
+            "arabe": "بسلامة!",
+            "latin": "bslama!",
+            "francais": "Au revoir !",
+            "audio": null,
+            "segments": [
+              {
+                "arabe": "بسلامة",
+                "latin": "bslama",
+                "mot_id": "a1-01-bslama",
+                "nature": "expression",
+                "glose": "au revoir",
+                "francais_indices": [
+                  0,
+                  1
+                ]
+              }
+            ]
+          },
+          "suivant": "fin-seche"
+        }
+      ],
+      "fin": null
+    },
+    {
+      "id": "nom",
+      "personnage": "Salma",
+      "replique": {
+        "arabe": "لاباس، الحمد لله. شنو سميتك؟",
+        "latin": "labas, l7emdoullah. chnou smitek?",
+        "francais": "Ça va, Dieu merci. Comment tu t’appelles ?",
+        "audio": null,
+        "segments": [
+          {
+            "arabe": "لاباس",
+            "latin": "labas",
+            "mot_id": "a1-01-labas",
+            "nature": "expression",
+            "glose": "ça va",
+            "francais_indices": [
+              0,
+              1
+            ]
+          },
+          {
+            "arabe": "الحمد لله",
+            "latin": "l7emdoullah",
+            "mot_id": "a1-01-l7emdoullah",
+            "nature": "expression",
+            "glose": "Dieu merci",
+            "francais_indices": [
+              2,
+              3
+            ]
+          },
+          {
+            "arabe": "شنو",
+            "latin": "chnou",
+            "mot_id": "a1-01-chnou",
+            "nature": "interrogatif",
+            "glose": "quoi",
+            "francais_indices": []
+          },
+          {
+            "arabe": "سميتك",
+            "latin": "smitek",
+            "mot_id": "a1-01-smiya",
+            "nature": "nom",
+            "parties": [
+              {
+                "latin": "smit",
+                "arabe": "سميت",
+                "role": "radical"
+              },
+              {
+                "latin": "ek",
+                "arabe": "ك",
+                "role": "pronom",
+                "nature": "pronom"
+              }
+            ],
+            "glose": "ton nom",
+            "francais_indices": [
+              4,
+              5,
+              6,
+              7
+            ]
+          }
+        ]
+      },
+      "choix": [
+        {
+          "phrase": {
+            "arabe": "سميتي آدم. و نتي؟",
+            "latin": "smiti adam. w nti?",
+            "francais": "Je m’appelle Adam. Et toi ? (à une femme)",
+            "audio": null,
+            "segments": [
+              {
+                "arabe": "سميتي",
+                "latin": "smiti",
+                "mot_id": "a1-01-smiya",
+                "nature": "nom",
+                "parties": [
+                  {
+                    "latin": "smit",
+                    "arabe": "سميت",
+                    "role": "radical"
+                  },
+                  {
+                    "latin": "i",
+                    "arabe": "ي",
+                    "role": "pronom",
+                    "nature": "pronom"
+                  }
+                ],
+                "glose": "mon nom",
+                "francais_indices": [
+                  0,
+                  1,
+                  2
+                ]
+              },
+              {
+                "arabe": "آدم",
+                "latin": "adam",
+                "mot_id": null,
+                "nature": "nom",
+                "glose": "Adam",
+                "francais_indices": [
+                  3
+                ]
+              },
+              {
+                "arabe": "و",
+                "latin": "w",
+                "mot_id": "a1-01-w",
+                "nature": "connecteur",
+                "glose": "et",
+                "francais_indices": [
+                  4
+                ]
+              },
+              {
+                "arabe": "نتي",
+                "latin": "nti",
+                "mot_id": "a1-01-nti",
+                "nature": "pronom",
+                "glose": "toi, à une femme",
+                "francais_indices": [
+                  5
+                ]
+              }
+            ]
+          },
+          "suivant": "origine"
+        },
+        {
+          "phrase": {
+            "arabe": "أنا من فرنسا.",
+            "latin": "ana men fransa.",
+            "francais": "Je suis de France.",
+            "audio": null,
+            "segments": [
+              {
+                "arabe": "أنا",
+                "latin": "ana",
+                "mot_id": "a1-01-ana",
+                "nature": "pronom",
+                "glose": "moi, je",
+                "francais_indices": [
+                  0
+                ]
+              },
+              {
+                "arabe": "من",
+                "latin": "men",
+                "mot_id": "a1-01-men",
+                "nature": "preposition",
+                "glose": "de",
+                "francais_indices": [
+                  2
+                ]
+              },
+              {
+                "arabe": "فرنسا",
+                "latin": "fransa",
+                "mot_id": null,
+                "nature": "nom",
+                "glose": "la France",
+                "francais_indices": [
+                  3
+                ]
+              }
+            ]
+          },
+          "suivant": "malentendu"
+        }
+      ],
+      "fin": null
+    },
+    {
+      "id": "malentendu",
+      "personnage": "Salma",
+      "replique": {
+        "arabe": "مزيان. و سميتك؟",
+        "latin": "mezyan. w smitek?",
+        "francais": "Très bien. Et ton nom ?",
+        "audio": null,
+        "segments": [
+          {
+            "arabe": "مزيان",
+            "latin": "mezyan",
+            "mot_id": "a1-01-mezyan",
+            "nature": "adverbe",
+            "glose": "bien",
+            "francais_indices": [
+              0,
+              1
+            ]
+          },
+          {
+            "arabe": "و",
+            "latin": "w",
+            "mot_id": "a1-01-w",
+            "nature": "connecteur",
+            "glose": "et",
+            "francais_indices": [
+              2
+            ]
+          },
+          {
+            "arabe": "سميتك",
+            "latin": "smitek",
+            "mot_id": "a1-01-smiya",
+            "nature": "nom",
+            "parties": [
+              {
+                "latin": "smit",
+                "arabe": "سميت",
+                "role": "radical"
+              },
+              {
+                "latin": "ek",
+                "arabe": "ك",
+                "role": "pronom",
+                "nature": "pronom"
+              }
+            ],
+            "glose": "ton nom",
+            "francais_indices": [
+              3,
+              4
+            ]
+          }
+        ]
+      },
+      "choix": [
+        {
+          "phrase": {
+            "arabe": "سميتي آدم. و نتي؟",
+            "latin": "smiti adam. w nti?",
+            "francais": "Je m’appelle Adam. Et toi ? (à une femme)",
+            "audio": null,
+            "segments": [
+              {
+                "arabe": "سميتي",
+                "latin": "smiti",
+                "mot_id": "a1-01-smiya",
+                "nature": "nom",
+                "parties": [
+                  {
+                    "latin": "smit",
+                    "arabe": "سميت",
+                    "role": "radical"
+                  },
+                  {
+                    "latin": "i",
+                    "arabe": "ي",
+                    "role": "pronom",
+                    "nature": "pronom"
+                  }
+                ],
+                "glose": "mon nom",
+                "francais_indices": [
+                  0,
+                  1,
+                  2
+                ]
+              },
+              {
+                "arabe": "آدم",
+                "latin": "adam",
+                "mot_id": null,
+                "nature": "nom",
+                "glose": "Adam",
+                "francais_indices": [
+                  3
+                ]
+              },
+              {
+                "arabe": "و",
+                "latin": "w",
+                "mot_id": "a1-01-w",
+                "nature": "connecteur",
+                "glose": "et",
+                "francais_indices": [
+                  4
+                ]
+              },
+              {
+                "arabe": "نتي",
+                "latin": "nti",
+                "mot_id": "a1-01-nti",
+                "nature": "pronom",
+                "glose": "toi, à une femme",
+                "francais_indices": [
+                  5
+                ]
+              }
+            ]
+          },
+          "suivant": "presentation"
+        },
+        {
+          "phrase": {
+            "arabe": "بسلامة!",
+            "latin": "bslama!",
+            "francais": "Au revoir !",
+            "audio": null,
+            "segments": [
+              {
+                "arabe": "بسلامة",
+                "latin": "bslama",
+                "mot_id": "a1-01-bslama",
+                "nature": "expression",
+                "glose": "au revoir",
+                "francais_indices": [
+                  0,
+                  1
+                ]
+              }
+            ]
+          },
+          "suivant": "fin-seche"
+        }
+      ],
+      "fin": null
+    },
+    {
+      "id": "presentation",
+      "personnage": "Salma",
+      "replique": {
+        "arabe": "أنا سلمى، متشرفين!",
+        "latin": "ana salma, metcherrfin!",
+        "francais": "Moi, c’est Salma, enchantée !",
+        "audio": null,
+        "segments": [
+          {
+            "arabe": "أنا",
+            "latin": "ana",
+            "mot_id": "a1-01-ana",
+            "nature": "pronom",
+            "glose": "moi, je",
+            "francais_indices": [
+              0,
+              1,
+              2
+            ]
+          },
+          {
+            "arabe": "سلمى",
+            "latin": "salma",
+            "mot_id": null,
+            "nature": "nom",
+            "glose": "Salma",
+            "francais_indices": [
+              3
+            ]
+          },
+          {
+            "arabe": "متشرفين",
+            "latin": "metcherrfin",
+            "mot_id": "a1-01-metcherrfin",
+            "nature": "expression",
+            "glose": "enchanté",
+            "francais_indices": [
+              4
+            ]
+          }
+        ]
+      },
+      "choix": [
+        {
+          "phrase": {
+            "arabe": "متشرفين!",
+            "latin": "metcherrfin!",
+            "francais": "Enchanté !",
+            "audio": null,
+            "segments": [
+              {
+                "arabe": "متشرفين",
+                "latin": "metcherrfin",
+                "mot_id": "a1-01-metcherrfin",
+                "nature": "expression",
+                "glose": "enchanté",
+                "francais_indices": [
+                  0
+                ]
+              }
+            ]
+          },
+          "suivant": "fin-reussie"
+        },
+        {
+          "phrase": {
+            "arabe": "بسلامة!",
+            "latin": "bslama!",
+            "francais": "Au revoir !",
+            "audio": null,
+            "segments": [
+              {
+                "arabe": "بسلامة",
+                "latin": "bslama",
+                "mot_id": "a1-01-bslama",
+                "nature": "expression",
+                "glose": "au revoir",
+                "francais_indices": [
+                  0,
+                  1
+                ]
+              }
+            ]
+          },
+          "suivant": "fin-seche"
+        }
+      ],
+      "fin": null
+    },
+    {
+      "id": "origine",
+      "personnage": "Salma",
+      "replique": {
+        "arabe": "أنا سلمى، متشرفين! منين نتا؟",
+        "latin": "ana salma, metcherrfin! mnin nta?",
+        "francais": "Moi, c’est Salma, enchantée ! D’où es-tu ?",
+        "audio": null,
+        "segments": [
+          {
+            "arabe": "أنا",
+            "latin": "ana",
+            "mot_id": "a1-01-ana",
+            "nature": "pronom",
+            "glose": "moi, je",
+            "francais_indices": [
+              0,
+              1,
+              2
+            ]
+          },
+          {
+            "arabe": "سلمى",
+            "latin": "salma",
+            "mot_id": null,
+            "nature": "nom",
+            "glose": "Salma",
+            "francais_indices": [
+              3
+            ]
+          },
+          {
+            "arabe": "متشرفين",
+            "latin": "metcherrfin",
+            "mot_id": "a1-01-metcherrfin",
+            "nature": "expression",
+            "glose": "enchanté",
+            "francais_indices": [
+              4
+            ]
+          },
+          {
+            "arabe": "منين",
+            "latin": "mnin",
+            "mot_id": "a1-01-mnin",
+            "nature": "interrogatif",
+            "glose": "d’où",
+            "francais_indices": [
+              5,
+              6
+            ]
+          },
+          {
+            "arabe": "نتا",
+            "latin": "nta",
+            "mot_id": "a1-01-nta",
+            "nature": "pronom",
+            "glose": "toi, à un homme",
+            "francais_indices": [
+              7
+            ]
+          }
+        ]
+      },
+      "choix": [
+        {
+          "phrase": {
+            "arabe": "أنا من فرنسا.",
+            "latin": "ana men fransa.",
+            "francais": "Je suis de France.",
+            "audio": null,
+            "segments": [
+              {
+                "arabe": "أنا",
+                "latin": "ana",
+                "mot_id": "a1-01-ana",
+                "nature": "pronom",
+                "glose": "moi, je",
+                "francais_indices": [
+                  0
+                ]
+              },
+              {
+                "arabe": "من",
+                "latin": "men",
+                "mot_id": "a1-01-men",
+                "nature": "preposition",
+                "glose": "de",
+                "francais_indices": [
+                  2
+                ]
+              },
+              {
+                "arabe": "فرنسا",
+                "latin": "fransa",
+                "mot_id": null,
+                "nature": "nom",
+                "glose": "la France",
+                "francais_indices": [
+                  3
+                ]
+              }
+            ]
+          },
+          "suivant": "fin-reussie"
+        },
+        {
+          "phrase": {
+            "arabe": "بسلامة!",
+            "latin": "bslama!",
+            "francais": "Au revoir !",
+            "audio": null,
+            "segments": [
+              {
+                "arabe": "بسلامة",
+                "latin": "bslama",
+                "mot_id": "a1-01-bslama",
+                "nature": "expression",
+                "glose": "au revoir",
+                "francais_indices": [
+                  0,
+                  1
+                ]
+              }
+            ]
+          },
+          "suivant": "fin-seche"
+        }
+      ],
+      "fin": null
+    },
+    {
+      "id": "fin-reussie",
+      "personnage": "Salma",
+      "replique": {
+        "arabe": "مرحبا بيك!",
+        "latin": "mer7ba bik!",
+        "francais": "Bienvenue à toi !",
+        "audio": null,
+        "segments": [
+          {
+            "arabe": "مرحبا",
+            "latin": "mer7ba",
+            "mot_id": null,
+            "nature": "expression",
+            "glose": "bienvenue",
+            "francais_indices": [
+              0
+            ]
+          },
+          {
+            "arabe": "بيك",
+            "latin": "bik",
+            "mot_id": null,
+            "nature": "pronom",
+            "parties": [
+              {
+                "latin": "bi",
+                "arabe": "بي",
+                "role": "preposition",
+                "nature": "preposition"
+              },
+              {
+                "latin": "k",
+                "arabe": "ك",
+                "role": "pronom"
+              }
+            ],
+            "glose": "à toi",
+            "francais_indices": [
+              1,
+              2
+            ]
+          }
+        ]
+      },
+      "choix": [],
+      "fin": {
+        "type": "reussie",
+        "explication": "Tu as salué, donné ton nom et ton origine, et parlé à Salma au féminin."
+      }
+    },
+    {
+      "id": "fin-seche",
+      "personnage": "Salma",
+      "replique": {
+        "arabe": "بسلامة!",
+        "latin": "bslama!",
+        "francais": "Au revoir !",
+        "audio": null,
+        "segments": [
+          {
+            "arabe": "بسلامة",
+            "latin": "bslama",
+            "mot_id": "a1-01-bslama",
+            "nature": "expression",
+            "glose": "au revoir",
+            "francais_indices": [
+              0,
+              1
+            ]
+          }
+        ]
+      },
+      "choix": [],
+      "fin": {
+        "type": "maladroite",
+        "explication": "Partir sans répondre paraît froid. Réponds d’abord, puis dis « metcherrfin » avant « bslama »."
+      }
+    }
+  ],
+  "source": {
+    "type": "modele",
+    "ref": null
+  },
+  "doute": null,
+  "review_status": "a_relire"
+}

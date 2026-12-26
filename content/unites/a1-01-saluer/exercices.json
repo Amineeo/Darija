@@ -1,0 +1,5826 @@
+[
+  {
+    "id": "a1-01-l1-ex1",
+    "type": "qcm",
+    "consigne": "Choisir la bonne traduction",
+    "explication": "« labas » répond à « labas ? », et « l7emdoullah » ajoute « Dieu merci ».",
+    "cibles": [
+      {
+        "sorte": "mot",
+        "id": "a1-01-labas"
+      },
+      {
+        "sorte": "mot",
+        "id": "a1-01-l7emdoullah"
+      }
+    ],
+    "erreur_visee": "vocabulaire",
+    "phrase": {
+      "arabe": "لاباس، الحمد لله.",
+      "latin": "labas, l7emdoullah.",
+      "francais": "Ça va, Dieu merci.",
+      "audio": null,
+      "segments": [
+        {
+          "arabe": "لاباس",
+          "latin": "labas",
+          "mot_id": "a1-01-labas",
+          "nature": "expression",
+          "glose": "ça va",
+          "francais_indices": [
+            0,
+            1
+          ]
+        },
+        {
+          "arabe": "الحمد لله",
+          "latin": "l7emdoullah",
+          "mot_id": "a1-01-l7emdoullah",
+          "nature": "expression",
+          "glose": "Dieu merci",
+          "francais_indices": [
+            2,
+            3
+          ]
+        }
+      ]
+    },
+    "choix": [
+      "Ça va, Dieu merci.",
+      "Salut, et toi ?",
+      "Et toi, ça va ?"
+    ],
+    "bonne": 0,
+    "source": {
+      "type": "modele",
+      "ref": null
+    },
+    "doute": null,
+    "review_status": "a_relire"
+  },
+  {
+    "id": "a1-01-l1-ex2",
+    "type": "trou",
+    "consigne": "Compléter la phrase",
+    "explication": "Youssef est un homme : on lui dit nta. À une femme, on dirait nti.",
+    "cibles": [
+      {
+        "sorte": "notion",
+        "id": "notion-pronoms"
+      }
+    ],
+    "erreur_visee": "accord",
+    "phrase": {
+      "arabe": "و نتا، لاباس؟",
+      "latin": "w nta, labas?",
+      "francais": "Et toi, ça va ? (à Youssef)",
+      "audio": null,
+      "segments": [
+        {
+          "arabe": "و",
+          "latin": "w",
+          "mot_id": "a1-01-w",
+          "nature": "connecteur",
+          "glose": "et",
+          "francais_indices": [
+            0
+          ]
+        },
+        {
+          "arabe": "نتا",
+          "latin": "nta",
+          "mot_id": "a1-01-nta",
+          "nature": "pronom",
+          "glose": "toi, à un homme",
+          "francais_indices": [
+            1
+          ]
+        },
+        {
+          "arabe": "لاباس",
+          "latin": "labas",
+          "mot_id": "a1-01-labas",
+          "nature": "expression",
+          "glose": "ça va",
+          "francais_indices": [
+            2,
+            3
+          ]
+        }
+      ]
+    },
+    "segment": 1,
+    "distracteurs": [
+      {
+        "arabe": "نتي",
+        "latin": "nti"
+      },
+      {
+        "arabe": "سلام",
+        "latin": "salam"
+      }
+    ],
+    "source": {
+      "type": "modele",
+      "ref": null
+    },
+    "doute": null,
+    "review_status": "a_relire"
+  },
+  {
+    "id": "a1-01-l1-ex3",
+    "type": "trou",
+    "consigne": "Compléter la phrase",
+    "explication": "Salma est une femme : on lui dit nti. nta s’adresse à un homme.",
+    "cibles": [
+      {
+        "sorte": "notion",
+        "id": "notion-pronoms"
+      }
+    ],
+    "erreur_visee": "accord",
+    "phrase": {
+      "arabe": "و نتي، لاباس؟",
+      "latin": "w nti, labas?",
+      "francais": "Et toi, ça va ? (à Salma)",
+      "audio": null,
+      "segments": [
+        {
+          "arabe": "و",
+          "latin": "w",
+          "mot_id": "a1-01-w",
+          "nature": "connecteur",
+          "glose": "et",
+          "francais_indices": [
+            0
+          ]
+        },
+        {
+          "arabe": "نتي",
+          "latin": "nti",
+          "mot_id": "a1-01-nti",
+          "nature": "pronom",
+          "glose": "toi, à une femme",
+          "francais_indices": [
+            1
+          ]
+        },
+        {
+          "arabe": "لاباس",
+          "latin": "labas",
+          "mot_id": "a1-01-labas",
+          "nature": "expression",
+          "glose": "ça va",
+          "francais_indices": [
+            2,
+            3
+          ]
+        }
+      ]
+    },
+    "segment": 1,
+    "distracteurs": [
+      {
+        "arabe": "نتا",
+        "latin": "nta"
+      },
+      {
+        "arabe": "سلام",
+        "latin": "salam"
+      }
+    ],
+    "source": {
+      "type": "modele",
+      "ref": null
+    },
+    "doute": null,
+    "review_status": "a_relire"
+  },
+  {
+    "id": "a1-01-l1-ex4",
+    "type": "ordre",
+    "consigne": "Remettre la phrase en ordre",
+    "explication": "On répond d’abord, puis on relance avec « w nta? ».",
+    "cibles": [
+      {
+        "sorte": "mot",
+        "id": "a1-01-l7emdoullah"
+      },
+      {
+        "sorte": "mot",
+        "id": "a1-01-w"
+      }
+    ],
+    "erreur_visee": "ordre",
+    "phrase": {
+      "arabe": "لاباس، الحمد لله. و نتا؟",
+      "latin": "labas, l7emdoullah. w nta?",
+      "francais": "Ça va, Dieu merci. Et toi ?",
+      "audio": null,
+      "segments": [
+        {
+          "arabe": "لاباس",
+          "latin": "labas",
+          "mot_id": "a1-01-labas",
+          "nature": "expression",
+          "glose": "ça va",
+          "francais_indices": [
+            0,
+            1
+          ]
+        },
+        {
+          "arabe": "الحمد لله",
+          "latin": "l7emdoullah",
+          "mot_id": "a1-01-l7emdoullah",
+          "nature": "expression",
+          "glose": "Dieu merci",
+          "francais_indices": [
+            2,
+            3
+          ]
+        },
+        {
+          "arabe": "و",
+          "latin": "w",
+          "mot_id": "a1-01-w",
+          "nature": "connecteur",
+          "glose": "et",
+          "francais_indices": [
+            4
+          ]
+        },
+        {
+          "arabe": "نتا",
+          "latin": "nta",
+          "mot_id": "a1-01-nta",
+          "nature": "pronom",
+          "glose": "toi, à un homme",
+          "francais_indices": [
+            5
+          ]
+        }
+      ]
+    },
+    "autres_ordres": [
+      [
+        1,
+        0,
+        2,
+        3
+      ]
+    ],
+    "source": {
+      "type": "modele",
+      "ref": null
+    },
+    "doute": null,
+    "review_status": "a_relire"
+  },
+  {
+    "id": "a1-01-l1-ex5",
+    "type": "transformation",
+    "consigne": "Dire la même chose à une femme",
+    "explication": "Seul le pronom change : nta devient nti.",
+    "cibles": [
+      {
+        "sorte": "notion",
+        "id": "notion-pronoms"
+      }
+    ],
+    "erreur_visee": "accord",
+    "depart": {
+      "arabe": "لاباس، و نتا؟",
+      "latin": "labas, w nta?",
+      "francais": "Ça va, et toi ?",
+      "audio": null,
+      "segments": [
+        {
+          "arabe": "لاباس",
+          "latin": "labas",
+          "mot_id": "a1-01-labas",
+          "nature": "expression",
+          "glose": "ça va",
+          "francais_indices": [
+            0,
+            1
+          ]
+        },
+        {
+          "arabe": "و",
+          "latin": "w",
+          "mot_id": "a1-01-w",
+          "nature": "connecteur",
+          "glose": "et",
+          "francais_indices": [
+            2
+          ]
+        },
+        {
+          "arabe": "نتا",
+          "latin": "nta",
+          "mot_id": "a1-01-nta",
+          "nature": "pronom",
+          "glose": "toi, à un homme",
+          "francais_indices": [
+            3
+          ]
+        }
+      ]
+    },
+    "reponses": [
+      {
+        "arabe": "لاباس، و نتي؟",
+        "latin": "labas, w nti?",
+        "francais": "Ça va, et toi ? (à une femme)",
+        "audio": null,
+        "segments": [
+          {
+            "arabe": "لاباس",
+            "latin": "labas",
+            "mot_id": "a1-01-labas",
+            "nature": "expression",
+            "glose": "ça va",
+            "francais_indices": [
+              0,
+              1
+            ]
+          },
+          {
+            "arabe": "و",
+            "latin": "w",
+            "mot_id": "a1-01-w",
+            "nature": "connecteur",
+            "glose": "et",
+            "francais_indices": [
+              2
+            ]
+          },
+          {
+            "arabe": "نتي",
+            "latin": "nti",
+            "mot_id": "a1-01-nti",
+            "nature": "pronom",
+            "glose": "toi, à une femme",
+            "francais_indices": [
+              3
+            ]
+          }
+        ]
+      }
+    ],
+    "source": {
+      "type": "modele",
+      "ref": null
+    },
+    "doute": null,
+    "review_status": "a_relire"
+  },
+  {
+    "id": "a1-01-l1-ex6",
+    "type": "saisie",
+    "consigne": "Écrire en darija",
+    "explication": "Deux mots suffisent : salam, puis labas avec la voix qui monte.",
+    "cibles": [
+      {
+        "sorte": "mot",
+        "id": "a1-01-salam"
+      },
+      {
+        "sorte": "mot",
+        "id": "a1-01-labas"
+      }
+    ],
+    "erreur_visee": "vocabulaire",
+    "enonce": "Avec deux mots de la leçon, salue Youssef et demande-lui si ça va.",
+    "reponses": [
+      {
+        "arabe": "سلام، لاباس؟",
+        "latin": "salam, labas?",
+        "francais": "Salut, ça va ?",
+        "audio": null,
+        "segments": [
+          {
+            "arabe": "سلام",
+            "latin": "salam",
+            "mot_id": "a1-01-salam",
+            "nature": "expression",
+            "glose": "salut",
+            "francais_indices": [
+              0
+            ]
+          },
+          {
+            "arabe": "لاباس",
+            "latin": "labas",
+            "mot_id": "a1-01-labas",
+            "nature": "expression",
+            "glose": "ça va",
+            "francais_indices": [
+              1,
+              2
+            ]
+          }
+        ]
+      }
+    ],
+    "source": {
+      "type": "modele",
+      "ref": null
+    },
+    "doute": null,
+    "review_status": "a_relire"
+  },
+  {
+    "id": "a1-01-l1-ex7",
+    "type": "saisie",
+    "consigne": "Écrire en darija",
+    "explication": "w veut dire « et ». À une femme, toi se dit nti.",
+    "cibles": [
+      {
+        "sorte": "notion",
+        "id": "notion-pronoms"
+      },
+      {
+        "sorte": "mot",
+        "id": "a1-01-w"
+      },
+      {
+        "sorte": "mot",
+        "id": "a1-01-nti"
+      }
+    ],
+    "erreur_visee": "accord",
+    "enonce": "Demande « Et toi ? » à Salma.",
+    "reponses": [
+      {
+        "arabe": "و نتي؟",
+        "latin": "w nti?",
+        "francais": "Et toi ? (à une femme)",
+        "audio": null,
+        "segments": [
+          {
+            "arabe": "و",
+            "latin": "w",
+            "mot_id": "a1-01-w",
+            "nature": "connecteur",
+            "glose": "et",
+            "francais_indices": [
+              0
+            ]
+          },
+          {
+            "arabe": "نتي",
+            "latin": "nti",
+            "mot_id": "a1-01-nti",
+            "nature": "pronom",
+            "glose": "toi, à une femme",
+            "francais_indices": [
+              1
+            ]
+          }
+        ]
+      }
+    ],
+    "source": {
+      "type": "modele",
+      "ref": null
+    },
+    "doute": null,
+    "review_status": "a_relire"
+  },
+  {
+    "id": "a1-01-l1-ex8",
+    "type": "replique",
+    "consigne": "Choisir la bonne réponse",
+    "explication": "On répond d’abord, puis on demande des nouvelles de l’autre.",
+    "cibles": [
+      {
+        "sorte": "notion",
+        "id": "notion-pronoms"
+      },
+      {
+        "sorte": "mot",
+        "id": "a1-01-l7emdoullah"
+      }
+    ],
+    "erreur_visee": "accord",
+    "contexte": "Youssef entre dans la cuisine et te dit : « salam! labas? »",
+    "choix": [
+      {
+        "phrase": {
+          "arabe": "لاباس، الحمد لله. و نتا؟",
+          "latin": "labas, l7emdoullah. w nta?",
+          "francais": "Ça va, Dieu merci. Et toi ?",
+          "audio": null,
+          "segments": [
+            {
+              "arabe": "لاباس",
+              "latin": "labas",
+              "mot_id": "a1-01-labas",
+              "nature": "expression",
+              "glose": "ça va",
+              "francais_indices": [
+                0,
+                1
+              ]
+            },
+            {
+              "arabe": "الحمد لله",
+              "latin": "l7emdoullah",
+              "mot_id": "a1-01-l7emdoullah",
+              "nature": "expression",
+              "glose": "Dieu merci",
+              "francais_indices": [
+                2,
+                3
+              ]
+            },
+            {
+              "arabe": "و",
+              "latin": "w",
+              "mot_id": "a1-01-w",
+              "nature": "connecteur",
+              "glose": "et",
+              "francais_indices": [
+                4
+              ]
+            },
+            {
+              "arabe": "نتا",
+              "latin": "nta",
+              "mot_id": "a1-01-nta",
+              "nature": "pronom",
+              "glose": "toi, à un homme",
+              "francais_indices": [
+                5
+              ]
+            }
+          ]
+        },
+        "correcte": true,
+        "explication": "Tu réponds, puis tu relances : c’est la réponse attendue."
+      },
+      {
+        "phrase": {
+          "arabe": "لاباس، الحمد لله. و نتي؟",
+          "latin": "labas, l7emdoullah. w nti?",
+          "francais": "Ça va, Dieu merci. Et toi ? (à une femme)",
+          "audio": null,
+          "segments": [
+            {
+              "arabe": "لاباس",
+              "latin": "labas",
+              "mot_id": "a1-01-labas",
+              "nature": "expression",
+              "glose": "ça va",
+              "francais_indices": [
+                0,
+                1
+              ]
+            },
+            {
+              "arabe": "الحمد لله",
+              "latin": "l7emdoullah",
+              "mot_id": "a1-01-l7emdoullah",
+              "nature": "expression",
+              "glose": "Dieu merci",
+              "francais_indices": [
+                2,
+                3
+              ]
+            },
+            {
+              "arabe": "و",
+              "latin": "w",
+              "mot_id": "a1-01-w",
+              "nature": "connecteur",
+              "glose": "et",
+              "francais_indices": [
+                4
+              ]
+            },
+            {
+              "arabe": "نتي",
+              "latin": "nti",
+              "mot_id": "a1-01-nti",
+              "nature": "pronom",
+              "glose": "toi, à une femme",
+              "francais_indices": [
+                5
+              ]
+            }
+          ]
+        },
+        "correcte": false,
+        "explication": "nti s’adresse à une femme. Youssef est un homme."
+      },
+      {
+        "phrase": {
+          "arabe": "سلام، سلام.",
+          "latin": "salam, salam.",
+          "francais": "Salut, salut.",
+          "audio": null,
+          "segments": [
+            {
+              "arabe": "سلام",
+              "latin": "salam",
+              "mot_id": "a1-01-salam",
+              "nature": "expression",
+              "glose": "salut",
+              "francais_indices": [
+                0
+              ]
+            },
+            {
+              "arabe": "سلام",
+              "latin": "salam",
+              "mot_id": "a1-01-salam",
+              "nature": "expression",
+              "glose": "salut",
+              "francais_indices": [
+                1
+              ]
+            }
+          ]
+        },
+        "correcte": false,
+        "explication": "Tu salues, mais tu ne réponds pas à sa question."
+      }
+    ],
+    "source": {
+      "type": "modele",
+      "ref": null
+    },
+    "doute": null,
+    "review_status": "a_relire"
+  },
+  {
+    "id": "a1-01-l1-ex9",
+    "type": "saisie",
+    "consigne": "Écrire en darija",
+    "explication": "C’est l’échange de base, à dire à toute heure.",
+    "cibles": [
+      {
+        "sorte": "mot",
+        "id": "a1-01-labas"
+      },
+      {
+        "sorte": "mot",
+        "id": "a1-01-l7emdoullah"
+      },
+      {
+        "sorte": "mot",
+        "id": "a1-01-nta"
+      }
+    ],
+    "erreur_visee": "vocabulaire",
+    "enonce": "Youssef te demande « labas? ». Réponds que ça va, Dieu merci, et retourne-lui la question.",
+    "reponses": [
+      {
+        "arabe": "لاباس، الحمد لله. و نتا؟",
+        "latin": "labas, l7emdoullah. w nta?",
+        "francais": "Ça va, Dieu merci. Et toi ?",
+        "audio": null,
+        "segments": [
+          {
+            "arabe": "لاباس",
+            "latin": "labas",
+            "mot_id": "a1-01-labas",
+            "nature": "expression",
+            "glose": "ça va",
+            "francais_indices": [
+              0,
+              1
+            ]
+          },
+          {
+            "arabe": "الحمد لله",
+            "latin": "l7emdoullah",
+            "mot_id": "a1-01-l7emdoullah",
+            "nature": "expression",
+            "glose": "Dieu merci",
+            "francais_indices": [
+              2,
+              3
+            ]
+          },
+          {
+            "arabe": "و",
+            "latin": "w",
+            "mot_id": "a1-01-w",
+            "nature": "connecteur",
+            "glose": "et",
+            "francais_indices": [
+              4
+            ]
+          },
+          {
+            "arabe": "نتا",
+            "latin": "nta",
+            "mot_id": "a1-01-nta",
+            "nature": "pronom",
+            "glose": "toi, à un homme",
+            "francais_indices": [
+              5
+            ]
+          }
+        ]
+      }
+    ],
+    "source": {
+      "type": "modele",
+      "ref": null
+    },
+    "doute": null,
+    "review_status": "a_relire"
+  },
+  {
+    "id": "a1-01-l2-ex1",
+    "type": "qcm",
+    "consigne": "Choisir la bonne traduction",
+    "explication": "Mot à mot : « quoi, ton nom ? ». La terminaison -ek veut dire « ton ».",
+    "cibles": [
+      {
+        "sorte": "mot",
+        "id": "a1-01-chnou"
+      },
+      {
+        "sorte": "mot",
+        "id": "a1-01-smiya"
+      }
+    ],
+    "erreur_visee": "vocabulaire",
+    "phrase": {
+      "arabe": "شنو سميتك؟",
+      "latin": "chnou smitek?",
+      "francais": "Comment tu t’appelles ?",
+      "audio": null,
+      "segments": [
+        {
+          "arabe": "شنو",
+          "latin": "chnou",
+          "mot_id": "a1-01-chnou",
+          "nature": "interrogatif",
+          "glose": "quoi",
+          "francais_indices": []
+        },
+        {
+          "arabe": "سميتك",
+          "latin": "smitek",
+          "mot_id": "a1-01-smiya",
+          "nature": "nom",
+          "parties": [
+            {
+              "latin": "smit",
+              "arabe": "سميت",
+              "role": "radical"
+            },
+            {
+              "latin": "ek",
+              "arabe": "ك",
+              "role": "pronom",
+              "nature": "pronom"
+            }
+          ],
+          "glose": "ton nom",
+          "francais_indices": [
+            0,
+            1,
+            2,
+            3
+          ]
+        }
+      ]
+    },
+    "choix": [
+      "Comment tu t’appelles ?",
+      "Qui est-ce ?",
+      "Je m’appelle Adam."
+    ],
+    "bonne": 0,
+    "source": {
+      "type": "modele",
+      "ref": null
+    },
+    "doute": null,
+    "review_status": "a_relire"
+  },
+  {
+    "id": "a1-01-l2-ex2",
+    "type": "trou",
+    "consigne": "Compléter la phrase",
+    "explication": "smiti veut dire « mon nom » ; smitek veut dire « ton nom ».",
+    "cibles": [
+      {
+        "sorte": "mot",
+        "id": "a1-01-smiya"
+      }
+    ],
+    "erreur_visee": "personne",
+    "phrase": {
+      "arabe": "سميتي آدم.",
+      "latin": "smiti adam.",
+      "francais": "Je m’appelle Adam.",
+      "audio": null,
+      "segments": [
+        {
+          "arabe": "سميتي",
+          "latin": "smiti",
+          "mot_id": "a1-01-smiya",
+          "nature": "nom",
+          "parties": [
+            {
+              "latin": "smit",
+              "arabe": "سميت",
+              "role": "radical"
+            },
+            {
+              "latin": "i",
+              "arabe": "ي",
+              "role": "pronom",
+              "nature": "pronom"
+            }
+          ],
+          "glose": "mon nom",
+          "francais_indices": [
+            0,
+            1,
+            2
+          ]
+        },
+        {
+          "arabe": "آدم",
+          "latin": "adam",
+          "mot_id": null,
+          "nature": "nom",
+          "glose": "Adam",
+          "francais_indices": [
+            3
+          ]
+        }
+      ]
+    },
+    "segment": 0,
+    "distracteurs": [
+      {
+        "arabe": "سميتك",
+        "latin": "smitek"
+      },
+      {
+        "arabe": "شنو",
+        "latin": "chnou"
+      }
+    ],
+    "source": {
+      "type": "modele",
+      "ref": null
+    },
+    "doute": null,
+    "review_status": "a_relire"
+  },
+  {
+    "id": "a1-01-l2-ex3",
+    "type": "trou",
+    "consigne": "Compléter la phrase",
+    "explication": "chkoun demande « qui », chnou demande « quoi ».",
+    "cibles": [
+      {
+        "sorte": "mot",
+        "id": "a1-01-chkoun"
+      }
+    ],
+    "erreur_visee": "vocabulaire",
+    "phrase": {
+      "arabe": "شكون نتا؟",
+      "latin": "chkoun nta?",
+      "francais": "Qui es-tu ?",
+      "audio": null,
+      "segments": [
+        {
+          "arabe": "شكون",
+          "latin": "chkoun",
+          "mot_id": "a1-01-chkoun",
+          "nature": "interrogatif",
+          "glose": "qui",
+          "francais_indices": [
+            0
+          ]
+        },
+        {
+          "arabe": "نتا",
+          "latin": "nta",
+          "mot_id": "a1-01-nta",
+          "nature": "pronom",
+          "glose": "toi, à un homme",
+          "francais_indices": [
+            1
+          ]
+        }
+      ]
+    },
+    "segment": 0,
+    "distracteurs": [
+      {
+        "arabe": "شنو",
+        "latin": "chnou"
+      },
+      {
+        "arabe": "لاباس",
+        "latin": "labas"
+      }
+    ],
+    "source": {
+      "type": "modele",
+      "ref": null
+    },
+    "doute": null,
+    "review_status": "a_relire"
+  },
+  {
+    "id": "a1-01-l2-ex4",
+    "type": "ordre",
+    "consigne": "Remettre la phrase en ordre",
+    "explication": "ana, puis le prénom : aucun mot ne traduit « suis ».",
+    "cibles": [
+      {
+        "sorte": "notion",
+        "id": "notion-phrase-sans-etre"
+      },
+      {
+        "sorte": "mot",
+        "id": "a1-01-ana"
+      }
+    ],
+    "erreur_visee": "ordre",
+    "phrase": {
+      "arabe": "أنا آدم، و نتا؟",
+      "latin": "ana adam, w nta?",
+      "francais": "Je suis Adam, et toi ?",
+      "audio": null,
+      "segments": [
+        {
+          "arabe": "أنا",
+          "latin": "ana",
+          "mot_id": "a1-01-ana",
+          "nature": "pronom",
+          "glose": "moi, je",
+          "francais_indices": [
+            0
+          ]
+        },
+        {
+          "arabe": "آدم",
+          "latin": "adam",
+          "mot_id": null,
+          "nature": "nom",
+          "glose": "Adam",
+          "francais_indices": [
+            2
+          ]
+        },
+        {
+          "arabe": "و",
+          "latin": "w",
+          "mot_id": "a1-01-w",
+          "nature": "connecteur",
+          "glose": "et",
+          "francais_indices": [
+            3
+          ]
+        },
+        {
+          "arabe": "نتا",
+          "latin": "nta",
+          "mot_id": "a1-01-nta",
+          "nature": "pronom",
+          "glose": "toi, à un homme",
+          "francais_indices": [
+            4
+          ]
+        }
+      ]
+    },
+    "autres_ordres": [],
+    "source": {
+      "type": "modele",
+      "ref": null
+    },
+    "doute": null,
+    "review_status": "a_relire"
+  },
+  {
+    "id": "a1-01-l2-ex5",
+    "type": "transformation",
+    "consigne": "Poser la même question à une femme",
+    "explication": "chkoun ne change pas ; nta devient nti.",
+    "cibles": [
+      {
+        "sorte": "notion",
+        "id": "notion-pronoms"
+      }
+    ],
+    "erreur_visee": "accord",
+    "depart": {
+      "arabe": "شكون نتا؟",
+      "latin": "chkoun nta?",
+      "francais": "Qui es-tu ?",
+      "audio": null,
+      "segments": [
+        {
+          "arabe": "شكون",
+          "latin": "chkoun",
+          "mot_id": "a1-01-chkoun",
+          "nature": "interrogatif",
+          "glose": "qui",
+          "francais_indices": [
+            0
+          ]
+        },
+        {
+          "arabe": "نتا",
+          "latin": "nta",
+          "mot_id": "a1-01-nta",
+          "nature": "pronom",
+          "glose": "toi, à un homme",
+          "francais_indices": [
+            1
+          ]
+        }
+      ]
+    },
+    "reponses": [
+      {
+        "arabe": "شكون نتي؟",
+        "latin": "chkoun nti?",
+        "francais": "Qui es-tu ? (à une femme)",
+        "audio": null,
+        "segments": [
+          {
+            "arabe": "شكون",
+            "latin": "chkoun",
+            "mot_id": "a1-01-chkoun",
+            "nature": "interrogatif",
+            "glose": "qui",
+            "francais_indices": [
+              0
+            ]
+          },
+          {
+            "arabe": "نتي",
+            "latin": "nti",
+            "mot_id": "a1-01-nti",
+            "nature": "pronom",
+            "glose": "toi, à une femme",
+            "francais_indices": [
+              1
+            ]
+          }
+        ]
+      }
+    ],
+    "source": {
+      "type": "modele",
+      "ref": null
+    },
+    "doute": null,
+    "review_status": "a_relire"
+  },
+  {
+    "id": "a1-01-l2-ex6",
+    "type": "qcm",
+    "consigne": "Choisir la bonne traduction",
+    "explication": "ana, c’est la personne qui parle. metcherrfin se dit en faisant connaissance.",
+    "cibles": [
+      {
+        "sorte": "notion",
+        "id": "notion-phrase-sans-etre"
+      },
+      {
+        "sorte": "mot",
+        "id": "a1-01-metcherrfin"
+      }
+    ],
+    "erreur_visee": "vocabulaire",
+    "phrase": {
+      "arabe": "أنا سلمى، متشرفين!",
+      "latin": "ana salma, metcherrfin!",
+      "francais": "Je suis Salma, enchantée !",
+      "audio": null,
+      "segments": [
+        {
+          "arabe": "أنا",
+          "latin": "ana",
+          "mot_id": "a1-01-ana",
+          "nature": "pronom",
+          "glose": "moi, je",
+          "francais_indices": [
+            0
+          ]
+        },
+        {
+          "arabe": "سلمى",
+          "latin": "salma",
+          "mot_id": null,
+          "nature": "nom",
+          "glose": "Salma",
+          "francais_indices": [
+            2
+          ]
+        },
+        {
+          "arabe": "متشرفين",
+          "latin": "metcherrfin",
+          "mot_id": "a1-01-metcherrfin",
+          "nature": "expression",
+          "glose": "enchanté",
+          "francais_indices": [
+            3
+          ]
+        }
+      ]
+    },
+    "choix": [
+      "Je suis Salma, enchantée !",
+      "Je suis Salma, au revoir !",
+      "Tu es Salma, enchanté !"
+    ],
+    "bonne": 0,
+    "source": {
+      "type": "modele",
+      "ref": null
+    },
+    "doute": null,
+    "review_status": "a_relire"
+  },
+  {
+    "id": "a1-01-l2-ex7",
+    "type": "saisie",
+    "consigne": "Écrire en darija",
+    "explication": "« smiti Adam » et « ana Adam » conviennent. Ni l’un ni l’autre ne contient de verbe.",
+    "cibles": [
+      {
+        "sorte": "notion",
+        "id": "notion-phrase-sans-etre"
+      }
+    ],
+    "erreur_visee": "vocabulaire",
+    "enonce": "Tu es Adam. Présente-toi.",
+    "reponses": [
+      {
+        "arabe": "سميتي آدم.",
+        "latin": "smiti adam.",
+        "francais": "Je m’appelle Adam.",
+        "audio": null,
+        "segments": [
+          {
+            "arabe": "سميتي",
+            "latin": "smiti",
+            "mot_id": "a1-01-smiya",
+            "nature": "nom",
+            "parties": [
+              {
+                "latin": "smit",
+                "arabe": "سميت",
+                "role": "radical"
+              },
+              {
+                "latin": "i",
+                "arabe": "ي",
+                "role": "pronom",
+                "nature": "pronom"
+              }
+            ],
+            "glose": "mon nom",
+            "francais_indices": [
+              0,
+              1,
+              2
+            ]
+          },
+          {
+            "arabe": "آدم",
+            "latin": "adam",
+            "mot_id": null,
+            "nature": "nom",
+            "glose": "Adam",
+            "francais_indices": [
+              3
+            ]
+          }
+        ]
+      },
+      {
+        "arabe": "أنا آدم.",
+        "latin": "ana adam.",
+        "francais": "Je suis Adam.",
+        "audio": null,
+        "segments": [
+          {
+            "arabe": "أنا",
+            "latin": "ana",
+            "mot_id": "a1-01-ana",
+            "nature": "pronom",
+            "glose": "moi, je",
+            "francais_indices": [
+              0
+            ]
+          },
+          {
+            "arabe": "آدم",
+            "latin": "adam",
+            "mot_id": null,
+            "nature": "nom",
+            "glose": "Adam",
+            "francais_indices": [
+              2
+            ]
+          }
+        ]
+      },
+      {
+        "arabe": "أنا سميتي آدم.",
+        "latin": "ana smiti adam.",
+        "francais": "Moi, je m’appelle Adam.",
+        "audio": null,
+        "segments": [
+          {
+            "arabe": "أنا",
+            "latin": "ana",
+            "mot_id": "a1-01-ana",
+            "nature": "pronom",
+            "glose": "moi, je",
+            "francais_indices": [
+              0
+            ]
+          },
+          {
+            "arabe": "سميتي",
+            "latin": "smiti",
+            "mot_id": "a1-01-smiya",
+            "nature": "nom",
+            "parties": [
+              {
+                "latin": "smit",
+                "arabe": "سميت",
+                "role": "radical"
+              },
+              {
+                "latin": "i",
+                "arabe": "ي",
+                "role": "pronom",
+                "nature": "pronom"
+              }
+            ],
+            "glose": "mon nom",
+            "francais_indices": [
+              1,
+              2,
+              3
+            ]
+          },
+          {
+            "arabe": "آدم",
+            "latin": "adam",
+            "mot_id": null,
+            "nature": "nom",
+            "glose": "Adam",
+            "francais_indices": [
+              4
+            ]
+          }
+        ]
+      }
+    ],
+    "source": {
+      "type": "modele",
+      "ref": null
+    },
+    "doute": null,
+    "review_status": "a_relire"
+  },
+  {
+    "id": "a1-01-l2-ex8",
+    "type": "saisie",
+    "consigne": "Écrire en darija",
+    "explication": "chnou, « quoi », puis smitek, « ton nom ».",
+    "cibles": [
+      {
+        "sorte": "mot",
+        "id": "a1-01-chnou"
+      },
+      {
+        "sorte": "mot",
+        "id": "a1-01-smiya"
+      }
+    ],
+    "erreur_visee": "vocabulaire",
+    "enonce": "Demande à Youssef comment il s’appelle.",
+    "reponses": [
+      {
+        "arabe": "شنو سميتك؟",
+        "latin": "chnou smitek?",
+        "francais": "Comment tu t’appelles ?",
+        "audio": null,
+        "segments": [
+          {
+            "arabe": "شنو",
+            "latin": "chnou",
+            "mot_id": "a1-01-chnou",
+            "nature": "interrogatif",
+            "glose": "quoi",
+            "francais_indices": []
+          },
+          {
+            "arabe": "سميتك",
+            "latin": "smitek",
+            "mot_id": "a1-01-smiya",
+            "nature": "nom",
+            "parties": [
+              {
+                "latin": "smit",
+                "arabe": "سميت",
+                "role": "radical"
+              },
+              {
+                "latin": "ek",
+                "arabe": "ك",
+                "role": "pronom",
+                "nature": "pronom"
+              }
+            ],
+            "glose": "ton nom",
+            "francais_indices": [
+              0,
+              1,
+              2,
+              3
+            ]
+          }
+        ]
+      },
+      {
+        "arabe": "أشنو سميتك؟",
+        "latin": "achnou smitek?",
+        "francais": "Comment tu t’appelles ?",
+        "audio": null,
+        "segments": [
+          {
+            "arabe": "أشنو",
+            "latin": "achnou",
+            "mot_id": "a1-01-chnou",
+            "nature": "interrogatif",
+            "glose": "quoi",
+            "francais_indices": []
+          },
+          {
+            "arabe": "سميتك",
+            "latin": "smitek",
+            "mot_id": "a1-01-smiya",
+            "nature": "nom",
+            "parties": [
+              {
+                "latin": "smit",
+                "arabe": "سميت",
+                "role": "radical"
+              },
+              {
+                "latin": "ek",
+                "arabe": "ك",
+                "role": "pronom",
+                "nature": "pronom"
+              }
+            ],
+            "glose": "ton nom",
+            "francais_indices": [
+              0,
+              1,
+              2,
+              3
+            ]
+          }
+        ]
+      }
+    ],
+    "source": {
+      "type": "modele",
+      "ref": null
+    },
+    "doute": null,
+    "review_status": "a_relire"
+  },
+  {
+    "id": "a1-01-l2-ex9",
+    "type": "replique",
+    "consigne": "Choisir la bonne réponse",
+    "explication": "On répond avec smiti, puis metcherrfin.",
+    "cibles": [
+      {
+        "sorte": "mot",
+        "id": "a1-01-smiya"
+      },
+      {
+        "sorte": "mot",
+        "id": "a1-01-metcherrfin"
+      }
+    ],
+    "erreur_visee": "personne",
+    "contexte": "Salma te dit : « ana Salma. w nta, chnou smitek? »",
+    "choix": [
+      {
+        "phrase": {
+          "arabe": "سميتي آدم، متشرفين!",
+          "latin": "smiti adam, metcherrfin!",
+          "francais": "Je m’appelle Adam, enchanté !",
+          "audio": null,
+          "segments": [
+            {
+              "arabe": "سميتي",
+              "latin": "smiti",
+              "mot_id": "a1-01-smiya",
+              "nature": "nom",
+              "parties": [
+                {
+                  "latin": "smit",
+                  "arabe": "سميت",
+                  "role": "radical"
+                },
+                {
+                  "latin": "i",
+                  "arabe": "ي",
+                  "role": "pronom",
+                  "nature": "pronom"
+                }
+              ],
+              "glose": "mon nom",
+              "francais_indices": [
+                0,
+                1,
+                2
+              ]
+            },
+            {
+              "arabe": "آدم",
+              "latin": "adam",
+              "mot_id": null,
+              "nature": "nom",
+              "glose": "Adam",
+              "francais_indices": [
+                3
+              ]
+            },
+            {
+              "arabe": "متشرفين",
+              "latin": "metcherrfin",
+              "mot_id": "a1-01-metcherrfin",
+              "nature": "expression",
+              "glose": "enchanté",
+              "francais_indices": [
+                4
+              ]
+            }
+          ]
+        },
+        "correcte": true,
+        "explication": "Tu donnes ton nom et tu restes poli."
+      },
+      {
+        "phrase": {
+          "arabe": "سميتك آدم، متشرفين!",
+          "latin": "smitek adam, metcherrfin!",
+          "francais": "Tu t’appelles Adam, enchanté !",
+          "audio": null,
+          "segments": [
+            {
+              "arabe": "سميتك",
+              "latin": "smitek",
+              "mot_id": "a1-01-smiya",
+              "nature": "nom",
+              "parties": [
+                {
+                  "latin": "smit",
+                  "arabe": "سميت",
+                  "role": "radical"
+                },
+                {
+                  "latin": "ek",
+                  "arabe": "ك",
+                  "role": "pronom",
+                  "nature": "pronom"
+                }
+              ],
+              "glose": "ton nom",
+              "francais_indices": [
+                0,
+                1,
+                2
+              ]
+            },
+            {
+              "arabe": "آدم",
+              "latin": "adam",
+              "mot_id": null,
+              "nature": "nom",
+              "glose": "Adam",
+              "francais_indices": [
+                3
+              ]
+            },
+            {
+              "arabe": "متشرفين",
+              "latin": "metcherrfin",
+              "mot_id": "a1-01-metcherrfin",
+              "nature": "expression",
+              "glose": "enchanté",
+              "francais_indices": [
+                4
+              ]
+            }
+          ]
+        },
+        "correcte": false,
+        "explication": "smitek veut dire « ton nom ». Pour toi, dis smiti."
+      },
+      {
+        "phrase": {
+          "arabe": "شكون نتي؟",
+          "latin": "chkoun nti?",
+          "francais": "Qui es-tu ? (à une femme)",
+          "audio": null,
+          "segments": [
+            {
+              "arabe": "شكون",
+              "latin": "chkoun",
+              "mot_id": "a1-01-chkoun",
+              "nature": "interrogatif",
+              "glose": "qui",
+              "francais_indices": [
+                0
+              ]
+            },
+            {
+              "arabe": "نتي",
+              "latin": "nti",
+              "mot_id": "a1-01-nti",
+              "nature": "pronom",
+              "glose": "toi, à une femme",
+              "francais_indices": [
+                1
+              ]
+            }
+          ]
+        },
+        "correcte": false,
+        "explication": "Elle vient de se présenter, et tu ne réponds pas."
+      }
+    ],
+    "source": {
+      "type": "modele",
+      "ref": null
+    },
+    "doute": null,
+    "review_status": "a_relire"
+  },
+  {
+    "id": "a1-01-l2-ex10",
+    "type": "saisie",
+    "consigne": "Écrire en darija",
+    "explication": "metcherrfin ne change pas selon la personne.",
+    "cibles": [
+      {
+        "sorte": "mot",
+        "id": "a1-01-metcherrfin"
+      },
+      {
+        "sorte": "mot",
+        "id": "a1-01-bslama"
+      }
+    ],
+    "erreur_visee": "vocabulaire",
+    "enonce": "La soirée se termine. Dis « Enchanté, au revoir ! »",
+    "reponses": [
+      {
+        "arabe": "متشرفين، بسلامة!",
+        "latin": "metcherrfin, bslama!",
+        "francais": "Enchanté, au revoir !",
+        "audio": null,
+        "segments": [
+          {
+            "arabe": "متشرفين",
+            "latin": "metcherrfin",
+            "mot_id": "a1-01-metcherrfin",
+            "nature": "expression",
+            "glose": "enchanté",
+            "francais_indices": [
+              0
+            ]
+          },
+          {
+            "arabe": "بسلامة",
+            "latin": "bslama",
+            "mot_id": "a1-01-bslama",
+            "nature": "expression",
+            "glose": "au revoir",
+            "francais_indices": [
+              1,
+              2
+            ]
+          }
+        ]
+      }
+    ],
+    "source": {
+      "type": "modele",
+      "ref": null
+    },
+    "doute": null,
+    "review_status": "a_relire"
+  },
+  {
+    "id": "a1-01-l3-ex1",
+    "type": "qcm",
+    "consigne": "Choisir la bonne traduction",
+    "explication": "mnin demande l’origine : « d’où ».",
+    "cibles": [
+      {
+        "sorte": "mot",
+        "id": "a1-01-mnin"
+      }
+    ],
+    "erreur_visee": "vocabulaire",
+    "phrase": {
+      "arabe": "منين نتا؟",
+      "latin": "mnin nta?",
+      "francais": "D’où es-tu ?",
+      "audio": null,
+      "segments": [
+        {
+          "arabe": "منين",
+          "latin": "mnin",
+          "mot_id": "a1-01-mnin",
+          "nature": "interrogatif",
+          "glose": "d’où",
+          "francais_indices": [
+            0,
+            1
+          ]
+        },
+        {
+          "arabe": "نتا",
+          "latin": "nta",
+          "mot_id": "a1-01-nta",
+          "nature": "pronom",
+          "glose": "toi, à un homme",
+          "francais_indices": [
+            2
+          ]
+        }
+      ]
+    },
+    "choix": [
+      "D’où es-tu ?",
+      "Qui es-tu ?",
+      "Et toi ?"
+    ],
+    "bonne": 0,
+    "source": {
+      "type": "modele",
+      "ref": null
+    },
+    "doute": null,
+    "review_status": "a_relire"
+  },
+  {
+    "id": "a1-01-l3-ex2",
+    "type": "trou",
+    "consigne": "Compléter la phrase",
+    "explication": "men veut dire « de » ; mnin sert à la question « d’où ? ».",
+    "cibles": [
+      {
+        "sorte": "mot",
+        "id": "a1-01-men"
+      }
+    ],
+    "erreur_visee": "vocabulaire",
+    "phrase": {
+      "arabe": "أنا من فرنسا.",
+      "latin": "ana men fransa.",
+      "francais": "Je suis de France.",
+      "audio": null,
+      "segments": [
+        {
+          "arabe": "أنا",
+          "latin": "ana",
+          "mot_id": "a1-01-ana",
+          "nature": "pronom",
+          "glose": "moi, je",
+          "francais_indices": [
+            0
+          ]
+        },
+        {
+          "arabe": "من",
+          "latin": "men",
+          "mot_id": "a1-01-men",
+          "nature": "preposition",
+          "glose": "de",
+          "francais_indices": [
+            2
+          ]
+        },
+        {
+          "arabe": "فرنسا",
+          "latin": "fransa",
+          "mot_id": null,
+          "nature": "nom",
+          "glose": "la France",
+          "francais_indices": [
+            3
+          ]
+        }
+      ]
+    },
+    "segment": 1,
+    "distracteurs": [
+      {
+        "arabe": "منين",
+        "latin": "mnin"
+      },
+      {
+        "arabe": "ماشي",
+        "latin": "machi"
+      }
+    ],
+    "source": {
+      "type": "modele",
+      "ref": null
+    },
+    "doute": null,
+    "review_status": "a_relire"
+  },
+  {
+    "id": "a1-01-l3-ex3",
+    "type": "trou",
+    "consigne": "Compléter la phrase",
+    "explication": "wach ouvre une question à laquelle on répond par oui ou par non.",
+    "cibles": [
+      {
+        "sorte": "mot",
+        "id": "a1-01-wach"
+      },
+      {
+        "sorte": "mot",
+        "id": "a1-01-meghribi"
+      }
+    ],
+    "erreur_visee": "vocabulaire",
+    "phrase": {
+      "arabe": "واش نتا مغربي؟",
+      "latin": "wach nta meghribi?",
+      "francais": "Est-ce que tu es marocain ?",
+      "audio": null,
+      "segments": [
+        {
+          "arabe": "واش",
+          "latin": "wach",
+          "mot_id": "a1-01-wach",
+          "nature": "interrogatif",
+          "glose": "est-ce que",
+          "francais_indices": [
+            0,
+            1
+          ]
+        },
+        {
+          "arabe": "نتا",
+          "latin": "nta",
+          "mot_id": "a1-01-nta",
+          "nature": "pronom",
+          "glose": "toi, à un homme",
+          "francais_indices": [
+            2
+          ]
+        },
+        {
+          "arabe": "مغربي",
+          "latin": "meghribi",
+          "mot_id": "a1-01-meghribi",
+          "nature": "adjectif",
+          "glose": "marocain",
+          "francais_indices": [
+            4
+          ]
+        }
+      ]
+    },
+    "segment": 0,
+    "distracteurs": [
+      {
+        "arabe": "شنو",
+        "latin": "chnou"
+      },
+      {
+        "arabe": "شكون",
+        "latin": "chkoun"
+      }
+    ],
+    "source": {
+      "type": "modele",
+      "ref": null
+    },
+    "doute": null,
+    "review_status": "a_relire"
+  },
+  {
+    "id": "a1-01-l3-ex4",
+    "type": "ordre",
+    "consigne": "Remettre la phrase en ordre",
+    "explication": "machi se place juste devant ce que l’on nie.",
+    "cibles": [
+      {
+        "sorte": "notion",
+        "id": "notion-phrase-sans-etre"
+      },
+      {
+        "sorte": "mot",
+        "id": "a1-01-machi"
+      }
+    ],
+    "erreur_visee": "ordre",
+    "phrase": {
+      "arabe": "لا، أنا ماشي مغربي.",
+      "latin": "lla, ana machi meghribi.",
+      "francais": "Non, je ne suis pas marocain.",
+      "audio": null,
+      "segments": [
+        {
+          "arabe": "لا",
+          "latin": "lla",
+          "mot_id": "a1-01-lla",
+          "nature": "expression",
+          "glose": "non",
+          "francais_indices": [
+            0
+          ]
+        },
+        {
+          "arabe": "أنا",
+          "latin": "ana",
+          "mot_id": "a1-01-ana",
+          "nature": "pronom",
+          "glose": "moi, je",
+          "francais_indices": [
+            1
+          ]
+        },
+        {
+          "arabe": "ماشي",
+          "latin": "machi",
+          "mot_id": "a1-01-machi",
+          "nature": "negation",
+          "glose": "ne… pas",
+          "francais_indices": [
+            2,
+            4
+          ]
+        },
+        {
+          "arabe": "مغربي",
+          "latin": "meghribi",
+          "mot_id": "a1-01-meghribi",
+          "nature": "adjectif",
+          "glose": "marocain",
+          "francais_indices": [
+            5
+          ]
+        }
+      ]
+    },
+    "autres_ordres": [],
+    "source": {
+      "type": "modele",
+      "ref": null
+    },
+    "doute": null,
+    "review_status": "a_relire"
+  },
+  {
+    "id": "a1-01-l3-ex5",
+    "type": "transformation",
+    "consigne": "Mettre au négatif",
+    "explication": "On ajoute un seul mot, machi, devant « men lmeghrib ».",
+    "cibles": [
+      {
+        "sorte": "notion",
+        "id": "notion-phrase-sans-etre"
+      }
+    ],
+    "erreur_visee": "negation",
+    "depart": {
+      "arabe": "أنا من المغرب.",
+      "latin": "ana men lmeghrib.",
+      "francais": "Je suis du Maroc.",
+      "audio": null,
+      "segments": [
+        {
+          "arabe": "أنا",
+          "latin": "ana",
+          "mot_id": "a1-01-ana",
+          "nature": "pronom",
+          "glose": "moi, je",
+          "francais_indices": [
+            0
+          ]
+        },
+        {
+          "arabe": "من",
+          "latin": "men",
+          "mot_id": "a1-01-men",
+          "nature": "preposition",
+          "glose": "de",
+          "francais_indices": [
+            2
+          ]
+        },
+        {
+          "arabe": "المغرب",
+          "latin": "lmeghrib",
+          "mot_id": "a1-01-lmeghrib",
+          "nature": "nom",
+          "parties": [
+            {
+              "latin": "l",
+              "arabe": "ال",
+              "role": "article"
+            },
+            {
+              "latin": "meghrib",
+              "arabe": "مغرب",
+              "role": "radical"
+            }
+          ],
+          "glose": "le Maroc",
+          "francais_indices": [
+            3
+          ]
+        }
+      ]
+    },
+    "reponses": [
+      {
+        "arabe": "أنا ماشي من المغرب.",
+        "latin": "ana machi men lmeghrib.",
+        "francais": "Je ne suis pas du Maroc.",
+        "audio": null,
+        "segments": [
+          {
+            "arabe": "أنا",
+            "latin": "ana",
+            "mot_id": "a1-01-ana",
+            "nature": "pronom",
+            "glose": "moi, je",
+            "francais_indices": [
+              0
+            ]
+          },
+          {
+            "arabe": "ماشي",
+            "latin": "machi",
+            "mot_id": "a1-01-machi",
+            "nature": "negation",
+            "glose": "ne… pas",
+            "francais_indices": [
+              1,
+              3
+            ]
+          },
+          {
+            "arabe": "من",
+            "latin": "men",
+            "mot_id": "a1-01-men",
+            "nature": "preposition",
+            "glose": "de",
+            "francais_indices": [
+              4
+            ]
+          },
+          {
+            "arabe": "المغرب",
+            "latin": "lmeghrib",
+            "mot_id": "a1-01-lmeghrib",
+            "nature": "nom",
+            "parties": [
+              {
+                "latin": "l",
+                "arabe": "ال",
+                "role": "article"
+              },
+              {
+                "latin": "meghrib",
+                "arabe": "مغرب",
+                "role": "radical"
+              }
+            ],
+            "glose": "le Maroc",
+            "francais_indices": [
+              5
+            ]
+          }
+        ]
+      }
+    ],
+    "source": {
+      "type": "modele",
+      "ref": null
+    },
+    "doute": null,
+    "review_status": "a_relire"
+  },
+  {
+    "id": "a1-01-l3-ex6",
+    "type": "qcm",
+    "consigne": "Choisir la bonne traduction",
+    "explication": "wach annonce une question fermée, et nti s’adresse à une femme.",
+    "cibles": [
+      {
+        "sorte": "mot",
+        "id": "a1-01-lmeghrib"
+      },
+      {
+        "sorte": "mot",
+        "id": "a1-01-wach"
+      }
+    ],
+    "erreur_visee": "vocabulaire",
+    "phrase": {
+      "arabe": "واش نتي من المغرب؟",
+      "latin": "wach nti men lmeghrib?",
+      "francais": "Est-ce que tu es du Maroc ? (à une femme)",
+      "audio": null,
+      "segments": [
+        {
+          "arabe": "واش",
+          "latin": "wach",
+          "mot_id": "a1-01-wach",
+          "nature": "interrogatif",
+          "glose": "est-ce que",
+          "francais_indices": [
+            0,
+            1
+          ]
+        },
+        {
+          "arabe": "نتي",
+          "latin": "nti",
+          "mot_id": "a1-01-nti",
+          "nature": "pronom",
+          "glose": "toi, à une femme",
+          "francais_indices": [
+            2
+          ]
+        },
+        {
+          "arabe": "من",
+          "latin": "men",
+          "mot_id": "a1-01-men",
+          "nature": "preposition",
+          "glose": "de",
+          "francais_indices": [
+            4
+          ]
+        },
+        {
+          "arabe": "المغرب",
+          "latin": "lmeghrib",
+          "mot_id": "a1-01-lmeghrib",
+          "nature": "nom",
+          "parties": [
+            {
+              "latin": "l",
+              "arabe": "ال",
+              "role": "article"
+            },
+            {
+              "latin": "meghrib",
+              "arabe": "مغرب",
+              "role": "radical"
+            }
+          ],
+          "glose": "le Maroc",
+          "francais_indices": [
+            5
+          ]
+        }
+      ]
+    },
+    "choix": [
+      "Es-tu du Maroc ? (à une femme)",
+      "D’où es-tu ? (à une femme)",
+      "Je suis du Maroc."
+    ],
+    "bonne": 0,
+    "source": {
+      "type": "modele",
+      "ref": null
+    },
+    "doute": null,
+    "review_status": "a_relire"
+  },
+  {
+    "id": "a1-01-l3-ex7",
+    "type": "saisie",
+    "consigne": "Écrire en darija",
+    "explication": "ana, men, puis le pays. « suis » ne se traduit pas.",
+    "cibles": [
+      {
+        "sorte": "notion",
+        "id": "notion-phrase-sans-etre"
+      },
+      {
+        "sorte": "mot",
+        "id": "a1-01-men"
+      }
+    ],
+    "erreur_visee": "vocabulaire",
+    "enonce": "Dis que tu es de France.",
+    "reponses": [
+      {
+        "arabe": "أنا من فرنسا.",
+        "latin": "ana men fransa.",
+        "francais": "Je suis de France.",
+        "audio": null,
+        "segments": [
+          {
+            "arabe": "أنا",
+            "latin": "ana",
+            "mot_id": "a1-01-ana",
+            "nature": "pronom",
+            "glose": "moi, je",
+            "francais_indices": [
+              0
+            ]
+          },
+          {
+            "arabe": "من",
+            "latin": "men",
+            "mot_id": "a1-01-men",
+            "nature": "preposition",
+            "glose": "de",
+            "francais_indices": [
+              2
+            ]
+          },
+          {
+            "arabe": "فرنسا",
+            "latin": "fransa",
+            "mot_id": null,
+            "nature": "nom",
+            "glose": "la France",
+            "francais_indices": [
+              3
+            ]
+          }
+        ]
+      },
+      {
+        "arabe": "من فرنسا.",
+        "latin": "men fransa.",
+        "francais": "Je suis de France.",
+        "audio": null,
+        "segments": [
+          {
+            "arabe": "من",
+            "latin": "men",
+            "mot_id": "a1-01-men",
+            "nature": "preposition",
+            "glose": "de",
+            "francais_indices": [
+              2
+            ]
+          },
+          {
+            "arabe": "فرنسا",
+            "latin": "fransa",
+            "mot_id": null,
+            "nature": "nom",
+            "glose": "la France",
+            "francais_indices": [
+              3
+            ]
+          }
+        ]
+      }
+    ],
+    "source": {
+      "type": "modele",
+      "ref": null
+    },
+    "doute": null,
+    "review_status": "a_relire"
+  },
+  {
+    "id": "a1-01-l3-ex8",
+    "type": "saisie",
+    "consigne": "Écrire en darija",
+    "explication": "Deux mots : mnin, puis nta.",
+    "cibles": [
+      {
+        "sorte": "mot",
+        "id": "a1-01-mnin"
+      }
+    ],
+    "erreur_visee": "vocabulaire",
+    "enonce": "Demande à Youssef d’où il est.",
+    "reponses": [
+      {
+        "arabe": "منين نتا؟",
+        "latin": "mnin nta?",
+        "francais": "D’où es-tu ?",
+        "audio": null,
+        "segments": [
+          {
+            "arabe": "منين",
+            "latin": "mnin",
+            "mot_id": "a1-01-mnin",
+            "nature": "interrogatif",
+            "glose": "d’où",
+            "francais_indices": [
+              0,
+              1
+            ]
+          },
+          {
+            "arabe": "نتا",
+            "latin": "nta",
+            "mot_id": "a1-01-nta",
+            "nature": "pronom",
+            "glose": "toi, à un homme",
+            "francais_indices": [
+              2
+            ]
+          }
+        ]
+      },
+      {
+        "arabe": "نتا منين؟",
+        "latin": "nta mnin?",
+        "francais": "D’où es-tu ?",
+        "audio": null,
+        "segments": [
+          {
+            "arabe": "نتا",
+            "latin": "nta",
+            "mot_id": "a1-01-nta",
+            "nature": "pronom",
+            "glose": "toi, à un homme",
+            "francais_indices": [
+              2
+            ]
+          },
+          {
+            "arabe": "منين",
+            "latin": "mnin",
+            "mot_id": "a1-01-mnin",
+            "nature": "interrogatif",
+            "glose": "d’où",
+            "francais_indices": [
+              0,
+              1
+            ]
+          }
+        ]
+      }
+    ],
+    "source": {
+      "type": "modele",
+      "ref": null
+    },
+    "doute": null,
+    "review_status": "a_relire"
+  },
+  {
+    "id": "a1-01-l3-ex9",
+    "type": "replique",
+    "consigne": "Choisir la bonne réponse",
+    "explication": "On répond lla, puis on donne son origine.",
+    "cibles": [
+      {
+        "sorte": "notion",
+        "id": "notion-phrase-sans-etre"
+      },
+      {
+        "sorte": "mot",
+        "id": "a1-01-lla"
+      }
+    ],
+    "erreur_visee": "negation",
+    "contexte": "On te demande : « wach nta meghribi? » Tu viens de Lyon.",
+    "choix": [
+      {
+        "phrase": {
+          "arabe": "لا، أنا من فرنسا.",
+          "latin": "lla, ana men fransa.",
+          "francais": "Non, je suis de France.",
+          "audio": null,
+          "segments": [
+            {
+              "arabe": "لا",
+              "latin": "lla",
+              "mot_id": "a1-01-lla",
+              "nature": "expression",
+              "glose": "non",
+              "francais_indices": [
+                0
+              ]
+            },
+            {
+              "arabe": "أنا",
+              "latin": "ana",
+              "mot_id": "a1-01-ana",
+              "nature": "pronom",
+              "glose": "moi, je",
+              "francais_indices": [
+                1
+              ]
+            },
+            {
+              "arabe": "من",
+              "latin": "men",
+              "mot_id": "a1-01-men",
+              "nature": "preposition",
+              "glose": "de",
+              "francais_indices": [
+                3
+              ]
+            },
+            {
+              "arabe": "فرنسا",
+              "latin": "fransa",
+              "mot_id": null,
+              "nature": "nom",
+              "glose": "la France",
+              "francais_indices": [
+                4
+              ]
+            }
+          ]
+        },
+        "correcte": true,
+        "explication": "Réponse claire et naturelle."
+      },
+      {
+        "phrase": {
+          "arabe": "لا، أنا مغربي.",
+          "latin": "lla, ana meghribi.",
+          "francais": "Non, je suis marocain.",
+          "audio": null,
+          "segments": [
+            {
+              "arabe": "لا",
+              "latin": "lla",
+              "mot_id": "a1-01-lla",
+              "nature": "expression",
+              "glose": "non",
+              "francais_indices": [
+                0
+              ]
+            },
+            {
+              "arabe": "أنا",
+              "latin": "ana",
+              "mot_id": "a1-01-ana",
+              "nature": "pronom",
+              "glose": "moi, je",
+              "francais_indices": [
+                1
+              ]
+            },
+            {
+              "arabe": "مغربي",
+              "latin": "meghribi",
+              "mot_id": "a1-01-meghribi",
+              "nature": "adjectif",
+              "glose": "marocain",
+              "francais_indices": [
+                3
+              ]
+            }
+          ]
+        },
+        "correcte": false,
+        "explication": "Tu te contredis : il manque machi."
+      },
+      {
+        "phrase": {
+          "arabe": "منين نتا؟",
+          "latin": "mnin nta?",
+          "francais": "D’où es-tu ?",
+          "audio": null,
+          "segments": [
+            {
+              "arabe": "منين",
+              "latin": "mnin",
+              "mot_id": "a1-01-mnin",
+              "nature": "interrogatif",
+              "glose": "d’où",
+              "francais_indices": [
+                0,
+                1
+              ]
+            },
+            {
+              "arabe": "نتا",
+              "latin": "nta",
+              "mot_id": "a1-01-nta",
+              "nature": "pronom",
+              "glose": "toi, à un homme",
+              "francais_indices": [
+                2
+              ]
+            }
+          ]
+        },
+        "correcte": false,
+        "explication": "Tu poses une question au lieu de répondre."
+      }
+    ],
+    "source": {
+      "type": "modele",
+      "ref": null
+    },
+    "doute": null,
+    "review_status": "a_relire"
+  },
+  {
+    "id": "a1-01-l3-ex10",
+    "type": "saisie",
+    "consigne": "Écrire en darija",
+    "explication": "machi suffit à dire « ne… pas » quand il n’y a pas de verbe.",
+    "cibles": [
+      {
+        "sorte": "notion",
+        "id": "notion-phrase-sans-etre"
+      },
+      {
+        "sorte": "mot",
+        "id": "a1-01-lla"
+      },
+      {
+        "sorte": "mot",
+        "id": "a1-01-machi"
+      },
+      {
+        "sorte": "mot",
+        "id": "a1-01-meghribi"
+      }
+    ],
+    "erreur_visee": "negation",
+    "enonce": "Un voisin croit que tu es marocain. Réponds « Non, je ne suis pas marocain. »",
+    "reponses": [
+      {
+        "arabe": "لا، أنا ماشي مغربي.",
+        "latin": "lla, ana machi meghribi.",
+        "francais": "Non, je ne suis pas marocain.",
+        "audio": null,
+        "segments": [
+          {
+            "arabe": "لا",
+            "latin": "lla",
+            "mot_id": "a1-01-lla",
+            "nature": "expression",
+            "glose": "non",
+            "francais_indices": [
+              0
+            ]
+          },
+          {
+            "arabe": "أنا",
+            "latin": "ana",
+            "mot_id": "a1-01-ana",
+            "nature": "pronom",
+            "glose": "moi, je",
+            "francais_indices": [
+              1
+            ]
+          },
+          {
+            "arabe": "ماشي",
+            "latin": "machi",
+            "mot_id": "a1-01-machi",
+            "nature": "negation",
+            "glose": "ne… pas",
+            "francais_indices": [
+              2,
+              4
+            ]
+          },
+          {
+            "arabe": "مغربي",
+            "latin": "meghribi",
+            "mot_id": "a1-01-meghribi",
+            "nature": "adjectif",
+            "glose": "marocain",
+            "francais_indices": [
+              5
+            ]
+          }
+        ]
+      },
+      {
+        "arabe": "لا، ماشي مغربي.",
+        "latin": "lla, machi meghribi.",
+        "francais": "Non, je ne suis pas marocain.",
+        "audio": null,
+        "segments": [
+          {
+            "arabe": "لا",
+            "latin": "lla",
+            "mot_id": "a1-01-lla",
+            "nature": "expression",
+            "glose": "non",
+            "francais_indices": [
+              0
+            ]
+          },
+          {
+            "arabe": "ماشي",
+            "latin": "machi",
+            "mot_id": "a1-01-machi",
+            "nature": "negation",
+            "glose": "ne… pas",
+            "francais_indices": [
+              2,
+              4
+            ]
+          },
+          {
+            "arabe": "مغربي",
+            "latin": "meghribi",
+            "mot_id": "a1-01-meghribi",
+            "nature": "adjectif",
+            "glose": "marocain",
+            "francais_indices": [
+              5
+            ]
+          }
+        ]
+      }
+    ],
+    "source": {
+      "type": "modele",
+      "ref": null
+    },
+    "doute": null,
+    "review_status": "a_relire"
+  },
+  {
+    "id": "a1-01-l4-ex1",
+    "type": "qcm",
+    "consigne": "Choisir la bonne traduction",
+    "explication": "La terminaison -i veut dire « mon », comme dans smiti.",
+    "cibles": [
+      {
+        "sorte": "mot",
+        "id": "a1-01-sa7eb"
+      },
+      {
+        "sorte": "mot",
+        "id": "a1-01-houwa"
+      }
+    ],
+    "erreur_visee": "vocabulaire",
+    "phrase": {
+      "arabe": "هو صاحبي.",
+      "latin": "houwa Sa7bi.",
+      "francais": "C’est mon ami.",
+      "audio": null,
+      "segments": [
+        {
+          "arabe": "هو",
+          "latin": "houwa",
+          "mot_id": "a1-01-houwa",
+          "nature": "pronom",
+          "glose": "lui, il",
+          "francais_indices": [
+            0,
+            1
+          ]
+        },
+        {
+          "arabe": "صاحبي",
+          "latin": "Sa7bi",
+          "mot_id": "a1-01-sa7eb",
+          "nature": "nom",
+          "parties": [
+            {
+              "latin": "Sa7b",
+              "arabe": "صاحب",
+              "role": "radical"
+            },
+            {
+              "latin": "i",
+              "arabe": "ي",
+              "role": "pronom",
+              "nature": "pronom"
+            }
+          ],
+          "glose": "mon ami",
+          "francais_indices": [
+            2,
+            3
+          ]
+        }
+      ]
+    },
+    "choix": [
+      "C’est mon ami.",
+      "C’est ton ami.",
+      "Il est ici."
+    ],
+    "bonne": 0,
+    "source": {
+      "type": "modele",
+      "ref": null
+    },
+    "doute": null,
+    "review_status": "a_relire"
+  },
+  {
+    "id": "a1-01-l4-ex2",
+    "type": "trou",
+    "consigne": "Compléter la phrase",
+    "explication": "hiya désigne une femme, houwa un homme.",
+    "cibles": [
+      {
+        "sorte": "notion",
+        "id": "notion-pronoms"
+      },
+      {
+        "sorte": "mot",
+        "id": "a1-01-hiya"
+      }
+    ],
+    "erreur_visee": "accord",
+    "phrase": {
+      "arabe": "هي هنا.",
+      "latin": "hiya hna.",
+      "francais": "Elle est ici.",
+      "audio": null,
+      "segments": [
+        {
+          "arabe": "هي",
+          "latin": "hiya",
+          "mot_id": "a1-01-hiya",
+          "nature": "pronom",
+          "glose": "elle",
+          "francais_indices": [
+            0
+          ]
+        },
+        {
+          "arabe": "هنا",
+          "latin": "hna",
+          "mot_id": "a1-01-hna",
+          "nature": "adverbe",
+          "glose": "ici",
+          "francais_indices": [
+            2
+          ]
+        }
+      ]
+    },
+    "segment": 0,
+    "distracteurs": [
+      {
+        "arabe": "هو",
+        "latin": "houwa"
+      },
+      {
+        "arabe": "نتي",
+        "latin": "nti"
+      }
+    ],
+    "source": {
+      "type": "modele",
+      "ref": null
+    },
+    "doute": null,
+    "review_status": "a_relire"
+  },
+  {
+    "id": "a1-01-l4-ex3",
+    "type": "ordre",
+    "consigne": "Remettre la phrase en ordre",
+    "explication": "wach ouvre la question, puis l’ordre reste celui d’une phrase simple.",
+    "cibles": [
+      {
+        "sorte": "mot",
+        "id": "a1-01-talib"
+      },
+      {
+        "sorte": "mot",
+        "id": "a1-01-hna"
+      }
+    ],
+    "erreur_visee": "ordre",
+    "phrase": {
+      "arabe": "واش هو طالب هنا؟",
+      "latin": "wach houwa Talib hna?",
+      "francais": "Est-ce qu’il est étudiant ici ?",
+      "audio": null,
+      "segments": [
+        {
+          "arabe": "واش",
+          "latin": "wach",
+          "mot_id": "a1-01-wach",
+          "nature": "interrogatif",
+          "glose": "est-ce que",
+          "francais_indices": [
+            0,
+            1
+          ]
+        },
+        {
+          "arabe": "هو",
+          "latin": "houwa",
+          "mot_id": "a1-01-houwa",
+          "nature": "pronom",
+          "glose": "lui, il",
+          "francais_indices": [
+            2
+          ]
+        },
+        {
+          "arabe": "طالب",
+          "latin": "Talib",
+          "mot_id": "a1-01-talib",
+          "nature": "nom",
+          "glose": "étudiant",
+          "francais_indices": [
+            4
+          ]
+        },
+        {
+          "arabe": "هنا",
+          "latin": "hna",
+          "mot_id": "a1-01-hna",
+          "nature": "adverbe",
+          "glose": "ici",
+          "francais_indices": [
+            5
+          ]
+        }
+      ]
+    },
+    "autres_ordres": [
+      [
+        0,
+        1,
+        3,
+        2
+      ]
+    ],
+    "source": {
+      "type": "modele",
+      "ref": null
+    },
+    "doute": null,
+    "review_status": "a_relire"
+  },
+  {
+    "id": "a1-01-l4-ex4",
+    "type": "trou",
+    "consigne": "Compléter la phrase",
+    "explication": "Pour dire où l’on est, on attache f- au nom du lieu.",
+    "cibles": [
+      {
+        "sorte": "mot",
+        "id": "a1-01-f"
+      },
+      {
+        "sorte": "mot",
+        "id": "a1-01-hna"
+      }
+    ],
+    "erreur_visee": "vocabulaire",
+    "phrase": {
+      "arabe": "أنا هنا فطنجة.",
+      "latin": "ana hna fTanja.",
+      "francais": "Je suis ici, à Tanger.",
+      "audio": null,
+      "segments": [
+        {
+          "arabe": "أنا",
+          "latin": "ana",
+          "mot_id": "a1-01-ana",
+          "nature": "pronom",
+          "glose": "moi, je",
+          "francais_indices": [
+            0
+          ]
+        },
+        {
+          "arabe": "هنا",
+          "latin": "hna",
+          "mot_id": "a1-01-hna",
+          "nature": "adverbe",
+          "glose": "ici",
+          "francais_indices": [
+            2
+          ]
+        },
+        {
+          "arabe": "فطنجة",
+          "latin": "fTanja",
+          "mot_id": "a1-01-f",
+          "nature": "nom",
+          "parties": [
+            {
+              "latin": "f",
+              "arabe": "ف",
+              "role": "preposition",
+              "nature": "preposition"
+            },
+            {
+              "latin": "Tanja",
+              "arabe": "طنجة",
+              "role": "radical"
+            }
+          ],
+          "glose": "à Tanger",
+          "francais_indices": [
+            3,
+            4
+          ]
+        }
+      ]
+    },
+    "segment": 2,
+    "distracteurs": [
+      {
+        "arabe": "طنجة",
+        "latin": "Tanja"
+      },
+      {
+        "arabe": "المغرب",
+        "latin": "lmeghrib"
+      }
+    ],
+    "source": {
+      "type": "modele",
+      "ref": null
+    },
+    "doute": null,
+    "review_status": "a_relire"
+  },
+  {
+    "id": "a1-01-l4-ex5",
+    "type": "transformation",
+    "consigne": "Parler d’une femme",
+    "explication": "Seul le pronom change : houwa devient hiya.",
+    "cibles": [
+      {
+        "sorte": "notion",
+        "id": "notion-pronoms"
+      }
+    ],
+    "erreur_visee": "accord",
+    "depart": {
+      "arabe": "هو من طنجة.",
+      "latin": "houwa men Tanja.",
+      "francais": "Il est de Tanger.",
+      "audio": null,
+      "segments": [
+        {
+          "arabe": "هو",
+          "latin": "houwa",
+          "mot_id": "a1-01-houwa",
+          "nature": "pronom",
+          "glose": "lui, il",
+          "francais_indices": [
+            0
+          ]
+        },
+        {
+          "arabe": "من",
+          "latin": "men",
+          "mot_id": "a1-01-men",
+          "nature": "preposition",
+          "glose": "de",
+          "francais_indices": [
+            2
+          ]
+        },
+        {
+          "arabe": "طنجة",
+          "latin": "Tanja",
+          "mot_id": null,
+          "nature": "nom",
+          "glose": "Tanger",
+          "francais_indices": [
+            3
+          ]
+        }
+      ]
+    },
+    "reponses": [
+      {
+        "arabe": "هي من طنجة.",
+        "latin": "hiya men Tanja.",
+        "francais": "Elle est de Tanger.",
+        "audio": null,
+        "segments": [
+          {
+            "arabe": "هي",
+            "latin": "hiya",
+            "mot_id": "a1-01-hiya",
+            "nature": "pronom",
+            "glose": "elle",
+            "francais_indices": [
+              0
+            ]
+          },
+          {
+            "arabe": "من",
+            "latin": "men",
+            "mot_id": "a1-01-men",
+            "nature": "preposition",
+            "glose": "de",
+            "francais_indices": [
+              2
+            ]
+          },
+          {
+            "arabe": "طنجة",
+            "latin": "Tanja",
+            "mot_id": null,
+            "nature": "nom",
+            "glose": "Tanger",
+            "francais_indices": [
+              3
+            ]
+          }
+        ]
+      }
+    ],
+    "source": {
+      "type": "modele",
+      "ref": null
+    },
+    "doute": null,
+    "review_status": "a_relire"
+  },
+  {
+    "id": "a1-01-l4-ex6",
+    "type": "qcm",
+    "consigne": "Choisir la bonne traduction",
+    "explication": "iyeh veut dire « oui », et houwa désigne un homme.",
+    "cibles": [
+      {
+        "sorte": "mot",
+        "id": "a1-01-iyeh"
+      },
+      {
+        "sorte": "mot",
+        "id": "a1-01-talib"
+      }
+    ],
+    "erreur_visee": "vocabulaire",
+    "phrase": {
+      "arabe": "إيه، هو طالب.",
+      "latin": "iyeh, houwa Talib.",
+      "francais": "Oui, il est étudiant.",
+      "audio": null,
+      "segments": [
+        {
+          "arabe": "إيه",
+          "latin": "iyeh",
+          "mot_id": "a1-01-iyeh",
+          "nature": "expression",
+          "glose": "oui",
+          "francais_indices": [
+            0
+          ]
+        },
+        {
+          "arabe": "هو",
+          "latin": "houwa",
+          "mot_id": "a1-01-houwa",
+          "nature": "pronom",
+          "glose": "lui, il",
+          "francais_indices": [
+            1
+          ]
+        },
+        {
+          "arabe": "طالب",
+          "latin": "Talib",
+          "mot_id": "a1-01-talib",
+          "nature": "nom",
+          "glose": "étudiant",
+          "francais_indices": [
+            3
+          ]
+        }
+      ]
+    },
+    "choix": [
+      "Oui, il est étudiant.",
+      "Non, il est étudiant.",
+      "Oui, elle est étudiante."
+    ],
+    "bonne": 0,
+    "source": {
+      "type": "modele",
+      "ref": null
+    },
+    "doute": null,
+    "review_status": "a_relire"
+  },
+  {
+    "id": "a1-01-l4-ex7",
+    "type": "saisie",
+    "consigne": "Écrire en darija",
+    "explication": "houwa, puis Sa7bi, « mon ami ».",
+    "cibles": [
+      {
+        "sorte": "mot",
+        "id": "a1-01-sa7eb"
+      },
+      {
+        "sorte": "mot",
+        "id": "a1-01-houwa"
+      }
+    ],
+    "erreur_visee": "vocabulaire",
+    "enonce": "Dis de Karim : « C’est mon ami. »",
+    "reponses": [
+      {
+        "arabe": "هو صاحبي.",
+        "latin": "houwa Sa7bi.",
+        "francais": "C’est mon ami.",
+        "audio": null,
+        "segments": [
+          {
+            "arabe": "هو",
+            "latin": "houwa",
+            "mot_id": "a1-01-houwa",
+            "nature": "pronom",
+            "glose": "lui, il",
+            "francais_indices": [
+              0,
+              1
+            ]
+          },
+          {
+            "arabe": "صاحبي",
+            "latin": "Sa7bi",
+            "mot_id": "a1-01-sa7eb",
+            "nature": "nom",
+            "parties": [
+              {
+                "latin": "Sa7b",
+                "arabe": "صاحب",
+                "role": "radical"
+              },
+              {
+                "latin": "i",
+                "arabe": "ي",
+                "role": "pronom",
+                "nature": "pronom"
+              }
+            ],
+            "glose": "mon ami",
+            "francais_indices": [
+              2,
+              3
+            ]
+          }
+        ]
+      },
+      {
+        "arabe": "هادا صاحبي.",
+        "latin": "hada Sa7bi.",
+        "francais": "C’est mon ami.",
+        "audio": null,
+        "segments": [
+          {
+            "arabe": "هادا",
+            "latin": "hada",
+            "mot_id": null,
+            "nature": "pronom",
+            "glose": "celui-ci, c’est",
+            "francais_indices": [
+              0,
+              1
+            ]
+          },
+          {
+            "arabe": "صاحبي",
+            "latin": "Sa7bi",
+            "mot_id": "a1-01-sa7eb",
+            "nature": "nom",
+            "parties": [
+              {
+                "latin": "Sa7b",
+                "arabe": "صاحب",
+                "role": "radical"
+              },
+              {
+                "latin": "i",
+                "arabe": "ي",
+                "role": "pronom",
+                "nature": "pronom"
+              }
+            ],
+            "glose": "mon ami",
+            "francais_indices": [
+              2,
+              3
+            ]
+          }
+        ]
+      },
+      {
+        "arabe": "هادا كريم، صاحبي.",
+        "latin": "hada karim, Sa7bi.",
+        "francais": "C’est Karim, mon ami.",
+        "audio": null,
+        "segments": [
+          {
+            "arabe": "هادا",
+            "latin": "hada",
+            "mot_id": null,
+            "nature": "pronom",
+            "glose": "celui-ci, c’est",
+            "francais_indices": [
+              0,
+              1
+            ]
+          },
+          {
+            "arabe": "كريم",
+            "latin": "karim",
+            "mot_id": null,
+            "nature": "nom",
+            "glose": "Karim",
+            "francais_indices": [
+              2
+            ]
+          },
+          {
+            "arabe": "صاحبي",
+            "latin": "Sa7bi",
+            "mot_id": "a1-01-sa7eb",
+            "nature": "nom",
+            "parties": [
+              {
+                "latin": "Sa7b",
+                "arabe": "صاحب",
+                "role": "radical"
+              },
+              {
+                "latin": "i",
+                "arabe": "ي",
+                "role": "pronom",
+                "nature": "pronom"
+              }
+            ],
+            "glose": "mon ami",
+            "francais_indices": [
+              3,
+              4
+            ]
+          }
+        ]
+      },
+      {
+        "arabe": "كريم صاحبي.",
+        "latin": "karim Sa7bi.",
+        "francais": "Karim est mon ami.",
+        "audio": null,
+        "segments": [
+          {
+            "arabe": "كريم",
+            "latin": "karim",
+            "mot_id": null,
+            "nature": "nom",
+            "glose": "Karim",
+            "francais_indices": [
+              0
+            ]
+          },
+          {
+            "arabe": "صاحبي",
+            "latin": "Sa7bi",
+            "mot_id": "a1-01-sa7eb",
+            "nature": "nom",
+            "parties": [
+              {
+                "latin": "Sa7b",
+                "arabe": "صاحب",
+                "role": "radical"
+              },
+              {
+                "latin": "i",
+                "arabe": "ي",
+                "role": "pronom",
+                "nature": "pronom"
+              }
+            ],
+            "glose": "mon ami",
+            "francais_indices": [
+              2,
+              3
+            ]
+          }
+        ]
+      },
+      {
+        "arabe": "هو كريم، صاحبي.",
+        "latin": "houwa karim, Sa7bi.",
+        "francais": "C’est Karim, mon ami.",
+        "audio": null,
+        "segments": [
+          {
+            "arabe": "هو",
+            "latin": "houwa",
+            "mot_id": "a1-01-houwa",
+            "nature": "pronom",
+            "glose": "lui, il",
+            "francais_indices": [
+              0,
+              1
+            ]
+          },
+          {
+            "arabe": "كريم",
+            "latin": "karim",
+            "mot_id": null,
+            "nature": "nom",
+            "glose": "Karim",
+            "francais_indices": [
+              2
+            ]
+          },
+          {
+            "arabe": "صاحبي",
+            "latin": "Sa7bi",
+            "mot_id": "a1-01-sa7eb",
+            "nature": "nom",
+            "parties": [
+              {
+                "latin": "Sa7b",
+                "arabe": "صاحب",
+                "role": "radical"
+              },
+              {
+                "latin": "i",
+                "arabe": "ي",
+                "role": "pronom",
+                "nature": "pronom"
+              }
+            ],
+            "glose": "mon ami",
+            "francais_indices": [
+              3,
+              4
+            ]
+          }
+        ]
+      }
+    ],
+    "source": {
+      "type": "modele",
+      "ref": null
+    },
+    "doute": null,
+    "review_status": "a_relire"
+  },
+  {
+    "id": "a1-01-l4-ex8",
+    "type": "saisie",
+    "consigne": "Écrire en darija",
+    "explication": "hiya, puis machi devant l’origine : men hna, « d’ici ».",
+    "cibles": [
+      {
+        "sorte": "notion",
+        "id": "notion-phrase-sans-etre"
+      },
+      {
+        "sorte": "mot",
+        "id": "a1-01-hiya"
+      }
+    ],
+    "erreur_visee": "negation",
+    "enonce": "Dis qu’elle n’est pas d’ici.",
+    "reponses": [
+      {
+        "arabe": "هي ماشي من هنا.",
+        "latin": "hiya machi men hna.",
+        "francais": "Elle n’est pas d’ici.",
+        "audio": null,
+        "segments": [
+          {
+            "arabe": "هي",
+            "latin": "hiya",
+            "mot_id": "a1-01-hiya",
+            "nature": "pronom",
+            "glose": "elle",
+            "francais_indices": [
+              0
+            ]
+          },
+          {
+            "arabe": "ماشي",
+            "latin": "machi",
+            "mot_id": "a1-01-machi",
+            "nature": "negation",
+            "glose": "ne… pas",
+            "francais_indices": [
+              1,
+              3
+            ]
+          },
+          {
+            "arabe": "من",
+            "latin": "men",
+            "mot_id": "a1-01-men",
+            "nature": "preposition",
+            "glose": "de",
+            "francais_indices": [
+              4
+            ]
+          },
+          {
+            "arabe": "هنا",
+            "latin": "hna",
+            "mot_id": "a1-01-hna",
+            "nature": "adverbe",
+            "glose": "ici",
+            "francais_indices": [
+              5
+            ]
+          }
+        ]
+      }
+    ],
+    "source": {
+      "type": "modele",
+      "ref": null
+    },
+    "doute": null,
+    "review_status": "a_relire"
+  },
+  {
+    "id": "a1-01-l4-ex9",
+    "type": "replique",
+    "consigne": "Choisir la bonne réponse",
+    "explication": "La question dit Sa7bek, « ton ami » ; la réponse dit Sa7bi, « mon ami ».",
+    "cibles": [
+      {
+        "sorte": "mot",
+        "id": "a1-01-sa7eb"
+      },
+      {
+        "sorte": "mot",
+        "id": "a1-01-iyeh"
+      }
+    ],
+    "erreur_visee": "personne",
+    "contexte": "Salma montre Karim et te demande : « wach houwa Sa7bek? » C’est bien ton ami.",
+    "choix": [
+      {
+        "phrase": {
+          "arabe": "إيه، هو صاحبي.",
+          "latin": "iyeh, houwa Sa7bi.",
+          "francais": "Oui, c’est mon ami.",
+          "audio": null,
+          "segments": [
+            {
+              "arabe": "إيه",
+              "latin": "iyeh",
+              "mot_id": "a1-01-iyeh",
+              "nature": "expression",
+              "glose": "oui",
+              "francais_indices": [
+                0
+              ]
+            },
+            {
+              "arabe": "هو",
+              "latin": "houwa",
+              "mot_id": "a1-01-houwa",
+              "nature": "pronom",
+              "glose": "lui, il",
+              "francais_indices": [
+                1,
+                2
+              ]
+            },
+            {
+              "arabe": "صاحبي",
+              "latin": "Sa7bi",
+              "mot_id": "a1-01-sa7eb",
+              "nature": "nom",
+              "parties": [
+                {
+                  "latin": "Sa7b",
+                  "arabe": "صاحب",
+                  "role": "radical"
+                },
+                {
+                  "latin": "i",
+                  "arabe": "ي",
+                  "role": "pronom",
+                  "nature": "pronom"
+                }
+              ],
+              "glose": "mon ami",
+              "francais_indices": [
+                3,
+                4
+              ]
+            }
+          ]
+        },
+        "correcte": true,
+        "explication": "Tu passes de « ton ami » à « mon ami »."
+      },
+      {
+        "phrase": {
+          "arabe": "إيه، هو صاحبك.",
+          "latin": "iyeh, houwa Sa7bek.",
+          "francais": "Oui, c’est ton ami.",
+          "audio": null,
+          "segments": [
+            {
+              "arabe": "إيه",
+              "latin": "iyeh",
+              "mot_id": "a1-01-iyeh",
+              "nature": "expression",
+              "glose": "oui",
+              "francais_indices": [
+                0
+              ]
+            },
+            {
+              "arabe": "هو",
+              "latin": "houwa",
+              "mot_id": "a1-01-houwa",
+              "nature": "pronom",
+              "glose": "lui, il",
+              "francais_indices": [
+                1,
+                2
+              ]
+            },
+            {
+              "arabe": "صاحبك",
+              "latin": "Sa7bek",
+              "mot_id": "a1-01-sa7eb",
+              "nature": "nom",
+              "parties": [
+                {
+                  "latin": "Sa7b",
+                  "arabe": "صاحب",
+                  "role": "radical"
+                },
+                {
+                  "latin": "ek",
+                  "arabe": "ك",
+                  "role": "pronom",
+                  "nature": "pronom"
+                }
+              ],
+              "glose": "ton ami",
+              "francais_indices": [
+                3,
+                4
+              ]
+            }
+          ]
+        },
+        "correcte": false,
+        "explication": "-ek veut dire « ton ». Pour toi, dis Sa7bi."
+      },
+      {
+        "phrase": {
+          "arabe": "إيه، هي هنا.",
+          "latin": "iyeh, hiya hna.",
+          "francais": "Oui, elle est ici.",
+          "audio": null,
+          "segments": [
+            {
+              "arabe": "إيه",
+              "latin": "iyeh",
+              "mot_id": "a1-01-iyeh",
+              "nature": "expression",
+              "glose": "oui",
+              "francais_indices": [
+                0
+              ]
+            },
+            {
+              "arabe": "هي",
+              "latin": "hiya",
+              "mot_id": "a1-01-hiya",
+              "nature": "pronom",
+              "glose": "elle",
+              "francais_indices": [
+                1
+              ]
+            },
+            {
+              "arabe": "هنا",
+              "latin": "hna",
+              "mot_id": "a1-01-hna",
+              "nature": "adverbe",
+              "glose": "ici",
+              "francais_indices": [
+                3
+              ]
+            }
+          ]
+        },
+        "correcte": false,
+        "explication": "hiya désigne une femme, et tu ne réponds pas à la question."
+      }
+    ],
+    "source": {
+      "type": "modele",
+      "ref": null
+    },
+    "doute": null,
+    "review_status": "a_relire"
+  },
+  {
+    "id": "a1-01-l4-ex10",
+    "type": "saisie",
+    "consigne": "Écrire en darija",
+    "explication": "f- s’attache à Tanja, et « suis » ne se dit pas.",
+    "cibles": [
+      {
+        "sorte": "notion",
+        "id": "notion-phrase-sans-etre"
+      },
+      {
+        "sorte": "mot",
+        "id": "a1-01-f"
+      },
+      {
+        "sorte": "mot",
+        "id": "a1-01-hna"
+      }
+    ],
+    "erreur_visee": "vocabulaire",
+    "enonce": "Au téléphone, dis : « Je suis ici, à Tanger. »",
+    "reponses": [
+      {
+        "arabe": "أنا هنا فطنجة.",
+        "latin": "ana hna fTanja.",
+        "francais": "Je suis ici, à Tanger.",
+        "audio": null,
+        "segments": [
+          {
+            "arabe": "أنا",
+            "latin": "ana",
+            "mot_id": "a1-01-ana",
+            "nature": "pronom",
+            "glose": "moi, je",
+            "francais_indices": [
+              0
+            ]
+          },
+          {
+            "arabe": "هنا",
+            "latin": "hna",
+            "mot_id": "a1-01-hna",
+            "nature": "adverbe",
+            "glose": "ici",
+            "francais_indices": [
+              2
+            ]
+          },
+          {
+            "arabe": "فطنجة",
+            "latin": "fTanja",
+            "mot_id": "a1-01-f",
+            "nature": "nom",
+            "parties": [
+              {
+                "latin": "f",
+                "arabe": "ف",
+                "role": "preposition",
+                "nature": "preposition"
+              },
+              {
+                "latin": "Tanja",
+                "arabe": "طنجة",
+                "role": "radical"
+              }
+            ],
+            "glose": "à Tanger",
+            "francais_indices": [
+              3,
+              4
+            ]
+          }
+        ]
+      }
+    ],
+    "source": {
+      "type": "modele",
+      "ref": null
+    },
+    "doute": null,
+    "review_status": "a_relire"
+  },
+  {
+    "id": "a1-01-l5-ex1",
+    "type": "trou",
+    "consigne": "Compléter la phrase",
+    "explication": "n veut dire « je », t veut dire « tu ».",
+    "cibles": [
+      {
+        "sorte": "conjugaison",
+        "id": "a1-01-hder",
+        "temps": "present"
+      },
+      {
+        "sorte": "notion",
+        "id": "notion-present"
+      }
+    ],
+    "erreur_visee": "personne",
+    "phrase": {
+      "arabe": "كنهضر الدارجة.",
+      "latin": "kanhDer ddarija.",
+      "francais": "Je parle darija.",
+      "audio": null,
+      "segments": [
+        {
+          "arabe": "كنهضر",
+          "latin": "kanhDer",
+          "mot_id": "a1-01-hder",
+          "nature": "verbe",
+          "parties": [
+            {
+              "latin": "kan",
+              "arabe": "كن",
+              "role": "prefixe"
+            },
+            {
+              "latin": "hDer",
+              "arabe": "هضر",
+              "role": "radical"
+            }
+          ],
+          "glose": "je parle",
+          "francais_indices": [
+            0,
+            1
+          ]
+        },
+        {
+          "arabe": "الدارجة",
+          "latin": "ddarija",
+          "mot_id": "a1-01-darija",
+          "nature": "nom",
+          "parties": [
+            {
+              "latin": "d",
+              "arabe": "ال",
+              "role": "article"
+            },
+            {
+              "latin": "darija",
+              "arabe": "دارجة",
+              "role": "radical"
+            }
+          ],
+          "glose": "la darija",
+          "francais_indices": [
+            2
+          ]
+        }
+      ]
+    },
+    "segment": 0,
+    "distracteurs": [
+      {
+        "arabe": "كتهضر",
+        "latin": "kathDer"
+      },
+      {
+        "arabe": "كتهضري",
+        "latin": "kathDri"
+      }
+    ],
+    "source": {
+      "type": "modele",
+      "ref": null
+    },
+    "doute": null,
+    "review_status": "a_relire"
+  },
+  {
+    "id": "a1-01-l5-ex2",
+    "type": "qcm",
+    "consigne": "Choisir la bonne traduction",
+    "explication": "kat- annonce « tu », et wach ouvre la question.",
+    "cibles": [
+      {
+        "sorte": "mot",
+        "id": "a1-01-darija"
+      }
+    ],
+    "erreur_visee": "vocabulaire",
+    "phrase": {
+      "arabe": "واش كتهضر الدارجة؟",
+      "latin": "wach kathDer ddarija?",
+      "francais": "Est-ce que tu parles darija ?",
+      "audio": null,
+      "segments": [
+        {
+          "arabe": "واش",
+          "latin": "wach",
+          "mot_id": "a1-01-wach",
+          "nature": "interrogatif",
+          "glose": "est-ce que",
+          "francais_indices": [
+            0,
+            1
+          ]
+        },
+        {
+          "arabe": "كتهضر",
+          "latin": "kathDer",
+          "mot_id": "a1-01-hder",
+          "nature": "verbe",
+          "parties": [
+            {
+              "latin": "kat",
+              "arabe": "كت",
+              "role": "prefixe"
+            },
+            {
+              "latin": "hDer",
+              "arabe": "هضر",
+              "role": "radical"
+            }
+          ],
+          "glose": "tu parles",
+          "francais_indices": [
+            2,
+            3
+          ]
+        },
+        {
+          "arabe": "الدارجة",
+          "latin": "ddarija",
+          "mot_id": "a1-01-darija",
+          "nature": "nom",
+          "parties": [
+            {
+              "latin": "d",
+              "arabe": "ال",
+              "role": "article"
+            },
+            {
+              "latin": "darija",
+              "arabe": "دارجة",
+              "role": "radical"
+            }
+          ],
+          "glose": "la darija",
+          "francais_indices": [
+            4
+          ]
+        }
+      ]
+    },
+    "choix": [
+      "Est-ce que tu parles darija ?",
+      "Je parle darija.",
+      "Que fais-tu ?"
+    ],
+    "bonne": 0,
+    "source": {
+      "type": "modele",
+      "ref": null
+    },
+    "doute": null,
+    "review_status": "a_relire"
+  },
+  {
+    "id": "a1-01-l5-ex3",
+    "type": "conjugaison",
+    "consigne": "Conjuguer hDer au présent, à une femme",
+    "explication": "À une femme, on ajoute -i : kathDer devient kathDri.",
+    "cibles": [
+      {
+        "sorte": "conjugaison",
+        "id": "a1-01-hder",
+        "temps": "present"
+      },
+      {
+        "sorte": "notion",
+        "id": "notion-present"
+      }
+    ],
+    "erreur_visee": "personne",
+    "verbe_id": "a1-01-hder",
+    "temps": "present",
+    "personne": "2sf",
+    "polarite": "affirmatif",
+    "phrase": {
+      "arabe": "واش كتهضري الدارجة؟",
+      "latin": "wach kathDri ddarija?",
+      "francais": "Est-ce que tu parles darija ? (à une femme)",
+      "audio": null,
+      "segments": [
+        {
+          "arabe": "واش",
+          "latin": "wach",
+          "mot_id": "a1-01-wach",
+          "nature": "interrogatif",
+          "glose": "est-ce que",
+          "francais_indices": [
+            0,
+            1
+          ]
+        },
+        {
+          "arabe": "كتهضري",
+          "latin": "kathDri",
+          "mot_id": "a1-01-hder",
+          "nature": "verbe",
+          "parties": [
+            {
+              "latin": "kat",
+              "arabe": "كت",
+              "role": "prefixe"
+            },
+            {
+              "latin": "hDr",
+              "arabe": "هضر",
+              "role": "radical"
+            },
+            {
+              "latin": "i",
+              "arabe": "ي",
+              "role": "suffixe"
+            }
+          ],
+          "glose": "tu parles, à une femme",
+          "francais_indices": [
+            2,
+            3
+          ]
+        },
+        {
+          "arabe": "الدارجة",
+          "latin": "ddarija",
+          "mot_id": "a1-01-darija",
+          "nature": "nom",
+          "parties": [
+            {
+              "latin": "d",
+              "arabe": "ال",
+              "role": "article"
+            },
+            {
+              "latin": "darija",
+              "arabe": "دارجة",
+              "role": "radical"
+            }
+          ],
+          "glose": "la darija",
+          "francais_indices": [
+            4
+          ]
+        }
+      ]
+    },
+    "source": {
+      "type": "modele",
+      "ref": null
+    },
+    "doute": null,
+    "review_status": "a_relire"
+  },
+  {
+    "id": "a1-01-l5-ex4",
+    "type": "trou",
+    "consigne": "Compléter la phrase",
+    "explication": "kat- veut dire « tu ». On ajoute -i seulement pour une femme.",
+    "cibles": [
+      {
+        "sorte": "conjugaison",
+        "id": "a1-01-dar",
+        "temps": "present"
+      },
+      {
+        "sorte": "notion",
+        "id": "notion-present"
+      }
+    ],
+    "erreur_visee": "personne",
+    "phrase": {
+      "arabe": "شنو كتدير هنا؟",
+      "latin": "chnou katdir hna?",
+      "francais": "Que fais-tu ici ? (à un homme)",
+      "audio": null,
+      "segments": [
+        {
+          "arabe": "شنو",
+          "latin": "chnou",
+          "mot_id": "a1-01-chnou",
+          "nature": "interrogatif",
+          "glose": "quoi",
+          "francais_indices": [
+            0
+          ]
+        },
+        {
+          "arabe": "كتدير",
+          "latin": "katdir",
+          "mot_id": "a1-01-dar",
+          "nature": "verbe",
+          "parties": [
+            {
+              "latin": "kat",
+              "arabe": "كت",
+              "role": "prefixe"
+            },
+            {
+              "latin": "dir",
+              "arabe": "دير",
+              "role": "radical"
+            }
+          ],
+          "glose": "tu fais",
+          "francais_indices": [
+            1
+          ]
+        },
+        {
+          "arabe": "هنا",
+          "latin": "hna",
+          "mot_id": "a1-01-hna",
+          "nature": "adverbe",
+          "glose": "ici",
+          "francais_indices": [
+            2
+          ]
+        }
+      ]
+    },
+    "segment": 1,
+    "distracteurs": [
+      {
+        "arabe": "كندير",
+        "latin": "kandir"
+      },
+      {
+        "arabe": "كتديري",
+        "latin": "katdiri"
+      }
+    ],
+    "source": {
+      "type": "modele",
+      "ref": null
+    },
+    "doute": null,
+    "review_status": "a_relire"
+  },
+  {
+    "id": "a1-01-l5-ex5",
+    "type": "transformation",
+    "consigne": "Parler de soi",
+    "explication": "Seule une lettre change : t devient n.",
+    "cibles": [
+      {
+        "sorte": "notion",
+        "id": "notion-present"
+      },
+      {
+        "sorte": "mot",
+        "id": "a1-01-mezyan"
+      }
+    ],
+    "erreur_visee": "personne",
+    "depart": {
+      "arabe": "كتهضر مزيان.",
+      "latin": "kathDer mezyan.",
+      "francais": "Tu parles bien.",
+      "audio": null,
+      "segments": [
+        {
+          "arabe": "كتهضر",
+          "latin": "kathDer",
+          "mot_id": "a1-01-hder",
+          "nature": "verbe",
+          "parties": [
+            {
+              "latin": "kat",
+              "arabe": "كت",
+              "role": "prefixe"
+            },
+            {
+              "latin": "hDer",
+              "arabe": "هضر",
+              "role": "radical"
+            }
+          ],
+          "glose": "tu parles",
+          "francais_indices": [
+            0,
+            1
+          ]
+        },
+        {
+          "arabe": "مزيان",
+          "latin": "mezyan",
+          "mot_id": "a1-01-mezyan",
+          "nature": "adverbe",
+          "glose": "bien",
+          "francais_indices": [
+            2
+          ]
+        }
+      ]
+    },
+    "reponses": [
+      {
+        "arabe": "كنهضر مزيان.",
+        "latin": "kanhDer mezyan.",
+        "francais": "Je parle bien.",
+        "audio": null,
+        "segments": [
+          {
+            "arabe": "كنهضر",
+            "latin": "kanhDer",
+            "mot_id": "a1-01-hder",
+            "nature": "verbe",
+            "parties": [
+              {
+                "latin": "kan",
+                "arabe": "كن",
+                "role": "prefixe"
+              },
+              {
+                "latin": "hDer",
+                "arabe": "هضر",
+                "role": "radical"
+              }
+            ],
+            "glose": "je parle",
+            "francais_indices": [
+              0,
+              1
+            ]
+          },
+          {
+            "arabe": "مزيان",
+            "latin": "mezyan",
+            "mot_id": "a1-01-mezyan",
+            "nature": "adverbe",
+            "glose": "bien",
+            "francais_indices": [
+              2
+            ]
+          }
+        ]
+      },
+      {
+        "arabe": "أنا كنهضر مزيان.",
+        "latin": "ana kanhDer mezyan.",
+        "francais": "Moi, je parle bien.",
+        "audio": null,
+        "segments": [
+          {
+            "arabe": "أنا",
+            "latin": "ana",
+            "mot_id": "a1-01-ana",
+            "nature": "pronom",
+            "glose": "moi, je",
+            "francais_indices": [
+              0
+            ]
+          },
+          {
+            "arabe": "كنهضر",
+            "latin": "kanhDer",
+            "mot_id": "a1-01-hder",
+            "nature": "verbe",
+            "parties": [
+              {
+                "latin": "kan",
+                "arabe": "كن",
+                "role": "prefixe"
+              },
+              {
+                "latin": "hDer",
+                "arabe": "هضر",
+                "role": "radical"
+              }
+            ],
+            "glose": "je parle",
+            "francais_indices": [
+              1,
+              2
+            ]
+          },
+          {
+            "arabe": "مزيان",
+            "latin": "mezyan",
+            "mot_id": "a1-01-mezyan",
+            "nature": "adverbe",
+            "glose": "bien",
+            "francais_indices": [
+              3
+            ]
+          }
+        ]
+      }
+    ],
+    "source": {
+      "type": "modele",
+      "ref": null
+    },
+    "doute": null,
+    "review_status": "a_relire"
+  },
+  {
+    "id": "a1-01-l5-ex6",
+    "type": "ordre",
+    "consigne": "Remettre la phrase en ordre",
+    "explication": "Le verbe vient en premier : ana n’est pas nécessaire.",
+    "cibles": [
+      {
+        "sorte": "mot",
+        "id": "a1-01-chwiya"
+      },
+      {
+        "sorte": "mot",
+        "id": "a1-01-darija"
+      }
+    ],
+    "erreur_visee": "ordre",
+    "phrase": {
+      "arabe": "كنهضر شوية بالدارجة.",
+      "latin": "kanhDer chwiya bddarija.",
+      "francais": "Je parle un peu darija.",
+      "audio": null,
+      "segments": [
+        {
+          "arabe": "كنهضر",
+          "latin": "kanhDer",
+          "mot_id": "a1-01-hder",
+          "nature": "verbe",
+          "parties": [
+            {
+              "latin": "kan",
+              "arabe": "كن",
+              "role": "prefixe"
+            },
+            {
+              "latin": "hDer",
+              "arabe": "هضر",
+              "role": "radical"
+            }
+          ],
+          "glose": "je parle",
+          "francais_indices": [
+            0,
+            1
+          ]
+        },
+        {
+          "arabe": "شوية",
+          "latin": "chwiya",
+          "mot_id": "a1-01-chwiya",
+          "nature": "adverbe",
+          "glose": "un peu",
+          "francais_indices": [
+            2,
+            3
+          ]
+        },
+        {
+          "arabe": "بالدارجة",
+          "latin": "bddarija",
+          "mot_id": "a1-01-darija",
+          "nature": "nom",
+          "parties": [
+            {
+              "latin": "b",
+              "arabe": "ب",
+              "role": "preposition",
+              "nature": "preposition"
+            },
+            {
+              "latin": "d",
+              "arabe": "ال",
+              "role": "article"
+            },
+            {
+              "latin": "darija",
+              "arabe": "دارجة",
+              "role": "radical"
+            }
+          ],
+          "glose": "en darija",
+          "francais_indices": [
+            4
+          ]
+        }
+      ]
+    },
+    "autres_ordres": [
+      [
+        0,
+        2,
+        1
+      ]
+    ],
+    "source": {
+      "type": "modele",
+      "ref": null
+    },
+    "doute": null,
+    "review_status": "a_relire"
+  },
+  {
+    "id": "a1-01-l5-ex7",
+    "type": "conjugaison",
+    "consigne": "Conjuguer dar au présent, avec « je »",
+    "explication": "ka-, puis n pour « je » : kandir.",
+    "cibles": [
+      {
+        "sorte": "conjugaison",
+        "id": "a1-01-dar",
+        "temps": "present"
+      },
+      {
+        "sorte": "notion",
+        "id": "notion-present"
+      }
+    ],
+    "erreur_visee": "personne",
+    "verbe_id": "a1-01-dar",
+    "temps": "present",
+    "personne": "1s",
+    "polarite": "affirmatif",
+    "phrase": {
+      "arabe": "كندير السبور.",
+      "latin": "kandir sspour.",
+      "francais": "Je fais du sport.",
+      "audio": null,
+      "segments": [
+        {
+          "arabe": "كندير",
+          "latin": "kandir",
+          "mot_id": "a1-01-dar",
+          "nature": "verbe",
+          "parties": [
+            {
+              "latin": "kan",
+              "arabe": "كن",
+              "role": "prefixe"
+            },
+            {
+              "latin": "dir",
+              "arabe": "دير",
+              "role": "radical"
+            }
+          ],
+          "glose": "je fais",
+          "francais_indices": [
+            0,
+            1
+          ]
+        },
+        {
+          "arabe": "السبور",
+          "latin": "sspour",
+          "mot_id": null,
+          "nature": "nom",
+          "parties": [
+            {
+              "latin": "s",
+              "arabe": "ال",
+              "role": "article"
+            },
+            {
+              "latin": "spour",
+              "arabe": "سبور",
+              "role": "radical"
+            }
+          ],
+          "glose": "le sport",
+          "francais_indices": [
+            2,
+            3
+          ]
+        }
+      ]
+    },
+    "source": {
+      "type": "modele",
+      "ref": null
+    },
+    "doute": null,
+    "review_status": "a_relire"
+  },
+  {
+    "id": "a1-01-l5-ex8",
+    "type": "saisie",
+    "consigne": "Écrire en darija",
+    "explication": "kan- pour « je », puis chwiya.",
+    "cibles": [
+      {
+        "sorte": "conjugaison",
+        "id": "a1-01-hder",
+        "temps": "present"
+      },
+      {
+        "sorte": "notion",
+        "id": "notion-present"
+      }
+    ],
+    "erreur_visee": "personne",
+    "enonce": "Dis que tu parles un peu.",
+    "reponses": [
+      {
+        "arabe": "كنهضر شوية.",
+        "latin": "kanhDer chwiya.",
+        "francais": "Je parle un peu.",
+        "audio": null,
+        "segments": [
+          {
+            "arabe": "كنهضر",
+            "latin": "kanhDer",
+            "mot_id": "a1-01-hder",
+            "nature": "verbe",
+            "parties": [
+              {
+                "latin": "kan",
+                "arabe": "كن",
+                "role": "prefixe"
+              },
+              {
+                "latin": "hDer",
+                "arabe": "هضر",
+                "role": "radical"
+              }
+            ],
+            "glose": "je parle",
+            "francais_indices": [
+              0,
+              1
+            ]
+          },
+          {
+            "arabe": "شوية",
+            "latin": "chwiya",
+            "mot_id": "a1-01-chwiya",
+            "nature": "adverbe",
+            "glose": "un peu",
+            "francais_indices": [
+              2,
+              3
+            ]
+          }
+        ]
+      },
+      {
+        "arabe": "أنا كنهضر شوية.",
+        "latin": "ana kanhDer chwiya.",
+        "francais": "Moi, je parle un peu.",
+        "audio": null,
+        "segments": [
+          {
+            "arabe": "أنا",
+            "latin": "ana",
+            "mot_id": "a1-01-ana",
+            "nature": "pronom",
+            "glose": "moi, je",
+            "francais_indices": [
+              0
+            ]
+          },
+          {
+            "arabe": "كنهضر",
+            "latin": "kanhDer",
+            "mot_id": "a1-01-hder",
+            "nature": "verbe",
+            "parties": [
+              {
+                "latin": "kan",
+                "arabe": "كن",
+                "role": "prefixe"
+              },
+              {
+                "latin": "hDer",
+                "arabe": "هضر",
+                "role": "radical"
+              }
+            ],
+            "glose": "je parle",
+            "francais_indices": [
+              1,
+              2
+            ]
+          },
+          {
+            "arabe": "شوية",
+            "latin": "chwiya",
+            "mot_id": "a1-01-chwiya",
+            "nature": "adverbe",
+            "glose": "un peu",
+            "francais_indices": [
+              3,
+              4
+            ]
+          }
+        ]
+      },
+      {
+        "arabe": "كنهضر شوية بالدارجة.",
+        "latin": "kanhDer chwiya bddarija.",
+        "francais": "Je parle un peu darija.",
+        "audio": null,
+        "segments": [
+          {
+            "arabe": "كنهضر",
+            "latin": "kanhDer",
+            "mot_id": "a1-01-hder",
+            "nature": "verbe",
+            "parties": [
+              {
+                "latin": "kan",
+                "arabe": "كن",
+                "role": "prefixe"
+              },
+              {
+                "latin": "hDer",
+                "arabe": "هضر",
+                "role": "radical"
+              }
+            ],
+            "glose": "je parle",
+            "francais_indices": [
+              0,
+              1
+            ]
+          },
+          {
+            "arabe": "شوية",
+            "latin": "chwiya",
+            "mot_id": "a1-01-chwiya",
+            "nature": "adverbe",
+            "glose": "un peu",
+            "francais_indices": [
+              2,
+              3
+            ]
+          },
+          {
+            "arabe": "بالدارجة",
+            "latin": "bddarija",
+            "mot_id": "a1-01-darija",
+            "nature": "nom",
+            "parties": [
+              {
+                "latin": "b",
+                "arabe": "ب",
+                "role": "preposition",
+                "nature": "preposition"
+              },
+              {
+                "latin": "d",
+                "arabe": "ال",
+                "role": "article"
+              },
+              {
+                "latin": "darija",
+                "arabe": "دارجة",
+                "role": "radical"
+              }
+            ],
+            "glose": "en darija",
+            "francais_indices": [
+              4
+            ]
+          }
+        ]
+      },
+      {
+        "arabe": "كنهضر بالدارجة شوية.",
+        "latin": "kanhDer bddarija chwiya.",
+        "francais": "Je parle un peu darija.",
+        "audio": null,
+        "segments": [
+          {
+            "arabe": "كنهضر",
+            "latin": "kanhDer",
+            "mot_id": "a1-01-hder",
+            "nature": "verbe",
+            "parties": [
+              {
+                "latin": "kan",
+                "arabe": "كن",
+                "role": "prefixe"
+              },
+              {
+                "latin": "hDer",
+                "arabe": "هضر",
+                "role": "radical"
+              }
+            ],
+            "glose": "je parle",
+            "francais_indices": [
+              0,
+              1
+            ]
+          },
+          {
+            "arabe": "بالدارجة",
+            "latin": "bddarija",
+            "mot_id": "a1-01-darija",
+            "nature": "nom",
+            "parties": [
+              {
+                "latin": "b",
+                "arabe": "ب",
+                "role": "preposition",
+                "nature": "preposition"
+              },
+              {
+                "latin": "d",
+                "arabe": "ال",
+                "role": "article"
+              },
+              {
+                "latin": "darija",
+                "arabe": "دارجة",
+                "role": "radical"
+              }
+            ],
+            "glose": "en darija",
+            "francais_indices": [
+              4
+            ]
+          },
+          {
+            "arabe": "شوية",
+            "latin": "chwiya",
+            "mot_id": "a1-01-chwiya",
+            "nature": "adverbe",
+            "glose": "un peu",
+            "francais_indices": [
+              2,
+              3
+            ]
+          }
+        ]
+      },
+      {
+        "arabe": "كنهضر الدارجة شوية.",
+        "latin": "kanhDer ddarija chwiya.",
+        "francais": "Je parle un peu darija.",
+        "audio": null,
+        "segments": [
+          {
+            "arabe": "كنهضر",
+            "latin": "kanhDer",
+            "mot_id": "a1-01-hder",
+            "nature": "verbe",
+            "parties": [
+              {
+                "latin": "kan",
+                "arabe": "كن",
+                "role": "prefixe"
+              },
+              {
+                "latin": "hDer",
+                "arabe": "هضر",
+                "role": "radical"
+              }
+            ],
+            "glose": "je parle",
+            "francais_indices": [
+              0,
+              1
+            ]
+          },
+          {
+            "arabe": "الدارجة",
+            "latin": "ddarija",
+            "mot_id": "a1-01-darija",
+            "nature": "nom",
+            "parties": [
+              {
+                "latin": "d",
+                "arabe": "ال",
+                "role": "article"
+              },
+              {
+                "latin": "darija",
+                "arabe": "دارجة",
+                "role": "radical"
+              }
+            ],
+            "glose": "la darija",
+            "francais_indices": [
+              4
+            ]
+          },
+          {
+            "arabe": "شوية",
+            "latin": "chwiya",
+            "mot_id": "a1-01-chwiya",
+            "nature": "adverbe",
+            "glose": "un peu",
+            "francais_indices": [
+              2,
+              3
+            ]
+          }
+        ]
+      },
+      {
+        "arabe": "كنهضر شوية الدارجة.",
+        "latin": "kanhDer chwiya ddarija.",
+        "francais": "Je parle un peu darija.",
+        "audio": null,
+        "segments": [
+          {
+            "arabe": "كنهضر",
+            "latin": "kanhDer",
+            "mot_id": "a1-01-hder",
+            "nature": "verbe",
+            "parties": [
+              {
+                "latin": "kan",
+                "arabe": "كن",
+                "role": "prefixe"
+              },
+              {
+                "latin": "hDer",
+                "arabe": "هضر",
+                "role": "radical"
+              }
+            ],
+            "glose": "je parle",
+            "francais_indices": [
+              0,
+              1
+            ]
+          },
+          {
+            "arabe": "شوية",
+            "latin": "chwiya",
+            "mot_id": "a1-01-chwiya",
+            "nature": "adverbe",
+            "glose": "un peu",
+            "francais_indices": [
+              2,
+              3
+            ]
+          },
+          {
+            "arabe": "الدارجة",
+            "latin": "ddarija",
+            "mot_id": "a1-01-darija",
+            "nature": "nom",
+            "parties": [
+              {
+                "latin": "d",
+                "arabe": "ال",
+                "role": "article"
+              },
+              {
+                "latin": "darija",
+                "arabe": "دارجة",
+                "role": "radical"
+              }
+            ],
+            "glose": "la darija",
+            "francais_indices": [
+              4
+            ]
+          }
+        ]
+      }
+    ],
+    "source": {
+      "type": "modele",
+      "ref": null
+    },
+    "doute": null,
+    "review_status": "a_relire"
+  },
+  {
+    "id": "a1-01-l5-ex9",
+    "type": "saisie",
+    "consigne": "Écrire en darija",
+    "explication": "chnou, puis katdiri : -i parce que tu parles à une femme.",
+    "cibles": [
+      {
+        "sorte": "conjugaison",
+        "id": "a1-01-dar",
+        "temps": "present"
+      },
+      {
+        "sorte": "notion",
+        "id": "notion-present"
+      }
+    ],
+    "erreur_visee": "accord",
+    "enonce": "Demande à Salma ce qu’elle fait.",
+    "reponses": [
+      {
+        "arabe": "شنو كتديري؟",
+        "latin": "chnou katdiri?",
+        "francais": "Que fais-tu ? (à une femme)",
+        "audio": null,
+        "segments": [
+          {
+            "arabe": "شنو",
+            "latin": "chnou",
+            "mot_id": "a1-01-chnou",
+            "nature": "interrogatif",
+            "glose": "quoi",
+            "francais_indices": [
+              0
+            ]
+          },
+          {
+            "arabe": "كتديري",
+            "latin": "katdiri",
+            "mot_id": "a1-01-dar",
+            "nature": "verbe",
+            "parties": [
+              {
+                "latin": "kat",
+                "arabe": "كت",
+                "role": "prefixe"
+              },
+              {
+                "latin": "dir",
+                "arabe": "دير",
+                "role": "radical"
+              },
+              {
+                "latin": "i",
+                "arabe": "ي",
+                "role": "suffixe"
+              }
+            ],
+            "glose": "tu fais, à une femme",
+            "francais_indices": [
+              1
+            ]
+          }
+        ]
+      },
+      {
+        "arabe": "أشنو كتديري؟",
+        "latin": "achnou katdiri?",
+        "francais": "Que fais-tu ? (à une femme)",
+        "audio": null,
+        "segments": [
+          {
+            "arabe": "أشنو",
+            "latin": "achnou",
+            "mot_id": "a1-01-chnou",
+            "nature": "interrogatif",
+            "glose": "quoi",
+            "francais_indices": [
+              0
+            ]
+          },
+          {
+            "arabe": "كتديري",
+            "latin": "katdiri",
+            "mot_id": "a1-01-dar",
+            "nature": "verbe",
+            "parties": [
+              {
+                "latin": "kat",
+                "arabe": "كت",
+                "role": "prefixe"
+              },
+              {
+                "latin": "dir",
+                "arabe": "دير",
+                "role": "radical"
+              },
+              {
+                "latin": "i",
+                "arabe": "ي",
+                "role": "suffixe"
+              }
+            ],
+            "glose": "tu fais, à une femme",
+            "francais_indices": [
+              1
+            ]
+          }
+        ]
+      },
+      {
+        "arabe": "أش كتديري؟",
+        "latin": "ach katdiri?",
+        "francais": "Que fais-tu ? (à une femme)",
+        "audio": null,
+        "segments": [
+          {
+            "arabe": "أش",
+            "latin": "ach",
+            "mot_id": "a1-01-chnou",
+            "nature": "interrogatif",
+            "glose": "quoi",
+            "francais_indices": [
+              0
+            ]
+          },
+          {
+            "arabe": "كتديري",
+            "latin": "katdiri",
+            "mot_id": "a1-01-dar",
+            "nature": "verbe",
+            "parties": [
+              {
+                "latin": "kat",
+                "arabe": "كت",
+                "role": "prefixe"
+              },
+              {
+                "latin": "dir",
+                "arabe": "دير",
+                "role": "radical"
+              },
+              {
+                "latin": "i",
+                "arabe": "ي",
+                "role": "suffixe"
+              }
+            ],
+            "glose": "tu fais, à une femme",
+            "francais_indices": [
+              1
+            ]
+          }
+        ]
+      }
+    ],
+    "source": {
+      "type": "modele",
+      "ref": null
+    },
+    "doute": null,
+    "review_status": "a_relire"
+  },
+  {
+    "id": "a1-01-l5-ex10",
+    "type": "replique",
+    "consigne": "Choisir la bonne réponse",
+    "explication": "On remercie avec choukran, puis on parle de soi avec kan-.",
+    "cibles": [
+      {
+        "sorte": "notion",
+        "id": "notion-present"
+      },
+      {
+        "sorte": "mot",
+        "id": "a1-01-choukran"
+      },
+      {
+        "sorte": "mot",
+        "id": "a1-01-chwiya"
+      }
+    ],
+    "erreur_visee": "personne",
+    "contexte": "Youssef te félicite : « kathDer mezyan! »",
+    "choix": [
+      {
+        "phrase": {
+          "arabe": "شكرا! كنهضر شوية.",
+          "latin": "choukran! kanhDer chwiya.",
+          "francais": "Merci ! Je parle un peu.",
+          "audio": null,
+          "segments": [
+            {
+              "arabe": "شكرا",
+              "latin": "choukran",
+              "mot_id": "a1-01-choukran",
+              "nature": "expression",
+              "glose": "merci",
+              "francais_indices": [
+                0
+              ]
+            },
+            {
+              "arabe": "كنهضر",
+              "latin": "kanhDer",
+              "mot_id": "a1-01-hder",
+              "nature": "verbe",
+              "parties": [
+                {
+                  "latin": "kan",
+                  "arabe": "كن",
+                  "role": "prefixe"
+                },
+                {
+                  "latin": "hDer",
+                  "arabe": "هضر",
+                  "role": "radical"
+                }
+              ],
+              "glose": "je parle",
+              "francais_indices": [
+                1,
+                2
+              ]
+            },
+            {
+              "arabe": "شوية",
+              "latin": "chwiya",
+              "mot_id": "a1-01-chwiya",
+              "nature": "adverbe",
+              "glose": "un peu",
+              "francais_indices": [
+                3,
+                4
+              ]
+            }
+          ]
+        },
+        "correcte": true,
+        "explication": "Tu remercies et tu restes modeste."
+      },
+      {
+        "phrase": {
+          "arabe": "شكرا! كتهضر شوية.",
+          "latin": "choukran! kathDer chwiya.",
+          "francais": "Merci ! Tu parles un peu.",
+          "audio": null,
+          "segments": [
+            {
+              "arabe": "شكرا",
+              "latin": "choukran",
+              "mot_id": "a1-01-choukran",
+              "nature": "expression",
+              "glose": "merci",
+              "francais_indices": [
+                0
+              ]
+            },
+            {
+              "arabe": "كتهضر",
+              "latin": "kathDer",
+              "mot_id": "a1-01-hder",
+              "nature": "verbe",
+              "parties": [
+                {
+                  "latin": "kat",
+                  "arabe": "كت",
+                  "role": "prefixe"
+                },
+                {
+                  "latin": "hDer",
+                  "arabe": "هضر",
+                  "role": "radical"
+                }
+              ],
+              "glose": "tu parles",
+              "francais_indices": [
+                1,
+                2
+              ]
+            },
+            {
+              "arabe": "شوية",
+              "latin": "chwiya",
+              "mot_id": "a1-01-chwiya",
+              "nature": "adverbe",
+              "glose": "un peu",
+              "francais_indices": [
+                3,
+                4
+              ]
+            }
+          ]
+        },
+        "correcte": false,
+        "explication": "kathDer veut dire « tu parles ». Pour toi, dis kanhDer."
+      },
+      {
+        "phrase": {
+          "arabe": "منين نتا؟",
+          "latin": "mnin nta?",
+          "francais": "D’où es-tu ?",
+          "audio": null,
+          "segments": [
+            {
+              "arabe": "منين",
+              "latin": "mnin",
+              "mot_id": "a1-01-mnin",
+              "nature": "interrogatif",
+              "glose": "d’où",
+              "francais_indices": [
+                0,
+                1
+              ]
+            },
+            {
+              "arabe": "نتا",
+              "latin": "nta",
+              "mot_id": "a1-01-nta",
+              "nature": "pronom",
+              "glose": "toi, à un homme",
+              "francais_indices": [
+                2
+              ]
+            }
+          ]
+        },
+        "correcte": false,
+        "explication": "La question tombe à côté du compliment."
+      }
+    ],
+    "source": {
+      "type": "modele",
+      "ref": null
+    },
+    "doute": null,
+    "review_status": "a_relire"
+  },
+  {
+    "id": "a1-01-l5-ex11",
+    "type": "saisie",
+    "consigne": "Écrire en darija",
+    "explication": "Deux phrases simples suffisent, sans aucun verbe.",
+    "cibles": [
+      {
+        "sorte": "notion",
+        "id": "notion-phrase-sans-etre"
+      },
+      {
+        "sorte": "mot",
+        "id": "a1-01-smiya"
+      },
+      {
+        "sorte": "mot",
+        "id": "a1-01-men"
+      }
+    ],
+    "erreur_visee": "vocabulaire",
+    "enonce": "Mission : présente-toi. Tu t’appelles Adam et tu es de France.",
+    "reponses": [
+      {
+        "arabe": "سميتي آدم و أنا من فرنسا.",
+        "latin": "smiti adam w ana men fransa.",
+        "francais": "Je m’appelle Adam et je suis de France.",
+        "audio": null,
+        "segments": [
+          {
+            "arabe": "سميتي",
+            "latin": "smiti",
+            "mot_id": "a1-01-smiya",
+            "nature": "nom",
+            "parties": [
+              {
+                "latin": "smit",
+                "arabe": "سميت",
+                "role": "radical"
+              },
+              {
+                "latin": "i",
+                "arabe": "ي",
+                "role": "pronom",
+                "nature": "pronom"
+              }
+            ],
+            "glose": "mon nom",
+            "francais_indices": [
+              0,
+              1,
+              2
+            ]
+          },
+          {
+            "arabe": "آدم",
+            "latin": "adam",
+            "mot_id": null,
+            "nature": "nom",
+            "glose": "Adam",
+            "francais_indices": [
+              3
+            ]
+          },
+          {
+            "arabe": "و",
+            "latin": "w",
+            "mot_id": "a1-01-w",
+            "nature": "connecteur",
+            "glose": "et",
+            "francais_indices": [
+              4
+            ]
+          },
+          {
+            "arabe": "أنا",
+            "latin": "ana",
+            "mot_id": "a1-01-ana",
+            "nature": "pronom",
+            "glose": "moi, je",
+            "francais_indices": [
+              5
+            ]
+          },
+          {
+            "arabe": "من",
+            "latin": "men",
+            "mot_id": "a1-01-men",
+            "nature": "preposition",
+            "glose": "de",
+            "francais_indices": [
+              7
+            ]
+          },
+          {
+            "arabe": "فرنسا",
+            "latin": "fransa",
+            "mot_id": null,
+            "nature": "nom",
+            "glose": "la France",
+            "francais_indices": [
+              8
+            ]
+          }
+        ]
+      },
+      {
+        "arabe": "سميتي آدم، أنا من فرنسا.",
+        "latin": "smiti adam, ana men fransa.",
+        "francais": "Je m’appelle Adam, je suis de France.",
+        "audio": null,
+        "segments": [
+          {
+            "arabe": "سميتي",
+            "latin": "smiti",
+            "mot_id": "a1-01-smiya",
+            "nature": "nom",
+            "parties": [
+              {
+                "latin": "smit",
+                "arabe": "سميت",
+                "role": "radical"
+              },
+              {
+                "latin": "i",
+                "arabe": "ي",
+                "role": "pronom",
+                "nature": "pronom"
+              }
+            ],
+            "glose": "mon nom",
+            "francais_indices": [
+              0,
+              1,
+              2
+            ]
+          },
+          {
+            "arabe": "آدم",
+            "latin": "adam",
+            "mot_id": null,
+            "nature": "nom",
+            "glose": "Adam",
+            "francais_indices": [
+              3
+            ]
+          },
+          {
+            "arabe": "أنا",
+            "latin": "ana",
+            "mot_id": "a1-01-ana",
+            "nature": "pronom",
+            "glose": "moi, je",
+            "francais_indices": [
+              4
+            ]
+          },
+          {
+            "arabe": "من",
+            "latin": "men",
+            "mot_id": "a1-01-men",
+            "nature": "preposition",
+            "glose": "de",
+            "francais_indices": [
+              6
+            ]
+          },
+          {
+            "arabe": "فرنسا",
+            "latin": "fransa",
+            "mot_id": null,
+            "nature": "nom",
+            "glose": "la France",
+            "francais_indices": [
+              7
+            ]
+          }
+        ]
+      },
+      {
+        "arabe": "سميتي آدم، من فرنسا.",
+        "latin": "smiti adam, men fransa.",
+        "francais": "Je m’appelle Adam, de France.",
+        "audio": null,
+        "segments": [
+          {
+            "arabe": "سميتي",
+            "latin": "smiti",
+            "mot_id": "a1-01-smiya",
+            "nature": "nom",
+            "parties": [
+              {
+                "latin": "smit",
+                "arabe": "سميت",
+                "role": "radical"
+              },
+              {
+                "latin": "i",
+                "arabe": "ي",
+                "role": "pronom",
+                "nature": "pronom"
+              }
+            ],
+            "glose": "mon nom",
+            "francais_indices": [
+              0,
+              1,
+              2
+            ]
+          },
+          {
+            "arabe": "آدم",
+            "latin": "adam",
+            "mot_id": null,
+            "nature": "nom",
+            "glose": "Adam",
+            "francais_indices": [
+              3
+            ]
+          },
+          {
+            "arabe": "من",
+            "latin": "men",
+            "mot_id": "a1-01-men",
+            "nature": "preposition",
+            "glose": "de",
+            "francais_indices": [
+              4
+            ]
+          },
+          {
+            "arabe": "فرنسا",
+            "latin": "fransa",
+            "mot_id": null,
+            "nature": "nom",
+            "glose": "la France",
+            "francais_indices": [
+              5
+            ]
+          }
+        ]
+      },
+      {
+        "arabe": "سميتي آدم و من فرنسا.",
+        "latin": "smiti adam w men fransa.",
+        "francais": "Je m’appelle Adam et je suis de France.",
+        "audio": null,
+        "segments": [
+          {
+            "arabe": "سميتي",
+            "latin": "smiti",
+            "mot_id": "a1-01-smiya",
+            "nature": "nom",
+            "parties": [
+              {
+                "latin": "smit",
+                "arabe": "سميت",
+                "role": "radical"
+              },
+              {
+                "latin": "i",
+                "arabe": "ي",
+                "role": "pronom",
+                "nature": "pronom"
+              }
+            ],
+            "glose": "mon nom",
+            "francais_indices": [
+              0,
+              1,
+              2
+            ]
+          },
+          {
+            "arabe": "آدم",
+            "latin": "adam",
+            "mot_id": null,
+            "nature": "nom",
+            "glose": "Adam",
+            "francais_indices": [
+              3
+            ]
+          },
+          {
+            "arabe": "و",
+            "latin": "w",
+            "mot_id": "a1-01-w",
+            "nature": "connecteur",
+            "glose": "et",
+            "francais_indices": [
+              4
+            ]
+          },
+          {
+            "arabe": "من",
+            "latin": "men",
+            "mot_id": "a1-01-men",
+            "nature": "preposition",
+            "glose": "de",
+            "francais_indices": [
+              7
+            ]
+          },
+          {
+            "arabe": "فرنسا",
+            "latin": "fransa",
+            "mot_id": null,
+            "nature": "nom",
+            "glose": "la France",
+            "francais_indices": [
+              8
+            ]
+          }
+        ]
+      },
+      {
+        "arabe": "سلام، سميتي آدم و أنا من فرنسا.",
+        "latin": "salam, smiti adam w ana men fransa.",
+        "francais": "Salut, je m’appelle Adam et je suis de France.",
+        "audio": null,
+        "segments": [
+          {
+            "arabe": "سلام",
+            "latin": "salam",
+            "mot_id": "a1-01-salam",
+            "nature": "expression",
+            "glose": "salut",
+            "francais_indices": [
+              0
+            ]
+          },
+          {
+            "arabe": "سميتي",
+            "latin": "smiti",
+            "mot_id": "a1-01-smiya",
+            "nature": "nom",
+            "parties": [
+              {
+                "latin": "smit",
+                "arabe": "سميت",
+                "role": "radical"
+              },
+              {
+                "latin": "i",
+                "arabe": "ي",
+                "role": "pronom",
+                "nature": "pronom"
+              }
+            ],
+            "glose": "mon nom",
+            "francais_indices": [
+              1,
+              2,
+              3
+            ]
+          },
+          {
+            "arabe": "آدم",
+            "latin": "adam",
+            "mot_id": null,
+            "nature": "nom",
+            "glose": "Adam",
+            "francais_indices": [
+              4
+            ]
+          },
+          {
+            "arabe": "و",
+            "latin": "w",
+            "mot_id": "a1-01-w",
+            "nature": "connecteur",
+            "glose": "et",
+            "francais_indices": [
+              5
+            ]
+          },
+          {
+            "arabe": "أنا",
+            "latin": "ana",
+            "mot_id": "a1-01-ana",
+            "nature": "pronom",
+            "glose": "moi, je",
+            "francais_indices": [
+              6
+            ]
+          },
+          {
+            "arabe": "من",
+            "latin": "men",
+            "mot_id": "a1-01-men",
+            "nature": "preposition",
+            "glose": "de",
+            "francais_indices": [
+              8
+            ]
+          },
+          {
+            "arabe": "فرنسا",
+            "latin": "fransa",
+            "mot_id": null,
+            "nature": "nom",
+            "glose": "la France",
+            "francais_indices": [
+              9
+            ]
+          }
+        ]
+      },
+      {
+        "arabe": "أنا سميتي آدم و أنا من فرنسا.",
+        "latin": "ana smiti adam w ana men fransa.",
+        "francais": "Moi, je m’appelle Adam et je suis de France.",
+        "audio": null,
+        "segments": [
+          {
+            "arabe": "أنا",
+            "latin": "ana",
+            "mot_id": "a1-01-ana",
+            "nature": "pronom",
+            "glose": "moi, je",
+            "francais_indices": [
+              0
+            ]
+          },
+          {
+            "arabe": "سميتي",
+            "latin": "smiti",
+            "mot_id": "a1-01-smiya",
+            "nature": "nom",
+            "parties": [
+              {
+                "latin": "smit",
+                "arabe": "سميت",
+                "role": "radical"
+              },
+              {
+                "latin": "i",
+                "arabe": "ي",
+                "role": "pronom",
+                "nature": "pronom"
+              }
+            ],
+            "glose": "mon nom",
+            "francais_indices": [
+              1,
+              2,
+              3
+            ]
+          },
+          {
+            "arabe": "آدم",
+            "latin": "adam",
+            "mot_id": null,
+            "nature": "nom",
+            "glose": "Adam",
+            "francais_indices": [
+              4
+            ]
+          },
+          {
+            "arabe": "و",
+            "latin": "w",
+            "mot_id": "a1-01-w",
+            "nature": "connecteur",
+            "glose": "et",
+            "francais_indices": [
+              5
+            ]
+          },
+          {
+            "arabe": "أنا",
+            "latin": "ana",
+            "mot_id": "a1-01-ana",
+            "nature": "pronom",
+            "glose": "moi, je",
+            "francais_indices": [
+              6
+            ]
+          },
+          {
+            "arabe": "من",
+            "latin": "men",
+            "mot_id": "a1-01-men",
+            "nature": "preposition",
+            "glose": "de",
+            "francais_indices": [
+              8
+            ]
+          },
+          {
+            "arabe": "فرنسا",
+            "latin": "fransa",
+            "mot_id": null,
+            "nature": "nom",
+            "glose": "la France",
+            "francais_indices": [
+              9
+            ]
+          }
+        ]
+      },
+      {
+        "arabe": "أنا آدم، من فرنسا.",
+        "latin": "ana adam, men fransa.",
+        "francais": "Je suis Adam, de France.",
+        "audio": null,
+        "segments": [
+          {
+            "arabe": "أنا",
+            "latin": "ana",
+            "mot_id": "a1-01-ana",
+            "nature": "pronom",
+            "glose": "moi, je",
+            "francais_indices": [
+              0
+            ]
+          },
+          {
+            "arabe": "آدم",
+            "latin": "adam",
+            "mot_id": null,
+            "nature": "nom",
+            "glose": "Adam",
+            "francais_indices": [
+              2
+            ]
+          },
+          {
+            "arabe": "من",
+            "latin": "men",
+            "mot_id": "a1-01-men",
+            "nature": "preposition",
+            "glose": "de",
+            "francais_indices": [
+              3
+            ]
+          },
+          {
+            "arabe": "فرنسا",
+            "latin": "fransa",
+            "mot_id": null,
+            "nature": "nom",
+            "glose": "la France",
+            "francais_indices": [
+              4
+            ]
+          }
+        ]
+      },
+      {
+        "arabe": "أنا آدم و أنا من فرنسا.",
+        "latin": "ana adam w ana men fransa.",
+        "francais": "Je suis Adam et je suis de France.",
+        "audio": null,
+        "segments": [
+          {
+            "arabe": "أنا",
+            "latin": "ana",
+            "mot_id": "a1-01-ana",
+            "nature": "pronom",
+            "glose": "moi, je",
+            "francais_indices": [
+              0
+            ]
+          },
+          {
+            "arabe": "آدم",
+            "latin": "adam",
+            "mot_id": null,
+            "nature": "nom",
+            "glose": "Adam",
+            "francais_indices": [
+              2
+            ]
+          },
+          {
+            "arabe": "و",
+            "latin": "w",
+            "mot_id": "a1-01-w",
+            "nature": "connecteur",
+            "glose": "et",
+            "francais_indices": [
+              3
+            ]
+          },
+          {
+            "arabe": "أنا",
+            "latin": "ana",
+            "mot_id": "a1-01-ana",
+            "nature": "pronom",
+            "glose": "moi, je",
+            "francais_indices": [
+              4
+            ]
+          },
+          {
+            "arabe": "من",
+            "latin": "men",
+            "mot_id": "a1-01-men",
+            "nature": "preposition",
+            "glose": "de",
+            "francais_indices": [
+              6
+            ]
+          },
+          {
+            "arabe": "فرنسا",
+            "latin": "fransa",
+            "mot_id": null,
+            "nature": "nom",
+            "glose": "la France",
+            "francais_indices": [
+              7
+            ]
+          }
+        ]
+      },
+      {
+        "arabe": "سلام، سميتي آدم، أنا من فرنسا.",
+        "latin": "salam, smiti adam, ana men fransa.",
+        "francais": "Salut, je m’appelle Adam, je suis de France.",
+        "audio": null,
+        "segments": [
+          {
+            "arabe": "سلام",
+            "latin": "salam",
+            "mot_id": "a1-01-salam",
+            "nature": "expression",
+            "glose": "salut",
+            "francais_indices": [
+              0
+            ]
+          },
+          {
+            "arabe": "سميتي",
+            "latin": "smiti",
+            "mot_id": "a1-01-smiya",
+            "nature": "nom",
+            "parties": [
+              {
+                "latin": "smit",
+                "arabe": "سميت",
+                "role": "radical"
+              },
+              {
+                "latin": "i",
+                "arabe": "ي",
+                "role": "pronom",
+                "nature": "pronom"
+              }
+            ],
+            "glose": "mon nom",
+            "francais_indices": [
+              1,
+              2,
+              3
+            ]
+          },
+          {
+            "arabe": "آدم",
+            "latin": "adam",
+            "mot_id": null,
+            "nature": "nom",
+            "glose": "Adam",
+            "francais_indices": [
+              4
+            ]
+          },
+          {
+            "arabe": "أنا",
+            "latin": "ana",
+            "mot_id": "a1-01-ana",
+            "nature": "pronom",
+            "glose": "moi, je",
+            "francais_indices": [
+              5
+            ]
+          },
+          {
+            "arabe": "من",
+            "latin": "men",
+            "mot_id": "a1-01-men",
+            "nature": "preposition",
+            "glose": "de",
+            "francais_indices": [
+              7
+            ]
+          },
+          {
+            "arabe": "فرنسا",
+            "latin": "fransa",
+            "mot_id": null,
+            "nature": "nom",
+            "glose": "la France",
+            "francais_indices": [
+              8
+            ]
+          }
+        ]
+      }
+    ],
+    "source": {
+      "type": "modele",
+      "ref": null
+    },
+    "doute": null,
+    "review_status": "a_relire"
+  },
+  {
+    "id": "a1-01-l5-ex12",
+    "type": "saisie",
+    "consigne": "Écrire en darija",
+    "explication": "choukran, puis bslama : on finit toujours par une formule.",
+    "cibles": [
+      {
+        "sorte": "mot",
+        "id": "a1-01-choukran"
+      },
+      {
+        "sorte": "mot",
+        "id": "a1-01-bslama"
+      }
+    ],
+    "erreur_visee": "vocabulaire",
+    "enonce": "Remercie Salma et dis au revoir.",
+    "reponses": [
+      {
+        "arabe": "شكرا، بسلامة!",
+        "latin": "choukran, bslama!",
+        "francais": "Merci, au revoir !",
+        "audio": null,
+        "segments": [
+          {
+            "arabe": "شكرا",
+            "latin": "choukran",
+            "mot_id": "a1-01-choukran",
+            "nature": "expression",
+            "glose": "merci",
+            "francais_indices": [
+              0
+            ]
+          },
+          {
+            "arabe": "بسلامة",
+            "latin": "bslama",
+            "mot_id": "a1-01-bslama",
+            "nature": "expression",
+            "glose": "au revoir",
+            "francais_indices": [
+              1,
+              2
+            ]
+          }
+        ]
+      }
+    ],
+    "source": {
+      "type": "modele",
+      "ref": null
+    },
+    "doute": null,
+    "review_status": "a_relire"
+  }
+]

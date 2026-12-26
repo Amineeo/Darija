@@ -43,7 +43,7 @@ const TITRES: Record<Resultat, string> = {
 /** L'erreur est dite par l'icône, le titre et l'explication ; jamais par du rouge. */
 export function PanneauCorrection({ resultat, explication, children, onContinuer, onContester, ...reste }: {
   resultat: Resultat;
-  explication: ReactNode;
+  explication?: ReactNode;
   children?: ReactNode;
   onContinuer: () => void;
   onContester?: () => void;
@@ -55,7 +55,7 @@ export function PanneauCorrection({ resultat, explication, children, onContinuer
       <p className={`flex items-center gap-2 text-titre2 font-bold ${juste ? 'text-action' : 'text-revoir'}`}>
         <Icone nom={juste ? 'juste' : 'revoir'} pleine /> {TITRES[resultat]}
       </p>
-      <p className="mt-1">{explication}</p>
+      {explication && <p className="mt-1">{explication}</p>}
       {children && <div className="mt-2">{children}</div>}
       {onContester && !juste && (
         <Bouton variante="discret" icone="signaler" onClick={onContester}>Ma réponse était correcte aussi</Bouton>

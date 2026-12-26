@@ -122,6 +122,7 @@ export const NotionEnseignee = z
   })
   .strict();
 
+export type NatureErreur = z.infer<typeof NatureErreur>;
 export type Mot = z.infer<typeof Mot>;
 export type Verbe = z.infer<typeof Verbe>;
 export type NotionEnseignee = z.infer<typeof NotionEnseignee>;

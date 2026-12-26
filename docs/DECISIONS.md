@@ -64,3 +64,23 @@ Elles priment sur `SPEC.md` en cas d'écart.
 | `fr_dar` suit le même quota que `dar_fr` | sinon produire les mots connus bloquerait toute découverte |
 | 15 s par révision au départ, puis moyenne des réponses récentes + 4 s | à confirmer avec l'usage réel |
 | 5 copies de sécurité locales au plus | place occupée ; la plus ancienne est effacée |
+
+## Phase 3
+
+| Décision | Raison |
+|---|---|
+| Deux onglets seulement : Aujourd'hui, Moi | Parcours arrive en Phase 4, Lire en Phase 6 ; pas d'onglet vide |
+| Verbes de l'unité 1 : `hDer` et `dar` | se présenter et dire ce qu'on fait |
+| Temps de leçon `mots` | aucun mot ne doit apparaître dans un exercice avant d'avoir été présenté ; le validateur le contrôle étape par étape |
+| Distracteurs des phrases à trou en arabe et en latin | sinon la bonne réponse se reconnaissait à son écriture |
+| Première leçon du jour toujours permise, quelle que soit sa taille ; ensuite le quota, ou « Continuer avec la leçon suivante » | une leçon ne se coupe pas pour un mot de trop |
+| Une séance en cours au plus, table `seances`, hors sauvegarde | reprise à la question exacte ; tout ce qui compte est dans le journal |
+| Jours de gel, points et série recalculés depuis le journal | **écart avec la spécification**, qui prévoyait une entrée « jour de gel » : même résultat, sans contradiction possible |
+| Gels appliqués seulement s'ils comblent toute l'absence | aucun gel dépensé pour rien |
+| Mode silencieux activé au départ | usage prévu dans les transports ; aucun audio n'existe encore |
+| Réglage « contenu validé seulement » absent | rien n'est validé : il viderait l'application |
+| Réponse à une découverte non notée | c'est un moment de réflexion, pas un test |
+| « Ma réponse était correcte aussi » : compte comme juste et reste signalée dans le journal | la correction automatique peut se tromper |
+| Combo, niveaux et quêtes reportés aux Phases 4 et 8 | ils supposent plusieurs unités |
+| La publication refait tous les contrôles avant de mettre en ligne | un défaut bloque la mise en ligne |
+| Version 1 de la base figée dès la première mise en ligne | ensuite, toute évolution passe par une migration |

@@ -1,4 +1,5 @@
-import { useId, type ReactNode } from 'react';
+import { useId } from 'react';
+import { typographier } from '../../domaine/phrase.ts';
 import { Icone } from './Icone.tsx';
 
 /** Choix exclusif sur une ligne : durée de séance, vue des couleurs. */
@@ -41,13 +42,15 @@ export function Interrupteur({ nom, detail, actif, onChange }: { nom: string; de
   );
 }
 
-export function ChampTexte({ libelle, aide, erreur, valeur, onChange, desactive = false }: {
+export function ChampTexte({ libelle, aide, erreur, valeur, onChange, desactive = false, arabe = false }: {
   libelle: string;
   aide?: string;
   erreur?: string;
   valeur: string;
   onChange: (v: string) => void;
   desactive?: boolean;
+  /** La saisie en cours est en écriture arabe. */
+  arabe?: boolean;
 }) {
   const id = useId();
   return (
@@ -57,6 +60,8 @@ export function ChampTexte({ libelle, aide, erreur, valeur, onChange, desactive 
       <input
         id={id}
         value={valeur}
+        dir={arabe ? 'rtl' : 'ltr'}
+        enterKeyHint="done"
         disabled={desactive}
         onChange={(e) => onChange(e.target.value)}
         aria-invalid={erreur !== undefined}
@@ -65,7 +70,7 @@ export function ChampTexte({ libelle, aide, erreur, valeur, onChange, desactive 
         autoCorrect="off"
         autoComplete="off"
         spellCheck={false}
-        className="min-h-14 w-full rounded-moyen border-2 border-contour bg-surface px-4 text-latin aria-invalid:border-revoir disabled:border-trait disabled:text-doux"
+        className={`min-h-14 w-full rounded-moyen border-2 border-contour bg-surface px-4 ${arabe ? 'font-arabe text-arabe' : 'text-latin'} aria-invalid:border-revoir disabled:border-trait disabled:text-doux`}
       />
       <p id={`${id}-note`} className={`mt-1 flex items-center gap-1.5 text-petit ${erreur ? 'text-revoir' : 'text-doux'}`}>
         {erreur && <Icone nom="erreur" taille="petite" />}
@@ -83,7 +88,7 @@ const CHOIX = {
   revoir: 'border-revoir bg-surface',
 } as const;
 
-export function Choix({ latin, arabe, etat, onClick, desactive = false }: { latin?: ReactNode; arabe?: string; etat: EtatChoix; onClick?: () => void; desactive?: boolean }) {
+export function Choix({ latin, arabe, francais, etat, onClick, desactive = false }: { latin?: string; arabe?: string; francais?: string; etat: EtatChoix; onClick?: () => void; desactive?: boolean }) {
   return (
     <button
       type="button"
@@ -94,8 +99,13 @@ export function Choix({ latin, arabe, etat, onClick, desactive = false }: { lati
     >
       {etat === 'juste' && <Icone nom="juste" pleine />}
       {etat === 'revoir' && <Icone nom="revoir" pleine />}
-      {latin && <span className="flex-1 text-latin font-medium">{latin}</span>}
-      {arabe && <span lang="ary" dir="rtl" className="font-arabe text-arabe font-medium">{arabe}</span>}
+      {francais && <span className="flex-1 py-2 font-medium">{typographier(francais)}</span>}
+      {(latin || arabe) && (
+        <span className="flex flex-1 flex-wrap items-center justify-between gap-x-3 py-1">
+          {latin && <span lang="ary-Latn" className="text-latin font-medium">{latin}</span>}
+          {arabe && <span lang="ary" dir="rtl" className="ml-auto font-arabe text-arabe font-medium">{arabe}</span>}
+        </span>
+      )}
       {etat === 'juste' && <span className="sr-only">Bonne réponse</span>}
       {etat === 'revoir' && <span className="sr-only">À revoir</span>}
     </button>
