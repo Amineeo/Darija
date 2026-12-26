@@ -219,7 +219,7 @@ describe('test de positionnement', () => {
     throw new Error('test sans fin');
   };
   it('retrouve le bon point de départ en 15 à 25 questions, quel que soit le nombre d’unités', () => {
-    for (let nb = 3; nb <= 16; nb++) {
+    for (let nb = 3; nb <= 30; nb++) {
       const unites = Array.from({ length: nb }, (_, i) => `u${i}`);
       for (let k = 0; k <= nb; k++) {
         const p = passer(unites, k);

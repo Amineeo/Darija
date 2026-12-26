@@ -1,0 +1,1815 @@
+{
+  "id": "a2-17-situation",
+  "titre": "Commander et se faire comprendre",
+  "mission": "Tu déjeunes seul dans un restaurant de Fès. Commande, signale une erreur, puis paie.",
+  "depart": "debut",
+  "noeuds": [
+    {
+      "id": "debut",
+      "personnage": "Le serveur",
+      "replique": {
+        "arabe": "مرحبا بيك! شنو نجيب ليك؟",
+        "latin": "mer7ba bik! chnou njib lik?",
+        "francais": "Bienvenue à toi ! Qu’est-ce que je t’apporte ?",
+        "audio": null,
+        "segments": [
+          {
+            "arabe": "مرحبا بيك",
+            "latin": "mer7ba bik",
+            "mot_id": "a1-16-mer7ba-bik",
+            "nature": "expression",
+            "glose": "bienvenue à toi",
+            "francais_indices": [
+              0,
+              1,
+              2
+            ]
+          },
+          {
+            "arabe": "شنو",
+            "latin": "chnou",
+            "mot_id": "a1-01-chnou",
+            "nature": "interrogatif",
+            "glose": "quoi",
+            "francais_indices": [
+              3,
+              4,
+              5
+            ]
+          },
+          {
+            "arabe": "نجيب",
+            "latin": "njib",
+            "mot_id": "a2-17-jab",
+            "nature": "verbe",
+            "parties": [
+              {
+                "latin": "n",
+                "arabe": "ن",
+                "role": "prefixe"
+              },
+              {
+                "latin": "jib",
+                "arabe": "جيب",
+                "role": "radical"
+              }
+            ],
+            "glose": "apporter, avec « je »",
+            "francais_indices": [
+              6,
+              8
+            ]
+          },
+          {
+            "arabe": "ليك",
+            "latin": "lik",
+            "mot_id": "a1-14-liya",
+            "nature": "preposition",
+            "parties": [
+              {
+                "latin": "l",
+                "arabe": "ل",
+                "role": "preposition",
+                "nature": "preposition"
+              },
+              {
+                "latin": "ik",
+                "arabe": "يك",
+                "role": "pronom",
+                "nature": "pronom"
+              }
+            ],
+            "glose": "à toi, te",
+            "francais_indices": [
+              7
+            ]
+          }
+        ]
+      },
+      "choix": [
+        {
+          "phrase": {
+            "arabe": "جيب ليا دجاج محمّر، عافاك.",
+            "latin": "jib liya djaj m7emmer, 3afak.",
+            "francais": "Apporte-moi du poulet rôti, s’il te plaît.",
+            "audio": null,
+            "segments": [
+              {
+                "arabe": "جيب",
+                "latin": "jib",
+                "mot_id": "a2-17-jab",
+                "nature": "verbe",
+                "glose": "apporte",
+                "francais_indices": [
+                  0
+                ]
+              },
+              {
+                "arabe": "ليا",
+                "latin": "liya",
+                "mot_id": "a1-14-liya",
+                "nature": "preposition",
+                "parties": [
+                  {
+                    "latin": "l",
+                    "arabe": "ل",
+                    "role": "preposition",
+                    "nature": "preposition"
+                  },
+                  {
+                    "latin": "iya",
+                    "arabe": "يا",
+                    "role": "pronom",
+                    "nature": "pronom"
+                  }
+                ],
+                "glose": "à moi, me",
+                "francais_indices": []
+              },
+              {
+                "arabe": "دجاج",
+                "latin": "djaj",
+                "mot_id": "a1-08-djaj",
+                "nature": "nom",
+                "glose": "poulet",
+                "francais_indices": [
+                  1,
+                  2
+                ]
+              },
+              {
+                "arabe": "محمّر",
+                "latin": "m7emmer",
+                "mot_id": "a2-17-m7emmer",
+                "nature": "adjectif",
+                "glose": "rôti",
+                "francais_indices": [
+                  3
+                ]
+              },
+              {
+                "arabe": "عافاك",
+                "latin": "3afak",
+                "mot_id": "a1-03-3afak",
+                "nature": "expression",
+                "glose": "s’il te plaît",
+                "francais_indices": [
+                  4,
+                  5,
+                  6,
+                  7
+                ]
+              }
+            ]
+          },
+          "suivant": "boire"
+        },
+        {
+          "phrase": {
+            "arabe": "جيب ليا القائمة، عافاك.",
+            "latin": "jib liya l9a2ima, 3afak.",
+            "francais": "Apporte-moi le menu, s’il te plaît.",
+            "audio": null,
+            "segments": [
+              {
+                "arabe": "جيب",
+                "latin": "jib",
+                "mot_id": "a2-17-jab",
+                "nature": "verbe",
+                "glose": "apporte",
+                "francais_indices": [
+                  0
+                ]
+              },
+              {
+                "arabe": "ليا",
+                "latin": "liya",
+                "mot_id": "a1-14-liya",
+                "nature": "preposition",
+                "parties": [
+                  {
+                    "latin": "l",
+                    "arabe": "ل",
+                    "role": "preposition",
+                    "nature": "preposition"
+                  },
+                  {
+                    "latin": "iya",
+                    "arabe": "يا",
+                    "role": "pronom",
+                    "nature": "pronom"
+                  }
+                ],
+                "glose": "à moi, me",
+                "francais_indices": []
+              },
+              {
+                "arabe": "القائمة",
+                "latin": "l9a2ima",
+                "mot_id": "a2-17-9a2ima",
+                "nature": "nom",
+                "parties": [
+                  {
+                    "latin": "l",
+                    "arabe": "ال",
+                    "role": "article"
+                  },
+                  {
+                    "latin": "9a2ima",
+                    "arabe": "قائمة",
+                    "role": "radical"
+                  }
+                ],
+                "glose": "le menu",
+                "francais_indices": [
+                  1,
+                  2
+                ]
+              },
+              {
+                "arabe": "عافاك",
+                "latin": "3afak",
+                "mot_id": "a1-03-3afak",
+                "nature": "expression",
+                "glose": "s’il te plaît",
+                "francais_indices": [
+                  3,
+                  4,
+                  5,
+                  6
+                ]
+              }
+            ]
+          },
+          "suivant": "menu"
+        },
+        {
+          "phrase": {
+            "arabe": "والو.",
+            "latin": "walou.",
+            "francais": "Rien.",
+            "audio": null,
+            "segments": [
+              {
+                "arabe": "والو",
+                "latin": "walou",
+                "mot_id": "a1-15-walou",
+                "nature": "pronom",
+                "glose": "rien",
+                "francais_indices": [
+                  0
+                ]
+              }
+            ]
+          },
+          "suivant": "fin-rien"
+        }
+      ],
+      "fin": null
+    },
+    {
+      "id": "menu",
+      "personnage": "Le serveur",
+      "replique": {
+        "arabe": "هادي هي القائمة. الدجاج لديد اليوم!",
+        "latin": "hadi hiya l9a2ima. ddjaj ldid lyoum!",
+        "francais": "Voici le menu. Le poulet est délicieux aujourd’hui !",
+        "audio": null,
+        "segments": [
+          {
+            "arabe": "هادي",
+            "latin": "hadi",
+            "mot_id": "a1-02-hadi",
+            "nature": "pronom",
+            "glose": "celle-ci, c’est",
+            "francais_indices": [
+              0
+            ]
+          },
+          {
+            "arabe": "هي",
+            "latin": "hiya",
+            "mot_id": "a1-01-hiya",
+            "nature": "pronom",
+            "glose": "elle",
+            "francais_indices": []
+          },
+          {
+            "arabe": "القائمة",
+            "latin": "l9a2ima",
+            "mot_id": "a2-17-9a2ima",
+            "nature": "nom",
+            "parties": [
+              {
+                "latin": "l",
+                "arabe": "ال",
+                "role": "article"
+              },
+              {
+                "latin": "9a2ima",
+                "arabe": "قائمة",
+                "role": "radical"
+              }
+            ],
+            "glose": "le menu",
+            "francais_indices": [
+              1,
+              2
+            ]
+          },
+          {
+            "arabe": "الدجاج",
+            "latin": "ddjaj",
+            "mot_id": "a1-08-djaj",
+            "nature": "nom",
+            "parties": [
+              {
+                "latin": "d",
+                "arabe": "ال",
+                "role": "article"
+              },
+              {
+                "latin": "djaj",
+                "arabe": "دجاج",
+                "role": "radical"
+              }
+            ],
+            "glose": "le poulet",
+            "francais_indices": [
+              3,
+              4
+            ]
+          },
+          {
+            "arabe": "لديد",
+            "latin": "ldid",
+            "mot_id": "a2-17-ldid",
+            "nature": "adjectif",
+            "glose": "délicieux",
+            "francais_indices": [
+              5,
+              6
+            ]
+          },
+          {
+            "arabe": "اليوم",
+            "latin": "lyoum",
+            "mot_id": "a1-06-lyoum",
+            "nature": "adverbe",
+            "glose": "aujourd’hui",
+            "francais_indices": [
+              7
+            ]
+          }
+        ]
+      },
+      "choix": [
+        {
+          "phrase": {
+            "arabe": "واخا، بغيت الدجاج.",
+            "latin": "wa5a, bghit ddjaj.",
+            "francais": "D’accord, je voudrais le poulet.",
+            "audio": null,
+            "segments": [
+              {
+                "arabe": "واخا",
+                "latin": "wa5a",
+                "mot_id": "a1-03-wa5a",
+                "nature": "expression",
+                "glose": "d’accord",
+                "francais_indices": [
+                  0,
+                  1
+                ]
+              },
+              {
+                "arabe": "بغيت",
+                "latin": "bghit",
+                "mot_id": "a1-03-bgha",
+                "nature": "verbe",
+                "parties": [
+                  {
+                    "latin": "bghi",
+                    "arabe": "بغي",
+                    "role": "radical"
+                  },
+                  {
+                    "latin": "t",
+                    "arabe": "ت",
+                    "role": "suffixe"
+                  }
+                ],
+                "glose": "je veux",
+                "francais_indices": [
+                  2,
+                  3
+                ]
+              },
+              {
+                "arabe": "الدجاج",
+                "latin": "ddjaj",
+                "mot_id": "a1-08-djaj",
+                "nature": "nom",
+                "parties": [
+                  {
+                    "latin": "d",
+                    "arabe": "ال",
+                    "role": "article"
+                  },
+                  {
+                    "latin": "djaj",
+                    "arabe": "دجاج",
+                    "role": "radical"
+                  }
+                ],
+                "glose": "le poulet",
+                "francais_indices": [
+                  4,
+                  5
+                ]
+              }
+            ]
+          },
+          "suivant": "boire"
+        },
+        {
+          "phrase": {
+            "arabe": "بغيت الدجاج، عافاك.",
+            "latin": "bghit ddjaj, 3afak.",
+            "francais": "Je voudrais le poulet, s’il te plaît.",
+            "audio": null,
+            "segments": [
+              {
+                "arabe": "بغيت",
+                "latin": "bghit",
+                "mot_id": "a1-03-bgha",
+                "nature": "verbe",
+                "parties": [
+                  {
+                    "latin": "bghi",
+                    "arabe": "بغي",
+                    "role": "radical"
+                  },
+                  {
+                    "latin": "t",
+                    "arabe": "ت",
+                    "role": "suffixe"
+                  }
+                ],
+                "glose": "je veux",
+                "francais_indices": [
+                  0,
+                  1
+                ]
+              },
+              {
+                "arabe": "الدجاج",
+                "latin": "ddjaj",
+                "mot_id": "a1-08-djaj",
+                "nature": "nom",
+                "parties": [
+                  {
+                    "latin": "d",
+                    "arabe": "ال",
+                    "role": "article"
+                  },
+                  {
+                    "latin": "djaj",
+                    "arabe": "دجاج",
+                    "role": "radical"
+                  }
+                ],
+                "glose": "le poulet",
+                "francais_indices": [
+                  2,
+                  3
+                ]
+              },
+              {
+                "arabe": "عافاك",
+                "latin": "3afak",
+                "mot_id": "a1-03-3afak",
+                "nature": "expression",
+                "glose": "s’il te plaît",
+                "francais_indices": [
+                  4,
+                  5,
+                  6,
+                  7
+                ]
+              }
+            ]
+          },
+          "suivant": "boire"
+        }
+      ],
+      "fin": null
+    },
+    {
+      "id": "boire",
+      "personnage": "Le serveur",
+      "replique": {
+        "arabe": "مزيان. و شنو بغيتي تشرب؟",
+        "latin": "mezyan. w chnou bghiti tchreb?",
+        "francais": "Bien. Et qu’est-ce que tu veux boire ?",
+        "audio": null,
+        "segments": [
+          {
+            "arabe": "مزيان",
+            "latin": "mezyan",
+            "mot_id": "a1-01-mezyan",
+            "nature": "adverbe",
+            "glose": "bien",
+            "francais_indices": [
+              0
+            ]
+          },
+          {
+            "arabe": "و",
+            "latin": "w",
+            "mot_id": "a1-01-w",
+            "nature": "connecteur",
+            "glose": "et",
+            "francais_indices": [
+              1
+            ]
+          },
+          {
+            "arabe": "شنو",
+            "latin": "chnou",
+            "mot_id": "a1-01-chnou",
+            "nature": "interrogatif",
+            "glose": "quoi",
+            "francais_indices": [
+              2,
+              3,
+              4
+            ]
+          },
+          {
+            "arabe": "بغيتي",
+            "latin": "bghiti",
+            "mot_id": "a1-03-bgha",
+            "nature": "verbe",
+            "parties": [
+              {
+                "latin": "bghi",
+                "arabe": "بغي",
+                "role": "radical"
+              },
+              {
+                "latin": "ti",
+                "arabe": "تي",
+                "role": "suffixe"
+              }
+            ],
+            "glose": "tu veux",
+            "francais_indices": [
+              5,
+              6
+            ]
+          },
+          {
+            "arabe": "تشرب",
+            "latin": "tchreb",
+            "mot_id": "a1-03-chreb",
+            "nature": "verbe",
+            "parties": [
+              {
+                "latin": "t",
+                "arabe": "ت",
+                "role": "prefixe"
+              },
+              {
+                "latin": "chreb",
+                "arabe": "شرب",
+                "role": "radical"
+              }
+            ],
+            "glose": "boire, avec « tu »",
+            "francais_indices": [
+              7
+            ]
+          }
+        ]
+      },
+      "choix": [
+        {
+          "phrase": {
+            "arabe": "واحد القرعة ديال الما، عافاك.",
+            "latin": "wa7ed l9er3a dyal lma, 3afak.",
+            "francais": "Une bouteille d’eau, s’il te plaît.",
+            "audio": null,
+            "segments": [
+              {
+                "arabe": "واحد",
+                "latin": "wa7ed",
+                "mot_id": "a1-14-wa7ed",
+                "nature": "nombre",
+                "glose": "une",
+                "francais_indices": [
+                  0
+                ]
+              },
+              {
+                "arabe": "القرعة",
+                "latin": "l9er3a",
+                "mot_id": "a2-17-9er3a",
+                "nature": "nom",
+                "parties": [
+                  {
+                    "latin": "l",
+                    "arabe": "ال",
+                    "role": "article"
+                  },
+                  {
+                    "latin": "9er3a",
+                    "arabe": "قرعة",
+                    "role": "radical"
+                  }
+                ],
+                "glose": "une bouteille",
+                "francais_indices": [
+                  1
+                ]
+              },
+              {
+                "arabe": "ديال",
+                "latin": "dyal",
+                "mot_id": "a1-02-dyal",
+                "nature": "preposition",
+                "glose": "de",
+                "francais_indices": [
+                  2
+                ]
+              },
+              {
+                "arabe": "الما",
+                "latin": "lma",
+                "mot_id": "a1-03-lma",
+                "nature": "nom",
+                "parties": [
+                  {
+                    "latin": "l",
+                    "arabe": "ال",
+                    "role": "article"
+                  },
+                  {
+                    "latin": "ma",
+                    "arabe": "ما",
+                    "role": "radical"
+                  }
+                ],
+                "glose": "l’eau, de l’eau",
+                "francais_indices": [
+                  3
+                ]
+              },
+              {
+                "arabe": "عافاك",
+                "latin": "3afak",
+                "mot_id": "a1-03-3afak",
+                "nature": "expression",
+                "glose": "s’il te plaît",
+                "francais_indices": [
+                  4,
+                  5,
+                  6,
+                  7
+                ]
+              }
+            ]
+          },
+          "suivant": "erreur"
+        },
+        {
+          "phrase": {
+            "arabe": "واحد الموناضة باردة.",
+            "latin": "wa7ed lmounaDa barda.",
+            "francais": "Un soda frais.",
+            "audio": null,
+            "segments": [
+              {
+                "arabe": "واحد",
+                "latin": "wa7ed",
+                "mot_id": "a1-14-wa7ed",
+                "nature": "nombre",
+                "glose": "un",
+                "francais_indices": [
+                  0
+                ]
+              },
+              {
+                "arabe": "الموناضة",
+                "latin": "lmounaDa",
+                "mot_id": "a2-17-mounada",
+                "nature": "nom",
+                "parties": [
+                  {
+                    "latin": "l",
+                    "arabe": "ال",
+                    "role": "article"
+                  },
+                  {
+                    "latin": "mounaDa",
+                    "arabe": "موناضة",
+                    "role": "radical"
+                  }
+                ],
+                "glose": "un soda",
+                "francais_indices": [
+                  1
+                ]
+              },
+              {
+                "arabe": "باردة",
+                "latin": "barda",
+                "mot_id": "a1-03-bared",
+                "nature": "adjectif",
+                "parties": [
+                  {
+                    "latin": "bard",
+                    "arabe": "بارد",
+                    "role": "radical"
+                  },
+                  {
+                    "latin": "a",
+                    "arabe": "ة",
+                    "role": "suffixe"
+                  }
+                ],
+                "glose": "froide",
+                "francais_indices": [
+                  2
+                ]
+              }
+            ]
+          },
+          "suivant": "erreur"
+        }
+      ],
+      "fin": null
+    },
+    {
+      "id": "erreur",
+      "personnage": "Le serveur",
+      "replique": {
+        "arabe": "تفضّل! الحوت المقلي.",
+        "latin": "tfeDDel! l7out lme9li.",
+        "francais": "Voilà ! Le poisson frit.",
+        "audio": null,
+        "segments": [
+          {
+            "arabe": "تفضّل",
+            "latin": "tfeDDel",
+            "mot_id": "a1-03-tfeddel",
+            "nature": "expression",
+            "glose": "je t’en prie, voilà",
+            "francais_indices": [
+              0
+            ]
+          },
+          {
+            "arabe": "الحوت",
+            "latin": "l7out",
+            "mot_id": "a1-04-7out",
+            "nature": "nom",
+            "parties": [
+              {
+                "latin": "l",
+                "arabe": "ال",
+                "role": "article"
+              },
+              {
+                "latin": "7out",
+                "arabe": "حوت",
+                "role": "radical"
+              }
+            ],
+            "glose": "le poisson",
+            "francais_indices": [
+              1,
+              2
+            ]
+          },
+          {
+            "arabe": "المقلي",
+            "latin": "lme9li",
+            "mot_id": "a2-17-me9li",
+            "nature": "adjectif",
+            "glose": "frit",
+            "francais_indices": [
+              3
+            ]
+          }
+        ]
+      },
+      "choix": [
+        {
+          "phrase": {
+            "arabe": "سمح ليا، ما طلبتش الحوت. طلبت الدجاج.",
+            "latin": "sme7 liya, ma Tlebtch l7out. Tlebt ddjaj.",
+            "francais": "Pardon, je n’ai pas commandé le poisson. J’ai commandé le poulet.",
+            "audio": null,
+            "segments": [
+              {
+                "arabe": "سمح ليا",
+                "latin": "sme7 liya",
+                "mot_id": null,
+                "nature": "expression",
+                "glose": "pardon, à un homme",
+                "francais_indices": [
+                  0
+                ]
+              },
+              {
+                "arabe": "ما طلبتش",
+                "latin": "ma Tlebtch",
+                "mot_id": "a2-17-kantleb",
+                "nature": "verbe",
+                "glose": "je n’ai pas commandé",
+                "francais_indices": [
+                  1,
+                  2,
+                  3,
+                  4,
+                  5
+                ]
+              },
+              {
+                "arabe": "الحوت",
+                "latin": "l7out",
+                "mot_id": "a1-04-7out",
+                "nature": "nom",
+                "parties": [
+                  {
+                    "latin": "l",
+                    "arabe": "ال",
+                    "role": "article"
+                  },
+                  {
+                    "latin": "7out",
+                    "arabe": "حوت",
+                    "role": "radical"
+                  }
+                ],
+                "glose": "le poisson",
+                "francais_indices": [
+                  6,
+                  7
+                ]
+              },
+              {
+                "arabe": "طلبت",
+                "latin": "Tlebt",
+                "mot_id": "a2-17-kantleb",
+                "nature": "verbe",
+                "parties": [
+                  {
+                    "latin": "Tleb",
+                    "arabe": "طلب",
+                    "role": "radical"
+                  },
+                  {
+                    "latin": "t",
+                    "arabe": "ت",
+                    "role": "suffixe"
+                  }
+                ],
+                "glose": "j’ai commandé",
+                "francais_indices": [
+                  8,
+                  9,
+                  10
+                ]
+              },
+              {
+                "arabe": "الدجاج",
+                "latin": "ddjaj",
+                "mot_id": "a1-08-djaj",
+                "nature": "nom",
+                "parties": [
+                  {
+                    "latin": "d",
+                    "arabe": "ال",
+                    "role": "article"
+                  },
+                  {
+                    "latin": "djaj",
+                    "arabe": "دجاج",
+                    "role": "radical"
+                  }
+                ],
+                "glose": "le poulet",
+                "francais_indices": [
+                  11,
+                  12
+                ]
+              }
+            ]
+          },
+          "suivant": "corrige"
+        },
+        {
+          "phrase": {
+            "arabe": "شكرا!",
+            "latin": "choukran!",
+            "francais": "Merci !",
+            "audio": null,
+            "segments": [
+              {
+                "arabe": "شكرا",
+                "latin": "choukran",
+                "mot_id": "a1-01-choukran",
+                "nature": "expression",
+                "glose": "merci",
+                "francais_indices": [
+                  0
+                ]
+              }
+            ]
+          },
+          "suivant": "fin-erreur"
+        }
+      ],
+      "fin": null
+    },
+    {
+      "id": "corrige",
+      "personnage": "Le serveur",
+      "replique": {
+        "arabe": "سمح ليا! دابا نجيب ليك الدجاج.",
+        "latin": "sme7 liya! daba njib lik ddjaj.",
+        "francais": "Pardon ! Je t’apporte le poulet tout de suite.",
+        "audio": null,
+        "segments": [
+          {
+            "arabe": "سمح ليا",
+            "latin": "sme7 liya",
+            "mot_id": null,
+            "nature": "expression",
+            "glose": "pardon, à un homme",
+            "francais_indices": [
+              0
+            ]
+          },
+          {
+            "arabe": "دابا",
+            "latin": "daba",
+            "mot_id": "a1-02-daba",
+            "nature": "adverbe",
+            "glose": "maintenant",
+            "francais_indices": [
+              6,
+              7,
+              8
+            ]
+          },
+          {
+            "arabe": "نجيب",
+            "latin": "njib",
+            "mot_id": "a2-17-jab",
+            "nature": "verbe",
+            "parties": [
+              {
+                "latin": "n",
+                "arabe": "ن",
+                "role": "prefixe"
+              },
+              {
+                "latin": "jib",
+                "arabe": "جيب",
+                "role": "radical"
+              }
+            ],
+            "glose": "apporter, avec « je »",
+            "francais_indices": [
+              1,
+              3
+            ]
+          },
+          {
+            "arabe": "ليك",
+            "latin": "lik",
+            "mot_id": "a1-14-liya",
+            "nature": "preposition",
+            "parties": [
+              {
+                "latin": "l",
+                "arabe": "ل",
+                "role": "preposition",
+                "nature": "preposition"
+              },
+              {
+                "latin": "ik",
+                "arabe": "يك",
+                "role": "pronom",
+                "nature": "pronom"
+              }
+            ],
+            "glose": "à toi, te",
+            "francais_indices": [
+              2
+            ]
+          },
+          {
+            "arabe": "الدجاج",
+            "latin": "ddjaj",
+            "mot_id": "a1-08-djaj",
+            "nature": "nom",
+            "parties": [
+              {
+                "latin": "d",
+                "arabe": "ال",
+                "role": "article"
+              },
+              {
+                "latin": "djaj",
+                "arabe": "دجاج",
+                "role": "radical"
+              }
+            ],
+            "glose": "le poulet",
+            "francais_indices": [
+              4,
+              5
+            ]
+          }
+        ]
+      },
+      "choix": [
+        {
+          "phrase": {
+            "arabe": "واخا، شكرا.",
+            "latin": "wa5a, choukran.",
+            "francais": "D’accord, merci.",
+            "audio": null,
+            "segments": [
+              {
+                "arabe": "واخا",
+                "latin": "wa5a",
+                "mot_id": "a1-03-wa5a",
+                "nature": "expression",
+                "glose": "d’accord",
+                "francais_indices": [
+                  0,
+                  1
+                ]
+              },
+              {
+                "arabe": "شكرا",
+                "latin": "choukran",
+                "mot_id": "a1-01-choukran",
+                "nature": "expression",
+                "glose": "merci",
+                "francais_indices": [
+                  2
+                ]
+              }
+            ]
+          },
+          "suivant": "plat"
+        },
+        {
+          "phrase": {
+            "arabe": "شكرا. و جيب ليا الخبز، عافاك.",
+            "latin": "choukran. w jib liya l5oubz, 3afak.",
+            "francais": "Merci. Et apporte-moi du pain, s’il te plaît.",
+            "audio": null,
+            "segments": [
+              {
+                "arabe": "شكرا",
+                "latin": "choukran",
+                "mot_id": "a1-01-choukran",
+                "nature": "expression",
+                "glose": "merci",
+                "francais_indices": [
+                  0
+                ]
+              },
+              {
+                "arabe": "و",
+                "latin": "w",
+                "mot_id": "a1-01-w",
+                "nature": "connecteur",
+                "glose": "et",
+                "francais_indices": [
+                  1
+                ]
+              },
+              {
+                "arabe": "جيب",
+                "latin": "jib",
+                "mot_id": "a2-17-jab",
+                "nature": "verbe",
+                "glose": "apporte",
+                "francais_indices": [
+                  2
+                ]
+              },
+              {
+                "arabe": "ليا",
+                "latin": "liya",
+                "mot_id": "a1-14-liya",
+                "nature": "preposition",
+                "parties": [
+                  {
+                    "latin": "l",
+                    "arabe": "ل",
+                    "role": "preposition",
+                    "nature": "preposition"
+                  },
+                  {
+                    "latin": "iya",
+                    "arabe": "يا",
+                    "role": "pronom",
+                    "nature": "pronom"
+                  }
+                ],
+                "glose": "à moi, me",
+                "francais_indices": []
+              },
+              {
+                "arabe": "الخبز",
+                "latin": "l5oubz",
+                "mot_id": "a1-03-5oubz",
+                "nature": "nom",
+                "parties": [
+                  {
+                    "latin": "l",
+                    "arabe": "ال",
+                    "role": "article"
+                  },
+                  {
+                    "latin": "5oubz",
+                    "arabe": "خبز",
+                    "role": "radical"
+                  }
+                ],
+                "glose": "le pain",
+                "francais_indices": [
+                  3,
+                  4
+                ]
+              },
+              {
+                "arabe": "عافاك",
+                "latin": "3afak",
+                "mot_id": "a1-03-3afak",
+                "nature": "expression",
+                "glose": "s’il te plaît",
+                "francais_indices": [
+                  5,
+                  6,
+                  7,
+                  8
+                ]
+              }
+            ]
+          },
+          "suivant": "plat"
+        }
+      ],
+      "fin": null
+    },
+    {
+      "id": "plat",
+      "personnage": "Le serveur",
+      "replique": {
+        "arabe": "تفضّل، الدجاج و الخبز! بصحتك!",
+        "latin": "tfeDDel, ddjaj w l5oubz! bSe7tek!",
+        "francais": "Voilà, le poulet et le pain ! Bon appétit !",
+        "audio": null,
+        "segments": [
+          {
+            "arabe": "تفضّل",
+            "latin": "tfeDDel",
+            "mot_id": "a1-03-tfeddel",
+            "nature": "expression",
+            "glose": "je t’en prie, voilà",
+            "francais_indices": [
+              0
+            ]
+          },
+          {
+            "arabe": "الدجاج",
+            "latin": "ddjaj",
+            "mot_id": "a1-08-djaj",
+            "nature": "nom",
+            "parties": [
+              {
+                "latin": "d",
+                "arabe": "ال",
+                "role": "article"
+              },
+              {
+                "latin": "djaj",
+                "arabe": "دجاج",
+                "role": "radical"
+              }
+            ],
+            "glose": "le poulet",
+            "francais_indices": [
+              1,
+              2
+            ]
+          },
+          {
+            "arabe": "و",
+            "latin": "w",
+            "mot_id": "a1-01-w",
+            "nature": "connecteur",
+            "glose": "et",
+            "francais_indices": [
+              3
+            ]
+          },
+          {
+            "arabe": "الخبز",
+            "latin": "l5oubz",
+            "mot_id": "a1-03-5oubz",
+            "nature": "nom",
+            "parties": [
+              {
+                "latin": "l",
+                "arabe": "ال",
+                "role": "article"
+              },
+              {
+                "latin": "5oubz",
+                "arabe": "خبز",
+                "role": "radical"
+              }
+            ],
+            "glose": "le pain",
+            "francais_indices": [
+              4,
+              5
+            ]
+          },
+          {
+            "arabe": "بصحتك",
+            "latin": "bSe7tek",
+            "mot_id": "a1-03-bse7tek",
+            "nature": "expression",
+            "glose": "à ta santé, bon appétit",
+            "francais_indices": [
+              6,
+              7
+            ]
+          }
+        ]
+      },
+      "choix": [
+        {
+          "phrase": {
+            "arabe": "جيب ليا الحساب، عافاك.",
+            "latin": "jib liya l7sab, 3afak.",
+            "francais": "Apporte-moi l’addition, s’il te plaît.",
+            "audio": null,
+            "segments": [
+              {
+                "arabe": "جيب",
+                "latin": "jib",
+                "mot_id": "a2-17-jab",
+                "nature": "verbe",
+                "glose": "apporte",
+                "francais_indices": [
+                  0
+                ]
+              },
+              {
+                "arabe": "ليا",
+                "latin": "liya",
+                "mot_id": "a1-14-liya",
+                "nature": "preposition",
+                "parties": [
+                  {
+                    "latin": "l",
+                    "arabe": "ل",
+                    "role": "preposition",
+                    "nature": "preposition"
+                  },
+                  {
+                    "latin": "iya",
+                    "arabe": "يا",
+                    "role": "pronom",
+                    "nature": "pronom"
+                  }
+                ],
+                "glose": "à moi, me",
+                "francais_indices": []
+              },
+              {
+                "arabe": "الحساب",
+                "latin": "l7sab",
+                "mot_id": "a1-03-7sab",
+                "nature": "nom",
+                "parties": [
+                  {
+                    "latin": "l",
+                    "arabe": "ال",
+                    "role": "article"
+                  },
+                  {
+                    "latin": "7sab",
+                    "arabe": "حساب",
+                    "role": "radical"
+                  }
+                ],
+                "glose": "l’addition",
+                "francais_indices": [
+                  1,
+                  2
+                ]
+              },
+              {
+                "arabe": "عافاك",
+                "latin": "3afak",
+                "mot_id": "a1-03-3afak",
+                "nature": "expression",
+                "glose": "s’il te plaît",
+                "francais_indices": [
+                  3,
+                  4,
+                  5,
+                  6
+                ]
+              }
+            ]
+          },
+          "suivant": "payer"
+        },
+        {
+          "phrase": {
+            "arabe": "الماكلة كانت لديدة! شحال نخلّص؟",
+            "latin": "lmakla kant ldida! ch7al n5elleS?",
+            "francais": "Le repas était délicieux ! Combien est-ce que je paie ?",
+            "audio": null,
+            "segments": [
+              {
+                "arabe": "الماكلة",
+                "latin": "lmakla",
+                "mot_id": "a1-08-makla",
+                "nature": "nom",
+                "parties": [
+                  {
+                    "latin": "l",
+                    "arabe": "ال",
+                    "role": "article"
+                  },
+                  {
+                    "latin": "makla",
+                    "arabe": "ماكلة",
+                    "role": "radical"
+                  }
+                ],
+                "glose": "la nourriture, le repas",
+                "francais_indices": [
+                  0,
+                  1
+                ]
+              },
+              {
+                "arabe": "كانت",
+                "latin": "kant",
+                "mot_id": "a1-02-kan",
+                "nature": "verbe",
+                "parties": [
+                  {
+                    "latin": "kan",
+                    "arabe": "كان",
+                    "role": "radical"
+                  },
+                  {
+                    "latin": "t",
+                    "arabe": "ت",
+                    "role": "suffixe"
+                  }
+                ],
+                "glose": "elle était",
+                "francais_indices": [
+                  2
+                ]
+              },
+              {
+                "arabe": "لديدة",
+                "latin": "ldida",
+                "mot_id": "a2-17-ldid",
+                "nature": "adjectif",
+                "parties": [
+                  {
+                    "latin": "ldid",
+                    "arabe": "لديد",
+                    "role": "radical"
+                  },
+                  {
+                    "latin": "a",
+                    "arabe": "ة",
+                    "role": "suffixe"
+                  }
+                ],
+                "glose": "délicieuse",
+                "francais_indices": [
+                  3
+                ]
+              },
+              {
+                "arabe": "شحال",
+                "latin": "ch7al",
+                "mot_id": "a1-03-ch7al",
+                "nature": "interrogatif",
+                "glose": "combien",
+                "francais_indices": [
+                  4,
+                  5,
+                  6
+                ]
+              },
+              {
+                "arabe": "نخلّص",
+                "latin": "n5elleS",
+                "mot_id": "a2-17-5elles",
+                "nature": "verbe",
+                "parties": [
+                  {
+                    "latin": "n",
+                    "arabe": "ن",
+                    "role": "prefixe"
+                  },
+                  {
+                    "latin": "5elleS",
+                    "arabe": "خلّص",
+                    "role": "radical"
+                  }
+                ],
+                "glose": "payer, avec « je »",
+                "francais_indices": [
+                  7,
+                  8
+                ]
+              }
+            ]
+          },
+          "suivant": "payer"
+        }
+      ],
+      "fin": null
+    },
+    {
+      "id": "payer",
+      "personnage": "Le serveur",
+      "replique": {
+        "arabe": "تمانين درهم، عافاك.",
+        "latin": "tmanin derhem, 3afak.",
+        "francais": "Quatre-vingts dirhams, s’il te plaît.",
+        "audio": null,
+        "segments": [
+          {
+            "arabe": "تمانين",
+            "latin": "tmanin",
+            "mot_id": null,
+            "nature": "nombre",
+            "glose": "quatre-vingts",
+            "francais_indices": [
+              0
+            ]
+          },
+          {
+            "arabe": "درهم",
+            "latin": "derhem",
+            "mot_id": "a1-03-derhem",
+            "nature": "nom",
+            "glose": "dirham",
+            "francais_indices": [
+              1
+            ]
+          },
+          {
+            "arabe": "عافاك",
+            "latin": "3afak",
+            "mot_id": "a1-03-3afak",
+            "nature": "expression",
+            "glose": "s’il te plaît",
+            "francais_indices": [
+              2,
+              3,
+              4,
+              5
+            ]
+          }
+        ]
+      },
+      "choix": [
+        {
+          "phrase": {
+            "arabe": "هاك. واش عندك الصرف؟",
+            "latin": "hak. wach 3endek SSerf?",
+            "francais": "Tiens. Est-ce que tu as de la monnaie ?",
+            "audio": null,
+            "segments": [
+              {
+                "arabe": "هاك",
+                "latin": "hak",
+                "mot_id": null,
+                "nature": "expression",
+                "glose": "tiens, voici",
+                "francais_indices": [
+                  0
+                ]
+              },
+              {
+                "arabe": "واش",
+                "latin": "wach",
+                "mot_id": "a1-01-wach",
+                "nature": "interrogatif",
+                "glose": "est-ce que",
+                "francais_indices": [
+                  1,
+                  2
+                ]
+              },
+              {
+                "arabe": "عندك",
+                "latin": "3endek",
+                "mot_id": "a1-02-3endi",
+                "nature": "expression",
+                "parties": [
+                  {
+                    "latin": "3end",
+                    "arabe": "عند",
+                    "role": "radical"
+                  },
+                  {
+                    "latin": "ek",
+                    "arabe": "ك",
+                    "role": "pronom"
+                  }
+                ],
+                "glose": "tu as",
+                "francais_indices": [
+                  3,
+                  4
+                ]
+              },
+              {
+                "arabe": "الصرف",
+                "latin": "SSerf",
+                "mot_id": "a2-17-serf",
+                "nature": "nom",
+                "parties": [
+                  {
+                    "latin": "S",
+                    "arabe": "ال",
+                    "role": "article"
+                  },
+                  {
+                    "latin": "Serf",
+                    "arabe": "صرف",
+                    "role": "radical"
+                  }
+                ],
+                "glose": "la monnaie",
+                "francais_indices": [
+                  5,
+                  6,
+                  7
+                ]
+              }
+            ]
+          },
+          "suivant": "fin-reussie"
+        },
+        {
+          "phrase": {
+            "arabe": "هاك، شكرا بزاف!",
+            "latin": "hak, choukran bezzaf!",
+            "francais": "Tiens, merci beaucoup !",
+            "audio": null,
+            "segments": [
+              {
+                "arabe": "هاك",
+                "latin": "hak",
+                "mot_id": null,
+                "nature": "expression",
+                "glose": "tiens, voici",
+                "francais_indices": [
+                  0
+                ]
+              },
+              {
+                "arabe": "شكرا",
+                "latin": "choukran",
+                "mot_id": "a1-01-choukran",
+                "nature": "expression",
+                "glose": "merci",
+                "francais_indices": [
+                  1
+                ]
+              },
+              {
+                "arabe": "بزاف",
+                "latin": "bezzaf",
+                "mot_id": "a1-03-bezzaf",
+                "nature": "adverbe",
+                "glose": "beaucoup, très",
+                "francais_indices": [
+                  2
+                ]
+              }
+            ]
+          },
+          "suivant": "fin-reussie"
+        }
+      ],
+      "fin": null
+    },
+    {
+      "id": "fin-reussie",
+      "personnage": "Le serveur",
+      "replique": {
+        "arabe": "هاك الصرف، شكرا! و أتاي فابور، بصحتك!",
+        "latin": "hak SSerf, choukran! w atay fabour, bSe7tek!",
+        "francais": "Voici la monnaie, merci ! Et le thé est gratuit, à ta santé !",
+        "audio": null,
+        "segments": [
+          {
+            "arabe": "هاك",
+            "latin": "hak",
+            "mot_id": null,
+            "nature": "expression",
+            "glose": "tiens, voici",
+            "francais_indices": [
+              0
+            ]
+          },
+          {
+            "arabe": "الصرف",
+            "latin": "SSerf",
+            "mot_id": "a2-17-serf",
+            "nature": "nom",
+            "parties": [
+              {
+                "latin": "S",
+                "arabe": "ال",
+                "role": "article"
+              },
+              {
+                "latin": "Serf",
+                "arabe": "صرف",
+                "role": "radical"
+              }
+            ],
+            "glose": "la monnaie",
+            "francais_indices": [
+              1,
+              2
+            ]
+          },
+          {
+            "arabe": "شكرا",
+            "latin": "choukran",
+            "mot_id": "a1-01-choukran",
+            "nature": "expression",
+            "glose": "merci",
+            "francais_indices": [
+              3
+            ]
+          },
+          {
+            "arabe": "و",
+            "latin": "w",
+            "mot_id": "a1-01-w",
+            "nature": "connecteur",
+            "glose": "et",
+            "francais_indices": [
+              4
+            ]
+          },
+          {
+            "arabe": "أتاي",
+            "latin": "atay",
+            "mot_id": "a1-03-atay",
+            "nature": "nom",
+            "glose": "thé",
+            "francais_indices": [
+              5,
+              6
+            ]
+          },
+          {
+            "arabe": "فابور",
+            "latin": "fabour",
+            "mot_id": "a2-17-fabour",
+            "nature": "adverbe",
+            "glose": "gratuit",
+            "francais_indices": [
+              7,
+              8
+            ]
+          },
+          {
+            "arabe": "بصحتك",
+            "latin": "bSe7tek",
+            "mot_id": "a1-03-bse7tek",
+            "nature": "expression",
+            "glose": "à ta santé, bon appétit",
+            "francais_indices": [
+              9,
+              10,
+              11
+            ]
+          }
+        ]
+      },
+      "choix": [],
+      "fin": {
+        "type": "reussie",
+        "explication": "Tu as commandé, corrigé l’erreur et payé."
+      }
+    },
+    {
+      "id": "fin-erreur",
+      "personnage": "Le serveur",
+      "replique": {
+        "arabe": "بصحتك!",
+        "latin": "bSe7tek!",
+        "francais": "Bon appétit !",
+        "audio": null,
+        "segments": [
+          {
+            "arabe": "بصحتك",
+            "latin": "bSe7tek",
+            "mot_id": "a1-03-bse7tek",
+            "nature": "expression",
+            "glose": "à ta santé, bon appétit",
+            "francais_indices": [
+              0,
+              1
+            ]
+          }
+        ]
+      },
+      "choix": [],
+      "fin": {
+        "type": "maladroite",
+        "explication": "Ce n’était pas ton plat. Dis-le : « sme7 liya, ma Tlebtch l7out »."
+      }
+    },
+    {
+      "id": "fin-rien",
+      "personnage": "Le serveur",
+      "replique": {
+        "arabe": "والو؟ واخا، بسلامة...",
+        "latin": "walou? wa5a, bslama...",
+        "francais": "Rien ? D’accord, au revoir...",
+        "audio": null,
+        "segments": [
+          {
+            "arabe": "والو",
+            "latin": "walou",
+            "mot_id": "a1-15-walou",
+            "nature": "pronom",
+            "glose": "rien",
+            "francais_indices": [
+              0
+            ]
+          },
+          {
+            "arabe": "واخا",
+            "latin": "wa5a",
+            "mot_id": "a1-03-wa5a",
+            "nature": "expression",
+            "glose": "d’accord",
+            "francais_indices": [
+              1,
+              2
+            ]
+          },
+          {
+            "arabe": "بسلامة",
+            "latin": "bslama",
+            "mot_id": "a1-01-bslama",
+            "nature": "expression",
+            "glose": "au revoir",
+            "francais_indices": [
+              3,
+              4
+            ]
+          }
+        ]
+      },
+      "choix": [],
+      "fin": {
+        "type": "maladroite",
+        "explication": "Pour commander, dis « jib liya… », puis le plat."
+      }
+    }
+  ],
+  "source": {
+    "type": "modele",
+    "ref": null
+  },
+  "doute": null,
+  "review_status": "a_relire"
+}

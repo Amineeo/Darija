@@ -1,0 +1,1334 @@
+{
+  "id": "a2-18-situation",
+  "titre": "Raconter ta journée d’hier",
+  "mission": "Salma te demande ce que tu as fait hier. Raconte, dans l’ordre.",
+  "depart": "debut",
+  "noeuds": [
+    {
+      "id": "debut",
+      "personnage": "Salma",
+      "replique": {
+        "arabe": "سلام! شنو درتي البارح؟",
+        "latin": "salam! chnou derti lbare7?",
+        "francais": "Salut ! Qu’est-ce que tu as fait hier ?",
+        "audio": null,
+        "segments": [
+          {
+            "arabe": "سلام",
+            "latin": "salam",
+            "mot_id": "a1-01-salam",
+            "nature": "expression",
+            "glose": "salut",
+            "francais_indices": [
+              0
+            ]
+          },
+          {
+            "arabe": "شنو",
+            "latin": "chnou",
+            "mot_id": "a1-01-chnou",
+            "nature": "interrogatif",
+            "glose": "quoi",
+            "francais_indices": [
+              1,
+              2,
+              3
+            ]
+          },
+          {
+            "arabe": "درتي",
+            "latin": "derti",
+            "mot_id": "a1-01-dar",
+            "nature": "verbe",
+            "glose": "tu as fait",
+            "francais_indices": [
+              4,
+              5,
+              6
+            ]
+          },
+          {
+            "arabe": "البارح",
+            "latin": "lbare7",
+            "mot_id": "a1-06-lbare7",
+            "nature": "adverbe",
+            "glose": "hier",
+            "francais_indices": [
+              7
+            ]
+          }
+        ]
+      },
+      "choix": [
+        {
+          "phrase": {
+            "arabe": "فاللول، زرت المدينة.",
+            "latin": "flewwel, zert lmdina.",
+            "francais": "D’abord, j’ai visité la médina.",
+            "audio": null,
+            "segments": [
+              {
+                "arabe": "فاللول",
+                "latin": "flewwel",
+                "mot_id": "a2-18-flewwel",
+                "nature": "adverbe",
+                "glose": "au début, d’abord",
+                "francais_indices": [
+                  0,
+                  1
+                ]
+              },
+              {
+                "arabe": "زرت",
+                "latin": "zert",
+                "mot_id": "a2-18-zar",
+                "nature": "verbe",
+                "parties": [
+                  {
+                    "latin": "zer",
+                    "arabe": "زر",
+                    "role": "radical"
+                  },
+                  {
+                    "latin": "t",
+                    "arabe": "ت",
+                    "role": "suffixe"
+                  }
+                ],
+                "glose": "j’ai visité",
+                "francais_indices": [
+                  2,
+                  3,
+                  4
+                ]
+              },
+              {
+                "arabe": "المدينة",
+                "latin": "lmdina",
+                "mot_id": "a1-05-mdina",
+                "nature": "nom",
+                "parties": [
+                  {
+                    "latin": "l",
+                    "arabe": "ال",
+                    "role": "article"
+                  },
+                  {
+                    "latin": "mdina",
+                    "arabe": "مدينة",
+                    "role": "radical"
+                  }
+                ],
+                "glose": "la médina, la ville",
+                "francais_indices": [
+                  5,
+                  6
+                ]
+              }
+            ]
+          },
+          "suivant": "ville"
+        },
+        {
+          "phrase": {
+            "arabe": "بقيت فلوطيل النهار كامل.",
+            "latin": "b9it flouTil nnhar kamel.",
+            "francais": "Je suis resté à l’hôtel toute la journée.",
+            "audio": null,
+            "segments": [
+              {
+                "arabe": "بقيت",
+                "latin": "b9it",
+                "mot_id": "a2-18-b9it",
+                "nature": "verbe",
+                "parties": [
+                  {
+                    "latin": "b9i",
+                    "arabe": "بقي",
+                    "role": "radical"
+                  },
+                  {
+                    "latin": "t",
+                    "arabe": "ت",
+                    "role": "suffixe"
+                  }
+                ],
+                "glose": "je suis resté",
+                "francais_indices": [
+                  0,
+                  1,
+                  2
+                ]
+              },
+              {
+                "arabe": "فلوطيل",
+                "latin": "flouTil",
+                "mot_id": "a1-10-outil",
+                "nature": "nom",
+                "parties": [
+                  {
+                    "latin": "f",
+                    "arabe": "ف",
+                    "role": "preposition",
+                    "nature": "preposition",
+                    "francais_indices": [
+                      3
+                    ]
+                  },
+                  {
+                    "latin": "l",
+                    "arabe": "ل",
+                    "role": "article"
+                  },
+                  {
+                    "latin": "ouTil",
+                    "arabe": "وطيل",
+                    "role": "radical"
+                  }
+                ],
+                "glose": "à l’hôtel, dans l’hôtel",
+                "francais_indices": [
+                  3,
+                  4,
+                  5
+                ]
+              },
+              {
+                "arabe": "النهار",
+                "latin": "nnhar",
+                "mot_id": "a1-06-nhar",
+                "nature": "nom",
+                "parties": [
+                  {
+                    "latin": "n",
+                    "arabe": "ال",
+                    "role": "article"
+                  },
+                  {
+                    "latin": "nhar",
+                    "arabe": "نهار",
+                    "role": "radical"
+                  }
+                ],
+                "glose": "le jour",
+                "francais_indices": [
+                  7,
+                  8
+                ]
+              },
+              {
+                "arabe": "كامل",
+                "latin": "kamel",
+                "mot_id": "a2-18-kamel",
+                "nature": "adjectif",
+                "glose": "entier, tout",
+                "francais_indices": [
+                  6
+                ]
+              }
+            ]
+          },
+          "suivant": "hotel"
+        },
+        {
+          "phrase": {
+            "arabe": "والو.",
+            "latin": "walou.",
+            "francais": "Rien.",
+            "audio": null,
+            "segments": [
+              {
+                "arabe": "والو",
+                "latin": "walou",
+                "mot_id": "a1-15-walou",
+                "nature": "pronom",
+                "glose": "rien",
+                "francais_indices": [
+                  0
+                ]
+              }
+            ]
+          },
+          "suivant": "fin-rien"
+        }
+      ],
+      "fin": null
+    },
+    {
+      "id": "ville",
+      "personnage": "Salma",
+      "replique": {
+        "arabe": "زوينة بزاف! مشيتي بوحدك؟",
+        "latin": "zwina bezzaf! mchiti bou7dek?",
+        "francais": "Elle est très belle ! Tu es allé tout seul ?",
+        "audio": null,
+        "segments": [
+          {
+            "arabe": "زوينة",
+            "latin": "zwina",
+            "mot_id": "a1-11-zwin",
+            "nature": "adjectif",
+            "parties": [
+              {
+                "latin": "zwin",
+                "arabe": "زوين",
+                "role": "radical"
+              },
+              {
+                "latin": "a",
+                "arabe": "ة",
+                "role": "suffixe"
+              }
+            ],
+            "glose": "belle",
+            "francais_indices": [
+              0,
+              1,
+              3
+            ]
+          },
+          {
+            "arabe": "بزاف",
+            "latin": "bezzaf",
+            "mot_id": "a1-03-bezzaf",
+            "nature": "adverbe",
+            "glose": "beaucoup, très",
+            "francais_indices": [
+              2
+            ]
+          },
+          {
+            "arabe": "مشيتي",
+            "latin": "mchiti",
+            "mot_id": "a1-05-mcha",
+            "nature": "verbe",
+            "glose": "aller, avec « tu », passé",
+            "francais_indices": [
+              4,
+              5,
+              6
+            ]
+          },
+          {
+            "arabe": "بوحدك",
+            "latin": "bou7dek",
+            "mot_id": "a2-18-bou7di",
+            "nature": "adverbe",
+            "parties": [
+              {
+                "latin": "bou7d",
+                "arabe": "بوحد",
+                "role": "radical"
+              },
+              {
+                "latin": "ek",
+                "arabe": "ك",
+                "role": "pronom",
+                "nature": "pronom"
+              }
+            ],
+            "glose": "tout seul, avec « tu »",
+            "francais_indices": [
+              7,
+              8
+            ]
+          }
+        ]
+      },
+      "choix": [
+        {
+          "phrase": {
+            "arabe": "إيه، بوحدي. و من بعد، تلفت!",
+            "latin": "iyeh, bou7di. w men be3d, tleft!",
+            "francais": "Oui, tout seul. Et ensuite, je me suis perdu !",
+            "audio": null,
+            "segments": [
+              {
+                "arabe": "إيه",
+                "latin": "iyeh",
+                "mot_id": "a1-01-iyeh",
+                "nature": "expression",
+                "glose": "oui",
+                "francais_indices": [
+                  0
+                ]
+              },
+              {
+                "arabe": "بوحدي",
+                "latin": "bou7di",
+                "mot_id": "a2-18-bou7di",
+                "nature": "adverbe",
+                "parties": [
+                  {
+                    "latin": "bou7d",
+                    "arabe": "بوحد",
+                    "role": "radical"
+                  },
+                  {
+                    "latin": "i",
+                    "arabe": "ي",
+                    "role": "pronom",
+                    "nature": "pronom"
+                  }
+                ],
+                "glose": "tout seul, avec « je »",
+                "francais_indices": [
+                  1,
+                  2
+                ]
+              },
+              {
+                "arabe": "و",
+                "latin": "w",
+                "mot_id": "a1-01-w",
+                "nature": "connecteur",
+                "glose": "et",
+                "francais_indices": [
+                  3
+                ]
+              },
+              {
+                "arabe": "من بعد",
+                "latin": "men be3d",
+                "mot_id": "a1-05-men-be3d",
+                "nature": "adverbe",
+                "glose": "après, ensuite",
+                "francais_indices": [
+                  4
+                ]
+              },
+              {
+                "arabe": "تلفت",
+                "latin": "tleft",
+                "mot_id": "a1-10-tleft",
+                "nature": "verbe",
+                "glose": "je me suis perdu",
+                "francais_indices": [
+                  5,
+                  6,
+                  7,
+                  8
+                ]
+              }
+            ]
+          },
+          "suivant": "suite"
+        },
+        {
+          "phrase": {
+            "arabe": "لا، مشيت مع صحابي. و من بعد، تلفنا!",
+            "latin": "lla, mchit m3a S7abi. w men be3d, tlefna!",
+            "francais": "Non, je suis allé avec mes copains. Et ensuite, nous nous sommes perdus !",
+            "audio": null,
+            "segments": [
+              {
+                "arabe": "لا",
+                "latin": "lla",
+                "mot_id": "a1-01-lla",
+                "nature": "expression",
+                "glose": "non",
+                "francais_indices": [
+                  0
+                ]
+              },
+              {
+                "arabe": "مشيت",
+                "latin": "mchit",
+                "mot_id": "a1-05-mcha",
+                "nature": "verbe",
+                "glose": "je suis allé",
+                "francais_indices": [
+                  1,
+                  2,
+                  3
+                ]
+              },
+              {
+                "arabe": "مع",
+                "latin": "m3a",
+                "mot_id": "a1-02-m3a",
+                "nature": "preposition",
+                "glose": "avec",
+                "francais_indices": [
+                  4
+                ]
+              },
+              {
+                "arabe": "صحابي",
+                "latin": "S7abi",
+                "mot_id": "a1-01-sa7eb",
+                "nature": "nom",
+                "glose": "mes copains",
+                "francais_indices": [
+                  5,
+                  6
+                ]
+              },
+              {
+                "arabe": "و",
+                "latin": "w",
+                "mot_id": "a1-01-w",
+                "nature": "connecteur",
+                "glose": "et",
+                "francais_indices": [
+                  7
+                ]
+              },
+              {
+                "arabe": "من بعد",
+                "latin": "men be3d",
+                "mot_id": "a1-05-men-be3d",
+                "nature": "adverbe",
+                "glose": "après, ensuite",
+                "francais_indices": [
+                  8
+                ]
+              },
+              {
+                "arabe": "تلفنا",
+                "latin": "tlefna",
+                "mot_id": "a1-10-tleft",
+                "nature": "verbe",
+                "parties": [
+                  {
+                    "latin": "tlef",
+                    "arabe": "تلف",
+                    "role": "radical"
+                  },
+                  {
+                    "latin": "na",
+                    "arabe": "نا",
+                    "role": "suffixe"
+                  }
+                ],
+                "glose": "nous nous sommes perdus",
+                "francais_indices": [
+                  9,
+                  10,
+                  11,
+                  12
+                ]
+              }
+            ]
+          },
+          "suivant": "suite"
+        }
+      ],
+      "fin": null
+    },
+    {
+      "id": "hotel",
+      "personnage": "Salma",
+      "replique": {
+        "arabe": "علاش؟ واش كنتي عيّان؟",
+        "latin": "3lach? wach kounti 3eyyan?",
+        "francais": "Pourquoi ? Tu étais fatigué ?",
+        "audio": null,
+        "segments": [
+          {
+            "arabe": "علاش",
+            "latin": "3lach",
+            "mot_id": "a1-06-3lach",
+            "nature": "interrogatif",
+            "glose": "pourquoi",
+            "francais_indices": [
+              0
+            ]
+          },
+          {
+            "arabe": "واش",
+            "latin": "wach",
+            "mot_id": "a1-01-wach",
+            "nature": "interrogatif",
+            "glose": "est-ce que",
+            "francais_indices": []
+          },
+          {
+            "arabe": "كنتي",
+            "latin": "kounti",
+            "mot_id": "a2-18-kount",
+            "nature": "verbe",
+            "parties": [
+              {
+                "latin": "koun",
+                "arabe": "كن",
+                "role": "radical"
+              },
+              {
+                "latin": "ti",
+                "arabe": "تي",
+                "role": "suffixe"
+              }
+            ],
+            "glose": "tu étais",
+            "francais_indices": [
+              1,
+              2
+            ]
+          },
+          {
+            "arabe": "عيّان",
+            "latin": "3eyyan",
+            "mot_id": "a1-09-3eyyan",
+            "nature": "adjectif",
+            "glose": "fatigué",
+            "francais_indices": [
+              3
+            ]
+          }
+        ]
+      },
+      "choix": [
+        {
+          "phrase": {
+            "arabe": "إيه، نعست بزاف. و من بعد، خرجت و تلفت!",
+            "latin": "iyeh, n3est bezzaf. w men be3d, 5rejt w tleft!",
+            "francais": "Oui, j’ai beaucoup dormi. Et ensuite, je suis sorti et je me suis perdu !",
+            "audio": null,
+            "segments": [
+              {
+                "arabe": "إيه",
+                "latin": "iyeh",
+                "mot_id": "a1-01-iyeh",
+                "nature": "expression",
+                "glose": "oui",
+                "francais_indices": [
+                  0
+                ]
+              },
+              {
+                "arabe": "نعست",
+                "latin": "n3est",
+                "mot_id": "a1-09-n3es",
+                "nature": "verbe",
+                "parties": [
+                  {
+                    "latin": "n3es",
+                    "arabe": "نعس",
+                    "role": "radical"
+                  },
+                  {
+                    "latin": "t",
+                    "arabe": "ت",
+                    "role": "suffixe"
+                  }
+                ],
+                "glose": "j’ai dormi",
+                "francais_indices": [
+                  1,
+                  2,
+                  4
+                ]
+              },
+              {
+                "arabe": "بزاف",
+                "latin": "bezzaf",
+                "mot_id": "a1-03-bezzaf",
+                "nature": "adverbe",
+                "glose": "beaucoup, très",
+                "francais_indices": [
+                  3
+                ]
+              },
+              {
+                "arabe": "و",
+                "latin": "w",
+                "mot_id": "a1-01-w",
+                "nature": "connecteur",
+                "glose": "et",
+                "francais_indices": [
+                  5
+                ]
+              },
+              {
+                "arabe": "من بعد",
+                "latin": "men be3d",
+                "mot_id": "a1-05-men-be3d",
+                "nature": "adverbe",
+                "glose": "après, ensuite",
+                "francais_indices": [
+                  6
+                ]
+              },
+              {
+                "arabe": "خرجت",
+                "latin": "5rejt",
+                "mot_id": "a1-13-5rej",
+                "nature": "verbe",
+                "parties": [
+                  {
+                    "latin": "5rej",
+                    "arabe": "خرج",
+                    "role": "radical"
+                  },
+                  {
+                    "latin": "t",
+                    "arabe": "ت",
+                    "role": "suffixe"
+                  }
+                ],
+                "glose": "je suis sorti",
+                "francais_indices": [
+                  7,
+                  8,
+                  9
+                ]
+              },
+              {
+                "arabe": "و",
+                "latin": "w",
+                "mot_id": "a1-01-w",
+                "nature": "connecteur",
+                "glose": "et",
+                "francais_indices": [
+                  10
+                ]
+              },
+              {
+                "arabe": "تلفت",
+                "latin": "tleft",
+                "mot_id": "a1-10-tleft",
+                "nature": "verbe",
+                "glose": "je me suis perdu",
+                "francais_indices": [
+                  11,
+                  12,
+                  13,
+                  14
+                ]
+              }
+            ]
+          },
+          "suivant": "suite"
+        },
+        {
+          "phrase": {
+            "arabe": "لا، طاحت الشتا. و من بعد، خرجت و تلفت!",
+            "latin": "lla, Ta7t chchta. w men be3d, 5rejt w tleft!",
+            "francais": "Non, il a plu. Et ensuite, je suis sorti et je me suis perdu !",
+            "audio": null,
+            "segments": [
+              {
+                "arabe": "لا",
+                "latin": "lla",
+                "mot_id": "a1-01-lla",
+                "nature": "expression",
+                "glose": "non",
+                "francais_indices": [
+                  0
+                ]
+              },
+              {
+                "arabe": "طاحت",
+                "latin": "Ta7t",
+                "mot_id": "a1-13-ta7",
+                "nature": "verbe",
+                "parties": [
+                  {
+                    "latin": "Ta7",
+                    "arabe": "طاح",
+                    "role": "radical"
+                  },
+                  {
+                    "latin": "t",
+                    "arabe": "ت",
+                    "role": "suffixe"
+                  }
+                ],
+                "glose": "elle est tombée",
+                "francais_indices": [
+                  1,
+                  2,
+                  3
+                ]
+              },
+              {
+                "arabe": "الشتا",
+                "latin": "chchta",
+                "mot_id": "a1-13-chta",
+                "nature": "nom",
+                "parties": [
+                  {
+                    "latin": "ch",
+                    "arabe": "ال",
+                    "role": "article"
+                  },
+                  {
+                    "latin": "chta",
+                    "arabe": "شتا",
+                    "role": "radical"
+                  }
+                ],
+                "glose": "la pluie",
+                "francais_indices": []
+              },
+              {
+                "arabe": "و",
+                "latin": "w",
+                "mot_id": "a1-01-w",
+                "nature": "connecteur",
+                "glose": "et",
+                "francais_indices": [
+                  4
+                ]
+              },
+              {
+                "arabe": "من بعد",
+                "latin": "men be3d",
+                "mot_id": "a1-05-men-be3d",
+                "nature": "adverbe",
+                "glose": "après, ensuite",
+                "francais_indices": [
+                  5
+                ]
+              },
+              {
+                "arabe": "خرجت",
+                "latin": "5rejt",
+                "mot_id": "a1-13-5rej",
+                "nature": "verbe",
+                "parties": [
+                  {
+                    "latin": "5rej",
+                    "arabe": "خرج",
+                    "role": "radical"
+                  },
+                  {
+                    "latin": "t",
+                    "arabe": "ت",
+                    "role": "suffixe"
+                  }
+                ],
+                "glose": "je suis sorti",
+                "francais_indices": [
+                  6,
+                  7,
+                  8
+                ]
+              },
+              {
+                "arabe": "و",
+                "latin": "w",
+                "mot_id": "a1-01-w",
+                "nature": "connecteur",
+                "glose": "et",
+                "francais_indices": [
+                  9
+                ]
+              },
+              {
+                "arabe": "تلفت",
+                "latin": "tleft",
+                "mot_id": "a1-10-tleft",
+                "nature": "verbe",
+                "glose": "je me suis perdu",
+                "francais_indices": [
+                  10,
+                  11,
+                  12,
+                  13
+                ]
+              }
+            ]
+          },
+          "suivant": "suite"
+        }
+      ],
+      "fin": null
+    },
+    {
+      "id": "suite",
+      "personnage": "Salma",
+      "replique": {
+        "arabe": "مسكين! و شنو وقع من بعد؟",
+        "latin": "meskin! w chnou w9e3 men be3d?",
+        "francais": "Mon pauvre ! Et qu’est-ce qui s’est passé ensuite ?",
+        "audio": null,
+        "segments": [
+          {
+            "arabe": "مسكين",
+            "latin": "meskin",
+            "mot_id": null,
+            "nature": "expression",
+            "glose": "mon pauvre",
+            "francais_indices": [
+              0,
+              1
+            ]
+          },
+          {
+            "arabe": "و",
+            "latin": "w",
+            "mot_id": "a1-01-w",
+            "nature": "connecteur",
+            "glose": "et",
+            "francais_indices": [
+              2
+            ]
+          },
+          {
+            "arabe": "شنو",
+            "latin": "chnou",
+            "mot_id": "a1-01-chnou",
+            "nature": "interrogatif",
+            "glose": "quoi",
+            "francais_indices": [
+              3,
+              4,
+              5
+            ]
+          },
+          {
+            "arabe": "وقع",
+            "latin": "w9e3",
+            "mot_id": "a2-18-w9e3",
+            "nature": "verbe",
+            "glose": "il s’est passé, c’est arrivé",
+            "francais_indices": [
+              6,
+              7,
+              8
+            ]
+          },
+          {
+            "arabe": "من بعد",
+            "latin": "men be3d",
+            "mot_id": "a1-05-men-be3d",
+            "nature": "adverbe",
+            "glose": "après, ensuite",
+            "francais_indices": [
+              9
+            ]
+          }
+        ]
+      },
+      "choix": [
+        {
+          "phrase": {
+            "arabe": "فاللخر، لقيت الطريق.",
+            "latin": "fl5er, l9it TTri9.",
+            "francais": "À la fin, j’ai trouvé le chemin.",
+            "audio": null,
+            "segments": [
+              {
+                "arabe": "فاللخر",
+                "latin": "fl5er",
+                "mot_id": "a2-18-fl5er",
+                "nature": "adverbe",
+                "glose": "à la fin, finalement",
+                "francais_indices": [
+                  0,
+                  1,
+                  2
+                ]
+              },
+              {
+                "arabe": "لقيت",
+                "latin": "l9it",
+                "mot_id": "a2-18-l9a",
+                "nature": "verbe",
+                "parties": [
+                  {
+                    "latin": "l9i",
+                    "arabe": "لقي",
+                    "role": "radical"
+                  },
+                  {
+                    "latin": "t",
+                    "arabe": "ت",
+                    "role": "suffixe"
+                  }
+                ],
+                "glose": "j’ai trouvé",
+                "francais_indices": [
+                  3,
+                  4,
+                  5
+                ]
+              },
+              {
+                "arabe": "الطريق",
+                "latin": "TTri9",
+                "mot_id": "a1-10-tri9",
+                "nature": "nom",
+                "parties": [
+                  {
+                    "latin": "T",
+                    "arabe": "ال",
+                    "role": "article"
+                  },
+                  {
+                    "latin": "Tri9",
+                    "arabe": "طريق",
+                    "role": "radical"
+                  }
+                ],
+                "glose": "le chemin",
+                "francais_indices": [
+                  6,
+                  7
+                ]
+              }
+            ]
+          },
+          "suivant": "fin-reussie"
+        },
+        {
+          "phrase": {
+            "arabe": "سوّلت واحد الراجل، و لقيت لوطيل.",
+            "latin": "sewwelt wa7ed rrajel, w l9it louTil.",
+            "francais": "J’ai demandé à un homme, et j’ai trouvé l’hôtel.",
+            "audio": null,
+            "segments": [
+              {
+                "arabe": "سوّلت",
+                "latin": "sewwelt",
+                "mot_id": "a1-10-sewwel",
+                "nature": "verbe",
+                "parties": [
+                  {
+                    "latin": "sewwel",
+                    "arabe": "سوّل",
+                    "role": "radical"
+                  },
+                  {
+                    "latin": "t",
+                    "arabe": "ت",
+                    "role": "suffixe"
+                  }
+                ],
+                "glose": "j’ai demandé",
+                "francais_indices": [
+                  0,
+                  1,
+                  2,
+                  3
+                ]
+              },
+              {
+                "arabe": "واحد",
+                "latin": "wa7ed",
+                "mot_id": "a1-14-wa7ed",
+                "nature": "nombre",
+                "glose": "un",
+                "francais_indices": [
+                  4
+                ]
+              },
+              {
+                "arabe": "الراجل",
+                "latin": "rrajel",
+                "mot_id": "a1-02-rajel",
+                "nature": "nom",
+                "parties": [
+                  {
+                    "latin": "r",
+                    "arabe": "ال",
+                    "role": "article"
+                  },
+                  {
+                    "latin": "rajel",
+                    "arabe": "راجل",
+                    "role": "radical"
+                  }
+                ],
+                "glose": "homme",
+                "francais_indices": [
+                  5
+                ]
+              },
+              {
+                "arabe": "و",
+                "latin": "w",
+                "mot_id": "a1-01-w",
+                "nature": "connecteur",
+                "glose": "et",
+                "francais_indices": [
+                  6
+                ]
+              },
+              {
+                "arabe": "لقيت",
+                "latin": "l9it",
+                "mot_id": "a2-18-l9a",
+                "nature": "verbe",
+                "parties": [
+                  {
+                    "latin": "l9i",
+                    "arabe": "لقي",
+                    "role": "radical"
+                  },
+                  {
+                    "latin": "t",
+                    "arabe": "ت",
+                    "role": "suffixe"
+                  }
+                ],
+                "glose": "j’ai trouvé",
+                "francais_indices": [
+                  7,
+                  8,
+                  9
+                ]
+              },
+              {
+                "arabe": "لوطيل",
+                "latin": "louTil",
+                "mot_id": "a1-10-outil",
+                "nature": "nom",
+                "parties": [
+                  {
+                    "latin": "l",
+                    "arabe": "ل",
+                    "role": "article"
+                  },
+                  {
+                    "latin": "ouTil",
+                    "arabe": "وطيل",
+                    "role": "radical"
+                  }
+                ],
+                "glose": "l’hôtel",
+                "francais_indices": [
+                  10,
+                  11
+                ]
+              }
+            ]
+          },
+          "suivant": "fin-reussie"
+        },
+        {
+          "phrase": {
+            "arabe": "كنلقا الطريق.",
+            "latin": "kanl9a TTri9.",
+            "francais": "Je trouve le chemin.",
+            "audio": null,
+            "segments": [
+              {
+                "arabe": "كنلقا",
+                "latin": "kanl9a",
+                "mot_id": "a2-18-l9a",
+                "nature": "verbe",
+                "parties": [
+                  {
+                    "latin": "kan",
+                    "arabe": "كن",
+                    "role": "prefixe"
+                  },
+                  {
+                    "latin": "l9a",
+                    "arabe": "لقا",
+                    "role": "radical"
+                  }
+                ],
+                "glose": "je trouve",
+                "francais_indices": [
+                  0,
+                  1
+                ]
+              },
+              {
+                "arabe": "الطريق",
+                "latin": "TTri9",
+                "mot_id": "a1-10-tri9",
+                "nature": "nom",
+                "parties": [
+                  {
+                    "latin": "T",
+                    "arabe": "ال",
+                    "role": "article"
+                  },
+                  {
+                    "latin": "Tri9",
+                    "arabe": "طريق",
+                    "role": "radical"
+                  }
+                ],
+                "glose": "le chemin",
+                "francais_indices": [
+                  2,
+                  3
+                ]
+              }
+            ]
+          },
+          "suivant": "fin-temps"
+        }
+      ],
+      "fin": null
+    },
+    {
+      "id": "fin-reussie",
+      "personnage": "Salma",
+      "replique": {
+        "arabe": "مزيان! قصّة زوينة!",
+        "latin": "mezyan! 9iSSa zwina!",
+        "francais": "Bien ! Belle histoire !",
+        "audio": null,
+        "segments": [
+          {
+            "arabe": "مزيان",
+            "latin": "mezyan",
+            "mot_id": "a1-01-mezyan",
+            "nature": "adverbe",
+            "glose": "bien",
+            "francais_indices": [
+              0
+            ]
+          },
+          {
+            "arabe": "قصّة",
+            "latin": "9iSSa",
+            "mot_id": "a2-18-9issa",
+            "nature": "nom",
+            "glose": "histoire",
+            "francais_indices": [
+              2
+            ]
+          },
+          {
+            "arabe": "زوينة",
+            "latin": "zwina",
+            "mot_id": "a1-11-zwin",
+            "nature": "adjectif",
+            "parties": [
+              {
+                "latin": "zwin",
+                "arabe": "زوين",
+                "role": "radical"
+              },
+              {
+                "latin": "a",
+                "arabe": "ة",
+                "role": "suffixe"
+              }
+            ],
+            "glose": "belle",
+            "francais_indices": [
+              1
+            ]
+          }
+        ]
+      },
+      "choix": [],
+      "fin": {
+        "type": "reussie",
+        "explication": "Tu as raconté ta journée au passé, dans l’ordre."
+      }
+    },
+    {
+      "id": "fin-temps",
+      "personnage": "Salma",
+      "replique": {
+        "arabe": "دابا؟ ولكن نتا هنا!",
+        "latin": "daba? walakin nta hna!",
+        "francais": "Maintenant ? Mais tu es ici !",
+        "audio": null,
+        "segments": [
+          {
+            "arabe": "دابا",
+            "latin": "daba",
+            "mot_id": "a1-02-daba",
+            "nature": "adverbe",
+            "glose": "maintenant",
+            "francais_indices": [
+              0
+            ]
+          },
+          {
+            "arabe": "ولكن",
+            "latin": "walakin",
+            "mot_id": "a1-02-walakin",
+            "nature": "connecteur",
+            "glose": "mais",
+            "francais_indices": [
+              1
+            ]
+          },
+          {
+            "arabe": "نتا",
+            "latin": "nta",
+            "mot_id": "a1-01-nta",
+            "nature": "pronom",
+            "glose": "toi, à un homme",
+            "francais_indices": [
+              2,
+              3
+            ]
+          },
+          {
+            "arabe": "هنا",
+            "latin": "hna",
+            "mot_id": "a1-01-hna",
+            "nature": "adverbe",
+            "glose": "ici",
+            "francais_indices": [
+              4
+            ]
+          }
+        ]
+      },
+      "choix": [],
+      "fin": {
+        "type": "maladroite",
+        "explication": "kanl9a parle du présent. Pour hier : « l9it TTri9 »."
+      }
+    },
+    {
+      "id": "fin-rien",
+      "personnage": "Salma",
+      "replique": {
+        "arabe": "والو؟ واخا، بسلامة...",
+        "latin": "walou? wa5a, bslama...",
+        "francais": "Rien ? D’accord, au revoir...",
+        "audio": null,
+        "segments": [
+          {
+            "arabe": "والو",
+            "latin": "walou",
+            "mot_id": "a1-15-walou",
+            "nature": "pronom",
+            "glose": "rien",
+            "francais_indices": [
+              0
+            ]
+          },
+          {
+            "arabe": "واخا",
+            "latin": "wa5a",
+            "mot_id": "a1-03-wa5a",
+            "nature": "expression",
+            "glose": "d’accord",
+            "francais_indices": [
+              1,
+              2
+            ]
+          },
+          {
+            "arabe": "بسلامة",
+            "latin": "bslama",
+            "mot_id": "a1-01-bslama",
+            "nature": "expression",
+            "glose": "au revoir",
+            "francais_indices": [
+              3,
+              4
+            ]
+          }
+        ]
+      },
+      "choix": [],
+      "fin": {
+        "type": "maladroite",
+        "explication": "Pour raconter, commence par flewwel, puis un verbe au passé."
+      }
+    }
+  ],
+  "source": {
+    "type": "modele",
+    "ref": null
+  },
+  "doute": null,
+  "review_status": "a_relire"
+}

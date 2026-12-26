@@ -298,3 +298,18 @@ Plan des unités 11 à 16 accepté par l'utilisateur le 26 décembre 2026.
 | `machi` devant un adjectif, sans compter `ma b3idch` comme une faute | les deux s'entendent ; l'unité 10 enseigne déjà `ma b3idch` |
 | `lgitar` présenté comme « le plus souvent » masculin, avec `kanDreb lgitar` signalé | usage variable |
 | `lhiwaya` (« loisir ») écarté | arabe standard |
+
+## Unités A2 17 et 18
+
+| Décision | Raison |
+|---|---|
+| Quatre notions ajoutées : `jib liya`, « il me faut », raconter avec `melli`, `yallah` + passé | chaque unité enseigne trois notions |
+| `felfla` = poivron, piment ; le poivre est `bzar` | le plan disait l'inverse ; `bzar` est attesté dans DODa-audio |
+| « attendre », « mois », « addition », « erreur » non repris comme mots nouveaux | déjà appris en A1 |
+| `5ra` (« autre ») toujours après un nom ou `we7da`, avec une note | seul, il ressemble à un gros mot |
+| `na9eS` placé après ce qui manque ; l'ordre inverse accepté en saisie, jamais enseigné | seul l'ordre nom + `na9eS` est attesté |
+| Une pastèque entière : `della7a` | `della7` désigne la pastèque en général |
+| `melli` enseigné pour « quand » dans un récit, `mnin` et `fach` signalés | tous s'entendent ; un seul à produire |
+| `3emmerni` sans -ch ; `3emmerni ma…` accepté | les deux sont attestés |
+| Pas d'impératif pour `l9a` | on n'ordonne pas de « trouver » |
+| Deux enregistrements écartés (jus d'orange, payer par carte) | texte et transcription ne concordaient pas |
