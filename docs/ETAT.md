@@ -48,7 +48,7 @@
   - écran « Enregistrer une voix » dans Moi, archive reprise par `npm run audio:import`.
 - Phase 8, sans changer la structure de la base (toujours version 2) ; sauvegarde en version 5, les précédentes se lisent :
   - étoiles de maîtrise, niveaux, dirhams des quêtes, décors, carnet de voyage, badges et records ;
-  - statistiques ; test de positionnement de 15 à 20 questions sur les 8 unités A1 ; bilan des 30 jours avec trois priorités au plus ;
+  - statistiques ; test de positionnement de 15 à 20 questions sur les unités A1 rédigées ; bilan des 30 jours avec trois priorités au plus ;
   - « Exporter pour analyse », puis `npm run bilan -- <fichier>` ; essayé sur 60 jours fictifs, la faiblesse simulée ressort en premier ;
   - `npm run simuler -- <dossier> [jours]` : progression fictive ; `npm run parcours:suivi` : test, bilan, export et achat dans le navigateur, sans réseau ;
   - `SAUVEGARDE=<fichier> npm run captures` : écrans photographiés avec une progression.
@@ -59,14 +59,21 @@
   - défauts corrigés : liste dans `docs/RECETTE.md` ;
   - `TAILLE="Très grande"` devant `node scripts/parcours.ts` joue une unité avec ce réglage.
 
+- Unités 9 « Le corps et la santé » (29 mots, verbes `n3es`, `5da`, 54 exercices) et 10 « S'orienter en ville » (30 mots, verbes `3ref`, `sewwel`, 55 exercices), écrites le 26 décembre 2026, **sur la branche, en attente de l'accord de l'utilisateur pour fusionner** :
+  - chacune : 3 fiches, 5 leçons, dialogue, texte, mise en situation, 30 et 34 enregistrements réels ;
+  - contrôlées par `relecteur-darija`, puis de nouveau pour les exercices ; corrections faites ; choix dans `docs/DECISIONS.md` ;
+  - `npm run parcours` joué en entier sur chacune.
+
 ## Reste
-- Phase 9 seulement si l'utilisateur la demande. Contenu suivant : unités A1 9 à 16, puis les unités A2.
+- Phase 9 seulement si l'utilisateur la demande. Contenu suivant : unités A1 11 à 16, puis les unités A2.
 - Textes sans enregistrement : `docs/AUDIO_MANQUANT.md`. Surtout les dialogues, les textes et les phrases de leçon.
 
 ## Commandes citées dans CLAUDE.md mais pas encore créées
 - `relecture:export` et `relecture:import` : reportées sans date.
 
 ## Points connus
+- « Prêt hors ligne » s'affiche à la toute première ouverture avant la fin du chargement des unités. Réseau coupé dans la seconde qui suit : « Chargement interrompu ». `npm run parcours:suivi` échoue pour cette raison, sur `main` aussi ; il passe si on attend la fin du chargement. Non corrigé.
+- Les enregistrements des unités 9 et 10 ont été comparés à leur texte par deux transcriptions automatiques ; personne ne les a écoutés.
 - `/bilan-progression` enregistre ses bilans dans `docs/bilans/`, donc dans un dépôt public : demander à l'utilisateur avant le premier vrai bilan.
 - Le test de positionnement grandira avec les unités : `src/domaine/positionnement.ts` garde 15 à 25 questions jusqu'à 16 unités, vérifié par un test.
 - Source de Pages remise sur « GitHub Actions » le 26 décembre 2026. Si une exécution « pages build and deployment » réapparaît après une fusion, le réglage est à refaire : elle peut écraser l'application.

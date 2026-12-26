@@ -243,3 +243,19 @@ Plan accepté par l'utilisateur le 26 décembre 2026, corrections comprises. La 
 | L'accueil s'affiche avec un résumé du contenu, le reste se charge juste après | performance mesurée de 74 à plus de 90 ; `tests/sommaire.test.ts` prouve que l'accueil dit la même chose avec les deux |
 | Une leçon dont la règle porte sur une négation ou un mot interrogatif les encadre aussi en vue « Essentiel » | demandé par la section 4 bis, prévu dans les styles mais jamais activé |
 | Délai des tests porté de 5 à 30 secondes | sur une machine chargée, six tests justes échouaient |
+
+## Unités A1 9 et 10
+
+Plan accepté par l'utilisateur le 26 décembre 2026.
+
+| Décision | Raison |
+|---|---|
+| Quatre notions ajoutées à `content/grammaire.json` : « J'ai mal », « Ce que je ressens », ordinaux, emplacement | chaque unité enseigne trois notions, le plan d'origine n'en prévoyait qu'une |
+| « feu rouge » et « grippe » écartés | aucune forme sûre |
+| « derrière » enseigné avec `moura`, et non `wra` comme dans le plan | seule forme bien attestée dans DODa ; `wra` reste en note |
+| « allergie » sans article après `3end` : `3endi 7essasiya` | forme des phrases de DODa ; l'autre est acceptée et signalée |
+| `5emsa d9aye9` sans article | attesté ; `5emsa dyal dd9aye9` en note |
+| « marcher » évité dans l'unité 9 | `mchina` veut d'abord dire « nous sommes allés », et `tmechcha` n'est pas encore enseigné |
+| Notes visibles sur `9erjouTa`, `9enTra`, `roumpwan`, `moura`, `7sen` | prononciation ou sens variables |
+| `farmasyan` sans genre, jamais accordé | genre incertain |
+| Conseils à l'impératif | « tu dois » (`5eSSek`) est au programme de l'A2 |

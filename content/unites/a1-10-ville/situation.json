@@ -1,0 +1,1342 @@
+{
+  "id": "a1-10-situation",
+  "titre": "Retrouver Salma au musée",
+  "mission": "Salma t’attend devant le musée. Demande ton chemin à Mehdi, un passant. Si tu n’as pas compris, dis-le.",
+  "depart": "debut",
+  "noeuds": [
+    {
+      "id": "debut",
+      "personnage": "Mehdi",
+      "replique": {
+        "arabe": "سلام! واش تلفتي؟",
+        "latin": "salam! wach tlefti?",
+        "francais": "Bonjour ! Est-ce que tu t’es perdu ?",
+        "audio": null,
+        "segments": [
+          {
+            "arabe": "سلام",
+            "latin": "salam",
+            "mot_id": "a1-01-salam",
+            "nature": "expression",
+            "glose": "salut",
+            "francais_indices": [
+              0
+            ]
+          },
+          {
+            "arabe": "واش",
+            "latin": "wach",
+            "mot_id": "a1-01-wach",
+            "nature": "interrogatif",
+            "glose": "est-ce que",
+            "francais_indices": [
+              1,
+              2
+            ]
+          },
+          {
+            "arabe": "تلفتي",
+            "latin": "tlefti",
+            "mot_id": "a1-10-tleft",
+            "nature": "verbe",
+            "glose": "tu t’es perdu",
+            "francais_indices": [
+              3,
+              4,
+              5,
+              6
+            ]
+          }
+        ]
+      },
+      "choix": [
+        {
+          "phrase": {
+            "arabe": "إيه، تلفت. فين جا المتحف، عافاك؟",
+            "latin": "iyeh, tleft. fin ja lmt7ef, 3afak?",
+            "francais": "Oui, je me suis perdu. Où se trouve le musée, s’il te plaît ?",
+            "audio": null,
+            "segments": [
+              {
+                "arabe": "إيه",
+                "latin": "iyeh",
+                "mot_id": "a1-01-iyeh",
+                "nature": "expression",
+                "glose": "oui",
+                "francais_indices": [
+                  0
+                ]
+              },
+              {
+                "arabe": "تلفت",
+                "latin": "tleft",
+                "mot_id": "a1-10-tleft",
+                "nature": "verbe",
+                "glose": "je me suis perdu",
+                "francais_indices": [
+                  1,
+                  2,
+                  3,
+                  4
+                ]
+              },
+              {
+                "arabe": "فين جا",
+                "latin": "fin ja",
+                "mot_id": "a1-10-fin-ja",
+                "nature": "interrogatif",
+                "glose": "où se trouve ?, pour un nom masculin",
+                "francais_indices": [
+                  5,
+                  6,
+                  7
+                ]
+              },
+              {
+                "arabe": "المتحف",
+                "latin": "lmt7ef",
+                "mot_id": "a1-10-mt7ef",
+                "nature": "nom",
+                "parties": [
+                  {
+                    "latin": "l",
+                    "arabe": "ال",
+                    "role": "article"
+                  },
+                  {
+                    "latin": "mt7ef",
+                    "arabe": "متحف",
+                    "role": "radical"
+                  }
+                ],
+                "glose": "le musée",
+                "francais_indices": [
+                  8,
+                  9
+                ]
+              },
+              {
+                "arabe": "عافاك",
+                "latin": "3afak",
+                "mot_id": "a1-03-3afak",
+                "nature": "expression",
+                "glose": "s’il te plaît",
+                "francais_indices": [
+                  10,
+                  11,
+                  12,
+                  13
+                ]
+              }
+            ]
+          },
+          "suivant": "chemin"
+        },
+        {
+          "phrase": {
+            "arabe": "لا، ما تلفتش.",
+            "latin": "lla, ma tleftch.",
+            "francais": "Non, je ne me suis pas perdu.",
+            "audio": null,
+            "segments": [
+              {
+                "arabe": "لا",
+                "latin": "lla",
+                "mot_id": "a1-01-lla",
+                "nature": "expression",
+                "glose": "non",
+                "francais_indices": [
+                  0
+                ]
+              },
+              {
+                "arabe": "ما تلفتش",
+                "latin": "ma tleftch",
+                "mot_id": "a1-10-tleft",
+                "nature": "verbe",
+                "glose": "je ne me suis pas perdu",
+                "francais_indices": [
+                  1,
+                  2,
+                  3,
+                  4,
+                  5,
+                  6
+                ]
+              }
+            ]
+          },
+          "suivant": "fin-seul"
+        }
+      ],
+      "fin": null
+    },
+    {
+      "id": "chemin",
+      "personnage": "Mehdi",
+      "replique": {
+        "arabe": "كمّل نيشان حتّال الرومبوان، و دور فالزنقة التانية على ليسر.",
+        "latin": "kemmel nichan 7ettal rroumpwan, w dour fzzen9a ttanya 3la liser.",
+        "francais": "Continue tout droit jusqu’au rond-point, et tourne dans la deuxième rue à gauche.",
+        "audio": null,
+        "segments": [
+          {
+            "arabe": "كمّل",
+            "latin": "kemmel",
+            "mot_id": "a1-10-kemmel",
+            "nature": "verbe",
+            "glose": "continue",
+            "francais_indices": [
+              0
+            ]
+          },
+          {
+            "arabe": "نيشان",
+            "latin": "nichan",
+            "mot_id": "a1-05-nichan",
+            "nature": "adverbe",
+            "glose": "tout droit",
+            "francais_indices": [
+              1,
+              2
+            ]
+          },
+          {
+            "arabe": "حتّال",
+            "latin": "7ettal",
+            "mot_id": "a1-10-7ettal",
+            "nature": "preposition",
+            "glose": "jusqu’à",
+            "francais_indices": [
+              3,
+              4
+            ]
+          },
+          {
+            "arabe": "الرومبوان",
+            "latin": "rroumpwan",
+            "mot_id": "a1-10-rompwan",
+            "nature": "nom",
+            "parties": [
+              {
+                "latin": "r",
+                "arabe": "ال",
+                "role": "article"
+              },
+              {
+                "latin": "roumpwan",
+                "arabe": "رومبوان",
+                "role": "radical"
+              }
+            ],
+            "glose": "le rond-point",
+            "francais_indices": [
+              5
+            ]
+          },
+          {
+            "arabe": "و",
+            "latin": "w",
+            "mot_id": "a1-01-w",
+            "nature": "connecteur",
+            "glose": "et",
+            "francais_indices": [
+              6
+            ]
+          },
+          {
+            "arabe": "دور",
+            "latin": "dour",
+            "mot_id": "a1-05-dour",
+            "nature": "verbe",
+            "parties": [
+              {
+                "latin": "dour",
+                "arabe": "دور",
+                "role": "radical"
+              }
+            ],
+            "glose": "tourne",
+            "francais_indices": [
+              7
+            ]
+          },
+          {
+            "arabe": "فالزنقة",
+            "latin": "fzzen9a",
+            "mot_id": "a1-05-zen9a",
+            "nature": "nom",
+            "parties": [
+              {
+                "latin": "f",
+                "arabe": "ف",
+                "role": "preposition",
+                "nature": "preposition",
+                "francais_indices": [
+                  8
+                ]
+              },
+              {
+                "latin": "z",
+                "arabe": "ال",
+                "role": "article"
+              },
+              {
+                "latin": "zen9a",
+                "arabe": "زنقة",
+                "role": "radical"
+              }
+            ],
+            "glose": "dans la rue",
+            "francais_indices": [
+              8,
+              9,
+              11
+            ]
+          },
+          {
+            "arabe": "التانية",
+            "latin": "ttanya",
+            "mot_id": "a1-10-tani",
+            "nature": "adjectif",
+            "parties": [
+              {
+                "latin": "t",
+                "arabe": "ال",
+                "role": "article"
+              },
+              {
+                "latin": "tanya",
+                "arabe": "تانية",
+                "role": "radical"
+              }
+            ],
+            "glose": "la deuxième",
+            "francais_indices": [
+              10
+            ]
+          },
+          {
+            "arabe": "على",
+            "latin": "3la",
+            "mot_id": "a1-05-3la",
+            "nature": "preposition",
+            "glose": "sur, à",
+            "francais_indices": [
+              12
+            ]
+          },
+          {
+            "arabe": "ليسر",
+            "latin": "liser",
+            "mot_id": "a1-05-liser",
+            "nature": "nom",
+            "glose": "la gauche",
+            "francais_indices": [
+              13
+            ]
+          }
+        ]
+      },
+      "choix": [
+        {
+          "phrase": {
+            "arabe": "سمح ليا، ما فهمتش.",
+            "latin": "sm7 liya, ma fhemtch.",
+            "francais": "Pardon, je n’ai pas compris.",
+            "audio": null,
+            "segments": [
+              {
+                "arabe": "سمح ليا",
+                "latin": "sm7 liya",
+                "mot_id": null,
+                "nature": "expression",
+                "glose": "pardon, à un homme",
+                "francais_indices": [
+                  0
+                ]
+              },
+              {
+                "arabe": "ما فهمتش",
+                "latin": "ma fhemtch",
+                "mot_id": null,
+                "nature": "verbe",
+                "glose": "je n’ai pas compris",
+                "francais_indices": [
+                  1,
+                  2,
+                  3,
+                  4,
+                  5
+                ]
+              }
+            ]
+          },
+          "suivant": "repete"
+        },
+        {
+          "phrase": {
+            "arabe": "واخا: الرومبوان، و من بعد الزنقة التانية على ليسر.",
+            "latin": "wa5a: rroumpwan, w men be3d zzen9a ttanya 3la liser.",
+            "francais": "D’accord : le rond-point, et ensuite la deuxième rue à gauche.",
+            "audio": null,
+            "segments": [
+              {
+                "arabe": "واخا",
+                "latin": "wa5a",
+                "mot_id": "a1-03-wa5a",
+                "nature": "expression",
+                "glose": "d’accord",
+                "francais_indices": [
+                  0,
+                  1
+                ]
+              },
+              {
+                "arabe": "الرومبوان",
+                "latin": "rroumpwan",
+                "mot_id": "a1-10-rompwan",
+                "nature": "nom",
+                "parties": [
+                  {
+                    "latin": "r",
+                    "arabe": "ال",
+                    "role": "article"
+                  },
+                  {
+                    "latin": "roumpwan",
+                    "arabe": "رومبوان",
+                    "role": "radical"
+                  }
+                ],
+                "glose": "le rond-point",
+                "francais_indices": [
+                  2,
+                  3
+                ]
+              },
+              {
+                "arabe": "و",
+                "latin": "w",
+                "mot_id": "a1-01-w",
+                "nature": "connecteur",
+                "glose": "et",
+                "francais_indices": [
+                  4
+                ]
+              },
+              {
+                "arabe": "من بعد",
+                "latin": "men be3d",
+                "mot_id": "a1-05-men-be3d",
+                "nature": "adverbe",
+                "glose": "après, ensuite",
+                "francais_indices": [
+                  5
+                ]
+              },
+              {
+                "arabe": "الزنقة",
+                "latin": "zzen9a",
+                "mot_id": "a1-05-zen9a",
+                "nature": "nom",
+                "parties": [
+                  {
+                    "latin": "z",
+                    "arabe": "ال",
+                    "role": "article"
+                  },
+                  {
+                    "latin": "zen9a",
+                    "arabe": "زنقة",
+                    "role": "radical"
+                  }
+                ],
+                "glose": "la rue",
+                "francais_indices": [
+                  6,
+                  8
+                ]
+              },
+              {
+                "arabe": "التانية",
+                "latin": "ttanya",
+                "mot_id": "a1-10-tani",
+                "nature": "adjectif",
+                "parties": [
+                  {
+                    "latin": "t",
+                    "arabe": "ال",
+                    "role": "article"
+                  },
+                  {
+                    "latin": "tanya",
+                    "arabe": "تانية",
+                    "role": "radical"
+                  }
+                ],
+                "glose": "la deuxième",
+                "francais_indices": [
+                  7
+                ]
+              },
+              {
+                "arabe": "على",
+                "latin": "3la",
+                "mot_id": "a1-05-3la",
+                "nature": "preposition",
+                "glose": "sur, à",
+                "francais_indices": [
+                  9
+                ]
+              },
+              {
+                "arabe": "ليسر",
+                "latin": "liser",
+                "mot_id": "a1-05-liser",
+                "nature": "nom",
+                "glose": "la gauche",
+                "francais_indices": [
+                  10
+                ]
+              }
+            ]
+          },
+          "suivant": "detail"
+        },
+        {
+          "phrase": {
+            "arabe": "واخا، الزنقة اللولة على ليمن. شكرا!",
+            "latin": "wa5a, zzen9a llewla 3la limen. choukran!",
+            "francais": "D’accord, la première rue à droite. Merci !",
+            "audio": null,
+            "segments": [
+              {
+                "arabe": "واخا",
+                "latin": "wa5a",
+                "mot_id": "a1-03-wa5a",
+                "nature": "expression",
+                "glose": "d’accord",
+                "francais_indices": [
+                  0,
+                  1
+                ]
+              },
+              {
+                "arabe": "الزنقة",
+                "latin": "zzen9a",
+                "mot_id": "a1-05-zen9a",
+                "nature": "nom",
+                "parties": [
+                  {
+                    "latin": "z",
+                    "arabe": "ال",
+                    "role": "article"
+                  },
+                  {
+                    "latin": "zen9a",
+                    "arabe": "زنقة",
+                    "role": "radical"
+                  }
+                ],
+                "glose": "la rue",
+                "francais_indices": [
+                  2,
+                  4
+                ]
+              },
+              {
+                "arabe": "اللولة",
+                "latin": "llewla",
+                "mot_id": "a1-10-lewwel",
+                "nature": "adjectif",
+                "parties": [
+                  {
+                    "latin": "l",
+                    "arabe": "ال",
+                    "role": "article"
+                  },
+                  {
+                    "latin": "lewla",
+                    "arabe": "لولة",
+                    "role": "radical"
+                  }
+                ],
+                "glose": "la première",
+                "francais_indices": [
+                  3
+                ]
+              },
+              {
+                "arabe": "على",
+                "latin": "3la",
+                "mot_id": "a1-05-3la",
+                "nature": "preposition",
+                "glose": "sur, à",
+                "francais_indices": [
+                  5
+                ]
+              },
+              {
+                "arabe": "ليمن",
+                "latin": "limen",
+                "mot_id": "a1-05-limen",
+                "nature": "nom",
+                "glose": "la droite",
+                "francais_indices": [
+                  6
+                ]
+              },
+              {
+                "arabe": "شكرا",
+                "latin": "choukran",
+                "mot_id": "a1-01-choukran",
+                "nature": "expression",
+                "glose": "merci",
+                "francais_indices": [
+                  7
+                ]
+              }
+            ]
+          },
+          "suivant": "fin-perdu"
+        }
+      ],
+      "fin": null
+    },
+    {
+      "id": "repete",
+      "personnage": "Mehdi",
+      "replique": {
+        "arabe": "ماشي مشكل. الرومبوان، و من بعد الزنقة التانية على ليسر.",
+        "latin": "machi mouchkil. rroumpwan, w men be3d zzen9a ttanya 3la liser.",
+        "francais": "Pas de problème. Le rond-point, et ensuite la deuxième rue à gauche.",
+        "audio": null,
+        "segments": [
+          {
+            "arabe": "ماشي",
+            "latin": "machi",
+            "mot_id": "a1-01-machi",
+            "nature": "negation",
+            "glose": "ne… pas",
+            "francais_indices": [
+              0
+            ]
+          },
+          {
+            "arabe": "مشكل",
+            "latin": "mouchkil",
+            "mot_id": null,
+            "nature": "nom",
+            "glose": "problème",
+            "francais_indices": [
+              1,
+              2
+            ]
+          },
+          {
+            "arabe": "الرومبوان",
+            "latin": "rroumpwan",
+            "mot_id": "a1-10-rompwan",
+            "nature": "nom",
+            "parties": [
+              {
+                "latin": "r",
+                "arabe": "ال",
+                "role": "article"
+              },
+              {
+                "latin": "roumpwan",
+                "arabe": "رومبوان",
+                "role": "radical"
+              }
+            ],
+            "glose": "le rond-point",
+            "francais_indices": [
+              3,
+              4
+            ]
+          },
+          {
+            "arabe": "و",
+            "latin": "w",
+            "mot_id": "a1-01-w",
+            "nature": "connecteur",
+            "glose": "et",
+            "francais_indices": [
+              5
+            ]
+          },
+          {
+            "arabe": "من بعد",
+            "latin": "men be3d",
+            "mot_id": "a1-05-men-be3d",
+            "nature": "adverbe",
+            "glose": "après, ensuite",
+            "francais_indices": [
+              6
+            ]
+          },
+          {
+            "arabe": "الزنقة",
+            "latin": "zzen9a",
+            "mot_id": "a1-05-zen9a",
+            "nature": "nom",
+            "parties": [
+              {
+                "latin": "z",
+                "arabe": "ال",
+                "role": "article"
+              },
+              {
+                "latin": "zen9a",
+                "arabe": "زنقة",
+                "role": "radical"
+              }
+            ],
+            "glose": "la rue",
+            "francais_indices": [
+              7,
+              9
+            ]
+          },
+          {
+            "arabe": "التانية",
+            "latin": "ttanya",
+            "mot_id": "a1-10-tani",
+            "nature": "adjectif",
+            "parties": [
+              {
+                "latin": "t",
+                "arabe": "ال",
+                "role": "article"
+              },
+              {
+                "latin": "tanya",
+                "arabe": "تانية",
+                "role": "radical"
+              }
+            ],
+            "glose": "la deuxième",
+            "francais_indices": [
+              8
+            ]
+          },
+          {
+            "arabe": "على",
+            "latin": "3la",
+            "mot_id": "a1-05-3la",
+            "nature": "preposition",
+            "glose": "sur, à",
+            "francais_indices": [
+              10
+            ]
+          },
+          {
+            "arabe": "ليسر",
+            "latin": "liser",
+            "mot_id": "a1-05-liser",
+            "nature": "nom",
+            "glose": "la gauche",
+            "francais_indices": [
+              11
+            ]
+          }
+        ]
+      },
+      "choix": [
+        {
+          "phrase": {
+            "arabe": "الزنقة التانية على ليسر. شكرا!",
+            "latin": "zzen9a ttanya 3la liser. choukran!",
+            "francais": "La deuxième rue à gauche. Merci !",
+            "audio": null,
+            "segments": [
+              {
+                "arabe": "الزنقة",
+                "latin": "zzen9a",
+                "mot_id": "a1-05-zen9a",
+                "nature": "nom",
+                "parties": [
+                  {
+                    "latin": "z",
+                    "arabe": "ال",
+                    "role": "article"
+                  },
+                  {
+                    "latin": "zen9a",
+                    "arabe": "زنقة",
+                    "role": "radical"
+                  }
+                ],
+                "glose": "la rue",
+                "francais_indices": [
+                  0,
+                  2
+                ]
+              },
+              {
+                "arabe": "التانية",
+                "latin": "ttanya",
+                "mot_id": "a1-10-tani",
+                "nature": "adjectif",
+                "parties": [
+                  {
+                    "latin": "t",
+                    "arabe": "ال",
+                    "role": "article"
+                  },
+                  {
+                    "latin": "tanya",
+                    "arabe": "تانية",
+                    "role": "radical"
+                  }
+                ],
+                "glose": "la deuxième",
+                "francais_indices": [
+                  1
+                ]
+              },
+              {
+                "arabe": "على",
+                "latin": "3la",
+                "mot_id": "a1-05-3la",
+                "nature": "preposition",
+                "glose": "sur, à",
+                "francais_indices": [
+                  3
+                ]
+              },
+              {
+                "arabe": "ليسر",
+                "latin": "liser",
+                "mot_id": "a1-05-liser",
+                "nature": "nom",
+                "glose": "la gauche",
+                "francais_indices": [
+                  4
+                ]
+              },
+              {
+                "arabe": "شكرا",
+                "latin": "choukran",
+                "mot_id": "a1-01-choukran",
+                "nature": "expression",
+                "glose": "merci",
+                "francais_indices": [
+                  5
+                ]
+              }
+            ]
+          },
+          "suivant": "detail"
+        },
+        {
+          "phrase": {
+            "arabe": "الزنقة التانية على ليمن. شكرا!",
+            "latin": "zzen9a ttanya 3la limen. choukran!",
+            "francais": "La deuxième rue à droite. Merci !",
+            "audio": null,
+            "segments": [
+              {
+                "arabe": "الزنقة",
+                "latin": "zzen9a",
+                "mot_id": "a1-05-zen9a",
+                "nature": "nom",
+                "parties": [
+                  {
+                    "latin": "z",
+                    "arabe": "ال",
+                    "role": "article"
+                  },
+                  {
+                    "latin": "zen9a",
+                    "arabe": "زنقة",
+                    "role": "radical"
+                  }
+                ],
+                "glose": "la rue",
+                "francais_indices": [
+                  0,
+                  2
+                ]
+              },
+              {
+                "arabe": "التانية",
+                "latin": "ttanya",
+                "mot_id": "a1-10-tani",
+                "nature": "adjectif",
+                "parties": [
+                  {
+                    "latin": "t",
+                    "arabe": "ال",
+                    "role": "article"
+                  },
+                  {
+                    "latin": "tanya",
+                    "arabe": "تانية",
+                    "role": "radical"
+                  }
+                ],
+                "glose": "la deuxième",
+                "francais_indices": [
+                  1
+                ]
+              },
+              {
+                "arabe": "على",
+                "latin": "3la",
+                "mot_id": "a1-05-3la",
+                "nature": "preposition",
+                "glose": "sur, à",
+                "francais_indices": [
+                  3
+                ]
+              },
+              {
+                "arabe": "ليمن",
+                "latin": "limen",
+                "mot_id": "a1-05-limen",
+                "nature": "nom",
+                "glose": "la droite",
+                "francais_indices": [
+                  4
+                ]
+              },
+              {
+                "arabe": "شكرا",
+                "latin": "choukran",
+                "mot_id": "a1-01-choukran",
+                "nature": "expression",
+                "glose": "merci",
+                "francais_indices": [
+                  5
+                ]
+              }
+            ]
+          },
+          "suivant": "fin-perdu"
+        }
+      ],
+      "fin": null
+    },
+    {
+      "id": "detail",
+      "personnage": "Mehdi",
+      "replique": {
+        "arabe": "مزيان! المتحف جا بين البوصطة و البنكة.",
+        "latin": "mezyan! lmt7ef ja bin lbouSTa w lbanka.",
+        "francais": "Bien ! Le musée se trouve entre la poste et la banque.",
+        "audio": null,
+        "segments": [
+          {
+            "arabe": "مزيان",
+            "latin": "mezyan",
+            "mot_id": "a1-01-mezyan",
+            "nature": "adverbe",
+            "glose": "bien",
+            "francais_indices": [
+              0
+            ]
+          },
+          {
+            "arabe": "المتحف",
+            "latin": "lmt7ef",
+            "mot_id": "a1-10-mt7ef",
+            "nature": "nom",
+            "parties": [
+              {
+                "latin": "l",
+                "arabe": "ال",
+                "role": "article"
+              },
+              {
+                "latin": "mt7ef",
+                "arabe": "متحف",
+                "role": "radical"
+              }
+            ],
+            "glose": "le musée",
+            "francais_indices": [
+              1,
+              2
+            ]
+          },
+          {
+            "arabe": "جا",
+            "latin": "ja",
+            "mot_id": "a1-10-fin-ja",
+            "nature": "verbe",
+            "glose": "il se trouve",
+            "francais_indices": [
+              3,
+              4
+            ]
+          },
+          {
+            "arabe": "بين",
+            "latin": "bin",
+            "mot_id": "a1-10-bin",
+            "nature": "preposition",
+            "glose": "entre",
+            "francais_indices": [
+              5
+            ]
+          },
+          {
+            "arabe": "البوصطة",
+            "latin": "lbouSTa",
+            "mot_id": "a1-10-bousta",
+            "nature": "nom",
+            "parties": [
+              {
+                "latin": "l",
+                "arabe": "ال",
+                "role": "article"
+              },
+              {
+                "latin": "bouSTa",
+                "arabe": "بوصطة",
+                "role": "radical"
+              }
+            ],
+            "glose": "la poste",
+            "francais_indices": [
+              6,
+              7
+            ]
+          },
+          {
+            "arabe": "و",
+            "latin": "w",
+            "mot_id": "a1-01-w",
+            "nature": "connecteur",
+            "glose": "et",
+            "francais_indices": [
+              8
+            ]
+          },
+          {
+            "arabe": "البنكة",
+            "latin": "lbanka",
+            "mot_id": "a1-10-banka",
+            "nature": "nom",
+            "parties": [
+              {
+                "latin": "l",
+                "arabe": "ال",
+                "role": "article"
+              },
+              {
+                "latin": "banka",
+                "arabe": "بنكة",
+                "role": "radical"
+              }
+            ],
+            "glose": "la banque",
+            "francais_indices": [
+              9,
+              10
+            ]
+          }
+        ]
+      },
+      "choix": [
+        {
+          "phrase": {
+            "arabe": "واش بعيد من هنا؟",
+            "latin": "wach b3id men hna?",
+            "francais": "Est-ce que c’est loin d’ici ?",
+            "audio": "a1-05/lieu-p-4.mp3",
+            "segments": [
+              {
+                "arabe": "واش",
+                "latin": "wach",
+                "mot_id": "a1-01-wach",
+                "nature": "interrogatif",
+                "glose": "est-ce que",
+                "francais_indices": [
+                  0,
+                  1
+                ]
+              },
+              {
+                "arabe": "بعيد",
+                "latin": "b3id",
+                "mot_id": "a1-05-b3id",
+                "nature": "adjectif",
+                "glose": "loin",
+                "francais_indices": [
+                  2,
+                  3,
+                  4
+                ]
+              },
+              {
+                "arabe": "من",
+                "latin": "men",
+                "mot_id": "a1-01-men",
+                "nature": "preposition",
+                "glose": "de",
+                "francais_indices": [
+                  5
+                ]
+              },
+              {
+                "arabe": "هنا",
+                "latin": "hna",
+                "mot_id": "a1-01-hna",
+                "nature": "adverbe",
+                "glose": "ici",
+                "francais_indices": [
+                  6
+                ]
+              }
+            ]
+          },
+          "suivant": "fin-reussie"
+        },
+        {
+          "phrase": {
+            "arabe": "كيفاش نمشي، على رجليّا؟",
+            "latin": "kifach nmchi, 3la rejliya?",
+            "francais": "Comment est-ce que j’y vais, à pied ?",
+            "audio": null,
+            "segments": [
+              {
+                "arabe": "كيفاش",
+                "latin": "kifach",
+                "mot_id": "a1-10-kifach",
+                "nature": "interrogatif",
+                "glose": "comment",
+                "francais_indices": [
+                  0,
+                  1,
+                  2
+                ]
+              },
+              {
+                "arabe": "نمشي",
+                "latin": "nmchi",
+                "mot_id": "a1-05-mcha",
+                "nature": "verbe",
+                "parties": [
+                  {
+                    "latin": "n",
+                    "arabe": "ن",
+                    "role": "prefixe"
+                  },
+                  {
+                    "latin": "mchi",
+                    "arabe": "مشي",
+                    "role": "radical"
+                  }
+                ],
+                "glose": "aller, avec « je »",
+                "francais_indices": [
+                  3,
+                  4,
+                  5
+                ]
+              },
+              {
+                "arabe": "على رجليّا",
+                "latin": "3la rejliya",
+                "mot_id": "a1-10-3la-rejlik",
+                "nature": "expression",
+                "glose": "à pied, pour moi",
+                "francais_indices": [
+                  6,
+                  7
+                ]
+              }
+            ]
+          },
+          "suivant": "fin-reussie"
+        }
+      ],
+      "fin": null
+    },
+    {
+      "id": "fin-reussie",
+      "personnage": "Mehdi",
+      "replique": {
+        "arabe": "غير خمسة دقايق على رجليك. طريق السلامة!",
+        "latin": "ghir 5emsa d9aye9 3la rejlik. Tri9 ssalama!",
+        "francais": "Seulement cinq minutes à pied. Bonne route !",
+        "audio": null,
+        "segments": [
+          {
+            "arabe": "غير",
+            "latin": "ghir",
+            "mot_id": "a1-04-ghir",
+            "nature": "adverbe",
+            "glose": "seulement",
+            "francais_indices": [
+              0
+            ]
+          },
+          {
+            "arabe": "خمسة",
+            "latin": "5emsa",
+            "mot_id": "a1-04-5emsa",
+            "nature": "nombre",
+            "glose": "cinq",
+            "francais_indices": [
+              1
+            ]
+          },
+          {
+            "arabe": "دقايق",
+            "latin": "d9aye9",
+            "mot_id": "a1-10-d9i9a",
+            "nature": "nom",
+            "glose": "minutes",
+            "francais_indices": [
+              2
+            ]
+          },
+          {
+            "arabe": "على رجليك",
+            "latin": "3la rejlik",
+            "mot_id": "a1-10-3la-rejlik",
+            "nature": "expression",
+            "glose": "à pied, pour toi",
+            "francais_indices": [
+              3,
+              4
+            ]
+          },
+          {
+            "arabe": "طريق السلامة",
+            "latin": "Tri9 ssalama",
+            "mot_id": "a1-10-tri9",
+            "nature": "expression",
+            "glose": "bonne route",
+            "francais_indices": [
+              5,
+              6
+            ]
+          }
+        ]
+      },
+      "choix": [],
+      "fin": {
+        "type": "reussie",
+        "explication": "Tu as retenu le rond-point et la deuxième rue à gauche : Salma te voit arriver devant le musée."
+      }
+    },
+    {
+      "id": "fin-perdu",
+      "personnage": "Mehdi",
+      "replique": {
+        "arabe": "لا، لا! ماشي من هنا!",
+        "latin": "lla, lla! machi men hna!",
+        "francais": "Non, non ! Pas par ici !",
+        "audio": null,
+        "segments": [
+          {
+            "arabe": "لا",
+            "latin": "lla",
+            "mot_id": "a1-01-lla",
+            "nature": "expression",
+            "glose": "non",
+            "francais_indices": [
+              0
+            ]
+          },
+          {
+            "arabe": "لا",
+            "latin": "lla",
+            "mot_id": "a1-01-lla",
+            "nature": "expression",
+            "glose": "non",
+            "francais_indices": [
+              1
+            ]
+          },
+          {
+            "arabe": "ماشي",
+            "latin": "machi",
+            "mot_id": "a1-01-machi",
+            "nature": "negation",
+            "glose": "ne… pas",
+            "francais_indices": [
+              2
+            ]
+          },
+          {
+            "arabe": "من",
+            "latin": "men",
+            "mot_id": "a1-01-men",
+            "nature": "preposition",
+            "glose": "de",
+            "francais_indices": [
+              3
+            ]
+          },
+          {
+            "arabe": "هنا",
+            "latin": "hna",
+            "mot_id": "a1-01-hna",
+            "nature": "adverbe",
+            "glose": "ici",
+            "francais_indices": [
+              4
+            ]
+          }
+        ]
+      },
+      "choix": [],
+      "fin": {
+        "type": "maladroite",
+        "explication": "Ce n’est pas ce que Mehdi a dit. Dans le doute, demande de répéter : « sm7 liya, ma fhemtch »."
+      }
+    },
+    {
+      "id": "fin-seul",
+      "personnage": "Mehdi",
+      "replique": {
+        "arabe": "واخا، بسلامة!",
+        "latin": "wa5a, bslama!",
+        "francais": "D’accord, au revoir !",
+        "audio": null,
+        "segments": [
+          {
+            "arabe": "واخا",
+            "latin": "wa5a",
+            "mot_id": "a1-03-wa5a",
+            "nature": "expression",
+            "glose": "d’accord",
+            "francais_indices": [
+              0,
+              1
+            ]
+          },
+          {
+            "arabe": "بسلامة",
+            "latin": "bslama",
+            "mot_id": "a1-01-bslama",
+            "nature": "expression",
+            "glose": "au revoir",
+            "francais_indices": [
+              2,
+              3
+            ]
+          }
+        ]
+      },
+      "choix": [],
+      "fin": {
+        "type": "maladroite",
+        "explication": "Mehdi voulait t’aider, et tu ne sais toujours pas où est le musée. Dis « tleft », puis « fin ja lmt7ef? »."
+      }
+    }
+  ],
+  "source": {
+    "type": "modele",
+    "ref": null
+  },
+  "doute": null,
+  "review_status": "a_relire"
+}

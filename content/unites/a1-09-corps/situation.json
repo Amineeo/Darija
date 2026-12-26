@@ -1,0 +1,1193 @@
+{
+  "id": "a1-09-situation",
+  "titre": "À la pharmacie",
+  "mission": "Tu as mal à la tête et de la fièvre. Tu es allergique à l’aspirine : dis-le, et comprends comment prendre le médicament.",
+  "depart": "debut",
+  "noeuds": [
+    {
+      "id": "debut",
+      "personnage": "Nadia",
+      "replique": {
+        "arabe": "سلام! مالك؟",
+        "latin": "salam! malek?",
+        "francais": "Bonjour ! Qu’est-ce que tu as ?",
+        "audio": null,
+        "segments": [
+          {
+            "arabe": "سلام",
+            "latin": "salam",
+            "mot_id": "a1-01-salam",
+            "nature": "expression",
+            "glose": "salut",
+            "francais_indices": [
+              0
+            ]
+          },
+          {
+            "arabe": "مالك",
+            "latin": "malek",
+            "mot_id": "a1-09-malek",
+            "nature": "interrogatif",
+            "glose": "qu’est-ce que tu as ?",
+            "francais_indices": [
+              1,
+              2,
+              3,
+              4,
+              5
+            ]
+          }
+        ]
+      },
+      "choix": [
+        {
+          "phrase": {
+            "arabe": "راسي كيضرّني، و فيا سخانة.",
+            "latin": "rasi kayDerrni, w fiya s5ana.",
+            "francais": "J’ai mal à la tête, et j’ai de la fièvre.",
+            "audio": null,
+            "segments": [
+              {
+                "arabe": "راسي",
+                "latin": "rasi",
+                "mot_id": "a1-09-ras",
+                "nature": "nom",
+                "parties": [
+                  {
+                    "latin": "ras",
+                    "arabe": "راس",
+                    "role": "radical"
+                  },
+                  {
+                    "latin": "i",
+                    "arabe": "ي",
+                    "role": "pronom",
+                    "nature": "pronom"
+                  }
+                ],
+                "glose": "ma tête",
+                "francais_indices": [
+                  3,
+                  4,
+                  5
+                ]
+              },
+              {
+                "arabe": "كيضرّني",
+                "latin": "kayDerrni",
+                "mot_id": "a1-09-kayderrni",
+                "nature": "verbe",
+                "parties": [
+                  {
+                    "latin": "kay",
+                    "arabe": "كي",
+                    "role": "prefixe"
+                  },
+                  {
+                    "latin": "Derr",
+                    "arabe": "ضرّ",
+                    "role": "radical"
+                  },
+                  {
+                    "latin": "ni",
+                    "arabe": "ني",
+                    "role": "pronom",
+                    "nature": "pronom"
+                  }
+                ],
+                "glose": "il me fait mal",
+                "francais_indices": [
+                  0,
+                  1,
+                  2
+                ]
+              },
+              {
+                "arabe": "و",
+                "latin": "w",
+                "mot_id": "a1-01-w",
+                "nature": "connecteur",
+                "glose": "et",
+                "francais_indices": [
+                  6
+                ]
+              },
+              {
+                "arabe": "فيا",
+                "latin": "fiya",
+                "mot_id": "a1-01-f",
+                "nature": "preposition",
+                "parties": [
+                  {
+                    "latin": "f",
+                    "arabe": "ف",
+                    "role": "preposition",
+                    "nature": "preposition"
+                  },
+                  {
+                    "latin": "iya",
+                    "arabe": "يا",
+                    "role": "pronom",
+                    "nature": "pronom"
+                  }
+                ],
+                "glose": "en moi : j’ai",
+                "francais_indices": [
+                  7,
+                  8
+                ]
+              },
+              {
+                "arabe": "سخانة",
+                "latin": "s5ana",
+                "mot_id": "a1-09-s5ana",
+                "nature": "nom",
+                "glose": "fièvre",
+                "francais_indices": [
+                  9,
+                  10,
+                  11
+                ]
+              }
+            ]
+          },
+          "suivant": "allergie"
+        },
+        {
+          "phrase": {
+            "arabe": "سلام! بغيت شي دوا.",
+            "latin": "salam! bghit chi dwa.",
+            "francais": "Bonjour ! Je voudrais un médicament.",
+            "audio": null,
+            "segments": [
+              {
+                "arabe": "سلام",
+                "latin": "salam",
+                "mot_id": "a1-01-salam",
+                "nature": "expression",
+                "glose": "salut",
+                "francais_indices": [
+                  0
+                ]
+              },
+              {
+                "arabe": "بغيت",
+                "latin": "bghit",
+                "mot_id": "a1-03-bgha",
+                "nature": "verbe",
+                "parties": [
+                  {
+                    "latin": "bghi",
+                    "arabe": "بغي",
+                    "role": "radical"
+                  },
+                  {
+                    "latin": "t",
+                    "arabe": "ت",
+                    "role": "suffixe"
+                  }
+                ],
+                "glose": "je veux",
+                "francais_indices": [
+                  1,
+                  2
+                ]
+              },
+              {
+                "arabe": "شي",
+                "latin": "chi",
+                "mot_id": null,
+                "nature": "article",
+                "glose": "un certain, du",
+                "francais_indices": []
+              },
+              {
+                "arabe": "دوا",
+                "latin": "dwa",
+                "mot_id": "a1-09-dwa",
+                "nature": "nom",
+                "glose": "médicament",
+                "francais_indices": [
+                  3,
+                  4
+                ]
+              }
+            ]
+          },
+          "suivant": "precise"
+        }
+      ],
+      "fin": null
+    },
+    {
+      "id": "precise",
+      "personnage": "Nadia",
+      "replique": {
+        "arabe": "واخا، ولكن شنو كيضرّك؟",
+        "latin": "wa5a, walakin chnou kayDerrek?",
+        "francais": "D’accord, mais qu’est-ce qui te fait mal ?",
+        "audio": null,
+        "segments": [
+          {
+            "arabe": "واخا",
+            "latin": "wa5a",
+            "mot_id": "a1-03-wa5a",
+            "nature": "expression",
+            "glose": "d’accord",
+            "francais_indices": [
+              0,
+              1
+            ]
+          },
+          {
+            "arabe": "ولكن",
+            "latin": "walakin",
+            "mot_id": "a1-02-walakin",
+            "nature": "connecteur",
+            "glose": "mais",
+            "francais_indices": [
+              2
+            ]
+          },
+          {
+            "arabe": "شنو",
+            "latin": "chnou",
+            "mot_id": "a1-01-chnou",
+            "nature": "interrogatif",
+            "glose": "quoi",
+            "francais_indices": [
+              3,
+              4,
+              5
+            ]
+          },
+          {
+            "arabe": "كيضرّك",
+            "latin": "kayDerrek",
+            "mot_id": "a1-09-kayderrni",
+            "nature": "verbe",
+            "parties": [
+              {
+                "latin": "kay",
+                "arabe": "كي",
+                "role": "prefixe"
+              },
+              {
+                "latin": "Derr",
+                "arabe": "ضرّ",
+                "role": "radical"
+              },
+              {
+                "latin": "ek",
+                "arabe": "ك",
+                "role": "pronom",
+                "nature": "pronom"
+              }
+            ],
+            "glose": "il te fait mal",
+            "francais_indices": [
+              6,
+              7,
+              8
+            ]
+          }
+        ]
+      },
+      "choix": [
+        {
+          "phrase": {
+            "arabe": "راسي، و فيا سخانة.",
+            "latin": "rasi, w fiya s5ana.",
+            "francais": "La tête, et j’ai de la fièvre.",
+            "audio": null,
+            "segments": [
+              {
+                "arabe": "راسي",
+                "latin": "rasi",
+                "mot_id": "a1-09-ras",
+                "nature": "nom",
+                "parties": [
+                  {
+                    "latin": "ras",
+                    "arabe": "راس",
+                    "role": "radical"
+                  },
+                  {
+                    "latin": "i",
+                    "arabe": "ي",
+                    "role": "pronom",
+                    "nature": "pronom"
+                  }
+                ],
+                "glose": "ma tête",
+                "francais_indices": [
+                  0,
+                  1
+                ]
+              },
+              {
+                "arabe": "و",
+                "latin": "w",
+                "mot_id": "a1-01-w",
+                "nature": "connecteur",
+                "glose": "et",
+                "francais_indices": [
+                  2
+                ]
+              },
+              {
+                "arabe": "فيا",
+                "latin": "fiya",
+                "mot_id": "a1-01-f",
+                "nature": "preposition",
+                "parties": [
+                  {
+                    "latin": "f",
+                    "arabe": "ف",
+                    "role": "preposition",
+                    "nature": "preposition"
+                  },
+                  {
+                    "latin": "iya",
+                    "arabe": "يا",
+                    "role": "pronom",
+                    "nature": "pronom"
+                  }
+                ],
+                "glose": "en moi : j’ai",
+                "francais_indices": [
+                  3,
+                  4
+                ]
+              },
+              {
+                "arabe": "سخانة",
+                "latin": "s5ana",
+                "mot_id": "a1-09-s5ana",
+                "nature": "nom",
+                "glose": "fièvre",
+                "francais_indices": [
+                  5,
+                  6,
+                  7
+                ]
+              }
+            ]
+          },
+          "suivant": "allergie"
+        },
+        {
+          "phrase": {
+            "arabe": "والو.",
+            "latin": "walou.",
+            "francais": "Rien.",
+            "audio": null,
+            "segments": [
+              {
+                "arabe": "والو",
+                "latin": "walou",
+                "mot_id": null,
+                "nature": "pronom",
+                "glose": "rien",
+                "francais_indices": [
+                  0
+                ]
+              }
+            ]
+          },
+          "suivant": "fin-rien"
+        }
+      ],
+      "fin": null
+    },
+    {
+      "id": "allergie",
+      "personnage": "Nadia",
+      "replique": {
+        "arabe": "واش عندك شي حساسية؟",
+        "latin": "wach 3endek chi 7essasiya?",
+        "francais": "Est-ce que tu as une allergie ?",
+        "audio": "a1-09/ecoute-20.mp3",
+        "segments": [
+          {
+            "arabe": "واش",
+            "latin": "wach",
+            "mot_id": "a1-01-wach",
+            "nature": "interrogatif",
+            "glose": "est-ce que",
+            "francais_indices": [
+              0,
+              1
+            ]
+          },
+          {
+            "arabe": "عندك",
+            "latin": "3endek",
+            "mot_id": "a1-02-3endi",
+            "nature": "expression",
+            "parties": [
+              {
+                "latin": "3end",
+                "arabe": "عند",
+                "role": "radical"
+              },
+              {
+                "latin": "ek",
+                "arabe": "ك",
+                "role": "pronom"
+              }
+            ],
+            "glose": "tu as",
+            "francais_indices": [
+              2,
+              3
+            ]
+          },
+          {
+            "arabe": "شي",
+            "latin": "chi",
+            "mot_id": null,
+            "nature": "article",
+            "glose": "un certain, du",
+            "francais_indices": []
+          },
+          {
+            "arabe": "حساسية",
+            "latin": "7essasiya",
+            "mot_id": "a1-09-7essasiya",
+            "nature": "nom",
+            "glose": "allergie",
+            "francais_indices": [
+              4,
+              5
+            ]
+          }
+        ]
+      },
+      "choix": [
+        {
+          "phrase": {
+            "arabe": "إيه، عندي حساسية من لاسبيرين.",
+            "latin": "iyeh, 3endi 7essasiya men laspirin.",
+            "francais": "Oui, je suis allergique à l’aspirine.",
+            "audio": null,
+            "segments": [
+              {
+                "arabe": "إيه",
+                "latin": "iyeh",
+                "mot_id": "a1-01-iyeh",
+                "nature": "expression",
+                "glose": "oui",
+                "francais_indices": [
+                  0
+                ]
+              },
+              {
+                "arabe": "عندي",
+                "latin": "3endi",
+                "mot_id": "a1-02-3endi",
+                "nature": "expression",
+                "parties": [
+                  {
+                    "latin": "3end",
+                    "arabe": "عند",
+                    "role": "radical"
+                  },
+                  {
+                    "latin": "i",
+                    "arabe": "ي",
+                    "role": "pronom"
+                  }
+                ],
+                "glose": "j’ai",
+                "francais_indices": [
+                  1,
+                  2
+                ]
+              },
+              {
+                "arabe": "حساسية",
+                "latin": "7essasiya",
+                "mot_id": "a1-09-7essasiya",
+                "nature": "nom",
+                "glose": "allergie",
+                "francais_indices": [
+                  3
+                ]
+              },
+              {
+                "arabe": "من",
+                "latin": "men",
+                "mot_id": "a1-01-men",
+                "nature": "preposition",
+                "glose": "de",
+                "francais_indices": []
+              },
+              {
+                "arabe": "لاسبيرين",
+                "latin": "laspirin",
+                "mot_id": null,
+                "nature": "nom",
+                "glose": "l’aspirine",
+                "francais_indices": [
+                  4,
+                  5,
+                  6
+                ]
+              }
+            ]
+          },
+          "suivant": "dose"
+        },
+        {
+          "phrase": {
+            "arabe": "لا، ما عنديش.",
+            "latin": "lla, ma 3endich.",
+            "francais": "Non, je n’en ai pas.",
+            "audio": null,
+            "segments": [
+              {
+                "arabe": "لا",
+                "latin": "lla",
+                "mot_id": "a1-01-lla",
+                "nature": "expression",
+                "glose": "non",
+                "francais_indices": [
+                  0
+                ]
+              },
+              {
+                "arabe": "ما عنديش",
+                "latin": "ma 3endich",
+                "mot_id": "a1-02-3endi",
+                "nature": "negation",
+                "glose": "je n’ai pas",
+                "francais_indices": [
+                  1,
+                  2,
+                  3,
+                  4,
+                  5
+                ]
+              }
+            ]
+          },
+          "suivant": "fin-allergie"
+        }
+      ],
+      "fin": null
+    },
+    {
+      "id": "dose",
+      "personnage": "Nadia",
+      "replique": {
+        "arabe": "واخا. خود هاد الدوا، جوج مرّات فنهار.",
+        "latin": "wa5a. 5oud had ddwa, jouj merrat fnhar.",
+        "francais": "D’accord. Prends ce médicament, deux fois par jour.",
+        "audio": null,
+        "segments": [
+          {
+            "arabe": "واخا",
+            "latin": "wa5a",
+            "mot_id": "a1-03-wa5a",
+            "nature": "expression",
+            "glose": "d’accord",
+            "francais_indices": [
+              0,
+              1
+            ]
+          },
+          {
+            "arabe": "خود",
+            "latin": "5oud",
+            "mot_id": "a1-09-5da",
+            "nature": "verbe",
+            "glose": "prends",
+            "francais_indices": [
+              2
+            ]
+          },
+          {
+            "arabe": "هاد",
+            "latin": "had",
+            "mot_id": null,
+            "nature": "pronom",
+            "glose": "ce, cette",
+            "francais_indices": [
+              3
+            ]
+          },
+          {
+            "arabe": "الدوا",
+            "latin": "ddwa",
+            "mot_id": "a1-09-dwa",
+            "nature": "nom",
+            "parties": [
+              {
+                "latin": "d",
+                "arabe": "ال",
+                "role": "article"
+              },
+              {
+                "latin": "dwa",
+                "arabe": "دوا",
+                "role": "radical"
+              }
+            ],
+            "glose": "le médicament",
+            "francais_indices": [
+              4
+            ]
+          },
+          {
+            "arabe": "جوج",
+            "latin": "jouj",
+            "mot_id": "a1-04-jouj",
+            "nature": "nombre",
+            "glose": "deux",
+            "francais_indices": [
+              5
+            ]
+          },
+          {
+            "arabe": "مرّات",
+            "latin": "merrat",
+            "mot_id": "a1-09-merra",
+            "nature": "nom",
+            "glose": "fois",
+            "francais_indices": [
+              6
+            ]
+          },
+          {
+            "arabe": "فنهار",
+            "latin": "fnhar",
+            "mot_id": "a1-06-nhar",
+            "nature": "nom",
+            "parties": [
+              {
+                "latin": "f",
+                "arabe": "ف",
+                "role": "preposition",
+                "nature": "preposition",
+                "francais_indices": [
+                  7
+                ]
+              },
+              {
+                "latin": "nhar",
+                "arabe": "نهار",
+                "role": "radical"
+              }
+            ],
+            "glose": "par jour",
+            "francais_indices": [
+              7,
+              8
+            ]
+          }
+        ]
+      },
+      "choix": [
+        {
+          "phrase": {
+            "arabe": "مرّة فالصباح، و مرّة فالليل؟",
+            "latin": "merra fSSba7, w merra fllil?",
+            "francais": "Une fois le matin, et une fois le soir ?",
+            "audio": null,
+            "segments": [
+              {
+                "arabe": "مرّة",
+                "latin": "merra",
+                "mot_id": "a1-09-merra",
+                "nature": "nom",
+                "glose": "une fois",
+                "francais_indices": [
+                  0,
+                  1
+                ]
+              },
+              {
+                "arabe": "فالصباح",
+                "latin": "fSSba7",
+                "mot_id": "a1-06-sba7",
+                "nature": "nom",
+                "parties": [
+                  {
+                    "latin": "f",
+                    "arabe": "ف",
+                    "role": "preposition",
+                    "nature": "preposition"
+                  },
+                  {
+                    "latin": "S",
+                    "arabe": "ال",
+                    "role": "article"
+                  },
+                  {
+                    "latin": "Sba7",
+                    "arabe": "صباح",
+                    "role": "radical"
+                  }
+                ],
+                "glose": "le matin",
+                "francais_indices": [
+                  2,
+                  3
+                ]
+              },
+              {
+                "arabe": "و",
+                "latin": "w",
+                "mot_id": "a1-01-w",
+                "nature": "connecteur",
+                "glose": "et",
+                "francais_indices": [
+                  4
+                ]
+              },
+              {
+                "arabe": "مرّة",
+                "latin": "merra",
+                "mot_id": "a1-09-merra",
+                "nature": "nom",
+                "glose": "une fois",
+                "francais_indices": [
+                  5,
+                  6
+                ]
+              },
+              {
+                "arabe": "فالليل",
+                "latin": "fllil",
+                "mot_id": "a1-06-lil",
+                "nature": "nom",
+                "parties": [
+                  {
+                    "latin": "f",
+                    "arabe": "ف",
+                    "role": "preposition",
+                    "nature": "preposition"
+                  },
+                  {
+                    "latin": "l",
+                    "arabe": "ال",
+                    "role": "article"
+                  },
+                  {
+                    "latin": "lil",
+                    "arabe": "ليل",
+                    "role": "radical"
+                  }
+                ],
+                "glose": "la nuit, le soir",
+                "francais_indices": [
+                  7,
+                  8
+                ]
+              }
+            ]
+          },
+          "suivant": "fin-reussie"
+        },
+        {
+          "phrase": {
+            "arabe": "واش ناخد كولشي دابا؟",
+            "latin": "wach na5oud koulchi daba?",
+            "francais": "Est-ce que je prends tout maintenant ?",
+            "audio": null,
+            "segments": [
+              {
+                "arabe": "واش",
+                "latin": "wach",
+                "mot_id": "a1-01-wach",
+                "nature": "interrogatif",
+                "glose": "est-ce que",
+                "francais_indices": [
+                  0,
+                  1
+                ]
+              },
+              {
+                "arabe": "ناخد",
+                "latin": "na5oud",
+                "mot_id": "a1-09-5da",
+                "nature": "verbe",
+                "parties": [
+                  {
+                    "latin": "n",
+                    "arabe": "ن",
+                    "role": "prefixe"
+                  },
+                  {
+                    "latin": "a5oud",
+                    "arabe": "اخد",
+                    "role": "radical"
+                  }
+                ],
+                "glose": "prendre, avec « je »",
+                "francais_indices": [
+                  2,
+                  3
+                ]
+              },
+              {
+                "arabe": "كولشي",
+                "latin": "koulchi",
+                "mot_id": "a1-07-koulchi",
+                "nature": "pronom",
+                "glose": "tout",
+                "francais_indices": [
+                  4
+                ]
+              },
+              {
+                "arabe": "دابا",
+                "latin": "daba",
+                "mot_id": "a1-02-daba",
+                "nature": "adverbe",
+                "glose": "maintenant",
+                "francais_indices": [
+                  5
+                ]
+              }
+            ]
+          },
+          "suivant": "rappel"
+        }
+      ],
+      "fin": null
+    },
+    {
+      "id": "rappel",
+      "personnage": "Nadia",
+      "replique": {
+        "arabe": "لا! مرّة فالصباح، و مرّة فالليل.",
+        "latin": "lla! merra fSSba7, w merra fllil.",
+        "francais": "Non ! Une fois le matin, et une fois le soir.",
+        "audio": null,
+        "segments": [
+          {
+            "arabe": "لا",
+            "latin": "lla",
+            "mot_id": "a1-01-lla",
+            "nature": "expression",
+            "glose": "non",
+            "francais_indices": [
+              0
+            ]
+          },
+          {
+            "arabe": "مرّة",
+            "latin": "merra",
+            "mot_id": "a1-09-merra",
+            "nature": "nom",
+            "glose": "une fois",
+            "francais_indices": [
+              1,
+              2
+            ]
+          },
+          {
+            "arabe": "فالصباح",
+            "latin": "fSSba7",
+            "mot_id": "a1-06-sba7",
+            "nature": "nom",
+            "parties": [
+              {
+                "latin": "f",
+                "arabe": "ف",
+                "role": "preposition",
+                "nature": "preposition"
+              },
+              {
+                "latin": "S",
+                "arabe": "ال",
+                "role": "article"
+              },
+              {
+                "latin": "Sba7",
+                "arabe": "صباح",
+                "role": "radical"
+              }
+            ],
+            "glose": "le matin",
+            "francais_indices": [
+              3,
+              4
+            ]
+          },
+          {
+            "arabe": "و",
+            "latin": "w",
+            "mot_id": "a1-01-w",
+            "nature": "connecteur",
+            "glose": "et",
+            "francais_indices": [
+              5
+            ]
+          },
+          {
+            "arabe": "مرّة",
+            "latin": "merra",
+            "mot_id": "a1-09-merra",
+            "nature": "nom",
+            "glose": "une fois",
+            "francais_indices": [
+              6,
+              7
+            ]
+          },
+          {
+            "arabe": "فالليل",
+            "latin": "fllil",
+            "mot_id": "a1-06-lil",
+            "nature": "nom",
+            "parties": [
+              {
+                "latin": "f",
+                "arabe": "ف",
+                "role": "preposition",
+                "nature": "preposition"
+              },
+              {
+                "latin": "l",
+                "arabe": "ال",
+                "role": "article"
+              },
+              {
+                "latin": "lil",
+                "arabe": "ليل",
+                "role": "radical"
+              }
+            ],
+            "glose": "la nuit, le soir",
+            "francais_indices": [
+              8,
+              9
+            ]
+          }
+        ]
+      },
+      "choix": [
+        {
+          "phrase": {
+            "arabe": "واخا، جوج مرّات. شكرا!",
+            "latin": "wa5a, jouj merrat. choukran!",
+            "francais": "D’accord, deux fois. Merci !",
+            "audio": null,
+            "segments": [
+              {
+                "arabe": "واخا",
+                "latin": "wa5a",
+                "mot_id": "a1-03-wa5a",
+                "nature": "expression",
+                "glose": "d’accord",
+                "francais_indices": [
+                  0,
+                  1
+                ]
+              },
+              {
+                "arabe": "جوج",
+                "latin": "jouj",
+                "mot_id": "a1-04-jouj",
+                "nature": "nombre",
+                "glose": "deux",
+                "francais_indices": [
+                  2
+                ]
+              },
+              {
+                "arabe": "مرّات",
+                "latin": "merrat",
+                "mot_id": "a1-09-merra",
+                "nature": "nom",
+                "glose": "fois",
+                "francais_indices": [
+                  3
+                ]
+              },
+              {
+                "arabe": "شكرا",
+                "latin": "choukran",
+                "mot_id": "a1-01-choukran",
+                "nature": "expression",
+                "glose": "merci",
+                "francais_indices": [
+                  4
+                ]
+              }
+            ]
+          },
+          "suivant": "fin-reussie"
+        }
+      ],
+      "fin": null
+    },
+    {
+      "id": "fin-reussie",
+      "personnage": "Nadia",
+      "replique": {
+        "arabe": "مزيان. من بعد الماكلة. الله يشافيك!",
+        "latin": "mezyan. men be3d lmakla. llah ychafik!",
+        "francais": "Bien. Après le repas. Bon rétablissement !",
+        "audio": null,
+        "segments": [
+          {
+            "arabe": "مزيان",
+            "latin": "mezyan",
+            "mot_id": "a1-01-mezyan",
+            "nature": "adverbe",
+            "glose": "bien",
+            "francais_indices": [
+              0
+            ]
+          },
+          {
+            "arabe": "من بعد",
+            "latin": "men be3d",
+            "mot_id": "a1-05-men-be3d",
+            "nature": "adverbe",
+            "glose": "après, ensuite",
+            "francais_indices": [
+              1
+            ]
+          },
+          {
+            "arabe": "الماكلة",
+            "latin": "lmakla",
+            "mot_id": "a1-08-makla",
+            "nature": "nom",
+            "parties": [
+              {
+                "latin": "l",
+                "arabe": "ال",
+                "role": "article"
+              },
+              {
+                "latin": "makla",
+                "arabe": "ماكلة",
+                "role": "radical"
+              }
+            ],
+            "glose": "la nourriture, le repas",
+            "francais_indices": [
+              2,
+              3
+            ]
+          },
+          {
+            "arabe": "الله يشافيك",
+            "latin": "llah ychafik",
+            "mot_id": "a1-09-ychafik",
+            "nature": "expression",
+            "glose": "bon rétablissement",
+            "francais_indices": [
+              4,
+              5
+            ]
+          }
+        ]
+      },
+      "choix": [],
+      "fin": {
+        "type": "reussie",
+        "explication": "Nadia sait où tu as mal et connaît ton allergie. Tu prends le médicament deux fois par jour, après le repas."
+      }
+    },
+    {
+      "id": "fin-allergie",
+      "personnage": "Nadia",
+      "replique": {
+        "arabe": "مزيان. خود لاسبيرين.",
+        "latin": "mezyan. 5oud laspirin.",
+        "francais": "Bien. Prends de l’aspirine.",
+        "audio": null,
+        "segments": [
+          {
+            "arabe": "مزيان",
+            "latin": "mezyan",
+            "mot_id": "a1-01-mezyan",
+            "nature": "adverbe",
+            "glose": "bien",
+            "francais_indices": [
+              0
+            ]
+          },
+          {
+            "arabe": "خود",
+            "latin": "5oud",
+            "mot_id": "a1-09-5da",
+            "nature": "verbe",
+            "glose": "prends",
+            "francais_indices": [
+              1
+            ]
+          },
+          {
+            "arabe": "لاسبيرين",
+            "latin": "laspirin",
+            "mot_id": null,
+            "nature": "nom",
+            "glose": "l’aspirine",
+            "francais_indices": [
+              2,
+              3,
+              4
+            ]
+          }
+        ]
+      },
+      "choix": [],
+      "fin": {
+        "type": "maladroite",
+        "explication": "Tu es allergique à l’aspirine, mais Nadia ne le sait pas. Dis-le : « 3endi 7essasiya men laspirin »."
+      }
+    },
+    {
+      "id": "fin-rien",
+      "personnage": "Nadia",
+      "replique": {
+        "arabe": "والو؟ بسلامة!",
+        "latin": "walou? bslama!",
+        "francais": "Rien ? Au revoir !",
+        "audio": null,
+        "segments": [
+          {
+            "arabe": "والو",
+            "latin": "walou",
+            "mot_id": null,
+            "nature": "pronom",
+            "glose": "rien",
+            "francais_indices": [
+              0
+            ]
+          },
+          {
+            "arabe": "بسلامة",
+            "latin": "bslama",
+            "mot_id": "a1-01-bslama",
+            "nature": "expression",
+            "glose": "au revoir",
+            "francais_indices": [
+              1,
+              2
+            ]
+          }
+        ]
+      },
+      "choix": [],
+      "fin": {
+        "type": "maladroite",
+        "explication": "Sans savoir où tu as mal, Nadia ne peut pas t’aider. Dis « rasi kayDerrni »."
+      }
+    }
+  ],
+  "source": {
+    "type": "modele",
+    "ref": null
+  },
+  "doute": null,
+  "review_status": "a_relire"
+}
