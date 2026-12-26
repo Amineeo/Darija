@@ -1,15 +1,15 @@
 # Recette (Phase 10, 26 décembre 2026)
 
-Les 23 critères de la section 18 de `SPEC.md`. « Navigateur » veut dire Chromium en taille de téléphone : **aucun iPhone n'a servi**. Ce que seul un iPhone peut prouver est marqué « non vérifié ».
+Les 23 critères de la section 18 de `SPEC.md`. « Navigateur » veut dire Chromium en taille de téléphone : aucun iPhone n'a servi en session cloud. « iPhone » veut dire les essais faits par l'utilisateur sur le sien le 26 décembre 2026 : **tout est OK**.
 
 | # | Critère | Résultat | Preuve |
 |---|---|---|---|
 | 1 | Installation propre | Vérifié | dépôt cloné à neuf, `npm ci`, `npm run verifier` réussi |
-| 2 | Mode avion | Vérifié dans le navigateur ; **iPhone non vérifié** | 8 unités jouées et 30 écrans rechargés, réseau coupé ; installation et mode avion réels non essayés |
-| 3 | Une main, 360 px, reprise, mode silencieux | Vérifié dans le navigateur ; **une main non vérifiée** | aucun défilement horizontal à 360 px, y compris en « Très grande » ; reprise à la même question, hors ligne ; `phase7.test.ts` pour le mode silencieux |
+| 2 | Mode avion | Vérifié, navigateur et iPhone | 8 unités jouées et 30 écrans rechargés, réseau coupé ; installation et mode avion réels : essais 1 et 2 |
+| 3 | Une main, 360 px, reprise, mode silencieux | Vérifié, navigateur et iPhone | aucun défilement horizontal à 360 px, y compris en « Très grande » ; reprise à la même question, hors ligne ; `phase7.test.ts` pour le mode silencieux ; à une main, reprise et mode silencieux réels : essais 2, 3 et 5 |
 | 4 | Deux cartes par mot, tests de la section 9 | Vérifié | `journal`, `fsrs`, `file`, `matiere`, `donnees` (`.test.ts`) |
 | 5 | Simulation de 180 jours | Vérifié | `simulation.test.ts` |
-| 6 | Sauvegarde, effacement, restauration | Vérifié | `donnees.test.ts` : état identique ; **partage vers Fichiers sur iPhone non vérifié** |
+| 6 | Sauvegarde, effacement, restauration | Vérifié | `donnees.test.ts` : état identique ; sauvegarde dans Fichiers et choix du fichier sur iPhone : essai 6 |
 | 7 | Mise à jour sans perte | Vérifié dans le navigateur | de la version en ligne à celle-ci : 2 138 réponses et 356 cartes identiques, séance reprise hors ligne ; sauvegardes des Phases 3, 5 et 7 relues par les tests |
 | 8 | 79 % ferme, 80 % ouvre | Vérifié | `phase4.test.ts` |
 | 9 | Correction tolérante | Vérifié | `comparer.test.ts` : 58 tests, paires d'une seule consonne comprises |
@@ -39,7 +39,9 @@ Les 23 critères de la section 18 de `SPEC.md`. « Navigateur » veut dire Chrom
 - Titres mal emboîtés sur les pages de notion, pour un lecteur d'écran.
 - Des tests justes échouaient quand la machine était chargée.
 
-## À essayer sur l'iPhone
+## Essais sur l'iPhone
+Faits par l'utilisateur le 26 décembre 2026 : tout est OK.
+
 1. Installer depuis Safari, ouvrir depuis l'icône.
 2. Mode avion, puis une séance entière, à une main.
 3. Fermer au milieu d'une question, rouvrir : même question.

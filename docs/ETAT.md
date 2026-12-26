@@ -1,6 +1,6 @@
 # État du projet
 
-**Phase 10 (recette) fusionnée dans `main` le 26 décembre 2026, avec l'accord de l'utilisateur ; essais sur son iPhone à faire.** Preuves critère par critère et essais à faire sur l'iPhone : `docs/RECETTE.md`. La Phase 9 (tuteur IA) est écartée pour l'instant, à la demande de l'utilisateur. Application en ligne : https://amineeo.github.io/Darija/
+**Phase 10 (recette) fusionnée dans `main` le 26 décembre 2026, avec l'accord de l'utilisateur, et en ligne ; essais sur son iPhone faits le même jour, tout est OK.** Preuves critère par critère et essais : `docs/RECETTE.md`. **La justesse du darija reste non vérifiée** : aucun locuteur n'a relu le contenu. La Phase 9 (tuteur IA) est écartée pour l'instant, à la demande de l'utilisateur. Application en ligne : https://amineeo.github.io/Darija/
 
 **Les versions 1 et 2 de la base sont figées** : l'utilisateur y a sa vraie progression. Tout changement de `src/donnees/base.ts` ajoute une version et un test de migration.
 
@@ -60,8 +60,7 @@
   - `TAILLE="Très grande"` devant `node scripts/parcours.ts` joue une unité avec ce réglage.
 
 ## Reste
-- Essais sur l'iPhone : liste dans `docs/RECETTE.md`.
-- Phase 9 seulement si l'utilisateur la demande. Contenu suivant : unités A2.
+- Phase 9 seulement si l'utilisateur la demande. Contenu suivant : unités A1 9 à 16, puis les unités A2.
 - Textes sans enregistrement : `docs/AUDIO_MANQUANT.md`. Surtout les dialogues, les textes et les phrases de leçon.
 
 ## Commandes citées dans CLAUDE.md mais pas encore créées
@@ -72,7 +71,7 @@
 - Le test de positionnement grandira avec les unités : `src/domaine/positionnement.ts` garde 15 à 25 questions jusqu'à 16 unités, vérifié par un test.
 - Source de Pages remise sur « GitHub Actions » le 26 décembre 2026. Si une exécution « pages build and deployment » réapparaît après une fusion, le réglage est à refaire : elle peut écraser l'application.
 - Réglages GitHub Pages qui ont débloqué la publication : `INSTALLATION.md`, section 2.
-- Partage et choix d'un fichier, installation, impression, mode avion, son et micro non essayés sur iPhone : seul Chromium est disponible en session cloud.
+- Installation, mode avion, reprise, son, micro, mode silencieux, sauvegarde et choix d'un fichier essayés sur iPhone par l'utilisateur le 26 décembre 2026 : OK. L'impression n'était pas dans la liste. En session cloud, seul Chromium est disponible.
 - Formes incertaines : écartées, ou gardées avec une courte note visible. Le champ `doute` reste dans les fichiers.
 - `content/essais.json` ne sert qu'à la page des composants : jamais proposé à l'étude.
 - Ouvrir directement Parcours ou une unité, sans cache, reste sous 90 en performance (83 à 85) : ces écrans attendent tout le contenu. Une fois l'application installée, tout vient du téléphone.
