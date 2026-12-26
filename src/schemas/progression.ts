@@ -164,17 +164,21 @@ export const Evenement = z.discriminatedUnion('type', [
   z.object({ ...base, type: z.literal('demande'), sorte: z.enum(['mot', 'verbe']), element_id: IdContenu }).strict(),
   /** « Signaler une erreur » sur un mot, un verbe ou une phrase du contenu. */
   z.object({ ...base, type: z.literal('erreur_contenu'), contenu_id: IdContenu, motif: MotifErreur, note: z.string().max(NOTE_MAX).nullable() }).strict(),
+  /** Phrase répétée à voix haute, jugée par l'utilisateur lui-même : aucune carte n'en dépend. */
+  z
+    .object({ ...base, type: z.literal('oral'), seance_id: z.string().min(1), phrase_id: IdContenu, reussi: z.boolean(), duree_ms: z.int().min(0).max(DUREE_MAX_MS) })
+    .strict(),
   z.object({ ...base, type: z.literal('annulation'), reponse_id: z.string().min(1) }).strict(),
   z.object({ ...base, type: z.literal('reglages'), reglages: Reglages }).strict(),
 ]);
 
-/** 2 : bilans d'unité et défis (Phase 4). 3 : lectures, demandes et erreurs signalées (Phase 6). Les versions précédentes se lisent telles quelles. */
-export const VERSION_SAUVEGARDE = 3;
+/** 2 : bilans d'unité et défis (Phase 4). 3 : lectures, demandes et erreurs signalées (Phase 6). 4 : oral (Phase 7). Les versions précédentes se lisent telles quelles. */
+export const VERSION_SAUVEGARDE = 4;
 /** Les cartes n'y figurent pas : elles se reconstituent exactement depuis le journal. */
 export const Sauvegarde = z
   .object({
     application: z.literal('darija'),
-    schema_version: z.union([z.literal(1), z.literal(2), z.literal(VERSION_SAUVEGARDE)]),
+    schema_version: z.union([z.literal(1), z.literal(2), z.literal(3), z.literal(VERSION_SAUVEGARDE)]),
     exporte_le: Instant,
     reglages: Reglages,
     journal: z.array(Evenement),

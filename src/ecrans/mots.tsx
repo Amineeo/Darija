@@ -1,5 +1,5 @@
 import { useCallback, useEffect, useRef, useState } from 'react';
-import { accessible } from '../domaine/contenu.ts';
+import { accessible, entendreMot } from '../domaine/contenu.ts';
 import { typographier } from '../domaine/phrase.ts';
 import { demanderRevision, lireEntree, signalerErreur, type EtatEntree } from '../donnees/lecture.ts';
 import { NOTE_MAX, type MotifErreur, type Mot, type Phrase, type Segment, type Verbe } from '../schemas/index.ts';
@@ -7,6 +7,7 @@ import { Bouton } from '../ui/composants/Bouton.tsx';
 import { Icone } from '../ui/composants/Icone.tsx';
 import { FicheMot } from '../ui/composants/Panneaux.tsx';
 import { Bulle, PhraseColoree } from '../ui/composants/Phrase.tsx';
+import { AvecSon } from '../ui/composants/Son.tsx';
 import { ChampTexte, Segments } from '../ui/composants/Saisies.tsx';
 import { useOutils } from '../ui/contexte.ts';
 
@@ -19,6 +20,19 @@ export interface CibleMot {
   /** Mot touché dans une phrase : son sens dans cette phrase prime. */
   segment?: Segment;
   phrase_id?: string;
+}
+
+/** Phrases réelles où le mot s'entend. */
+function Entendre({ id, sauf }: { id: string; sauf?: Phrase }) {
+  const { contenu, reglages } = useOutils();
+  const phrases = entendreMot(contenu, id).filter(([, p]) => p.latin !== sauf?.latin);
+  if (phrases.length === 0) return null;
+  return (
+    <div>
+      <h3 className="font-semibold">{sauf?.audio ? 'Entendre dans d’autres phrases' : 'Entendre dans une phrase'}</h3>
+      <div className="mt-1 space-y-3">{phrases.map(([cle, p]) => <AvecSon key={cle} phrase={p}><PhraseColoree phrase={p} vue={reglages.vue} /></AvecSon>)}</div>
+    </div>
+  );
 }
 
 function Details({ mot, verbe, onVoir }: { mot: Mot | undefined; verbe: Verbe | undefined; onVoir: (id: string) => void }) {
@@ -36,7 +50,8 @@ function Details({ mot, verbe, onVoir }: { mot: Mot | undefined; verbe: Verbe | 
   return (
     <div className="mt-3 space-y-3">
       {verbe && <p className="text-petit text-doux">{verbe.latin} : forme de référence, au passé, avec « il ».</p>}
-      {exemple && <div className="rounded-moyen bg-fond p-4"><PhraseColoree phrase={exemple} vue={reglages.vue} /></div>}
+      {exemple && <div className="rounded-moyen bg-fond p-4"><AvecSon phrase={exemple}><PhraseColoree phrase={exemple} vue={reglages.vue} /></AvecSon></div>}
+      {(mot ?? verbe) && <Entendre id={(mot ?? verbe)?.id ?? ''} {...(exemple ? { sauf: exemple } : {})} />}
       {mot?.pluriel && (
         <p className="flex flex-wrap items-baseline gap-x-3"><span className="font-semibold">Pluriel</span><span lang="ary-Latn" className="text-latin">{mot.pluriel.latin}</span><span lang="ary" dir="rtl" className="font-arabe text-arabe">{mot.pluriel.arabe}</span></p>
       )}
@@ -144,13 +159,13 @@ export function Phrases({ phrases, francais, personnages }: { phrases: readonly 
     if (bas && bas > window.innerHeight / 2) window.scrollBy({ top: bas - window.innerHeight * 0.4 });
   }, [choix]);
   const ligne = ({ id, phrase }: { id: string; phrase: Phrase }) => (
-    <PhraseColoree
+    <AvecSon phrase={phrase}><PhraseColoree
       phrase={phrase}
       vue={reglages.vue}
       francais={francais}
       choisi={choix?.id === id ? choix.i : null}
       onMot={(i) => { const segment = phrase.segments[i]; if (segment) setChoix({ id, i, segment }); }}
-    />
+    /></AvecSon>
   );
   const mot_id = choix?.segment.mot_id;
   return (

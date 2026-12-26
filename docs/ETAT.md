@@ -1,8 +1,8 @@
 # État du projet
 
-**Unités 7 et 8 validées par l'utilisateur et fusionnées dans `main` le 26 décembre 2026**, comme l'unité 6. Prochaine action : Phase 7 (section 16 de `SPEC.md`). Application en ligne : https://amineeo.github.io/Darija/
+**Phase 7 (audio) terminée sur la branche `claude/festive-gauss-qggyub`, à valider par l'utilisateur avant fusion.** Unités 1 à 8 en ligne. Ensuite : Phase 8 (section 16 de `SPEC.md`). Application en ligne : https://amineeo.github.io/Darija/
 
-**La version 1 de la base est figée** : l'utilisateur y a sa vraie progression. Tout changement de `src/donnees/base.ts` ajoute une version et un test de migration.
+**Les versions 1 et 2 de la base sont figées** : l'utilisateur y a sa vraie progression. Tout changement de `src/donnees/base.ts` ajoute une version et un test de migration.
 
 ## Fait
 - Phases 0, 1, 1 bis, 2, 3 et 4 validées et fusionnées.
@@ -40,25 +40,32 @@
 - `tests/phase5.json` : progression fictive écrite par la version en ligne avant la Phase 6. Ne pas la régénérer.
 - Unité 6 « L'heure et les jours » : 30 mots, 2 verbes (`sala`, `tla9a`), 3 fiches, 5 leçons, 55 exercices, dialogue, texte, mise en situation ; contrôlée par `relecteur-darija`, corrections faites.
 - Unité 7 « La maison » : 30 mots, 2 verbes (`sken`, `7ell`), 3 fiches, 5 leçons, 55 exercices. Unité 8 « La nourriture » : 30 mots, 2 verbes (`fTer`, `Tiyyeb`), 3 fiches, 5 leçons, 54 exercices. Chacune : dialogue, texte, mise en situation ; contrôlée par `relecteur-darija`, corrections faites.
+- Phase 7, base en version 2 (une table de plus), sauvegarde en version 4, les précédentes se lisent :
+  - 245 enregistrements de DODa-audio, dont 204 phrases d'écoute ajoutées (`ecoute.json`) ; 2,2 Mo en tout ;
+  - exercices d'écoute, dictée corrigée mot par mot, répétition à voix haute avec comparaison ; aucun en mode silencieux ;
+  - écran « Écouter » par unité, boutons d'écoute partout où un son existe, « Entendre dans une phrase » sur la fiche de mot ;
+  - sons gardés hors ligne par unité, place affichée, suppression possible ;
+  - écran « Enregistrer une voix » dans Moi, archive reprise par `npm run audio:import`.
 
 ## Reste
-- Phases 7 à 10 (section 16 de `SPEC.md`).
+- Phases 8 à 10 (section 16 de `SPEC.md`).
 - Dirhams, étoiles, niveaux, badges et récompense des quêtes : Phase 8.
-- Exercices d'écoute, de dictée et d'oral : Phase 7, avec l'audio.
+- Textes sans enregistrement : `docs/AUDIO_MANQUANT.md`. Surtout les dialogues, les textes et les phrases de leçon.
 
 ## Commandes citées dans CLAUDE.md mais pas encore créées
 - `relecture:export` et `relecture:import` : reportées sans date.
-- `audio:import` : Phase 7. `bilan` : Phase 8.
+- `bilan` : Phase 8.
 
 ## Points connus
 - Source de Pages remise sur « GitHub Actions » le 26 décembre 2026. Si une exécution « pages build and deployment » réapparaît après une fusion, le réglage est à refaire : elle peut écraser l'application.
 - Réglages GitHub Pages qui ont débloqué la publication : `INSTALLATION.md`, section 2.
-- Partage et choix d'un fichier, installation, impression et mode avion non essayés sur iPhone : seul Chromium est disponible en session cloud.
+- Partage et choix d'un fichier, installation, impression, mode avion, son et micro non essayés sur iPhone : seul Chromium est disponible en session cloud.
 - Formes incertaines : écartées, ou gardées avec une courte note visible. Le champ `doute` reste dans les fichiers.
 - `content/essais.json` ne sert qu'à la page des composants : jamais proposé à l'étude.
 - Tout le contenu est chargé au démarrage (365 ko compressés pour 5 unités) : à charger à la demande quand il gênera.
 - `sources/` disparaît avec la machine : `npm run sources:telecharger`.
-- Hugging Face est bloqué dans l'environnement cloud (utile en Phase 7 seulement).
+- Hugging Face est accessible dans l'environnement cloud « Darija », avec un jeton enregistré comme secret réseau ; pas dans les autres.
+- Personne n'a écouté les enregistrements : voir `SOURCES.md`. Un fichier remplacé sous le même nom reste dans l'ancienne version sur le téléphone jusqu'à « Libérer la place ».
 - Une sauvegarde faite après la Phase 4 (version 2) ne s'ouvre pas dans une version antérieure ; l'inverse fonctionne.
 - Ne pas lancer deux `npm run parcours` à la fois. Pour jouer plusieurs unités ensemble : construire une fois (`npx vite build`), puis `PORT=… node scripts/parcours.ts <dossier> <unité>` avec un port différent pour chacune.
 - Fermer l'application pendant les questions d'une lecture fait recommencer cette lecture (2 ou 3 questions).

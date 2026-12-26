@@ -7,6 +7,7 @@ import { ENCADRES, type Etape, type FormeVerbale, type Lecon, type Mot, type Ver
 import { Bouton } from '../ui/composants/Bouton.tsx';
 import { ChoixVue, Legende, PhraseColoree } from '../ui/composants/Phrase.tsx';
 import { Choix } from '../ui/composants/Saisies.tsx';
+import { AvecSon } from '../ui/composants/Son.tsx';
 import { Carte, Encadre } from '../ui/composants/Structure.tsx';
 import { Zellige } from '../ui/composants/Zellige.tsx';
 import { useOutils } from '../ui/contexte.ts';
@@ -50,7 +51,7 @@ function FicheNouveau({ mot }: { mot: Mot }) {
         <span lang="ary" dir="rtl" className="ml-auto font-arabe text-arabe-grand font-semibold">{mot.arabe}</span>
       </p>
       <p className="mb-3 text-titre3 font-bold text-action">{mot.francais.join(', ')}</p>
-      <PhraseColoree phrase={mot.exemple} vue={reglages.vue} />
+      <AvecSon phrase={mot.exemple}><PhraseColoree phrase={mot.exemple} vue={reglages.vue} /></AvecSon>
       {mot.notes.usage && <p className="mt-3 text-petit text-doux">{typographier(mot.notes.usage)}</p>}
       {mot.notes.region && <p className="mt-1 text-petit text-doux">{typographier(mot.notes.region)}</p>}
     </Carte>
@@ -91,7 +92,7 @@ function FicheVerbe({ verbe }: { verbe: Verbe }) {
           </dl>
         </div>
       ))}
-      {exemple && <div className="mt-2"><PhraseColoree phrase={exemple} vue={reglages.vue} /></div>}
+      {exemple && <div className="mt-2"><AvecSon phrase={exemple}><PhraseColoree phrase={exemple} vue={reglages.vue} /></AvecSon></div>}
     </Carte>
   );
 }
@@ -112,7 +113,7 @@ export function Rappel({ activite, vus, onSuite }: { activite: Extract<Activite,
           <p>{typographier(rappel)}</p>
           {propre && <p className="mt-2 font-semibold">{typographier(propre.explication)}</p>}
         </Encadre>
-        {exemples.length > 0 && <Carte><div className="space-y-3">{exemples.map((p) => <PhraseColoree key={p.id} phrase={p} vue={reglages.vue} />)}</div></Carte>}
+        {exemples.length > 0 && <Carte><div className="space-y-3">{exemples.map((p) => <AvecSon key={p.id} phrase={p}><PhraseColoree phrase={p} vue={reglages.vue} /></AvecSon>)}</div></Carte>}
       </div>
       <Bouton onClick={onSuite}>{activite.cibles > 0 ? `M’entraîner : ${activite.cibles} exercice${activite.cibles > 1 ? 's' : ''}` : 'Continuer'}</Bouton>
     </>

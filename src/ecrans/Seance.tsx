@@ -6,16 +6,19 @@ import { typographier } from '../domaine/phrase.ts';
 import { diagnostiquer } from '../domaine/diagnostic.ts';
 import type { Quetes } from '../domaine/quetes.ts';
 import type { BilanSeance, Serie as EtatSerie } from '../domaine/recompenses.ts';
-import { abandonnerSeance, contester, lireBilan, lireSituation, passerEcran, repondre, seanceEnCours } from '../donnees/seances.ts';
+import { abandonnerSeance, adapterSons, contester, lireBilan, lireSituation, noterOral, passerEcran, repondre, seanceEnCours } from '../donnees/seances.ts';
+import { estJouable } from '../donnees/sons.ts';
 import type { ElementRef, NatureErreur, Resultat } from '../schemas/index.ts';
 import { Bouton, BoutonIcone } from '../ui/composants/Bouton.tsx';
 import { Icone } from '../ui/composants/Icone.tsx';
 import { PanneauCorrection } from '../ui/composants/Panneaux.tsx';
 import { PhraseColoree } from '../ui/composants/Phrase.tsx';
 import { Quete, Releve, Serie } from '../ui/composants/Progres.tsx';
+import { AvecSon } from '../ui/composants/Son.tsx';
 import { BarreProgression, Etat } from '../ui/composants/Structure.tsx';
 import { Zellige } from '../ui/composants/Zellige.tsx';
 import { useOutils } from '../ui/contexte.ts';
+import { arreterSon } from '../ui/lecteurSon.ts';
 import { jouerSon } from '../ui/sons.ts';
 import { JeuEpreuve, type Reponse } from './epreuves.tsx';
 import { ResultatBilan } from './Bilan.tsx';
@@ -28,8 +31,8 @@ const juste = (r: Resultat) => r === 'exact' || r === 'variante';
 /** Résultat d'un élément : une phrase fausse remet chacun de ses éléments à revoir. */
 const elementsNotes = (a: Extract<Activite, { type: 'epreuve' }>, r: Reponse, nature: NatureErreur | null): ReponseDonnee['elements'] =>
   a.epreuve.elements.map((element: ElementRef, i) => {
-    // Le détail suit les paires : il ne vaut que là où chaque paire est un mot à réviser.
-    const resultat = (a.epreuve.exercice === 'association' ? r.detail?.[i] : undefined) ?? r.resultat;
+    // Le détail suit les paires : il ne vaut que là où chaque paire est un mot à réviser. Une dictée ne note que le mot révisé.
+    const resultat = (a.epreuve.exercice === 'association' || a.epreuve.exercice === 'dictee' ? r.detail?.[i] : undefined) ?? r.resultat;
     return { element, resultat, nature_erreur: juste(resultat) ? null : nature, ...(r.note ? { note: r.note } : {}) };
   });
 
@@ -82,6 +85,7 @@ function Fin({ seance }: { seance: Seance }) {
               { nom: 'Bonnes réponses', valeur: `${bilan.justes} sur ${bilan.reponses}` },
               ...(bilan.mots > 0 ? [{ nom: 'Mots renforcés', valeur: String(bilan.mots) }] : []),
               ...(bilan.notions + bilan.verbes > 0 ? [{ nom: 'Grammaire et verbes', valeur: String(bilan.notions + bilan.verbes) }] : []),
+              ...(bilan.oraux > 0 ? [{ nom: 'Phrases à voix haute', valeur: String(bilan.oraux) }] : []),
               ...(bilan.corrigees > 0 ? [{ nom: 'Erreurs corrigées', valeur: String(bilan.corrigees) }] : []),
               ...(bilan.combo > 2 ? [{ nom: 'Meilleure suite', valeur: `${bilan.combo} d’affilée` }] : []),
               { nom: 'Temps', valeur: `${Math.max(1, Math.round(bilan.ms / 60_000))} min` },
@@ -112,7 +116,8 @@ export function EcranSeance() {
 
   useEffect(() => {
     let actif = true;
-    void Promise.all([seanceEnCours(base), lireSituation(base, ctx, contenu)]).then(([s, situation]) => {
+    void Promise.all([seanceEnCours(base), lireSituation(base, ctx, contenu)]).then(async ([lue, situation]) => {
+      const s = lue && await adapterSons(base, lue, (audio) => !situation.reglages.silencieux && estJouable(audio));
       if (!actif) return;
       if (!s) return accueil();
       setAvance(situation.avancement);
@@ -125,6 +130,7 @@ export function EcranSeance() {
   useEffect(() => {
     debut.current = performance.now();
     window.scrollTo(0, 0);
+    return arreterSon;
   }, [position]);
 
   /** Une écriture à la fois : un double toucher ne compte pas deux réponses. */
@@ -163,6 +169,7 @@ export function EcranSeance() {
     if (reponse.note) setSeance(s);
     else setCorrection({ reponse: detaillee, suite: s, donnee });
   });
+  const oral = (reussi: boolean) => ecrire(async () => setSeance(await noterOral(base, ctx, seance, reussi, duree())));
   const continuer = () => {
     if (!correction) return;
     setSeance(correction.suite);
@@ -191,7 +198,7 @@ export function EcranSeance() {
       {estFinie(seance) && (seance.genre === 'bilan' ? <ResultatBilan seance={seance} onSeance={setSeance} /> : <Fin seance={seance} />)}
       {a?.type === 'scene' && <Scene seance={seance} onSeance={setSeance} onQuitter={accueil} />}
       {a?.type === 'rappel' && <Rappel key={seance.position} activite={a} vus={connus(contenu, avance)} onSuite={() => void suite()} />}
-      {a?.type === 'epreuve' && <JeuEpreuve key={seance.position} epreuve={a.epreuve} numero={numero} sansIndice={seance.genre === 'bilan'} reprise={a.reprise > 0} corrigee={correction !== null} onReponse={(r) => void noter(r)} />}
+      {a?.type === 'epreuve' && <JeuEpreuve key={seance.position} epreuve={a.epreuve} numero={numero} sansIndice={seance.genre === 'bilan'} reprise={a.reprise > 0} corrigee={correction !== null} onReponse={(r) => void noter(r)} onOral={(r) => void oral(r)} onPasser={() => void suite()} />}
       {a && a.type !== 'epreuve' && a.repere && (lecon
         ? <EcranLecon key={seance.position} activite={a} lecon={lecon} vus={connus(contenu, avance)} onSuite={() => void suite()} />
         : <Etat type="erreur" titre="Leçon introuvable" detail="Elle a changé depuis le début de la séance." action="Passer" onAction={() => void suite()} />)}
@@ -207,7 +214,7 @@ export function EcranSeance() {
             setCorrection({ ...correction, suite: s, reponse: { ...correction.reponse, resultat: 'variante', explication: 'Noté. Ta réponse compte comme juste.', contestable: false } });
           }) : undefined}
         >
-          {epreuve.correction && <PhraseColoree phrase={epreuve.correction} vue={epreuve.exercice === 'analyse' ? 'analyse' : reglages.vue} />}
+          {epreuve.correction && <AvecSon phrase={epreuve.correction}><PhraseColoree phrase={epreuve.correction} vue={epreuve.exercice === 'analyse' ? 'analyse' : reglages.vue} /></AvecSon>}
         </PanneauCorrection>
       )}
     </main>

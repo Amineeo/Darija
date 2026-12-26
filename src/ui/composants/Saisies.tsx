@@ -10,7 +10,7 @@ export function Segments<T extends string | number>({ nom, options, valeur, onCh
   onChange: (v: T) => void;
 }) {
   return (
-    <div role="group" aria-label={nom} className="flex gap-1 rounded-moyen bg-trait p-1">
+    <div role="group" aria-label={nom} className={`gap-1 rounded-moyen bg-trait p-1 ${options.length > 5 ? 'grid grid-cols-4' : 'flex'}`}>
       {options.map((o) => (
         <button
           key={o.valeur}

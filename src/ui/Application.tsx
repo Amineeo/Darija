@@ -6,6 +6,8 @@ import { lireReglages, modifierReglages } from '../donnees/progression.ts';
 import { Aujourdhui } from '../ecrans/Aujourdhui.tsx';
 import { Atelier } from '../ecrans/Atelier.tsx';
 import { Cahier } from '../ecrans/Cahier.tsx';
+import { Ecoute } from '../ecrans/Ecoute.tsx';
+import { Enregistrer } from '../ecrans/Enregistrer.tsx';
 import { Donnees } from '../ecrans/Donnees.tsx';
 import { EcranSeance } from '../ecrans/Seance.tsx';
 import { Lecteur } from '../ecrans/Lecteur.tsx';
@@ -38,6 +40,8 @@ function appliquer(r: Reglages) {
 function ecran(route: string) {
   const unite = /^#\/unite\/([a-z0-9-]+)$/.exec(route)?.[1];
   if (unite) return <Unite key={unite} id={unite} />;
+  const ecoute = /^#\/ecoute\/([a-z0-9-]+)$/.exec(route)?.[1];
+  if (ecoute) return <Ecoute key={ecoute} id={ecoute} />;
   const lecture = /^#\/lire\/([a-z0-9-]+)$/.exec(route)?.[1];
   if (lecture) return <Lecteur key={lecture} id={lecture} />;
   const notion = /^#\/notion\/([a-z0-9-]+)$/.exec(route)?.[1];
@@ -46,6 +50,7 @@ function ecran(route: string) {
     case '#/lire': return <Lire />;
     case '#/notions': return <Notions />;
     case '#/recherche': return <Recherche />;
+    case '#/enregistrer': return <Enregistrer />;
     case '#/seance': return <EcranSeance />;
     case '#/parcours': return <Parcours />;
     case '#/atelier': return <Atelier />;

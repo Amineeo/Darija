@@ -1,6 +1,6 @@
 import type { Competence, ElementRef, Etape, Lecon, NatureErreur, TypeExercice } from '../schemas/index.ts';
-import type { Contenu, LeconSituee } from './contenu.ts';
-import { associer, depuisExercice, estProduction, melanger, possibles, SONORES, type Epreuve } from './epreuves.ts';
+import { phrasesAudibles, type Contenu, type LeconSituee } from './contenu.ts';
+import { associer, depuisExercice, epreuveOrale, estProduction, melanger, possibles, SONORES, type Epreuve } from './epreuves.ts';
 import type { FileDuJour } from './file.ts';
 import type { Hasard } from './hasard.ts';
 import type { ElementSuivi } from './journal.ts';
@@ -18,6 +18,10 @@ const REPRISES_MAX = 2;
 /** Deux erreurs de même nature déclenchent un rappel, puis deux exercices ciblés. */
 const ERREURS_AVANT_RAPPEL = 2;
 const EXERCICES_CIBLES = 2;
+/** Une révision sur quatre fait travailler l'oreille, quand un enregistrement s'y prête. */
+const RYTHME_SONORE = 4;
+/** En dessous, la séance est trop courte pour un exercice à voix haute. */
+const MINUTES_ORAL = 5;
 
 /** Repère d'une étape de leçon ; `derniere` : la réponse à cette activité termine l'étape. */
 export interface Repere {
@@ -92,6 +96,10 @@ export interface DemandeSeance {
   minutes: number;
   secondes: number;
   silencieux: boolean;
+  /** Sons lisibles maintenant : gardés hors ligne, ou réseau disponible. Absent : aucun exercice sonore. */
+  jouable?: (audio: string) => boolean;
+  /** Phrases à voix haute déjà faites, de la plus récente à la plus ancienne ; absent : pas de micro. */
+  oraux?: readonly { phrase_id: string; reussi: boolean }[];
   passees: (cle: string) => readonly Matiere[];
   hasard: Hasard;
   /** Clés des éléments dispensés de leçon : ils se découvrent en révision. */
@@ -122,7 +130,8 @@ export function composerActivites(d: DemandeSeance): Activite[] {
     }
   }
 
-  const places = Math.max(lecon.length > 0 ? 0 : 1, Math.floor((budget - temps) / d.secondes));
+  const oral = choisirOral(d);
+  const places = Math.max(lecon.length > 0 ? 0 : 1, Math.floor((budget - temps) / d.secondes) - (oral ? 2 : 0));
   const revisions: Epreuve[] = [];
   const couverts = new Set<string>();
   const epreuvesLecon = lecon.filter((a) => a.type === 'epreuve').length;
@@ -134,7 +143,9 @@ export function composerActivites(d: DemandeSeance): Activite[] {
     const recents = revisions.slice(-2).map((e) => e.exercice);
     const carteAdmise = cartes + 1 <= PART_CARTES * (revisions.length + 1 + epreuvesLecon);
     const admis = (type: TypeExercice) => !(d.silencieux && SONORES.includes(type)) && (type !== 'carte' || carteAdmise);
-    const tous = possibles(element, d.contenu, d.connus, d.hasard).filter((p) => admis(p.exercice));
+    const admises = possibles(element, d.contenu, d.connus, d.hasard, d.silencieux ? undefined : d.jouable).filter((p) => admis(p.exercice));
+    const sonores = revisions.length % RYTHME_SONORE === 1 ? admises.filter((p) => SONORES.includes(p.exercice)) : [];
+    const tous = sonores.length > 0 ? sonores : admises;
     const varies = tous.filter((p) => !(recents.length === 2 && recents.every((r) => r === p.exercice)));
     const choix = choisirMatiere(varies.length > 0 ? varies : tous, d.passees(cle), d.hasard);
     if (!choix) continue;
@@ -144,10 +155,34 @@ export function composerActivites(d: DemandeSeance): Activite[] {
     revisions.push(epreuve);
   }
   const activite = (epreuve: Epreuve): Activite => ({ type: 'epreuve', epreuve, repere: null, reprise: 0 });
-  if (lecon.length === 0) return varier(revisions).map(activite);
+  const voix = oral ? [activite(oral)] : [];
+  if (lecon.length === 0) return [...varier(revisions).map(activite), ...(revisions.length > 0 ? voix : [])];
   // Jusqu'à deux exercices de production attendent la fin, pour quitter la séance en construisant.
   const final = revisions.length > 3 ? revisions.filter((e) => estProduction(e.exercice)).slice(-2) : [];
-  return [...varier(revisions.filter((e) => !final.includes(e))).map(activite), ...lecon, ...final.map(activite)];
+  return [...varier(revisions.filter((e) => !final.includes(e))).map(activite), ...lecon, ...voix, ...final.map(activite)];
+}
+
+/** Une phrase à répéter : d'abord celle qui reste à retravailler, sinon une phrase pas encore dite, sinon la plus ancienne. */
+function choisirOral({ oraux, silencieux, jouable, minutes, contenu, connus, hasard }: DemandeSeance): Epreuve | null {
+  if (!oraux || silencieux || !jouable || minutes < MINUTES_ORAL) return null;
+  const phrases = phrasesAudibles(contenu, connus, jouable).filter(([, p]) => p.segments.length > 1);
+  const dernier = new Map([...oraux].reverse().map((o) => [o.phrase_id, o.reussi]));
+  const rang = (id: string) => oraux.findIndex((o) => o.phrase_id === id);
+  const choix =
+    phrases.find(([id]) => dernier.get(id) === false && rang(id) > 0) ??
+    melanger(phrases.filter(([id]) => !dernier.has(id)), hasard)[0] ??
+    [...phrases].sort(([a], [b]) => rang(b) - rang(a))[0];
+  return choix ? epreuveOrale(...choix) : null;
+}
+
+/** Retire de la suite les exercices sonores que l'on ne peut pas faire maintenant. */
+export function retirerSons(s: Seance, garder: (audio: string) => boolean): Seance {
+  const son = (a: Activite) => (a.type === 'epreuve' && 'son' in a.epreuve.forme ? a.epreuve.forme.son : undefined);
+  const activites = s.activites.filter((a, i) => {
+    const x = son(a);
+    return i < s.position || x === undefined || garder(x);
+  });
+  return activites.length === s.activites.length ? s : { ...s, activites };
 }
 
 /** Évite trois exercices du même type à la suite, sans changer l'ordre plus que nécessaire. */

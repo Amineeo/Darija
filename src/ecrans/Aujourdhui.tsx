@@ -3,6 +3,7 @@ import { expliquerSuspension } from '../domaine/file.ts';
 import { MS_JOUR_VALIDE } from '../domaine/recompenses.ts';
 import { commencerBilan, commencerDefi, commencerSeance, lireSituation, type Situation } from '../donnees/seances.ts';
 import { demanderStockagePersistant } from '../donnees/fichiers.ts';
+import { estJouable, telechargerSons, useSons } from '../donnees/sons.ts';
 import { useEtatPwa } from '../pwa/etat.ts';
 import { typographier } from '../domaine/phrase.ts';
 import type { Reglages } from '../schemas/index.ts';
@@ -14,14 +15,19 @@ import { Interrupteur, Segments } from '../ui/composants/Saisies.tsx';
 import { Carte, Etat } from '../ui/composants/Structure.tsx';
 import { Zellige } from '../ui/composants/Zellige.tsx';
 import { useOutils } from '../ui/contexte.ts';
+import { microPossible } from '../ui/micro.ts';
 
 const DUREES = [3, 5, 10, 15].map((valeur) => ({ valeur: valeur as Reglages['minutes_seance'], texte: `${valeur} min` }));
 const pluriel = (n: number, mot: string) => `${n} ${mot}${n > 1 ? 's' : ''}`;
 const installee = () => window.matchMedia?.('(display-mode: standalone)').matches ?? false;
 
+/** Une seule tentative par unité et par ouverture de l'application : le bouton de l'unité prend le relais. */
+const precharges = new Set<string>();
+
 export function Aujourdhui() {
   const { base, ctx, contenu, reglages, regler } = useOutils();
   const { pret } = useEtatPwa();
+  const { lu: sonsLus, gardes } = useSons();
   const [s, setS] = useState<Situation | 'erreur' | null>(null);
   const [occupe, setOccupe] = useState(false);
   const [vide, setVide] = useState(false);
@@ -29,6 +35,17 @@ export function Aujourdhui() {
   const lire = useCallback(() => lireSituation(base, ctx, contenu).then(setS, () => setS('erreur')), [base, ctx, contenu]);
   // Le quota réglé change ce qui est proposé.
   useEffect(() => void lire(), [lire, reglages]);
+
+  // L'unité en cours et la suivante sont prêtes avant un départ sans réseau.
+  const courante = s !== null && s !== 'erreur' ? s.unites.findIndex((u) => u.entree.id === s.unite?.entree.id) : -1;
+  const sons = s !== null && s !== 'erreur' && courante >= 0 ? s.unites.slice(courante, courante + 2).flatMap((u) => contenu.sons.get(u.entree.id) ?? []) : [];
+  const manquants = sons.filter((c) => !gardes.has(c)).length;
+  useEffect(() => {
+    const unite = contenu.unites[courante]?.id;
+    if (!pret || !sonsLus || !unite || precharges.has(unite) || manquants === 0 || !navigator.onLine) return;
+    precharges.add(unite);
+    void telechargerSons(sons);
+  });
 
   const lancer = async (preparer: () => Promise<unknown>) => {
     setOccupe(true);
@@ -44,7 +61,7 @@ export function Aujourdhui() {
     }
   };
 
-  const commencer = (continuer = false) => lancer(() => commencerSeance(base, ctx, contenu, { minutes: reglages.minutes_seance, continuer }));
+  const commencer = (continuer = false) => lancer(() => commencerSeance(base, ctx, contenu, { minutes: reglages.minutes_seance, continuer, jouable: estJouable, micro: microPossible() }));
 
   if (s === null) return <Cadre onglet="aujourdhui" titre="Aujourd’hui"><Etat type="chargement" titre="Préparation" /></Cadre>;
   if (s === 'erreur') {
@@ -128,13 +145,13 @@ export function Aujourdhui() {
       {!enCours && (
         <div className="space-y-1">
           <Segments nom="Durée de la séance" options={DUREES} valeur={reglages.minutes_seance} onChange={(minutes_seance) => regler({ minutes_seance })} />
-          <Interrupteur nom="Mode silencieux" detail="Sans son ni micro" actif={reglages.silencieux} onChange={(silencieux) => regler({ silencieux })} />
+          <Interrupteur nom="Mode silencieux" detail={reglages.silencieux ? 'Sans son ni micro. Coupe-le pour écouter et parler.' : 'Écoute, dictée et voix haute au programme'} actif={reglages.silencieux} onChange={(silencieux) => regler({ silencieux })} />
         </div>
       )}
 
       <div className="space-y-2 text-petit text-doux">
         {s.sauvegarde && <a href="#/donnees" className="flex min-h-11 items-center font-semibold text-action underline">Sauvegarde conseillée : 7 jours d’étude à protéger</a>}
-        {pret && <p className="flex items-center gap-1.5"><Icone nom="juste" taille="petite" /> Prêt hors ligne</p>}
+        {pret && <p className="flex items-center gap-1.5"><Icone nom="juste" taille="petite" /> Prêt hors ligne{sonsLus && sons.length > 0 && (manquants === 0 ? ', sons compris' : `, sauf ${pluriel(manquants, 'son')}`)}</p>}
         {s.elements === 0 && !installee() && <p>Sur iPhone, installe d’abord l’application : Partager, puis « Sur l’écran d’accueil ». Commence ensuite depuis son icône.</p>}
       </div>
     </Cadre>

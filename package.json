@@ -19,6 +19,7 @@
     "verifier": "node scripts/verifier.ts",
     "captures": "vite build --logLevel warn && node scripts/captures.ts",
     "parcours": "vite build --logLevel warn && node scripts/parcours.ts",
+    "audio:import": "node scripts/importer-audio.ts",
     "icones": "node scripts/icones.ts"
   },
   "dependencies": {

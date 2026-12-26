@@ -16,7 +16,7 @@ Spécification : `docs/SPEC.md`. Avancement : `docs/ETAT.md`. Décisions : `docs
 - `npm run captures -- <dossier> [route…]` : photographier et contrôler les écrans du build
 - `npm run parcours -- <dossier>` : jouer l'unité entière dans le navigateur, sans réseau
 - `npm run relecture:export` / `npm run relecture:import` : reportées, pas de relecture humaine pour l'instant
-- `npm run audio:import` : importer l'audio
+- `npm run audio:import -- <dossier ou archive.zip>` : importer des enregistrements nommés par identifiant
 
 ## Interdits
 - Écrire `"review_status": "valide"` ou modifier `content/relectures.json`.

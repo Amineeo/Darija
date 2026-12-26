@@ -2,7 +2,7 @@ import type { ElementRef, Exercice, Mot, Nature, NatureErreur, Phrase, Segment, 
 import { NOMS_NATURES } from './natures.ts';
 import type { Attendue } from './comparer.ts';
 import { DEFINITIONS } from './grammaire.ts';
-import { accessible, phrasesAccessibles, presente, type Contenu } from './contenu.ts';
+import { accessible, phrasesAccessibles, phrasesAudibles, presente, type Contenu } from './contenu.ts';
 import type { Hasard } from './hasard.ts';
 import type { Matiere } from './matiere.ts';
 
@@ -22,13 +22,17 @@ export interface Paire {
 
 /** Ce que l'écran affiche. Plusieurs types d'exercices partagent la même forme. */
 export type Forme =
-  | { type: 'choix'; phrase: Phrase | null; texte: string | null; trou: number | null; surligne: number | null; options: OptionChoix[]; bonne: number }
+  | { type: 'choix'; phrase: Phrase | null; texte: string | null; trou: number | null; surligne: number | null; /** À écouter ; le texte ne paraît qu'à la correction. */ son?: string; options: OptionChoix[]; bonne: number }
   | { type: 'ordre'; francais: string; jetons: Attendue[]; solutions: string[] }
   | { type: 'ecrire'; question: string | null; phrase: Phrase | null; trou: number | null; attendues: Attendue[] }
   | { type: 'relier'; paires: Paire[]; droite: number[]; phrase?: Phrase }
   /** Désigner dans la phrase tous les mots d'une nature. */
   | { type: 'reperer'; phrase: Phrase; nature: Nature; bonnes: number[] }
-  | { type: 'carte'; phrase: Phrase; segment: number };
+  | { type: 'carte'; phrase: Phrase; segment: number }
+  /** Écrire ce que l'on entend ; `cible` : le mot révisé, seul à changer de carte. */
+  | { type: 'dicter'; phrase: Phrase; son: string; cible: number }
+  /** Écouter, répéter, se comparer, puis se juger soi-même. */
+  | { type: 'repeter'; phrase: Phrase; son: string };
 
 /** Exercice prêt à jouer, entièrement décrit : il s'enregistre et se reprend tel quel. */
 export interface Epreuve extends Matiere {
@@ -88,7 +92,7 @@ function formeChoix(options: readonly OptionChoix[], hasard: Hasard, plus: Parti
 export const segmentsDe = (phrase: Phrase, nature: Nature): number[] =>
   phrase.segments.flatMap((s, i) => (s.parties?.some((p) => p.nature) ? s.parties.some((p) => (p.nature ?? s.nature) === nature) : s.nature === nature) ? [i] : []);
 
-/** Prépare un exercice écrit dans le contenu. Renvoie null pour un type qui exige un fichier audio (Phase 7). */
+/** Prépare un exercice écrit dans le contenu. Renvoie null pour un type sonore : ceux-là se composent depuis les phrases enregistrées. */
 export function depuisExercice(e: Exercice, hasard: Hasard, contenu?: Contenu): Epreuve | null {
   const base = { phrase_id: e.id, exercice: e.type, consigne: e.consigne, elements: elementsDe(e), nature_erreur: e.erreur_visee, explication: e.explication };
   switch (e.type) {
@@ -213,8 +217,20 @@ function sensDe(contenu: Contenu, phrase: Phrase): Set<string> {
   return new Set([sansPrecision(phrase.francais), ...(table.get(memeTexte(phrase)) ?? [])]);
 }
 
-/** Tous les exercices possibles pour un élément, avec les seuls mots déjà présentés. */
-export function possibles(element: ElementRef, contenu: Contenu, connus: ReadonlySet<string>, hasard: Hasard): Possible[] {
+/** Une phrase à répéter à voix haute. Aucun élément : on ne note pas une prononciation. */
+export const epreuveOrale = (id: string, phrase: Phrase & { audio: string }): Epreuve => ({
+  phrase_id: id, exercice: 'oral', consigne: 'Répéter à voix haute', elements: [], nature_erreur: null, explication: null, correction: phrase,
+  forme: { type: 'repeter', phrase, son: phrase.audio },
+});
+
+/** Une dictée plus longue ferait travailler la mémoire plus que l'oreille. */
+const DICTEE_MAX = 5;
+
+/**
+ * Tous les exercices possibles pour un élément, avec les seuls mots déjà présentés.
+ * Les exercices sonores n'y figurent que si `jouable` est donné : il dit quel son peut être lu maintenant.
+ */
+export function possibles(element: ElementRef, contenu: Contenu, connus: ReadonlySet<string>, hasard: Hasard, jouable?: (audio: string) => boolean): Possible[] {
   const sortie: Possible[] = [];
   const phrases = phrasesAccessibles(contenu, connus);
 
@@ -226,8 +242,8 @@ export function possibles(element: ElementRef, contenu: Contenu, connus: Readonl
     if (pret) sortie.push({ phrase_id: e.id, exercice: e.type, creer: () => pret });
   }
 
-  /** Choisir la traduction, parmi celles d'autres phrases connues. */
-  const traduction = (id: string, phrase: Phrase, explication: string | null) => {
+  /** Choisir la traduction, parmi celles d'autres phrases connues. `son` : la phrase s'écoute au lieu de se lire. */
+  const traduction = (id: string, phrase: Phrase, explication: string | null, son?: string) => {
     // Tous les sens connus de la phrase seraient justes, même portés aussi par une autre phrase.
     const vus = sensDe(contenu, phrase);
     const autres: string[] = [];
@@ -242,10 +258,10 @@ export function possibles(element: ElementRef, contenu: Contenu, connus: Readonl
     if (autres.length < 2) return;
     sortie.push({
       phrase_id: id,
-      exercice: 'qcm',
+      exercice: son ? 'ecoute' : 'qcm',
       creer: () => ({
-        phrase_id: id, exercice: 'qcm', consigne: 'Choisir la bonne traduction', elements: [element], nature_erreur: 'vocabulaire', explication, correction: phrase,
-        forme: formeChoix([phrase.francais, ...autres].map((francais) => ({ francais })), hasard, { phrase }),
+        phrase_id: id, exercice: son ? 'ecoute' : 'qcm', consigne: son ? 'Écouter et choisir le sens' : 'Choisir la bonne traduction', elements: [element], nature_erreur: 'vocabulaire', explication, correction: phrase,
+        forme: formeChoix([phrase.francais, ...autres].map((francais) => ({ francais })), hasard, son ? { son } : { phrase }),
       }),
     });
   };
@@ -325,6 +341,19 @@ export function possibles(element: ElementRef, contenu: Contenu, connus: Readonl
         ajouter('trou', () => ({ consigne: 'Compléter la phrase', nature_erreur: 'vocabulaire', forme: formeChoix([s, ...autres].map(veutDire), hasard, { phrase, trou: i, texte: s.glose }) }));
       }
       ajouter('saisie', () => ({ consigne: 'Écrire le mot qui manque', nature_erreur: 'vocabulaire', forme: { type: 'ecrire', question: s.glose, phrase, trou: i, attendues: [{ arabe: s.arabe, latin: s.latin }] } }));
+    }
+  }
+  if (element.sorte === 'mot' && jouable) {
+    for (const [id, phrase] of phrasesAudibles(contenu, connus, jouable)) {
+      const cible = phrase.segments.findIndex((s) => s.mot_id === element.id);
+      if (cible < 0) continue;
+      if (element.variante === 'dar_fr') traduction(id, phrase, null, phrase.audio);
+      else if (phrase.segments.length <= DICTEE_MAX) {
+        sortie.push({
+          phrase_id: id, exercice: 'dictee',
+          creer: () => ({ phrase_id: id, exercice: 'dictee', consigne: 'Écrire ce que tu entends', elements: [element], nature_erreur: 'vocabulaire', explication: null, correction: phrase, forme: { type: 'dicter', phrase, son: phrase.audio, cible } }),
+        });
+      }
     }
   }
   if (element.sorte === 'mot' && element.variante === 'dar_fr') {

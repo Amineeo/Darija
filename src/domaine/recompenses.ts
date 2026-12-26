@@ -23,6 +23,7 @@ export const BAREME = {
   defi_refait: 5,
   lecture: 15,
   lecture_refaite: 2,
+  oral_refait: 2,
 } as const;
 /** Activité utile qui valide une journée. */
 export const MS_JOUR_VALIDE = 3 * 60_000;
@@ -43,6 +44,8 @@ export function points(journal: readonly Evenement[]): Map<string, number> {
     if (e.type === 'test' && estReussi(e) && premiere(e.unite_id)) sortie.set(e.id, BAREME.bilan);
     if (e.type === 'situation' && e.reussie) sortie.set(e.id, premiere(e.situation_id) ? BAREME.defi : BAREME.defi_refait);
     if (e.type === 'lecture') sortie.set(e.id, premiere(e.lecture_id) ? BAREME.lecture : BAREME.lecture_refaite);
+    // Répéter compte autant que réussir : l'utilisateur est son propre juge.
+    if (e.type === 'oral') sortie.set(e.id, premiere(e.phrase_id) ? BAREME.exercice.oral : BAREME.oral_refait);
     if (e.type !== 'reponse' || !actives.has(e.id)) continue;
     if (!reussie(e)) {
       ratees.add(cleExercice(e));
@@ -62,7 +65,7 @@ export function msParJour(journal: readonly Evenement[]): Map<string, number> {
   const parJour = new Map<string, number>();
   const actives = new Set(reponsesActives(journal).map((r) => r.id));
   for (const e of journal) {
-    if (e.type !== 'etape' && e.type !== 'situation' && e.type !== 'lecture' && !(e.type === 'reponse' && actives.has(e.id))) continue;
+    if (e.type !== 'etape' && e.type !== 'situation' && e.type !== 'lecture' && e.type !== 'oral' && !(e.type === 'reponse' && actives.has(e.id))) continue;
     const jour = jourEtude(e.instant, e.fuseau);
     parJour.set(jour, (parJour.get(jour) ?? 0) + e.duree_ms);
   }
@@ -131,6 +134,8 @@ export interface BilanSeance {
   verbes: number;
   corrigees: number;
   combo: number;
+  /** Phrases dites à voix haute. */
+  oraux: number;
   lecons: string[];
 }
 
@@ -138,12 +143,13 @@ export function bilanSeance(journal: readonly Evenement[], seance_id: string): B
   const siens = journal.filter((e) => ('seance_id' in e && e.seance_id === seance_id) || e.type === 'annulation');
   const reponses = reponsesActives(siens).filter((r) => r.seance_id === seance_id);
   const etapes = siens.flatMap((e) => (e.type === 'etape' ? [e] : []));
+  const oraux = siens.flatMap((e) => (e.type === 'oral' ? [e] : []));
   const reussis = new Map(reponses.flatMap((r) => r.effets).filter((e) => e.resultat === 'exact' || e.resultat === 'variante').map((e) => [`${e.element.sorte}:${e.element.id}`, e.element]));
   const compter = (sorte: string) => [...reussis.values()].filter((e) => e.sorte === sorte).length;
   const ratees = new Set(reponses.filter((r) => !reussie(r)).map(cleExercice));
   return {
     points: total(points(siens)),
-    ms: [...reponses, ...etapes].reduce((s, e) => s + e.duree_ms, 0),
+    ms: [...reponses, ...etapes, ...oraux].reduce((s, e) => s + e.duree_ms, 0),
     justes: reponses.filter(reussie).length,
     reponses: reponses.length,
     mots: compter('mot'),
@@ -151,6 +157,7 @@ export function bilanSeance(journal: readonly Evenement[], seance_id: string): B
     verbes: compter('conjugaison'),
     corrigees: new Set(reponses.filter((r) => reussie(r) && ratees.has(cleExercice(r))).map(cleExercice)).size,
     combo: meilleurCombo(reponses),
+    oraux: new Set(oraux.map((o) => o.phrase_id)).size,
     lecons: etapes.filter((e) => e.fin).map((e) => e.lecon_id),
   };
 }

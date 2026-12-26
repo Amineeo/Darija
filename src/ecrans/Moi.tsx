@@ -44,6 +44,7 @@ export function Moi() {
         </Carte>
       )}
       <a href="#/donnees" className="flex min-h-14 items-center justify-between rounded-moyen border-2 border-contour bg-surface px-5 font-bold">Sauvegarder ou restaurer</a>
+      <a href="#/enregistrer" className="flex min-h-14 items-center justify-between rounded-moyen border-2 border-contour bg-surface px-5 font-bold">Enregistrer une voix</a>
 
       <section className="space-y-5">
         <h2 className="text-titre2 font-bold">Rythme</h2>
@@ -70,6 +71,9 @@ export function Moi() {
           Une partie du contenu est adaptée de DODa (Darija Open Dataset), par Aissam Outchakoucht et Hamza Es-Samaali, sous licence{' '}
           <a className="inline-flex min-h-11 items-center underline" href="https://creativecommons.org/licenses/by-nc/4.0/deed.fr">CC BY-NC 4.0</a>
           {' '}: graphies unifiées, traductions françaises, prénoms et lieux changés.
+        </p>
+        <p>
+          Voix : extraits de DODa-audio (Moroccan Darija Speech Dataset, AtlasIA, 2025), sept voix marocaines, licence MIT. Volume réglé et silences coupés. Merci à Mahmoud Bidry, Youssef Zaidoune et à la communauté AtlasIA.
         </p>
         <p>Polices Alexandria et Noto Kufi Arabic (SIL OFL 1.1). Icônes Phosphor (MIT).</p>
       </section>

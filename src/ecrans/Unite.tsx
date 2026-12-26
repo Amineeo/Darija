@@ -1,8 +1,9 @@
 import { useEffect, useState } from 'react';
 import { ecrireNote, noteSur20 } from '../domaine/bilan.ts';
-import { estFaite, type LeconSituee } from '../domaine/contenu.ts';
+import { ecoutesUnite, estFaite, type LeconSituee } from '../domaine/contenu.ts';
 import { erreursARevoir, testsDe } from '../domaine/parcours.ts';
 import { typographier } from '../domaine/phrase.ts';
+import { estJouable } from '../donnees/sons.ts';
 import { lireJournal } from '../donnees/progression.ts';
 import { commencerBilan, commencerDefi, commencerRattrapage, commencerSeance, lireSituation, type Situation } from '../donnees/seances.ts';
 import type { Evenement } from '../schemas/index.ts';
@@ -12,6 +13,7 @@ import { Icone, type NomIcone } from '../ui/composants/Icone.tsx';
 import { Carte, Etat } from '../ui/composants/Structure.tsx';
 import { Zellige } from '../ui/composants/Zellige.tsx';
 import { aller, useOutils } from '../ui/contexte.ts';
+import { microPossible } from '../ui/micro.ts';
 
 const RETOUR = { nom: 'Parcours', route: '#/parcours' } as const;
 
@@ -46,6 +48,7 @@ export function Unite({ id }: { id: string }) {
   const tests = testsDe(journal, id);
   const meilleure = Math.max(...tests.map(noteSur20));
   const aRattraper = erreursARevoir(journal, id).length > 0;
+  const audibles = ecoutesUnite(contenu, id).length;
   const culture = contenu.presentations.get(id)?.note_culturelle;
   const situation = contenu.situations.get(id);
   const accessible = u.etat !== 'avenir' && u.etat !== 'verrouillee';
@@ -65,8 +68,8 @@ export function Unite({ id }: { id: string }) {
   const suivante = s.lecon?.unite.id === id ? s.lecon : null;
   const ouvrirLecon = (l: LeconSituee) =>
     s.avancement.terminees.has(l.lecon.id) || estFaite(s.avancement, l)
-      ? () => void lancer(() => commencerSeance(base, ctx, contenu, { minutes: 15, lecon_id: l.lecon.id }))
-      : l === suivante ? () => void lancer(() => commencerSeance(base, ctx, contenu, { minutes: reglages.minutes_seance, continuer: true })) : undefined;
+      ? () => void lancer(() => commencerSeance(base, ctx, contenu, { minutes: 15, lecon_id: l.lecon.id, jouable: estJouable, micro: microPossible() }))
+      : l === suivante ? () => void lancer(() => commencerSeance(base, ctx, contenu, { minutes: reglages.minutes_seance, continuer: true, jouable: estJouable, micro: microPossible() })) : undefined;
 
   const principale = !accessible ? null
     : suivante ? <Bouton chargement={occupe} onClick={ouvrirLecon(suivante)}>{s.commencee ? 'Continuer la leçon' : `Commencer la leçon ${suivante.rang}`}</Bouton>
@@ -99,6 +102,12 @@ export function Unite({ id }: { id: string }) {
               })}
             </ol>
           </section>
+          {audibles > 0 && (
+            <section>
+              <h2 className="text-titre3 font-bold">Pour l’oreille</h2>
+              <ul><Ligne icone="ecouter" titre={`Écouter ${audibles} phrases`} detail="Dites par des Marocains" onClick={() => aller(`#/ecoute/${id}`)} /></ul>
+            </section>
+          )}
           <section>
             <h2 className="text-titre3 font-bold">Pour finir</h2>
             <ul className="divide-y divide-trait">

@@ -194,3 +194,23 @@ Plan accepté par l'utilisateur le 26 décembre 2026.
 | `Saloun`, `restoura` écrits avec `ou` | la translittération exclut `o` ; variantes acceptées |
 | `fTer` : seuls le passé et `nfTr` sont dans la source | présent formé sur les verbes réguliers, noté dans `doute` |
 | Un « À ne pas dire » doit être faux aussi en arabe | l'assimilation de l'article ne se voit pas en écriture arabe |
+
+## Phase 7 : audio
+
+Plan accepté par l'utilisateur le 26 décembre 2026. Aucun proche disponible pour enregistrer : l'audio vient de DODa-audio.
+
+| Décision | Raison |
+|---|---|
+| Un fichier `ecoute.json` par unité : 204 phrases réellement enregistrées | presque aucune de nos phrases n'existe dans DODa-audio ; ajouter les siennes donne une voix à la plupart des mots |
+| Ces phrases ne servent qu'aux exercices sonores, à l'écran « Écouter » et à la fiche de mot | elles n'ouvrent ni temps ni notion ; les exercices écrits restent inchangés |
+| Une forme dite autrement que dans nos leçons garde sa propre glose | on n'écrit que ce qui est dit |
+| Un mot sans enregistrement propre s'entend dans une phrase ; sinon il reste muet | la synthèse vocale est interdite |
+| MP3 et non AAC | lu partout, y compris par le navigateur des tests |
+| Sons gardés par unité ; l'unité en cours et la suivante se téléchargent seules | utilisable dans les transports |
+| Un exercice sonore n'existe que si son fichier est gardé ou si le réseau est là, et jamais en mode silencieux | jamais de bouton muet ; « Passer » reste possible |
+| Une révision sur quatre fait travailler l'oreille ; une phrase à voix haute par séance de 5 minutes ou plus | assez pour progresser, sans allonger la séance |
+| Bilan, atelier et exercices ciblés restent sans son | leur contenu ne doit pas dépendre du mode silencieux |
+| Une dictée ne note que le mot révisé ; les autres sont corrigés sans changer de carte | une faute d'écoute ailleurs ne dit rien de ce mot |
+| La voix haute s'évalue soi-même, sans carte ; événement `oral`, sauvegarde en version 4 | aucune reconnaissance de la parole n'est fiable en darija |
+| La voix de l'apprenant n'est jamais gardée ni envoyée | elle ne sert qu'à se comparer |
+| Écran « Enregistrer » : base en version 2, voix hors de la sauvegarde, archive à partager | compléter un jour les textes muets, sans alourdir la sauvegarde |

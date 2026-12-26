@@ -9,8 +9,10 @@ import { Bouton } from '../ui/composants/Bouton.tsx';
 import { Icone } from '../ui/composants/Icone.tsx';
 import { PhraseColoree } from '../ui/composants/Phrase.tsx';
 import { ChampTexte, CHOIX, Choix, Touches } from '../ui/composants/Saisies.tsx';
+import { Ecouteur } from '../ui/composants/Son.tsx';
 import { Carte } from '../ui/composants/Structure.tsx';
 import { useOutils } from '../ui/contexte.ts';
+import { JeuDicter, JeuRepeter } from './oral.tsx';
 
 export interface Reponse {
   resultat: Resultat;
@@ -49,6 +51,7 @@ function JeuChoix({ epreuve, forme, corrigee, onReponse }: Props<'choix'>) {
     <>
       <div className="flex-1 space-y-5">
         <Consigne epreuve={epreuve} />
+        {forme.son && <Ecouteur audio={forme.son} />}
         {forme.phrase && (
           <Carte>
             <PhraseColoree phrase={forme.phrase} vue={reglages.vue} trou={forme.trou ?? undefined} choisi={forme.surligne} francais={forme.trou !== null} grande />
@@ -293,20 +296,25 @@ function JeuCarte({ epreuve, forme, onReponse }: Props<'carte'>) {
   );
 }
 
-export function JeuEpreuve({ epreuve, numero, reprise, corrigee, sansIndice, onReponse }: { epreuve: Epreuve; numero: string; reprise: boolean; corrigee: boolean; sansIndice: boolean; onReponse: (r: Reponse) => void }) {
+export function JeuEpreuve({ epreuve, numero, reprise, corrigee, sansIndice, onReponse, onOral, onPasser }: { epreuve: Epreuve; numero: string; reprise: boolean; corrigee: boolean; sansIndice: boolean; onReponse: (r: Reponse) => void; onOral: (reussi: boolean) => void; onPasser: () => void }) {
   const id = useId();
   const commun = { epreuve, corrigee, onReponse };
   const { forme } = epreuve;
   return (
     <section aria-labelledby={id} className="flex flex-1 flex-col gap-5">
-      <p id={id} className="flex items-center gap-1.5 text-petit font-semibold text-doux">
-        {reprise ? <><Icone nom="reviser" taille="petite" /> On y revient</> : numero}
-      </p>
+      <div className="flex items-center justify-between gap-3">
+        <p id={id} className="flex items-center gap-1.5 text-petit font-semibold text-doux">
+          {reprise ? <><Icone nom="reviser" taille="petite" /> On y revient</> : numero}
+        </p>
+        {'son' in forme && forme.son && !corrigee && <Bouton variante="discret" onClick={onPasser}>Passer</Bouton>}
+      </div>
       {forme.type === 'choix' && <JeuChoix {...commun} forme={forme} />}
       {forme.type === 'ordre' && <JeuOrdre {...commun} forme={forme} />}
       {forme.type === 'ecrire' && <JeuEcrire {...commun} sansIndice={sansIndice} forme={forme} />}
       {forme.type === 'reperer' && <JeuReperer {...commun} forme={forme} />}
       {forme.type === 'relier' && <JeuRelier {...commun} forme={forme} />}
+      {forme.type === 'dicter' && <JeuDicter {...commun} forme={forme} />}
+      {forme.type === 'repeter' && <JeuRepeter epreuve={epreuve} forme={forme} onFini={onOral} />}
       {forme.type === 'carte' && <JeuCarte {...commun} forme={forme} />}
     </section>
   );

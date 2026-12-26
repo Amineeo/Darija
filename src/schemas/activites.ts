@@ -4,6 +4,9 @@ import { NatureErreur, Personne, Polarite, Temps } from './lexique.ts';
 
 const PhraseAvecAudio = Phrase.extend({ audio: Audio.unwrap() });
 
+/** Banque d'écoute d'une unité : des phrases enregistrées par des locuteurs, jamais muettes. */
+export const Ecoutes = z.array(PhraseIdentifiee.extend({ audio: Audio.unwrap() }));
+
 export const Question = z
   .object({
     id: IdContenu,
@@ -137,3 +140,4 @@ export type Question = z.infer<typeof Question>;
 export type Dialogue = z.infer<typeof Dialogue>;
 export type Texte = z.infer<typeof Texte>;
 export type Lecon = z.infer<typeof Lecon>;
+export type Ecoutes = z.infer<typeof Ecoutes>;

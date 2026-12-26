@@ -58,6 +58,11 @@ Catalogue vivant : route `#/composants`. Valeurs : `src/styles/variables.css`, s
 - `Segments` : une valeur parmi quelques-unes. `Pastilles` : plusieurs valeurs, chacune cochée d'un signe, jamais par la couleur seule.
 - États d'une unité sur le chemin : terminée, en cours, ouverte, verrouillée, à venir.
 
+## Son
+- `BoutonSon` : à côté de toute phrase enregistrée, jamais là où un mot est à trouver. Un son illisible change d'icône et de nom.
+- `Ecouteur` : grande commande d'un exercice, avec « Plus lentement ». Une phrase sans enregistrement n'a pas de bouton.
+- `Segments` passe sur quatre colonnes au-delà de cinq valeurs.
+
 ## Icônes
 Phosphor, contour au repos, plein pour l'onglet actif et les récompenses. Une icône nouvelle s'ajoute dans `Icone.tsx`.
 

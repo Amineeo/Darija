@@ -18,7 +18,7 @@ import { demanderRevision, lireEntree, noterLecture, signalerErreur } from '../s
 import { annulerDerniereReponse, enregistrerReponse, lireJournal, lireReglages } from '../src/donnees/progression.ts';
 import { exporter, lireEtatDonnees, restaurer } from '../src/donnees/sauvegardes.ts';
 import { commencerSeance, lireSituation, passerEcran, repondre, seanceEnCours } from '../src/donnees/seances.ts';
-import type { Evenement } from '../src/schemas/index.ts';
+import { VERSION_SAUVEGARDE, type Evenement } from '../src/schemas/index.ts';
 import { contexteTest, donnee, fabrique, file, carteRevision, mot, suivi } from './fabrique-revision.ts';
 
 const phase5 = JSON.parse(readFileSync('tests/phase5.json', 'utf8')) as { sauvegarde: { journal: Evenement[] }; tables: Record<string, object[]> };
@@ -71,7 +71,7 @@ describe('progression de la Phase 5', () => {
     expect(journal).toEqual(phase5.sauvegarde.journal);
     expect(await base.elements.toArray()).toEqual(phase5.tables.elements);
     expect(avancement(journal).reussies.has('a1-01-saluer')).toBe(true);
-    expect((await exporter(base, t.ctx)).schema_version).toBe(3);
+    expect((await exporter(base, t.ctx)).schema_version).toBe(VERSION_SAUVEGARDE);
   });
 
   it('lectures, demandes et erreurs signalées font l’aller-retour par une sauvegarde', async () => {

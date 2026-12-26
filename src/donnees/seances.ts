@@ -9,10 +9,10 @@ import { erreursARevoir, etapeFinale, suivreUnites, uniteCourante, type UniteSui
 import { cleElement } from '../domaine/planificateur.ts';
 import { quetes, type Quetes } from '../domaine/quetes.ts';
 import { bilanSeance, motsDecouverts, points, reussie, serie, total, type BilanSeance, type Serie } from '../domaine/recompenses.ts';
-import { avancer, chronometrer, composerActivites, composerCiblee, pardonner, remedier, VERSION_SEANCE, type Activite, type Repere, type Seance } from '../domaine/seance.ts';
+import { avancer, chronometrer, composerActivites, composerCiblee, pardonner, remedier, retirerSons, VERSION_SEANCE, type Activite, type Repere, type Seance } from '../domaine/seance.ts';
 import { jourEtude } from '../domaine/temps.ts';
 import { sauvegardeConseillee } from '../domaine/sauvegarde.ts';
-import { DUREE_ETAPE_MAX_MS, DUREE_SITUATION_MAX_MS, type ElementRef, type Reglages, type Reponse, type TestFait } from '../schemas/index.ts';
+import { DUREE_ETAPE_MAX_MS, DUREE_MAX_MS, DUREE_SITUATION_MAX_MS, type ElementRef, type Reglages, type Reponse, type TestFait } from '../schemas/index.ts';
 import { versLigne, type BaseDarija } from './base.ts';
 import type { Contexte } from './contexte.ts';
 import { annulerDerniereReponse, enregistrerReponse, lireFile, lireJournal, lireReglages, matieresPassees } from './progression.ts';
@@ -109,13 +109,14 @@ const lirePassees = async (base: BaseDarija, elements: readonly ElementRef[]) =>
 };
 
 /** Prépare et enregistre une séance. `lecon_id` : reprendre une leçon déjà faite. `continuer` : l'utilisateur demande la leçon suivante au-delà du quota. */
-export async function commencerSeance(base: BaseDarija, ctx: Contexte, contenu: Contenu, choix: { minutes: number; continuer?: boolean; lecon_id?: string }): Promise<Seance | null> {
+export async function commencerSeance(base: BaseDarija, ctx: Contexte, contenu: Contenu, choix: { minutes: number; continuer?: boolean; lecon_id?: string; jouable?: (audio: string) => boolean; micro?: boolean }): Promise<Seance | null> {
   const s = await lireSituation(base, ctx, contenu);
   const suivis = (await base.elements.toArray()).filter((x) => disponible(contenu, x.element));
   const candidats = [...s.file.apprentissage, ...s.file.revisions].map((x) => x.element).concat(s.file.nouveaux);
   const passees = await lirePassees(base, candidats.length > 0 ? candidats : suivis.map((x) => x.element));
   const refaite = contenu.lecons.find((l) => l.lecon.id === choix.lecon_id);
   const recentes = await base.journal.orderBy('rang').reverse().limit(200).toArray();
+  const oraux = choix.micro ? (await base.journal.where('type').equals('oral').reverse().sortBy('rang')).flatMap((e) => (e.type === 'oral' ? [e] : [])) : undefined;
   const debut = ctx.maintenant();
   const situee = refaite ?? (s.permise || choix.continuer ? s.lecon : null);
   const activites = composerActivites({
@@ -128,6 +129,8 @@ export async function commencerSeance(base: BaseDarija, ctx: Contexte, contenu: 
     minutes: choix.minutes,
     secondes: secondesParRevision(recentes),
     silencieux: s.reglages.silencieux,
+    ...(choix.jouable ? { jouable: choix.jouable } : {}),
+    ...(oraux ? { oraux } : {}),
     passees,
     hasard: creerHasard(Date.parse(debut)),
   });
@@ -266,6 +269,25 @@ export async function repondre(base: BaseDarija, ctx: Contexte, s: Seance, donne
     }
     return { reponse, seance: await enregistrerPosition(base, ctx, suite, a?.repere ?? null) };
   });
+}
+
+/** Phrase dite à voix haute. « À retravailler » la fait revenir en fin de séance, sans toucher aux cartes. */
+export async function noterOral(base: BaseDarija, ctx: Contexte, s: Seance, reussi: boolean, duree_ms: number): Promise<Seance> {
+  const a = s.activites[s.position];
+  if (a?.type !== 'epreuve') return s;
+  return base.transaction('rw', base.seances, base.journal, async () => {
+    await base.journal.add(versLigne({
+      type: 'oral', id: ctx.nouvelId(), instant: ctx.maintenant(), fuseau: ctx.fuseau(), seance_id: s.id, phrase_id: a.epreuve.phrase_id, reussi, duree_ms: Math.min(DUREE_MAX_MS, Math.max(0, Math.round(duree_ms))),
+    }));
+    return enregistrerPosition(base, ctx, avancer(s, reussi), a.repere);
+  });
+}
+
+/** Mode silencieux activé, ou réseau coupé, au milieu d'une séance : les exercices sonores restants s'effacent. */
+export async function adapterSons(base: BaseDarija, s: Seance, garder: (audio: string) => boolean): Promise<Seance> {
+  const suite = retirerSons(s, garder);
+  if (suite !== s) await base.seances.put(suite);
+  return suite;
 }
 
 /** « Ma réponse était correcte aussi » : la réponse est annulée, reprise comme juste, et signalée. */

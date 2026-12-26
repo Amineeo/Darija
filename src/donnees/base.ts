@@ -18,6 +18,16 @@ export interface CopieSecurite {
   contenu: string;
 }
 
+/** Voix enregistrée pour le contenu, en attente d'export. Jamais dans une sauvegarde ni sur Internet. */
+export interface Enregistrement {
+  /** Identifiant du texte lu : ce sera le nom du fichier exporté. */
+  cle: string;
+  type: string;
+  donnees: ArrayBuffer;
+  duree_ms: number;
+  date: string;
+}
+
 export class BaseDarija extends Dexie {
   journal!: Table<LigneJournal, number>;
   elements!: Table<ElementSuivi, string>;
@@ -25,6 +35,7 @@ export class BaseDarija extends Dexie {
   copies_securite!: EntityTable<CopieSecurite, 'id'>;
   /** Au plus une ligne : la séance en cours, pour la reprendre à la question exacte. */
   seances!: Table<Seance, string>;
+  enregistrements!: Table<Enregistrement, string>;
   private readonly restaurations = new WeakSet<Transaction>();
 
   constructor(nom = 'darija') {
@@ -37,6 +48,8 @@ export class BaseDarija extends Dexie {
       copies_securite: '++id, date',
       seances: 'id',
     });
+    // Phase 7 : une table de plus, rien d'autre ne change.
+    this.version(2).stores({ enregistrements: 'cle' });
     this.journal.hook('updating', () => {
       throw new Error('Le journal ne se modifie pas');
     });

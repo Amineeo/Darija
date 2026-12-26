@@ -34,6 +34,13 @@ import imprimer from '@phosphor-icons/core/regular/printer.svg?raw';
 import chrono from '@phosphor-icons/core/regular/timer.svg?raw';
 import bilan from '@phosphor-icons/core/regular/exam.svg?raw';
 import defi from '@phosphor-icons/core/regular/chats-circle.svg?raw';
+import telecharger from '@phosphor-icons/core/regular/download-simple.svg?raw';
+import supprimer from '@phosphor-icons/core/regular/trash.svg?raw';
+import micro from '@phosphor-icons/core/regular/microphone.svg?raw';
+import arreter from '@phosphor-icons/core/regular/stop.svg?raw';
+import lecture from '@phosphor-icons/core/regular/play.svg?raw';
+import ecouter from '@phosphor-icons/core/regular/ear.svg?raw';
+import exporter from '@phosphor-icons/core/regular/export.svg?raw';
 import notions from '@phosphor-icons/core/regular/tree-structure.svg?raw';
 import accueilPlein from '@phosphor-icons/core/fill/house-simple-fill.svg?raw';
 import parcoursPlein from '@phosphor-icons/core/fill/path-fill.svg?raw';
@@ -45,7 +52,7 @@ import justePlein from '@phosphor-icons/core/fill/check-circle-fill.svg?raw';
 import pointsPlein from '@phosphor-icons/core/fill/lightning-fill.svg?raw';
 import revoirPlein from '@phosphor-icons/core/fill/info-fill.svg?raw';
 
-const CONTOURS = { accueil, parcours, lire, moi, fermer, juste, revoir, serie, quete, silence, cahier, conjugaison, legende, traduire, verrou, etoile, reviser, signaler, horsligne, erreur, chargement, maj, son, chercher, coche, effacer, indice, points, retour, precedent, suivant, imprimer, chrono, bilan, defi, notions } as const;
+const CONTOURS = { accueil, parcours, lire, moi, fermer, juste, revoir, serie, quete, silence, cahier, conjugaison, legende, traduire, verrou, etoile, reviser, signaler, horsligne, erreur, chargement, maj, son, chercher, coche, effacer, indice, points, retour, precedent, suivant, imprimer, chrono, bilan, defi, notions, telecharger, supprimer, micro, arreter, lecture, ecouter, exporter } as const;
 const PLEINES: Partial<Record<NomIcone, string>> = {
   accueil: accueilPlein,
   parcours: parcoursPlein,

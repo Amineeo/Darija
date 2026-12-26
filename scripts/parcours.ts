@@ -15,7 +15,7 @@ const base = process.env.BASE ?? '/';
 const PORT = Number(process.env.PORT ?? 4181);
 const serveur = await preview({ base, preview: { port: PORT, strictPort: true } });
 const url = serveur.resolvedUrls?.local[0] ?? `http://localhost:${PORT}${base}`;
-const navigateur = await chromium.launch();
+const navigateur = await chromium.launch({ args: ['--use-fake-ui-for-media-stream', '--use-fake-device-for-media-stream', '--autoplay-policy=no-user-gesture-required'] });
 const defauts = new Set<string>();
 const signaler = (d: string) => defauts.add(d);
 const { unites } = JSON.parse(readFileSync('content/curriculum.json', 'utf8')) as Curriculum;
@@ -65,13 +65,14 @@ const compter = (page: Page, table: string) =>
   );
 
 async function jouer(largeur: number, hauteur: number, theme: 'light' | 'dark', deja = false) {
-  const contexte = await navigateur.newContext({ viewport: { width: largeur, height: hauteur }, colorScheme: theme, deviceScaleFactor: 2, reducedMotion: 'reduce', hasTouch: true });
+  const contexte = await navigateur.newContext({ deviceScaleFactor: Number(process.env.ECHELLE ?? 1), viewport: { width: largeur, height: hauteur }, colorScheme: theme, deviceScaleFactor: 2, reducedMotion: 'reduce', hasTouch: true });
   const page = await contexte.newPage();
   page.setDefaultTimeout(5000);
   page.on('pageerror', (e) => signaler(String(e)));
   page.on('console', (m) => { if (m.type() === 'error') signaler(`console : ${m.text()}`); });
   page.on('request', (r) => { if (!r.url().startsWith(url) && !/^(data|blob):/.test(r.url())) signaler(`requête externe : ${r.url()}`); });
   const vus = new Set<string>();
+  const sonores = new Map<string, number>();
   const photo = async (nom: string) => {
     if (vus.has(nom)) return;
     vus.add(nom);
@@ -113,6 +114,24 @@ async function jouer(largeur: number, hauteur: number, theme: 'light' | 'dark', 
       await photo('exercice-carte-reponse');
       return bouton(/^Bien/).click();
     }
+    if ('son' in forme && forme.son) {
+      sonores.set(exercice, (sonores.get(exercice) ?? 0) + 1);
+      // Le son se lit vraiment, depuis le téléphone, jusqu'à sa fin.
+      await bouton('Écouter').click();
+      await bouton('Arrêter').waitFor();
+      await bouton('Écouter').waitFor({ timeout: 15_000 });
+      if (await page.getByText(/Le son n’a pas pu être lu/).count()) signaler(`son illisible : ${forme.son}`);
+    }
+    if (forme.type === 'repeter') {
+      await bouton('M’enregistrer').click();
+      await page.getByText('À toi, parle maintenant.').waitFor();
+      await photo('exercice-oral-micro');
+      await page.waitForTimeout(400);
+      await bouton('Arrêter').click();
+      await bouton('Le modèle, puis moi').click();
+      await photo('exercice-oral-comparer');
+      return bouton('C’est bon').click();
+    }
     if (forme.type === 'choix') {
       await page.locator('main button[aria-pressed]').nth(rater ? (forme.bonne + 1) % forme.options.length : forme.bonne).click();
     } else if (forme.type === 'ordre') {
@@ -127,6 +146,8 @@ async function jouer(largeur: number, hauteur: number, theme: 'light' | 'dark', 
         reste = reste.slice(jeton.latin.length + 1);
       }
       for (const i of rater ? [...pris].reverse() : pris) await jetons.nth(i).click();
+    } else if (forme.type === 'dicter') {
+      await page.getByRole('textbox').fill(rater ? 'zzz' : forme.phrase.latin);
     } else if (forme.type === 'ecrire') {
       await page.getByRole('textbox').fill(rater ? 'zzz' : (forme.attendues[0]?.latin ?? ''));
     } else if (forme.type === 'reperer') {
@@ -155,6 +176,7 @@ async function jouer(largeur: number, hauteur: number, theme: 'light' | 'dark', 
   await bouton('Commencer ma séance').waitFor();
   await page.evaluate(() => navigator.serviceWorker.ready.then(() => undefined));
   await page.getByText('Prêt hors ligne').waitFor({ timeout: 15_000 });
+  await page.getByText('sons compris').waitFor({ timeout: 30_000 });
   await photo('accueil-debut');
 
   /** Joue la séance ouverte jusqu'à son écran de fin ; `rater` choisit les questions manquées. */
@@ -314,6 +336,10 @@ async function jouer(largeur: number, hauteur: number, theme: 'light' | 'dark', 
     return contexte.close();
   }
 
+  if (avant.length > 0) {
+    await page.goto(`${url}#/`);
+    await page.getByText('sons compris').waitFor({ timeout: 30_000 });
+  }
   await ecran('#/parcours', 'parcours-debut');
   await ecran('#/cahier', 'cahier-vide');
   await ecran('#/atelier', 'atelier-vide');
@@ -420,11 +446,41 @@ async function jouer(largeur: number, hauteur: number, theme: 'light' | 'dark', 
     await page.getByRole('heading', { name: 'Quêtes du jour' }).waitFor();
     revisions++;
   }
+  // Son activé, toujours sans réseau : écoute, dictée et voix haute.
+  await page.goto(`${url}#/`);
+  await page.getByRole('switch', { name: /Mode silencieux/ }).click();
+  for (let tour = 0; tour < 4 && ['ecoute', 'dictee', 'oral'].some((t) => !sonores.has(t)); tour++) {
+    await page.clock.setFixedTime(new Date(Date.now() + (40 + tour * 9) * 86_400_000));
+    await page.goto(`${url}#/`);
+    await page.reload();
+    await bouton(/^(Commencer ma séance|Réviser librement)$/).click();
+    await derouler(uneSurCinq);
+    await photo('fin-seance-sonore');
+    await bouton('Terminer').click();
+    await page.getByRole('heading', { name: 'Quêtes du jour' }).waitFor();
+  }
+  for (const t of ['ecoute', 'dictee', 'oral']) if (!sonores.has(t)) signaler(`aucun exercice de type ${t}`);
+  await ecran(`#/ecoute/${UNITE}`, 'ecouter');
+  await bouton(/^Écouter : /).first().click();
+  await bouton('Arrêter').first().waitFor();
+  await bouton('Arrêter').waitFor({ state: 'hidden', timeout: 15_000 });
+  if (await bouton('Son indisponible, réessayer').count()) signaler('son illisible sans réseau');
+  await ecran('#/enregistrer', 'enregistrer');
+  await bouton('Enregistrer').click();
+  await page.getByText('Parle maintenant.').waitFor();
+  await page.waitForTimeout(400);
+  await bouton('Arrêter').click();
+  await page.getByText('Enregistré', { exact: true }).waitFor();
+  await photo('enregistrer-fait');
+  await bouton('Suivant').click();
+  const [archive] = await Promise.all([page.waitForEvent('download'), bouton('Partager l’archive').click()]);
+  if (!/^enregistrements-.*\.zip$/.test(archive.suggestedFilename())) signaler(`archive mal nommée : ${archive.suggestedFilename()}`);
+  await archive.saveAs(path.join(dossier, `archive-${largeur}-${theme}.zip`));
   await page.goto(`${url}#/moi`);
   await page.getByRole('heading', { level: 1 }).waitFor();
   await photo('moi');
   const reponses = await compter(page, 'journal');
-  console.log(`${largeur} × ${hauteur} ${theme} : ${lecons} leçons terminées, ${reponses} entrées au journal, ${avion ? 'sans réseau dès la 6e activité' : 'EN LIGNE'}, ${revisions} séances de révision, ${vus.size} écrans vus`);
+  console.log(`${largeur} × ${hauteur} ${theme} : ${lecons} leçons terminées, ${reponses} entrées au journal, ${avion ? 'sans réseau dès la 6e activité' : 'EN LIGNE'}, ${revisions} séances de révision, ${[...sonores].map(([t, n]) => `${n} ${t}`).join(', ')}, ${vus.size} écrans vus`);
   await contexte.close();
 }
 

@@ -1,4 +1,5 @@
-import type { Dialogue, ElementRef, EntreeCurriculum, Etape, Evenement, Exercice, Lecon, Mot, NotionCarte, NotionEnseignee, Phrase, Situation, Texte, Unite, Verbe } from '../schemas/index.ts';
+import { cleExemple, cleTexte, sonsDe, type TexteAudible } from './audio.ts';
+import type { Dialogue, Ecoutes, ElementRef, EntreeCurriculum, Etape, Evenement, Exercice, Lecon, Mot, NotionCarte, NotionEnseignee, Phrase, Situation, Texte, Unite, Verbe } from '../schemas/index.ts';
 
 /** Contenu d'une unité rédigée, tel qu'il est dans /content. */
 export interface ContenuUnite {
@@ -11,6 +12,8 @@ export interface ContenuUnite {
   texte: Texte;
   situation: Situation;
   exercices: Exercice[];
+  /** Absent tant que l'unité n'a pas de phrases enregistrées. */
+  ecoute?: Ecoutes;
 }
 
 export interface PhraseRef {
@@ -43,13 +46,17 @@ export interface Contenu {
   notions: Map<string, NotionCarte>;
   /** Phrases utilisables en révision ; l'exemple d'un mot porte l'identifiant du mot. */
   phrases: Map<string, Phrase>;
+  /** Phrases enregistrées ajoutées pour l'oreille. À part : elles peuvent montrer une forme que les leçons n'ont pas encore présentée. */
+  ecoutes: Map<string, Phrase>;
+  /** Fichiers audio de chaque unité, à garder hors ligne. */
+  sons: Map<string, string[]>;
   /** Mots de la leçon qui présente une phrase ou un exercice : il ne sert en révision qu'une fois cette leçon ouverte. */
   ancres: Map<string, readonly string[]>;
 }
 
 export function indexer(curriculum: readonly EntreeCurriculum[], contenus: ReadonlyMap<string, ContenuUnite>, notions: readonly NotionCarte[] = []): Contenu {
   const c: Contenu = {
-    unites: [...curriculum], lecons: [], mots: new Map(), verbes: new Map(), fiches: new Map(), exercices: new Map(), dialogues: new Map(), textes: new Map(), phrases: new Map(),
+    unites: [...curriculum], lecons: [], mots: new Map(), verbes: new Map(), fiches: new Map(), exercices: new Map(), dialogues: new Map(), textes: new Map(), phrases: new Map(), ecoutes: new Map(), sons: new Map(),
     situations: new Map(), presentations: new Map(), ancres: new Map(), notions: new Map(notions.map((n) => [n.id, n])),
   };
   for (const unite of curriculum) {
@@ -70,6 +77,8 @@ export function indexer(curriculum: readonly EntreeCurriculum[], contenus: Reado
     c.presentations.set(unite.id, u.unite);
     const { verbes, grammaire, dialogue, texte } = u;
     for (const p of [...verbes, ...grammaire, texte].flatMap((x) => x.phrases).concat(dialogue.repliques)) if (!p.retire) c.phrases.set(p.id, p);
+    for (const p of u.ecoute ?? []) if (!p.retire) c.ecoutes.set(p.id, p);
+    c.sons.set(unite.id, sonsDe(u));
     ancrer(c, u);
   }
   return c;
@@ -161,6 +170,44 @@ export const presente = (c: Contenu, id: string, connus: ReadonlySet<string>) =>
 
 /** Phrases utilisables en révision avec ce qui a été appris. */
 export const phrasesAccessibles = (c: Contenu, connus: ReadonlySet<string>) => [...c.phrases].filter(([id, p]) => accessible(p, connus) && presente(c, id, connus));
+
+/** Phrases que l'on peut entendre avec ce qui a été appris, une seule fois chaque enregistrement. */
+export function phrasesAudibles(c: Contenu, connus: ReadonlySet<string>, jouable: (audio: string) => boolean = () => true): [string, Phrase & { audio: string }][] {
+  const vus = new Set<string>();
+  return [...phrasesAccessibles(c, connus), ...[...c.ecoutes].filter(([, p]) => accessible(p, connus))].flatMap(([id, p]) => {
+    if (p.audio === null || vus.has(p.audio) || !jouable(p.audio)) return [];
+    vus.add(p.audio);
+    return [[id, { ...p, audio: p.audio }] as [string, Phrase & { audio: string }]];
+  });
+}
+
+/** Phrases enregistrées où un mot s'entend, les plus courtes d'abord. */
+export function entendreMot(c: Contenu, mot_id: string, nombre = 3): [string, Phrase & { audio: string }][] {
+  const connus = new Set([...c.mots.keys(), ...c.verbes.keys()]);
+  return phrasesAudibles(c, connus).filter(([, p]) => p.segments.some((s) => s.mot_id === mot_id)).sort(([, a], [, b]) => a.segments.length - b.segments.length).slice(0, nombre);
+}
+
+/** Toutes les phrases enregistrées d'une unité, dans l'ordre du contenu. */
+export function ecoutesUnite(c: Contenu, unite_id: string): [string, Phrase & { audio: string }][] {
+  const prefixe = unite_id.slice(0, 6);
+  const connus = new Set([...c.mots.keys(), ...c.verbes.keys()]);
+  return phrasesAudibles(c, connus).filter(([id]) => id.startsWith(prefixe));
+}
+
+/** Textes d'une unité encore sans enregistrement : ses mots, puis ses phrases, chacun une seule fois. */
+export function textesMuets(c: Contenu, unite_id: string): { mots: TexteAudible[]; phrases: TexteAudible[] } {
+  const prefixe = unite_id.slice(0, 6);
+  const vus = new Set<string>();
+  const garder = (cle: string, t: { arabe: string; latin: string; audio: string | null }, francais: string): TexteAudible[] => {
+    if (t.audio !== null || vus.has(cleTexte(t))) return [];
+    vus.add(cleTexte(t));
+    return [{ cle, arabe: t.arabe, latin: t.latin, francais }];
+  };
+  const mots = [...c.mots.values()].filter((m) => !m.retire && m.id.startsWith(prefixe)).flatMap((m) => garder(m.id, m, m.francais.join(', ')));
+  // L'exemple d'un mot porte l'identifiant du mot : son fichier, lui, a son propre nom.
+  const phrases = [...c.phrases].filter(([id]) => id.startsWith(prefixe)).flatMap(([id, p]) => garder(c.mots.has(id) ? cleExemple(id) : id, p, p.francais));
+  return { mots, phrases };
+}
 
 /** Ce qu'une leçon ajoute aux révisions, dans l'ordre où elle le présente. */
 export function elementsLecon(c: Contenu, lecon: Lecon): ElementRef[] {

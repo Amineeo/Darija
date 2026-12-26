@@ -7,6 +7,7 @@ import {
   CarteGrammaire,
   Curriculum,
   Dialogue,
+  Ecoutes,
   Essais,
   Exercice,
   Lecon,
@@ -43,7 +44,10 @@ const FICHIERS_UNITE = {
   'texte.json': Texte,
   'situation.json': Situation,
   'exercices.json': Exercice.array(),
+  'ecoute.json': Ecoutes,
 } as const;
+/** Une unité peut attendre ses enregistrements. */
+const FACULTATIFS: readonly string[] = ['ecoute.json'];
 type NomFichier = keyof typeof FICHIERS_UNITE;
 type ContenuUnite = { [K in NomFichier]?: z.infer<(typeof FICHIERS_UNITE)[K]> };
 
@@ -202,7 +206,7 @@ export function validerContenu(
     };
 
     for (const nom of Object.keys(FICHIERS_UNITE)) {
-      if (!fichiers.has(`unites/${id}/${nom}`)) manque(`${nom} absent`);
+      if (!FACULTATIFS.includes(nom) && !fichiers.has(`unites/${id}/${nom}`)) manque(`${nom} absent`);
     }
     if (c['unite.json'] && c['unite.json'].id !== id) faute(`unite.json porte l'identifiant ${c['unite.json'].id}`);
 

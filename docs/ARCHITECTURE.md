@@ -15,7 +15,7 @@ journal → cartes, maîtrise, points, série, badges
 | `src/domaine/` | fonctions pures, horloge et hasard injectés |
 | `src/donnees/` | Dexie, migrations, sauvegarde |
 | `src/ui/`, `src/ecrans/` | composants, écrans |
-| `src/pwa/` | cache hors ligne et mise à jour ; audio en Phase 7 |
+| `src/pwa/` | cache hors ligne et mise à jour ; les sons sont gardés par `src/donnees/sons.ts` |
 | `scripts/` | validation, sources, puis relecture, audio, bilan |
 
 ## Base locale (version 1, figée depuis la mise en ligne du 26 décembre 2026)
@@ -27,10 +27,11 @@ journal → cartes, maîtrise, points, série, badges
 | `reglages` | clé | – | préférences, date de dernière sauvegarde |
 | `copies_securite` | id | date | copie avant restauration |
 | `seances` | id | – | séance en cours, une au plus, hors sauvegarde |
+| `enregistrements` (version 2) | identifiant du texte | – | voix enregistrées pour le contenu, hors sauvegarde |
 
-À ajouter avec leur fonction : `enregistrements` (Phase 7), `bilans` (Phase 8). Déblocage, maîtrise et quêtes n'ont pas de table : ils se recalculent.
+À ajouter avec sa fonction : `bilans` (Phase 8). Déblocage, maîtrise et quêtes n'ont pas de table : ils se recalculent.
 
-Événements du journal : réponse, annulation, réglages, étape de leçon, signalement, test d'unité, mise en situation, lecture, demande de révision, erreur de contenu ; puis dépense. Forme exacte : `src/schemas/progression.ts`.
+Événements du journal : réponse, annulation, réglages, étape de leçon, signalement, test d'unité, mise en situation, lecture, demande de révision, erreur de contenu, phrase à voix haute ; puis dépense. Forme exacte : `src/schemas/progression.ts`.
 
 ## Révision (Phase 2)
 

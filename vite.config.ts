@@ -13,7 +13,15 @@ export default defineConfig({
       // La mise à jour attend l'accord de l'utilisateur.
       registerType: 'prompt',
       injectRegister: false,
-      workbox: { globPatterns: ['**/*.{js,css,html,woff2,png,svg}'], navigateFallback: 'index.html', cleanupOutdatedCaches: true },
+      workbox: { globPatterns: ['**/*.{js,css,html,woff2,png,svg}'], navigateFallback: 'index.html', cleanupOutdatedCaches: true,
+        // Les sons ne partent pas avec l'application : ils se gardent unité par unité (src/donnees/sons.ts), dans ce même cache.
+        runtimeCaching: [{
+          urlPattern: ({ sameOrigin, url }) => sameOrigin && /\/audio\/[\w-]+\/[\w-]+\.(?:mp3|m4a)$/.test(url.pathname),
+          handler: 'CacheFirst',
+          // Safari demande l'audio par morceaux : la réponse gardée entière est découpée à la volée.
+          options: { cacheName: 'sons', rangeRequests: true, cacheableResponse: { statuses: [200] } },
+        }],
+      },
       manifest: {
         name: 'Darija',
         short_name: 'Darija',

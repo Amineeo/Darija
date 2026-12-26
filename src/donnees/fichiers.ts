@@ -1,6 +1,6 @@
 /** Remet un fichier à l'utilisateur. Renvoie false s'il a refermé la feuille de partage. */
-export async function remettreFichier(nom: string, contenu: string): Promise<boolean> {
-  const fichier = new File([contenu], nom, { type: 'application/json' });
+export async function remettreFichier(nom: string, contenu: string | Uint8Array<ArrayBuffer>, type = 'application/json'): Promise<boolean> {
+  const fichier = new File([contenu], nom, { type });
   if (typeof navigator.share === 'function' && navigator.canShare?.({ files: [fichier] })) {
     try {
       await navigator.share({ files: [fichier] });
