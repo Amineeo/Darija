@@ -32,7 +32,7 @@
 - `audio:import` : Phase 7. `bilan` : Phase 8.
 
 ## Points connus
-- Le déploiement classique de GitHub (« pages build and deployment ») tourne encore à chaque fusion, à côté de « Publier » : le dernier fini l'emporte. Remettre Settings › Pages › Source sur « GitHub Actions ».
+- Source de Pages remise sur « GitHub Actions » le 26 décembre 2026. Si une exécution « pages build and deployment » réapparaît après une fusion, le réglage est à refaire : elle peut écraser l'application.
 - Réglages GitHub Pages qui ont débloqué la publication : `INSTALLATION.md`, section 2.
 - Partage et choix d'un fichier, installation, impression et mode avion non essayés sur iPhone : seul Chromium est disponible en session cloud.
 - Phrases incertaines : champ `doute` dans le contenu, à montrer au relecteur en Phase 5.
