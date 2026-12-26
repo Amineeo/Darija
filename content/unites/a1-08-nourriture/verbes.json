@@ -1749,19 +1749,20 @@
         "review_status": "a_relire"
       },
       {
-        "arabe": "شنو كتفطر؟",
-        "latin": "chnou katfTer?",
-        "francais": "Que prends-tu au petit-déjeuner ?",
+        "arabe": "واش كتفطر فالدار؟",
+        "latin": "wach katfTer fddar?",
+        "francais": "Est-ce que tu prends le petit-déjeuner à la maison ?",
         "audio": null,
         "segments": [
           {
-            "arabe": "شنو",
-            "latin": "chnou",
-            "mot_id": "a1-01-chnou",
+            "arabe": "واش",
+            "latin": "wach",
+            "mot_id": "a1-01-wach",
             "nature": "interrogatif",
-            "glose": "quoi",
+            "glose": "est-ce que",
             "francais_indices": [
-              0
+              0,
+              1
             ]
           },
           {
@@ -1783,9 +1784,43 @@
             ],
             "glose": "tu prends le petit-déjeuner",
             "francais_indices": [
-              1,
               2,
-              3
+              3,
+              4,
+              5
+            ]
+          },
+          {
+            "arabe": "فالدار",
+            "latin": "fddar",
+            "mot_id": "a1-02-ddar",
+            "nature": "nom",
+            "parties": [
+              {
+                "latin": "f",
+                "arabe": "ف",
+                "role": "preposition",
+                "nature": "preposition",
+                "francais_indices": [
+                  6
+                ]
+              },
+              {
+                "latin": "d",
+                "arabe": "ال",
+                "role": "article"
+              },
+              {
+                "latin": "dar",
+                "arabe": "دار",
+                "role": "radical"
+              }
+            ],
+            "glose": "à la maison",
+            "francais_indices": [
+              6,
+              7,
+              8
             ]
           }
         ],

@@ -757,9 +757,9 @@
       "review_status": "a_relire"
     },
     {
-      "arabe": "فالعشا، كتاكل غير شلاضة و الفرماج.",
-      "latin": "fl3cha, katakoul ghir chlaDa w lfermaj.",
-      "francais": "Au dîner, elle mange seulement une salade et du fromage.",
+      "arabe": "فالعشا، كتاكل غير الشلاضة و الفرماج.",
+      "latin": "fl3cha, katakoul ghir chchlaDa w lfermaj.",
+      "francais": "Au dîner, elle mange seulement de la salade et du fromage.",
       "audio": null,
       "segments": [
         {
@@ -828,14 +828,27 @@
           ]
         },
         {
-          "arabe": "شلاضة",
-          "latin": "chlaDa",
+          "arabe": "الشلاضة",
+          "latin": "chchlaDa",
           "mot_id": "a1-08-chlada",
           "nature": "nom",
-          "glose": "salade",
+          "parties": [
+            {
+              "latin": "ch",
+              "arabe": "ال",
+              "role": "article"
+            },
+            {
+              "latin": "chlaDa",
+              "arabe": "شلاضة",
+              "role": "radical"
+            }
+          ],
+          "glose": "la salade",
           "francais_indices": [
             5,
-            6
+            6,
+            7
           ]
         },
         {
@@ -845,7 +858,7 @@
           "nature": "connecteur",
           "glose": "et",
           "francais_indices": [
-            7
+            8
           ]
         },
         {
@@ -867,8 +880,8 @@
           ],
           "glose": "le fromage",
           "francais_indices": [
-            8,
-            9
+            9,
+            10
           ]
         }
       ],

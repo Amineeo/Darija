@@ -1121,9 +1121,9 @@
       "review_status": "a_relire"
     },
     {
-      "arabe": "ماشي مشكل. فالطاجين، كاين غير خيزو.",
-      "latin": "machi mouchkil. fTTajin, kayn ghir 5izzou.",
-      "francais": "Pas de problème. Dans le tajine, il y a seulement des carottes.",
+      "arabe": "ماشي مشكل. الطاجين بلا بصلة.",
+      "latin": "machi mouchkil. TTajin bla beSla.",
+      "francais": "Pas de problème. Le tajine est sans oignon.",
       "audio": null,
       "segments": [
         {
@@ -1148,20 +1148,11 @@
           ]
         },
         {
-          "arabe": "فالطاجين",
-          "latin": "fTTajin",
+          "arabe": "الطاجين",
+          "latin": "TTajin",
           "mot_id": "a1-08-tajin",
           "nature": "nom",
           "parties": [
-            {
-              "latin": "f",
-              "arabe": "ف",
-              "role": "preposition",
-              "nature": "preposition",
-              "francais_indices": [
-                3
-              ]
-            },
             {
               "latin": "T",
               "arabe": "ال",
@@ -1173,7 +1164,7 @@
               "role": "radical"
             }
           ],
-          "glose": "dans le tajine",
+          "glose": "le tajine",
           "francais_indices": [
             3,
             4,
@@ -1181,36 +1172,23 @@
           ]
         },
         {
-          "arabe": "كاين",
-          "latin": "kayn",
-          "mot_id": "a1-07-kayn",
-          "nature": "expression",
-          "glose": "il y a",
+          "arabe": "بلا",
+          "latin": "bla",
+          "mot_id": "a1-03-bla",
+          "nature": "preposition",
+          "glose": "sans",
           "francais_indices": [
-            6,
-            7,
-            8
+            6
           ]
         },
         {
-          "arabe": "غير",
-          "latin": "ghir",
-          "mot_id": "a1-04-ghir",
-          "nature": "adverbe",
-          "glose": "seulement",
-          "francais_indices": [
-            9
-          ]
-        },
-        {
-          "arabe": "خيزو",
-          "latin": "5izzou",
-          "mot_id": "a1-08-5izzou",
+          "arabe": "بصلة",
+          "latin": "beSla",
+          "mot_id": "a1-08-besla",
           "nature": "nom",
-          "glose": "carottes",
+          "glose": "oignon",
           "francais_indices": [
-            10,
-            11
+            7
           ]
         }
       ],
@@ -1457,9 +1435,9 @@
       "review_status": "a_relire"
     },
     {
-      "arabe": "بصحتك! واش ماشي مالح؟",
-      "latin": "bSe7tek! wach machi male7?",
-      "francais": "Bon appétit ! Est-ce que ce n’est pas trop salé ?",
+      "arabe": "بصحتك! واش مالح بزاف؟",
+      "latin": "bSe7tek! wach male7 bezzaf?",
+      "francais": "Bon appétit ! Est-ce que c’est trop salé ?",
       "audio": null,
       "segments": [
         {
@@ -1485,27 +1463,23 @@
           ]
         },
         {
-          "arabe": "ماشي",
-          "latin": "machi",
-          "mot_id": "a1-01-machi",
-          "nature": "negation",
-          "glose": "ne… pas",
-          "francais_indices": [
-            4,
-            5,
-            6,
-            7,
-            8
-          ]
-        },
-        {
           "arabe": "مالح",
           "latin": "male7",
           "mot_id": "a1-08-male7",
           "nature": "adjectif",
           "glose": "salé",
           "francais_indices": [
-            9
+            7
+          ]
+        },
+        {
+          "arabe": "بزاف",
+          "latin": "bezzaf",
+          "mot_id": "a1-03-bezzaf",
+          "nature": "adverbe",
+          "glose": "beaucoup, très",
+          "francais_indices": [
+            6
           ]
         }
       ],
@@ -2277,9 +2251,9 @@
       "review_status": "a_relire"
     },
     {
-      "arabe": "و أنا؟ أنا ناكل!",
-      "latin": "w ana? ana nakoul!",
-      "francais": "Et moi ? Moi, je mangerai !",
+      "arabe": "و أنا؟ بغيت ناكل!",
+      "latin": "w ana? bghit nakoul!",
+      "francais": "Et moi ? Je veux manger !",
       "audio": null,
       "segments": [
         {
@@ -2303,13 +2277,26 @@
           ]
         },
         {
-          "arabe": "أنا",
-          "latin": "ana",
-          "mot_id": "a1-01-ana",
-          "nature": "pronom",
-          "glose": "moi, je",
+          "arabe": "بغيت",
+          "latin": "bghit",
+          "mot_id": "a1-03-bgha",
+          "nature": "verbe",
+          "parties": [
+            {
+              "latin": "bghi",
+              "arabe": "بغي",
+              "role": "radical"
+            },
+            {
+              "latin": "t",
+              "arabe": "ت",
+              "role": "suffixe"
+            }
+          ],
+          "glose": "je veux",
           "francais_indices": [
-            2
+            2,
+            3
           ]
         },
         {
@@ -2331,7 +2318,6 @@
           ],
           "glose": "manger, avec « je »",
           "francais_indices": [
-            3,
             4
           ]
         }

@@ -336,9 +336,9 @@
     "theme": "manger",
     "niveau": "A1",
     "exemple": {
-      "arabe": "فالعشا، كناكل حريرة.",
-      "latin": "fl3cha, kanakoul 7rira.",
-      "francais": "Au dîner, je mange une soupe.",
+      "arabe": "فالعشا، كنشرب الحريرة.",
+      "latin": "fl3cha, kanchreb l7rira.",
+      "francais": "Au dîner, je prends de la harira.",
       "audio": null,
       "segments": [
         {
@@ -374,9 +374,9 @@
           ]
         },
         {
-          "arabe": "كناكل",
-          "latin": "kanakoul",
-          "mot_id": "a1-04-kla",
+          "arabe": "كنشرب",
+          "latin": "kanchreb",
+          "mot_id": "a1-03-chreb",
           "nature": "verbe",
           "parties": [
             {
@@ -385,26 +385,39 @@
               "role": "prefixe"
             },
             {
-              "latin": "akoul",
-              "arabe": "اكل",
+              "latin": "chreb",
+              "arabe": "شرب",
               "role": "radical"
             }
           ],
-          "glose": "je mange",
+          "glose": "je bois",
           "francais_indices": [
             2,
             3
           ]
         },
         {
-          "arabe": "حريرة",
-          "latin": "7rira",
+          "arabe": "الحريرة",
+          "latin": "l7rira",
           "mot_id": "a1-08-7rira",
           "nature": "nom",
-          "glose": "harira, soupe",
+          "parties": [
+            {
+              "latin": "l",
+              "arabe": "ال",
+              "role": "article"
+            },
+            {
+              "latin": "7rira",
+              "arabe": "حريرة",
+              "role": "radical"
+            }
+          ],
+          "glose": "la harira",
           "francais_indices": [
             4,
-            5
+            5,
+            6
           ]
         }
       ]
@@ -414,7 +427,7 @@
       "region": null,
       "registre": "courant",
       "arabe_standard": null,
-      "usage": null
+      "usage": "La harira se « boit » : « kanchreb l7rira »."
     },
     "emprunt": null,
     "source": {
@@ -491,7 +504,7 @@
       "region": null,
       "registre": "courant",
       "arabe_standard": null,
-      "usage": "« ana ji3an », j’ai faim. Une femme dit « ana ji3ana »."
+      "usage": "« ana ji3an », j’ai faim. Une femme dit « ana ji3ana ». On entend aussi « fiya jjou3 »."
     },
     "emprunt": null,
     "source": {
@@ -511,7 +524,7 @@
       "chbe3an"
     ],
     "francais": [
-      "qui n’a plus faim"
+      "rassasié, qui n’a plus faim"
     ],
     "type": "adjectif",
     "genre": null,
@@ -570,12 +583,12 @@
       "region": null,
       "registre": "courant",
       "arabe_standard": null,
-      "usage": "Poli pour refuser un autre plat. Une femme dit « ana chb3ana »."
+      "usage": "Poli pour refuser un autre plat. Une femme dit « ana chb3ana ». On entend aussi « chbe3t »."
     },
     "emprunt": null,
     "source": {
       "type": "doda",
-      "ref": "sentences.csv:37194"
+      "ref": "sentences.csv:2255"
     },
     "doute": null,
     "review_status": "a_relire"
@@ -1317,12 +1330,12 @@
       "region": null,
       "registre": "courant",
       "arabe_standard": null,
-      "usage": "« l7em mechwi », de la viande grillée."
+      "usage": "« l7em mechwi », de la viande grillée. Au féminin : « mechwiya »."
     },
     "emprunt": null,
     "source": {
       "type": "doda",
-      "ref": "food.csv:102"
+      "ref": "food.csv:103"
     },
     "doute": null,
     "review_status": "a_relire"
@@ -1900,7 +1913,7 @@
       "region": null,
       "registre": "courant",
       "arabe_standard": null,
-      "usage": "Le même mot pour une ou plusieurs carottes."
+      "usage": "Le même mot pour une ou plusieurs carottes. Selon les régions, on dit aussi « zroudya »."
     },
     "emprunt": null,
     "source": {
@@ -2101,7 +2114,7 @@
       "region": null,
       "registre": "courant",
       "arabe_standard": null,
-      "usage": "Au féminin : « 7elwa », comme le mot « gâteau »."
+      "usage": "Au féminin : « 7louwa ». Le gâteau, lui, se dit « 7elwa »."
     },
     "emprunt": null,
     "source": {
@@ -2924,7 +2937,7 @@
       "region": null,
       "registre": "courant",
       "arabe_standard": null,
-      "usage": "Souvent des fruits, à la fin du repas."
+      "usage": "Désigne souvent les fruits, servis à la fin du repas."
     },
     "emprunt": "francais",
     "source": {

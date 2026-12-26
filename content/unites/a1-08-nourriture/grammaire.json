@@ -5,7 +5,7 @@
     "regle": [
       "« Le », « la » et « les » se disent l, collé au nom : l7out, « le poisson » ; lmakla, « la nourriture ».",
       "Devant t, d, r, z, s, ch, j et n, l disparaît et la consonne double : ddjaj, zzit, sseksou. Pareil devant T, D et S : TTajin.",
-      "En arabe, on écrit toujours ال, même quand l ne s’entend pas : الزيت se lit zzit."
+      "En arabe, on écrit ال même quand l ne s’entend pas : الزيت se lit zzit. Seule la préposition l change cela : للدار, lddar."
     ],
     "schema": {
       "arabe": "الحريرة واجدة، و الطاجين واجد.",
@@ -1265,7 +1265,7 @@
       },
       "explication": "Après bla, « sans », le nom perd son article : bla sekkar."
     },
-    "exception": "Après bla, « sans », l’article disparaît : bla zit. Après b et f, il reste : bzzit, fTTajin.",
+    "exception": "Après bla, « sans », l’article disparaît : bla zit. Après b et f, il reste : bzzit, fTTajin. atay et 5izzou se disent le plus souvent sans article.",
     "erreurs_probables": [
       {
         "nature": "affixe",
@@ -1916,9 +1916,9 @@
         "review_status": "a_relire"
       },
       {
-        "arabe": "بابا كيبغي الفرماج و الزيتون.",
-        "latin": "baba kaybghi lfermaj w zzitoun.",
-        "francais": "Mon père aime le fromage et les olives.",
+        "arabe": "بابا كيبغي الفرماج و خيزو.",
+        "latin": "baba kaybghi lfermaj w 5izzou.",
+        "francais": "Mon père aime le fromage et les carottes.",
         "audio": null,
         "segments": [
           {
@@ -1988,23 +1988,11 @@
             ]
           },
           {
-            "arabe": "الزيتون",
-            "latin": "zzitoun",
-            "mot_id": "a1-04-zitoun",
+            "arabe": "خيزو",
+            "latin": "5izzou",
+            "mot_id": "a1-08-5izzou",
             "nature": "nom",
-            "parties": [
-              {
-                "latin": "z",
-                "arabe": "ال",
-                "role": "article"
-              },
-              {
-                "latin": "zitoun",
-                "arabe": "زيتون",
-                "role": "radical"
-              }
-            ],
-            "glose": "les olives",
+            "glose": "carottes",
             "francais_indices": [
               6,
               7
@@ -2394,8 +2382,8 @@
         "review_status": "a_relire"
       },
       {
-        "arabe": "ختي كتبغي خبز بالزبدة و العسل.",
-        "latin": "5ti katbghi 5oubz bzzebda w l3sel.",
+        "arabe": "ختي كتبغي الخبز بالزبدة و العسل.",
+        "latin": "5ti katbghi l5oubz bzzebda w l3sel.",
         "francais": "Ma sœur aime le pain au beurre et au miel.",
         "audio": null,
         "segments": [
@@ -2446,11 +2434,23 @@
             ]
           },
           {
-            "arabe": "خبز",
-            "latin": "5oubz",
+            "arabe": "الخبز",
+            "latin": "l5oubz",
             "mot_id": "a1-03-5oubz",
             "nature": "nom",
-            "glose": "du pain",
+            "parties": [
+              {
+                "latin": "l",
+                "arabe": "ال",
+                "role": "article"
+              },
+              {
+                "latin": "5oubz",
+                "arabe": "خبز",
+                "role": "radical"
+              }
+            ],
+            "glose": "le pain",
             "francais_indices": [
               3,
               4
@@ -2685,7 +2685,7 @@
       },
       "explication": "-ch ne suffit pas : il faut aussi ma devant le verbe. ma kanbghich."
     },
-    "exception": "On entend aussi très souvent « kay3jebni », ça me plaît : « kay3jebni l7out ». Au féminin : « kat3jebni l7rira ».",
+    "exception": "On entend aussi très souvent « kay3jebni », ça me plaît : « kay3jebni l7out ». Au féminin : « kat3jebni l7rira ». Avec une personne, kanbghi parle d’amour ou d’affection : « kanbghik », je t’aime.",
     "erreurs_probables": [
       {
         "nature": "negation",
@@ -3729,7 +3729,7 @@
       {
         "arabe": "أنا ماشي جيعان، أنا شبعان.",
         "latin": "ana machi ji3an, ana chb3an.",
-        "francais": "Je n’ai pas faim, je n’ai plus faim.",
+        "francais": "Je n’ai pas faim, je suis rassasié.",
         "audio": null,
         "segments": [
           {
@@ -3772,9 +3772,7 @@
             "glose": "moi, je",
             "francais_indices": [
               5,
-              6,
-              7,
-              8
+              6
             ]
           },
           {
@@ -3784,7 +3782,7 @@
             "nature": "adjectif",
             "glose": "qui n’a plus faim",
             "francais_indices": [
-              9
+              7
             ]
           }
         ],
@@ -3958,8 +3956,8 @@
       },
       {
         "nature": "negation",
-        "erreur": "ma 7louch",
-        "explication": "Avec un adjectif, le plus sûr est machi : machi 7lou."
+        "erreur": "ma kayn 7lou",
+        "explication": "Devant un adjectif, on emploie machi : machi 7lou."
       }
     ],
     "source": {
