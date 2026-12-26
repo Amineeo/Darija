@@ -206,7 +206,7 @@ Plan accepté par l'utilisateur le 26 décembre 2026. Aucun proche disponible po
 | Une forme dite autrement que dans nos leçons garde sa propre glose | on n'écrit que ce qui est dit |
 | Un mot sans enregistrement propre s'entend dans une phrase ; sinon il reste muet | la synthèse vocale est interdite |
 | MP3 et non AAC | lu partout, y compris par le navigateur des tests |
-| Sons gardés par unité ; l'unité en cours et la suivante se téléchargent seules | utilisable dans les transports |
+| Sons gardés par unité ; ceux des unités étudiées et de la suivante se téléchargent seuls | utilisable dans les transports ; les révisions reprennent les anciennes unités |
 | Un exercice sonore n'existe que si son fichier est gardé ou si le réseau est là, et jamais en mode silencieux | jamais de bouton muet ; « Passer » reste possible |
 | Une révision sur quatre fait travailler l'oreille ; une phrase à voix haute par séance de 5 minutes ou plus | assez pour progresser, sans allonger la séance |
 | Bilan, atelier et exercices ciblés restent sans son | leur contenu ne doit pas dépendre du mode silencieux |

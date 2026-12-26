@@ -65,7 +65,7 @@ const compter = (page: Page, table: string) =>
   );
 
 async function jouer(largeur: number, hauteur: number, theme: 'light' | 'dark', deja = false) {
-  const contexte = await navigateur.newContext({ deviceScaleFactor: Number(process.env.ECHELLE ?? 1), viewport: { width: largeur, height: hauteur }, colorScheme: theme, deviceScaleFactor: 2, reducedMotion: 'reduce', hasTouch: true });
+  const contexte = await navigateur.newContext({ viewport: { width: largeur, height: hauteur }, colorScheme: theme, deviceScaleFactor: 2, reducedMotion: 'reduce', hasTouch: true });
   const page = await contexte.newPage();
   page.setDefaultTimeout(5000);
   page.on('pageerror', (e) => signaler(String(e)));
@@ -449,6 +449,8 @@ async function jouer(largeur: number, hauteur: number, theme: 'light' | 'dark', 
   // Son activé, toujours sans réseau : écoute, dictée et voix haute.
   await page.goto(`${url}#/`);
   await page.getByRole('switch', { name: /Mode silencieux/ }).click();
+  // Le réglage s'affiche une fois enregistré.
+  await page.getByText('Écoute, dictée et voix haute au programme').waitFor();
   for (let tour = 0; tour < 4 && ['ecoute', 'dictee', 'oral'].some((t) => !sonores.has(t)); tour++) {
     await page.clock.setFixedTime(new Date(Date.now() + (40 + tour * 9) * 86_400_000));
     await page.goto(`${url}#/`);

@@ -36,9 +36,9 @@ export function Aujourdhui() {
   // Le quota réglé change ce qui est proposé.
   useEffect(() => void lire(), [lire, reglages]);
 
-  // L'unité en cours et la suivante sont prêtes avant un départ sans réseau.
+  // Les unités étudiées, que les révisions reprennent, et la suivante : prêtes avant un départ sans réseau.
   const courante = s !== null && s !== 'erreur' ? s.unites.findIndex((u) => u.entree.id === s.unite?.entree.id) : -1;
-  const sons = s !== null && s !== 'erreur' && courante >= 0 ? s.unites.slice(courante, courante + 2).flatMap((u) => contenu.sons.get(u.entree.id) ?? []) : [];
+  const sons = s !== null && s !== 'erreur' && courante >= 0 ? s.unites.slice(0, courante + 2).flatMap((u) => contenu.sons.get(u.entree.id) ?? []) : [];
   const manquants = sons.filter((c) => !gardes.has(c)).length;
   useEffect(() => {
     const unite = contenu.unites[courante]?.id;
