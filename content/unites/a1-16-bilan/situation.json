@@ -1,0 +1,1642 @@
+{
+  "id": "a1-16-situation",
+  "titre": "Une journée simple à Casablanca",
+  "mission": "Tu arrives à Casablanca. Retrouve Samir, mange au café, prends ton billet de retour et dis au revoir.",
+  "depart": "debut",
+  "noeuds": [
+    {
+      "id": "debut",
+      "personnage": "Samir",
+      "replique": {
+        "arabe": "على سلامتك! كيداز السفر؟",
+        "latin": "3la slamtek! kidaz ssfer?",
+        "francais": "Content de te voir bien arrivé ! Comment s’est passé le voyage ?",
+        "audio": null,
+        "segments": [
+          {
+            "arabe": "على سلامتك",
+            "latin": "3la slamtek",
+            "mot_id": "a1-16-3la-slamtek",
+            "nature": "expression",
+            "glose": "content de te voir bien arrivé",
+            "francais_indices": [
+              0,
+              1,
+              2,
+              3,
+              4,
+              5
+            ]
+          },
+          {
+            "arabe": "كيداز",
+            "latin": "kidaz",
+            "mot_id": null,
+            "nature": "interrogatif",
+            "glose": "comment s’est passé ? ; avec un féminin : kidazt",
+            "francais_indices": [
+              6,
+              7,
+              8,
+              9
+            ]
+          },
+          {
+            "arabe": "السفر",
+            "latin": "ssfer",
+            "mot_id": "a1-16-sfer",
+            "nature": "nom",
+            "parties": [
+              {
+                "latin": "s",
+                "arabe": "ال",
+                "role": "article"
+              },
+              {
+                "latin": "sfer",
+                "arabe": "سفر",
+                "role": "radical"
+              }
+            ],
+            "glose": "le voyage",
+            "francais_indices": [
+              10,
+              11
+            ]
+          }
+        ]
+      },
+      "choix": [
+        {
+          "phrase": {
+            "arabe": "الله يسلّمك! مزيان، ولكن التران كان عامر.",
+            "latin": "llah ysellmek! mezyan, walakin ttran kan 3amer.",
+            "francais": "Merci ! Bien, mais le train était plein.",
+            "audio": null,
+            "segments": [
+              {
+                "arabe": "الله يسلّمك",
+                "latin": "llah ysellmek",
+                "mot_id": null,
+                "nature": "expression",
+                "glose": "merci, en réponse à une bienvenue",
+                "francais_indices": [
+                  0
+                ]
+              },
+              {
+                "arabe": "مزيان",
+                "latin": "mezyan",
+                "mot_id": "a1-01-mezyan",
+                "nature": "adverbe",
+                "glose": "bien",
+                "francais_indices": [
+                  1
+                ]
+              },
+              {
+                "arabe": "ولكن",
+                "latin": "walakin",
+                "mot_id": "a1-02-walakin",
+                "nature": "connecteur",
+                "glose": "mais",
+                "francais_indices": [
+                  2
+                ]
+              },
+              {
+                "arabe": "التران",
+                "latin": "ttran",
+                "mot_id": "a1-16-tran",
+                "nature": "nom",
+                "parties": [
+                  {
+                    "latin": "t",
+                    "arabe": "ال",
+                    "role": "article"
+                  },
+                  {
+                    "latin": "tran",
+                    "arabe": "تران",
+                    "role": "radical"
+                  }
+                ],
+                "glose": "le train",
+                "francais_indices": [
+                  3,
+                  4
+                ]
+              },
+              {
+                "arabe": "كان",
+                "latin": "kan",
+                "mot_id": "a1-02-kan",
+                "nature": "verbe",
+                "parties": [
+                  {
+                    "latin": "kan",
+                    "arabe": "كان",
+                    "role": "radical"
+                  }
+                ],
+                "glose": "il était",
+                "francais_indices": [
+                  5
+                ]
+              },
+              {
+                "arabe": "عامر",
+                "latin": "3amer",
+                "mot_id": "a1-16-3amer",
+                "nature": "adjectif",
+                "glose": "plein",
+                "francais_indices": [
+                  6
+                ]
+              }
+            ]
+          },
+          "suivant": "sortie"
+        },
+        {
+          "phrase": {
+            "arabe": "مزيان.",
+            "latin": "mezyan.",
+            "francais": "Bien.",
+            "audio": null,
+            "segments": [
+              {
+                "arabe": "مزيان",
+                "latin": "mezyan",
+                "mot_id": "a1-01-mezyan",
+                "nature": "adverbe",
+                "glose": "bien",
+                "francais_indices": [
+                  0
+                ]
+              }
+            ]
+          },
+          "suivant": "sortie"
+        },
+        {
+          "phrase": {
+            "arabe": "طريق السلامة!",
+            "latin": "Tri9 ssalama!",
+            "francais": "Bon voyage !",
+            "audio": null,
+            "segments": [
+              {
+                "arabe": "طريق السلامة",
+                "latin": "Tri9 ssalama",
+                "mot_id": "a1-16-tri9-ssalama",
+                "nature": "expression",
+                "glose": "bon voyage, bonne route",
+                "francais_indices": [
+                  0,
+                  1
+                ]
+              }
+            ]
+          },
+          "suivant": "erreur"
+        }
+      ],
+      "fin": null
+    },
+    {
+      "id": "erreur",
+      "personnage": "Samir",
+      "replique": {
+        "arabe": "ما فهمتش! واش غادي ترجع دابا؟",
+        "latin": "ma fhemtch! wach ghadi trje3 daba?",
+        "francais": "Je n’ai pas compris ! Est-ce que tu vas rentrer maintenant ?",
+        "audio": null,
+        "segments": [
+          {
+            "arabe": "ما فهمتش",
+            "latin": "ma fhemtch",
+            "mot_id": null,
+            "nature": "verbe",
+            "glose": "je n’ai pas compris",
+            "francais_indices": [
+              0,
+              1,
+              2,
+              3,
+              4
+            ]
+          },
+          {
+            "arabe": "واش",
+            "latin": "wach",
+            "mot_id": "a1-01-wach",
+            "nature": "interrogatif",
+            "glose": "est-ce que",
+            "francais_indices": [
+              5,
+              6
+            ]
+          },
+          {
+            "arabe": "غادي",
+            "latin": "ghadi",
+            "mot_id": null,
+            "nature": "verbe",
+            "glose": "marque le futur",
+            "francais_indices": [
+              7,
+              8
+            ]
+          },
+          {
+            "arabe": "ترجع",
+            "latin": "trje3",
+            "mot_id": "a1-12-kanrje3",
+            "nature": "verbe",
+            "parties": [
+              {
+                "latin": "t",
+                "arabe": "ت",
+                "role": "prefixe"
+              },
+              {
+                "latin": "rje3",
+                "arabe": "رجع",
+                "role": "radical"
+              }
+            ],
+            "glose": "rentrer, avec « tu » ou « elle »",
+            "francais_indices": [
+              9
+            ]
+          },
+          {
+            "arabe": "دابا",
+            "latin": "daba",
+            "mot_id": "a1-02-daba",
+            "nature": "adverbe",
+            "glose": "maintenant",
+            "francais_indices": [
+              10
+            ]
+          }
+        ]
+      },
+      "choix": [
+        {
+          "phrase": {
+            "arabe": "لا، سمح ليا! أنا فرحان، وصلت!",
+            "latin": "lla, sme7 liya! ana fer7an, wSelt!",
+            "francais": "Non, pardon ! Je suis content, je suis arrivé !",
+            "audio": null,
+            "segments": [
+              {
+                "arabe": "لا",
+                "latin": "lla",
+                "mot_id": "a1-01-lla",
+                "nature": "expression",
+                "glose": "non",
+                "francais_indices": [
+                  0
+                ]
+              },
+              {
+                "arabe": "سمح ليا",
+                "latin": "sme7 liya",
+                "mot_id": null,
+                "nature": "expression",
+                "glose": "pardon, à un homme",
+                "francais_indices": [
+                  1
+                ]
+              },
+              {
+                "arabe": "أنا",
+                "latin": "ana",
+                "mot_id": "a1-01-ana",
+                "nature": "pronom",
+                "glose": "moi, je",
+                "francais_indices": [
+                  2,
+                  3
+                ]
+              },
+              {
+                "arabe": "فرحان",
+                "latin": "fer7an",
+                "mot_id": "a1-15-fer7an",
+                "nature": "adjectif",
+                "glose": "content",
+                "francais_indices": [
+                  4
+                ]
+              },
+              {
+                "arabe": "وصلت",
+                "latin": "wSelt",
+                "mot_id": "a1-16-wsel",
+                "nature": "verbe",
+                "parties": [
+                  {
+                    "latin": "wSel",
+                    "arabe": "وصل",
+                    "role": "radical"
+                  },
+                  {
+                    "latin": "t",
+                    "arabe": "ت",
+                    "role": "suffixe"
+                  }
+                ],
+                "glose": "je suis arrivé",
+                "francais_indices": [
+                  5,
+                  6,
+                  7
+                ]
+              }
+            ]
+          },
+          "suivant": "sortie"
+        },
+        {
+          "phrase": {
+            "arabe": "إيه، بسلامة.",
+            "latin": "iyeh, bslama.",
+            "francais": "Oui, au revoir.",
+            "audio": null,
+            "segments": [
+              {
+                "arabe": "إيه",
+                "latin": "iyeh",
+                "mot_id": "a1-01-iyeh",
+                "nature": "expression",
+                "glose": "oui",
+                "francais_indices": [
+                  0
+                ]
+              },
+              {
+                "arabe": "بسلامة",
+                "latin": "bslama",
+                "mot_id": "a1-01-bslama",
+                "nature": "expression",
+                "glose": "au revoir",
+                "francais_indices": [
+                  1,
+                  2
+                ]
+              }
+            ]
+          },
+          "suivant": "fin-ratee"
+        }
+      ],
+      "fin": null
+    },
+    {
+      "id": "sortie",
+      "personnage": "Samir",
+      "replique": {
+        "arabe": "مرحبا بيك! شنو بغيتي تدير اليوم؟",
+        "latin": "mer7ba bik! chnou bghiti tdir lyoum?",
+        "francais": "Bienvenue à toi ! Qu’est-ce que tu veux faire aujourd’hui ?",
+        "audio": null,
+        "segments": [
+          {
+            "arabe": "مرحبا بيك",
+            "latin": "mer7ba bik",
+            "mot_id": "a1-16-mer7ba-bik",
+            "nature": "expression",
+            "glose": "bienvenue à toi",
+            "francais_indices": [
+              0,
+              1,
+              2
+            ]
+          },
+          {
+            "arabe": "شنو",
+            "latin": "chnou",
+            "mot_id": "a1-01-chnou",
+            "nature": "interrogatif",
+            "glose": "quoi",
+            "francais_indices": [
+              3,
+              4,
+              5
+            ]
+          },
+          {
+            "arabe": "بغيتي",
+            "latin": "bghiti",
+            "mot_id": "a1-03-bgha",
+            "nature": "verbe",
+            "parties": [
+              {
+                "latin": "bghi",
+                "arabe": "بغي",
+                "role": "radical"
+              },
+              {
+                "latin": "ti",
+                "arabe": "تي",
+                "role": "suffixe"
+              }
+            ],
+            "glose": "tu veux",
+            "francais_indices": [
+              6,
+              7
+            ]
+          },
+          {
+            "arabe": "تدير",
+            "latin": "tdir",
+            "mot_id": "a1-01-dar",
+            "nature": "verbe",
+            "glose": "faire, avec « tu »",
+            "francais_indices": [
+              8
+            ]
+          },
+          {
+            "arabe": "اليوم",
+            "latin": "lyoum",
+            "mot_id": "a1-06-lyoum",
+            "nature": "adverbe",
+            "glose": "aujourd’hui",
+            "francais_indices": [
+              9
+            ]
+          }
+        ]
+      },
+      "choix": [
+        {
+          "phrase": {
+            "arabe": "أنا جيعان! خاصّني ناكل شي حاجة.",
+            "latin": "ana ji3an! 5aSSni nakoul chi 7aja.",
+            "francais": "J’ai faim ! Je dois manger quelque chose.",
+            "audio": null,
+            "segments": [
+              {
+                "arabe": "أنا",
+                "latin": "ana",
+                "mot_id": "a1-01-ana",
+                "nature": "pronom",
+                "glose": "moi, je",
+                "francais_indices": [
+                  0,
+                  1
+                ]
+              },
+              {
+                "arabe": "جيعان",
+                "latin": "ji3an",
+                "mot_id": "a1-08-ji3an",
+                "nature": "adjectif",
+                "glose": "qui a faim",
+                "francais_indices": [
+                  2
+                ]
+              },
+              {
+                "arabe": "خاصّني",
+                "latin": "5aSSni",
+                "mot_id": "a1-16-5assni",
+                "nature": "verbe",
+                "parties": [
+                  {
+                    "latin": "5aSS",
+                    "arabe": "خاصّ",
+                    "role": "radical"
+                  },
+                  {
+                    "latin": "ni",
+                    "arabe": "ني",
+                    "role": "pronom",
+                    "nature": "pronom"
+                  }
+                ],
+                "glose": "il me faut : je dois",
+                "francais_indices": [
+                  3,
+                  4
+                ]
+              },
+              {
+                "arabe": "ناكل",
+                "latin": "nakoul",
+                "mot_id": "a1-04-kla",
+                "nature": "verbe",
+                "parties": [
+                  {
+                    "latin": "n",
+                    "arabe": "ن",
+                    "role": "prefixe"
+                  },
+                  {
+                    "latin": "akoul",
+                    "arabe": "اكل",
+                    "role": "radical"
+                  }
+                ],
+                "glose": "manger, avec « je »",
+                "francais_indices": [
+                  5
+                ]
+              },
+              {
+                "arabe": "شي حاجة",
+                "latin": "chi 7aja",
+                "mot_id": "a1-03-chi-7aja",
+                "nature": "expression",
+                "glose": "quelque chose",
+                "francais_indices": [
+                  6,
+                  7
+                ]
+              }
+            ]
+          },
+          "suivant": "cafe"
+        },
+        {
+          "phrase": {
+            "arabe": "يلاه نمشيو للبحر!",
+            "latin": "yallah nmchiw llb7er!",
+            "francais": "Allez, on va à la mer !",
+            "audio": null,
+            "segments": [
+              {
+                "arabe": "يلاه",
+                "latin": "yallah",
+                "mot_id": "a1-13-yallah",
+                "nature": "expression",
+                "glose": "allons-y, allez",
+                "francais_indices": [
+                  0
+                ]
+              },
+              {
+                "arabe": "نمشيو",
+                "latin": "nmchiw",
+                "mot_id": "a1-05-mcha",
+                "nature": "verbe",
+                "glose": "aller, avec « nous »",
+                "francais_indices": [
+                  1,
+                  2
+                ]
+              },
+              {
+                "arabe": "للبحر",
+                "latin": "llb7er",
+                "mot_id": "a1-05-l",
+                "nature": "preposition",
+                "parties": [
+                  {
+                    "latin": "l",
+                    "arabe": "ل",
+                    "role": "preposition",
+                    "francais_indices": [
+                      3
+                    ]
+                  },
+                  {
+                    "latin": "l",
+                    "arabe": "ل",
+                    "role": "article"
+                  },
+                  {
+                    "latin": "b7er",
+                    "arabe": "بحر",
+                    "role": "radical",
+                    "nature": "nom"
+                  }
+                ],
+                "glose": "à la mer, à la plage",
+                "francais_indices": [
+                  3,
+                  4,
+                  5
+                ]
+              }
+            ]
+          },
+          "suivant": "mer"
+        }
+      ],
+      "fin": null
+    },
+    {
+      "id": "mer",
+      "personnage": "Samir",
+      "replique": {
+        "arabe": "فكرة زوينة! و من بعد، شنو بغيتي تاكل؟",
+        "latin": "fikra zwina! w men be3d, chnou bghiti takoul?",
+        "francais": "Bonne idée ! Et après, qu’est-ce que tu veux manger ?",
+        "audio": null,
+        "segments": [
+          {
+            "arabe": "فكرة",
+            "latin": "fikra",
+            "mot_id": "a1-15-fikra",
+            "nature": "nom",
+            "glose": "idée",
+            "francais_indices": [
+              1
+            ]
+          },
+          {
+            "arabe": "زوينة",
+            "latin": "zwina",
+            "mot_id": "a1-11-zwin",
+            "nature": "adjectif",
+            "parties": [
+              {
+                "latin": "zwin",
+                "arabe": "زوين",
+                "role": "radical"
+              },
+              {
+                "latin": "a",
+                "arabe": "ة",
+                "role": "suffixe"
+              }
+            ],
+            "glose": "belle",
+            "francais_indices": [
+              0
+            ]
+          },
+          {
+            "arabe": "و",
+            "latin": "w",
+            "mot_id": "a1-01-w",
+            "nature": "connecteur",
+            "glose": "et",
+            "francais_indices": [
+              2
+            ]
+          },
+          {
+            "arabe": "من بعد",
+            "latin": "men be3d",
+            "mot_id": "a1-05-men-be3d",
+            "nature": "adverbe",
+            "glose": "après, ensuite",
+            "francais_indices": [
+              3
+            ]
+          },
+          {
+            "arabe": "شنو",
+            "latin": "chnou",
+            "mot_id": "a1-01-chnou",
+            "nature": "interrogatif",
+            "glose": "quoi",
+            "francais_indices": [
+              4,
+              5,
+              6
+            ]
+          },
+          {
+            "arabe": "بغيتي",
+            "latin": "bghiti",
+            "mot_id": "a1-03-bgha",
+            "nature": "verbe",
+            "parties": [
+              {
+                "latin": "bghi",
+                "arabe": "بغي",
+                "role": "radical"
+              },
+              {
+                "latin": "ti",
+                "arabe": "تي",
+                "role": "suffixe"
+              }
+            ],
+            "glose": "tu veux",
+            "francais_indices": [
+              7,
+              8
+            ]
+          },
+          {
+            "arabe": "تاكل",
+            "latin": "takoul",
+            "mot_id": "a1-04-kla",
+            "nature": "verbe",
+            "parties": [
+              {
+                "latin": "t",
+                "arabe": "ت",
+                "role": "prefixe"
+              },
+              {
+                "latin": "akoul",
+                "arabe": "اكل",
+                "role": "radical"
+              }
+            ],
+            "glose": "manger, avec « tu »",
+            "francais_indices": [
+              9
+            ]
+          }
+        ]
+      },
+      "choix": [
+        {
+          "phrase": {
+            "arabe": "كنفضّل الحوت، عافاك!",
+            "latin": "kanfeDDel l7out, 3afak!",
+            "francais": "Je préfère le poisson, s’il te plaît !",
+            "audio": null,
+            "segments": [
+              {
+                "arabe": "كنفضّل",
+                "latin": "kanfeDDel",
+                "mot_id": "a1-15-feddel",
+                "nature": "verbe",
+                "parties": [
+                  {
+                    "latin": "kan",
+                    "arabe": "كن",
+                    "role": "prefixe"
+                  },
+                  {
+                    "latin": "feDDel",
+                    "arabe": "فضّل",
+                    "role": "radical"
+                  }
+                ],
+                "glose": "je préfère",
+                "francais_indices": [
+                  0,
+                  1
+                ]
+              },
+              {
+                "arabe": "الحوت",
+                "latin": "l7out",
+                "mot_id": "a1-04-7out",
+                "nature": "nom",
+                "parties": [
+                  {
+                    "latin": "l",
+                    "arabe": "ال",
+                    "role": "article"
+                  },
+                  {
+                    "latin": "7out",
+                    "arabe": "حوت",
+                    "role": "radical"
+                  }
+                ],
+                "glose": "le poisson",
+                "francais_indices": [
+                  2,
+                  3
+                ]
+              },
+              {
+                "arabe": "عافاك",
+                "latin": "3afak",
+                "mot_id": "a1-03-3afak",
+                "nature": "expression",
+                "glose": "s’il te plaît",
+                "francais_indices": [
+                  4,
+                  5,
+                  6,
+                  7
+                ]
+              }
+            ]
+          },
+          "suivant": "gare"
+        },
+        {
+          "phrase": {
+            "arabe": "ما بغيت والو. خاصّني نقطّع الورقة.",
+            "latin": "ma bghit walou. 5aSSni n9eTTe3 lwer9a.",
+            "francais": "Je ne veux rien. Je dois prendre le billet.",
+            "audio": null,
+            "segments": [
+              {
+                "arabe": "ما بغيت",
+                "latin": "ma bghit",
+                "mot_id": "a1-03-bgha",
+                "nature": "verbe",
+                "glose": "je ne veux pas, avec « rien »",
+                "francais_indices": [
+                  0,
+                  1,
+                  2
+                ]
+              },
+              {
+                "arabe": "والو",
+                "latin": "walou",
+                "mot_id": "a1-15-walou",
+                "nature": "pronom",
+                "glose": "rien",
+                "francais_indices": [
+                  3
+                ]
+              },
+              {
+                "arabe": "خاصّني",
+                "latin": "5aSSni",
+                "mot_id": "a1-16-5assni",
+                "nature": "verbe",
+                "parties": [
+                  {
+                    "latin": "5aSS",
+                    "arabe": "خاصّ",
+                    "role": "radical"
+                  },
+                  {
+                    "latin": "ni",
+                    "arabe": "ني",
+                    "role": "pronom",
+                    "nature": "pronom"
+                  }
+                ],
+                "glose": "il me faut : je dois",
+                "francais_indices": [
+                  4,
+                  5
+                ]
+              },
+              {
+                "arabe": "نقطّع",
+                "latin": "n9eTTe3",
+                "mot_id": "a1-16-kan9ette3",
+                "nature": "verbe",
+                "parties": [
+                  {
+                    "latin": "n",
+                    "arabe": "ن",
+                    "role": "prefixe"
+                  },
+                  {
+                    "latin": "9eTTe3",
+                    "arabe": "قطّع",
+                    "role": "radical"
+                  }
+                ],
+                "glose": "prendre un billet, avec « je »",
+                "francais_indices": [
+                  6
+                ]
+              },
+              {
+                "arabe": "الورقة",
+                "latin": "lwer9a",
+                "mot_id": "a1-16-wer9a",
+                "nature": "nom",
+                "parties": [
+                  {
+                    "latin": "l",
+                    "arabe": "ال",
+                    "role": "article"
+                  },
+                  {
+                    "latin": "wer9a",
+                    "arabe": "ورقة",
+                    "role": "radical"
+                  }
+                ],
+                "glose": "le billet",
+                "francais_indices": [
+                  7,
+                  8
+                ]
+              }
+            ]
+          },
+          "suivant": "gare"
+        }
+      ],
+      "fin": null
+    },
+    {
+      "id": "cafe",
+      "personnage": "Samir",
+      "replique": {
+        "arabe": "كاين طاجين، و كاين الحوت. شنو كتفضّل؟",
+        "latin": "kayn Tajin, w kayn l7out. chnou katfeDDel?",
+        "francais": "Il y a du tajine, et il y a du poisson. Qu’est-ce que tu préfères ?",
+        "audio": null,
+        "segments": [
+          {
+            "arabe": "كاين",
+            "latin": "kayn",
+            "mot_id": "a1-07-kayn",
+            "nature": "expression",
+            "glose": "il y a",
+            "francais_indices": [
+              0,
+              1,
+              2
+            ]
+          },
+          {
+            "arabe": "طاجين",
+            "latin": "Tajin",
+            "mot_id": "a1-08-tajin",
+            "nature": "nom",
+            "glose": "tajine",
+            "francais_indices": [
+              3,
+              4
+            ]
+          },
+          {
+            "arabe": "و",
+            "latin": "w",
+            "mot_id": "a1-01-w",
+            "nature": "connecteur",
+            "glose": "et",
+            "francais_indices": [
+              5
+            ]
+          },
+          {
+            "arabe": "كاين",
+            "latin": "kayn",
+            "mot_id": "a1-07-kayn",
+            "nature": "expression",
+            "glose": "il y a",
+            "francais_indices": [
+              6,
+              7,
+              8
+            ]
+          },
+          {
+            "arabe": "الحوت",
+            "latin": "l7out",
+            "mot_id": "a1-04-7out",
+            "nature": "nom",
+            "parties": [
+              {
+                "latin": "l",
+                "arabe": "ال",
+                "role": "article"
+              },
+              {
+                "latin": "7out",
+                "arabe": "حوت",
+                "role": "radical"
+              }
+            ],
+            "glose": "le poisson",
+            "francais_indices": [
+              9,
+              10
+            ]
+          },
+          {
+            "arabe": "شنو",
+            "latin": "chnou",
+            "mot_id": "a1-01-chnou",
+            "nature": "interrogatif",
+            "glose": "quoi",
+            "francais_indices": [
+              11,
+              12,
+              13
+            ]
+          },
+          {
+            "arabe": "كتفضّل",
+            "latin": "katfeDDel",
+            "mot_id": "a1-15-feddel",
+            "nature": "verbe",
+            "parties": [
+              {
+                "latin": "kat",
+                "arabe": "كت",
+                "role": "prefixe"
+              },
+              {
+                "latin": "feDDel",
+                "arabe": "فضّل",
+                "role": "radical"
+              }
+            ],
+            "glose": "tu préfères",
+            "francais_indices": [
+              14,
+              15
+            ]
+          }
+        ]
+      },
+      "choix": [
+        {
+          "phrase": {
+            "arabe": "كنفضّل الطاجين، عافاك.",
+            "latin": "kanfeDDel TTajin, 3afak.",
+            "francais": "Je préfère le tajine, s’il te plaît.",
+            "audio": null,
+            "segments": [
+              {
+                "arabe": "كنفضّل",
+                "latin": "kanfeDDel",
+                "mot_id": "a1-15-feddel",
+                "nature": "verbe",
+                "parties": [
+                  {
+                    "latin": "kan",
+                    "arabe": "كن",
+                    "role": "prefixe"
+                  },
+                  {
+                    "latin": "feDDel",
+                    "arabe": "فضّل",
+                    "role": "radical"
+                  }
+                ],
+                "glose": "je préfère",
+                "francais_indices": [
+                  0,
+                  1
+                ]
+              },
+              {
+                "arabe": "الطاجين",
+                "latin": "TTajin",
+                "mot_id": "a1-08-tajin",
+                "nature": "nom",
+                "parties": [
+                  {
+                    "latin": "T",
+                    "arabe": "ال",
+                    "role": "article"
+                  },
+                  {
+                    "latin": "Tajin",
+                    "arabe": "طاجين",
+                    "role": "radical"
+                  }
+                ],
+                "glose": "le tajine",
+                "francais_indices": [
+                  2,
+                  3
+                ]
+              },
+              {
+                "arabe": "عافاك",
+                "latin": "3afak",
+                "mot_id": "a1-03-3afak",
+                "nature": "expression",
+                "glose": "s’il te plaît",
+                "francais_indices": [
+                  4,
+                  5,
+                  6,
+                  7
+                ]
+              }
+            ]
+          },
+          "suivant": "gare"
+        },
+        {
+          "phrase": {
+            "arabe": "بغيت الحوت، عافاك.",
+            "latin": "bghit l7out, 3afak.",
+            "francais": "Je voudrais le poisson, s’il te plaît.",
+            "audio": null,
+            "segments": [
+              {
+                "arabe": "بغيت",
+                "latin": "bghit",
+                "mot_id": "a1-03-bgha",
+                "nature": "verbe",
+                "parties": [
+                  {
+                    "latin": "bghi",
+                    "arabe": "بغي",
+                    "role": "radical"
+                  },
+                  {
+                    "latin": "t",
+                    "arabe": "ت",
+                    "role": "suffixe"
+                  }
+                ],
+                "glose": "je veux",
+                "francais_indices": [
+                  0,
+                  1
+                ]
+              },
+              {
+                "arabe": "الحوت",
+                "latin": "l7out",
+                "mot_id": "a1-04-7out",
+                "nature": "nom",
+                "parties": [
+                  {
+                    "latin": "l",
+                    "arabe": "ال",
+                    "role": "article"
+                  },
+                  {
+                    "latin": "7out",
+                    "arabe": "حوت",
+                    "role": "radical"
+                  }
+                ],
+                "glose": "le poisson",
+                "francais_indices": [
+                  2,
+                  3
+                ]
+              },
+              {
+                "arabe": "عافاك",
+                "latin": "3afak",
+                "mot_id": "a1-03-3afak",
+                "nature": "expression",
+                "glose": "s’il te plaît",
+                "francais_indices": [
+                  4,
+                  5,
+                  6,
+                  7
+                ]
+              }
+            ]
+          },
+          "suivant": "gare"
+        }
+      ],
+      "fin": null
+    },
+    {
+      "id": "gare",
+      "personnage": "L’employé",
+      "replique": {
+        "arabe": "سلام! فين بغيتي تمشي، و إمتا؟",
+        "latin": "salam! fin bghiti tmchi, w imta?",
+        "francais": "Bonjour ! Où veux-tu aller, et quand ?",
+        "audio": null,
+        "segments": [
+          {
+            "arabe": "سلام",
+            "latin": "salam",
+            "mot_id": "a1-01-salam",
+            "nature": "expression",
+            "glose": "salut",
+            "francais_indices": [
+              0
+            ]
+          },
+          {
+            "arabe": "فين",
+            "latin": "fin",
+            "mot_id": "a1-02-fin",
+            "nature": "interrogatif",
+            "glose": "où",
+            "francais_indices": [
+              1
+            ]
+          },
+          {
+            "arabe": "بغيتي",
+            "latin": "bghiti",
+            "mot_id": "a1-03-bgha",
+            "nature": "verbe",
+            "parties": [
+              {
+                "latin": "bghi",
+                "arabe": "بغي",
+                "role": "radical"
+              },
+              {
+                "latin": "ti",
+                "arabe": "تي",
+                "role": "suffixe"
+              }
+            ],
+            "glose": "tu veux",
+            "francais_indices": [
+              2
+            ]
+          },
+          {
+            "arabe": "تمشي",
+            "latin": "tmchi",
+            "mot_id": "a1-05-mcha",
+            "nature": "verbe",
+            "parties": [
+              {
+                "latin": "t",
+                "arabe": "ت",
+                "role": "prefixe"
+              },
+              {
+                "latin": "mchi",
+                "arabe": "مشي",
+                "role": "radical"
+              }
+            ],
+            "glose": "aller, avec « tu »",
+            "francais_indices": [
+              3
+            ]
+          },
+          {
+            "arabe": "و",
+            "latin": "w",
+            "mot_id": "a1-01-w",
+            "nature": "connecteur",
+            "glose": "et",
+            "francais_indices": [
+              4
+            ]
+          },
+          {
+            "arabe": "إمتا",
+            "latin": "imta",
+            "mot_id": "a1-06-imta",
+            "nature": "interrogatif",
+            "glose": "quand",
+            "francais_indices": [
+              5
+            ]
+          }
+        ]
+      },
+      "choix": [
+        {
+          "phrase": {
+            "arabe": "بغيت ورقة لطنجة، غدا فالصباح.",
+            "latin": "bghit wer9a lTanja, ghedda fSSba7.",
+            "francais": "Je voudrais un billet pour Tanger, demain matin.",
+            "audio": null,
+            "segments": [
+              {
+                "arabe": "بغيت",
+                "latin": "bghit",
+                "mot_id": "a1-03-bgha",
+                "nature": "verbe",
+                "parties": [
+                  {
+                    "latin": "bghi",
+                    "arabe": "بغي",
+                    "role": "radical"
+                  },
+                  {
+                    "latin": "t",
+                    "arabe": "ت",
+                    "role": "suffixe"
+                  }
+                ],
+                "glose": "je veux",
+                "francais_indices": [
+                  0,
+                  1
+                ]
+              },
+              {
+                "arabe": "ورقة",
+                "latin": "wer9a",
+                "mot_id": "a1-16-wer9a",
+                "nature": "nom",
+                "glose": "billet",
+                "francais_indices": [
+                  2,
+                  3
+                ]
+              },
+              {
+                "arabe": "لطنجة",
+                "latin": "lTanja",
+                "mot_id": "a1-05-l",
+                "nature": "preposition",
+                "parties": [
+                  {
+                    "latin": "l",
+                    "arabe": "ل",
+                    "role": "preposition",
+                    "francais_indices": [
+                      4
+                    ]
+                  },
+                  {
+                    "latin": "Tanja",
+                    "arabe": "طنجة",
+                    "role": "radical",
+                    "nature": "nom"
+                  }
+                ],
+                "glose": "à Tanger",
+                "francais_indices": [
+                  4,
+                  5
+                ]
+              },
+              {
+                "arabe": "غدا",
+                "latin": "ghedda",
+                "mot_id": "a1-06-ghedda",
+                "nature": "adverbe",
+                "glose": "demain",
+                "francais_indices": [
+                  6
+                ]
+              },
+              {
+                "arabe": "فالصباح",
+                "latin": "fSSba7",
+                "mot_id": "a1-06-sba7",
+                "nature": "nom",
+                "parties": [
+                  {
+                    "latin": "f",
+                    "arabe": "ف",
+                    "role": "preposition",
+                    "nature": "preposition"
+                  },
+                  {
+                    "latin": "S",
+                    "arabe": "ال",
+                    "role": "article"
+                  },
+                  {
+                    "latin": "Sba7",
+                    "arabe": "صباح",
+                    "role": "radical"
+                  }
+                ],
+                "glose": "le matin",
+                "francais_indices": [
+                  7
+                ]
+              }
+            ]
+          },
+          "suivant": "fin-reussie"
+        },
+        {
+          "phrase": {
+            "arabe": "ما عرفتش.",
+            "latin": "ma 3reftch.",
+            "francais": "Je ne sais pas.",
+            "audio": null,
+            "segments": [
+              {
+                "arabe": "ما عرفتش",
+                "latin": "ma 3reftch",
+                "mot_id": "a1-10-3ref",
+                "nature": "verbe",
+                "glose": "je ne sais pas, je ne connais pas",
+                "francais_indices": [
+                  0,
+                  1,
+                  2,
+                  3
+                ]
+              }
+            ]
+          },
+          "suivant": "fin-billet"
+        }
+      ],
+      "fin": null
+    },
+    {
+      "id": "fin-reussie",
+      "personnage": "L’employé",
+      "replique": {
+        "arabe": "واخا! التران كيمشي مع التمنية. طريق السلامة!",
+        "latin": "wa5a! ttran kaymchi m3a ttmenya. Tri9 ssalama!",
+        "francais": "D’accord ! Le train part à huit heures. Bon voyage !",
+        "audio": null,
+        "segments": [
+          {
+            "arabe": "واخا",
+            "latin": "wa5a",
+            "mot_id": "a1-03-wa5a",
+            "nature": "expression",
+            "glose": "d’accord",
+            "francais_indices": [
+              0,
+              1
+            ]
+          },
+          {
+            "arabe": "التران",
+            "latin": "ttran",
+            "mot_id": "a1-16-tran",
+            "nature": "nom",
+            "parties": [
+              {
+                "latin": "t",
+                "arabe": "ال",
+                "role": "article"
+              },
+              {
+                "latin": "tran",
+                "arabe": "تران",
+                "role": "radical"
+              }
+            ],
+            "glose": "le train",
+            "francais_indices": [
+              2,
+              3
+            ]
+          },
+          {
+            "arabe": "كيمشي",
+            "latin": "kaymchi",
+            "mot_id": "a1-05-mcha",
+            "nature": "verbe",
+            "parties": [
+              {
+                "latin": "kay",
+                "arabe": "كي",
+                "role": "prefixe"
+              },
+              {
+                "latin": "mchi",
+                "arabe": "مشي",
+                "role": "radical"
+              }
+            ],
+            "glose": "il va",
+            "francais_indices": [
+              4
+            ]
+          },
+          {
+            "arabe": "مع",
+            "latin": "m3a",
+            "mot_id": "a1-02-m3a",
+            "nature": "preposition",
+            "glose": "avec",
+            "francais_indices": [
+              5
+            ]
+          },
+          {
+            "arabe": "التمنية",
+            "latin": "ttmenya",
+            "mot_id": "a1-04-tmenya",
+            "nature": "nombre",
+            "glose": "huit heures",
+            "francais_indices": [
+              6,
+              7
+            ]
+          },
+          {
+            "arabe": "طريق السلامة",
+            "latin": "Tri9 ssalama",
+            "mot_id": "a1-16-tri9-ssalama",
+            "nature": "expression",
+            "glose": "bon voyage, bonne route",
+            "francais_indices": [
+              8,
+              9
+            ]
+          }
+        ]
+      },
+      "choix": [],
+      "fin": {
+        "type": "reussie",
+        "explication": "Accueil, repas, billet : tu as passé une journée entière en darija."
+      }
+    },
+    {
+      "id": "fin-billet",
+      "personnage": "L’employé",
+      "replique": {
+        "arabe": "ماشي مشكل. رجع من بعد!",
+        "latin": "machi mouchkil. rje3 men be3d!",
+        "francais": "Pas de problème. Reviens après !",
+        "audio": null,
+        "segments": [
+          {
+            "arabe": "ماشي",
+            "latin": "machi",
+            "mot_id": "a1-01-machi",
+            "nature": "negation",
+            "glose": "ne… pas",
+            "francais_indices": [
+              0
+            ]
+          },
+          {
+            "arabe": "مشكل",
+            "latin": "mouchkil",
+            "mot_id": "a1-14-mouchkil",
+            "nature": "nom",
+            "glose": "problème",
+            "francais_indices": [
+              1,
+              2
+            ]
+          },
+          {
+            "arabe": "رجع",
+            "latin": "rje3",
+            "mot_id": null,
+            "nature": "verbe",
+            "glose": "reviens",
+            "francais_indices": [
+              3
+            ]
+          },
+          {
+            "arabe": "من بعد",
+            "latin": "men be3d",
+            "mot_id": "a1-05-men-be3d",
+            "nature": "adverbe",
+            "glose": "après, ensuite",
+            "francais_indices": [
+              4
+            ]
+          }
+        ]
+      },
+      "choix": [],
+      "fin": {
+        "type": "maladroite",
+        "explication": "Il manque la destination et le moment : « bghit wer9a lTanja, ghedda »."
+      }
+    },
+    {
+      "id": "fin-ratee",
+      "personnage": "Samir",
+      "replique": {
+        "arabe": "صافي؟ واخا، بسلامة...",
+        "latin": "Safi? wa5a, bslama...",
+        "francais": "C’est tout ? D’accord, au revoir...",
+        "audio": null,
+        "segments": [
+          {
+            "arabe": "صافي",
+            "latin": "Safi",
+            "mot_id": "a1-04-safi",
+            "nature": "expression",
+            "glose": "c’est bon, d’accord",
+            "francais_indices": [
+              0,
+              1,
+              2
+            ]
+          },
+          {
+            "arabe": "واخا",
+            "latin": "wa5a",
+            "mot_id": "a1-03-wa5a",
+            "nature": "expression",
+            "glose": "d’accord",
+            "francais_indices": [
+              3,
+              4
+            ]
+          },
+          {
+            "arabe": "بسلامة",
+            "latin": "bslama",
+            "mot_id": "a1-01-bslama",
+            "nature": "expression",
+            "glose": "au revoir",
+            "francais_indices": [
+              5,
+              6
+            ]
+          }
+        ]
+      },
+      "choix": [],
+      "fin": {
+        "type": "maladroite",
+        "explication": "Samir croit que tu repars. « Tri9 ssalama » se dit à quelqu’un qui part."
+      }
+    }
+  ],
+  "source": {
+    "type": "modele",
+    "ref": null
+  },
+  "doute": null,
+  "review_status": "a_relire"
+}

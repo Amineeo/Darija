@@ -72,10 +72,15 @@
   - chacune : 3 fiches, 5 leçons, dialogue, texte, mise en situation, 38 et 40 enregistrements réels ;
   - contrôlées par `relecteur-darija`, puis de nouveau pour les exercices et les phrases d'écoute ; corrections faites ; choix dans `docs/DECISIONS.md` ;
   - `npm run parcours` joué en entier sur chacune.
+- Unités 15 « Goûts et envies » (30 mots, verbes `feDDel`, `l3eb`, 54 exercices) et 16 « Bilan A1 » (21 mots, verbes `Tle3`, `wSel`, 54 exercices), écrites le 26 décembre 2026, sur la branche, en attente de l'accord pour la fusion :
+  - chacune : 3 fiches, 5 leçons, dialogue, texte, mise en situation, 44 et 37 enregistrements réels ;
+  - contrôlées par `relecteur-darija`, puis de nouveau pour les exercices et les phrases d'écoute ; corrections faites ; choix dans `docs/DECISIONS.md` ;
+  - `npm run parcours` joué en entier sur chacune ;
+  - le niveau A1 est complet : 16 unités, 464 mots, 32 verbes.
 - Révision : une phrase ne revient plus deux fois de suite pour une notion ou un temps, même par un exercice qui les vise en plus d'autre chose, ou par le rappel après deux erreurs (`src/domaine/seance.ts`).
 
 ## Reste
-- Phase 9 seulement si l'utilisateur la demande. Contenu suivant : unités A1 15 et 16 selon le plan ci-dessous, puis les unités A2.
+- Phase 9 seulement si l'utilisateur la demande. Contenu suivant : les unités A2, sur un plan à proposer et à faire accepter.
 - Plan accepté le 26 décembre 2026, deux unités à la fois, accord avant chaque fusion : 13 « Le temps qu'il fait » (sortir, tomber), 14 « Le téléphone » (appeler, envoyer), 15 « Goûts et envies » (préférer, jouer), 16 « Bilan A1 » (monter, arriver ; une vingtaine de mots nouveaux, trajet Chefchaouen-Casablanca).
 - Textes sans enregistrement : `docs/AUDIO_MANQUANT.md`. Surtout les dialogues, les textes et les phrases de leçon.
 
@@ -84,7 +89,7 @@
 
 ## Points connus
 - Le parcours de l'unité 12 s'est arrêté deux fois sur un délai de 5 secondes (une photo d'écran, puis le retour à l'unité après « Terminer »), avec d'autres contrôles en parallèle ; joué seul, il passe en entier. La photo a de nouveau dépassé 5 secondes sur l'unité 14, deux parcours à la fois : `scripts/parcours.ts` lui laisse maintenant 20 secondes. Cause du second arrêt non établie : si « Terminer » reste sans effet, chercher dans `src/ecrans/Seance.tsx`.
-- Les enregistrements des unités 9 à 14 ont été comparés à leur texte par transcription automatique ; personne ne les a écoutés.
+- Les enregistrements des unités 9 à 16 ont été comparés à leur texte par transcription automatique ; personne ne les a écoutés.
 - `/bilan-progression` enregistre ses bilans dans `docs/bilans/`, donc dans un dépôt public : demander à l'utilisateur avant le premier vrai bilan.
 - Le test de positionnement grandira avec les unités : `src/domaine/positionnement.ts` garde 15 à 25 questions jusqu'à 16 unités, vérifié par un test.
 - Source de Pages remise sur « GitHub Actions » le 26 décembre 2026. Si une exécution « pages build and deployment » réapparaît après une fusion, le réglage est à refaire : elle peut écraser l'application.
