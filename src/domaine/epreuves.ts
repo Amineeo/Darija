@@ -230,20 +230,22 @@ export function possibles(element: ElementRef, contenu: Contenu, connus: Readonl
   const traduction = (id: string, phrase: Phrase, explication: string | null) => {
     // Tous les sens connus de la phrase seraient justes, même portés aussi par une autre phrase.
     const vus = sensDe(contenu, phrase);
-    const autres = melanger(phrases, hasard).flatMap(([, p]) => {
+    const autres: string[] = [];
+    for (const [, p] of melanger(phrases, hasard)) {
+      if (autres.length === 2) break;
       const cle = sansPrecision(p.francais);
       // Une même phrase peut avoir deux sens (« kat- » : tu ou elle) : les deux seraient justes.
-      if (vus.has(cle) || memeTexte(p) === memeTexte(phrase)) return [];
+      if (vus.has(cle) || memeTexte(p) === memeTexte(phrase)) continue;
       vus.add(cle);
-      return [p.francais];
-    });
+      autres.push(p.francais);
+    }
     if (autres.length < 2) return;
     sortie.push({
       phrase_id: id,
       exercice: 'qcm',
       creer: () => ({
         phrase_id: id, exercice: 'qcm', consigne: 'Choisir la bonne traduction', elements: [element], nature_erreur: 'vocabulaire', explication, correction: phrase,
-        forme: formeChoix([phrase.francais, ...autres.slice(0, 2)].map((francais) => ({ francais })), hasard, { phrase }),
+        forme: formeChoix([phrase.francais, ...autres].map((francais) => ({ francais })), hasard, { phrase }),
       }),
     });
   };
