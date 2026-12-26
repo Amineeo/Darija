@@ -79,7 +79,8 @@
   - le niveau A1 est complet : 16 unités, 464 mots, 32 verbes.
 - Unités 17 « Au restaurant » (verbes `jab`, `5elleS`) et 18 « Raconter hier » (verbes `l9a`, `zar`), début du niveau A2, écrites le 26 décembre 2026, **en attente de l'accord de l'utilisateur avant fusion** :
   - chacune : 35 mots, 2 verbes, 3 fiches, 5 leçons, 54 exercices, dialogue, texte, mise en situation, 46 et 56 enregistrements réels ;
-  - contrôlées par `relecteur-darija`, puis de nouveau pour les exercices et les phrases d'écoute ; corrections faites ; choix dans `docs/DECISIONS.md`.
+  - contrôlées par `relecteur-darija`, puis de nouveau pour les exercices et les phrases d'écoute ; corrections faites ; choix dans `docs/DECISIONS.md` ;
+  - `npm run parcours` joué en entier sur chacune, puis `npm run parcours:suivi` : aucun défaut.
 - Révision : une phrase ne revient plus deux fois de suite pour une notion ou un temps, même par un exercice qui les vise en plus d'autre chose, ou par le rappel après deux erreurs (`src/domaine/seance.ts`).
 
 ## Reste
@@ -95,7 +96,7 @@
 - Le parcours de l'unité 12 s'est arrêté deux fois sur un délai de 5 secondes (une photo d'écran, puis le retour à l'unité après « Terminer »), avec d'autres contrôles en parallèle ; joué seul, il passe en entier. La photo a de nouveau dépassé 5 secondes sur l'unité 14, deux parcours à la fois : `scripts/parcours.ts` lui laisse maintenant 20 secondes. Cause du second arrêt non établie : si « Terminer » reste sans effet, chercher dans `src/ecrans/Seance.tsx`.
 - Les enregistrements des unités 9 à 18 ont été comparés à leur texte par transcription automatique ; personne ne les a écoutés.
 - `/bilan-progression` enregistre ses bilans dans `docs/bilans/`, donc dans un dépôt public : demander à l'utilisateur avant le premier vrai bilan.
-- Le test de positionnement grandira avec les unités : `src/domaine/positionnement.ts` garde 15 à 25 questions jusqu'à 30 unités, vérifié par un test. Au-delà de 31, relire `tailleBloc`.
+- Le test de positionnement grandira avec les unités : `src/domaine/positionnement.ts` garde 15 à 25 questions jusqu'à 30 unités, vérifié par un test.
 - Source de Pages remise sur « GitHub Actions » le 26 décembre 2026. Si une exécution « pages build and deployment » réapparaît après une fusion, le réglage est à refaire : elle peut écraser l'application.
 - Réglages GitHub Pages qui ont débloqué la publication : `INSTALLATION.md`, section 2.
 - Installation, mode avion, reprise, son, micro, mode silencieux, sauvegarde et choix d'un fichier essayés sur iPhone par l'utilisateur le 26 décembre 2026 : OK. L'impression n'était pas dans la liste. En session cloud, seul Chromium est disponible.
