@@ -10,7 +10,7 @@ export function Cadre({ onglet, titre, coin, action, children }: { onglet: Ongle
     <div className="mx-auto flex min-h-dvh max-w-cadre flex-col">
       <main className="flex-1 space-y-5 px-5 pt-[max(1.25rem,env(safe-area-inset-top))] pb-6">
         {installer && <Annonce texte="Mise à jour disponible" action="Installer" onAction={installer} />}
-        <div className="flex items-center justify-between gap-3">
+        <div className="flex flex-wrap items-center justify-between gap-x-3">
           <h1 className="text-titre1 font-bold">{titre}</h1>
           {coin}
         </div>

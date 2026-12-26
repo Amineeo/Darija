@@ -27,6 +27,8 @@ Limites constatées :
 
 `npm run sources:telecharger` recrée `sources/doda/`, exclu de Git.
 
+Unité 1 : quand `source.type` vaut `doda`, la référence donne la ligne d'origine. La phrase a pu être adaptée : graphie unifiée, traduction française, prénoms et lieux changés. L'attribution figure dans « Moi › À propos ».
+
 ## DODa-audio : à évaluer en Phase 7
 
 - https://huggingface.co/datasets/atlasia/DODa-audio-dataset : environ 12 700 phrases enregistrées, selon la spécification.

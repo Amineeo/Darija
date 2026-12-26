@@ -1,3 +1,4 @@
+import { readdirSync, readFileSync } from 'node:fs';
 import { describe, expect, it } from 'vitest';
 import { empreinte } from '../scripts/lib/empreinte.ts';
 import { validerContenu } from '../scripts/lib/valider.ts';
@@ -87,5 +88,24 @@ describe('relecture humaine', () => {
   it('l’empreinte ignore statut, audio et ordre des clés', () => {
     const { id, ...reste } = m;
     expect(empreinte({ ...reste, review_status: 'a_relire', audio: 'a1-01/x.mp3', id })).toBe(empreinte(m));
+  });
+});
+
+describe('leçons de l’unité 1', () => {
+  type Lecons = { nouveaux: string[]; etapes: { temps: string; mots?: string[] }[] }[];
+  const reel = () => new Map<string, unknown>(
+    readdirSync('content', { recursive: true, encoding: 'utf8' }).filter((n) => n.endsWith('.json')).map((n) => [n.replaceAll('\\', '/'), JSON.parse(readFileSync(`content/${n}`, 'utf8'))]),
+  );
+  const chemin = 'unites/a1-01-saluer/lecons.json';
+  const modifier = (f: (l: Lecons) => void) => {
+    const fichiers = reel();
+    const lecons = structuredClone(fichiers.get(chemin)) as Lecons;
+    f(lecons);
+    return validerContenu(new Map([...fichiers, [chemin, lecons]]), () => true).erreurs.join('\n');
+  };
+  it('le contenu réel est accepté', () => expect(modifier(() => undefined)).toBe(''));
+  it('refuse un mot présenté mais pas annoncé', () => expect(modifier((l) => l[0]?.nouveaux.pop())).toContain('diffère des mots présentés'));
+  it('refuse un exercice placé avant la présentation du mot', () => {
+    expect(modifier((l) => l[0]?.etapes.reverse())).toContain('avant sa présentation');
   });
 });

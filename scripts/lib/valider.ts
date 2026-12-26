@@ -310,13 +310,13 @@ export function validerContenu(
       if (normaliser([...presentes].sort().join()) !== normaliser([...l.nouveaux].sort().join())) {
         faute(`${l.id} : « nouveaux » diffère des mots présentés dans ses étapes`);
       }
-      for (const n of presentes) {
-        if (introduits.has(n)) faute(`${n} : présenté deux fois`);
-        introduits.add(n);
-      }
       for (const n of l.nouveaux) existe(mots, n, l.id, 'mot');
       for (const e of l.etapes) {
         temps.add(e.temps);
+        for (const n of e.temps === 'mots' ? e.mots : []) {
+          if (introduits.has(n)) faute(`${n} : présenté deux fois`);
+          introduits.add(n);
+        }
         if ('exercices' in e) {
           for (const x of e.exercices) {
             existe(exercices, x, l.id, 'exercice');

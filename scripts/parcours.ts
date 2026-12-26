@@ -43,7 +43,7 @@ const compter = (page: Page, table: string) =>
   );
 
 async function jouer(largeur: number, hauteur: number, theme: 'light' | 'dark') {
-  const contexte = await navigateur.newContext({ viewport: { width: largeur, height: hauteur }, colorScheme: theme, reducedMotion: 'reduce', hasTouch: true });
+  const contexte = await navigateur.newContext({ viewport: { width: largeur, height: hauteur }, colorScheme: theme, deviceScaleFactor: 2, reducedMotion: 'reduce', hasTouch: true });
   const page = await contexte.newPage();
   page.setDefaultTimeout(5000);
   page.on('pageerror', (e) => signaler(String(e)));

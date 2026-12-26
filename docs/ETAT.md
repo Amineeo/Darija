@@ -1,34 +1,34 @@
 # État du projet
 
-**Phase 2 (révision espacée) terminée, en attente de validation.** Prochaine : Phase 3, première version utilisable.
+**Phase 3 (première version utilisable) terminée, en attente de validation et d'accord pour la mise en ligne.** Prochaine : Phase 4.
 
 ## Fait
-- Phase 0 validée : voir `DECISIONS.md` et `ARCHITECTURE.md`.
-- Projet React, TypeScript strict, Vite, Tailwind, Vitest, ESLint.
-- Schémas Zod du contenu et validateur `content:validate`.
-- `curriculum.json` (92 unités, aucune rédigée) et `grammaire.json` (44 notions).
-- Phases 1 et 1 bis validées et fusionnées.
-- Phase 2 : planification FSRS, journal, file du jour, base Dexie, annulation, sauvegarde et restauration, écran `#/donnees`. Aucun mot n'existe encore : le moteur n'est essayé que par les tests.
-- Système de design : `DESIGN.md`, variables, composants, page `#/composants`, contrôle par `npm run captures`.
-- DODa évalué : voir `SOURCES.md`.
-- Hooks, sous-agents et skills de la section 14 ; les deux hooks ont été déclenchés en session réelle (JSON invalide refusé, test cassé bloquant une fois sans boucle).
+- Phases 0, 1, 1 bis et 2 validées et fusionnées.
+- Unité 1 « Saluer et se présenter » : 30 mots, 2 verbes, 3 notions, 5 leçons, 51 exercices, dialogue, texte, mise en situation. Vérifiée par le sous-agent, **pas par un locuteur** : tout est `a_relire`.
+- Séance guidée : Aujourd'hui, leçons avec encadrés et code couleur, 9 types d'exercices, correction expliquée, reprise des erreurs, reprise exacte après fermeture, écran de fin.
+- Points, série avec jours de gel, réglages, mode silencieux, sauvegarde.
+- Application installable et utilisable hors ligne ; publication automatique prête (`.github/workflows/publier.yml`).
+- `npm run parcours` : l'unité entière jouée dans Chromium, sans réseau, à 390 et 360 px, plus 4 séances de révision.
+
+## À faire par l'utilisateur
+- Suivre `INSTALLATION.md` : régler Pages, fusionner, installer, essayer en mode avion sur l'iPhone.
 
 ## Reste
-- Phases 3 à 10 (section 16 de `SPEC.md`).
+- Phases 4 à 10 (section 16 de `SPEC.md`).
+- Texte et mise en situation de l'unité 1 : rédigés, affichés en Phase 6.
+- Exercices d'écoute, de dictée et d'oral : Phase 7, avec l'audio.
 
 ## Commandes citées dans CLAUDE.md mais pas encore créées
 - `relecture:export` et `relecture:import` : Phase 5.
 - `audio:import` : Phase 7. `bilan` : Phase 8.
 
 ## Points connus
-- GitHub Pages est réglé sur la branche de travail, dossier `/docs` (aperçus retirés). En Phase 3, passer Pages en mode « GitHub Actions ».
+- Dès la mise en ligne, la version 1 de la base Dexie est figée : tout changement passe par une migration.
+- Publication jamais exécutée : elle ne démarre qu'à la première fusion. Le build pour `/Darija/` a été joué en local.
+- Partage et choix d'un fichier, installation et mode avion non essayés sur iPhone : seul Chromium est disponible en session cloud.
+- Phrases incertaines : champ `doute` dans le contenu, à montrer au relecteur en Phase 5.
 - `content/essais.json` ne sert qu'à la page des composants : jamais proposé à l'étude.
-- La base n'est pas encore publiée : sa version 1 peut changer jusqu'au déploiement de la Phase 3, plus après.
-- Phase 3 : brancher `lireFile` sur le contenu (`aDecouvrir`, `disponible`), créer la table `seances`, limiter les cartes à 20 %, ajouter `retention`, quota et minutes à l'écran des réglages.
-- Partage de fichier et choix d'un fichier non essayés sur iPhone.
-- `npm test` dure environ 5 s, dont la simulation de 180 jours.
-- Safari iOS n'est pas testable en session cloud : seul Chromium est installé.
+- Le fichier JavaScript dépasse 500 ko (194 ko compressés), surtout du contenu : à découper par unité quand le contenu grandira.
 - `sources/` disparaît avec la machine : `npm run sources:telecharger`.
-- Sans relecteur, le réglage « contenu validé seulement » n'affichera rien.
 - Hugging Face est bloqué dans l'environnement cloud (utile en Phase 7 seulement).
 - La règle « 25 exercices possibles par notion » sera contrôlée quand le générateur existera (Phase 4).

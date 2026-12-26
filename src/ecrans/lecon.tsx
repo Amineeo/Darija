@@ -71,7 +71,7 @@ function FicheNouveau({ mot }: { mot: Mot }) {
     <Carte>
       <p className="flex flex-wrap items-baseline justify-between gap-3">
         <span lang="ary-Latn" className="text-titre2 font-bold">{mot.latin}</span>
-        <span lang="ary" dir="rtl" className="ms-auto font-arabe text-arabe-grand font-semibold">{mot.arabe}</span>
+        <span lang="ary" dir="rtl" className="ml-auto font-arabe text-arabe-grand font-semibold">{mot.arabe}</span>
       </p>
       <p className="mb-3 text-titre3 font-bold text-action">{mot.francais.join(', ')}</p>
       <PhraseColoree phrase={mot.exemple} vue={reglages.vue} />

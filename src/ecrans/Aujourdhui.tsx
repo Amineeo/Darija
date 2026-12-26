@@ -2,6 +2,7 @@ import { useCallback, useEffect, useState } from 'react';
 import { expliquerSuspension } from '../domaine/file.ts';
 import { MS_JOUR_VALIDE } from '../domaine/recompenses.ts';
 import { commencerSeance, lireSituation, type Situation } from '../donnees/seances.ts';
+import { demanderStockagePersistant } from '../donnees/fichiers.ts';
 import { useEtatPwa } from '../pwa/etat.ts';
 import type { Reglages } from '../schemas/index.ts';
 import { Cadre } from '../ui/Cadre.tsx';
@@ -30,6 +31,8 @@ export function Aujourdhui() {
 
   const commencer = async (continuer = false) => {
     setOccupe(true);
+    // Demandé au premier geste utile ; la réponse n'empêche jamais d'étudier.
+    void demanderStockagePersistant();
     try {
       const seance = await commencerSeance(base, ctx, contenu, { minutes: reglages.minutes_seance, continuer });
       if (seance) window.location.hash = '#/seance';
@@ -70,7 +73,7 @@ export function Aujourdhui() {
       titre="Aujourd’hui"
       coin={
         <div className="flex items-center gap-3 whitespace-nowrap">
-          <Serie jours={s.serie.jours} />
+          <Serie court jours={s.serie.jours} />
           <p className="flex items-center gap-1 font-bold"><span className="text-action"><Icone nom="points" pleine /></span>{s.points.toLocaleString('fr-FR')}<span className="sr-only"> points</span></p>
         </div>
       }
