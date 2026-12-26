@@ -285,3 +285,16 @@ Plan des unités 11 à 16 accepté par l'utilisateur le 26 décembre 2026.
 | `ghadi` présenté comme « le plus souvent » invariable | `ghadya`, `ghadyin` s'entendent aussi ; la fiche le dit |
 | `moumkin`, et non `momkin` | le `o` seul est exclu de la translittération |
 | Trois phrases d'écoute changées d'enregistrement ou remplacées | la transcription automatique ne retrouvait pas le texte |
+
+## Unités A1 15 et 16
+
+| Décision | Raison |
+|---|---|
+| Six notions ajoutées : `kay3jebni`, préférer et comparer, proposer et refuser, puis trois notions de bilan (questions, temps, négation) | l'unité 16 révise au lieu d'ajouter des règles ; les notions d'origine gardent leur identifiant |
+| Unité 16 à 21 mots nouveaux seulement | bilan : les exercices reprennent surtout les unités 1 à 15 |
+| Trajet en bus jusqu'à Tanger, puis en train jusqu'à Casablanca | Chefchaouen n'a pas de gare ; la note culturelle le dit |
+| `Toumoubil`, et non `Tomobil` | le `o` est exclu de la translittération |
+| « billet » dit `wer9a`, avec `kan9eTTe3 lwer9a` | formes attestées dans DODa-audio ; « ticket » emprunté au français laissé de côté |
+| `machi` devant un adjectif, sans compter `ma b3idch` comme une faute | les deux s'entendent ; l'unité 10 enseigne déjà `ma b3idch` |
+| `lgitar` présenté comme « le plus souvent » masculin, avec `kanDreb lgitar` signalé | usage variable |
+| `lhiwaya` (« loisir ») écarté | arabe standard |

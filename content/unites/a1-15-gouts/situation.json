@@ -1,0 +1,1144 @@
+{
+  "id": "a1-15-situation",
+  "titre": "Choisir une activité à deux",
+  "mission": "Nadia veut sortir avec toi. Dis ce que tu aimes, puis choisissez ensemble une activité.",
+  "depart": "debut",
+  "noeuds": [
+    {
+      "id": "debut",
+      "personnage": "Nadia",
+      "replique": {
+        "arabe": "ملّيت! يلاه نخرجو. واش كتعجبك الكورة؟",
+        "latin": "mellit! yallah n5erjou. wach kat3ejbek lkoura?",
+        "francais": "Je m’ennuie ! Allez, on sort. Est-ce que tu aimes le football ?",
+        "audio": null,
+        "segments": [
+          {
+            "arabe": "ملّيت",
+            "latin": "mellit",
+            "mot_id": "a1-15-mellit",
+            "nature": "verbe",
+            "glose": "je m’ennuie, j’en ai assez",
+            "francais_indices": [
+              0,
+              1,
+              2
+            ]
+          },
+          {
+            "arabe": "يلاه",
+            "latin": "yallah",
+            "mot_id": "a1-13-yallah",
+            "nature": "expression",
+            "glose": "allons-y, allez",
+            "francais_indices": [
+              3
+            ]
+          },
+          {
+            "arabe": "نخرجو",
+            "latin": "n5erjou",
+            "mot_id": "a1-13-5rej",
+            "nature": "verbe",
+            "parties": [
+              {
+                "latin": "n",
+                "arabe": "ن",
+                "role": "prefixe"
+              },
+              {
+                "latin": "5erj",
+                "arabe": "خرج",
+                "role": "radical"
+              },
+              {
+                "latin": "ou",
+                "arabe": "و",
+                "role": "suffixe"
+              }
+            ],
+            "glose": "sortir, avec « nous »",
+            "francais_indices": [
+              4,
+              5
+            ]
+          },
+          {
+            "arabe": "واش",
+            "latin": "wach",
+            "mot_id": "a1-01-wach",
+            "nature": "interrogatif",
+            "glose": "est-ce que",
+            "francais_indices": [
+              6,
+              7
+            ]
+          },
+          {
+            "arabe": "كتعجبك",
+            "latin": "kat3ejbek",
+            "mot_id": null,
+            "nature": "verbe",
+            "parties": [
+              {
+                "latin": "kat3ejb",
+                "arabe": "كتعجب",
+                "role": "radical"
+              },
+              {
+                "latin": "ek",
+                "arabe": "ك",
+                "role": "pronom",
+                "nature": "pronom"
+              }
+            ],
+            "glose": "elle te plaît : tu aimes",
+            "francais_indices": [
+              8,
+              9
+            ]
+          },
+          {
+            "arabe": "الكورة",
+            "latin": "lkoura",
+            "mot_id": "a1-15-koura",
+            "nature": "nom",
+            "parties": [
+              {
+                "latin": "l",
+                "arabe": "ال",
+                "role": "article"
+              },
+              {
+                "latin": "koura",
+                "arabe": "كورة",
+                "role": "radical"
+              }
+            ],
+            "glose": "le football",
+            "francais_indices": [
+              10,
+              11
+            ]
+          }
+        ]
+      },
+      "choix": [
+        {
+          "phrase": {
+            "arabe": "لا، ما كتعجبنيش الكورة. كنفضّل السينما.",
+            "latin": "lla, ma kat3jebnich lkoura. kanfeDDel ssinima.",
+            "francais": "Non, je n’aime pas le football. Je préfère le cinéma.",
+            "audio": null,
+            "segments": [
+              {
+                "arabe": "لا",
+                "latin": "lla",
+                "mot_id": "a1-01-lla",
+                "nature": "expression",
+                "glose": "non",
+                "francais_indices": [
+                  0
+                ]
+              },
+              {
+                "arabe": "ما كتعجبنيش",
+                "latin": "ma kat3jebnich",
+                "mot_id": null,
+                "nature": "verbe",
+                "glose": "ça ne me plaît pas, pour un nom féminin",
+                "francais_indices": [
+                  1,
+                  2,
+                  3,
+                  4
+                ]
+              },
+              {
+                "arabe": "الكورة",
+                "latin": "lkoura",
+                "mot_id": "a1-15-koura",
+                "nature": "nom",
+                "parties": [
+                  {
+                    "latin": "l",
+                    "arabe": "ال",
+                    "role": "article"
+                  },
+                  {
+                    "latin": "koura",
+                    "arabe": "كورة",
+                    "role": "radical"
+                  }
+                ],
+                "glose": "le football",
+                "francais_indices": [
+                  5,
+                  6
+                ]
+              },
+              {
+                "arabe": "كنفضّل",
+                "latin": "kanfeDDel",
+                "mot_id": "a1-15-feddel",
+                "nature": "verbe",
+                "parties": [
+                  {
+                    "latin": "kan",
+                    "arabe": "كن",
+                    "role": "prefixe"
+                  },
+                  {
+                    "latin": "feDDel",
+                    "arabe": "فضّل",
+                    "role": "radical"
+                  }
+                ],
+                "glose": "je préfère",
+                "francais_indices": [
+                  7,
+                  8
+                ]
+              },
+              {
+                "arabe": "السينما",
+                "latin": "ssinima",
+                "mot_id": "a1-15-sinima",
+                "nature": "nom",
+                "parties": [
+                  {
+                    "latin": "s",
+                    "arabe": "ال",
+                    "role": "article"
+                  },
+                  {
+                    "latin": "sinima",
+                    "arabe": "سينما",
+                    "role": "radical"
+                  }
+                ],
+                "glose": "le cinéma",
+                "francais_indices": [
+                  9,
+                  10
+                ]
+              }
+            ]
+          },
+          "suivant": "film"
+        },
+        {
+          "phrase": {
+            "arabe": "إيه، كتعجبني بزاف!",
+            "latin": "iyeh, kat3jebni bezzaf!",
+            "francais": "Oui, j’aime beaucoup !",
+            "audio": null,
+            "segments": [
+              {
+                "arabe": "إيه",
+                "latin": "iyeh",
+                "mot_id": "a1-01-iyeh",
+                "nature": "expression",
+                "glose": "oui",
+                "francais_indices": [
+                  0
+                ]
+              },
+              {
+                "arabe": "كتعجبني",
+                "latin": "kat3jebni",
+                "mot_id": null,
+                "nature": "verbe",
+                "parties": [
+                  {
+                    "latin": "kat3jeb",
+                    "arabe": "كتعجب",
+                    "role": "radical"
+                  },
+                  {
+                    "latin": "ni",
+                    "arabe": "ني",
+                    "role": "pronom",
+                    "nature": "pronom"
+                  }
+                ],
+                "glose": "elle me plaît : j’aime",
+                "francais_indices": [
+                  1,
+                  2
+                ]
+              },
+              {
+                "arabe": "بزاف",
+                "latin": "bezzaf",
+                "mot_id": "a1-03-bezzaf",
+                "nature": "adverbe",
+                "glose": "beaucoup, très",
+                "francais_indices": [
+                  3
+                ]
+              }
+            ]
+          },
+          "suivant": "match"
+        },
+        {
+          "phrase": {
+            "arabe": "لا.",
+            "latin": "lla.",
+            "francais": "Non.",
+            "audio": null,
+            "segments": [
+              {
+                "arabe": "لا",
+                "latin": "lla",
+                "mot_id": "a1-01-lla",
+                "nature": "expression",
+                "glose": "non",
+                "francais_indices": [
+                  0
+                ]
+              }
+            ]
+          },
+          "suivant": "sec"
+        }
+      ],
+      "fin": null
+    },
+    {
+      "id": "sec",
+      "personnage": "Nadia",
+      "replique": {
+        "arabe": "و شنو كتفضّل؟",
+        "latin": "w chnou katfeDDel?",
+        "francais": "Et qu’est-ce que tu préfères ?",
+        "audio": null,
+        "segments": [
+          {
+            "arabe": "و",
+            "latin": "w",
+            "mot_id": "a1-01-w",
+            "nature": "connecteur",
+            "glose": "et",
+            "francais_indices": [
+              0
+            ]
+          },
+          {
+            "arabe": "شنو",
+            "latin": "chnou",
+            "mot_id": "a1-01-chnou",
+            "nature": "interrogatif",
+            "glose": "quoi",
+            "francais_indices": [
+              1,
+              2,
+              3
+            ]
+          },
+          {
+            "arabe": "كتفضّل",
+            "latin": "katfeDDel",
+            "mot_id": "a1-15-feddel",
+            "nature": "verbe",
+            "parties": [
+              {
+                "latin": "kat",
+                "arabe": "كت",
+                "role": "prefixe"
+              },
+              {
+                "latin": "feDDel",
+                "arabe": "فضّل",
+                "role": "radical"
+              }
+            ],
+            "glose": "tu préfères",
+            "francais_indices": [
+              4,
+              5
+            ]
+          }
+        ]
+      },
+      "choix": [
+        {
+          "phrase": {
+            "arabe": "كنفضّل الفيلم على الماتش.",
+            "latin": "kanfeDDel lfilm 3la lmaTch.",
+            "francais": "Je préfère le film au match.",
+            "audio": null,
+            "segments": [
+              {
+                "arabe": "كنفضّل",
+                "latin": "kanfeDDel",
+                "mot_id": "a1-15-feddel",
+                "nature": "verbe",
+                "parties": [
+                  {
+                    "latin": "kan",
+                    "arabe": "كن",
+                    "role": "prefixe"
+                  },
+                  {
+                    "latin": "feDDel",
+                    "arabe": "فضّل",
+                    "role": "radical"
+                  }
+                ],
+                "glose": "je préfère",
+                "francais_indices": [
+                  0,
+                  1
+                ]
+              },
+              {
+                "arabe": "الفيلم",
+                "latin": "lfilm",
+                "mot_id": "a1-15-film",
+                "nature": "nom",
+                "parties": [
+                  {
+                    "latin": "l",
+                    "arabe": "ال",
+                    "role": "article"
+                  },
+                  {
+                    "latin": "film",
+                    "arabe": "فيلم",
+                    "role": "radical"
+                  }
+                ],
+                "glose": "le film",
+                "francais_indices": [
+                  2,
+                  3
+                ]
+              },
+              {
+                "arabe": "على",
+                "latin": "3la",
+                "mot_id": "a1-05-3la",
+                "nature": "preposition",
+                "glose": "sur, à",
+                "francais_indices": []
+              },
+              {
+                "arabe": "الماتش",
+                "latin": "lmaTch",
+                "mot_id": "a1-15-match",
+                "nature": "nom",
+                "parties": [
+                  {
+                    "latin": "l",
+                    "arabe": "ال",
+                    "role": "article"
+                  },
+                  {
+                    "latin": "maTch",
+                    "arabe": "ماتش",
+                    "role": "radical"
+                  }
+                ],
+                "glose": "le match",
+                "francais_indices": [
+                  4,
+                  5
+                ]
+              }
+            ]
+          },
+          "suivant": "film"
+        },
+        {
+          "phrase": {
+            "arabe": "والو!",
+            "latin": "walou!",
+            "francais": "Rien !",
+            "audio": null,
+            "segments": [
+              {
+                "arabe": "والو",
+                "latin": "walou",
+                "mot_id": "a1-15-walou",
+                "nature": "pronom",
+                "glose": "rien",
+                "francais_indices": [
+                  0
+                ]
+              }
+            ]
+          },
+          "suivant": "fin-rien"
+        }
+      ],
+      "fin": null
+    },
+    {
+      "id": "match",
+      "personnage": "Nadia",
+      "replique": {
+        "arabe": "واعر! كاين واحد الماتش اليوم. نمشيو بجوج؟",
+        "latin": "wa3er! kayn wa7ed lmaTch lyoum. nmchiw bjouj?",
+        "francais": "Super ! Il y a un match aujourd’hui. On y va tous les deux ?",
+        "audio": null,
+        "segments": [
+          {
+            "arabe": "واعر",
+            "latin": "wa3er",
+            "mot_id": "a1-15-wa3er",
+            "nature": "adjectif",
+            "glose": "super",
+            "francais_indices": [
+              0
+            ]
+          },
+          {
+            "arabe": "كاين",
+            "latin": "kayn",
+            "mot_id": "a1-07-kayn",
+            "nature": "expression",
+            "glose": "il y a",
+            "francais_indices": [
+              1,
+              2,
+              3
+            ]
+          },
+          {
+            "arabe": "واحد",
+            "latin": "wa7ed",
+            "mot_id": "a1-14-wa7ed",
+            "nature": "nombre",
+            "glose": "un",
+            "francais_indices": [
+              4
+            ]
+          },
+          {
+            "arabe": "الماتش",
+            "latin": "lmaTch",
+            "mot_id": "a1-15-match",
+            "nature": "nom",
+            "parties": [
+              {
+                "latin": "l",
+                "arabe": "ال",
+                "role": "article"
+              },
+              {
+                "latin": "maTch",
+                "arabe": "ماتش",
+                "role": "radical"
+              }
+            ],
+            "glose": "le match",
+            "francais_indices": [
+              5
+            ]
+          },
+          {
+            "arabe": "اليوم",
+            "latin": "lyoum",
+            "mot_id": "a1-06-lyoum",
+            "nature": "adverbe",
+            "glose": "aujourd’hui",
+            "francais_indices": [
+              6
+            ]
+          },
+          {
+            "arabe": "نمشيو",
+            "latin": "nmchiw",
+            "mot_id": "a1-05-mcha",
+            "nature": "verbe",
+            "glose": "aller, avec « nous »",
+            "francais_indices": [
+              7,
+              8,
+              9
+            ]
+          },
+          {
+            "arabe": "بجوج",
+            "latin": "bjouj",
+            "mot_id": "a1-15-bjouj",
+            "nature": "adverbe",
+            "glose": "à deux, tous les deux",
+            "francais_indices": [
+              10,
+              11,
+              12
+            ]
+          }
+        ]
+      },
+      "choix": [
+        {
+          "phrase": {
+            "arabe": "واخا، فكرة زوينة!",
+            "latin": "wa5a, fikra zwina!",
+            "francais": "D’accord, bonne idée !",
+            "audio": null,
+            "segments": [
+              {
+                "arabe": "واخا",
+                "latin": "wa5a",
+                "mot_id": "a1-03-wa5a",
+                "nature": "expression",
+                "glose": "d’accord",
+                "francais_indices": [
+                  0,
+                  1
+                ]
+              },
+              {
+                "arabe": "فكرة",
+                "latin": "fikra",
+                "mot_id": "a1-15-fikra",
+                "nature": "nom",
+                "glose": "idée",
+                "francais_indices": [
+                  3
+                ]
+              },
+              {
+                "arabe": "زوينة",
+                "latin": "zwina",
+                "mot_id": "a1-11-zwin",
+                "nature": "adjectif",
+                "parties": [
+                  {
+                    "latin": "zwin",
+                    "arabe": "زوين",
+                    "role": "radical"
+                  },
+                  {
+                    "latin": "a",
+                    "arabe": "ة",
+                    "role": "suffixe"
+                  }
+                ],
+                "glose": "belle",
+                "francais_indices": [
+                  2
+                ]
+              }
+            ]
+          },
+          "suivant": "fin-reussie"
+        },
+        {
+          "phrase": {
+            "arabe": "سمحي ليا، اليوم ما نقدرش. غدا؟",
+            "latin": "sm7i liya, lyoum ma n9derch. ghedda?",
+            "francais": "Pardon, aujourd’hui je ne peux pas. Demain ?",
+            "audio": null,
+            "segments": [
+              {
+                "arabe": "سمحي ليا",
+                "latin": "sm7i liya",
+                "mot_id": null,
+                "nature": "expression",
+                "glose": "pardon, à une femme",
+                "francais_indices": [
+                  0
+                ]
+              },
+              {
+                "arabe": "اليوم",
+                "latin": "lyoum",
+                "mot_id": "a1-06-lyoum",
+                "nature": "adverbe",
+                "glose": "aujourd’hui",
+                "francais_indices": [
+                  1
+                ]
+              },
+              {
+                "arabe": "ما نقدرش",
+                "latin": "ma n9derch",
+                "mot_id": "a1-14-n9der",
+                "nature": "verbe",
+                "glose": "je ne peux pas",
+                "francais_indices": [
+                  2,
+                  3,
+                  4,
+                  5
+                ]
+              },
+              {
+                "arabe": "غدا",
+                "latin": "ghedda",
+                "mot_id": "a1-06-ghedda",
+                "nature": "adverbe",
+                "glose": "demain",
+                "francais_indices": [
+                  6
+                ]
+              }
+            ]
+          },
+          "suivant": "fin-demain"
+        }
+      ],
+      "fin": null
+    },
+    {
+      "id": "film",
+      "personnage": "Nadia",
+      "replique": {
+        "arabe": "فكرة زوينة! إينا فيلم بغيتي تشوف؟",
+        "latin": "fikra zwina! ina film bghiti tchouf?",
+        "francais": "Bonne idée ! Quel film est-ce que tu veux voir ?",
+        "audio": null,
+        "segments": [
+          {
+            "arabe": "فكرة",
+            "latin": "fikra",
+            "mot_id": "a1-15-fikra",
+            "nature": "nom",
+            "glose": "idée",
+            "francais_indices": [
+              1
+            ]
+          },
+          {
+            "arabe": "زوينة",
+            "latin": "zwina",
+            "mot_id": "a1-11-zwin",
+            "nature": "adjectif",
+            "parties": [
+              {
+                "latin": "zwin",
+                "arabe": "زوين",
+                "role": "radical"
+              },
+              {
+                "latin": "a",
+                "arabe": "ة",
+                "role": "suffixe"
+              }
+            ],
+            "glose": "belle",
+            "francais_indices": [
+              0
+            ]
+          },
+          {
+            "arabe": "إينا",
+            "latin": "ina",
+            "mot_id": "a1-15-ina",
+            "nature": "interrogatif",
+            "glose": "quel, quelle",
+            "francais_indices": [
+              2
+            ]
+          },
+          {
+            "arabe": "فيلم",
+            "latin": "film",
+            "mot_id": "a1-15-film",
+            "nature": "nom",
+            "glose": "film",
+            "francais_indices": [
+              3
+            ]
+          },
+          {
+            "arabe": "بغيتي",
+            "latin": "bghiti",
+            "mot_id": "a1-03-bgha",
+            "nature": "verbe",
+            "parties": [
+              {
+                "latin": "bghi",
+                "arabe": "بغي",
+                "role": "radical"
+              },
+              {
+                "latin": "ti",
+                "arabe": "تي",
+                "role": "suffixe"
+              }
+            ],
+            "glose": "tu veux",
+            "francais_indices": [
+              4,
+              5,
+              6,
+              7
+            ]
+          },
+          {
+            "arabe": "تشوف",
+            "latin": "tchouf",
+            "mot_id": "a1-02-chaf",
+            "nature": "verbe",
+            "parties": [
+              {
+                "latin": "t",
+                "arabe": "ت",
+                "role": "prefixe"
+              },
+              {
+                "latin": "chouf",
+                "arabe": "شوف",
+                "role": "radical"
+              }
+            ],
+            "glose": "voir, avec « elle »",
+            "francais_indices": [
+              8
+            ]
+          }
+        ]
+      },
+      "choix": [
+        {
+          "phrase": {
+            "arabe": "كيعجبني هاد الفيلم. نمشيو مع بعضياتنا!",
+            "latin": "kay3jebni had lfilm. nmchiw m3a ba3Diyatna!",
+            "francais": "J’aime ce film. On y va ensemble !",
+            "audio": null,
+            "segments": [
+              {
+                "arabe": "كيعجبني",
+                "latin": "kay3jebni",
+                "mot_id": null,
+                "nature": "verbe",
+                "parties": [
+                  {
+                    "latin": "kay3jeb",
+                    "arabe": "كيعجب",
+                    "role": "radical"
+                  },
+                  {
+                    "latin": "ni",
+                    "arabe": "ني",
+                    "role": "pronom",
+                    "nature": "pronom"
+                  }
+                ],
+                "glose": "il me plaît : j’aime",
+                "francais_indices": [
+                  0,
+                  1
+                ]
+              },
+              {
+                "arabe": "هاد",
+                "latin": "had",
+                "mot_id": null,
+                "nature": "pronom",
+                "glose": "ce, cette",
+                "francais_indices": [
+                  2
+                ]
+              },
+              {
+                "arabe": "الفيلم",
+                "latin": "lfilm",
+                "mot_id": "a1-15-film",
+                "nature": "nom",
+                "parties": [
+                  {
+                    "latin": "l",
+                    "arabe": "ال",
+                    "role": "article"
+                  },
+                  {
+                    "latin": "film",
+                    "arabe": "فيلم",
+                    "role": "radical"
+                  }
+                ],
+                "glose": "le film",
+                "francais_indices": [
+                  3
+                ]
+              },
+              {
+                "arabe": "نمشيو",
+                "latin": "nmchiw",
+                "mot_id": "a1-05-mcha",
+                "nature": "verbe",
+                "glose": "aller, avec « nous »",
+                "francais_indices": [
+                  4,
+                  5,
+                  6
+                ]
+              },
+              {
+                "arabe": "مع بعضياتنا",
+                "latin": "m3a ba3Diyatna",
+                "mot_id": "a1-15-ba3diyatna",
+                "nature": "adverbe",
+                "glose": "ensemble, avec « nous »",
+                "francais_indices": [
+                  7
+                ]
+              }
+            ]
+          },
+          "suivant": "fin-reussie"
+        },
+        {
+          "phrase": {
+            "arabe": "سمحي ليا، اليوم ما نقدرش. غدا؟",
+            "latin": "sm7i liya, lyoum ma n9derch. ghedda?",
+            "francais": "Pardon, aujourd’hui je ne peux pas. Demain ?",
+            "audio": null,
+            "segments": [
+              {
+                "arabe": "سمحي ليا",
+                "latin": "sm7i liya",
+                "mot_id": null,
+                "nature": "expression",
+                "glose": "pardon, à une femme",
+                "francais_indices": [
+                  0
+                ]
+              },
+              {
+                "arabe": "اليوم",
+                "latin": "lyoum",
+                "mot_id": "a1-06-lyoum",
+                "nature": "adverbe",
+                "glose": "aujourd’hui",
+                "francais_indices": [
+                  1
+                ]
+              },
+              {
+                "arabe": "ما نقدرش",
+                "latin": "ma n9derch",
+                "mot_id": "a1-14-n9der",
+                "nature": "verbe",
+                "glose": "je ne peux pas",
+                "francais_indices": [
+                  2,
+                  3,
+                  4,
+                  5
+                ]
+              },
+              {
+                "arabe": "غدا",
+                "latin": "ghedda",
+                "mot_id": "a1-06-ghedda",
+                "nature": "adverbe",
+                "glose": "demain",
+                "francais_indices": [
+                  6
+                ]
+              }
+            ]
+          },
+          "suivant": "fin-demain"
+        }
+      ],
+      "fin": null
+    },
+    {
+      "id": "fin-reussie",
+      "personnage": "Nadia",
+      "replique": {
+        "arabe": "يلاه! أنا فرحانة بزاف!",
+        "latin": "yallah! ana fer7ana bezzaf!",
+        "francais": "Allez ! Je suis très contente !",
+        "audio": null,
+        "segments": [
+          {
+            "arabe": "يلاه",
+            "latin": "yallah",
+            "mot_id": "a1-13-yallah",
+            "nature": "expression",
+            "glose": "allons-y, allez",
+            "francais_indices": [
+              0
+            ]
+          },
+          {
+            "arabe": "أنا",
+            "latin": "ana",
+            "mot_id": "a1-01-ana",
+            "nature": "pronom",
+            "glose": "moi, je",
+            "francais_indices": [
+              1,
+              2
+            ]
+          },
+          {
+            "arabe": "فرحانة",
+            "latin": "fer7ana",
+            "mot_id": "a1-15-fer7an",
+            "nature": "adjectif",
+            "parties": [
+              {
+                "latin": "fer7an",
+                "arabe": "فرحان",
+                "role": "radical"
+              },
+              {
+                "latin": "a",
+                "arabe": "ة",
+                "role": "suffixe"
+              }
+            ],
+            "glose": "contente",
+            "francais_indices": [
+              4
+            ]
+          },
+          {
+            "arabe": "بزاف",
+            "latin": "bezzaf",
+            "mot_id": "a1-03-bezzaf",
+            "nature": "adverbe",
+            "glose": "beaucoup, très",
+            "francais_indices": [
+              3
+            ]
+          }
+        ]
+      },
+      "choix": [],
+      "fin": {
+        "type": "reussie",
+        "explication": "Tu as dit ce que tu aimes, et vous avez choisi ensemble."
+      }
+    },
+    {
+      "id": "fin-demain",
+      "personnage": "Nadia",
+      "replique": {
+        "arabe": "ماشي مشكل، نمشيو غدا إن شاء الله!",
+        "latin": "machi mouchkil, nmchiw ghedda nchallah!",
+        "francais": "Pas de problème, on y va demain, si Dieu veut !",
+        "audio": null,
+        "segments": [
+          {
+            "arabe": "ماشي",
+            "latin": "machi",
+            "mot_id": "a1-01-machi",
+            "nature": "negation",
+            "glose": "ne… pas",
+            "francais_indices": [
+              0
+            ]
+          },
+          {
+            "arabe": "مشكل",
+            "latin": "mouchkil",
+            "mot_id": "a1-14-mouchkil",
+            "nature": "nom",
+            "glose": "problème",
+            "francais_indices": [
+              1,
+              2
+            ]
+          },
+          {
+            "arabe": "نمشيو",
+            "latin": "nmchiw",
+            "mot_id": "a1-05-mcha",
+            "nature": "verbe",
+            "glose": "aller, avec « nous »",
+            "francais_indices": [
+              3,
+              4,
+              5
+            ]
+          },
+          {
+            "arabe": "غدا",
+            "latin": "ghedda",
+            "mot_id": "a1-06-ghedda",
+            "nature": "adverbe",
+            "glose": "demain",
+            "francais_indices": [
+              6
+            ]
+          },
+          {
+            "arabe": "إن شاء الله",
+            "latin": "nchallah",
+            "mot_id": null,
+            "nature": "expression",
+            "glose": "si Dieu veut",
+            "francais_indices": [
+              7,
+              8,
+              9
+            ]
+          }
+        ]
+      },
+      "choix": [],
+      "fin": {
+        "type": "reussie",
+        "explication": "Tu as refusé gentiment, et tu as proposé un autre jour."
+      }
+    },
+    {
+      "id": "fin-rien",
+      "personnage": "Nadia",
+      "replique": {
+        "arabe": "والو؟ واخا، بسلامة...",
+        "latin": "walou? wa5a, bslama...",
+        "francais": "Rien ? D’accord, au revoir...",
+        "audio": null,
+        "segments": [
+          {
+            "arabe": "والو",
+            "latin": "walou",
+            "mot_id": "a1-15-walou",
+            "nature": "pronom",
+            "glose": "rien",
+            "francais_indices": [
+              0
+            ]
+          },
+          {
+            "arabe": "واخا",
+            "latin": "wa5a",
+            "mot_id": "a1-03-wa5a",
+            "nature": "expression",
+            "glose": "d’accord",
+            "francais_indices": [
+              1,
+              2
+            ]
+          },
+          {
+            "arabe": "بسلامة",
+            "latin": "bslama",
+            "mot_id": "a1-01-bslama",
+            "nature": "expression",
+            "glose": "au revoir",
+            "francais_indices": [
+              3,
+              4
+            ]
+          }
+        ]
+      },
+      "choix": [],
+      "fin": {
+        "type": "maladroite",
+        "explication": "Vous n’avez rien choisi. Dis ce que tu aimes : « kay3jebni… », ou « kanfeDDel… »."
+      }
+    }
+  ],
+  "source": {
+    "type": "modele",
+    "ref": null
+  },
+  "doute": null,
+  "review_status": "a_relire"
+}
