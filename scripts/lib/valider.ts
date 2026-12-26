@@ -4,6 +4,7 @@ import {
   CarteGrammaire,
   Curriculum,
   Dialogue,
+  Essais,
   Exercice,
   Lecon,
   Mot,
@@ -83,6 +84,7 @@ export function validerContenu(
   const curriculum = lire('curriculum.json', Curriculum);
   const carte = lire('grammaire.json', CarteGrammaire);
   const relectures = lire('relectures.json', Relectures);
+  const essais = fichiers.has('essais.json') ? lire('essais.json', Essais) : null;
 
   // --- Parcours -------------------------------------------------------------
   const unites = new Map<string, EntreeCurriculum>();
@@ -130,7 +132,7 @@ export function validerContenu(
   const contenus = new Map<string, ContenuUnite>();
   for (const chemin of fichiers.keys()) {
     if (!chemin.includes('/')) {
-      if (!['curriculum.json', 'grammaire.json', 'relectures.json'].includes(chemin)) {
+      if (!['curriculum.json', 'grammaire.json', 'relectures.json', 'essais.json'].includes(chemin)) {
         erreurs.push(`${chemin} : fichier inattendu`);
       }
       continue;
@@ -167,6 +169,10 @@ export function validerContenu(
       ids.set(o.id, source);
     });
   recenser('grammaire.json', carte);
+  recenser('essais.json', essais, 'a1-00-');
+  for (const p of essais?.phrases ?? []) {
+    for (const e of erreursPhrase(p)) erreurs.push(`essais.json : ${e}`);
+  }
   for (const [id, c] of contenus) recenser(id, c, id.slice(0, 6));
 
   const mots = new Map<string, number>();

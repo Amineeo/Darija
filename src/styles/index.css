@@ -1,0 +1,38 @@
+@import 'tailwindcss';
+@import './variables.css';
+@import './grammaire.css';
+
+@layer base {
+  html {
+    font-size: calc(100% * var(--echelle));
+    -webkit-text-size-adjust: 100%;
+    background: var(--fond);
+  }
+  body {
+    background: var(--fond);
+    color: var(--encre);
+    font-family: var(--police);
+    line-height: 1.45;
+  }
+  button {
+    cursor: pointer;
+    touch-action: manipulation;
+    -webkit-tap-highlight-color: transparent;
+  }
+  :focus-visible {
+    outline: 3px solid var(--action);
+    outline-offset: 2px;
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  *, *::before, *::after { animation: none !important; transition: none !important; }
+}
+[data-animations='reduites'] *, [data-animations='reduites'] *::before { animation: none !important; transition: none !important; }
+
+@keyframes pose { from { transform: scale(0.4); opacity: 0; } }
+@keyframes monte { from { transform: translateY(100%); } }
+@keyframes tourne { to { transform: rotate(1turn); } }
+.anim-pose { animation: pose var(--duree-lente) var(--elan) backwards; transform-box: fill-box; transform-origin: center; }
+.anim-monte { animation: monte var(--duree-normale) var(--sortie); }
+.anim-tourne { animation: tourne 1s linear infinite; }

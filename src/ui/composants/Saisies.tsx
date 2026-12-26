@@ -1,0 +1,103 @@
+import { useId, type ReactNode } from 'react';
+import { Icone } from './Icone.tsx';
+
+/** Choix exclusif sur une ligne : durée de séance, vue des couleurs. */
+export function Segments<T extends string | number>({ nom, options, valeur, onChange }: {
+  nom: string;
+  options: readonly { valeur: T; texte: string }[];
+  valeur: T;
+  onChange: (v: T) => void;
+}) {
+  return (
+    <div role="group" aria-label={nom} className="flex gap-1 rounded-moyen bg-trait p-1">
+      {options.map((o) => (
+        <button
+          key={o.valeur}
+          type="button"
+          aria-pressed={o.valeur === valeur}
+          onClick={() => onChange(o.valeur)}
+          className="min-h-11 flex-auto rounded-petit px-1 text-petit font-semibold aria-pressed:bg-surface aria-pressed:text-action"
+        >
+          {o.texte}
+        </button>
+      ))}
+    </div>
+  );
+}
+
+export function Interrupteur({ nom, detail, actif, onChange }: { nom: string; detail?: string; actif: boolean; onChange: (v: boolean) => void }) {
+  return (
+    <button type="button" role="switch" aria-checked={actif} onClick={() => onChange(!actif)} className="flex min-h-14 w-full items-center justify-between gap-4 text-left">
+      <span>
+        <span className="block font-semibold">{nom}</span>
+        {detail && <span className="block text-petit text-doux">{detail}</span>}
+      </span>
+      <span aria-hidden="true" className={`flex h-8 w-13 shrink-0 items-center rounded-rond p-1 transition-colors ${actif ? 'bg-action' : 'bg-contour'}`}>
+        <span className={`grid size-6 place-items-center rounded-rond bg-surface text-action transition-transform ${actif ? 'translate-x-5' : ''}`}>
+          {actif && <Icone nom="coche" taille="petite" />}
+        </span>
+      </span>
+    </button>
+  );
+}
+
+export function ChampTexte({ libelle, aide, erreur, valeur, onChange, desactive = false }: {
+  libelle: string;
+  aide?: string;
+  erreur?: string;
+  valeur: string;
+  onChange: (v: string) => void;
+  desactive?: boolean;
+}) {
+  const id = useId();
+  return (
+    <div>
+      <label htmlFor={id} className="mb-1 block font-semibold">{libelle}</label>
+      {/* Correction et majuscules automatiques coupées : elles abîmeraient la translittération. */}
+      <input
+        id={id}
+        value={valeur}
+        disabled={desactive}
+        onChange={(e) => onChange(e.target.value)}
+        aria-invalid={erreur !== undefined}
+        aria-describedby={`${id}-note`}
+        autoCapitalize="none"
+        autoCorrect="off"
+        autoComplete="off"
+        spellCheck={false}
+        className="min-h-14 w-full rounded-moyen border-2 border-contour bg-surface px-4 text-latin aria-invalid:border-revoir disabled:border-trait disabled:text-doux"
+      />
+      <p id={`${id}-note`} className={`mt-1 flex items-center gap-1.5 text-petit ${erreur ? 'text-revoir' : 'text-doux'}`}>
+        {erreur && <Icone nom="erreur" taille="petite" />}
+        {erreur ?? aide}
+      </p>
+    </div>
+  );
+}
+
+export type EtatChoix = 'repos' | 'choisi' | 'juste' | 'revoir';
+const CHOIX = {
+  repos: 'border-contour bg-surface',
+  choisi: 'border-action bg-surface ring-1 ring-action',
+  juste: 'border-action bg-action text-sur-action',
+  revoir: 'border-revoir bg-surface',
+} as const;
+
+export function Choix({ latin, arabe, etat, onClick, desactive = false }: { latin?: ReactNode; arabe?: string; etat: EtatChoix; onClick?: () => void; desactive?: boolean }) {
+  return (
+    <button
+      type="button"
+      aria-pressed={etat !== 'repos'}
+      disabled={desactive}
+      onClick={onClick}
+      className={`flex min-h-16 w-full items-center gap-3 rounded-grand border-2 px-4 text-left disabled:cursor-default ${CHOIX[etat]}`}
+    >
+      {etat === 'juste' && <Icone nom="juste" pleine />}
+      {etat === 'revoir' && <Icone nom="revoir" pleine />}
+      {latin && <span className="flex-1 text-latin font-medium">{latin}</span>}
+      {arabe && <span lang="ary" dir="rtl" className="font-arabe text-arabe font-medium">{arabe}</span>}
+      {etat === 'juste' && <span className="sr-only">Bonne réponse</span>}
+      {etat === 'revoir' && <span className="sr-only">À revoir</span>}
+    </button>
+  );
+}

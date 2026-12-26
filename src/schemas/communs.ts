@@ -68,8 +68,12 @@ export const Nature = z.enum(NATURES);
 export const Partie = z
   .object({
     latin: Latin,
+    /** Facultatif : présent, il permet de colorer aussi la partie en arabe. */
+    arabe: Arabe.optional(),
     role: z.enum(['prefixe', 'radical', 'suffixe', 'article', 'preposition', 'pronom', 'negation']),
     nature: Nature.optional(),
+    /** Mots français propres à cette partie, parmi ceux du segment. */
+    francais_indices: z.array(z.int().nonnegative()).optional(),
   })
   .strict();
 
@@ -86,7 +90,15 @@ export const Segment = z
   .strict()
   .refine((s) => !s.parties || s.parties.map((p) => p.latin).join('') === s.latin, {
     message: 'les parties ne reconstituent pas le segment latin',
-  });
+  })
+  .refine(
+    (s) => !s.parties?.some((p) => p.arabe) || s.parties.map((p) => p.arabe ?? '').join('') === s.arabe,
+    { message: 'les parties ne reconstituent pas le segment arabe' },
+  )
+  .refine(
+    (s) => (s.parties ?? []).every((p) => (p.francais_indices ?? []).every((i) => s.francais_indices.includes(i))),
+    { message: 'indice français d’une partie absent du segment' },
+  );
 
 export const Phrase = z
   .object({
@@ -104,5 +116,8 @@ export const PhraseIdentifiee = Phrase.extend({ id: IdContenu, ...champsRelectur
 export type Niveau = z.infer<typeof Niveau>;
 export type Nature = z.infer<typeof Nature>;
 export type Segment = z.infer<typeof Segment>;
+/** Phrases de démonstration de la page des composants : jamais proposées à l'étude. */
+export const Essais = z.object({ phrases: z.array(PhraseIdentifiee).min(1) }).strict();
+
 export type Phrase = z.infer<typeof Phrase>;
 export type PhraseIdentifiee = z.infer<typeof PhraseIdentifiee>;

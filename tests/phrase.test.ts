@@ -1,5 +1,5 @@
 import { describe, expect, it } from 'vitest';
-import { decouperLigne, erreursPhrase, motsFrancais } from '../src/domaine/phrase.ts';
+import { decouperFrancais, decouperLigne, erreursPhrase, motsFrancais } from '../src/domaine/phrase.ts';
 import { phrase, segment } from './fabrique.ts';
 
 describe('decouperLigne', () => {
@@ -22,10 +22,15 @@ describe('decouperLigne', () => {
 describe('motsFrancais', () => {
   it.each([
     ['Je veux boire du thé.', ['Je', 'veux', 'boire', 'du', 'thé']],
-    ["J'ai de l’eau !", ['J’', 'ai', 'de', 'l’', 'eau']],
-    ["Aujourd'hui, est-ce que tu viens ?", ['aujourdhui', 'est-ce', 'que', 'tu', 'viens']],
+    ["J'ai de l’eau !", ["J'", 'ai', 'de', 'l’', 'eau']],
+    ["Aujourd'hui, est-ce que tu viens ?", ["Aujourd'hui", 'est-ce', 'que', 'tu', 'viens']],
     ['« 20 dirhams »', ['20', 'dirhams']],
   ])('%s', (texte, attendu) => expect(motsFrancais(texte)).toEqual(attendu));
+});
+
+it('le découpage français ne perd rien', () => {
+  const t = "« Bonjour, qu'est-ce que c’est ? »";
+  expect(decouperFrancais(t).map((m) => m.texte).join('')).toBe(t);
 });
 
 describe('erreursPhrase', () => {

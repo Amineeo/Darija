@@ -1,0 +1,122 @@
+/*
+ * Système de design « Zellige ». Documentation : docs/DESIGN.md.
+ * Seul fichier autorisé à contenir des couleurs. light-dark(clair, sombre).
+ */
+@font-face {
+  font-family: 'Alexandria';
+  src: url('@fontsource-variable/alexandria/files/alexandria-latin-wght-normal.woff2') format('woff2');
+  font-weight: 100 900;
+  font-display: swap;
+}
+/* Alexandria n'a pas la lettre ڭ : l'arabe utilise Noto Kufi Arabic, de dessin très proche. */
+@font-face {
+  font-family: 'Kufi';
+  src: url('@fontsource-variable/noto-kufi-arabic/files/noto-kufi-arabic-arabic-wght-normal.woff2') format('woff2');
+  font-weight: 100 900;
+  font-display: swap;
+}
+
+:root {
+  color-scheme: light dark;
+  --echelle: 1;
+  --police: 'Alexandria', system-ui, sans-serif;
+  --police-arabe: 'Kufi', 'Geeza Pro', sans-serif;
+
+  /* Surfaces et textes */
+  --fond: light-dark(#eef3f1, #0c1614);
+  --surface: light-dark(#ffffff, #152420);
+  --encre: light-dark(#10231f, #eaf3ef);
+  --doux: light-dark(#4d625c, #a2b8b0);
+  --trait: light-dark(#cddad5, #2d413b);
+  --contour: light-dark(#71877f, #6f877e);
+  --surligne: light-dark(#fbe7ad, #40370f);
+  --voile: light-dark(rgb(16 35 31 / 0.4), rgb(0 0 0 / 0.6));
+
+  /* Action et carreaux */
+  --action: light-dark(#0b5d4b, #5fd0ae);
+  --sur-action: light-dark(#ffffff, #06251d);
+  --vert: light-dark(#0b5d4b, #2f9a7d);
+  --bleu: light-dark(#2157a8, #4c86d8);
+  --soleil: #f4b93a;
+  --sur-soleil: #10231f;
+  --vide: light-dark(#dbe5e1, #22352f);
+  /* Réponse à revoir : jamais rouge, réservé au verbe. */
+  --revoir: light-dark(#2157a8, #97c0ff);
+
+  /* Natures grammaticales */
+  --verbe: light-dark(#b3201a, #ff9489);
+  --preposition: light-dark(#9a4a00, #ffb066);
+  --connecteur: light-dark(#7130bd, #cfabff);
+  --nom: light-dark(#1a55b0, #97c0ff);
+  --adjectif: light-dark(#1b6e37, #86dba0);
+  --pronom: light-dark(#08696a, #6adad4);
+  --negation: light-dark(#74492a, #dfbb93);
+
+  /* Mouvement */
+  --duree-rapide: 150ms;
+  --duree-normale: 220ms;
+  --duree-lente: 300ms;
+  --sortie: cubic-bezier(0.2, 0.8, 0.3, 1);
+  --elan: cubic-bezier(0.3, 1.5, 0.5, 1);
+}
+:root[data-theme='clair'] { color-scheme: light; }
+:root[data-theme='sombre'] { color-scheme: dark; }
+
+/* Les valeurs par défaut de Tailwind sont retirées : seules celles-ci existent. */
+@theme inline {
+  --color-*: initial;
+  --text-*: initial;
+  --radius-*: initial;
+  --shadow-*: initial;
+  --font-*: initial;
+  --container-*: initial;
+  --ease-*: initial;
+
+  --color-fond: var(--fond);
+  --color-surface: var(--surface);
+  --color-encre: var(--encre);
+  --color-doux: var(--doux);
+  --color-trait: var(--trait);
+  --color-contour: var(--contour);
+  --color-surligne: var(--surligne);
+  --color-voile: var(--voile);
+  --color-action: var(--action);
+  --color-sur-action: var(--sur-action);
+  --color-vert: var(--vert);
+  --color-bleu: var(--bleu);
+  --color-soleil: var(--soleil);
+  --color-sur-soleil: var(--sur-soleil);
+  --color-vide: var(--vide);
+  --color-revoir: var(--revoir);
+  --color-transparent: transparent;
+  --color-current: currentColor;
+
+  --text-petit: 0.875rem;
+  --text-petit--line-height: 1.4;
+  --text-corps: 1rem;
+  --text-corps--line-height: 1.45;
+  --text-latin: 1.0625rem;
+  --text-latin--line-height: 1.65;
+  --text-titre3: 1.1875rem;
+  --text-titre3--line-height: 1.3;
+  --text-titre2: 1.5rem;
+  --text-titre2--line-height: 1.2;
+  --text-titre1: 1.875rem;
+  --text-titre1--line-height: 1.15;
+  --text-arabe: 1.625rem;
+  --text-arabe--line-height: 1.8;
+  --text-arabe-grand: 2.125rem;
+  --text-arabe-grand--line-height: 1.75;
+
+  --radius-petit: 0.5rem;
+  --radius-moyen: 0.875rem;
+  --radius-grand: 1.25rem;
+  --radius-carte: 1.75rem;
+  --radius-rond: 999px;
+
+  --shadow-panneau: 0 -8px 30px light-dark(rgb(16 35 31 / 0.16), rgb(0 0 0 / 0.5));
+  --font-texte: var(--police);
+  --font-arabe: var(--police-arabe);
+  --container-cadre: 26.875rem;
+  --ease-sortie: var(--sortie);
+}

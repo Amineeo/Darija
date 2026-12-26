@@ -40,3 +40,8 @@ Entrées rédigées sans source externe : `source.type = "modele"`. Les 44 titre
 ## Logiciels
 
 React, Zod, Vite, Tailwind CSS, Vitest, ESLint : licence MIT. TypeScript : Apache 2.0.
+
+## Design
+
+- Polices Alexandria et Noto Kufi Arabic : SIL OFL 1.1, à citer dans « Moi › À propos ».
+- Icônes Phosphor : MIT. Motifs de zellige : originaux.

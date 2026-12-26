@@ -1,0 +1,58 @@
+// Jeu d'icônes unique : Phosphor (MIT), embarqué au build. Aucune autre source d'icônes.
+import accueil from '@phosphor-icons/core/regular/house-simple.svg?raw';
+import parcours from '@phosphor-icons/core/regular/path.svg?raw';
+import lire from '@phosphor-icons/core/regular/book-open.svg?raw';
+import moi from '@phosphor-icons/core/regular/user.svg?raw';
+import fermer from '@phosphor-icons/core/regular/x.svg?raw';
+import juste from '@phosphor-icons/core/regular/check-circle.svg?raw';
+import revoir from '@phosphor-icons/core/regular/info.svg?raw';
+import serie from '@phosphor-icons/core/regular/fire.svg?raw';
+import quete from '@phosphor-icons/core/regular/target.svg?raw';
+import silence from '@phosphor-icons/core/regular/speaker-slash.svg?raw';
+import cahier from '@phosphor-icons/core/regular/notebook.svg?raw';
+import conjugaison from '@phosphor-icons/core/regular/puzzle-piece.svg?raw';
+import legende from '@phosphor-icons/core/regular/palette.svg?raw';
+import traduire from '@phosphor-icons/core/regular/translate.svg?raw';
+import verrou from '@phosphor-icons/core/regular/lock-simple.svg?raw';
+import etoile from '@phosphor-icons/core/regular/star.svg?raw';
+import reviser from '@phosphor-icons/core/regular/repeat.svg?raw';
+import signaler from '@phosphor-icons/core/regular/flag.svg?raw';
+import horsligne from '@phosphor-icons/core/regular/wifi-slash.svg?raw';
+import erreur from '@phosphor-icons/core/regular/warning-circle.svg?raw';
+import chargement from '@phosphor-icons/core/regular/circle-notch.svg?raw';
+import maj from '@phosphor-icons/core/regular/arrow-clockwise.svg?raw';
+import son from '@phosphor-icons/core/regular/speaker-high.svg?raw';
+import chercher from '@phosphor-icons/core/regular/magnifying-glass.svg?raw';
+import coche from '@phosphor-icons/core/regular/check.svg?raw';
+import accueilPlein from '@phosphor-icons/core/fill/house-simple-fill.svg?raw';
+import parcoursPlein from '@phosphor-icons/core/fill/path-fill.svg?raw';
+import lirePlein from '@phosphor-icons/core/fill/book-open-fill.svg?raw';
+import moiPlein from '@phosphor-icons/core/fill/user-fill.svg?raw';
+import etoilePlein from '@phosphor-icons/core/fill/star-fill.svg?raw';
+import seriePlein from '@phosphor-icons/core/fill/fire-fill.svg?raw';
+import justePlein from '@phosphor-icons/core/fill/check-circle-fill.svg?raw';
+import revoirPlein from '@phosphor-icons/core/fill/info-fill.svg?raw';
+
+const CONTOURS = { accueil, parcours, lire, moi, fermer, juste, revoir, serie, quete, silence, cahier, conjugaison, legende, traduire, verrou, etoile, reviser, signaler, horsligne, erreur, chargement, maj, son, chercher, coche } as const;
+const PLEINES: Partial<Record<NomIcone, string>> = {
+  accueil: accueilPlein,
+  parcours: parcoursPlein,
+  lire: lirePlein,
+  moi: moiPlein,
+  etoile: etoilePlein,
+  serie: seriePlein,
+  juste: justePlein,
+  revoir: revoirPlein,
+};
+export type NomIcone = keyof typeof CONTOURS;
+
+const TAILLES = { petite: 'size-5', normale: 'size-6', grande: 'size-10' } as const;
+
+/** Icône décorative : le texte voisin ou l'aria-label du bouton porte le sens. */
+export function Icone({ nom, pleine = false, taille = 'normale' }: { nom: NomIcone; pleine?: boolean; taille?: keyof typeof TAILLES }) {
+  const svg = (pleine ? PLEINES[nom] : undefined) ?? CONTOURS[nom];
+  const dessin = svg.replace(/^<svg[^>]*>|<\/svg>$/g, '');
+  return (
+    <svg viewBox="0 0 256 256" aria-hidden="true" className={`${TAILLES[taille]} shrink-0 fill-current`} dangerouslySetInnerHTML={{ __html: dessin }} />
+  );
+}

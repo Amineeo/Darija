@@ -13,6 +13,7 @@ Spécification : `docs/SPEC.md`. Avancement : `docs/ETAT.md`. Décisions : `docs
 - `npm test` : tests unitaires, une seule exécution
 - `npm run content:validate` : valider tout `/content`
 - `npm run verifier` : types, lint, tests, contenu, build
+- `npm run captures -- <dossier> [route…]` : photographier et contrôler les écrans du build
 - `npm run relecture:export` / `npm run relecture:import` : échanges avec le relecteur
 - `npm run audio:import` : importer l'audio
 

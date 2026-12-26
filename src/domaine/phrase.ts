@@ -29,17 +29,30 @@ export function decouperLigne(ligne: string, segments: readonly string[]): Morce
   return morceaux;
 }
 
+/** Espace insécable avant la ponctuation double : « ? » ne passe jamais seul à la ligne. */
+export const typographier = (francais: string) =>
+  francais.replace(/ (?=[?!:;»])/g, '\u00a0').replace(/« /g, '«\u00a0');
+
 /**
- * Mots français numérotés à partir de 0. L'élision compte pour un mot (« l’ » + « eau »),
- * le trait d'union non (« est-ce »), la ponctuation est ignorée.
+ * Découpe une phrase française en mots numérotés à partir de 0. L'élision compte pour un mot
+ * (« l’ » + « eau »), le trait d'union non (« est-ce »), la ponctuation n'est pas numérotée.
  */
+export function decouperFrancais(francais: string): Morceau[] {
+  const mot = /aujourd['’]hui|[\p{L}\p{N}]+(?:-[\p{L}\p{N}]+)*(?:['’](?=\p{L}))?/giu;
+  const morceaux: Morceau[] = [];
+  let fin = 0;
+  let indice = 0;
+  for (const m of francais.matchAll(mot)) {
+    if (m.index > fin) morceaux.push({ texte: francais.slice(fin, m.index), segment: null });
+    morceaux.push({ texte: m[0], segment: indice++ });
+    fin = m.index + m[0].length;
+  }
+  if (fin < francais.length) morceaux.push({ texte: francais.slice(fin), segment: null });
+  return morceaux;
+}
+
 export function motsFrancais(francais: string): string[] {
-  return francais
-    .replace(/aujourd['’]hui/giu, 'aujourdhui')
-    .replace(/(\p{L})['’](?=\p{L})/gu, '$1’ ')
-    .split(/\s+/u)
-    .map((m) => m.replace(/^[^\p{L}\p{N}]+|[^\p{L}\p{N}’]+$/gu, ''))
-    .filter((m) => m !== '');
+  return decouperFrancais(francais).flatMap((m) => (m.segment === null ? [] : [m.texte]));
 }
 
 export function erreursPhrase(p: Phrase): string[] {
