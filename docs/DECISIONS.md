@@ -180,3 +180,17 @@ Plan accepté par l'utilisateur le 26 décembre 2026.
 | `msali` traduit par « disponible » | « libre » est déjà `5awi`, pour un taxi ou une place |
 | `l5edma`, « le travail », glosé sans être un mot de l'unité | 30 mots déjà prévus au plan |
 | Le passé de `sala` et le futur ne sont pas enseignés | prévus en A2 |
+
+## Unités 7 et 8
+
+Écrites à la demande de l'utilisateur le 26 décembre 2026, sur le modèle de l'unité 6.
+
+| Décision | Raison |
+|---|---|
+| Quatre notions ajoutées : `notion-description`, `notion-position`, `notion-aimer`, `notion-avis` | « avoir », « ma…ch » et masculin/féminin restent prévus aux unités 9 à 11 |
+| `ma kaynch`, `ma 3endich`, `ma kanbghich` vus comme formes utiles, sans règle générale | indispensables ici ; la règle complète reste à l'unité 10 |
+| « J'habite » : `ana saken` et `kansken` acceptés tous les deux | les deux se disent ; `saken` est le plus courant, note visible |
+| « J'aime » : `kanbghi`, distinct de `bghit` ; `kay3jebni` en note | même verbe déjà connu ; `kay3jebni` demande un pronom complément (A2) |
+| `Saloun`, `restoura` écrits avec `ou` | la translittération exclut `o` ; variantes acceptées |
+| `fTer` : seuls le passé et `nfTr` sont dans la source | présent formé sur les verbes réguliers, noté dans `doute` |
+| Un « À ne pas dire » doit être faux aussi en arabe | l'assimilation de l'article ne se voit pas en écriture arabe |

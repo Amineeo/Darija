@@ -1,0 +1,1723 @@
+{
+  "id": "a1-07-situation",
+  "titre": "Alors, ta nouvelle chambre ?",
+  "mission": "Salma veut boire le thé chez toi. Dis où tu habites et ce qu’il y a chez toi.",
+  "depart": "debut",
+  "noeuds": [
+    {
+      "id": "debut",
+      "personnage": "Salma",
+      "replique": {
+        "arabe": "سلام! فين نتا ساكن دابا؟",
+        "latin": "salam! fin nta saken daba?",
+        "francais": "Bonjour ! Où habites-tu maintenant ?",
+        "audio": null,
+        "segments": [
+          {
+            "arabe": "سلام",
+            "latin": "salam",
+            "mot_id": "a1-01-salam",
+            "nature": "expression",
+            "glose": "salut",
+            "francais_indices": [
+              0
+            ]
+          },
+          {
+            "arabe": "فين",
+            "latin": "fin",
+            "mot_id": "a1-02-fin",
+            "nature": "interrogatif",
+            "glose": "où",
+            "francais_indices": [
+              1
+            ]
+          },
+          {
+            "arabe": "نتا",
+            "latin": "nta",
+            "mot_id": "a1-01-nta",
+            "nature": "pronom",
+            "glose": "toi, à un homme",
+            "francais_indices": [
+              2
+            ]
+          },
+          {
+            "arabe": "ساكن",
+            "latin": "saken",
+            "mot_id": "a1-07-saken",
+            "nature": "adjectif",
+            "glose": "j’habite, tu habites, il habite",
+            "francais_indices": [
+              2
+            ]
+          },
+          {
+            "arabe": "دابا",
+            "latin": "daba",
+            "mot_id": "a1-02-daba",
+            "nature": "adverbe",
+            "glose": "maintenant",
+            "francais_indices": [
+              3
+            ]
+          }
+        ]
+      },
+      "choix": [
+        {
+          "phrase": {
+            "arabe": "أنا ساكن فحومة قديمة، حدا المحطة.",
+            "latin": "ana saken f7ouma 9dima, 7da lma7eTTa.",
+            "francais": "J’habite dans un quartier ancien, à côté de la gare.",
+            "audio": null,
+            "segments": [
+              {
+                "arabe": "أنا",
+                "latin": "ana",
+                "mot_id": "a1-01-ana",
+                "nature": "pronom",
+                "glose": "moi, je",
+                "francais_indices": [
+                  0,
+                  1
+                ]
+              },
+              {
+                "arabe": "ساكن",
+                "latin": "saken",
+                "mot_id": "a1-07-saken",
+                "nature": "adjectif",
+                "glose": "j’habite, tu habites, il habite",
+                "francais_indices": [
+                  0,
+                  1
+                ]
+              },
+              {
+                "arabe": "فحومة",
+                "latin": "f7ouma",
+                "mot_id": "a1-07-7ouma",
+                "nature": "nom",
+                "parties": [
+                  {
+                    "latin": "f",
+                    "arabe": "ف",
+                    "role": "preposition",
+                    "nature": "preposition",
+                    "francais_indices": [
+                      2
+                    ]
+                  },
+                  {
+                    "latin": "7ouma",
+                    "arabe": "حومة",
+                    "role": "radical"
+                  }
+                ],
+                "glose": "dans un quartier",
+                "francais_indices": [
+                  2,
+                  3,
+                  4
+                ]
+              },
+              {
+                "arabe": "قديمة",
+                "latin": "9dima",
+                "mot_id": "a1-07-9dim",
+                "nature": "adjectif",
+                "glose": "vieille, ancienne",
+                "francais_indices": [
+                  5
+                ]
+              },
+              {
+                "arabe": "حدا",
+                "latin": "7da",
+                "mot_id": "a1-05-7da",
+                "nature": "preposition",
+                "glose": "à côté de",
+                "francais_indices": [
+                  6,
+                  7,
+                  8
+                ]
+              },
+              {
+                "arabe": "المحطة",
+                "latin": "lma7eTTa",
+                "mot_id": "a1-05-ma7etta",
+                "nature": "nom",
+                "parties": [
+                  {
+                    "latin": "l",
+                    "arabe": "ال",
+                    "role": "article"
+                  },
+                  {
+                    "latin": "ma7eTTa",
+                    "arabe": "محطة",
+                    "role": "radical"
+                  }
+                ],
+                "glose": "la gare",
+                "francais_indices": [
+                  9,
+                  10
+                ]
+              }
+            ]
+          },
+          "suivant": "piece"
+        },
+        {
+          "phrase": {
+            "arabe": "أنا ساكن فالدار.",
+            "latin": "ana saken fddar.",
+            "francais": "J’habite à la maison.",
+            "audio": null,
+            "segments": [
+              {
+                "arabe": "أنا",
+                "latin": "ana",
+                "mot_id": "a1-01-ana",
+                "nature": "pronom",
+                "glose": "moi, je",
+                "francais_indices": [
+                  0,
+                  1
+                ]
+              },
+              {
+                "arabe": "ساكن",
+                "latin": "saken",
+                "mot_id": "a1-07-saken",
+                "nature": "adjectif",
+                "glose": "j’habite, tu habites, il habite",
+                "francais_indices": [
+                  0,
+                  1
+                ]
+              },
+              {
+                "arabe": "فالدار",
+                "latin": "fddar",
+                "mot_id": "a1-02-ddar",
+                "nature": "nom",
+                "parties": [
+                  {
+                    "latin": "f",
+                    "arabe": "ف",
+                    "role": "preposition",
+                    "nature": "preposition",
+                    "francais_indices": [
+                      2
+                    ]
+                  },
+                  {
+                    "latin": "d",
+                    "arabe": "ال",
+                    "role": "article"
+                  },
+                  {
+                    "latin": "dar",
+                    "arabe": "دار",
+                    "role": "radical"
+                  }
+                ],
+                "glose": "à la maison",
+                "francais_indices": [
+                  2,
+                  3,
+                  4
+                ]
+              }
+            ]
+          },
+          "suivant": "vague"
+        }
+      ],
+      "fin": null
+    },
+    {
+      "id": "vague",
+      "personnage": "Salma",
+      "replique": {
+        "arabe": "إيه، ولكن فين كاينة الدار؟",
+        "latin": "iyeh, walakin fin kayna ddar?",
+        "francais": "Oui, mais où est la maison ?",
+        "audio": null,
+        "segments": [
+          {
+            "arabe": "إيه",
+            "latin": "iyeh",
+            "mot_id": "a1-01-iyeh",
+            "nature": "expression",
+            "glose": "oui",
+            "francais_indices": [
+              0
+            ]
+          },
+          {
+            "arabe": "ولكن",
+            "latin": "walakin",
+            "mot_id": "a1-02-walakin",
+            "nature": "connecteur",
+            "glose": "mais",
+            "francais_indices": [
+              1
+            ]
+          },
+          {
+            "arabe": "فين",
+            "latin": "fin",
+            "mot_id": "a1-02-fin",
+            "nature": "interrogatif",
+            "glose": "où",
+            "francais_indices": [
+              2
+            ]
+          },
+          {
+            "arabe": "كاينة",
+            "latin": "kayna",
+            "mot_id": "a1-07-kayn",
+            "nature": "expression",
+            "glose": "il y a, pour un nom féminin",
+            "francais_indices": [
+              3
+            ]
+          },
+          {
+            "arabe": "الدار",
+            "latin": "ddar",
+            "mot_id": "a1-02-ddar",
+            "nature": "nom",
+            "parties": [
+              {
+                "latin": "d",
+                "arabe": "ال",
+                "role": "article"
+              },
+              {
+                "latin": "dar",
+                "arabe": "دار",
+                "role": "radical"
+              }
+            ],
+            "glose": "la maison",
+            "francais_indices": [
+              4,
+              5
+            ]
+          }
+        ]
+      },
+      "choix": [
+        {
+          "phrase": {
+            "arabe": "حدا المحطة، فحومة قديمة.",
+            "latin": "7da lma7eTTa, f7ouma 9dima.",
+            "francais": "À côté de la gare, dans un quartier ancien.",
+            "audio": null,
+            "segments": [
+              {
+                "arabe": "حدا",
+                "latin": "7da",
+                "mot_id": "a1-05-7da",
+                "nature": "preposition",
+                "glose": "à côté de",
+                "francais_indices": [
+                  0,
+                  1,
+                  2
+                ]
+              },
+              {
+                "arabe": "المحطة",
+                "latin": "lma7eTTa",
+                "mot_id": "a1-05-ma7etta",
+                "nature": "nom",
+                "parties": [
+                  {
+                    "latin": "l",
+                    "arabe": "ال",
+                    "role": "article"
+                  },
+                  {
+                    "latin": "ma7eTTa",
+                    "arabe": "محطة",
+                    "role": "radical"
+                  }
+                ],
+                "glose": "la gare",
+                "francais_indices": [
+                  3,
+                  4
+                ]
+              },
+              {
+                "arabe": "فحومة",
+                "latin": "f7ouma",
+                "mot_id": "a1-07-7ouma",
+                "nature": "nom",
+                "parties": [
+                  {
+                    "latin": "f",
+                    "arabe": "ف",
+                    "role": "preposition",
+                    "nature": "preposition",
+                    "francais_indices": [
+                      5
+                    ]
+                  },
+                  {
+                    "latin": "7ouma",
+                    "arabe": "حومة",
+                    "role": "radical"
+                  }
+                ],
+                "glose": "dans un quartier",
+                "francais_indices": [
+                  5,
+                  6,
+                  7
+                ]
+              },
+              {
+                "arabe": "قديمة",
+                "latin": "9dima",
+                "mot_id": "a1-07-9dim",
+                "nature": "adjectif",
+                "glose": "vieille, ancienne",
+                "francais_indices": [
+                  8
+                ]
+              }
+            ]
+          },
+          "suivant": "piece"
+        },
+        {
+          "phrase": {
+            "arabe": "تما. بسلامة!",
+            "latin": "temma. bslama!",
+            "francais": "Là-bas. Au revoir !",
+            "audio": null,
+            "segments": [
+              {
+                "arabe": "تما",
+                "latin": "temma",
+                "mot_id": "a1-05-temma",
+                "nature": "adverbe",
+                "glose": "là-bas",
+                "francais_indices": [
+                  0
+                ]
+              },
+              {
+                "arabe": "بسلامة",
+                "latin": "bslama",
+                "mot_id": "a1-01-bslama",
+                "nature": "expression",
+                "glose": "au revoir",
+                "francais_indices": [
+                  1,
+                  2
+                ]
+              }
+            ]
+          },
+          "suivant": "fin-vague"
+        }
+      ],
+      "fin": null
+    },
+    {
+      "id": "piece",
+      "personnage": "Salma",
+      "replique": {
+        "arabe": "مزيان! و شنو كاين فالدار؟",
+        "latin": "mezyan! w chnou kayn fddar?",
+        "francais": "C’est bien ! Et qu’est-ce qu’il y a dans la maison ?",
+        "audio": null,
+        "segments": [
+          {
+            "arabe": "مزيان",
+            "latin": "mezyan",
+            "mot_id": "a1-01-mezyan",
+            "nature": "adverbe",
+            "glose": "bien",
+            "francais_indices": [
+              0,
+              1,
+              2
+            ]
+          },
+          {
+            "arabe": "و",
+            "latin": "w",
+            "mot_id": "a1-01-w",
+            "nature": "connecteur",
+            "glose": "et",
+            "francais_indices": [
+              3
+            ]
+          },
+          {
+            "arabe": "شنو",
+            "latin": "chnou",
+            "mot_id": "a1-01-chnou",
+            "nature": "interrogatif",
+            "glose": "quoi",
+            "francais_indices": [
+              4
+            ]
+          },
+          {
+            "arabe": "كاين",
+            "latin": "kayn",
+            "mot_id": "a1-07-kayn",
+            "nature": "expression",
+            "glose": "il y a",
+            "francais_indices": [
+              5,
+              6,
+              7,
+              8,
+              9
+            ]
+          },
+          {
+            "arabe": "فالدار",
+            "latin": "fddar",
+            "mot_id": "a1-02-ddar",
+            "nature": "nom",
+            "parties": [
+              {
+                "latin": "f",
+                "arabe": "ف",
+                "role": "preposition",
+                "nature": "preposition",
+                "francais_indices": [
+                  10
+                ]
+              },
+              {
+                "latin": "d",
+                "arabe": "ال",
+                "role": "article"
+              },
+              {
+                "latin": "dar",
+                "arabe": "دار",
+                "role": "radical"
+              }
+            ],
+            "glose": "à la maison",
+            "francais_indices": [
+              10,
+              11,
+              12
+            ]
+          }
+        ]
+      },
+      "choix": [
+        {
+          "phrase": {
+            "arabe": "كاين بيت كبير و كوزينة، و كاين حتى سطح.",
+            "latin": "kayn bit kbir w kouzina, w kayn 7tta sTe7.",
+            "francais": "Il y a une grande chambre et une cuisine, et il y a aussi une terrasse.",
+            "audio": null,
+            "segments": [
+              {
+                "arabe": "كاين",
+                "latin": "kayn",
+                "mot_id": "a1-07-kayn",
+                "nature": "expression",
+                "glose": "il y a",
+                "francais_indices": [
+                  0,
+                  1,
+                  2
+                ]
+              },
+              {
+                "arabe": "بيت",
+                "latin": "bit",
+                "mot_id": "a1-07-bit",
+                "nature": "nom",
+                "glose": "chambre, pièce",
+                "francais_indices": [
+                  5
+                ]
+              },
+              {
+                "arabe": "كبير",
+                "latin": "kbir",
+                "mot_id": "a1-02-kbir",
+                "nature": "adjectif",
+                "glose": "grand, âgé",
+                "francais_indices": [
+                  3,
+                  4
+                ]
+              },
+              {
+                "arabe": "و",
+                "latin": "w",
+                "mot_id": "a1-01-w",
+                "nature": "connecteur",
+                "glose": "et",
+                "francais_indices": [
+                  6
+                ]
+              },
+              {
+                "arabe": "كوزينة",
+                "latin": "kouzina",
+                "mot_id": "a1-07-kouzina",
+                "nature": "nom",
+                "glose": "cuisine",
+                "francais_indices": [
+                  7,
+                  8
+                ]
+              },
+              {
+                "arabe": "و",
+                "latin": "w",
+                "mot_id": "a1-01-w",
+                "nature": "connecteur",
+                "glose": "et",
+                "francais_indices": [
+                  9
+                ]
+              },
+              {
+                "arabe": "كاين",
+                "latin": "kayn",
+                "mot_id": "a1-07-kayn",
+                "nature": "expression",
+                "glose": "il y a",
+                "francais_indices": [
+                  10,
+                  11,
+                  12
+                ]
+              },
+              {
+                "arabe": "حتى",
+                "latin": "7tta",
+                "mot_id": "a1-03-7tta",
+                "nature": "adverbe",
+                "glose": "aussi",
+                "francais_indices": [
+                  13
+                ]
+              },
+              {
+                "arabe": "سطح",
+                "latin": "sTe7",
+                "mot_id": "a1-07-ste7",
+                "nature": "nom",
+                "glose": "terrasse, sur le toit",
+                "francais_indices": [
+                  14,
+                  15
+                ]
+              }
+            ]
+          },
+          "suivant": "terrasse"
+        },
+        {
+          "phrase": {
+            "arabe": "كاين كولشي.",
+            "latin": "kayn koulchi.",
+            "francais": "Il y a tout.",
+            "audio": null,
+            "segments": [
+              {
+                "arabe": "كاين",
+                "latin": "kayn",
+                "mot_id": "a1-07-kayn",
+                "nature": "expression",
+                "glose": "il y a",
+                "francais_indices": [
+                  0,
+                  1,
+                  2
+                ]
+              },
+              {
+                "arabe": "كولشي",
+                "latin": "koulchi",
+                "mot_id": "a1-07-koulchi",
+                "nature": "pronom",
+                "glose": "tout",
+                "francais_indices": [
+                  3
+                ]
+              }
+            ]
+          },
+          "suivant": "tout"
+        }
+      ],
+      "fin": null
+    },
+    {
+      "id": "tout",
+      "personnage": "Salma",
+      "replique": {
+        "arabe": "كولشي؟ واش كاين حتى سطح؟",
+        "latin": "koulchi? wach kayn 7tta sTe7?",
+        "francais": "Tout ? Est-ce qu’il y a aussi une terrasse ?",
+        "audio": null,
+        "segments": [
+          {
+            "arabe": "كولشي",
+            "latin": "koulchi",
+            "mot_id": "a1-07-koulchi",
+            "nature": "pronom",
+            "glose": "tout",
+            "francais_indices": [
+              0
+            ]
+          },
+          {
+            "arabe": "واش",
+            "latin": "wach",
+            "mot_id": "a1-01-wach",
+            "nature": "interrogatif",
+            "glose": "est-ce que",
+            "francais_indices": [
+              1,
+              2
+            ]
+          },
+          {
+            "arabe": "كاين",
+            "latin": "kayn",
+            "mot_id": "a1-07-kayn",
+            "nature": "expression",
+            "glose": "il y a",
+            "francais_indices": [
+              3,
+              4,
+              5
+            ]
+          },
+          {
+            "arabe": "حتى",
+            "latin": "7tta",
+            "mot_id": "a1-03-7tta",
+            "nature": "adverbe",
+            "glose": "aussi",
+            "francais_indices": [
+              6
+            ]
+          },
+          {
+            "arabe": "سطح",
+            "latin": "sTe7",
+            "mot_id": "a1-07-ste7",
+            "nature": "nom",
+            "glose": "terrasse, sur le toit",
+            "francais_indices": [
+              7,
+              8
+            ]
+          }
+        ]
+      },
+      "choix": [
+        {
+          "phrase": {
+            "arabe": "إيه، كاين سطح كبير فوق الدار.",
+            "latin": "iyeh, kayn sTe7 kbir fou9 ddar.",
+            "francais": "Oui, il y a une grande terrasse au-dessus de la maison.",
+            "audio": null,
+            "segments": [
+              {
+                "arabe": "إيه",
+                "latin": "iyeh",
+                "mot_id": "a1-01-iyeh",
+                "nature": "expression",
+                "glose": "oui",
+                "francais_indices": [
+                  0
+                ]
+              },
+              {
+                "arabe": "كاين",
+                "latin": "kayn",
+                "mot_id": "a1-07-kayn",
+                "nature": "expression",
+                "glose": "il y a",
+                "francais_indices": [
+                  1,
+                  2,
+                  3
+                ]
+              },
+              {
+                "arabe": "سطح",
+                "latin": "sTe7",
+                "mot_id": "a1-07-ste7",
+                "nature": "nom",
+                "glose": "terrasse, sur le toit",
+                "francais_indices": [
+                  6
+                ]
+              },
+              {
+                "arabe": "كبير",
+                "latin": "kbir",
+                "mot_id": "a1-02-kbir",
+                "nature": "adjectif",
+                "glose": "grand, âgé",
+                "francais_indices": [
+                  4,
+                  5
+                ]
+              },
+              {
+                "arabe": "فوق",
+                "latin": "fou9",
+                "mot_id": "a1-07-fou9",
+                "nature": "preposition",
+                "glose": "sur, au-dessus de",
+                "francais_indices": [
+                  7,
+                  8
+                ]
+              },
+              {
+                "arabe": "الدار",
+                "latin": "ddar",
+                "mot_id": "a1-02-ddar",
+                "nature": "nom",
+                "parties": [
+                  {
+                    "latin": "d",
+                    "arabe": "ال",
+                    "role": "article"
+                  },
+                  {
+                    "latin": "dar",
+                    "arabe": "دار",
+                    "role": "radical"
+                  }
+                ],
+                "glose": "la maison",
+                "francais_indices": [
+                  9,
+                  10
+                ]
+              }
+            ]
+          },
+          "suivant": "terrasse"
+        },
+        {
+          "phrase": {
+            "arabe": "لا، ما كاينش سطح، ولكن كاين صالون.",
+            "latin": "lla, ma kaynch sTe7, walakin kayn Saloun.",
+            "francais": "Non, il n’y a pas de terrasse, mais il y a un salon.",
+            "audio": null,
+            "segments": [
+              {
+                "arabe": "لا",
+                "latin": "lla",
+                "mot_id": "a1-01-lla",
+                "nature": "expression",
+                "glose": "non",
+                "francais_indices": [
+                  0
+                ]
+              },
+              {
+                "arabe": "ما كاينش",
+                "latin": "ma kaynch",
+                "mot_id": "a1-07-kayn",
+                "nature": "negation",
+                "glose": "il n’y a pas",
+                "francais_indices": [
+                  1,
+                  2,
+                  3,
+                  4,
+                  5
+                ]
+              },
+              {
+                "arabe": "سطح",
+                "latin": "sTe7",
+                "mot_id": "a1-07-ste7",
+                "nature": "nom",
+                "glose": "terrasse, sur le toit",
+                "francais_indices": [
+                  6,
+                  7
+                ]
+              },
+              {
+                "arabe": "ولكن",
+                "latin": "walakin",
+                "mot_id": "a1-02-walakin",
+                "nature": "connecteur",
+                "glose": "mais",
+                "francais_indices": [
+                  8
+                ]
+              },
+              {
+                "arabe": "كاين",
+                "latin": "kayn",
+                "mot_id": "a1-07-kayn",
+                "nature": "expression",
+                "glose": "il y a",
+                "francais_indices": [
+                  9,
+                  10,
+                  11
+                ]
+              },
+              {
+                "arabe": "صالون",
+                "latin": "Saloun",
+                "mot_id": "a1-07-saloun",
+                "nature": "nom",
+                "glose": "salon",
+                "francais_indices": [
+                  12,
+                  13
+                ]
+              }
+            ]
+          },
+          "suivant": "salon"
+        }
+      ],
+      "fin": null
+    },
+    {
+      "id": "terrasse",
+      "personnage": "Salma",
+      "replique": {
+        "arabe": "زوين! بغيت نشرب أتاي فالسطح. واش كاينة طابلة؟",
+        "latin": "zwin! bghit nchreb atay fssTe7. wach kayna Tabla?",
+        "francais": "C’est beau ! Je veux boire le thé sur la terrasse. Est-ce qu’il y a une table ?",
+        "audio": null,
+        "segments": [
+          {
+            "arabe": "زوين",
+            "latin": "zwin",
+            "mot_id": null,
+            "nature": "adjectif",
+            "glose": "beau",
+            "francais_indices": [
+              0,
+              1,
+              2
+            ]
+          },
+          {
+            "arabe": "بغيت",
+            "latin": "bghit",
+            "mot_id": "a1-03-bgha",
+            "nature": "verbe",
+            "parties": [
+              {
+                "latin": "bghi",
+                "arabe": "بغي",
+                "role": "radical"
+              },
+              {
+                "latin": "t",
+                "arabe": "ت",
+                "role": "suffixe"
+              }
+            ],
+            "glose": "je veux",
+            "francais_indices": [
+              3,
+              4
+            ]
+          },
+          {
+            "arabe": "نشرب",
+            "latin": "nchreb",
+            "mot_id": "a1-03-chreb",
+            "nature": "verbe",
+            "parties": [
+              {
+                "latin": "n",
+                "arabe": "ن",
+                "role": "prefixe"
+              },
+              {
+                "latin": "chreb",
+                "arabe": "شرب",
+                "role": "radical"
+              }
+            ],
+            "glose": "boire, avec « je »",
+            "francais_indices": [
+              5
+            ]
+          },
+          {
+            "arabe": "أتاي",
+            "latin": "atay",
+            "mot_id": "a1-03-atay",
+            "nature": "nom",
+            "glose": "thé",
+            "francais_indices": [
+              6,
+              7
+            ]
+          },
+          {
+            "arabe": "فالسطح",
+            "latin": "fssTe7",
+            "mot_id": "a1-07-ste7",
+            "nature": "nom",
+            "parties": [
+              {
+                "latin": "f",
+                "arabe": "ف",
+                "role": "preposition",
+                "nature": "preposition"
+              },
+              {
+                "latin": "s",
+                "arabe": "ال",
+                "role": "article"
+              },
+              {
+                "latin": "sTe7",
+                "arabe": "سطح",
+                "role": "radical"
+              }
+            ],
+            "glose": "sur la terrasse",
+            "francais_indices": [
+              8,
+              9,
+              10
+            ]
+          },
+          {
+            "arabe": "واش",
+            "latin": "wach",
+            "mot_id": "a1-01-wach",
+            "nature": "interrogatif",
+            "glose": "est-ce que",
+            "francais_indices": [
+              11,
+              12
+            ]
+          },
+          {
+            "arabe": "كاينة",
+            "latin": "kayna",
+            "mot_id": "a1-07-kayn",
+            "nature": "expression",
+            "glose": "il y a, pour un nom féminin",
+            "francais_indices": [
+              13,
+              14,
+              15
+            ]
+          },
+          {
+            "arabe": "طابلة",
+            "latin": "Tabla",
+            "mot_id": "a1-07-tabla",
+            "nature": "nom",
+            "glose": "table",
+            "francais_indices": [
+              16,
+              17
+            ]
+          }
+        ]
+      },
+      "choix": [
+        {
+          "phrase": {
+            "arabe": "إيه، كاينة طابلة، و عندي كرسي ليك.",
+            "latin": "iyeh, kayna Tabla, w 3endi koursi lik.",
+            "francais": "Oui, il y a une table, et j’ai une chaise pour toi.",
+            "audio": null,
+            "segments": [
+              {
+                "arabe": "إيه",
+                "latin": "iyeh",
+                "mot_id": "a1-01-iyeh",
+                "nature": "expression",
+                "glose": "oui",
+                "francais_indices": [
+                  0
+                ]
+              },
+              {
+                "arabe": "كاينة",
+                "latin": "kayna",
+                "mot_id": "a1-07-kayn",
+                "nature": "expression",
+                "glose": "il y a, pour un nom féminin",
+                "francais_indices": [
+                  1,
+                  2,
+                  3
+                ]
+              },
+              {
+                "arabe": "طابلة",
+                "latin": "Tabla",
+                "mot_id": "a1-07-tabla",
+                "nature": "nom",
+                "glose": "table",
+                "francais_indices": [
+                  4,
+                  5
+                ]
+              },
+              {
+                "arabe": "و",
+                "latin": "w",
+                "mot_id": "a1-01-w",
+                "nature": "connecteur",
+                "glose": "et",
+                "francais_indices": [
+                  6
+                ]
+              },
+              {
+                "arabe": "عندي",
+                "latin": "3endi",
+                "mot_id": "a1-02-3endi",
+                "nature": "expression",
+                "parties": [
+                  {
+                    "latin": "3end",
+                    "arabe": "عند",
+                    "role": "radical"
+                  },
+                  {
+                    "latin": "i",
+                    "arabe": "ي",
+                    "role": "pronom"
+                  }
+                ],
+                "glose": "j’ai",
+                "francais_indices": [
+                  7,
+                  8
+                ]
+              },
+              {
+                "arabe": "كرسي",
+                "latin": "koursi",
+                "mot_id": "a1-07-koursi",
+                "nature": "nom",
+                "glose": "chaise",
+                "francais_indices": [
+                  9,
+                  10
+                ]
+              },
+              {
+                "arabe": "ليك",
+                "latin": "lik",
+                "mot_id": null,
+                "nature": "preposition",
+                "parties": [
+                  {
+                    "latin": "l",
+                    "arabe": "لي",
+                    "role": "preposition",
+                    "nature": "preposition",
+                    "francais_indices": [
+                      11
+                    ]
+                  },
+                  {
+                    "latin": "ik",
+                    "arabe": "ك",
+                    "role": "pronom",
+                    "nature": "pronom"
+                  }
+                ],
+                "glose": "pour toi",
+                "francais_indices": [
+                  11,
+                  12
+                ]
+              }
+            ]
+          },
+          "suivant": "fin-reussie"
+        },
+        {
+          "phrase": {
+            "arabe": "لا، ما كايناش.",
+            "latin": "lla, ma kaynach.",
+            "francais": "Non, il n’y en a pas.",
+            "audio": null,
+            "segments": [
+              {
+                "arabe": "لا",
+                "latin": "lla",
+                "mot_id": "a1-01-lla",
+                "nature": "expression",
+                "glose": "non",
+                "francais_indices": [
+                  0
+                ]
+              },
+              {
+                "arabe": "ما كايناش",
+                "latin": "ma kaynach",
+                "mot_id": "a1-07-kayn",
+                "nature": "negation",
+                "glose": "il n’y a pas, pour un nom féminin",
+                "francais_indices": [
+                  1,
+                  2,
+                  3,
+                  4,
+                  5,
+                  6
+                ]
+              }
+            ]
+          },
+          "suivant": "fin-seche"
+        }
+      ],
+      "fin": null
+    },
+    {
+      "id": "salon",
+      "personnage": "Salma",
+      "replique": {
+        "arabe": "ماشي مشكل! نشربو أتاي فالصالون. واش كاينة طابلة؟",
+        "latin": "machi mouchkil! ncherbou atay fSSaloun. wach kayna Tabla?",
+        "francais": "Pas de problème ! Buvons le thé au salon. Est-ce qu’il y a une table ?",
+        "audio": null,
+        "segments": [
+          {
+            "arabe": "ماشي",
+            "latin": "machi",
+            "mot_id": "a1-01-machi",
+            "nature": "negation",
+            "glose": "ne… pas",
+            "francais_indices": [
+              0,
+              1
+            ]
+          },
+          {
+            "arabe": "مشكل",
+            "latin": "mouchkil",
+            "mot_id": null,
+            "nature": "nom",
+            "glose": "problème",
+            "francais_indices": [
+              2
+            ]
+          },
+          {
+            "arabe": "نشربو",
+            "latin": "ncherbou",
+            "mot_id": "a1-03-chreb",
+            "nature": "verbe",
+            "parties": [
+              {
+                "latin": "n",
+                "arabe": "ن",
+                "role": "prefixe"
+              },
+              {
+                "latin": "cherb",
+                "arabe": "شرب",
+                "role": "radical"
+              },
+              {
+                "latin": "ou",
+                "arabe": "و",
+                "role": "suffixe"
+              }
+            ],
+            "glose": "boire, avec « nous »",
+            "francais_indices": [
+              3
+            ]
+          },
+          {
+            "arabe": "أتاي",
+            "latin": "atay",
+            "mot_id": "a1-03-atay",
+            "nature": "nom",
+            "glose": "thé",
+            "francais_indices": [
+              4,
+              5
+            ]
+          },
+          {
+            "arabe": "فالصالون",
+            "latin": "fSSaloun",
+            "mot_id": "a1-07-saloun",
+            "nature": "nom",
+            "parties": [
+              {
+                "latin": "f",
+                "arabe": "ف",
+                "role": "preposition",
+                "nature": "preposition",
+                "francais_indices": [
+                  6
+                ]
+              },
+              {
+                "latin": "S",
+                "arabe": "ال",
+                "role": "article"
+              },
+              {
+                "latin": "Saloun",
+                "arabe": "صالون",
+                "role": "radical"
+              }
+            ],
+            "glose": "dans le salon",
+            "francais_indices": [
+              6,
+              7
+            ]
+          },
+          {
+            "arabe": "واش",
+            "latin": "wach",
+            "mot_id": "a1-01-wach",
+            "nature": "interrogatif",
+            "glose": "est-ce que",
+            "francais_indices": [
+              8,
+              9
+            ]
+          },
+          {
+            "arabe": "كاينة",
+            "latin": "kayna",
+            "mot_id": "a1-07-kayn",
+            "nature": "expression",
+            "glose": "il y a, pour un nom féminin",
+            "francais_indices": [
+              10,
+              11,
+              12
+            ]
+          },
+          {
+            "arabe": "طابلة",
+            "latin": "Tabla",
+            "mot_id": "a1-07-tabla",
+            "nature": "nom",
+            "glose": "table",
+            "francais_indices": [
+              13,
+              14
+            ]
+          }
+        ]
+      },
+      "choix": [
+        {
+          "phrase": {
+            "arabe": "إيه، كاينة طابلة صغيرة. أجي غدا!",
+            "latin": "iyeh, kayna Tabla Sghira. aji ghedda!",
+            "francais": "Oui, il y a une petite table. Viens demain !",
+            "audio": null,
+            "segments": [
+              {
+                "arabe": "إيه",
+                "latin": "iyeh",
+                "mot_id": "a1-01-iyeh",
+                "nature": "expression",
+                "glose": "oui",
+                "francais_indices": [
+                  0
+                ]
+              },
+              {
+                "arabe": "كاينة",
+                "latin": "kayna",
+                "mot_id": "a1-07-kayn",
+                "nature": "expression",
+                "glose": "il y a, pour un nom féminin",
+                "francais_indices": [
+                  1,
+                  2,
+                  3
+                ]
+              },
+              {
+                "arabe": "طابلة",
+                "latin": "Tabla",
+                "mot_id": "a1-07-tabla",
+                "nature": "nom",
+                "glose": "table",
+                "francais_indices": [
+                  6
+                ]
+              },
+              {
+                "arabe": "صغيرة",
+                "latin": "Sghira",
+                "mot_id": "a1-02-sghir",
+                "nature": "adjectif",
+                "parties": [
+                  {
+                    "latin": "Sghir",
+                    "arabe": "صغير",
+                    "role": "radical"
+                  },
+                  {
+                    "latin": "a",
+                    "arabe": "ة",
+                    "role": "suffixe"
+                  }
+                ],
+                "glose": "petite, jeune",
+                "francais_indices": [
+                  4,
+                  5
+                ]
+              },
+              {
+                "arabe": "أجي",
+                "latin": "aji",
+                "mot_id": "a1-05-ja",
+                "nature": "verbe",
+                "parties": [
+                  {
+                    "latin": "aji",
+                    "arabe": "أجي",
+                    "role": "radical"
+                  }
+                ],
+                "glose": "viens",
+                "francais_indices": [
+                  7
+                ]
+              },
+              {
+                "arabe": "غدا",
+                "latin": "ghedda",
+                "mot_id": "a1-06-ghedda",
+                "nature": "adverbe",
+                "glose": "demain",
+                "francais_indices": [
+                  8
+                ]
+              }
+            ]
+          },
+          "suivant": "fin-reussie"
+        },
+        {
+          "phrase": {
+            "arabe": "الطابلة مهرسة. بسلامة!",
+            "latin": "TTabla mherrsa. bslama!",
+            "francais": "La table est cassée. Au revoir !",
+            "audio": null,
+            "segments": [
+              {
+                "arabe": "الطابلة",
+                "latin": "TTabla",
+                "mot_id": "a1-07-tabla",
+                "nature": "nom",
+                "parties": [
+                  {
+                    "latin": "T",
+                    "arabe": "ال",
+                    "role": "article"
+                  },
+                  {
+                    "latin": "Tabla",
+                    "arabe": "طابلة",
+                    "role": "radical"
+                  }
+                ],
+                "glose": "la table",
+                "francais_indices": [
+                  0,
+                  1,
+                  2
+                ]
+              },
+              {
+                "arabe": "مهرسة",
+                "latin": "mherrsa",
+                "mot_id": "a1-07-mherres",
+                "nature": "adjectif",
+                "glose": "cassée",
+                "francais_indices": [
+                  3
+                ]
+              },
+              {
+                "arabe": "بسلامة",
+                "latin": "bslama",
+                "mot_id": "a1-01-bslama",
+                "nature": "expression",
+                "glose": "au revoir",
+                "francais_indices": [
+                  4,
+                  5
+                ]
+              }
+            ]
+          },
+          "suivant": "fin-seche"
+        }
+      ],
+      "fin": null
+    },
+    {
+      "id": "fin-reussie",
+      "personnage": "Salma",
+      "replique": {
+        "arabe": "واخا، شكرا! نتلاقاو غدا فالعشية!",
+        "latin": "wa5a, choukran! ntla9aw ghedda fl3chiya!",
+        "francais": "D’accord, merci ! On se retrouve demain en fin d’après-midi !",
+        "audio": null,
+        "segments": [
+          {
+            "arabe": "واخا",
+            "latin": "wa5a",
+            "mot_id": "a1-03-wa5a",
+            "nature": "expression",
+            "glose": "d’accord",
+            "francais_indices": [
+              0,
+              1
+            ]
+          },
+          {
+            "arabe": "شكرا",
+            "latin": "choukran",
+            "mot_id": "a1-01-choukran",
+            "nature": "expression",
+            "glose": "merci",
+            "francais_indices": [
+              2
+            ]
+          },
+          {
+            "arabe": "نتلاقاو",
+            "latin": "ntla9aw",
+            "mot_id": "a1-06-tla9a",
+            "nature": "verbe",
+            "parties": [
+              {
+                "latin": "n",
+                "arabe": "ن",
+                "role": "prefixe"
+              },
+              {
+                "latin": "tla9a",
+                "arabe": "تلاقا",
+                "role": "radical"
+              },
+              {
+                "latin": "w",
+                "arabe": "و",
+                "role": "suffixe"
+              }
+            ],
+            "glose": "se retrouver, avec « nous »",
+            "francais_indices": [
+              3,
+              4,
+              5
+            ]
+          },
+          {
+            "arabe": "غدا",
+            "latin": "ghedda",
+            "mot_id": "a1-06-ghedda",
+            "nature": "adverbe",
+            "glose": "demain",
+            "francais_indices": [
+              6
+            ]
+          },
+          {
+            "arabe": "فالعشية",
+            "latin": "fl3chiya",
+            "mot_id": "a1-06-3chiya",
+            "nature": "nom",
+            "parties": [
+              {
+                "latin": "f",
+                "arabe": "ف",
+                "role": "preposition",
+                "nature": "preposition",
+                "francais_indices": [
+                  7
+                ]
+              },
+              {
+                "latin": "l",
+                "arabe": "ال",
+                "role": "article"
+              },
+              {
+                "latin": "3chiya",
+                "arabe": "عشية",
+                "role": "radical"
+              }
+            ],
+            "glose": "en fin d’après-midi",
+            "francais_indices": [
+              7,
+              8,
+              9,
+              10
+            ]
+          }
+        ]
+      },
+      "choix": [],
+      "fin": {
+        "type": "reussie",
+        "explication": "Salma sait où tu habites et ce qu’il y a chez toi. Elle vient prendre le thé."
+      }
+    },
+    {
+      "id": "fin-seche",
+      "personnage": "Salma",
+      "replique": {
+        "arabe": "أه... واخا. بسلامة.",
+        "latin": "ah... wa5a. bslama.",
+        "francais": "Ah… D’accord. Au revoir.",
+        "audio": null,
+        "segments": [
+          {
+            "arabe": "أه",
+            "latin": "ah",
+            "mot_id": null,
+            "nature": "expression",
+            "glose": "ah",
+            "francais_indices": [
+              0
+            ]
+          },
+          {
+            "arabe": "واخا",
+            "latin": "wa5a",
+            "mot_id": "a1-03-wa5a",
+            "nature": "expression",
+            "glose": "d’accord",
+            "francais_indices": [
+              1,
+              2
+            ]
+          },
+          {
+            "arabe": "بسلامة",
+            "latin": "bslama",
+            "mot_id": "a1-01-bslama",
+            "nature": "expression",
+            "glose": "au revoir",
+            "francais_indices": [
+              3,
+              4
+            ]
+          }
+        ]
+      },
+      "choix": [],
+      "fin": {
+        "type": "maladroite",
+        "explication": "Salma attendait une invitation. Propose autre chose : « walakin kayna Tabla fSSaloun »."
+      }
+    },
+    {
+      "id": "fin-vague",
+      "personnage": "Salma",
+      "replique": {
+        "arabe": "تما؟ فين، تما؟ بسلامة!",
+        "latin": "temma? fin, temma? bslama!",
+        "francais": "Là-bas ? Où ça, là-bas ? Au revoir !",
+        "audio": null,
+        "segments": [
+          {
+            "arabe": "تما",
+            "latin": "temma",
+            "mot_id": "a1-05-temma",
+            "nature": "adverbe",
+            "glose": "là-bas",
+            "francais_indices": [
+              0
+            ]
+          },
+          {
+            "arabe": "فين",
+            "latin": "fin",
+            "mot_id": "a1-02-fin",
+            "nature": "interrogatif",
+            "glose": "où",
+            "francais_indices": [
+              1,
+              2
+            ]
+          },
+          {
+            "arabe": "تما",
+            "latin": "temma",
+            "mot_id": "a1-05-temma",
+            "nature": "adverbe",
+            "glose": "là-bas",
+            "francais_indices": [
+              3
+            ]
+          },
+          {
+            "arabe": "بسلامة",
+            "latin": "bslama",
+            "mot_id": "a1-01-bslama",
+            "nature": "expression",
+            "glose": "au revoir",
+            "francais_indices": [
+              4,
+              5
+            ]
+          }
+        ]
+      },
+      "choix": [],
+      "fin": {
+        "type": "maladroite",
+        "explication": "Salma ne sait toujours pas où tu habites. Donne un repère : « 7da lma7eTTa »."
+      }
+    }
+  ],
+  "source": {
+    "type": "modele",
+    "ref": null
+  },
+  "doute": null,
+  "review_status": "a_relire"
+}

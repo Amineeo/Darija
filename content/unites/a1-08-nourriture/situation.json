@@ -1,0 +1,1432 @@
+{
+  "id": "a1-08-situation",
+  "titre": "Qu’est-ce que tu manges ?",
+  "mission": "Salma cuisine pour toi samedi. Tu ne manges pas de viande : dis-le, et choisis un plat.",
+  "depart": "debut",
+  "noeuds": [
+    {
+      "id": "debut",
+      "personnage": "Salma",
+      "replique": {
+        "arabe": "سلام! بغيت نطيّب ليك نهار السبت. شنو كتبغي؟",
+        "latin": "salam! bghit nTiyyeb lik nhar ssebt. chnou katbghi?",
+        "francais": "Bonjour ! Je veux cuisiner pour toi samedi. Qu’aimes-tu ?",
+        "audio": null,
+        "segments": [
+          {
+            "arabe": "سلام",
+            "latin": "salam",
+            "mot_id": "a1-01-salam",
+            "nature": "expression",
+            "glose": "salut",
+            "francais_indices": [
+              0
+            ]
+          },
+          {
+            "arabe": "بغيت",
+            "latin": "bghit",
+            "mot_id": "a1-03-bgha",
+            "nature": "verbe",
+            "parties": [
+              {
+                "latin": "bghi",
+                "arabe": "بغي",
+                "role": "radical"
+              },
+              {
+                "latin": "t",
+                "arabe": "ت",
+                "role": "suffixe"
+              }
+            ],
+            "glose": "je veux",
+            "francais_indices": [
+              1,
+              2
+            ]
+          },
+          {
+            "arabe": "نطيّب",
+            "latin": "nTiyyeb",
+            "mot_id": "a1-08-tiyyeb",
+            "nature": "verbe",
+            "parties": [
+              {
+                "latin": "n",
+                "arabe": "ن",
+                "role": "prefixe"
+              },
+              {
+                "latin": "Tiyyeb",
+                "arabe": "طيّب",
+                "role": "radical"
+              }
+            ],
+            "glose": "cuisiner, avec « je »",
+            "francais_indices": [
+              3
+            ]
+          },
+          {
+            "arabe": "ليك",
+            "latin": "lik",
+            "mot_id": null,
+            "nature": "preposition",
+            "parties": [
+              {
+                "latin": "l",
+                "arabe": "لي",
+                "role": "preposition",
+                "nature": "preposition",
+                "francais_indices": [
+                  4
+                ]
+              },
+              {
+                "latin": "ik",
+                "arabe": "ك",
+                "role": "pronom",
+                "nature": "pronom"
+              }
+            ],
+            "glose": "pour toi",
+            "francais_indices": [
+              4,
+              5
+            ]
+          },
+          {
+            "arabe": "نهار",
+            "latin": "nhar",
+            "mot_id": "a1-06-nhar",
+            "nature": "nom",
+            "glose": "jour",
+            "francais_indices": [
+              6
+            ]
+          },
+          {
+            "arabe": "السبت",
+            "latin": "ssebt",
+            "mot_id": "a1-06-sebt",
+            "nature": "nom",
+            "parties": [
+              {
+                "latin": "s",
+                "arabe": "ال",
+                "role": "article"
+              },
+              {
+                "latin": "sebt",
+                "arabe": "سبت",
+                "role": "radical"
+              }
+            ],
+            "glose": "samedi",
+            "francais_indices": [
+              6
+            ]
+          },
+          {
+            "arabe": "شنو",
+            "latin": "chnou",
+            "mot_id": "a1-01-chnou",
+            "nature": "interrogatif",
+            "glose": "quoi",
+            "francais_indices": [
+              7
+            ]
+          },
+          {
+            "arabe": "كتبغي",
+            "latin": "katbghi",
+            "mot_id": "a1-03-bgha",
+            "nature": "verbe",
+            "parties": [
+              {
+                "latin": "kat",
+                "arabe": "كت",
+                "role": "prefixe"
+              },
+              {
+                "latin": "bghi",
+                "arabe": "بغي",
+                "role": "radical"
+              }
+            ],
+            "glose": "tu aimes",
+            "francais_indices": [
+              8
+            ]
+          }
+        ]
+      },
+      "choix": [
+        {
+          "phrase": {
+            "arabe": "كنبغي الخضرة و الحوت، ولكن ما كناكلش اللحم.",
+            "latin": "kanbghi l5ouDra w l7out, walakin ma kanakoulch ll7em.",
+            "francais": "J’aime les légumes et le poisson, mais je ne mange pas de viande.",
+            "audio": null,
+            "segments": [
+              {
+                "arabe": "كنبغي",
+                "latin": "kanbghi",
+                "mot_id": "a1-03-bgha",
+                "nature": "verbe",
+                "parties": [
+                  {
+                    "latin": "kan",
+                    "arabe": "كن",
+                    "role": "prefixe"
+                  },
+                  {
+                    "latin": "bghi",
+                    "arabe": "بغي",
+                    "role": "radical"
+                  }
+                ],
+                "glose": "j’aime",
+                "francais_indices": [
+                  0,
+                  1
+                ]
+              },
+              {
+                "arabe": "الخضرة",
+                "latin": "l5ouDra",
+                "mot_id": "a1-04-5odra",
+                "nature": "nom",
+                "parties": [
+                  {
+                    "latin": "l",
+                    "arabe": "ال",
+                    "role": "article"
+                  },
+                  {
+                    "latin": "5ouDra",
+                    "arabe": "خضرة",
+                    "role": "radical"
+                  }
+                ],
+                "glose": "les légumes",
+                "francais_indices": [
+                  2,
+                  3
+                ]
+              },
+              {
+                "arabe": "و",
+                "latin": "w",
+                "mot_id": "a1-01-w",
+                "nature": "connecteur",
+                "glose": "et",
+                "francais_indices": [
+                  4
+                ]
+              },
+              {
+                "arabe": "الحوت",
+                "latin": "l7out",
+                "mot_id": "a1-04-7out",
+                "nature": "nom",
+                "parties": [
+                  {
+                    "latin": "l",
+                    "arabe": "ال",
+                    "role": "article"
+                  },
+                  {
+                    "latin": "7out",
+                    "arabe": "حوت",
+                    "role": "radical"
+                  }
+                ],
+                "glose": "le poisson",
+                "francais_indices": [
+                  5,
+                  6
+                ]
+              },
+              {
+                "arabe": "ولكن",
+                "latin": "walakin",
+                "mot_id": "a1-02-walakin",
+                "nature": "connecteur",
+                "glose": "mais",
+                "francais_indices": [
+                  7
+                ]
+              },
+              {
+                "arabe": "ما كناكلش",
+                "latin": "ma kanakoulch",
+                "mot_id": "a1-04-kla",
+                "nature": "verbe",
+                "glose": "je ne mange pas",
+                "francais_indices": [
+                  8,
+                  9,
+                  10,
+                  11
+                ]
+              },
+              {
+                "arabe": "اللحم",
+                "latin": "ll7em",
+                "mot_id": "a1-04-l7em",
+                "nature": "nom",
+                "parties": [
+                  {
+                    "latin": "l",
+                    "arabe": "ال",
+                    "role": "article"
+                  },
+                  {
+                    "latin": "l7em",
+                    "arabe": "لحم",
+                    "role": "radical"
+                  }
+                ],
+                "glose": "la viande",
+                "francais_indices": [
+                  12,
+                  13
+                ]
+              }
+            ]
+          },
+          "suivant": "plat"
+        },
+        {
+          "phrase": {
+            "arabe": "كنبغي كولشي!",
+            "latin": "kanbghi koulchi!",
+            "francais": "J’aime tout !",
+            "audio": null,
+            "segments": [
+              {
+                "arabe": "كنبغي",
+                "latin": "kanbghi",
+                "mot_id": "a1-03-bgha",
+                "nature": "verbe",
+                "parties": [
+                  {
+                    "latin": "kan",
+                    "arabe": "كن",
+                    "role": "prefixe"
+                  },
+                  {
+                    "latin": "bghi",
+                    "arabe": "بغي",
+                    "role": "radical"
+                  }
+                ],
+                "glose": "j’aime",
+                "francais_indices": [
+                  0,
+                  1
+                ]
+              },
+              {
+                "arabe": "كولشي",
+                "latin": "koulchi",
+                "mot_id": "a1-07-koulchi",
+                "nature": "pronom",
+                "glose": "tout",
+                "francais_indices": [
+                  2
+                ]
+              }
+            ]
+          },
+          "suivant": "tout"
+        }
+      ],
+      "fin": null
+    },
+    {
+      "id": "tout",
+      "personnage": "Salma",
+      "replique": {
+        "arabe": "مزيان! واش نطيّب طاجين باللحم؟",
+        "latin": "mezyan! wach nTiyyeb Tajin bll7em?",
+        "francais": "Très bien ! Est-ce que je cuisine un tajine à la viande ?",
+        "audio": null,
+        "segments": [
+          {
+            "arabe": "مزيان",
+            "latin": "mezyan",
+            "mot_id": "a1-01-mezyan",
+            "nature": "adverbe",
+            "glose": "bien",
+            "francais_indices": [
+              0,
+              1
+            ]
+          },
+          {
+            "arabe": "واش",
+            "latin": "wach",
+            "mot_id": "a1-01-wach",
+            "nature": "interrogatif",
+            "glose": "est-ce que",
+            "francais_indices": [
+              2,
+              3
+            ]
+          },
+          {
+            "arabe": "نطيّب",
+            "latin": "nTiyyeb",
+            "mot_id": "a1-08-tiyyeb",
+            "nature": "verbe",
+            "parties": [
+              {
+                "latin": "n",
+                "arabe": "ن",
+                "role": "prefixe"
+              },
+              {
+                "latin": "Tiyyeb",
+                "arabe": "طيّب",
+                "role": "radical"
+              }
+            ],
+            "glose": "cuisiner, avec « je »",
+            "francais_indices": [
+              4,
+              5
+            ]
+          },
+          {
+            "arabe": "طاجين",
+            "latin": "Tajin",
+            "mot_id": "a1-08-tajin",
+            "nature": "nom",
+            "glose": "tajine",
+            "francais_indices": [
+              6,
+              7
+            ]
+          },
+          {
+            "arabe": "باللحم",
+            "latin": "bll7em",
+            "mot_id": "a1-04-l7em",
+            "nature": "nom",
+            "parties": [
+              {
+                "latin": "b",
+                "arabe": "ب",
+                "role": "preposition",
+                "nature": "preposition",
+                "francais_indices": [
+                  8
+                ]
+              },
+              {
+                "latin": "l",
+                "arabe": "ال",
+                "role": "article"
+              },
+              {
+                "latin": "l7em",
+                "arabe": "لحم",
+                "role": "radical"
+              }
+            ],
+            "glose": "à la viande",
+            "francais_indices": [
+              8,
+              9,
+              10
+            ]
+          }
+        ]
+      },
+      "choix": [
+        {
+          "phrase": {
+            "arabe": "لا، سمحي ليا، ما كناكلش اللحم.",
+            "latin": "lla, sm7i liya, ma kanakoulch ll7em.",
+            "francais": "Non, pardon, je ne mange pas de viande.",
+            "audio": null,
+            "segments": [
+              {
+                "arabe": "لا",
+                "latin": "lla",
+                "mot_id": "a1-01-lla",
+                "nature": "expression",
+                "glose": "non",
+                "francais_indices": [
+                  0
+                ]
+              },
+              {
+                "arabe": "سمحي ليا",
+                "latin": "sm7i liya",
+                "mot_id": null,
+                "nature": "expression",
+                "glose": "pardon, à une femme",
+                "francais_indices": [
+                  1
+                ]
+              },
+              {
+                "arabe": "ما كناكلش",
+                "latin": "ma kanakoulch",
+                "mot_id": "a1-04-kla",
+                "nature": "verbe",
+                "glose": "je ne mange pas",
+                "francais_indices": [
+                  2,
+                  3,
+                  4,
+                  5
+                ]
+              },
+              {
+                "arabe": "اللحم",
+                "latin": "ll7em",
+                "mot_id": "a1-04-l7em",
+                "nature": "nom",
+                "parties": [
+                  {
+                    "latin": "l",
+                    "arabe": "ال",
+                    "role": "article"
+                  },
+                  {
+                    "latin": "l7em",
+                    "arabe": "لحم",
+                    "role": "radical"
+                  }
+                ],
+                "glose": "la viande",
+                "francais_indices": [
+                  6,
+                  7
+                ]
+              }
+            ]
+          },
+          "suivant": "plat"
+        },
+        {
+          "phrase": {
+            "arabe": "واخا، شكرا.",
+            "latin": "wa5a, choukran.",
+            "francais": "D’accord, merci.",
+            "audio": null,
+            "segments": [
+              {
+                "arabe": "واخا",
+                "latin": "wa5a",
+                "mot_id": "a1-03-wa5a",
+                "nature": "expression",
+                "glose": "d’accord",
+                "francais_indices": [
+                  0,
+                  1
+                ]
+              },
+              {
+                "arabe": "شكرا",
+                "latin": "choukran",
+                "mot_id": "a1-01-choukran",
+                "nature": "expression",
+                "glose": "merci",
+                "francais_indices": [
+                  2
+                ]
+              }
+            ]
+          },
+          "suivant": "fin-viande"
+        }
+      ],
+      "fin": null
+    },
+    {
+      "id": "plat",
+      "personnage": "Salma",
+      "replique": {
+        "arabe": "ماشي مشكل! بغيتي السكسو بالخضرة، ولا الحوت مشوي؟",
+        "latin": "machi mouchkil! bghiti sseksou bl5ouDra, wella l7out mechwi?",
+        "francais": "Pas de problème ! Tu veux un couscous aux légumes, ou du poisson grillé ?",
+        "audio": null,
+        "segments": [
+          {
+            "arabe": "ماشي",
+            "latin": "machi",
+            "mot_id": "a1-01-machi",
+            "nature": "negation",
+            "glose": "ne… pas",
+            "francais_indices": [
+              0,
+              1
+            ]
+          },
+          {
+            "arabe": "مشكل",
+            "latin": "mouchkil",
+            "mot_id": null,
+            "nature": "nom",
+            "glose": "problème",
+            "francais_indices": [
+              2
+            ]
+          },
+          {
+            "arabe": "بغيتي",
+            "latin": "bghiti",
+            "mot_id": "a1-03-bgha",
+            "nature": "verbe",
+            "parties": [
+              {
+                "latin": "bghi",
+                "arabe": "بغي",
+                "role": "radical"
+              },
+              {
+                "latin": "ti",
+                "arabe": "تي",
+                "role": "suffixe"
+              }
+            ],
+            "glose": "tu veux",
+            "francais_indices": [
+              3,
+              4
+            ]
+          },
+          {
+            "arabe": "السكسو",
+            "latin": "sseksou",
+            "mot_id": "a1-08-seksou",
+            "nature": "nom",
+            "parties": [
+              {
+                "latin": "s",
+                "arabe": "ال",
+                "role": "article"
+              },
+              {
+                "latin": "seksou",
+                "arabe": "سكسو",
+                "role": "radical"
+              }
+            ],
+            "glose": "le couscous",
+            "francais_indices": [
+              5,
+              6
+            ]
+          },
+          {
+            "arabe": "بالخضرة",
+            "latin": "bl5ouDra",
+            "mot_id": "a1-04-5odra",
+            "nature": "nom",
+            "parties": [
+              {
+                "latin": "b",
+                "arabe": "ب",
+                "role": "preposition",
+                "nature": "preposition",
+                "francais_indices": [
+                  7
+                ]
+              },
+              {
+                "latin": "l",
+                "arabe": "ال",
+                "role": "article"
+              },
+              {
+                "latin": "5ouDra",
+                "arabe": "خضرة",
+                "role": "radical"
+              }
+            ],
+            "glose": "aux légumes",
+            "francais_indices": [
+              7,
+              8
+            ]
+          },
+          {
+            "arabe": "ولا",
+            "latin": "wella",
+            "mot_id": "a1-03-wella",
+            "nature": "connecteur",
+            "glose": "ou",
+            "francais_indices": [
+              9
+            ]
+          },
+          {
+            "arabe": "الحوت",
+            "latin": "l7out",
+            "mot_id": "a1-04-7out",
+            "nature": "nom",
+            "parties": [
+              {
+                "latin": "l",
+                "arabe": "ال",
+                "role": "article"
+              },
+              {
+                "latin": "7out",
+                "arabe": "حوت",
+                "role": "radical"
+              }
+            ],
+            "glose": "le poisson",
+            "francais_indices": [
+              10,
+              11
+            ]
+          },
+          {
+            "arabe": "مشوي",
+            "latin": "mechwi",
+            "mot_id": "a1-08-mechwi",
+            "nature": "adjectif",
+            "glose": "grillé",
+            "francais_indices": [
+              12
+            ]
+          }
+        ]
+      },
+      "choix": [
+        {
+          "phrase": {
+            "arabe": "بغيت السكسو بالخضرة، عافاك.",
+            "latin": "bghit sseksou bl5ouDra, 3afak.",
+            "francais": "Je veux un couscous aux légumes, s’il te plaît.",
+            "audio": null,
+            "segments": [
+              {
+                "arabe": "بغيت",
+                "latin": "bghit",
+                "mot_id": "a1-03-bgha",
+                "nature": "verbe",
+                "parties": [
+                  {
+                    "latin": "bghi",
+                    "arabe": "بغي",
+                    "role": "radical"
+                  },
+                  {
+                    "latin": "t",
+                    "arabe": "ت",
+                    "role": "suffixe"
+                  }
+                ],
+                "glose": "je veux",
+                "francais_indices": [
+                  0,
+                  1
+                ]
+              },
+              {
+                "arabe": "السكسو",
+                "latin": "sseksou",
+                "mot_id": "a1-08-seksou",
+                "nature": "nom",
+                "parties": [
+                  {
+                    "latin": "s",
+                    "arabe": "ال",
+                    "role": "article"
+                  },
+                  {
+                    "latin": "seksou",
+                    "arabe": "سكسو",
+                    "role": "radical"
+                  }
+                ],
+                "glose": "le couscous",
+                "francais_indices": [
+                  2,
+                  3
+                ]
+              },
+              {
+                "arabe": "بالخضرة",
+                "latin": "bl5ouDra",
+                "mot_id": "a1-04-5odra",
+                "nature": "nom",
+                "parties": [
+                  {
+                    "latin": "b",
+                    "arabe": "ب",
+                    "role": "preposition",
+                    "nature": "preposition",
+                    "francais_indices": [
+                      4
+                    ]
+                  },
+                  {
+                    "latin": "l",
+                    "arabe": "ال",
+                    "role": "article"
+                  },
+                  {
+                    "latin": "5ouDra",
+                    "arabe": "خضرة",
+                    "role": "radical"
+                  }
+                ],
+                "glose": "aux légumes",
+                "francais_indices": [
+                  4,
+                  5
+                ]
+              },
+              {
+                "arabe": "عافاك",
+                "latin": "3afak",
+                "mot_id": "a1-03-3afak",
+                "nature": "expression",
+                "glose": "s’il te plaît",
+                "francais_indices": [
+                  6,
+                  7,
+                  8,
+                  9
+                ]
+              }
+            ]
+          },
+          "suivant": "sel"
+        },
+        {
+          "phrase": {
+            "arabe": "الحوت مشوي، عافاك.",
+            "latin": "l7out mechwi, 3afak.",
+            "francais": "Du poisson grillé, s’il te plaît.",
+            "audio": null,
+            "segments": [
+              {
+                "arabe": "الحوت",
+                "latin": "l7out",
+                "mot_id": "a1-04-7out",
+                "nature": "nom",
+                "parties": [
+                  {
+                    "latin": "l",
+                    "arabe": "ال",
+                    "role": "article"
+                  },
+                  {
+                    "latin": "7out",
+                    "arabe": "حوت",
+                    "role": "radical"
+                  }
+                ],
+                "glose": "le poisson",
+                "francais_indices": [
+                  0,
+                  1
+                ]
+              },
+              {
+                "arabe": "مشوي",
+                "latin": "mechwi",
+                "mot_id": "a1-08-mechwi",
+                "nature": "adjectif",
+                "glose": "grillé",
+                "francais_indices": [
+                  2
+                ]
+              },
+              {
+                "arabe": "عافاك",
+                "latin": "3afak",
+                "mot_id": "a1-03-3afak",
+                "nature": "expression",
+                "glose": "s’il te plaît",
+                "francais_indices": [
+                  3,
+                  4,
+                  5,
+                  6
+                ]
+              }
+            ]
+          },
+          "suivant": "sel"
+        },
+        {
+          "phrase": {
+            "arabe": "ما بغيتش.",
+            "latin": "ma bghitch.",
+            "francais": "Je ne veux pas.",
+            "audio": null,
+            "segments": [
+              {
+                "arabe": "ما بغيتش",
+                "latin": "ma bghitch",
+                "mot_id": "a1-03-bgha",
+                "nature": "verbe",
+                "glose": "je ne veux pas",
+                "francais_indices": [
+                  0,
+                  1,
+                  2,
+                  3
+                ]
+              }
+            ]
+          },
+          "suivant": "fin-seche"
+        }
+      ],
+      "fin": null
+    },
+    {
+      "id": "sel",
+      "personnage": "Salma",
+      "replique": {
+        "arabe": "مزيان. واش كتبغي الماكلة الحارّة؟",
+        "latin": "mezyan. wach katbghi lmakla l7arra?",
+        "francais": "Bien. Est-ce que tu aimes la cuisine épicée ?",
+        "audio": null,
+        "segments": [
+          {
+            "arabe": "مزيان",
+            "latin": "mezyan",
+            "mot_id": "a1-01-mezyan",
+            "nature": "adverbe",
+            "glose": "bien",
+            "francais_indices": [
+              0
+            ]
+          },
+          {
+            "arabe": "واش",
+            "latin": "wach",
+            "mot_id": "a1-01-wach",
+            "nature": "interrogatif",
+            "glose": "est-ce que",
+            "francais_indices": [
+              1,
+              2
+            ]
+          },
+          {
+            "arabe": "كتبغي",
+            "latin": "katbghi",
+            "mot_id": "a1-03-bgha",
+            "nature": "verbe",
+            "parties": [
+              {
+                "latin": "kat",
+                "arabe": "كت",
+                "role": "prefixe"
+              },
+              {
+                "latin": "bghi",
+                "arabe": "بغي",
+                "role": "radical"
+              }
+            ],
+            "glose": "tu aimes",
+            "francais_indices": [
+              3,
+              4
+            ]
+          },
+          {
+            "arabe": "الماكلة",
+            "latin": "lmakla",
+            "mot_id": "a1-08-makla",
+            "nature": "nom",
+            "parties": [
+              {
+                "latin": "l",
+                "arabe": "ال",
+                "role": "article"
+              },
+              {
+                "latin": "makla",
+                "arabe": "ماكلة",
+                "role": "radical"
+              }
+            ],
+            "glose": "la nourriture, le repas",
+            "francais_indices": [
+              5,
+              6
+            ]
+          },
+          {
+            "arabe": "الحارّة",
+            "latin": "l7arra",
+            "mot_id": "a1-08-7arr",
+            "nature": "adjectif",
+            "parties": [
+              {
+                "latin": "l",
+                "arabe": "ال",
+                "role": "article"
+              },
+              {
+                "latin": "7arra",
+                "arabe": "حارّة",
+                "role": "radical"
+              }
+            ],
+            "glose": "épicée",
+            "francais_indices": [
+              7
+            ]
+          }
+        ]
+      },
+      "choix": [
+        {
+          "phrase": {
+            "arabe": "شوية، ولكن ماشي بزاف.",
+            "latin": "chwiya, walakin machi bezzaf.",
+            "francais": "Un peu, mais pas trop.",
+            "audio": null,
+            "segments": [
+              {
+                "arabe": "شوية",
+                "latin": "chwiya",
+                "mot_id": "a1-01-chwiya",
+                "nature": "adverbe",
+                "glose": "un peu",
+                "francais_indices": [
+                  0,
+                  1
+                ]
+              },
+              {
+                "arabe": "ولكن",
+                "latin": "walakin",
+                "mot_id": "a1-02-walakin",
+                "nature": "connecteur",
+                "glose": "mais",
+                "francais_indices": [
+                  2
+                ]
+              },
+              {
+                "arabe": "ماشي",
+                "latin": "machi",
+                "mot_id": "a1-01-machi",
+                "nature": "negation",
+                "glose": "ne… pas",
+                "francais_indices": [
+                  3
+                ]
+              },
+              {
+                "arabe": "بزاف",
+                "latin": "bezzaf",
+                "mot_id": "a1-03-bezzaf",
+                "nature": "adverbe",
+                "glose": "beaucoup, très",
+                "francais_indices": [
+                  4
+                ]
+              }
+            ]
+          },
+          "suivant": "fin-reussie"
+        },
+        {
+          "phrase": {
+            "arabe": "لا، ما كنبغيش الماكلة الحارّة.",
+            "latin": "lla, ma kanbghich lmakla l7arra.",
+            "francais": "Non, je n’aime pas la cuisine épicée.",
+            "audio": null,
+            "segments": [
+              {
+                "arabe": "لا",
+                "latin": "lla",
+                "mot_id": "a1-01-lla",
+                "nature": "expression",
+                "glose": "non",
+                "francais_indices": [
+                  0
+                ]
+              },
+              {
+                "arabe": "ما كنبغيش",
+                "latin": "ma kanbghich",
+                "mot_id": "a1-03-bgha",
+                "nature": "verbe",
+                "glose": "je n’aime pas",
+                "francais_indices": [
+                  1,
+                  2,
+                  3,
+                  4
+                ]
+              },
+              {
+                "arabe": "الماكلة",
+                "latin": "lmakla",
+                "mot_id": "a1-08-makla",
+                "nature": "nom",
+                "parties": [
+                  {
+                    "latin": "l",
+                    "arabe": "ال",
+                    "role": "article"
+                  },
+                  {
+                    "latin": "makla",
+                    "arabe": "ماكلة",
+                    "role": "radical"
+                  }
+                ],
+                "glose": "la nourriture, le repas",
+                "francais_indices": [
+                  5,
+                  6
+                ]
+              },
+              {
+                "arabe": "الحارّة",
+                "latin": "l7arra",
+                "mot_id": "a1-08-7arr",
+                "nature": "adjectif",
+                "parties": [
+                  {
+                    "latin": "l",
+                    "arabe": "ال",
+                    "role": "article"
+                  },
+                  {
+                    "latin": "7arra",
+                    "arabe": "حارّة",
+                    "role": "radical"
+                  }
+                ],
+                "glose": "épicée",
+                "francais_indices": [
+                  7
+                ]
+              }
+            ]
+          },
+          "suivant": "fin-reussie"
+        }
+      ],
+      "fin": null
+    },
+    {
+      "id": "fin-reussie",
+      "personnage": "Salma",
+      "replique": {
+        "arabe": "واخا! أجي نهار السبت مع الوحدة. الغدا واجد!",
+        "latin": "wa5a! aji nhar ssebt m3a lwe7da. lghda wajed!",
+        "francais": "D’accord ! Viens samedi à une heure. Le déjeuner sera prêt !",
+        "audio": null,
+        "segments": [
+          {
+            "arabe": "واخا",
+            "latin": "wa5a",
+            "mot_id": "a1-03-wa5a",
+            "nature": "expression",
+            "glose": "d’accord",
+            "francais_indices": [
+              0,
+              1
+            ]
+          },
+          {
+            "arabe": "أجي",
+            "latin": "aji",
+            "mot_id": "a1-05-ja",
+            "nature": "verbe",
+            "parties": [
+              {
+                "latin": "aji",
+                "arabe": "أجي",
+                "role": "radical"
+              }
+            ],
+            "glose": "viens",
+            "francais_indices": [
+              2
+            ]
+          },
+          {
+            "arabe": "نهار",
+            "latin": "nhar",
+            "mot_id": "a1-06-nhar",
+            "nature": "nom",
+            "glose": "jour",
+            "francais_indices": [
+              3
+            ]
+          },
+          {
+            "arabe": "السبت",
+            "latin": "ssebt",
+            "mot_id": "a1-06-sebt",
+            "nature": "nom",
+            "parties": [
+              {
+                "latin": "s",
+                "arabe": "ال",
+                "role": "article"
+              },
+              {
+                "latin": "sebt",
+                "arabe": "سبت",
+                "role": "radical"
+              }
+            ],
+            "glose": "samedi",
+            "francais_indices": [
+              3
+            ]
+          },
+          {
+            "arabe": "مع",
+            "latin": "m3a",
+            "mot_id": "a1-02-m3a",
+            "nature": "preposition",
+            "glose": "avec ; devant une heure : à",
+            "francais_indices": [
+              4
+            ]
+          },
+          {
+            "arabe": "الوحدة",
+            "latin": "lwe7da",
+            "mot_id": "a1-06-lwe7da",
+            "nature": "nombre",
+            "parties": [
+              {
+                "latin": "l",
+                "arabe": "ال",
+                "role": "article"
+              },
+              {
+                "latin": "we7da",
+                "arabe": "وحدة",
+                "role": "radical"
+              }
+            ],
+            "glose": "une heure",
+            "francais_indices": [
+              5,
+              6
+            ]
+          },
+          {
+            "arabe": "الغدا",
+            "latin": "lghda",
+            "mot_id": "a1-08-ghda",
+            "nature": "nom",
+            "parties": [
+              {
+                "latin": "l",
+                "arabe": "ال",
+                "role": "article"
+              },
+              {
+                "latin": "ghda",
+                "arabe": "غدا",
+                "role": "radical"
+              }
+            ],
+            "glose": "le déjeuner",
+            "francais_indices": [
+              7,
+              8,
+              9
+            ]
+          },
+          {
+            "arabe": "واجد",
+            "latin": "wajed",
+            "mot_id": "a1-08-wajed",
+            "nature": "adjectif",
+            "glose": "prêt",
+            "francais_indices": [
+              10
+            ]
+          }
+        ]
+      },
+      "choix": [],
+      "fin": {
+        "type": "reussie",
+        "explication": "Salma connaît tes goûts et sait ce que tu ne manges pas : elle cuisine pour toi."
+      }
+    },
+    {
+      "id": "fin-viande",
+      "personnage": "Salma",
+      "replique": {
+        "arabe": "صافي! طاجين باللحم، نهار السبت!",
+        "latin": "Safi! Tajin bll7em, nhar ssebt!",
+        "francais": "C’est bon ! Un tajine à la viande, samedi !",
+        "audio": null,
+        "segments": [
+          {
+            "arabe": "صافي",
+            "latin": "Safi",
+            "mot_id": "a1-04-safi",
+            "nature": "expression",
+            "glose": "c’est bon, d’accord",
+            "francais_indices": [
+              0,
+              1,
+              2
+            ]
+          },
+          {
+            "arabe": "طاجين",
+            "latin": "Tajin",
+            "mot_id": "a1-08-tajin",
+            "nature": "nom",
+            "glose": "tajine",
+            "francais_indices": [
+              3,
+              4
+            ]
+          },
+          {
+            "arabe": "باللحم",
+            "latin": "bll7em",
+            "mot_id": "a1-04-l7em",
+            "nature": "nom",
+            "parties": [
+              {
+                "latin": "b",
+                "arabe": "ب",
+                "role": "preposition",
+                "nature": "preposition",
+                "francais_indices": [
+                  5
+                ]
+              },
+              {
+                "latin": "l",
+                "arabe": "ال",
+                "role": "article"
+              },
+              {
+                "latin": "l7em",
+                "arabe": "لحم",
+                "role": "radical"
+              }
+            ],
+            "glose": "à la viande",
+            "francais_indices": [
+              5,
+              6,
+              7
+            ]
+          },
+          {
+            "arabe": "نهار",
+            "latin": "nhar",
+            "mot_id": "a1-06-nhar",
+            "nature": "nom",
+            "glose": "jour",
+            "francais_indices": [
+              8
+            ]
+          },
+          {
+            "arabe": "السبت",
+            "latin": "ssebt",
+            "mot_id": "a1-06-sebt",
+            "nature": "nom",
+            "parties": [
+              {
+                "latin": "s",
+                "arabe": "ال",
+                "role": "article"
+              },
+              {
+                "latin": "sebt",
+                "arabe": "سبت",
+                "role": "radical"
+              }
+            ],
+            "glose": "samedi",
+            "francais_indices": [
+              8
+            ]
+          }
+        ]
+      },
+      "choix": [],
+      "fin": {
+        "type": "maladroite",
+        "explication": "Tu ne manges pas de viande, mais Salma ne le sait pas. Dis-le : « ma kanakoulch ll7em »."
+      }
+    },
+    {
+      "id": "fin-seche",
+      "personnage": "Salma",
+      "replique": {
+        "arabe": "أه... واخا. بسلامة.",
+        "latin": "ah... wa5a. bslama.",
+        "francais": "Ah… D’accord. Au revoir.",
+        "audio": null,
+        "segments": [
+          {
+            "arabe": "أه",
+            "latin": "ah",
+            "mot_id": null,
+            "nature": "expression",
+            "glose": "ah",
+            "francais_indices": [
+              0
+            ]
+          },
+          {
+            "arabe": "واخا",
+            "latin": "wa5a",
+            "mot_id": "a1-03-wa5a",
+            "nature": "expression",
+            "glose": "d’accord",
+            "francais_indices": [
+              1,
+              2
+            ]
+          },
+          {
+            "arabe": "بسلامة",
+            "latin": "bslama",
+            "mot_id": "a1-01-bslama",
+            "nature": "expression",
+            "glose": "au revoir",
+            "francais_indices": [
+              3,
+              4
+            ]
+          }
+        ]
+      },
+      "choix": [],
+      "fin": {
+        "type": "maladroite",
+        "explication": "« ma bghitch » tout seul est sec. Adoucis avec « choukran », et propose autre chose."
+      }
+    }
+  ],
+  "source": {
+    "type": "modele",
+    "ref": null
+  },
+  "doute": null,
+  "review_status": "a_relire"
+}

@@ -1,6 +1,6 @@
 # État du projet
 
-**Unité 6 validée par l'utilisateur et fusionnée dans `main` le 26 décembre 2026.** Phase 6 en ligne depuis le même jour. Prochaine action : unités 7 et 8, puis Phase 7 (section 16 de `SPEC.md`). Application en ligne : https://amineeo.github.io/Darija/
+**Unités 7 et 8 écrites sur leur branche, en attente de validation avant fusion.** Unité 6 en ligne depuis le 26 décembre 2026. Prochaine action après la fusion : Phase 7 (section 16 de `SPEC.md`). Application en ligne : https://amineeo.github.io/Darija/
 
 **La version 1 de la base est figée** : l'utilisateur y a sa vraie progression. Tout changement de `src/donnees/base.ts` ajoute une version et un test de migration.
 
@@ -39,9 +39,9 @@
   - recherche en français, en latin ou en arabe, dans les mots, les verbes et les phrases.
 - `tests/phase5.json` : progression fictive écrite par la version en ligne avant la Phase 6. Ne pas la régénérer.
 - Unité 6 « L'heure et les jours » : 30 mots, 2 verbes (`sala`, `tla9a`), 3 fiches, 5 leçons, 55 exercices, dialogue, texte, mise en situation ; contrôlée par `relecteur-darija`, corrections faites.
+- Unité 7 « La maison » : 30 mots, 2 verbes (`sken`, `7ell`), 3 fiches, 5 leçons, 55 exercices. Unité 8 « La nourriture » : 30 mots, 2 verbes (`fTer`, `Tiyyeb`), 3 fiches, 5 leçons, 54 exercices. Chacune : dialogue, texte, mise en situation ; contrôlée par `relecteur-darija`, corrections faites.
 
 ## Reste
-- Unités 7 et 8, à écrire avant la Phase 7 (accord de l'utilisateur).
 - Phases 7 à 10 (section 16 de `SPEC.md`).
 - Dirhams, étoiles, niveaux, badges et récompense des quêtes : Phase 8.
 - Exercices d'écoute, de dictée et d'oral : Phase 7, avec l'audio.
