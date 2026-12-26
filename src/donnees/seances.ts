@@ -275,8 +275,9 @@ export async function repondre(base: BaseDarija, ctx: Contexte, s: Seance, donne
     let suite: Seance = { ...chronometrer(avancer(s, reussi), donnee.duree_ms), combo: reussi ? (s.combo ?? 0) + 1 : 0 };
     if (!reussi && contenu && a?.type === 'epreuve' && a.reprise === 0) {
       const nature = donnee.elements.find((e) => e.nature_erreur !== null)?.nature_erreur ?? null;
-      const appris = connus(contenu, avancement(await lireJournal(base)));
-      suite = remedier(suite, a.epreuve, nature, contenu, appris, creerHasard(Date.parse(reponse.instant)));
+      const journal = await lireJournal(base);
+      const vues = new Map(reponsesActives(journal).flatMap((r) => r.effets.map((e) => [cleElement(e.element), r.phrase_id] as const)));
+      suite = remedier(suite, a.epreuve, nature, contenu, connus(contenu, avancement(journal)), creerHasard(Date.parse(reponse.instant)), (cle) => vues.get(cle));
     }
     return { reponse, seance: await enregistrerPosition(base, ctx, suite, a?.repere ?? null) };
   });

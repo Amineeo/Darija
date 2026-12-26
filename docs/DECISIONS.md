@@ -259,3 +259,17 @@ Plan accepté par l'utilisateur le 26 décembre 2026.
 | Notes visibles sur `9erjouTa`, `9enTra`, `roumpwan`, `moura`, `7sen` | prononciation ou sens variables |
 | `farmasyan` sans genre, jamais accordé | genre incertain |
 | Conseils à l'impératif | « tu dois » (`5eSSek`) est au programme de l'A2 |
+
+## Unités A1 11 et 12
+
+Plan des unités 11 à 16 accepté par l'utilisateur le 26 décembre 2026.
+
+| Décision | Raison |
+|---|---|
+| Quatre notions ajoutées à `content/grammaire.json` : couleurs, « ça te va », fréquence, enchaîner | chaque unité enseigne trois notions |
+| Couleurs accordées en genre seulement | les pluriels varient ; avec `t9acher`, l'accord est évité |
+| Verbes de la journée appris au présent, comme des mots (`kandewwech`, `kanrje3`…) | deux verbes conjugués par unité ; le passé n'est pas présenté |
+| « se laver » dit avec la partie du corps (`kanghsel wejhi`) ; « se réveiller » en un seul verbe (`fa9`) | le « se » du français ne se traduit pas ici |
+| `3adatan` gardé avec une note visible | mot venu de l'arabe standard, un peu soigné ; `dima` suffit souvent |
+| Phrases d'écoute écartées quand la transcription ou la relecture laissait un doute | par exemple `hada ktab dyalha`, `kifach nbda?` |
+| Un exercice écrit n'est pas resservi s'il est la dernière phrase vue par l'une de ses cibles | la recette (critère 16-17) a montré le cas en ajoutant ces unités |

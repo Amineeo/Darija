@@ -59,7 +59,7 @@ const COMPRENDRE: readonly TypeExercice[] = ['carte', 'qcm', 'association', 'ana
 export const SONORES: readonly TypeExercice[] = ['ecoute', 'dictee', 'oral'];
 export const estProduction = (t: TypeExercice) => !COMPRENDRE.includes(t);
 
-function elementsDe(e: Exercice): ElementRef[] {
+export function elementsDe(e: Exercice): ElementRef[] {
   // Chaque paire est notée séparément : les éléments suivent l'ordre des paires.
   if (e.type === 'association') return e.paires.map((p) => ({ sorte: 'mot', id: p.mot_id, variante: 'dar_fr' }));
   return e.cibles.map((c): ElementRef => {
