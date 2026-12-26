@@ -19,6 +19,8 @@ export interface Quetes {
 /** Objectifs pour une séance de 10 minutes ; ils suivent la durée choisie. */
 const OBJECTIFS = { grammaire: 5, faible: 4, revisions: 8, etapes: 2, production: 5, combo: 6 } as const;
 const OBJECTIFS_SEMAINE = { jours: 5, grammaire: 35, production: 35 } as const;
+/** Dirhams gagnés, une seule fois par quête et par période. */
+export const GAINS = { jour: 10, semaine: 40 } as const;
 /** Fenêtre d'observation des points faibles. */
 const JOURS_OBSERVES = 14;
 const REPONSES_MIN = 3;
@@ -87,4 +89,34 @@ export function quetes(journal: readonly Evenement[], jour: string, contenu: Con
 
   const borner = (q: Quete): Quete => ({ ...q, valeur: Math.min(q.valeur, q.total) });
   return { jour: [grammaire, parcours, variable].map(borner), semaine: borner(hebdo) };
+}
+
+export type QueteReussie = Pick<Extract<Evenement, { type: 'quete' }>, 'periode' | 'date' | 'quete_id' | 'gain'>;
+export const cleQuete = (q: Pick<QueteReussie, 'periode' | 'date' | 'quete_id'>) => `${q.periode}|${q.date}|${q.quete_id}`;
+
+/**
+ * Quêtes réussies pas encore notées, de la dernière journée notée à aujourd'hui.
+ * La première fois, tout l'historique est repris : les quêtes d'avant les dirhams comptent aussi.
+ */
+export function quetesANoter(journal: readonly Evenement[], jour: string, contenu: Contenu): QueteReussie[] {
+  const notees = new Set<string>();
+  let depuis = '';
+  for (const e of journal) {
+    if (e.type !== 'quete') continue;
+    notees.add(cleQuete(e));
+    if (e.periode === 'jour' && e.date > depuis) depuis = e.date;
+  }
+  const actifs = [...msParJour(journal).keys()].filter((j) => j >= depuis && j <= jour).sort();
+  const sortie: QueteReussie[] = [];
+  for (const j of actifs) {
+    const q = quetes(journal, j, contenu);
+    const candidates = [...q.jour.map((x) => ({ x, periode: 'jour' as const, date: j })), { x: q.semaine, periode: 'semaine' as const, date: lundi(j) }];
+    for (const { x, periode, date } of candidates) {
+      const r = { periode, date, quete_id: x.id, gain: GAINS[periode] };
+      if (x.valeur < x.total || notees.has(cleQuete(r))) continue;
+      notees.add(cleQuete(r));
+      sortie.push(r);
+    }
+  }
+  return sortie;
 }

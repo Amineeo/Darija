@@ -17,6 +17,13 @@ import { Recherche } from '../ecrans/Recherche.tsx';
 import { Moi } from '../ecrans/Moi.tsx';
 import { Parcours } from '../ecrans/Parcours.tsx';
 import { Unite } from '../ecrans/Unite.tsx';
+import { lireDecor, type Decor } from '../donnees/suivi.ts';
+import { Badges } from '../ecrans/Badges.tsx';
+import { BilanDuMois } from '../ecrans/BilanMois.tsx';
+import { Carnet } from '../ecrans/Carnet.tsx';
+import { Decors } from '../ecrans/Decors.tsx';
+import { Positionnement } from '../ecrans/Positionnement.tsx';
+import { Statistiques } from '../ecrans/Statistiques.tsx';
 import type { Reglages } from '../schemas/index.ts';
 import { ContexteOutils, type Outils } from './contexte.ts';
 import { Etat } from './composants/Structure.tsx';
@@ -28,6 +35,8 @@ function abonner(rappel: () => void) {
   return () => window.removeEventListener('hashchange', rappel);
 }
 const ECHELLES = { normale: '1', grande: '1.12', tres_grande: '1.25' } as const;
+
+const DECOR_DEFAUT: Decor = { theme: 'medina', motif: 'etoiles' };
 
 function appliquer(r: Reglages) {
   const html = document.documentElement;
@@ -55,6 +64,12 @@ function ecran(route: string) {
     case '#/parcours': return <Parcours />;
     case '#/atelier': return <Atelier />;
     case '#/cahier': return <Cahier />;
+    case '#/badges': return <Badges />;
+    case '#/bilan-mois': return <BilanDuMois />;
+    case '#/carnet': return <Carnet />;
+    case '#/decors': return <Decors />;
+    case '#/positionnement': return <Positionnement />;
+    case '#/statistiques': return <Statistiques />;
     case '#/moi': return <Moi />;
     default: return null;
   }
@@ -65,6 +80,12 @@ export function Application({ base, ctx, contenu }: { base: BaseDarija; ctx: Con
   const route = useSyncExternalStore(abonner, () => window.location.hash);
   const [reglages, setReglages] = useState<Reglages | 'erreur' | null>(null);
 
+  const [decor, setDecor] = useState<Decor>(DECOR_DEFAUT);
+  // Un décor illisible n'empêche jamais d'étudier.
+  const redecorer = useCallback(() => lireDecor(base).then((d) => {
+    document.documentElement.dataset.decor = d.theme;
+    setDecor((actuel) => (actuel.theme === d.theme && actuel.motif === d.motif ? actuel : d));
+  }, () => undefined), [base]);
   const recevoir = useCallback((r: Reglages) => {
     appliquer(r);
     setReglages(r);
@@ -73,15 +94,16 @@ export function Application({ base, ctx, contenu }: { base: BaseDarija; ctx: Con
   // Relus à chaque écran : une restauration peut les avoir remplacés.
   useEffect(() => {
     void lire();
+    void redecorer();
     window.scrollTo(0, 0);
-  }, [lire, route]);
+  }, [lire, redecorer, route]);
 
   const outils = useMemo<Outils | null>(
     () =>
       reglages === null || reglages === 'erreur'
         ? null
-        : { base, ctx, contenu, reglages, regler: (c) => void modifierReglages(base, ctx, c).then(recevoir, () => setReglages('erreur')) },
-    [base, ctx, contenu, reglages, recevoir],
+        : { base, ctx, contenu, reglages, decor, redecorer, regler: (c) => void modifierReglages(base, ctx, c).then(recevoir, () => setReglages('erreur')) },
+    [base, ctx, contenu, reglages, decor, redecorer, recevoir],
   );
 
   if (route === '#/composants') return <Suspense fallback={null}><Composants /></Suspense>;

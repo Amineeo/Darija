@@ -17,5 +17,9 @@ const branches = (grand: number, petit: number) =>
   `M${Array.from({ length: 16 }, (_, k) => point(k % 2 === 0 ? grand : petit, -Math.PI / 2 + (k * Math.PI) / 8)).join('L')}Z`;
 
 export const CENTRE = branches(COEUR, INTERIEUR * 0.36);
+/** Autres motifs du bandeau, pour la même maille de 200. */
+export const LOSANGES = { fond: 'M0-92L92 0L0 92L-92 0Z', coeur: 'M0-42L42 0L0 42L-42 0Z' } as const;
+export const ECAILLES = { fond: 'M-96-40A96 96 0 0 1 96-40L0 88Z', coeur: 'M-44-30A44 44 0 0 1 44-30L0 28Z' } as const;
+export const VAGUES = { fond: 'M-100-10C-66-70-33-70 0-10S66 50 100-10V40C66 100 33 100 0 40S-66-20-100 40Z', coeur: 'M0-88L16-72L0-56L-16-72Z' } as const;
 /** Étoile pleine du motif répété, pour une maille de 200. */
 export const ETOILE_MOTIF = branches(RAYON - 4, INTERIEUR - 4);

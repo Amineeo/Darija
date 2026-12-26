@@ -25,6 +25,7 @@
   /* Surfaces et textes */
   --fond: light-dark(#eef3f1, #0c1614);
   --surface: light-dark(#ffffff, #152420);
+  --craie: light-dark(#ffffff, #dfe9e5);
   --encre: light-dark(#10231f, #eaf3ef);
   --doux: light-dark(#4d625c, #a2b8b0);
   --trait: light-dark(#cddad5, #2d413b);
@@ -62,6 +63,53 @@
 :root[data-theme='clair'] { color-scheme: light; }
 :root[data-theme='sombre'] { color-scheme: dark; }
 
+/* Décors choisis dans l'application : carreaux et fonds seulement. Les couleurs de grammaire et d'action ne changent jamais. */
+[data-decor='medina'] {
+  --surface: light-dark(#ffffff, #152420);
+  --trait: light-dark(#cddad5, #2d413b);
+  --vide: light-dark(#dbe5e1, #22352f);
+  --fond: light-dark(#eef3f1, #0c1614);
+  --vert: light-dark(#0b5d4b, #2f9a7d);
+  --bleu: light-dark(#2157a8, #4c86d8);
+  --soleil: #f4b93a;
+}
+[data-decor='majorelle'] {
+  --fond: light-dark(#eef1f8, #0d1220);
+  --surface: light-dark(#ffffff, #161d31);
+  --trait: light-dark(#cfd6e6, #2f3a57);
+  --vert: light-dark(#2a3fa5, #6279e6);
+  --bleu: light-dark(#0f7c86, #2ba3ae);
+  --soleil: #f6cf3b;
+  --vide: light-dark(#dbe0ee, #232c46);
+}
+[data-decor='ocre'] {
+  --fond: light-dark(#f8f3ec, #18120d);
+  --surface: light-dark(#ffffff, #231b14);
+  --trait: light-dark(#ddd1c2, #44372c);
+  --vert: light-dark(#a8502a, #cf7a50);
+  --bleu: light-dark(#2f6d7a, #4f9aa8);
+  --soleil: #f2c14a;
+  --vide: light-dark(#eadfd3, #35291f);
+}
+[data-decor='menthe'] {
+  --fond: light-dark(#ebf6f0, #0a1713);
+  --surface: light-dark(#ffffff, #13251f);
+  --trait: light-dark(#c8dfd3, #2b4539);
+  --vert: light-dark(#12805c, #3fbd8e);
+  --bleu: light-dark(#5c8f2e, #8cc152);
+  --soleil: #f7d36a;
+  --vide: light-dark(#d5e8de, #1f362d);
+}
+[data-decor='nuit'] {
+  --fond: light-dark(#f1eff8, #0f0d1c);
+  --surface: light-dark(#ffffff, #1a1730);
+  --trait: light-dark(#d3cee3, #3a3458);
+  --vert: light-dark(#4a3a8c, #7b68d0);
+  --bleu: light-dark(#b0457f, #d977ab);
+  --soleil: #f2b84b;
+  --vide: light-dark(#e0dcee, #2a2540);
+}
+
 /* Les valeurs par défaut de Tailwind sont retirées : seules celles-ci existent. */
 @theme inline {
   --color-*: initial;
@@ -74,6 +122,7 @@
 
   --color-fond: var(--fond);
   --color-surface: var(--surface);
+  --color-craie: var(--craie);
   --color-encre: var(--encre);
   --color-doux: var(--doux);
   --color-trait: var(--trait);

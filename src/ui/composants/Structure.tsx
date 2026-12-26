@@ -2,6 +2,7 @@ import type { ReactNode } from 'react';
 import type { EtatUnite } from '../../domaine/parcours.ts';
 import { Bouton } from './Bouton.tsx';
 import { Icone, type NomIcone } from './Icone.tsx';
+import { Etoiles } from './Etoiles.tsx';
 import { Zellige } from './Zellige.tsx';
 
 export function Carte({ children, className = '' }: { children: ReactNode; className?: string }) {
@@ -77,7 +78,7 @@ export function Etat({ type, titre, detail, action, onAction }: { type: 'chargem
   );
 }
 
-export interface UniteChemin { id: string; nom: string; note: string; etat: EtatUnite; carreaux: number }
+export interface UniteChemin { id: string; nom: string; note: string; etat: EtatUnite; carreaux: number; /** Maîtrise, de 1 à 5 ; 0 : leçons à finir. */ etoiles?: number }
 
 /** Chemin illustré du Parcours. Les étoiles alternent de gauche à droite. */
 export function Chemin({ unites, onOuvrir }: { unites: readonly UniteChemin[]; onOuvrir: (id: string) => void }) {
@@ -106,6 +107,7 @@ export function Chemin({ unites, onOuvrir }: { unites: readonly UniteChemin[]; o
                     {u.etat === 'verrouillee' && <Icone nom="verrou" taille="petite" />}
                     {u.note}
                   </span>
+                  {u.etoiles ? <Etoiles nombre={u.etoiles} /> : null}
                 </span>
               </button>
             </li>

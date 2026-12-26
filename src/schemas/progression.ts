@@ -82,6 +82,8 @@ export const Reglages = z
 /** Une étape de leçon peut demander de lire un dialogue entier. */
 export const DUREE_ETAPE_MAX_MS = 180_000;
 export const DUREE_SITUATION_MAX_MS = 600_000;
+export const DUREE_POSITIONNEMENT_MAX_MS = 1_800_000;
+const IdArticle = z.string().regex(/^(theme|motif|tampon)-[a-z]+$/);
 
 /** Les cinq rubriques du bilan d'unité. */
 export const COMPETENCES = ['comprendre', 'vocabulaire', 'grammaire', 'conjugaison', 'exprimer'] as const;
@@ -168,23 +170,65 @@ export const Evenement = z.discriminatedUnion('type', [
   z
     .object({ ...base, type: z.literal('oral'), seance_id: z.string().min(1), phrase_id: IdContenu, reussi: z.boolean(), duree_ms: z.int().min(0).max(DUREE_MAX_MS) })
     .strict(),
+  /** Quête réussie. Le gain est noté : un contenu ou un barème qui change ne reprend jamais des dirhams. */
+  z.object({ ...base, type: z.literal('quete'), periode: z.enum(['jour', 'semaine']), date: Jour, quete_id: z.string().min(1), gain: z.int().positive() }).strict(),
+  /** Décor acheté. Le prix payé est noté, pour la même raison. */
+  z.object({ ...base, type: z.literal('achat'), article: IdArticle, prix: z.int().positive() }).strict(),
+  /** Décor choisi parmi ceux que l'on possède. */
+  z.object({ ...base, type: z.literal('decor'), genre: z.enum(['theme', 'motif']), article: IdArticle }).strict(),
+  /** Test de positionnement terminé : unités ouvertes. Aucune carte n'en dépend. */
+  z
+    .object({ ...base, type: z.literal('positionnement'), seance_id: z.string().min(1), unites: z.array(IdUnite), ...Compte, duree_ms: z.int().min(0).max(DUREE_POSITIONNEMENT_MAX_MS) })
+    .strict()
+    .refine((t) => t.justes <= t.total, { message: 'plus de bonnes réponses que de questions' }),
+  /** Bilan des 30 jours consulté ; `jour` ferme la période. Ses chiffres se recalculent. */
+  z.object({ ...base, type: z.literal('bilan_mois'), jour: Jour }).strict(),
   z.object({ ...base, type: z.literal('annulation'), reponse_id: z.string().min(1) }).strict(),
   z.object({ ...base, type: z.literal('reglages'), reglages: Reglages }).strict(),
 ]);
 
-/** 2 : bilans d'unité et défis (Phase 4). 3 : lectures, demandes et erreurs signalées (Phase 6). 4 : oral (Phase 7). Les versions précédentes se lisent telles quelles. */
-export const VERSION_SAUVEGARDE = 4;
+/** 2 : bilans d'unité et défis (Phase 4). 3 : lectures, demandes et erreurs signalées (Phase 6). 4 : oral (Phase 7). 5 : quêtes, achats, décors, positionnement et bilans du mois (Phase 8). Les versions précédentes se lisent telles quelles. */
+export const VERSION_SAUVEGARDE = 5;
 /** Les cartes n'y figurent pas : elles se reconstituent exactement depuis le journal. */
 export const Sauvegarde = z
   .object({
     application: z.literal('darija'),
-    schema_version: z.union([z.literal(1), z.literal(2), z.literal(3), z.literal(VERSION_SAUVEGARDE)]),
+    schema_version: z.union([z.literal(1), z.literal(2), z.literal(3), z.literal(4), z.literal(VERSION_SAUVEGARDE)]),
     exporte_le: Instant,
     reglages: Reglages,
     journal: z.array(Evenement),
   })
   .strict();
 
+/** 1 : première version de l'export d'analyse. */
+export const VERSION_PROGRESSION = 1;
+export const JOURS_PROGRESSION = 60;
+/** Données d'analyse pour `/bilan-progression` : synthèses sur tout l'historique, journal des 60 derniers jours. */
+export const Progression = z
+  .object({
+    application: z.literal('darija-progression'),
+    schema_version: z.literal(VERSION_PROGRESSION),
+    exporte_le: Instant,
+    fuseau: Fuseau,
+    reglages: Reglages,
+    synthese: z
+      .object({
+        jours_etudies: z.int().min(0),
+        minutes: z.int().min(0),
+        serie: z.int().min(0),
+        points: z.int().min(0),
+        unites_reussies: z.array(IdUnite),
+        lecons_terminees: z.int().min(0),
+        mots: z.object({ a_decouvrir: z.int().min(0), apprentissage: z.int().min(0), fragiles: z.int().min(0), solides: z.int().min(0), connus: z.int().min(0) }).strict(),
+        /** Révisions attendues chacun des 14 prochains jours. */
+        charge: z.array(z.int().min(0)),
+      })
+      .strict(),
+    journal: z.array(Evenement),
+  })
+  .strict();
+
+export type Progression = z.infer<typeof Progression>;
 export type ElementRef = z.infer<typeof ElementRef>;
 export type EtatCarte = z.infer<typeof EtatCarte>;
 export type Resultat = z.infer<typeof Resultat>;

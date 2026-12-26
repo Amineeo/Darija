@@ -5,17 +5,22 @@ import { secondesParRevision, type FileDuJour } from '../domaine/file.ts';
 import { creerHasard } from '../domaine/hasard.ts';
 import { demandesEnAttente, reponsesActives, type ReponseDonnee } from '../domaine/journal.ts';
 import type { Matiere } from '../domaine/matiere.ts';
+import { joursAvantBilan } from '../domaine/mois.ts';
 import { erreursARevoir, etapeFinale, suivreUnites, uniteCourante, type UniteSuivie } from '../domaine/parcours.ts';
 import { cleElement } from '../domaine/planificateur.ts';
+import { commencerTest, noterTest, questionsBloc, tailleBloc, unitesAcquises, unitesATester } from '../domaine/positionnement.ts';
+import { badges, nouveauxPaliers, type Badge } from '../domaine/badges.ts';
+import { niveauDe, type NiveauJoueur } from '../domaine/niveaux.ts';
 import { quetes, type Quetes } from '../domaine/quetes.ts';
 import { bilanSeance, motsDecouverts, points, reussie, serie, total, type BilanSeance, type Serie } from '../domaine/recompenses.ts';
 import { avancer, chronometrer, composerActivites, composerCiblee, pardonner, remedier, retirerSons, VERSION_SEANCE, type Activite, type Repere, type Seance } from '../domaine/seance.ts';
 import { jourEtude } from '../domaine/temps.ts';
 import { sauvegardeConseillee } from '../domaine/sauvegarde.ts';
-import { DUREE_ETAPE_MAX_MS, DUREE_MAX_MS, DUREE_SITUATION_MAX_MS, type ElementRef, type Reglages, type Reponse, type TestFait } from '../schemas/index.ts';
+import { DUREE_ETAPE_MAX_MS, DUREE_MAX_MS, DUREE_POSITIONNEMENT_MAX_MS, DUREE_SITUATION_MAX_MS, type ElementRef, type Evenement, type Reglages, type Reponse, type TestFait } from '../schemas/index.ts';
 import { versLigne, type BaseDarija } from './base.ts';
 import type { Contexte } from './contexte.ts';
 import { annulerDerniereReponse, enregistrerReponse, lireFile, lireJournal, lireReglages, matieresPassees } from './progression.ts';
+import { validerQuetes } from './quetes.ts';
 
 /** Séance interrompue, ou null. Une séance d'une ancienne version de l'application est ignorée. */
 export async function seanceEnCours(base: BaseDarija): Promise<Seance | null> {
@@ -51,6 +56,10 @@ export interface Situation {
   dues: number;
   dispenses: ReadonlySet<string>;
   quetes: Quetes;
+  /** Le test de positionnement a de quoi chercher. */
+  positionnement: boolean;
+  /** Jours avant le bilan du mois ; 0 : il est prêt. */
+  avantBilan: number | null;
 }
 
 export async function lireSituation(base: BaseDarija, ctx: Contexte, contenu: Contenu): Promise<Situation> {
@@ -85,6 +94,8 @@ export async function lireSituation(base: BaseDarija, ctx: Contexte, contenu: Co
     finale: lecon ? null : etapeFinale(unite),
     dues: file.apprentissage.length + file.revisions.length + file.nouveaux.filter((e) => e.variante === 'fr_dar' || dispenses.has(cleElement(e))).length,
     quetes: quetes(journal, jour, contenu),
+    positionnement: tailleBloc(unitesATester(contenu, a).length) !== null,
+    avantBilan: joursAvantBilan(journal, jour),
     serie: serie(journal, jour),
     points: total(points(journal)),
     sauvegarde: sauvegardeConseillee(journal.filter((e) => e.instant > depuis)),
@@ -303,8 +314,75 @@ export async function contester(base: BaseDarija, ctx: Contexte, s: Seance, donn
   });
 }
 
-export async function lireBilan(base: BaseDarija, ctx: Contexte, contenu: Contenu, s: Seance): Promise<{ bilan: BilanSeance; serie: Serie; quetes: Quetes }> {
+export interface FinSeance {
+  bilan: BilanSeance;
+  serie: Serie;
+  quetes: Quetes;
+  /** Dirhams gagnés depuis le début de la séance. */
+  dirhams: number;
+  niveau: NiveauJoueur;
+  /** Le niveau vient d'être atteint. */
+  monte: boolean;
+  badges: Badge[];
+}
+
+export async function lireBilan(base: BaseDarija, ctx: Contexte, contenu: Contenu, s: Seance): Promise<FinSeance> {
+  await validerQuetes(base, ctx, contenu);
   const journal = await lireJournal(base);
   const jour = jourEtude(ctx.maintenant(), ctx.fuseau());
-  return { bilan: bilanSeance(journal, s.id), serie: serie(journal, jour), quetes: quetes(journal, jour, contenu) };
+  const pts = points(journal);
+  const apres = total(pts);
+  const gagnes = journal.reduce((n, e) => n + ('seance_id' in e && e.seance_id === s.id ? (pts.get(e.id) ?? 0) : 0), 0);
+  const niveau = niveauDe(apres);
+  const ancien = journal.filter((e) => e.instant < s.debut);
+  const badgesDe = (j: Evenement[]) => badges(j, suivreUnites(contenu, avancement(j)), jour);
+  return {
+    bilan: bilanSeance(journal, s.id), serie: serie(journal, jour), quetes: quetes(journal, jour, contenu),
+    dirhams: journal.reduce((n, e) => n + (e.type === 'quete' && e.instant >= s.debut ? e.gain : 0), 0),
+    niveau, monte: niveauDe(apres - gagnes).niveau < niveau.niveau,
+    badges: nouveauxPaliers(badgesDe(ancien), badgesDe(journal)),
+  };
+}
+
+/** Test de positionnement ; null s'il reste trop peu d'unités à ouvrir. */
+export async function commencerPositionnement(base: BaseDarija, ctx: Contexte, contenu: Contenu): Promise<Seance | null> {
+  const debut = ctx.maintenant();
+  const test = commencerTest(unitesATester(contenu, avancement(await lireJournal(base))));
+  if (!test) return null;
+  return ouvrir(base, ctx, { debut, genre: 'positionnement', test, activites: questionsBloc(contenu, test, creerHasard(Date.parse(debut)), new Set()).map(simple) });
+}
+
+/** Réponse du test : gardée dans la séance seulement, sans toucher au journal ni aux cartes. */
+export async function repondreTest(base: BaseDarija, ctx: Contexte, contenu: Contenu, s: Seance, juste: boolean, duree_ms: number): Promise<Seance> {
+  if (!s.test) return s;
+  const { test, suite } = noterTest(s.test, juste);
+  const vues = clesBilan(s.activites.flatMap((a) => (a.type === 'epreuve' ? [a.epreuve] : [])));
+  const bloc = suite === 'bloc' ? questionsBloc(contenu, test, creerHasard(Date.parse(ctx.maintenant())), vues).map(simple) : [];
+  const seance: Seance = { ...s, test, position: s.position + 1, ms_ecrans: s.ms_ecrans + Math.min(DUREE_MAX_MS, Math.max(0, duree_ms)), activites: [...s.activites, ...bloc] };
+  await base.seances.put(seance);
+  return seance;
+}
+
+/** Ouvre les unités acquises, une seule fois : rouvrir l'écran de résultat n'écrit rien de plus. */
+export async function terminerPositionnement(base: BaseDarija, ctx: Contexte, s: Seance): Promise<string[]> {
+  const { test } = s;
+  if (!test) return [];
+  const id = `positionnement-${s.id}`;
+  await base.transaction('rw', base.journal, async () => {
+    if (await base.journal.where('id').equals(id).first()) return;
+    await base.journal.add(versLigne({
+      type: 'positionnement', id, instant: ctx.maintenant(), fuseau: ctx.fuseau(), seance_id: s.id, unites: unitesAcquises(test), justes: test.justes, total: test.total, duree_ms: Math.min(DUREE_POSITIONNEMENT_MAX_MS, Math.round(s.ms_ecrans)),
+    }));
+  });
+  return unitesAcquises(test);
+}
+
+const EXERCICES_RENFORT = 12;
+/** Séance ciblée sur des éléments choisis : ceux qui faiblissent dans une unité, ou les priorités du bilan. */
+export async function commencerRenfort(base: BaseDarija, ctx: Contexte, contenu: Contenu, elements: readonly ElementRef[], unite_id?: string): Promise<Seance | null> {
+  const debut = ctx.maintenant();
+  const vus = connus(contenu, avancement(await lireJournal(base)));
+  const cibles = elements.filter((e) => disponible(contenu, e)).slice(0, EXERCICES_RENFORT);
+  const activites = composerCiblee(contenu, vus, cibles, EXERCICES_RENFORT, await lirePassees(base, cibles), creerHasard(Date.parse(debut)));
+  return ouvrir(base, ctx, { debut, genre: 'ciblee', activites, ...(unite_id ? { unite_id } : {}) });
 }

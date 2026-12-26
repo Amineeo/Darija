@@ -113,7 +113,7 @@ export interface Avancement {
   terminees: ReadonlySet<string>;
   /** Étapes faites d'une leçon encore ouverte, par identifiant de leçon. */
   etapes: ReadonlyMap<string, ReadonlySet<number>>;
-  /** Unités dont le bilan a été réussi au moins une fois. */
+  /** Unités dont le bilan a été réussi au moins une fois, ou que le test de positionnement a ouvertes. */
   reussies: ReadonlySet<string>;
   /** Mises en situation menées à une fin réussie. */
   defis: ReadonlySet<string>;
@@ -130,6 +130,7 @@ export function avancement(journal: readonly Evenement[]): Avancement {
   const defis = new Set<string>();
   for (const e of journal) {
     if (e.type === 'test' && estReussi(e)) reussies.add(e.unite_id);
+    if (e.type === 'positionnement') for (const id of e.unites) reussies.add(id);
     if (e.type === 'situation' && e.reussie) defis.add(e.situation_id);
     if (e.type !== 'etape') continue;
     if (e.fin) terminees.add(e.lecon_id);

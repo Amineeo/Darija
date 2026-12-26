@@ -3,6 +3,8 @@ import { expliquerSuspension } from '../domaine/file.ts';
 import { MS_JOUR_VALIDE } from '../domaine/recompenses.ts';
 import { commencerBilan, commencerDefi, commencerSeance, lireSituation, type Situation } from '../donnees/seances.ts';
 import { demanderStockagePersistant } from '../donnees/fichiers.ts';
+import { validerQuetes } from '../donnees/quetes.ts';
+import { GAINS } from '../domaine/quetes.ts';
 import { estJouable, telechargerSons, useSons } from '../donnees/sons.ts';
 import { useEtatPwa } from '../pwa/etat.ts';
 import { typographier } from '../domaine/phrase.ts';
@@ -32,7 +34,7 @@ export function Aujourdhui() {
   const [occupe, setOccupe] = useState(false);
   const [vide, setVide] = useState(false);
 
-  const lire = useCallback(() => lireSituation(base, ctx, contenu).then(setS, () => setS('erreur')), [base, ctx, contenu]);
+  const lire = useCallback(() => validerQuetes(base, ctx, contenu).then(() => lireSituation(base, ctx, contenu)).then(setS, () => setS('erreur')), [base, ctx, contenu]);
   // Le quota réglé change ce qui est proposé.
   useEffect(() => void lire(), [lire, reglages]);
 
@@ -125,6 +127,9 @@ export function Aujourdhui() {
         </Carte>
       )}
 
+      {s.elements === 0 && s.positionnement && !enCours && <a href="#/positionnement" className="flex min-h-14 items-center gap-3 rounded-moyen border-2 border-contour bg-surface px-4 font-semibold"><span className="text-action"><Icone nom="boussole" /></span>J’ai déjà des bases : me situer</a>}
+      {s.avantBilan === 0 && <a href="#/bilan-mois" className="flex min-h-14 items-center gap-3 rounded-moyen border-2 border-contour bg-surface px-4 font-semibold"><span className="text-action"><Icone nom="mois" /></span>Ton bilan des 30 jours est prêt</a>}
+
       <div>
         <p className="font-semibold">{dues > 0 ? `${pluriel(dues, 'élément')} à réviser` : 'Aucune révision en attente'}</p>
         <p className="text-doux">
@@ -137,9 +142,9 @@ export function Aujourdhui() {
 
       <section>
         <h2 className="text-titre3 font-bold">Quêtes du jour</h2>
-        {s.quetes.jour.map((q) => <Quete key={q.id} texte={typographier(q.texte)} valeur={q.valeur} total={q.total} />)}
+        {s.quetes.jour.map((q) => <Quete key={q.id} texte={typographier(q.texte)} valeur={q.valeur} total={q.total} gain={GAINS.jour} />)}
         <h2 className="mt-3 text-titre3 font-bold">Cette semaine</h2>
-        <Quete texte={typographier(s.quetes.semaine.texte)} valeur={s.quetes.semaine.valeur} total={s.quetes.semaine.total} />
+        <Quete texte={typographier(s.quetes.semaine.texte)} valeur={s.quetes.semaine.valeur} total={s.quetes.semaine.total} gain={GAINS.semaine} />
       </section>
 
       {!enCours && (

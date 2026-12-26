@@ -7,6 +7,7 @@ import { Releve } from '../ui/composants/Progres.tsx';
 import { Interrupteur, Segments } from '../ui/composants/Saisies.tsx';
 import { Carte } from '../ui/composants/Structure.tsx';
 import { useOutils } from '../ui/contexte.ts';
+import { Dirhams, LienListe, Niveau, pluriel, useRecompenses } from './suivi.tsx';
 
 function Reglage<C extends keyof Reglages>({ cle, nom, detail, options }: { cle: C; nom: string; detail?: string; options: readonly { valeur: Reglages[C] & (string | number); texte: string }[] }) {
   const { reglages, regler } = useOutils();
@@ -23,6 +24,8 @@ const nombres = (liste: readonly number[], suffixe = '') => liste.map((valeur) =
 export function Moi() {
   const { base, ctx, contenu, reglages, regler } = useOutils();
   const [s, setS] = useState<Situation | null>(null);
+  const { lu } = useRecompenses();
+  const r = lu === 'erreur' ? null : lu;
   useEffect(() => {
     // En cas d'échec, les réglages restent utilisables : seul le relevé manque.
     void lireSituation(base, ctx, contenu).then(setS, () => undefined);
@@ -30,6 +33,20 @@ export function Moi() {
 
   return (
     <Cadre onglet="moi" titre="Moi">
+      {lu === null && <div data-attente className="h-48 rounded-carte bg-surface" />}
+      {r && (
+        <Carte>
+          <Niveau niveau={r.niveau} />
+          <div className="mt-3"><Dirhams nombre={r.bourse.solde} /></div>
+        </Carte>
+      )}
+      <nav aria-label="Mon suivi" className="divide-y divide-trait">
+        <LienListe route="#/statistiques" icone="statistiques" nom="Statistiques" detail="Mots connus, souvenir, points faibles" />
+        <LienListe route="#/bilan-mois" icone="mois" nom="Bilan du mois" detail={s?.avantBilan === 0 ? 'Prêt à lire' : 'Compétences, priorités et export'} />
+        <LienListe route="#/badges" icone="badge" nom="Badges et records" {...(r ? { detail: pluriel([...r.badges.transversaux, ...r.badges.unites].filter((b) => b.rang > 0).length, 'badge') } : {})} />
+        <LienListe route="#/carnet" icone="carnet" nom="Carnet de voyage" detail="Étapes, souvenirs et tampons" />
+        <LienListe route="#/decors" icone="decor" nom="Décors" detail="Couleurs, motifs et tampons" />
+      </nav>
       {s && (
         <Carte>
           <Releve

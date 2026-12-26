@@ -65,7 +65,7 @@ export function msParJour(journal: readonly Evenement[]): Map<string, number> {
   const parJour = new Map<string, number>();
   const actives = new Set(reponsesActives(journal).map((r) => r.id));
   for (const e of journal) {
-    if (e.type !== 'etape' && e.type !== 'situation' && e.type !== 'lecture' && e.type !== 'oral' && !(e.type === 'reponse' && actives.has(e.id))) continue;
+    if (e.type !== 'etape' && e.type !== 'situation' && e.type !== 'lecture' && e.type !== 'oral' && e.type !== 'positionnement' && !(e.type === 'reponse' && actives.has(e.id))) continue;
     const jour = jourEtude(e.instant, e.fuseau);
     parJour.set(jour, (parJour.get(jour) ?? 0) + e.duree_ms);
   }

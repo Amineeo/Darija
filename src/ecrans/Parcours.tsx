@@ -2,7 +2,11 @@ import { useEffect, useState } from 'react';
 import { ETAPES_VOYAGE } from '../schemas/index.ts';
 import type { UniteSuivie } from '../domaine/parcours.ts';
 import { typographier } from '../domaine/phrase.ts';
+import type { EtoilesUnite } from '../domaine/etoiles.ts';
 import { lireSituation } from '../donnees/seances.ts';
+import { lireRecompenses } from '../donnees/suivi.ts';
+import { Paysage } from '../ui/composants/Voyage.tsx';
+import { Icone } from '../ui/composants/Icone.tsx';
 import { Cadre } from '../ui/Cadre.tsx';
 import { Bouton, BoutonIcone } from '../ui/composants/Bouton.tsx';
 import { Chemin, Etat } from '../ui/composants/Structure.tsx';
@@ -19,19 +23,20 @@ function note(u: UniteSuivie, precedente: UniteSuivie | undefined): string {
 }
 
 export function Parcours() {
-  const { base, ctx, contenu } = useOutils();
-  const [unites, setUnites] = useState<UniteSuivie[] | 'erreur' | null>(null);
+  const { base, ctx, contenu, decor } = useOutils();
+  const [lu, setLu] = useState<{ unites: UniteSuivie[]; etoiles: ReadonlyMap<string, EtoilesUnite>; positionnement: boolean } | 'erreur' | null>(null);
   const [etape, setEtape] = useState<number | null>(null);
   useEffect(() => {
-    void lireSituation(base, ctx, contenu).then((s) => setUnites(s.unites), () => setUnites('erreur'));
+    void Promise.all([lireSituation(base, ctx, contenu), lireRecompenses(base, ctx, contenu)]).then(([s, r]) => setLu({ unites: s.unites, etoiles: r.etoiles, positionnement: s.positionnement }), () => setLu('erreur'));
   }, [base, ctx, contenu]);
 
-  if (unites === null) return <Cadre onglet="parcours" titre="Parcours"><Etat type="chargement" titre="Préparation" /></Cadre>;
-  if (unites === 'erreur') return <Cadre onglet="parcours" titre="Parcours"><Etat type="erreur" titre="Parcours illisible" detail="Ta progression n’a pas changé." action="Réessayer" onAction={() => window.location.reload()} /></Cadre>;
+  if (lu === null) return <Cadre onglet="parcours" titre="Parcours"><Etat type="chargement" titre="Préparation" /></Cadre>;
+  if (lu === 'erreur') return <Cadre onglet="parcours" titre="Parcours"><Etat type="erreur" titre="Parcours illisible" detail="Ta progression n’a pas changé." action="Réessayer" onAction={() => window.location.reload()} /></Cadre>;
 
+  const { unites, etoiles, positionnement } = lu;
   const ici = unites.find((u) => u.etat === 'encours') ?? unites.findLast((u) => u.etat === 'terminee') ?? unites[0];
   const rang = etape ?? ETAPES_VOYAGE.findIndex((e) => e === ici?.entree.etape);
-  const nom = ETAPES_VOYAGE[rang];
+  const nom = ETAPES_VOYAGE[rang] ?? ETAPES_VOYAGE[0];
   const visibles = unites.filter((u) => u.entree.etape === nom);
   return (
     <Cadre onglet="parcours" titre="Parcours">
@@ -41,9 +46,11 @@ export function Parcours() {
         <Bouton variante="secondaire" icone="notions" onClick={() => { window.location.hash = '#/notions'; }}>Notions</Bouton>
         <Bouton variante="secondaire" icone="chercher" onClick={() => { window.location.hash = '#/recherche'; }}>Chercher</Bouton>
       </div>
+      {positionnement && <a href="#/positionnement" className="flex min-h-11 items-center gap-2 font-semibold text-action"><Icone nom="boussole" taille="petite" /><span className="underline">Me situer avec un test</span></a>}
       <section aria-label={`Étape ${nom}`}>
         <div className="overflow-hidden rounded-carte bg-surface">
-          <BandeauZellige className="h-14" />
+          <Paysage etape={nom} />
+          <BandeauZellige motif={decor.motif} className="h-7" />
           <div className="flex items-center justify-between p-2">
             <BoutonIcone icone="precedent" nom="Étape précédente" disabled={rang === 0} onClick={() => setEtape(rang - 1)} />
             <div className="text-center">
@@ -56,7 +63,7 @@ export function Parcours() {
         <div className="mt-4">
           <Chemin
             onOuvrir={(id) => { window.location.hash = `#/unite/${id}`; }}
-            unites={visibles.map((u) => ({ id: u.entree.id, nom: typographier(u.entree.titre), note: note(u, unites[unites.indexOf(u) - 1]), etat: u.etat, carreaux: u.carreaux }))}
+            unites={visibles.map((u) => ({ id: u.entree.id, nom: typographier(u.entree.titre), note: note(u, unites[unites.indexOf(u) - 1]), etat: u.etat, carreaux: u.carreaux, etoiles: etoiles.get(u.entree.id)?.nombre ?? 0 }))}
           />
         </div>
       </section>

@@ -1,5 +1,6 @@
 import { useId } from 'react';
-import { CARREAUX, CENTRE, ETOILE_MOTIF } from '../../domaine/zellige.ts';
+import type { Motif } from '../../domaine/boutique.ts';
+import { CARREAUX, CENTRE, ECAILLES, ETOILE_MOTIF, LOSANGES, VAGUES } from '../../domaine/zellige.ts';
 
 interface Props {
   /** Carreaux posés, de 0 à 8. */
@@ -29,16 +30,18 @@ export function Zellige({ poses, eteint = false, anime = false, className = '' }
   );
 }
 
+const MOTIFS: Record<Motif, { fond: string; coeur: string }> = { etoiles: { fond: ETOILE_MOTIF, coeur: CENTRE }, losanges: LOSANGES, ecailles: ECAILLES, vagues: VAGUES };
+
 /** Bandeau de zellige répété, réservé aux en-têtes d'étape. */
-export function BandeauZellige({ className = '' }: { className?: string }) {
+export function BandeauZellige({ motif = 'etoiles', className = '' }: { motif?: Motif; className?: string }) {
   const id = useId();
   return (
     <svg aria-hidden="true" className={`block w-full bg-vert ${className}`}>
       <defs>
         <pattern id={id} width="56" height="56" patternUnits="userSpaceOnUse">
           <g transform="translate(28 28) scale(0.28)">
-            <path d={ETOILE_MOTIF} className="fill-bleu" />
-            <path d={CENTRE} className="fill-soleil" />
+            <path d={MOTIFS[motif].fond} className="fill-bleu" />
+            <path d={MOTIFS[motif].coeur} className="fill-soleil" />
           </g>
         </pattern>
       </defs>

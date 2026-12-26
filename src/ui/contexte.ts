@@ -2,6 +2,7 @@ import { createContext, useContext } from 'react';
 import type { Contenu } from '../domaine/contenu.ts';
 import type { BaseDarija } from '../donnees/base.ts';
 import type { Contexte } from '../donnees/contexte.ts';
+import type { Decor } from '../donnees/suivi.ts';
 import type { Reglages } from '../schemas/index.ts';
 
 export interface Outils {
@@ -9,6 +10,9 @@ export interface Outils {
   ctx: Contexte;
   contenu: Contenu;
   reglages: Reglages;
+  decor: Decor;
+  /** Relit le décor après un achat ou un choix. */
+  redecorer: () => Promise<void>;
   regler: (changement: Partial<Reglages>) => void;
 }
 export const ContexteOutils = createContext<Outils | null>(null);

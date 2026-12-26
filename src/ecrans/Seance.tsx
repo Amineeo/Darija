@@ -3,10 +3,11 @@ import { connus, type Avancement, type Contenu } from '../domaine/contenu.ts';
 import type { ReponseDonnee } from '../domaine/journal.ts';
 import { estFinie, type Activite, type Seance } from '../domaine/seance.ts';
 import { typographier } from '../domaine/phrase.ts';
+import { questionsMax } from '../domaine/positionnement.ts';
 import { diagnostiquer } from '../domaine/diagnostic.ts';
-import type { Quetes } from '../domaine/quetes.ts';
-import type { BilanSeance, Serie as EtatSerie } from '../domaine/recompenses.ts';
-import { abandonnerSeance, adapterSons, contester, lireBilan, lireSituation, noterOral, passerEcran, repondre, seanceEnCours } from '../donnees/seances.ts';
+import type { BilanSeance } from '../domaine/recompenses.ts';
+import { GAINS } from '../domaine/quetes.ts';
+import { abandonnerSeance, adapterSons, contester, lireBilan, lireSituation, noterOral, passerEcran, repondre, repondreTest, seanceEnCours, type FinSeance } from '../donnees/seances.ts';
 import { estJouable } from '../donnees/sons.ts';
 import type { ElementRef, NatureErreur, Resultat } from '../schemas/index.ts';
 import { Bouton, BoutonIcone } from '../ui/composants/Bouton.tsx';
@@ -23,7 +24,9 @@ import { jouerSon } from '../ui/sons.ts';
 import { JeuEpreuve, type Reponse } from './epreuves.tsx';
 import { ResultatBilan } from './Bilan.tsx';
 import { EcranLecon, Rappel } from './lecon.tsx';
+import { ResultatPositionnement } from './Positionnement.tsx';
 import { Scene } from './Scene.tsx';
+import { Dirhams } from './suivi.tsx';
 
 const accueil = () => { window.location.hash = '#/'; };
 const juste = (r: Resultat) => r === 'exact' || r === 'variante';
@@ -52,7 +55,7 @@ function Chrono({ restant, arrete }: { restant: number; arrete: boolean }) {
 
 function Fin({ seance }: { seance: Seance }) {
   const { base, ctx, contenu, reglages } = useOutils();
-  const [b, setB] = useState<{ bilan: BilanSeance; serie: EtatSerie; quetes: Quetes } | 'erreur' | null>(null);
+  const [b, setB] = useState<FinSeance | 'erreur' | null>(null);
   useEffect(() => {
     void lireBilan(base, ctx, contenu, seance).then(setB, () => setB('erreur'));
     jouerSon('fin', reglages.silencieux);
@@ -62,7 +65,7 @@ function Fin({ seance }: { seance: Seance }) {
   const terminer = () => void abandonnerSeance(base).finally(() => { window.location.hash = seance.genre === 'atelier' ? '#/atelier' : seance.unite_id ? `#/unite/${seance.unite_id}` : '#/'; });
   if (b === null) return null;
   if (b === 'erreur') return <Etat type="erreur" titre="Bilan indisponible" detail="Tes réponses sont bien enregistrées." action="Terminer" onAction={terminer} />;
-  const { bilan, serie, quetes } = b;
+  const { bilan, serie, quetes, dirhams, niveau, monte, badges } = b;
   const titre = finiesDe(contenu, bilan).length > 0 ? 'Leçon terminée' : seance.chrono ? 'Défi terminé' : seance.genre === 'atelier' ? 'Atelier terminé' : 'Séance terminée';
   const finies = finiesDe(contenu, bilan);
   const suivante = finies.length > 0 ? contenu.lecons[contenu.lecons.indexOf(finies.at(-1) as (typeof finies)[number]) + 1] : undefined;
@@ -79,6 +82,13 @@ function Fin({ seance }: { seance: Seance }) {
           <p className="text-titre2 font-bold text-action">+ {bilan.points} points</p>
           <Serie jours={serie.jours} />
         </div>
+        {dirhams > 0 && <div className="flex justify-center gap-1.5 font-bold"><span>+</span><Dirhams nombre={dirhams} /></div>}
+        {(monte || badges.length > 0) && (
+          <div className="anim-pose space-y-3 rounded-carte bg-soleil p-5 text-sur-soleil">
+            {monte && <div><p className="font-semibold">Niveau {niveau.niveau} atteint</p><p className="text-titre2 font-bold">{niveau.titre}</p></div>}
+            {badges.map((x) => <p key={x.id} className="flex items-center justify-center gap-2 font-semibold"><Icone nom="badge" pleine />{typographier(`Badge : ${x.nom}`)}{x.paliers.length > 1 && `, palier ${x.rang}`}</p>)}
+          </div>
+        )}
         <div className="rounded-carte bg-surface px-5 py-1 text-left">
           <Releve
             lignes={[
@@ -92,7 +102,7 @@ function Fin({ seance }: { seance: Seance }) {
             ]}
           />
         </div>
-        <div className="text-left">{quetes.jour.map((q) => <Quete key={q.id} texte={typographier(q.texte)} valeur={q.valeur} total={q.total} />)}</div>
+        <div className="text-left">{quetes.jour.map((q) => <Quete key={q.id} texte={typographier(q.texte)} valeur={q.valeur} total={q.total} gain={GAINS.jour} />)}</div>
         <div className="font-semibold">
           <p>{serie.validee ? 'Journée validée.' : `Encore ${reste} min pour valider ta journée.`}</p>
           {suivante && <p>{typographier(`Prochain objectif : ${suivante.lecon.titre}`)}</p>}
@@ -159,6 +169,8 @@ export function EcranSeance() {
   });
   const noter = (reponse: Reponse) => ecrire(async () => {
     if (a?.type !== 'epreuve') return;
+    // Le test ne corrige pas et n'écrit rien dans les révisions : il cherche seulement un point de départ.
+    if (seance.genre === 'positionnement') return setSeance(await repondreTest(base, ctx, contenu, seance, juste(reponse.resultat), duree()));
     // Un « presque » est une affaire de prononciation : son explication suffit.
     const diagnostic = reponse.resultat === 'faux' ? diagnostiquer(contenu, a.epreuve, reponse.saisie) : null;
     const detaillee = diagnostic ? { ...reponse, explication: diagnostic.explication } : reponse;
@@ -180,7 +192,7 @@ export function EcranSeance() {
   const epreuve = a?.type === 'epreuve' ? a.epreuve : null;
   const questions = seance.activites.filter((x) => x.type === 'epreuve' && x.reprise === 0);
   const rang = a ? questions.indexOf(a) + 1 : 0;
-  const numero = seance.genre === 'bilan' ? `Question ${rang} sur ${questions.length}` : seance.chrono ? 'Défi' : `Exercice ${rang}`;
+  const numero = seance.genre === 'positionnement' ? `Question ${rang}` : seance.genre === 'bilan' ? `Question ${rang} sur ${questions.length}` : seance.chrono ? 'Défi' : `Exercice ${rang}`;
   const combo = seance.combo ?? 0;
   const explications = correction && epreuve ? [correction.reponse.explication, epreuve.explication].filter((x, i, t) => x && t.indexOf(x) === i) : [];
 
@@ -189,16 +201,17 @@ export function EcranSeance() {
       {!estFinie(seance) && seance.genre !== 'defi' && (
         <div className="flex items-center gap-3">
           <BoutonIcone icone="fermer" nom="Quitter, la séance reste enregistrée" onClick={accueil} />
-          <BarreProgression nom="Avancement de la séance" valeur={seance.position + (correction ? 1 : 0)} total={seance.activites.length} />
+          <BarreProgression nom="Avancement de la séance" valeur={seance.position + (correction ? 1 : 0)} total={seance.test ? questionsMax(seance.test) : seance.activites.length} />
           {seance.chrono && <Chrono key={seance.position} restant={seance.chrono.limite_ms - seance.chrono.ecoule_ms} arrete={correction !== null} />}
         </div>
       )}
       {echec && <p role="alert" className="font-semibold text-revoir">L’enregistrement a échoué. Réessaie : rien n’a été perdu.</p>}
 
-      {estFinie(seance) && (seance.genre === 'bilan' ? <ResultatBilan seance={seance} onSeance={setSeance} /> : <Fin seance={seance} />)}
+      {estFinie(seance) && (seance.test ? <ResultatPositionnement seance={seance} /> : seance.genre === 'bilan' ? <ResultatBilan seance={seance} onSeance={setSeance} /> : <Fin seance={seance} />)}
       {a?.type === 'scene' && <Scene seance={seance} onSeance={setSeance} onQuitter={accueil} />}
       {a?.type === 'rappel' && <Rappel key={seance.position} activite={a} vus={connus(contenu, avance)} onSuite={() => void suite()} />}
-      {a?.type === 'epreuve' && <JeuEpreuve key={seance.position} epreuve={a.epreuve} numero={numero} sansIndice={seance.genre === 'bilan'} reprise={a.reprise > 0} corrigee={correction !== null} onReponse={(r) => void noter(r)} onOral={(r) => void oral(r)} onPasser={() => void suite()} />}
+      {a?.type === 'epreuve' && <JeuEpreuve key={seance.position} epreuve={a.epreuve} numero={numero} sansIndice={seance.genre === 'bilan' || seance.genre === 'positionnement'} reprise={a.reprise > 0} corrigee={correction !== null} onReponse={(r) => void noter(r)} onOral={(r) => void oral(r)} onPasser={() => void suite()} />}
+      {a?.type === 'epreuve' && seance.genre === 'positionnement' && <Bouton variante="secondaire" onClick={() => void noter({ resultat: 'faux', saisie: null, indice: false })}>Je ne sais pas</Bouton>}
       {a && a.type !== 'epreuve' && a.repere && (lecon
         ? <EcranLecon key={seance.position} activite={a} lecon={lecon} vus={connus(contenu, avance)} onSuite={() => void suite()} />
         : <Etat type="erreur" titre="Leçon introuvable" detail="Elle a changé depuis le début de la séance." action="Passer" onAction={() => void suite()} />)}

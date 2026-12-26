@@ -6,6 +6,7 @@ import type { Hasard } from './hasard.ts';
 import type { ElementSuivi } from './journal.ts';
 import { choisirMatiere, type Matiere } from './matiere.ts';
 import { cleElement } from './planificateur.ts';
+import type { Positionnement } from './positionnement.ts';
 
 /** À augmenter quand une ancienne séance ne pourrait plus être lue ; ajouter un champ facultatif n'y touche pas. Une séance d'une autre version est abandonnée, jamais mal lue. */
 export const VERSION_SEANCE = 1;
@@ -41,7 +42,7 @@ export type Activite =
 export type ActiviteLecon = Extract<Activite, { repere: Repere }>;
 
 /** Absent : séance quotidienne. */
-export type Genre = 'bilan' | 'defi' | 'atelier' | 'ciblee';
+export type Genre = 'bilan' | 'defi' | 'atelier' | 'ciblee' | 'positionnement';
 
 export interface Seance {
   id: string;
@@ -60,6 +61,8 @@ export interface Seance {
   erreurs?: Partial<Record<NatureErreur, number>>;
   /** Bonnes réponses d'affilée. */
   combo?: number;
+  /** Test de positionnement : où en est la recherche. */
+  test?: Positionnement;
 }
 
 const DUREES = { ouverture: 5, dialogue: 45, observation: 30, mots: 40, decouverte: 20, regle: 40, mission: 5, rappel: 20, scene: 20 } as const;

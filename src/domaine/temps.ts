@@ -23,9 +23,17 @@ function heureMurale(instant: number, fuseau: string): number {
 
 const versJour = (ms: number) => new Date(ms).toISOString().slice(0, 10);
 
+/** Aucun fuseau ne change de jour ni d'heure au milieu d'un quart d'heure : le calcul, lent, se fait une fois par quart. */
+const QUART_MS = 900_000;
+const jours = new Map<string, string>();
+
 /** Journée d'étude « AAAA-MM-JJ » à laquelle appartient un instant. */
 export function jourEtude(instant: string, fuseau: string): string {
-  return versJour(heureMurale(Date.parse(instant), fuseau) - HEURE_DEBUT * 3_600_000);
+  const quart = Math.floor(Date.parse(instant) / QUART_MS);
+  const cle = `${fuseau}|${quart}`;
+  let jour = jours.get(cle);
+  if (jour === undefined) jours.set(cle, (jour = versJour(heureMurale(quart * QUART_MS, fuseau) - HEURE_DEBUT * 3_600_000)));
+  return jour;
 }
 
 export const ajouterJours = (jour: string, nombre: number) => versJour(Date.parse(jour) + nombre * JOUR_MS);

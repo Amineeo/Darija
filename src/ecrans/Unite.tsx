@@ -3,9 +3,11 @@ import { ecrireNote, noteSur20 } from '../domaine/bilan.ts';
 import { ecoutesUnite, estFaite, type LeconSituee } from '../domaine/contenu.ts';
 import { erreursARevoir, testsDe } from '../domaine/parcours.ts';
 import { typographier } from '../domaine/phrase.ts';
+import { lireRecompenses, type Recompenses } from '../donnees/suivi.ts';
+import { Etoiles } from '../ui/composants/Etoiles.tsx';
 import { estJouable } from '../donnees/sons.ts';
 import { lireJournal } from '../donnees/progression.ts';
-import { commencerBilan, commencerDefi, commencerRattrapage, commencerSeance, lireSituation, type Situation } from '../donnees/seances.ts';
+import { commencerBilan, commencerDefi, commencerRattrapage, commencerRenfort, commencerSeance, lireSituation, type Situation } from '../donnees/seances.ts';
 import type { Evenement } from '../schemas/index.ts';
 import { Cadre } from '../ui/Cadre.tsx';
 import { Bouton } from '../ui/composants/Bouton.tsx';
@@ -34,17 +36,19 @@ function Ligne({ icone, pleine = false, titre, detail, onClick }: { icone: NomIc
 
 export function Unite({ id }: { id: string }) {
   const { base, ctx, contenu, reglages } = useOutils();
-  const [lu, setLu] = useState<{ s: Situation; journal: Evenement[] } | 'erreur' | null>(null);
+  const [lu, setLu] = useState<{ s: Situation; journal: Evenement[]; r: Recompenses } | 'erreur' | null>(null);
   const [occupe, setOccupe] = useState(false);
   useEffect(() => {
-    void Promise.all([lireSituation(base, ctx, contenu), lireJournal(base)]).then(([s, journal]) => setLu({ s, journal }), () => setLu('erreur'));
+    void Promise.all([lireSituation(base, ctx, contenu), lireJournal(base), lireRecompenses(base, ctx, contenu)]).then(([s, journal, r]) => setLu({ s, journal, r }), () => setLu('erreur'));
   }, [base, ctx, contenu]);
 
   if (lu === null) return <Cadre onglet="parcours" titre="Unité" retour={RETOUR}><Etat type="chargement" titre="Préparation" /></Cadre>;
   const u = lu === 'erreur' ? undefined : lu.s.unites.find((x) => x.entree.id === id);
   if (lu === 'erreur' || !u) return <Cadre onglet="parcours" titre="Unité" retour={RETOUR}><Etat type="erreur" titre="Unité illisible" detail="Ta progression n’a pas changé." action="Revenir au parcours" onAction={() => { aller('#/parcours'); }} /></Cadre>;
 
-  const { s, journal } = lu;
+  const { s, journal, r } = lu;
+  const maitrise = r.etoiles.get(id);
+  const fragiles = maitrise?.fragiles ?? [];
   const tests = testsDe(journal, id);
   const meilleure = Math.max(...tests.map(noteSur20));
   const aRattraper = erreursARevoir(journal, id).length > 0;
@@ -84,6 +88,7 @@ export function Unite({ id }: { id: string }) {
         <div>
           <p className="text-petit font-semibold text-doux">{u.entree.etape} · unité {u.entree.numero}</p>
           <p className="text-titre3">{typographier(u.entree.objectif)}</p>
+          {maitrise && maitrise.nombre > 0 && <Etoiles nombre={maitrise.nombre} />}
         </div>
       </div>
 
@@ -92,6 +97,13 @@ export function Unite({ id }: { id: string }) {
 
       {accessible && (
         <>
+          {fragiles.length > 0 && (
+            <Carte>
+              <p className="font-semibold">{fragiles.length} élément{fragiles.length > 1 ? 's' : ''} s’efface{fragiles.length > 1 ? 'nt' : ''} de ta mémoire</p>
+              <p className="text-doux">Une courte révision fera remonter tes étoiles.</p>
+              <Bouton variante="secondaire" icone="reviser" className="mt-3" disabled={occupe} onClick={() => void lancer(() => commencerRenfort(base, ctx, contenu, fragiles, id))}>Raviver cette unité</Bouton>
+            </Carte>
+          )}
           <section>
             <h2 className="text-titre3 font-bold">Leçons</h2>
             <ol className="divide-y divide-trait">
@@ -113,7 +125,7 @@ export function Unite({ id }: { id: string }) {
             <ul className="divide-y divide-trait">
               <Ligne
                 icone={u.bilan ? 'juste' : 'bilan'} pleine={u.bilan} titre={finie ? 'Bilan sur 20' : 'Je connais déjà : passer le bilan'}
-                detail={tests.length > 0 ? `Meilleure note : ${ecrireNote(meilleure)} sur 20` : finie ? '20 questions, réussi à partir de 16' : 'Avec 16 sur 20, les leçons sont dispensées'}
+                detail={tests.length > 0 ? `Meilleure note : ${ecrireNote(meilleure)} sur 20` : u.bilan ? 'Acquis avec le test de positionnement' : finie ? '20 questions, réussi à partir de 16' : 'Avec 16 sur 20, les leçons sont dispensées'}
                 onClick={occupe ? undefined : bilan}
               />
               {situation && <Ligne icone={u.defi ? 'juste' : finie ? 'defi' : 'verrou'} pleine={u.defi === true} titre={`Défi final : ${situation.titre}`} detail={u.defi ? 'Réussi · toucher pour rejouer' : finie ? 'Une conversation où tes réponses comptent' : 'Après les leçons'} onClick={finie && !occupe ? defi : undefined} />}

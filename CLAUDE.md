@@ -15,6 +15,9 @@ Spécification : `docs/SPEC.md`. Avancement : `docs/ETAT.md`. Décisions : `docs
 - `npm run verifier` : types, lint, tests, contenu, build
 - `npm run captures -- <dossier> [route…]` : photographier et contrôler les écrans du build
 - `npm run parcours -- <dossier>` : jouer l'unité entière dans le navigateur, sans réseau
+- `npm run parcours:suivi -- <dossier>` : jouer le test de positionnement, le bilan et les décors
+- `npm run bilan -- <fichier>` : chiffres d'un export de progression
+- `npm run simuler -- <dossier> [jours]` : fabriquer une progression fictive
 - `npm run relecture:export` / `npm run relecture:import` : reportées, pas de relecture humaine pour l'instant
 - `npm run audio:import -- <dossier ou archive.zip>` : importer des enregistrements nommés par identifiant
 

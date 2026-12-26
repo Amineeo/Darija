@@ -214,3 +214,22 @@ Plan accepté par l'utilisateur le 26 décembre 2026. Aucun proche disponible po
 | La voix haute s'évalue soi-même, sans carte ; événement `oral`, sauvegarde en version 4 | aucune reconnaissance de la parole n'est fiable en darija |
 | La voix de l'apprenant n'est jamais gardée ni envoyée | elle ne sert qu'à se comparer |
 | Écran « Enregistrer » : base en version 2, voix hors de la sauvegarde, archive à partager | compléter un jour les textes muets, sans alourdir la sauvegarde |
+
+## Phase 8 : suivi
+
+Plan et trois choix acceptés par l'utilisateur le 26 décembre 2026 : ceux marqués (accord).
+
+| Décision | Raison |
+|---|---|
+| Base toujours en version 2 ; quêtes payées, achats, décor, test et bilans sont des événements du journal ; sauvegarde en version 5 | rien à migrer ; tout suit la sauvegarde et la fusion de deux appareils |
+| Le test de positionnement ouvre les unités acquises, sans créer de révision ni refermer une unité ; facultatif (accord) | il ne doit jamais faire perdre quelque chose |
+| Il se limite aux 8 unités A1 rédigées, et l'écran le dit ; il disparaît quand il reste moins de 3 unités à tester | rien d'autre n'est mesurable |
+| Bilan du mois calculé sur les réponses des 30 jours, sans examen (accord) | aucune séance de plus, et plus fiable qu'un test isolé |
+| Les quêtes réussies avant la mise à jour rapportent leurs dirhams (accord) | l'effort déjà fait compte |
+| 10 dirhams par quête du jour, 40 par quête de la semaine ; une quête paie une seule fois, même après fusion | un décor à 200 dirhams demande une semaine environ |
+| Les décors changent les fonds et les carreaux, jamais la grammaire ni les actions | le code couleur doit rester identique partout |
+| Une étoile baisse quand un mot s'efface, pas quand il est simplement à réviser | une révision du jour n'est pas un recul |
+| Un mot est « connu » quand sa mémoire tient 21 jours | seuil courant des cartes espacées |
+| Réussite comptée au premier essai seulement | les reprises dans la séance gonfleraient les chiffres |
+| Paysages dessinés en SVG avec les couleurs du décor | ni image à télécharger, ni droit d'auteur |
+| `npm run simuler` fabrique une progression fictive avec les vraies fonctions | essayer le bilan sans la vraie progression |

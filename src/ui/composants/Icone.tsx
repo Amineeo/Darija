@@ -42,6 +42,25 @@ import lecture from '@phosphor-icons/core/regular/play.svg?raw';
 import ecouter from '@phosphor-icons/core/regular/ear.svg?raw';
 import exporter from '@phosphor-icons/core/regular/export.svg?raw';
 import notions from '@phosphor-icons/core/regular/tree-structure.svg?raw';
+import badge from '@phosphor-icons/core/regular/medal.svg?raw';
+import dirham from '@phosphor-icons/core/regular/coins.svg?raw';
+import carnet from '@phosphor-icons/core/regular/suitcase-rolling.svg?raw';
+import statistiques from '@phosphor-icons/core/regular/chart-bar.svg?raw';
+import decor from '@phosphor-icons/core/regular/paint-brush.svg?raw';
+import mois from '@phosphor-icons/core/regular/calendar-check.svg?raw';
+import boussole from '@phosphor-icons/core/regular/compass.svg?raw';
+import phare from '@phosphor-icons/core/regular/lighthouse.svg?raw';
+import montagnes from '@phosphor-icons/core/regular/mountains.svg?raw';
+import mosquee from '@phosphor-icons/core/regular/mosque.svg?raw';
+import tour from '@phosphor-icons/core/regular/castle-turret.svg?raw';
+import immeubles from '@phosphor-icons/core/regular/buildings.svg?raw';
+import palmier from '@phosphor-icons/core/regular/tree-palm.svg?raw';
+import voilier from '@phosphor-icons/core/regular/sailboat.svg?raw';
+import vagues from '@phosphor-icons/core/regular/waves.svg?raw';
+import cite from '@phosphor-icons/core/regular/city.svg?raw';
+import dunes from '@phosphor-icons/core/regular/sun-horizon.svg?raw';
+import badgePlein from '@phosphor-icons/core/fill/medal-fill.svg?raw';
+import dirhamPlein from '@phosphor-icons/core/fill/coins-fill.svg?raw';
 import accueilPlein from '@phosphor-icons/core/fill/house-simple-fill.svg?raw';
 import parcoursPlein from '@phosphor-icons/core/fill/path-fill.svg?raw';
 import lirePlein from '@phosphor-icons/core/fill/book-open-fill.svg?raw';
@@ -52,7 +71,7 @@ import justePlein from '@phosphor-icons/core/fill/check-circle-fill.svg?raw';
 import pointsPlein from '@phosphor-icons/core/fill/lightning-fill.svg?raw';
 import revoirPlein from '@phosphor-icons/core/fill/info-fill.svg?raw';
 
-const CONTOURS = { accueil, parcours, lire, moi, fermer, juste, revoir, serie, quete, silence, cahier, conjugaison, legende, traduire, verrou, etoile, reviser, signaler, horsligne, erreur, chargement, maj, son, chercher, coche, effacer, indice, points, retour, precedent, suivant, imprimer, chrono, bilan, defi, notions, telecharger, supprimer, micro, arreter, lecture, ecouter, exporter } as const;
+const CONTOURS = { accueil, parcours, lire, moi, fermer, juste, revoir, serie, quete, silence, cahier, conjugaison, legende, traduire, verrou, etoile, reviser, signaler, horsligne, erreur, chargement, maj, son, chercher, coche, effacer, indice, points, retour, precedent, suivant, imprimer, chrono, bilan, defi, notions, telecharger, supprimer, micro, arreter, lecture, ecouter, exporter, badge, dirham, carnet, statistiques, decor, mois, boussole, phare, montagnes, mosquee, tour, immeubles, palmier, voilier, vagues, cite, dunes } as const;
 const PLEINES: Partial<Record<NomIcone, string>> = {
   accueil: accueilPlein,
   parcours: parcoursPlein,
@@ -63,6 +82,8 @@ const PLEINES: Partial<Record<NomIcone, string>> = {
   juste: justePlein,
   revoir: revoirPlein,
   points: pointsPlein,
+  badge: badgePlein,
+  dirham: dirhamPlein,
 };
 export type NomIcone = keyof typeof CONTOURS;
 

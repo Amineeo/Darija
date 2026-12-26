@@ -1,6 +1,6 @@
 # État du projet
 
-**Phase 7 (audio) fusionnée dans `main` le 26 décembre 2026, avec l'accord de l'utilisateur ; son, micro et mode avion restent à vérifier sur son iPhone.** Ensuite : Phase 8 (section 16 de `SPEC.md`). Application en ligne : https://amineeo.github.io/Darija/
+**Phase 8 (suivi) terminée sur la branche `claude/determined-ramanujan-ui6trl`, en attente de l'accord de l'utilisateur pour fusionner.** Phase 7 (audio) fusionnée le 26 décembre 2026 ; son, micro et mode avion restent à vérifier sur son iPhone. Ensuite : Phase 9 (section 16 de `SPEC.md`). Application en ligne : https://amineeo.github.io/Darija/
 
 **Les versions 1 et 2 de la base sont figées** : l'utilisateur y a sa vraie progression. Tout changement de `src/donnees/base.ts` ajoute une version et un test de migration.
 
@@ -46,17 +46,24 @@
   - écran « Écouter » par unité, boutons d'écoute partout où un son existe, « Entendre dans une phrase » sur la fiche de mot ;
   - sons gardés hors ligne par unité, place affichée, suppression possible ;
   - écran « Enregistrer une voix » dans Moi, archive reprise par `npm run audio:import`.
+- Phase 8, sans changer la structure de la base (toujours version 2) ; sauvegarde en version 5, les précédentes se lisent :
+  - étoiles de maîtrise, niveaux, dirhams des quêtes, décors, carnet de voyage, badges et records ;
+  - statistiques ; test de positionnement de 15 à 20 questions sur les 8 unités A1 ; bilan des 30 jours avec trois priorités au plus ;
+  - « Exporter pour analyse », puis `npm run bilan -- <fichier>` ; essayé sur 60 jours fictifs, la faiblesse simulée ressort en premier ;
+  - `npm run simuler -- <dossier> [jours]` : progression fictive ; `npm run parcours:suivi` : test, bilan, export et achat dans le navigateur, sans réseau ;
+  - `SAUVEGARDE=<fichier> npm run captures` : écrans photographiés avec une progression.
+- `tests/phase7.json` : progression fictive écrite par la version en ligne avant la Phase 8. Ne pas la régénérer.
 
 ## Reste
-- Phases 8 à 10 (section 16 de `SPEC.md`).
-- Dirhams, étoiles, niveaux, badges et récompense des quêtes : Phase 8.
+- Phases 9 et 10 (section 16 de `SPEC.md`).
 - Textes sans enregistrement : `docs/AUDIO_MANQUANT.md`. Surtout les dialogues, les textes et les phrases de leçon.
 
 ## Commandes citées dans CLAUDE.md mais pas encore créées
 - `relecture:export` et `relecture:import` : reportées sans date.
-- `bilan` : Phase 8.
 
 ## Points connus
+- `/bilan-progression` enregistre ses bilans dans `docs/bilans/`, donc dans un dépôt public : demander à l'utilisateur avant le premier vrai bilan.
+- Le test de positionnement grandira avec les unités : `src/domaine/positionnement.ts` garde 15 à 25 questions jusqu'à 16 unités, vérifié par un test.
 - Source de Pages remise sur « GitHub Actions » le 26 décembre 2026. Si une exécution « pages build and deployment » réapparaît après une fusion, le réglage est à refaire : elle peut écraser l'application.
 - Réglages GitHub Pages qui ont débloqué la publication : `INSTALLATION.md`, section 2.
 - Partage et choix d'un fichier, installation, impression, mode avion, son et micro non essayés sur iPhone : seul Chromium est disponible en session cloud.

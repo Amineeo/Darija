@@ -4,8 +4,8 @@ import { describe, expect, it } from 'vitest';
 
 const css = readFileSync('src/styles/variables.css', 'utf8');
 
-function couleur(nom: string, theme: 'clair' | 'sombre'): string {
-  const v = new RegExp(`--${nom}: (.+);`).exec(css)?.[1] ?? '';
+function couleur(nom: string, theme: 'clair' | 'sombre', source = css): string {
+  const v = new RegExp(`--${nom}: (.+);`).exec(source)?.[1] ?? '';
   const paire = /^light-dark\((#\w{6}), (#\w{6})\)$/.exec(v);
   return (theme === 'clair' ? paire?.[1] : paire?.[2]) ?? v;
 }
@@ -31,6 +31,22 @@ describe.each(['clair', 'sombre'] as const)('contrastes en %s', (theme) => {
     expect(contraste(couleur('sur-action', theme), couleur('action', theme))).toBeGreaterThanOrEqual(4.5);
     expect(contraste(couleur('sur-soleil', theme), couleur('soleil', theme))).toBeGreaterThanOrEqual(4.5);
     expect(contraste(couleur('contour', theme), couleur('surface', theme))).toBeGreaterThanOrEqual(3);
+  });
+});
+
+describe.each(['majorelle', 'ocre', 'menthe', 'nuit'])('décor %s', (decor) => {
+  const bloc = new RegExp(`\\[data-decor='${decor}'\\] \\{([^}]+)\\}`).exec(css)?.[1] ?? '';
+  it('ne touche ni à la grammaire ni aux actions', () => {
+    const noms = [...bloc.matchAll(/--([\w-]+):/g)].map((m) => m[1]);
+    expect(noms.sort()).toEqual(['bleu', 'fond', 'soleil', 'surface', 'trait', 'vert', 'vide']);
+  });
+  it.each(['clair', 'sombre'] as const)('textes lisibles en %s', (theme) => {
+    for (const f of ['fond', 'surface']) {
+      const fond = couleur(f, theme, bloc);
+      for (const t of ['encre', 'doux', 'action', 'revoir', 'verbe', 'preposition', 'connecteur', 'nom', 'adjectif', 'pronom', 'negation']) expect(contraste(couleur(t, theme), fond), `${t} sur ${f}`).toBeGreaterThanOrEqual(4.5);
+      expect(contraste(couleur('contour', theme), fond), `contour sur ${f}`).toBeGreaterThanOrEqual(3);
+    }
+    expect(contraste(couleur('sur-soleil', theme), couleur('soleil', theme, bloc))).toBeGreaterThanOrEqual(4.5);
   });
 });
 

@@ -21,9 +21,14 @@ Catalogue vivant : route `#/composants`. Valeurs : `src/styles/variables.css`, s
 | `contour` | `#71877f` | `#6f877e` | bords des champs et boutons |
 | `action` | `#0b5d4b` | `#5fd0ae` | action, réussite |
 | `revoir` | `#2157a8` | `#97c0ff` | réponse à revoir |
-| `vert`, `bleu`, `soleil`, `vide` | | | carreaux |
+| `craie` | `#ffffff` | `#dfe9e5` | murs, voiles et écume des paysages |
+| `vert`, `bleu`, `soleil`, `vide` | | | carreaux, paysages |
 
 **Une erreur n'est jamais rouge :** le rouge désigne le verbe. Elle est dite par une icône, un titre et une explication.
+
+## Décors
+- Cinq thèmes : `data-decor` sur `<html>`, ou sur un aperçu. Un thème ne change que `fond`, `surface`, `trait`, `vert`, `bleu`, `soleil`, `vide` ; un test le vérifie, avec les contrastes.
+- Quatre motifs pour `BandeauZellige` : étoiles, losanges, écailles, vagues.
 
 ## Grammaire
 
@@ -57,6 +62,11 @@ Catalogue vivant : route `#/composants`. Valeurs : `src/styles/variables.css`, s
 ## Choix
 - `Segments` : une valeur parmi quelques-unes. `Pastilles` : plusieurs valeurs, chacune cochée d'un signe, jamais par la couleur seule.
 - États d'une unité sur le chemin : terminée, en cours, ouverte, verrouillée, à venir.
+
+## Suivi
+- `Colonnes` : une série dans le temps ; glisser le doigt lit un jour, « Voir les chiffres » donne le tableau. `Barres` : un taux par ligne, toujours écrit. Une seule couleur : la valeur ne dépend jamais d'une teinte.
+- `Paysage` et `Tampon` : une ambiance et un emblème par étape du voyage. `Etoiles` : maîtrise, de 1 à 5.
+- Une baisse se dit avec ce qu'il faut faire, jamais comme un reproche.
 
 ## Son
 - `BoutonSon` : à côté de toute phrase enregistrée, jamais là où un mot est à trouver. Un son illisible change d'icône et de nom.
