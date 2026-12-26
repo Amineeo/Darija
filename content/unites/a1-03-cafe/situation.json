@@ -1,0 +1,1439 @@
+{
+  "id": "a1-03-situation",
+  "titre": "Commander seul",
+  "mission": "Tu es seul au café. Commande un thé sans sucre et un gâteau, puis paie.",
+  "depart": "debut",
+  "noeuds": [
+    {
+      "id": "debut",
+      "personnage": "Hassan",
+      "replique": {
+        "arabe": "سلام! شنو بغيتي تشرب؟",
+        "latin": "salam! chnou bghiti tchreb?",
+        "francais": "Bonjour ! Que veux-tu boire ?",
+        "audio": null,
+        "segments": [
+          {
+            "arabe": "سلام",
+            "latin": "salam",
+            "mot_id": "a1-01-salam",
+            "nature": "expression",
+            "glose": "salut",
+            "francais_indices": [
+              0
+            ]
+          },
+          {
+            "arabe": "شنو",
+            "latin": "chnou",
+            "mot_id": "a1-01-chnou",
+            "nature": "interrogatif",
+            "glose": "quoi",
+            "francais_indices": [
+              1
+            ]
+          },
+          {
+            "arabe": "بغيتي",
+            "latin": "bghiti",
+            "mot_id": "a1-03-bgha",
+            "nature": "verbe",
+            "parties": [
+              {
+                "latin": "bghi",
+                "arabe": "بغي",
+                "role": "radical"
+              },
+              {
+                "latin": "ti",
+                "arabe": "تي",
+                "role": "suffixe"
+              }
+            ],
+            "glose": "tu veux",
+            "francais_indices": [
+              2
+            ]
+          },
+          {
+            "arabe": "تشرب",
+            "latin": "tchreb",
+            "mot_id": "a1-03-chreb",
+            "nature": "verbe",
+            "parties": [
+              {
+                "latin": "t",
+                "arabe": "ت",
+                "role": "prefixe"
+              },
+              {
+                "latin": "chreb",
+                "arabe": "شرب",
+                "role": "radical"
+              }
+            ],
+            "glose": "boire, avec « tu »",
+            "francais_indices": [
+              3
+            ]
+          }
+        ]
+      },
+      "choix": [
+        {
+          "phrase": {
+            "arabe": "سلام! بغيت أتاي، عافاك.",
+            "latin": "salam! bghit atay, 3afak.",
+            "francais": "Bonjour ! Je voudrais un thé, s’il te plaît.",
+            "audio": null,
+            "segments": [
+              {
+                "arabe": "سلام",
+                "latin": "salam",
+                "mot_id": "a1-01-salam",
+                "nature": "expression",
+                "glose": "salut",
+                "francais_indices": [
+                  0
+                ]
+              },
+              {
+                "arabe": "بغيت",
+                "latin": "bghit",
+                "mot_id": "a1-03-bgha",
+                "nature": "verbe",
+                "parties": [
+                  {
+                    "latin": "bghi",
+                    "arabe": "بغي",
+                    "role": "radical"
+                  },
+                  {
+                    "latin": "t",
+                    "arabe": "ت",
+                    "role": "suffixe"
+                  }
+                ],
+                "glose": "je veux",
+                "francais_indices": [
+                  1,
+                  2
+                ]
+              },
+              {
+                "arabe": "أتاي",
+                "latin": "atay",
+                "mot_id": "a1-03-atay",
+                "nature": "nom",
+                "glose": "thé",
+                "francais_indices": [
+                  3,
+                  4
+                ]
+              },
+              {
+                "arabe": "عافاك",
+                "latin": "3afak",
+                "mot_id": "a1-03-3afak",
+                "nature": "expression",
+                "glose": "s’il te plaît",
+                "francais_indices": [
+                  5,
+                  6,
+                  7,
+                  8
+                ]
+              }
+            ]
+          },
+          "suivant": "sucre"
+        },
+        {
+          "phrase": {
+            "arabe": "سلام! بغيتي أتاي.",
+            "latin": "salam! bghiti atay.",
+            "francais": "Bonjour ! Tu veux un thé.",
+            "audio": null,
+            "segments": [
+              {
+                "arabe": "سلام",
+                "latin": "salam",
+                "mot_id": "a1-01-salam",
+                "nature": "expression",
+                "glose": "salut",
+                "francais_indices": [
+                  0
+                ]
+              },
+              {
+                "arabe": "بغيتي",
+                "latin": "bghiti",
+                "mot_id": "a1-03-bgha",
+                "nature": "verbe",
+                "parties": [
+                  {
+                    "latin": "bghi",
+                    "arabe": "بغي",
+                    "role": "radical"
+                  },
+                  {
+                    "latin": "ti",
+                    "arabe": "تي",
+                    "role": "suffixe"
+                  }
+                ],
+                "glose": "tu veux",
+                "francais_indices": [
+                  1,
+                  2
+                ]
+              },
+              {
+                "arabe": "أتاي",
+                "latin": "atay",
+                "mot_id": "a1-03-atay",
+                "nature": "nom",
+                "glose": "thé",
+                "francais_indices": [
+                  3,
+                  4
+                ]
+              }
+            ]
+          },
+          "suivant": "confusion"
+        }
+      ],
+      "fin": null
+    },
+    {
+      "id": "confusion",
+      "personnage": "Hassan",
+      "replique": {
+        "arabe": "أنا؟ لا، شكرا! شنو بغيتي، نتا؟",
+        "latin": "ana? lla, choukran! chnou bghiti, nta?",
+        "francais": "Moi ? Non, merci ! Que veux-tu, toi ?",
+        "audio": null,
+        "segments": [
+          {
+            "arabe": "أنا",
+            "latin": "ana",
+            "mot_id": "a1-01-ana",
+            "nature": "pronom",
+            "glose": "moi, je",
+            "francais_indices": [
+              0
+            ]
+          },
+          {
+            "arabe": "لا",
+            "latin": "lla",
+            "mot_id": "a1-01-lla",
+            "nature": "expression",
+            "glose": "non",
+            "francais_indices": [
+              1
+            ]
+          },
+          {
+            "arabe": "شكرا",
+            "latin": "choukran",
+            "mot_id": "a1-01-choukran",
+            "nature": "expression",
+            "glose": "merci",
+            "francais_indices": [
+              2
+            ]
+          },
+          {
+            "arabe": "شنو",
+            "latin": "chnou",
+            "mot_id": "a1-01-chnou",
+            "nature": "interrogatif",
+            "glose": "quoi",
+            "francais_indices": [
+              3
+            ]
+          },
+          {
+            "arabe": "بغيتي",
+            "latin": "bghiti",
+            "mot_id": "a1-03-bgha",
+            "nature": "verbe",
+            "parties": [
+              {
+                "latin": "bghi",
+                "arabe": "بغي",
+                "role": "radical"
+              },
+              {
+                "latin": "ti",
+                "arabe": "تي",
+                "role": "suffixe"
+              }
+            ],
+            "glose": "tu veux",
+            "francais_indices": [
+              4
+            ]
+          },
+          {
+            "arabe": "نتا",
+            "latin": "nta",
+            "mot_id": "a1-01-nta",
+            "nature": "pronom",
+            "glose": "toi, à un homme",
+            "francais_indices": [
+              5
+            ]
+          }
+        ]
+      },
+      "choix": [
+        {
+          "phrase": {
+            "arabe": "بغيت أتاي، عافاك.",
+            "latin": "bghit atay, 3afak.",
+            "francais": "Je voudrais un thé, s’il te plaît.",
+            "audio": null,
+            "segments": [
+              {
+                "arabe": "بغيت",
+                "latin": "bghit",
+                "mot_id": "a1-03-bgha",
+                "nature": "verbe",
+                "parties": [
+                  {
+                    "latin": "bghi",
+                    "arabe": "بغي",
+                    "role": "radical"
+                  },
+                  {
+                    "latin": "t",
+                    "arabe": "ت",
+                    "role": "suffixe"
+                  }
+                ],
+                "glose": "je veux",
+                "francais_indices": [
+                  0,
+                  1
+                ]
+              },
+              {
+                "arabe": "أتاي",
+                "latin": "atay",
+                "mot_id": "a1-03-atay",
+                "nature": "nom",
+                "glose": "thé",
+                "francais_indices": [
+                  2,
+                  3
+                ]
+              },
+              {
+                "arabe": "عافاك",
+                "latin": "3afak",
+                "mot_id": "a1-03-3afak",
+                "nature": "expression",
+                "glose": "s’il te plaît",
+                "francais_indices": [
+                  4,
+                  5,
+                  6,
+                  7
+                ]
+              }
+            ]
+          },
+          "suivant": "sucre"
+        },
+        {
+          "phrase": {
+            "arabe": "بسلامة!",
+            "latin": "bslama!",
+            "francais": "Au revoir !",
+            "audio": null,
+            "segments": [
+              {
+                "arabe": "بسلامة",
+                "latin": "bslama",
+                "mot_id": "a1-01-bslama",
+                "nature": "expression",
+                "glose": "au revoir",
+                "francais_indices": [
+                  0,
+                  1
+                ]
+              }
+            ]
+          },
+          "suivant": "fin-seche"
+        }
+      ],
+      "fin": null
+    },
+    {
+      "id": "sucre",
+      "personnage": "Hassan",
+      "replique": {
+        "arabe": "بالسكر ولا بلا سكر؟",
+        "latin": "bssekkar wella bla sekkar?",
+        "francais": "Avec du sucre ou sans sucre ?",
+        "audio": null,
+        "segments": [
+          {
+            "arabe": "بالسكر",
+            "latin": "bssekkar",
+            "mot_id": "a1-03-b",
+            "nature": "nom",
+            "parties": [
+              {
+                "latin": "b",
+                "arabe": "ب",
+                "role": "preposition",
+                "nature": "preposition",
+                "francais_indices": [
+                  0
+                ]
+              },
+              {
+                "latin": "s",
+                "arabe": "ال",
+                "role": "article"
+              },
+              {
+                "latin": "sekkar",
+                "arabe": "سكر",
+                "role": "radical"
+              }
+            ],
+            "glose": "avec du sucre",
+            "francais_indices": [
+              0,
+              1,
+              2
+            ]
+          },
+          {
+            "arabe": "ولا",
+            "latin": "wella",
+            "mot_id": "a1-03-wella",
+            "nature": "connecteur",
+            "glose": "ou",
+            "francais_indices": [
+              3
+            ]
+          },
+          {
+            "arabe": "بلا",
+            "latin": "bla",
+            "mot_id": "a1-03-bla",
+            "nature": "preposition",
+            "glose": "sans",
+            "francais_indices": [
+              4
+            ]
+          },
+          {
+            "arabe": "سكر",
+            "latin": "sekkar",
+            "mot_id": "a1-03-sekkar",
+            "nature": "nom",
+            "glose": "sucre",
+            "francais_indices": [
+              5
+            ]
+          }
+        ]
+      },
+      "choix": [
+        {
+          "phrase": {
+            "arabe": "بلا سكر.",
+            "latin": "bla sekkar.",
+            "francais": "Sans sucre.",
+            "audio": null,
+            "segments": [
+              {
+                "arabe": "بلا",
+                "latin": "bla",
+                "mot_id": "a1-03-bla",
+                "nature": "preposition",
+                "glose": "sans",
+                "francais_indices": [
+                  0
+                ]
+              },
+              {
+                "arabe": "سكر",
+                "latin": "sekkar",
+                "mot_id": "a1-03-sekkar",
+                "nature": "nom",
+                "glose": "sucre",
+                "francais_indices": [
+                  1
+                ]
+              }
+            ]
+          },
+          "suivant": "manger"
+        },
+        {
+          "phrase": {
+            "arabe": "بالسكر.",
+            "latin": "bssekkar.",
+            "francais": "Avec du sucre.",
+            "audio": null,
+            "segments": [
+              {
+                "arabe": "بالسكر",
+                "latin": "bssekkar",
+                "mot_id": "a1-03-b",
+                "nature": "nom",
+                "parties": [
+                  {
+                    "latin": "b",
+                    "arabe": "ب",
+                    "role": "preposition",
+                    "nature": "preposition",
+                    "francais_indices": [
+                      0
+                    ]
+                  },
+                  {
+                    "latin": "s",
+                    "arabe": "ال",
+                    "role": "article"
+                  },
+                  {
+                    "latin": "sekkar",
+                    "arabe": "سكر",
+                    "role": "radical"
+                  }
+                ],
+                "glose": "avec du sucre",
+                "francais_indices": [
+                  0,
+                  1,
+                  2
+                ]
+              }
+            ]
+          },
+          "suivant": "trop-sucre"
+        }
+      ],
+      "fin": null
+    },
+    {
+      "id": "trop-sucre",
+      "personnage": "Hassan",
+      "replique": {
+        "arabe": "واخا. هادا أتاي، بالسكر بزاف!",
+        "latin": "wa5a. hada atay, bssekkar bezzaf!",
+        "francais": "D’accord. Voici le thé, avec beaucoup de sucre !",
+        "audio": null,
+        "segments": [
+          {
+            "arabe": "واخا",
+            "latin": "wa5a",
+            "mot_id": "a1-03-wa5a",
+            "nature": "expression",
+            "glose": "d’accord",
+            "francais_indices": [
+              0,
+              1
+            ]
+          },
+          {
+            "arabe": "هادا",
+            "latin": "hada",
+            "mot_id": "a1-02-hada",
+            "nature": "pronom",
+            "glose": "celui-ci, c’est",
+            "francais_indices": [
+              2
+            ]
+          },
+          {
+            "arabe": "أتاي",
+            "latin": "atay",
+            "mot_id": "a1-03-atay",
+            "nature": "nom",
+            "glose": "thé",
+            "francais_indices": [
+              3,
+              4
+            ]
+          },
+          {
+            "arabe": "بالسكر",
+            "latin": "bssekkar",
+            "mot_id": "a1-03-b",
+            "nature": "nom",
+            "parties": [
+              {
+                "latin": "b",
+                "arabe": "ب",
+                "role": "preposition",
+                "nature": "preposition"
+              },
+              {
+                "latin": "s",
+                "arabe": "ال",
+                "role": "article"
+              },
+              {
+                "latin": "sekkar",
+                "arabe": "سكر",
+                "role": "radical"
+              }
+            ],
+            "glose": "avec du sucre",
+            "francais_indices": [
+              5
+            ]
+          },
+          {
+            "arabe": "بزاف",
+            "latin": "bezzaf",
+            "mot_id": "a1-03-bezzaf",
+            "nature": "adverbe",
+            "glose": "beaucoup, très",
+            "francais_indices": [
+              6,
+              7,
+              8
+            ]
+          }
+        ]
+      },
+      "choix": [
+        {
+          "phrase": {
+            "arabe": "سمح ليا! بغيت أتاي بلا سكر، عافاك.",
+            "latin": "sm7 liya! bghit atay bla sekkar, 3afak.",
+            "francais": "Pardon ! Je voudrais un thé sans sucre, s’il te plaît.",
+            "audio": null,
+            "segments": [
+              {
+                "arabe": "سمح ليا",
+                "latin": "sm7 liya",
+                "mot_id": null,
+                "nature": "expression",
+                "glose": "pardon, à un homme",
+                "francais_indices": [
+                  0
+                ]
+              },
+              {
+                "arabe": "بغيت",
+                "latin": "bghit",
+                "mot_id": "a1-03-bgha",
+                "nature": "verbe",
+                "parties": [
+                  {
+                    "latin": "bghi",
+                    "arabe": "بغي",
+                    "role": "radical"
+                  },
+                  {
+                    "latin": "t",
+                    "arabe": "ت",
+                    "role": "suffixe"
+                  }
+                ],
+                "glose": "je veux",
+                "francais_indices": [
+                  1,
+                  2
+                ]
+              },
+              {
+                "arabe": "أتاي",
+                "latin": "atay",
+                "mot_id": "a1-03-atay",
+                "nature": "nom",
+                "glose": "thé",
+                "francais_indices": [
+                  3,
+                  4
+                ]
+              },
+              {
+                "arabe": "بلا",
+                "latin": "bla",
+                "mot_id": "a1-03-bla",
+                "nature": "preposition",
+                "glose": "sans",
+                "francais_indices": [
+                  5
+                ]
+              },
+              {
+                "arabe": "سكر",
+                "latin": "sekkar",
+                "mot_id": "a1-03-sekkar",
+                "nature": "nom",
+                "glose": "sucre",
+                "francais_indices": [
+                  6
+                ]
+              },
+              {
+                "arabe": "عافاك",
+                "latin": "3afak",
+                "mot_id": "a1-03-3afak",
+                "nature": "expression",
+                "glose": "s’il te plaît",
+                "francais_indices": [
+                  7,
+                  8,
+                  9,
+                  10
+                ]
+              }
+            ]
+          },
+          "suivant": "manger"
+        },
+        {
+          "phrase": {
+            "arabe": "واخا، شكرا.",
+            "latin": "wa5a, choukran.",
+            "francais": "D’accord, merci.",
+            "audio": null,
+            "segments": [
+              {
+                "arabe": "واخا",
+                "latin": "wa5a",
+                "mot_id": "a1-03-wa5a",
+                "nature": "expression",
+                "glose": "d’accord",
+                "francais_indices": [
+                  0,
+                  1
+                ]
+              },
+              {
+                "arabe": "شكرا",
+                "latin": "choukran",
+                "mot_id": "a1-01-choukran",
+                "nature": "expression",
+                "glose": "merci",
+                "francais_indices": [
+                  2
+                ]
+              }
+            ]
+          },
+          "suivant": "fin-sucree"
+        }
+      ],
+      "fin": null
+    },
+    {
+      "id": "manger",
+      "personnage": "Hassan",
+      "replique": {
+        "arabe": "واخا! واش بغيتي شي حاجة مع أتاي؟",
+        "latin": "wa5a! wach bghiti chi 7aja m3a atay?",
+        "francais": "D’accord ! Est-ce que tu veux quelque chose avec le thé ?",
+        "audio": null,
+        "segments": [
+          {
+            "arabe": "واخا",
+            "latin": "wa5a",
+            "mot_id": "a1-03-wa5a",
+            "nature": "expression",
+            "glose": "d’accord",
+            "francais_indices": [
+              0,
+              1
+            ]
+          },
+          {
+            "arabe": "واش",
+            "latin": "wach",
+            "mot_id": "a1-01-wach",
+            "nature": "interrogatif",
+            "glose": "est-ce que",
+            "francais_indices": [
+              2,
+              3
+            ]
+          },
+          {
+            "arabe": "بغيتي",
+            "latin": "bghiti",
+            "mot_id": "a1-03-bgha",
+            "nature": "verbe",
+            "parties": [
+              {
+                "latin": "bghi",
+                "arabe": "بغي",
+                "role": "radical"
+              },
+              {
+                "latin": "ti",
+                "arabe": "تي",
+                "role": "suffixe"
+              }
+            ],
+            "glose": "tu veux",
+            "francais_indices": [
+              4,
+              5
+            ]
+          },
+          {
+            "arabe": "شي حاجة",
+            "latin": "chi 7aja",
+            "mot_id": "a1-03-chi-7aja",
+            "nature": "expression",
+            "glose": "quelque chose",
+            "francais_indices": [
+              6,
+              7
+            ]
+          },
+          {
+            "arabe": "مع",
+            "latin": "m3a",
+            "mot_id": "a1-02-m3a",
+            "nature": "preposition",
+            "glose": "avec",
+            "francais_indices": [
+              8
+            ]
+          },
+          {
+            "arabe": "أتاي",
+            "latin": "atay",
+            "mot_id": "a1-03-atay",
+            "nature": "nom",
+            "glose": "thé",
+            "francais_indices": [
+              9,
+              10
+            ]
+          }
+        ]
+      },
+      "choix": [
+        {
+          "phrase": {
+            "arabe": "إيه، بغيت حلوة، عافاك.",
+            "latin": "iyeh, bghit 7elwa, 3afak.",
+            "francais": "Oui, je voudrais un gâteau, s’il te plaît.",
+            "audio": null,
+            "segments": [
+              {
+                "arabe": "إيه",
+                "latin": "iyeh",
+                "mot_id": "a1-01-iyeh",
+                "nature": "expression",
+                "glose": "oui",
+                "francais_indices": [
+                  0
+                ]
+              },
+              {
+                "arabe": "بغيت",
+                "latin": "bghit",
+                "mot_id": "a1-03-bgha",
+                "nature": "verbe",
+                "parties": [
+                  {
+                    "latin": "bghi",
+                    "arabe": "بغي",
+                    "role": "radical"
+                  },
+                  {
+                    "latin": "t",
+                    "arabe": "ت",
+                    "role": "suffixe"
+                  }
+                ],
+                "glose": "je veux",
+                "francais_indices": [
+                  1,
+                  2
+                ]
+              },
+              {
+                "arabe": "حلوة",
+                "latin": "7elwa",
+                "mot_id": "a1-03-7elwa",
+                "nature": "nom",
+                "glose": "gâteau",
+                "francais_indices": [
+                  3,
+                  4
+                ]
+              },
+              {
+                "arabe": "عافاك",
+                "latin": "3afak",
+                "mot_id": "a1-03-3afak",
+                "nature": "expression",
+                "glose": "s’il te plaît",
+                "francais_indices": [
+                  5,
+                  6,
+                  7,
+                  8
+                ]
+              }
+            ]
+          },
+          "suivant": "payer"
+        },
+        {
+          "phrase": {
+            "arabe": "إيه، بغيت الحساب.",
+            "latin": "iyeh, bghit l7sab.",
+            "francais": "Oui, je voudrais l’addition.",
+            "audio": null,
+            "segments": [
+              {
+                "arabe": "إيه",
+                "latin": "iyeh",
+                "mot_id": "a1-01-iyeh",
+                "nature": "expression",
+                "glose": "oui",
+                "francais_indices": [
+                  0
+                ]
+              },
+              {
+                "arabe": "بغيت",
+                "latin": "bghit",
+                "mot_id": "a1-03-bgha",
+                "nature": "verbe",
+                "parties": [
+                  {
+                    "latin": "bghi",
+                    "arabe": "بغي",
+                    "role": "radical"
+                  },
+                  {
+                    "latin": "t",
+                    "arabe": "ت",
+                    "role": "suffixe"
+                  }
+                ],
+                "glose": "je veux",
+                "francais_indices": [
+                  1,
+                  2
+                ]
+              },
+              {
+                "arabe": "الحساب",
+                "latin": "l7sab",
+                "mot_id": "a1-03-7sab",
+                "nature": "nom",
+                "parties": [
+                  {
+                    "latin": "l",
+                    "arabe": "ال",
+                    "role": "article"
+                  },
+                  {
+                    "latin": "7sab",
+                    "arabe": "حساب",
+                    "role": "radical"
+                  }
+                ],
+                "glose": "l’addition",
+                "francais_indices": [
+                  3,
+                  4
+                ]
+              }
+            ]
+          },
+          "suivant": "deja"
+        }
+      ],
+      "fin": null
+    },
+    {
+      "id": "deja",
+      "personnage": "Hassan",
+      "replique": {
+        "arabe": "الحساب؟ و أتاي؟",
+        "latin": "l7sab? w atay?",
+        "francais": "L’addition ? Et le thé ?",
+        "audio": null,
+        "segments": [
+          {
+            "arabe": "الحساب",
+            "latin": "l7sab",
+            "mot_id": "a1-03-7sab",
+            "nature": "nom",
+            "parties": [
+              {
+                "latin": "l",
+                "arabe": "ال",
+                "role": "article"
+              },
+              {
+                "latin": "7sab",
+                "arabe": "حساب",
+                "role": "radical"
+              }
+            ],
+            "glose": "l’addition",
+            "francais_indices": [
+              0,
+              1
+            ]
+          },
+          {
+            "arabe": "و",
+            "latin": "w",
+            "mot_id": "a1-01-w",
+            "nature": "connecteur",
+            "glose": "et",
+            "francais_indices": [
+              2
+            ]
+          },
+          {
+            "arabe": "أتاي",
+            "latin": "atay",
+            "mot_id": "a1-03-atay",
+            "nature": "nom",
+            "glose": "thé",
+            "francais_indices": [
+              3,
+              4
+            ]
+          }
+        ]
+      },
+      "choix": [
+        {
+          "phrase": {
+            "arabe": "سمح ليا! بغيت حلوة.",
+            "latin": "sm7 liya! bghit 7elwa.",
+            "francais": "Pardon ! Je voudrais un gâteau.",
+            "audio": null,
+            "segments": [
+              {
+                "arabe": "سمح ليا",
+                "latin": "sm7 liya",
+                "mot_id": null,
+                "nature": "expression",
+                "glose": "pardon, à un homme",
+                "francais_indices": [
+                  0
+                ]
+              },
+              {
+                "arabe": "بغيت",
+                "latin": "bghit",
+                "mot_id": "a1-03-bgha",
+                "nature": "verbe",
+                "parties": [
+                  {
+                    "latin": "bghi",
+                    "arabe": "بغي",
+                    "role": "radical"
+                  },
+                  {
+                    "latin": "t",
+                    "arabe": "ت",
+                    "role": "suffixe"
+                  }
+                ],
+                "glose": "je veux",
+                "francais_indices": [
+                  1,
+                  2
+                ]
+              },
+              {
+                "arabe": "حلوة",
+                "latin": "7elwa",
+                "mot_id": "a1-03-7elwa",
+                "nature": "nom",
+                "glose": "gâteau",
+                "francais_indices": [
+                  3,
+                  4
+                ]
+              }
+            ]
+          },
+          "suivant": "payer"
+        },
+        {
+          "phrase": {
+            "arabe": "بسلامة!",
+            "latin": "bslama!",
+            "francais": "Au revoir !",
+            "audio": null,
+            "segments": [
+              {
+                "arabe": "بسلامة",
+                "latin": "bslama",
+                "mot_id": "a1-01-bslama",
+                "nature": "expression",
+                "glose": "au revoir",
+                "francais_indices": [
+                  0,
+                  1
+                ]
+              }
+            ]
+          },
+          "suivant": "fin-seche"
+        }
+      ],
+      "fin": null
+    },
+    {
+      "id": "payer",
+      "personnage": "Hassan",
+      "replique": {
+        "arabe": "تفضل، بصحتك!",
+        "latin": "tfeDDel, bSe7tek!",
+        "francais": "Voilà, bon appétit !",
+        "audio": null,
+        "segments": [
+          {
+            "arabe": "تفضل",
+            "latin": "tfeDDel",
+            "mot_id": "a1-03-tfeddel",
+            "nature": "expression",
+            "glose": "je t’en prie, voilà",
+            "francais_indices": [
+              0
+            ]
+          },
+          {
+            "arabe": "بصحتك",
+            "latin": "bSe7tek",
+            "mot_id": "a1-03-bse7tek",
+            "nature": "expression",
+            "glose": "à ta santé, bon appétit",
+            "francais_indices": [
+              1,
+              2
+            ]
+          }
+        ]
+      },
+      "choix": [
+        {
+          "phrase": {
+            "arabe": "شكرا! شحال الحساب، عافاك؟",
+            "latin": "choukran! ch7al l7sab, 3afak?",
+            "francais": "Merci ! Combien fait l’addition, s’il te plaît ?",
+            "audio": null,
+            "segments": [
+              {
+                "arabe": "شكرا",
+                "latin": "choukran",
+                "mot_id": "a1-01-choukran",
+                "nature": "expression",
+                "glose": "merci",
+                "francais_indices": [
+                  0
+                ]
+              },
+              {
+                "arabe": "شحال",
+                "latin": "ch7al",
+                "mot_id": "a1-03-ch7al",
+                "nature": "interrogatif",
+                "glose": "combien",
+                "francais_indices": [
+                  1
+                ]
+              },
+              {
+                "arabe": "الحساب",
+                "latin": "l7sab",
+                "mot_id": "a1-03-7sab",
+                "nature": "nom",
+                "parties": [
+                  {
+                    "latin": "l",
+                    "arabe": "ال",
+                    "role": "article"
+                  },
+                  {
+                    "latin": "7sab",
+                    "arabe": "حساب",
+                    "role": "radical"
+                  }
+                ],
+                "glose": "l’addition",
+                "francais_indices": [
+                  2,
+                  3,
+                  4
+                ]
+              },
+              {
+                "arabe": "عافاك",
+                "latin": "3afak",
+                "mot_id": "a1-03-3afak",
+                "nature": "expression",
+                "glose": "s’il te plaît",
+                "francais_indices": [
+                  5,
+                  6,
+                  7,
+                  8
+                ]
+              }
+            ]
+          },
+          "suivant": "fin-reussie"
+        },
+        {
+          "phrase": {
+            "arabe": "شكرا! شكون الحساب؟",
+            "latin": "choukran! chkoun l7sab?",
+            "francais": "Merci ! Qui est l’addition ?",
+            "audio": null,
+            "segments": [
+              {
+                "arabe": "شكرا",
+                "latin": "choukran",
+                "mot_id": "a1-01-choukran",
+                "nature": "expression",
+                "glose": "merci",
+                "francais_indices": [
+                  0
+                ]
+              },
+              {
+                "arabe": "شكون",
+                "latin": "chkoun",
+                "mot_id": "a1-01-chkoun",
+                "nature": "interrogatif",
+                "glose": "qui",
+                "francais_indices": [
+                  1
+                ]
+              },
+              {
+                "arabe": "الحساب",
+                "latin": "l7sab",
+                "mot_id": "a1-03-7sab",
+                "nature": "nom",
+                "parties": [
+                  {
+                    "latin": "l",
+                    "arabe": "ال",
+                    "role": "article"
+                  },
+                  {
+                    "latin": "7sab",
+                    "arabe": "حساب",
+                    "role": "radical"
+                  }
+                ],
+                "glose": "l’addition",
+                "francais_indices": [
+                  2,
+                  3,
+                  4
+                ]
+              }
+            ]
+          },
+          "suivant": "fin-qui"
+        }
+      ],
+      "fin": null
+    },
+    {
+      "id": "fin-reussie",
+      "personnage": "Hassan",
+      "replique": {
+        "arabe": "عشرين درهم. شكرا!",
+        "latin": "3echrin derhem. choukran!",
+        "francais": "Vingt dirhams. Merci !",
+        "audio": null,
+        "segments": [
+          {
+            "arabe": "عشرين",
+            "latin": "3echrin",
+            "mot_id": null,
+            "nature": "nombre",
+            "glose": "vingt",
+            "francais_indices": [
+              0
+            ]
+          },
+          {
+            "arabe": "درهم",
+            "latin": "derhem",
+            "mot_id": "a1-03-derhem",
+            "nature": "nom",
+            "glose": "dirham",
+            "francais_indices": [
+              1
+            ]
+          },
+          {
+            "arabe": "شكرا",
+            "latin": "choukran",
+            "mot_id": "a1-01-choukran",
+            "nature": "expression",
+            "glose": "merci",
+            "francais_indices": [
+              2
+            ]
+          }
+        ]
+      },
+      "choix": [],
+      "fin": {
+        "type": "reussie",
+        "explication": "Tu as commandé, précisé tes goûts et demandé l’addition poliment."
+      }
+    },
+    {
+      "id": "fin-qui",
+      "personnage": "Hassan",
+      "replique": {
+        "arabe": "شكون؟ الحساب، عشرين درهم!",
+        "latin": "chkoun? l7sab, 3echrin derhem!",
+        "francais": "Qui ? L’addition, vingt dirhams !",
+        "audio": null,
+        "segments": [
+          {
+            "arabe": "شكون",
+            "latin": "chkoun",
+            "mot_id": "a1-01-chkoun",
+            "nature": "interrogatif",
+            "glose": "qui",
+            "francais_indices": [
+              0
+            ]
+          },
+          {
+            "arabe": "الحساب",
+            "latin": "l7sab",
+            "mot_id": "a1-03-7sab",
+            "nature": "nom",
+            "parties": [
+              {
+                "latin": "l",
+                "arabe": "ال",
+                "role": "article"
+              },
+              {
+                "latin": "7sab",
+                "arabe": "حساب",
+                "role": "radical"
+              }
+            ],
+            "glose": "l’addition",
+            "francais_indices": [
+              1,
+              2
+            ]
+          },
+          {
+            "arabe": "عشرين",
+            "latin": "3echrin",
+            "mot_id": null,
+            "nature": "nombre",
+            "glose": "vingt",
+            "francais_indices": [
+              3
+            ]
+          },
+          {
+            "arabe": "درهم",
+            "latin": "derhem",
+            "mot_id": "a1-03-derhem",
+            "nature": "nom",
+            "glose": "dirham",
+            "francais_indices": [
+              4
+            ]
+          }
+        ]
+      },
+      "choix": [],
+      "fin": {
+        "type": "maladroite",
+        "explication": "« chkoun » demande une personne. Pour un prix, dis « ch7al »."
+      }
+    },
+    {
+      "id": "fin-sucree",
+      "personnage": "Hassan",
+      "replique": {
+        "arabe": "بصحتك!",
+        "latin": "bSe7tek!",
+        "francais": "À ta santé !",
+        "audio": null,
+        "segments": [
+          {
+            "arabe": "بصحتك",
+            "latin": "bSe7tek",
+            "mot_id": "a1-03-bse7tek",
+            "nature": "expression",
+            "glose": "à ta santé, bon appétit",
+            "francais_indices": [
+              0,
+              1,
+              2
+            ]
+          }
+        ]
+      },
+      "choix": [],
+      "fin": {
+        "type": "maladroite",
+        "explication": "Tu bois un thé très sucré que tu ne voulais pas. « bla sekkar » aurait suffi."
+      }
+    },
+    {
+      "id": "fin-seche",
+      "personnage": "Hassan",
+      "replique": {
+        "arabe": "بسلامة!",
+        "latin": "bslama!",
+        "francais": "Au revoir !",
+        "audio": null,
+        "segments": [
+          {
+            "arabe": "بسلامة",
+            "latin": "bslama",
+            "mot_id": "a1-01-bslama",
+            "nature": "expression",
+            "glose": "au revoir",
+            "francais_indices": [
+              0,
+              1
+            ]
+          }
+        ]
+      },
+      "choix": [],
+      "fin": {
+        "type": "maladroite",
+        "explication": "Partir après une erreur paraît froid. Dis « sm7 liya », corrige-toi, et la conversation reprend."
+      }
+    }
+  ],
+  "source": {
+    "type": "modele",
+    "ref": null
+  },
+  "doute": null,
+  "review_status": "a_relire"
+}

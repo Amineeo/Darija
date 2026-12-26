@@ -216,7 +216,8 @@ export function possibles(element: ElementRef, contenu: Contenu, connus: Readonl
 
   /** Choisir la traduction, parmi celles d'autres phrases connues. */
   const traduction = (id: string, phrase: Phrase, explication: string | null) => {
-    const vus = new Set([sansPrecision(phrase.francais)]);
+    // Tous les sens connus de la phrase seraient justes, même portés aussi par une autre phrase.
+    const vus = new Set([phrase, ...[...contenu.phrases.values()].filter((p) => memeTexte(p) === memeTexte(phrase))].map((p) => sansPrecision(p.francais)));
     const autres = melanger(phrases, hasard).flatMap(([, p]) => {
       const cle = sansPrecision(p.francais);
       // Une même phrase peut avoir deux sens (« kat- » : tu ou elle) : les deux seraient justes.

@@ -17,6 +17,8 @@ const verbe = (id: string) => {
   if (!v) throw new Error(id);
   return v;
 };
+const redigees = contenu.unites.filter((u) => u.statut === 'redigee');
+const derniere = redigees.at(-1)?.id ?? '';
 const texte = (p: { segments: readonly { latin: string }[] }) => p.segments.map((s) => s.latin).join(' ');
 
 describe('aucune mention de relecture à l’écran', () => {
@@ -42,8 +44,15 @@ describe('personnes et temps de l’unité 2', () => {
   it('une phrase ou un exercice attend la leçon qui l’enseigne, même fait de mots connus', () => {
     const avant = motsJusqua(contenu, 'a1-01-saluer');
     expect(phrasesAccessibles(contenu, avant).filter(([id]) => id.startsWith('a1-02'))).toEqual([]);
-    for (const id of contenu.exercices.keys()) expect(presente(contenu, id, avant), id).toBe(id.startsWith('a1-01'));
-    for (const id of contenu.phrases.keys()) expect(presente(contenu, id, vus), id).toBe(true);
+    for (const u of redigees) {
+      const connus = motsJusqua(contenu, u.id);
+      const ouvertes = contenu.unites.filter((x) => x.numero <= u.numero).map((x) => x.id.slice(0, 5));
+      for (const id of contenu.exercices.keys()) expect(presente(contenu, id, connus), `${u.id} : ${id}`).toBe(ouvertes.includes(id.slice(0, 5)));
+      // Aucune phrase ne sert avant son unité.
+      for (const [id] of phrasesAccessibles(contenu, connus)) expect(ouvertes, `${u.id} : ${id}`).toContain(id.slice(0, 5));
+    }
+    const tout = motsJusqua(contenu, derniere);
+    for (const id of contenu.phrases.keys()) expect(presente(contenu, id, tout), id).toBe(true);
   });
   it('la fiche d’un nouveau verbe ne montre que des formes enseignées', () => {
     expect(formesPresentees(verbe('a1-02-kan'), verbe('a1-02-kan').phrases).map((f) => f.latin)).toEqual(['kan', 'kant']);
@@ -65,7 +74,7 @@ describe('questions sans double réponse', () => {
     let vues = 0;
     for (let graine = 1; graine <= 3; graine++) {
       for (const el of elements) {
-        for (const p of possibles(el, contenu, vus, creerHasard(graine))) {
+        for (const p of possibles(el, contenu, motsJusqua(contenu, derniere), creerHasard(graine))) {
           if (p.exercice !== 'qcm' && p.exercice !== 'trou') continue;
           const { forme, correction } = p.creer();
           if (forme.type !== 'choix' || !correction) continue;
@@ -80,9 +89,9 @@ describe('questions sans double réponse', () => {
   });
 });
 
-describe('bilan de l’unité 2', () => {
+describe.each(redigees.filter((u) => u.numero > 1).map((u) => u.id))('bilan de %s', (unite) => {
   it.each([1, 2, 3, 4, 5])('20 questions, quatre par compétence (tirage %i)', (graine) => {
-    const b = composerBilan(contenu, FAMILLE, creerHasard(graine));
+    const b = composerBilan(contenu, unite, creerHasard(graine));
     expect(b).toHaveLength(20);
     for (const c of ['comprendre', 'vocabulaire', 'grammaire', 'conjugaison', 'exprimer']) expect(b.filter((q) => q.competence === c)).toHaveLength(4);
   });
