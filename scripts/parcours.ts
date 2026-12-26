@@ -1,5 +1,6 @@
 // Joue l'application comme un utilisateur : leçons, reprise après fermeture, bilan, défi final, atelier et révisions, en mode avion.
 // Usage : npm run parcours -- <dossier de captures> [unité, la première par défaut]
+// TAILLE="Très grande" joue tout avec ce réglage de texte.
 import { mkdirSync, readFileSync } from 'node:fs';
 import path from 'node:path';
 import { chromium, type Page } from 'playwright';
@@ -17,6 +18,7 @@ const PORT = Number(process.env.PORT ?? 4181);
 const serveur = await preview({ base, preview: { port: PORT, strictPort: true } });
 const url = serveur.resolvedUrls?.local[0] ?? `http://localhost:${PORT}${base}`;
 const navigateur = await chromium.launch({ args: ['--use-fake-ui-for-media-stream', '--use-fake-device-for-media-stream', '--autoplay-policy=no-user-gesture-required'] });
+const TAILLE = process.env.TAILLE;
 const defauts = new Set<string>();
 const signaler = (d: string) => defauts.add(d);
 const { unites } = JSON.parse(readFileSync('content/curriculum.json', 'utf8')) as Curriculum;
@@ -83,6 +85,11 @@ async function jouer(largeur: number, hauteur: number, theme: 'light' | 'dark', 
   };
   const bouton = (nom: string | RegExp) => page.getByRole('button', { name: nom, exact: typeof nom === 'string' });
 
+  /** Chaque question, et pas seulement la première de son type : une longue phrase peut déborder. */
+  const largeurTenue = async (ou: string) => {
+    if (await page.evaluate(() => document.documentElement.scrollWidth > document.documentElement.clientWidth)) signaler(`défilement horizontal ${largeur} : ${ou}`);
+  };
+
   /** Joue l'activité affichée ; une question sur cinq est ratée exprès. */
   async function activite(s: Seance, rater: boolean) {
     const a = s.activites[s.position];
@@ -110,6 +117,7 @@ async function jouer(largeur: number, hauteur: number, theme: 'light' | 'dark', 
     const nom = `exercice-${exercice}`;
     await page.locator('main section h1').waitFor();
     await photo(nom);
+    await largeurTenue(`${nom} ${a.epreuve.phrase_id}`);
     if (forme.type === 'carte') {
       await bouton('Voir la réponse').click();
       await photo('exercice-carte-reponse');
@@ -142,6 +150,7 @@ async function jouer(largeur: number, hauteur: number, theme: 'light' | 'dark', 
     if (forme.type === 'ecrire' && !rater && !titre?.includes('Exact')) signaler(`réponse du contenu refusée : ${a.epreuve.phrase_id} (${titre})`);
     if (rater && !titre?.includes('À revoir')) signaler(`mauvaise réponse acceptée : ${a.epreuve.phrase_id} (${titre})`);
     await photo(`${nom}-${rater ? 'revoir' : 'juste'}`);
+    await largeurTenue(`${nom} corrigé ${a.epreuve.phrase_id}`);
     return correction.getByRole('button', { name: 'Continuer' }).click();
   }
 
@@ -150,6 +159,12 @@ async function jouer(largeur: number, hauteur: number, theme: 'light' | 'dark', 
   await page.evaluate(() => navigator.serviceWorker.ready.then(() => undefined));
   await page.getByText('Prêt hors ligne').waitFor({ timeout: 15_000 });
   await page.getByText('sons compris').waitFor({ timeout: 30_000 });
+  if (TAILLE) {
+    await page.goto(`${url}#/moi`);
+    await bouton(TAILLE).click();
+    await page.goto(`${url}#/`);
+    await bouton('Commencer ma séance').waitFor();
+  }
   await photo('accueil-debut');
 
   /** Joue la séance ouverte jusqu'à son écran de fin ; `rater` choisit les questions manquées. */

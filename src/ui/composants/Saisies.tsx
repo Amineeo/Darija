@@ -140,9 +140,9 @@ const TOUCHES = ['3', '7', '9', '5', 'ch', 'gh'];
 /** Lettres de la darija absentes d'un clavier français. */
 export function Touches({ desactive = false, onTouche }: { desactive?: boolean; onTouche: (t: string) => void }) {
   return (
-    <div role="group" aria-label="Lettres de la darija" className="mt-2 flex gap-2">
+    <div role="group" aria-label="Lettres de la darija" className="mt-2 flex gap-1.5">
       {TOUCHES.map((t) => (
-        <button key={t} type="button" disabled={desactive} onClick={() => onTouche(t)} className="min-h-11 min-w-11 flex-1 rounded-petit border-2 border-contour bg-surface font-semibold active:bg-trait disabled:text-doux">{t}</button>
+        <button key={t} type="button" disabled={desactive} onClick={() => onTouche(t)} className="min-h-11 min-w-0 flex-1 rounded-petit border-2 border-contour bg-surface font-semibold active:bg-trait disabled:text-doux">{t}</button>
       ))}
     </div>
   );

@@ -268,7 +268,8 @@ export function possibles(element: ElementRef, contenu: Contenu, connus: Readonl
 
   if (element.sorte === 'notion') {
     const fiche = contenu.fiches.get(element.id);
-    const regle = fiche?.regle[0] ?? null;
+    // La règle entière : sa première ligne seule parlerait de « il » devant une phrase avec « elle ».
+    const regle = fiche ? fiche.regle.join(' ') : null;
     for (const p of fiche?.phrases ?? []) {
       if (p.retire || p.segments.length < 2 || !accessible(p, connus) || !presente(contenu, p.id, connus)) continue;
       traduction(p.id, p, regle);
@@ -291,7 +292,7 @@ export function possibles(element: ElementRef, contenu: Contenu, connus: Readonl
         exercice: 'ordre',
         creer: () => ({
           phrase_id: p.id, exercice: 'ordre', consigne: 'Remettre la phrase en ordre', elements: [element], nature_erreur: 'ordre',
-          explication: fiche?.regle[0] ?? null, correction: p, forme: formeOrdre(p, [], hasard),
+          explication: regle, correction: p, forme: formeOrdre(p, [], hasard),
         }),
       });
     }

@@ -1,6 +1,6 @@
 # État du projet
 
-**Phase 8 (suivi) fusionnée dans `main` le 26 décembre 2026, avec l'accord de l'utilisateur ; export et partage à vérifier sur son iPhone.** Phase 7 (audio) fusionnée le 26 décembre 2026 ; son, micro et mode avion restent à vérifier sur son iPhone. Ensuite : Phase 10 (recette) ; la Phase 9 (tuteur IA) seulement si l’utilisateur la demande. Application en ligne : https://amineeo.github.io/Darija/
+**Phase 10 (recette) terminée sur la branche `claude/funny-lamport-eyu2y0`, à valider puis à fusionner.** Preuves critère par critère et essais à faire sur l'iPhone : `docs/RECETTE.md`. La Phase 9 (tuteur IA) est écartée pour l'instant, à la demande de l'utilisateur. Phases 0 à 8 dans `main`. Application en ligne : https://amineeo.github.io/Darija/
 
 **Les versions 1 et 2 de la base sont figées** : l'utilisateur y a sa vraie progression. Tout changement de `src/donnees/base.ts` ajoute une version et un test de migration.
 
@@ -54,8 +54,14 @@
   - `SAUVEGARDE=<fichier> npm run captures` : écrans photographiés avec une progression.
 - `tests/phase7.json` : progression fictive écrite par la version en ligne avant la Phase 8. Ne pas la régénérer.
 
+- Phase 10, sans changer la base ni le contenu :
+  - l'accueil s'affiche avec un résumé du contenu, le reste se charge juste après (`src/sommaire.ts`, `src/suite.ts`) ;
+  - défauts corrigés : liste dans `docs/RECETTE.md` ;
+  - `TAILLE="Très grande"` devant `node scripts/parcours.ts` joue une unité avec ce réglage.
+
 ## Reste
-- Phases 9 et 10 (section 16 de `SPEC.md`).
+- Essais sur l'iPhone : liste dans `docs/RECETTE.md`.
+- Phase 9 seulement si l'utilisateur la demande. Contenu suivant : unités A2.
 - Textes sans enregistrement : `docs/AUDIO_MANQUANT.md`. Surtout les dialogues, les textes et les phrases de leçon.
 
 ## Commandes citées dans CLAUDE.md mais pas encore créées
@@ -69,7 +75,7 @@
 - Partage et choix d'un fichier, installation, impression, mode avion, son et micro non essayés sur iPhone : seul Chromium est disponible en session cloud.
 - Formes incertaines : écartées, ou gardées avec une courte note visible. Le champ `doute` reste dans les fichiers.
 - `content/essais.json` ne sert qu'à la page des composants : jamais proposé à l'étude.
-- Tout le contenu est chargé au démarrage (365 ko compressés pour 5 unités) : à charger à la demande quand il gênera.
+- Ouvrir directement Parcours ou une unité, sans cache, reste sous 90 en performance (83 à 85) : ces écrans attendent tout le contenu. Une fois l'application installée, tout vient du téléphone.
 - `sources/` disparaît avec la machine : `npm run sources:telecharger`.
 - Hugging Face est accessible dans l'environnement cloud « Darija », avec un jeton enregistré comme secret réseau ; pas dans les autres.
 - Personne n'a écouté les enregistrements : voir `SOURCES.md`. Un fichier remplacé sous le même nom reste dans l'ancienne version sur le téléphone jusqu'à « Libérer la place ».

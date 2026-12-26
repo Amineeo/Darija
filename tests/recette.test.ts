@@ -90,4 +90,13 @@ describe('recette', () => {
     expect(avec('notion-questions')).toEqual([true]);
     expect(avec('notion-pronoms')).toEqual([false, false]);
   });
+
+  it('en révision, une notion s’explique par sa règle entière, jamais par la première ligne seule', () => {
+    const connus = motsJusqua(contenu, contenu.lecons.at(-1)?.unite.id ?? '');
+    for (const [id, fiche] of contenu.fiches) {
+      const dites = possibles({ sorte: 'notion', id, variante: null }, contenu, connus, creerHasard(1)).map((p) => p.creer()).filter((e) => e.exercice === 'ordre' && e.nature_erreur === 'ordre' && !contenu.exercices.has(e.phrase_id));
+      expect(dites.length, id).toBeGreaterThan(0);
+      for (const e of dites) for (const ligne of fiche.regle) expect(e.explication, e.phrase_id).toContain(ligne);
+    }
+  });
 });
