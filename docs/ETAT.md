@@ -1,11 +1,11 @@
 # État du projet
 
-**Phase 4 (parcours et exercices) terminée sur sa branche, à valider par l'utilisateur.** Phase 3 validée et en ligne depuis le 26 décembre 2026 : https://amineeo.github.io/Darija/
+**Phase 4 (parcours et exercices) validée le 26 décembre 2026.** Prochaine : Phase 5. Application en ligne : https://amineeo.github.io/Darija/
 
 **La version 1 de la base est figée** : l'utilisateur y a sa vraie progression. Tout changement de `src/donnees/base.ts` ajoute une version et un test de migration.
 
 ## Fait
-- Phases 0, 1, 1 bis, 2 et 3 validées et fusionnées.
+- Phases 0, 1, 1 bis, 2, 3 et 4 validées et fusionnées.
 - Unité 1 « Saluer et se présenter » : 30 mots, 2 verbes, 3 notions, 5 leçons, 51 exercices, dialogue, texte, mise en situation. Vérifiée par le sous-agent, **pas par un locuteur** : tout est `a_relire`.
 - Séance guidée : Aujourd'hui, leçons avec encadrés et code couleur, 9 types d'exercices, correction expliquée, reprise des erreurs, reprise exacte après fermeture, écran de fin.
 - Points, série avec jours de gel, réglages, mode silencieux, sauvegarde.
@@ -22,7 +22,6 @@
 - `npm run parcours` : unité entière, bilan raté puis réussi, défi, atelier et 4 séances de révision, sans réseau, à 390 et 360 px.
 
 ## Reste
-- Validation de la Phase 4, puis fusion dans `main` (met en ligne).
 - Phases 5 à 10 (section 16 de `SPEC.md`).
 - Texte de l'unité 1 : rédigé, affiché en Phase 6.
 - Dirhams, étoiles, niveaux, badges et récompense des quêtes : Phase 8.
