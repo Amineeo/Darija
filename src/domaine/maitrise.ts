@@ -39,3 +39,4 @@ export function maitrises(journal: readonly Evenement[]): Map<string, Maitrise> 
   }));
 }
 export const NOUVELLE: Maitrise = { etat: 'nouvelle', jours: 0, production: false };
+export const libelleMaitrise = (m: Maitrise) => (m.etat === 'maitrisee' ? 'Maîtrisé' : m.etat === 'nouvelle' ? 'À travailler' : `En cours : ${Math.min(3, m.jours)} jour${m.jours > 1 ? 's' : ''} réussi${m.jours > 1 ? 's' : ''} sur 3`);

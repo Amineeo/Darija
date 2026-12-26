@@ -15,6 +15,7 @@ import { BaseDarija } from '../src/donnees/base.ts';
 import { lireJournal, lireReglages } from '../src/donnees/progression.ts';
 import { exporter, restaurer } from '../src/donnees/sauvegardes.ts';
 import { choisirReplique, commencerAtelier, commencerBilan, commencerDefi, commencerRattrapage, commencerSeance, contester, lireSituation, passerEcran, repondre, seanceEnCours, terminerBilan, terminerDefi } from '../src/donnees/seances.ts';
+import { VERSION_SAUVEGARDE } from '../src/schemas/index.ts';
 import type { NatureErreur, Resultat } from '../src/schemas/index.ts';
 import { contexteTest, fabrique } from './fabrique-revision.ts';
 
@@ -76,14 +77,14 @@ describe('progression de la Phase 3', () => {
     await b.delete();
   });
 
-  it('sa sauvegarde (version 1) se restaure à l’identique, et repart en version 2', async () => {
+  it('sa sauvegarde (version 1) se restaure à l’identique, et repart dans la version actuelle', async () => {
     const lu = lireSauvegarde(JSON.stringify(phase3.sauvegarde));
     if (!lu.ok) throw new Error(lu.erreur);
     expect(lu.sauvegarde.schema_version).toBe(1);
     await restaurer(base, t.ctx, lu.sauvegarde, 'remplacer');
     expect(await lireJournal(base)).toEqual(lu.sauvegarde.journal);
     expect(await base.elements.toArray()).toEqual(phase3.tables.elements);
-    expect((await exporter(base, t.ctx)).schema_version).toBe(2);
+    expect((await exporter(base, t.ctx)).schema_version).toBe(VERSION_SAUVEGARDE);
   });
 });
 

@@ -90,6 +90,10 @@ const Compte = { justes: z.int().min(0), total: z.int().positive() };
 
 const base = { id: z.string().min(1), instant: Instant, fuseau: Fuseau };
 
+export const MOTIFS_ERREUR = ['sens', 'ecriture', 'autre'] as const;
+export const MotifErreur = z.enum(MOTIFS_ERREUR);
+export const NOTE_MAX = 300;
+
 /** Journal : on ajoute, on ne réécrit jamais. Un exercice peut porter sur plusieurs éléments. */
 export const Evenement = z.discriminatedUnion('type', [
   z
@@ -119,7 +123,6 @@ export const Evenement = z.discriminatedUnion('type', [
       duree_ms: z.int().min(0).max(DUREE_ETAPE_MAX_MS),
     })
     .strict(),
-  /** « Ma réponse était correcte aussi » : la réponse contestée reste lisible dans le journal. */
   /** Bilan d'unité terminé. La réussite se déduit du compte : elle n'est jamais stockée. */
   z
     .object({
@@ -144,18 +147,34 @@ export const Evenement = z.discriminatedUnion('type', [
       duree_ms: z.int().min(0).max(DUREE_SITUATION_MAX_MS),
     })
     .strict(),
+  /** « Ma réponse était correcte aussi » : la réponse contestée reste lisible dans le journal. */
   z.object({ ...base, type: z.literal('signalement'), reponse_id: z.string().min(1) }).strict(),
+  /** Dialogue ou texte lu jusqu'à la dernière question de compréhension. */
+  z
+    .object({
+      ...base,
+      type: z.literal('lecture'),
+      lecture_id: IdContenu,
+      ...Compte,
+      duree_ms: z.int().min(0).max(DUREE_ETAPE_MAX_MS),
+    })
+    .strict()
+    .refine((l) => l.justes <= l.total, { message: 'plus de bonnes réponses que de questions' }),
+  /** « À revoir bientôt » : l'élément passe en tête des révisions jusqu'à sa prochaine réponse. */
+  z.object({ ...base, type: z.literal('demande'), sorte: z.enum(['mot', 'verbe']), element_id: IdContenu }).strict(),
+  /** « Signaler une erreur » sur un mot, un verbe ou une phrase du contenu. */
+  z.object({ ...base, type: z.literal('erreur_contenu'), contenu_id: IdContenu, motif: MotifErreur, note: z.string().max(NOTE_MAX).nullable() }).strict(),
   z.object({ ...base, type: z.literal('annulation'), reponse_id: z.string().min(1) }).strict(),
   z.object({ ...base, type: z.literal('reglages'), reglages: Reglages }).strict(),
 ]);
 
-/** 2 : bilans d'unité et défis dans le journal (Phase 4). Une sauvegarde de version 1 se lit telle quelle. */
-export const VERSION_SAUVEGARDE = 2;
+/** 2 : bilans d'unité et défis (Phase 4). 3 : lectures, demandes et erreurs signalées (Phase 6). Les versions précédentes se lisent telles quelles. */
+export const VERSION_SAUVEGARDE = 3;
 /** Les cartes n'y figurent pas : elles se reconstituent exactement depuis le journal. */
 export const Sauvegarde = z
   .object({
     application: z.literal('darija'),
-    schema_version: z.union([z.literal(1), z.literal(VERSION_SAUVEGARDE)]),
+    schema_version: z.union([z.literal(1), z.literal(2), z.literal(VERSION_SAUVEGARDE)]),
     exporte_le: Instant,
     reglages: Reglages,
     journal: z.array(Evenement),
@@ -173,5 +192,8 @@ export type Evenement = z.infer<typeof Evenement>;
 export type EtapeFaite = Extract<Evenement, { type: 'etape' }>;
 export type TestFait = Extract<Evenement, { type: 'test' }>;
 export type Competence = z.infer<typeof Competence>;
+export type Demande = Extract<Evenement, { type: 'demande' }>;
+export type LectureFaite = Extract<Evenement, { type: 'lecture' }>;
+export type MotifErreur = z.infer<typeof MotifErreur>;
 export type Reponse = Extract<Evenement, { type: 'reponse' }>;
 export type Sauvegarde = z.infer<typeof Sauvegarde>;

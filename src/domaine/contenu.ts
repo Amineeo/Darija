@@ -35,6 +35,7 @@ export interface Contenu {
   fiches: Map<string, NotionEnseignee>;
   exercices: Map<string, Exercice>;
   dialogues: Map<string, Dialogue>;
+  textes: Map<string, Texte>;
   /** Par identifiant d'unité. */
   situations: Map<string, Situation>;
   presentations: Map<string, Unite>;
@@ -48,7 +49,7 @@ export interface Contenu {
 
 export function indexer(curriculum: readonly EntreeCurriculum[], contenus: ReadonlyMap<string, ContenuUnite>, notions: readonly NotionCarte[] = []): Contenu {
   const c: Contenu = {
-    unites: [...curriculum], lecons: [], mots: new Map(), verbes: new Map(), fiches: new Map(), exercices: new Map(), dialogues: new Map(), phrases: new Map(),
+    unites: [...curriculum], lecons: [], mots: new Map(), verbes: new Map(), fiches: new Map(), exercices: new Map(), dialogues: new Map(), textes: new Map(), phrases: new Map(),
     situations: new Map(), presentations: new Map(), ancres: new Map(), notions: new Map(notions.map((n) => [n.id, n])),
   };
   for (const unite of curriculum) {
@@ -64,6 +65,7 @@ export function indexer(curriculum: readonly EntreeCurriculum[], contenus: Reado
     for (const f of u.grammaire) if (!c.fiches.has(f.notion_id)) c.fiches.set(f.notion_id, f);
     for (const e of u.exercices) if (!e.retire) c.exercices.set(e.id, e);
     c.dialogues.set(u.dialogue.id, u.dialogue);
+    c.textes.set(u.texte.id, u.texte);
     if (!u.situation.retire) c.situations.set(unite.id, u.situation);
     c.presentations.set(unite.id, u.unite);
     const { verbes, grammaire, dialogue, texte } = u;
@@ -174,6 +176,9 @@ export function elementsLecon(c: Contenu, lecon: Lecon): ElementRef[] {
   }
   return [...elements.values()];
 }
+
+/** Unité d'un contenu, d'après le préfixe de son identifiant. */
+export const uniteDe = (c: Contenu, id: string) => c.unites.find((u) => u.id.startsWith(id.split('-', 2).join('-') + '-'));
 
 /** Éléments des leçons dispensées : ils entrent dans les révisions au rythme du quota, sans leçon. */
 export const elementsDispenses = (c: Contenu, a: Avancement): ElementRef[] =>

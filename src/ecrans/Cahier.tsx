@@ -1,11 +1,11 @@
 import { useEffect, useMemo, useState } from 'react';
 import { etudie } from '../domaine/atelier.ts';
-import { accessible, avancement, connus, elementsLecon, estFaite } from '../domaine/contenu.ts';
+import { accessible, avancement, connus } from '../domaine/contenu.ts';
 import { NOMS_MODELES, NOMS_TEMPS, nomPersonne } from '../domaine/grammaire.ts';
-import { maitrises, NOUVELLE, type Maitrise } from '../domaine/maitrise.ts';
+import { libelleMaitrise, maitrises, NOUVELLE } from '../domaine/maitrise.ts';
+import { notionsEtudiees } from '../domaine/notions.ts';
 import { typographier } from '../domaine/phrase.ts';
 import { lireJournal } from '../donnees/progression.ts';
-
 import type { Evenement, Mot } from '../schemas/index.ts';
 import { Cadre } from '../ui/Cadre.tsx';
 import { Bouton } from '../ui/composants/Bouton.tsx';
@@ -14,16 +14,17 @@ import { Segments } from '../ui/composants/Saisies.tsx';
 import { Carte, Etat } from '../ui/composants/Structure.tsx';
 import { useOutils } from '../ui/contexte.ts';
 import { Forme, Regle } from './lecon.tsx';
+import { LigneMot, PanneauMot } from './mots.tsx';
 
 const RETOUR = { nom: 'Parcours', route: '#/parcours' } as const;
 const PAGES = [{ valeur: 'regles', texte: 'Règles' }, { valeur: 'verbes', texte: 'Verbes' }, { valeur: 'mots', texte: 'Mots' }] as const;
-const libelleMaitrise = (m: Maitrise) => (m.etat === 'maitrisee' ? 'Maîtrisé' : m.etat === 'nouvelle' ? 'À travailler' : `En cours : ${Math.min(3, m.jours)} jour${m.jours > 1 ? 's' : ''} réussi${m.jours > 1 ? 's' : ''} sur 3`);
 /** Les thèmes sont des clés du contenu, sans accents. */
 const nomTheme = (t: string) => ({ metiers: 'métiers', negation: 'négation' })[t] ?? t.replaceAll('-', ' ');
 
 export function Cahier() {
   const { base, contenu, reglages } = useOutils();
   const [journal, setJournal] = useState<Evenement[] | 'erreur' | null>(null);
+  const [choisi, setChoisi] = useState<Mot | null>(null);
   const [page, setPage] = useState<(typeof PAGES)[number]['valeur']>('regles');
   useEffect(() => {
     void lireJournal(base).then(setJournal, () => setJournal('erreur'));
@@ -32,12 +33,9 @@ export function Cahier() {
     if (journal === null || journal === 'erreur') return null;
     const a = avancement(journal);
     const vus = connus(contenu, a);
-    // Une règle entre dans le cahier une fois son étape faite.
-    const regles = new Set(contenu.lecons.flatMap((l) => l.lecon.etapes.flatMap((e, i) => (e.temps === 'regle' && (estFaite(a, l) || a.etapes.get(l.lecon.id)?.has(i)) ? [e.notion_id] : []))));
-    for (const l of contenu.lecons) if (estFaite(a, l)) for (const e of elementsLecon(contenu, l.lecon)) if (e.sorte === 'notion') regles.add(e.id);
     const themes = new Map<string, Mot[]>();
     for (const m of contenu.mots.values()) if (!m.retire && vus.has(m.id)) themes.set(m.theme, [...(themes.get(m.theme) ?? []), m]);
-    return { vus, regles: [...regles].filter((id) => contenu.fiches.has(id)), themes, etudie: etudie(contenu, vus), maitrise: maitrises(journal) };
+    return { vus, regles: [...notionsEtudiees(contenu, a)], themes, etudie: etudie(contenu, vus), maitrise: maitrises(journal) };
   }, [contenu, journal]);
 
   if (journal === 'erreur') return <Cadre onglet="parcours" titre="Mon cahier" retour={RETOUR}><Etat type="erreur" titre="Cahier illisible" detail="Ta progression n’a pas changé." action="Revenir au parcours" onAction={() => { window.location.hash = '#/parcours'; }} /></Cadre>;
@@ -96,15 +94,13 @@ export function Cahier() {
           <Carte>
             <ul className="divide-y divide-trait">
               {mots.map((m) => (
-                <li key={m.id} className="flex min-h-16 items-center justify-between gap-3 py-1">
-                  <span className="min-w-0"><span lang="ary-Latn" className="block text-latin font-bold">{m.latin}</span><span className="block text-petit">{m.francais.join(', ')}</span></span>
-                  <span lang="ary" dir="rtl" className="font-arabe text-arabe font-medium">{m.arabe}</span>
-                </li>
+                <li key={m.id}><LigneMot arabe={m.arabe} latin={m.latin} francais={m.francais.join(', ')} onClick={() => setChoisi(m)} /></li>
               ))}
             </ul>
           </Carte>
         </section>
       ))}
+      {choisi && <PanneauMot key={choisi.id} cible={{ entree: { sorte: 'mot', id: choisi.id } }} onFermer={() => setChoisi(null)} />}
     </Cadre>
   );
 }

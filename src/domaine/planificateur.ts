@@ -26,6 +26,9 @@ export function estDue(carte: EtatCarte, { instant, fuseau }: Moment): boolean {
   return carte.etat !== 'revision' || carte.jour < jourEtude(instant, fuseau);
 }
 
+/** Demandée par l'utilisateur : elle peut revenir avant son échéance, mais jamais deux fois le même jour. */
+export const estAnticipable = (carte: EtatCarte, { instant, fuseau }: Moment) => carte.etat === 'revision' && carte.jour < jourEtude(instant, fuseau);
+
 export function apercu(p: Planificateur, cle: string, carte: EtatCarte | null, moment: Moment): Record<Note, EtatCarte> {
   const noter = (note: Note) => p.noter(cle, carte, note, moment);
   return { 1: noter(1), 2: noter(2), 3: noter(3), 4: noter(4) };

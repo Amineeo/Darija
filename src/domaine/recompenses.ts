@@ -21,6 +21,8 @@ export const BAREME = {
   bilan: 50,
   defi: 30,
   defi_refait: 5,
+  lecture: 15,
+  lecture_refaite: 2,
 } as const;
 /** Activité utile qui valide une journée. */
 export const MS_JOUR_VALIDE = 3 * 60_000;
@@ -40,6 +42,7 @@ export function points(journal: readonly Evenement[]): Map<string, number> {
     if (e.type === 'etape') sortie.set(e.id, (premiere(`${e.lecon_id}:${e.etape}`) ? BAREME.etape : BAREME.etape_refaite) + (e.fin && premiere(e.lecon_id) ? BAREME.lecon : 0));
     if (e.type === 'test' && estReussi(e) && premiere(e.unite_id)) sortie.set(e.id, BAREME.bilan);
     if (e.type === 'situation' && e.reussie) sortie.set(e.id, premiere(e.situation_id) ? BAREME.defi : BAREME.defi_refait);
+    if (e.type === 'lecture') sortie.set(e.id, premiere(e.lecture_id) ? BAREME.lecture : BAREME.lecture_refaite);
     if (e.type !== 'reponse' || !actives.has(e.id)) continue;
     if (!reussie(e)) {
       ratees.add(cleExercice(e));
@@ -59,7 +62,7 @@ export function msParJour(journal: readonly Evenement[]): Map<string, number> {
   const parJour = new Map<string, number>();
   const actives = new Set(reponsesActives(journal).map((r) => r.id));
   for (const e of journal) {
-    if (e.type !== 'etape' && e.type !== 'situation' && !(e.type === 'reponse' && actives.has(e.id))) continue;
+    if (e.type !== 'etape' && e.type !== 'situation' && e.type !== 'lecture' && !(e.type === 'reponse' && actives.has(e.id))) continue;
     const jour = jourEtude(e.instant, e.fuseau);
     parJour.set(jour, (parJour.get(jour) ?? 0) + e.duree_ms);
   }

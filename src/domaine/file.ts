@@ -1,6 +1,6 @@
 import type { Effet, ElementRef, Evenement, Reglages } from '../schemas/index.ts';
 import { estIntroductible, reponsesActives, type ElementSuivi } from './journal.ts';
-import { cleElement, estDue, type Moment, type Planificateur } from './planificateur.ts';
+import { cleElement, estAnticipable, estDue, type Moment, type Planificateur } from './planificateur.ts';
 import { jourEtude } from './temps.ts';
 
 export const REGLAGES_DEFAUT: Reglages = {
@@ -47,6 +47,8 @@ export interface DemandeFile extends Moment {
   secondes: number;
   /** Faux pour un élément retiré du contenu : il est ignoré, jamais effacé. */
   disponible: (e: ElementRef) => boolean;
+  /** Clés des cartes demandées par l'utilisateur : elles passent devant les autres. */
+  demandes?: ReadonlySet<string>;
 }
 
 export interface Suspension {
@@ -88,10 +90,11 @@ export function composerFile(d: DemandeFile): FileDuJour {
     .sort((a, b) => a.carte.echeance.localeCompare(b.carte.echeance) || a.cle.localeCompare(b.cle));
   for (const s of enCours) reserver(s.element);
 
+  const demandee = (cle: string) => d.demandes?.has(cle) === true;
   const dues = actifs
-    .filter((s) => s.carte.etat === 'revision' && estDue(s.carte, d))
+    .filter((s) => s.carte.etat === 'revision' && (estDue(s.carte, d) || (demandee(s.cle) && estAnticipable(s.carte, d))))
     .map((s) => ({ s, rappel: d.planificateur.rappel(s.carte, jour) }))
-    .sort((a, b) => a.rappel - b.rappel || a.s.cle.localeCompare(b.s.cle))
+    .sort((a, b) => Number(demandee(b.s.cle)) - Number(demandee(a.s.cle)) || a.rappel - b.rappel || a.s.cle.localeCompare(b.s.cle))
     .filter(({ s }) => reserver(s.element))
     .map(({ s }) => s);
 

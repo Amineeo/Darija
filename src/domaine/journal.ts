@@ -1,6 +1,6 @@
-import type { Effet, ElementRef, EtatCarte, Evenement, Note, Reponse, Resultat } from '../schemas/index.ts';
-import { DUREE_MAX_MS } from '../schemas/index.ts';
-import { cleElement, estDue, type FabriquePlanificateur, type Moment } from './planificateur.ts';
+import type { Demande, Effet, ElementRef, EtatCarte, Evenement, Note, Reponse, Resultat } from '../schemas/index.ts';
+import { DUREE_MAX_MS, TEMPS } from '../schemas/index.ts';
+import { cleElement, estAnticipable, estDue, type FabriquePlanificateur, type Moment } from './planificateur.ts';
 
 export interface ElementSuivi {
   cle: string;
@@ -32,7 +32,7 @@ export function estIntroductible(element: ElementRef, lire: (cle: string) => Eta
 export function creerReponse(
   donnee: ReponseDonnee,
   lire: (cle: string) => EtatCarte | undefined,
-  { id, retention, fabrique, ...moment }: Moment & { id: string; retention: number; fabrique: FabriquePlanificateur },
+  { id, retention, fabrique, demandes, ...moment }: Moment & { id: string; retention: number; fabrique: FabriquePlanificateur; demandes?: ReadonlySet<string> },
 ): Reponse {
   const { elements, duree_ms, ...reste } = donnee;
   if (new Set(elements.map((e) => cleElement(e.element))).size !== elements.length) {
@@ -41,7 +41,7 @@ export function creerReponse(
   const effets = elements.map(({ element, resultat, nature_erreur, note: choisie }): Effet => {
     const cle = cleElement(element);
     const avant = lire(cle) ?? null;
-    const compte = avant ? estDue(avant, moment) : estIntroductible(element, lire);
+    const compte = avant ? estDue(avant, moment) || (demandes?.has(cle) === true && estAnticipable(avant, moment)) : estIntroductible(element, lire);
     const note = compte ? (choisie ?? noteDeduite(resultat, donnee.indice)) : null;
     const apres = note === null ? avant : fabrique(retention).noter(cle, avant, note, moment);
     return { element, resultat, nature_erreur, note, avant, apres };
@@ -62,6 +62,24 @@ export function creerReponse(
 export function reponsesActives(journal: readonly Evenement[]): Reponse[] {
   const annulees = new Set(journal.flatMap((e) => (e.type === 'annulation' ? [e.reponse_id] : [])));
   return journal.filter((e): e is Reponse => e.type === 'reponse' && !annulees.has(e.id));
+}
+
+/** Cartes visées par une demande : les deux sens d'un mot, ou tous les temps d'un verbe. */
+export const clesDemande = ({ sorte, element_id: id }: Pick<Demande, 'sorte' | 'element_id'>): string[] =>
+  sorte === 'mot'
+    ? (['dar_fr', 'fr_dar'] as const).map((variante) => cleElement({ sorte: 'mot', id, variante }))
+    : TEMPS.map((variante) => cleElement({ sorte: 'conjugaison', id, variante }));
+
+/** Cartes que l'utilisateur a demandé à revoir bientôt, et qu'aucune réponse comptée n'a revues depuis. */
+export function demandesEnAttente(journal: readonly Evenement[]): Set<string> {
+  const attente = new Set<string>();
+  if (!journal.some((e) => e.type === 'demande')) return attente;
+  const actives = new Set(reponsesActives(journal).map((r) => r.id));
+  for (const e of journal) {
+    if (e.type === 'demande') for (const cle of clesDemande(e)) attente.add(cle);
+    if (e.type === 'reponse' && actives.has(e.id)) for (const x of e.effets) if (x.note !== null) attente.delete(cleElement(x.element));
+  }
+  return attente;
 }
 
 /** Comparaison par valeur, insensible à l'ordre des champs. */

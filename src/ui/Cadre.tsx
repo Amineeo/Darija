@@ -4,9 +4,9 @@ import { Navigation, type Onglet } from './composants/Structure.tsx';
 import { Icone } from './composants/Icone.tsx';
 import { Annonce } from './composants/Panneaux.tsx';
 
-const ROUTES = { aujourdhui: '#/', parcours: '#/parcours', moi: '#/moi' } as const;
+const ROUTES = { aujourdhui: '#/', parcours: '#/parcours', lire: '#/lire', moi: '#/moi' } as const;
 
-/** Page avec onglets. Lire s'ajoutera avec son écran. `retour` : écran d'où l'on vient, au-dessus du titre. */
+/** Page avec onglets. `retour` : écran d'où l'on vient, au-dessus du titre. */
 export function Cadre({ onglet, titre, coin, action, retour, children }: { onglet: Onglet; titre: string; retour?: { nom: string; route: string }; coin?: ReactNode; action?: ReactNode; children: ReactNode }) {
   const { installer } = useEtatPwa();
   return (
@@ -22,7 +22,7 @@ export function Cadre({ onglet, titre, coin, action, retour, children }: { ongle
       </main>
       <div className="sticky bottom-0 z-10 bg-fond print:hidden">
         {action && <div className="space-y-2 px-5 pt-2 pb-3">{action}</div>}
-        <Navigation actif={onglet} visibles={['aujourdhui', 'parcours', 'moi']} onChange={(o) => { if (o !== 'lire') window.location.hash = ROUTES[o]; }} />
+        <Navigation actif={onglet} onChange={(o) => { window.location.hash = ROUTES[o]; }} />
       </div>
     </div>
   );

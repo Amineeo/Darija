@@ -38,6 +38,8 @@ export function Parcours() {
       <div className="grid grid-cols-2 gap-3">
         <Bouton variante="secondaire" icone="conjugaison" onClick={() => { window.location.hash = '#/atelier'; }}>Conjuguer</Bouton>
         <Bouton variante="secondaire" icone="cahier" onClick={() => { window.location.hash = '#/cahier'; }}>Mon cahier</Bouton>
+        <Bouton variante="secondaire" icone="notions" onClick={() => { window.location.hash = '#/notions'; }}>Notions</Bouton>
+        <Bouton variante="secondaire" icone="chercher" onClick={() => { window.location.hash = '#/recherche'; }}>Chercher</Bouton>
       </div>
       <section aria-label={`Étape ${nom}`}>
         <div className="overflow-hidden rounded-carte bg-surface">

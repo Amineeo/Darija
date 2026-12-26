@@ -59,6 +59,13 @@ const CONFUSIONS: readonly [Confusion, (s: string) => string][] = [
 ];
 const toutPlier = (s: string) => CONFUSIONS.reduce((t, [, f]) => f(t), s);
 
+/** Formes de recherche d'un mot : la stricte, puis la tolérante, sans les différences de prononciation. */
+export function clesRecherche(s: string): { proche: string; large: string } {
+  const net = nettoyer(s);
+  const proche = EST_ARABE.test(net) ? plierArabe(net) : plierLatin(net, 'G');
+  return { proche, large: toutPlier(proche) };
+}
+
 /** Lectures possibles d'une réponse : deux en latin, à cause du chiffre 8. */
 const lectures = (s: string, arabe: boolean) => (arabe ? [plierArabe(s)] : [plierLatin(s, 'G'), plierLatin(s, 'h')]);
 

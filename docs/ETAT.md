@@ -1,6 +1,6 @@
 # État du projet
 
-**Phase 5 terminée : unités 1 à 5 validées par l'utilisateur et fusionnées dans `main` le 26 décembre 2026.** Prochaine action : Phase 6 (section 16 de `SPEC.md`). Application en ligne : https://amineeo.github.io/Darija/
+**Phase 6 développée sur sa branche, en attente de validation avant fusion.** Phase 5 (unités 1 à 5) en ligne depuis le 26 décembre 2026. Prochaine action après la fusion : unités 6 à 8, puis Phase 7. Application en ligne : https://amineeo.github.io/Darija/
 
 **La version 1 de la base est figée** : l'utilisateur y a sa vraie progression. Tout changement de `src/donnees/base.ts` ajoute une version et un test de migration.
 
@@ -31,10 +31,17 @@
   - verbes : `bgha`, `chreb` ; `chra`, `kla` ; `mcha`, `ja` : tous ceux du contenu initial sont placés ;
   - l'application publiée a un fichier par unité, tous gardés hors ligne ;
   - `npm run parcours` joué en entier sur chacune, aucun défaut mesuré.
+- Phase 6, sans changer la structure de la base (toujours version 1) ; sauvegarde en version 3, les versions 1 et 2 se lisent :
+  - onglet Lire : 5 dialogues et 5 textes, mots à toucher, traduction masquée, questions de compréhension ;
+  - fiche de mot partout où une phrase se touche : sens, exemple, pluriel, mots liés, « À revoir bientôt », « Signaler une erreur » ;
+  - situations : réplique à choisir ou à écrire ; toutes les fins des 5 situations contrôlées par un test ;
+  - carte des notions (52) avec prérequis, et une page par notion ;
+  - recherche en français, en latin ou en arabe, dans les mots, les verbes et les phrases.
+- `tests/phase5.json` : progression fictive écrite par la version en ligne avant la Phase 6. Ne pas la régénérer.
 
 ## Reste
-- Phases 6 à 10 (section 16 de `SPEC.md`).
-- Textes des unités 1 à 5 : rédigés, affichés en Phase 6.
+- Unités 6 à 8, à écrire avant la Phase 7 (accord de l'utilisateur).
+- Phases 7 à 10 (section 16 de `SPEC.md`).
 - Dirhams, étoiles, niveaux, badges et récompense des quêtes : Phase 8.
 - Exercices d'écoute, de dictée et d'oral : Phase 7, avec l'audio.
 
@@ -52,4 +59,5 @@
 - `sources/` disparaît avec la machine : `npm run sources:telecharger`.
 - Hugging Face est bloqué dans l'environnement cloud (utile en Phase 7 seulement).
 - Une sauvegarde faite après la Phase 4 (version 2) ne s'ouvre pas dans une version antérieure ; l'inverse fonctionne.
-- Ne pas lancer deux `npm run parcours` à la fois : le second refuse de construire l'application.
+- Ne pas lancer deux `npm run parcours` à la fois. Pour jouer plusieurs unités ensemble : construire une fois (`npx vite build`), puis `PORT=… node scripts/parcours.ts <dossier> <unité>` avec un port différent pour chacune.
+- Fermer l'application pendant les questions d'une lecture fait recommencer cette lecture (2 ou 3 questions).

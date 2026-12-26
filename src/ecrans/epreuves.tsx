@@ -8,7 +8,7 @@ import type { EtatCarte, Note, Resultat } from '../schemas/index.ts';
 import { Bouton } from '../ui/composants/Bouton.tsx';
 import { Icone } from '../ui/composants/Icone.tsx';
 import { PhraseColoree } from '../ui/composants/Phrase.tsx';
-import { ChampTexte, CHOIX, Choix } from '../ui/composants/Saisies.tsx';
+import { ChampTexte, CHOIX, Choix, Touches } from '../ui/composants/Saisies.tsx';
 import { Carte } from '../ui/composants/Structure.tsx';
 import { useOutils } from '../ui/contexte.ts';
 
@@ -107,8 +107,6 @@ function JeuOrdre({ epreuve, forme, corrigee, onReponse }: Props<'ordre'>) {
   );
 }
 
-const TOUCHES = ['3', '7', '9', '5', 'ch', 'gh'];
-
 function JeuEcrire({ epreuve, forme, corrigee, onReponse, sansIndice = false }: Props<'ecrire'>) {
   const { contenu, reglages } = useOutils();
   const [saisie, setSaisie] = useState('');
@@ -152,11 +150,7 @@ function JeuEcrire({ epreuve, forme, corrigee, onReponse, sansIndice = false }: 
           desactive={corrigee}
           arabe={/\p{Script=Arabic}/u.test(saisie)}
         />
-        <div role="group" aria-label="Lettres de la darija" className="mt-2 flex gap-2">
-          {TOUCHES.map((t) => (
-            <button key={t} type="button" disabled={corrigee} onClick={() => ajouter(t)} className="min-h-11 min-w-11 flex-1 rounded-petit border-2 border-contour bg-surface font-semibold active:bg-trait disabled:text-doux">{t}</button>
-          ))}
-        </div>
+        <Touches desactive={corrigee} onTouche={ajouter} />
       </div>
       {/* Sous le champ, et non en bas d'écran : le clavier ne le cache pas. */}
       <button type="submit" hidden aria-hidden="true" tabIndex={-1} />

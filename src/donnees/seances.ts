@@ -3,7 +3,7 @@ import { clesBilan, composerBilan, detailler } from '../domaine/bilan.ts';
 import { avancement, connus, disponible, elementsDispenses, elementsLecon, etapesRestantes, motsJusqua, prochaineLecon, type Avancement, type Contenu, type LeconSituee } from '../domaine/contenu.ts';
 import { secondesParRevision, type FileDuJour } from '../domaine/file.ts';
 import { creerHasard } from '../domaine/hasard.ts';
-import { reponsesActives, type ReponseDonnee } from '../domaine/journal.ts';
+import { demandesEnAttente, reponsesActives, type ReponseDonnee } from '../domaine/journal.ts';
 import type { Matiere } from '../domaine/matiere.ts';
 import { erreursARevoir, etapeFinale, suivreUnites, uniteCourante, type UniteSuivie } from '../domaine/parcours.ts';
 import { cleElement } from '../domaine/planificateur.ts';
@@ -59,11 +59,14 @@ export async function lireSituation(base: BaseDarija, ctx: Contexte, contenu: Co
   ]);
   const a = avancement(journal);
   const lecon = prochaineLecon(contenu, a);
-  const dispensees = elementsDispenses(contenu, a);
+  const demandes = demandesEnAttente(journal);
+  // Un mot demandé et jamais révisé se découvre avant ceux des leçons dispensées.
+  const dispensees = elementsDispenses(contenu, a).sort((x, y) => Number(demandes.has(cleElement(y))) - Number(demandes.has(cleElement(x))));
   const dispenses = new Set(dispensees.map(cleElement));
   const file = await lireFile(base, ctx, {
     aDecouvrir: [...dispensees, ...(lecon ? elementsLecon(contenu, lecon.lecon) : [])],
     disponible: (e) => disponible(contenu, e),
+    demandes,
   });
   const jour = jourEtude(ctx.maintenant(), ctx.fuseau());
   const motsDuJour = motsDecouverts(journal.filter((e) => jourEtude(e.instant, e.fuseau) === jour));

@@ -1,13 +1,16 @@
 import { useEffect, useRef, useState } from 'react';
 import { typographier } from '../domaine/phrase.ts';
+import { reconnaitreReplique } from '../domaine/replique.ts';
 import type { Seance } from '../domaine/seance.ts';
 import { abandonnerSeance, choisirReplique, commencerDefi, terminerDefi } from '../donnees/seances.ts';
 import { Bouton, BoutonIcone } from '../ui/composants/Bouton.tsx';
 import { Icone } from '../ui/composants/Icone.tsx';
 import { Bulle, PhraseColoree } from '../ui/composants/Phrase.tsx';
-import { Choix } from '../ui/composants/Saisies.tsx';
+import { ChampTexte, Choix, Segments, Touches } from '../ui/composants/Saisies.tsx';
 import { Encadre, Etat } from '../ui/composants/Structure.tsx';
 import { useOutils } from '../ui/contexte.ts';
+
+const FACONS = [{ valeur: 'choisir', texte: 'Choisir' }, { valeur: 'ecrire', texte: 'Écrire' }] as const;
 
 /** Mise en situation : l'échange défile, chaque réplique choisie change la suite. */
 export function Scene({ seance, onSeance, onQuitter }: { seance: Seance; onSeance: (s: Seance) => void; onQuitter: () => void }) {
@@ -15,6 +18,11 @@ export function Scene({ seance, onSeance, onQuitter }: { seance: Seance; onSeanc
   const [choisi, setChoisi] = useState<number | null>(null);
   const [aide, setAide] = useState(false);
   const [echec, setEchec] = useState(false);
+  const [facon, setFacon] = useState<'choisir' | 'ecrire'>('choisir');
+  const [saisie, setSaisie] = useState('');
+  const [remarque, setRemarque] = useState<string | null>(null);
+  const [confirmee, setConfirmee] = useState<string | null>(null);
+  const zone = useRef<HTMLDivElement>(null);
   const occupe = useRef(false);
   const debut = useRef(0);
   const bas = useRef<HTMLDivElement>(null);
@@ -40,12 +48,23 @@ export function Scene({ seance, onSeance, onQuitter }: { seance: Seance; onSeanc
   }
 
   const { fin } = noeud;
-  const repondre = () => agir(async () => {
-    if (choisi === null) return;
-    const suite = await choisirReplique(base, contenu, seance, choisi, performance.now() - debut.current);
+  const envoyer = (choix: number, ecriture: string | null) => agir(async () => {
+    const suite = await choisirReplique(base, contenu, seance, choix, performance.now() - debut.current);
     setChoisi(null);
+    setSaisie('');
+    setRemarque(null);
+    setConfirmee(ecriture);
     onSeance(suite);
   });
+  /** Une réplique écrite doit être l'une de celles que la situation prévoit : sinon, on dit pourquoi et on recommence. */
+  const ecrire = () => {
+    if (saisie.trim() === '') return;
+    if (document.activeElement instanceof HTMLElement) document.activeElement.blur();
+    const r = reconnaitreReplique(saisie, noeud.choix);
+    if (r.type === 'reconnue') return void envoyer(r.choix, r.variante ? `Compris. Dans l’application, on écrit : ${r.phrase.latin}` : null);
+    setRemarque(r.type === 'presque' ? `Presque. ${r.explication}` : 'Je ne reconnais pas cette réponse. Vérifie les mots, ou passe par « Choisir ».');
+  };
+  const repondre = () => (facon === 'ecrire' ? ecrire() : choisi !== null && void envoyer(choisi, null));
   const terminer = (rejouer: boolean) => agir(async () => {
     await terminerDefi(base, ctx, contenu, seance);
     const suite = rejouer ? await commencerDefi(base, ctx, contenu, actuelle.unite_id) : null;
@@ -84,8 +103,19 @@ export function Scene({ seance, onSeance, onQuitter }: { seance: Seance; onSeanc
           </Encadre>
         ) : (
           <div className="space-y-3 pt-2">
-            <p className="font-semibold">Choisir ta réponse</p>
-            {noeud.choix.map((c, i) => (
+            {confirmee && <p role="status" className="font-semibold text-action">{typographier(confirmee)}</p>}
+            <Segments nom="Façon de répondre" options={FACONS} valeur={facon} onChange={(f) => { setFacon(f); setRemarque(null); }} />
+            {facon === 'ecrire' && (
+              <form className="space-y-3" onSubmit={(e) => { e.preventDefault(); ecrire(); }}>
+                <p className="font-semibold">Dire l’une de ces idées en darija</p>
+                <ul className="space-y-2">{noeud.choix.map((c, i) => <li key={`${noeud.id}-${i}`} className="rounded-moyen bg-surface px-4 py-3">{typographier(c.phrase.francais)}</li>)}</ul>
+                <div ref={zone}>
+                  <ChampTexte libelle="Ta réponse" aide="En lettres latines ou arabes" {...(remarque ? { erreur: remarque } : {})} valeur={saisie} onChange={(v) => { setSaisie(v); setRemarque(null); }} arabe={/\p{Script=Arabic}/u.test(saisie)} />
+                  <Touches onTouche={(t) => { setSaisie(saisie + t); zone.current?.querySelector('input')?.focus(); }} />
+                </div>
+              </form>
+            )}
+            {facon === 'choisir' && noeud.choix.map((c, i) => (
               <Choix key={`${noeud.id}-${i}`} arabe={c.phrase.arabe} latin={c.phrase.latin} etat={choisi === i ? 'choisi' : 'repos'} onClick={() => setChoisi(i)} />
             ))}
           </div>
@@ -98,7 +128,7 @@ export function Scene({ seance, onSeance, onQuitter }: { seance: Seance; onSeanc
           <Bouton variante={fin.type === 'reussie' ? 'principal' : 'discret'} className="w-full" onClick={() => void terminer(false)}>Terminer</Bouton>
         </div>
       ) : (
-        <Bouton disabled={choisi === null} onClick={() => void repondre()}>Répondre</Bouton>
+        <Bouton disabled={facon === 'ecrire' ? saisie.trim() === '' : choisi === null} onClick={repondre}>Répondre</Bouton>
       )}
       <div ref={bas} />
     </>

@@ -5,14 +5,16 @@ import path from 'node:path';
 import { chromium, type Page } from 'playwright';
 import { preview } from 'vite';
 import type { Seance } from '../src/domaine/seance.ts';
-import type { Curriculum, Situation } from '../src/schemas/index.ts';
+import type { Curriculum, Dialogue, Situation, Texte } from '../src/schemas/index.ts';
 import { controler } from './lib/controle-ecran.ts';
 
 const dossier = process.argv[2] ?? 'test-results/parcours';
 mkdirSync(dossier, { recursive: true });
 const base = process.env.BASE ?? '/';
-const serveur = await preview({ base, preview: { port: 4181 } });
-const url = serveur.resolvedUrls?.local[0] ?? `http://localhost:4181${base}`;
+/** Un port par unité jouée en même temps ; l'application doit alors être construite une seule fois, avant. */
+const PORT = Number(process.env.PORT ?? 4181);
+const serveur = await preview({ base, preview: { port: PORT, strictPort: true } });
+const url = serveur.resolvedUrls?.local[0] ?? `http://localhost:${PORT}${base}`;
 const navigateur = await chromium.launch();
 const defauts = new Set<string>();
 const signaler = (d: string) => defauts.add(d);
@@ -24,6 +26,8 @@ if (unites[rang]?.statut !== 'redigee') throw new Error(`unité non rédigée : 
 const avant = unites.slice(0, rang).map((u) => u.id);
 const suivante = unites[rang + 1]?.id;
 const { noeuds } = JSON.parse(readFileSync(`content/unites/${UNITE}/situation.json`, 'utf8')) as Situation;
+const lire = <T>(fichier: string) => JSON.parse(readFileSync(`content/unites/${UNITE}/${fichier}.json`, 'utf8')) as T;
+const LECTURES = [lire<Dialogue>('dialogue'), lire<Texte>('texte')];
 /** Rang de la réplique qui mène à la fin voulue. */
 function versFin(noeud: string, fin: 'reussie' | 'maladroite') {
   const mene = (id: string, vus: string[]): boolean => {
@@ -187,11 +191,98 @@ async function jouer(largeur: number, hauteur: number, theme: 'light' | 'dark', 
       if (a?.type !== 'scene') throw new Error('défi perdu');
       if (noeuds.find((n) => n.id === a.noeud)?.fin) break;
       if (s?.position === 1) await photo('defi');
-      await page.locator('main button[aria-pressed]').filter({ hasNotText: 'français' }).nth(versFin(a.noeud, fin)).click();
+      const rang = versFin(a.noeud, fin);
+      if (fin === 'reussie') {
+        // La fin réussie s'obtient en écrivant ses répliques.
+        await bouton('Écrire').click();
+        if (s?.position === 1) {
+          await photo('defi-ecrire');
+          await page.getByRole('textbox').fill('zzz');
+          await bouton('Répondre').click();
+          await page.getByText(/Je ne reconnais pas/).waitFor();
+          await photo('defi-ecrire-inconnue');
+        }
+        await page.getByRole('textbox').fill(noeuds.find((n) => n.id === a.noeud)?.choix[rang]?.phrase.latin ?? '');
+      } else {
+        await page.locator('main button[aria-pressed]').filter({ has: page.locator('[lang=ary]') }).nth(rang).click();
+      }
       await bouton('Répondre').click();
-      await page.waitForFunction((n) => document.querySelectorAll('main button[aria-pressed]').length >= 0 && !document.querySelector(`main button[aria-pressed=true]`) && n >= 0, s?.position ?? 0);
+      for (let essai = 0; (await lireSeance(page))?.position === s?.position; essai++) {
+        if (essai > 50) throw new Error(`réplique sans effet : ${a.noeud}`);
+        await page.waitForTimeout(50);
+      }
     }
     await photo(`defi-${fin}`);
+  }
+
+  /** Lectures, fiche de mot, recherche et carte des notions. */
+  async function lireEtChercher() {
+    await ecran('#/lire', 'lire');
+    for (const l of LECTURES) {
+      const genre = 'repliques' in l ? 'dialogue' : 'texte';
+      const avantLecture = await compter(page, 'journal');
+      await page.goto(`${url}#/lire/${l.id}`);
+      await bouton(/^Répondre aux/).waitFor();
+      await photo(`lecteur-${genre}`);
+      if (genre === 'dialogue') {
+        const mots = page.locator('main [data-vue] [role=button]');
+        await mots.last().click();
+        await bouton('Signaler une erreur').waitFor();
+        await page.waitForTimeout(100);
+        // Le mot touché reste visible au-dessus du panneau.
+        const mot = await page.locator('.mot-choisi').first().boundingBox();
+        const panneau = await page.getByRole('region', { name: 'Mot' }).boundingBox();
+        if (!mot || !panneau || mot.y + mot.height > panneau.y) signaler('le panneau cache le mot touché');
+        await photo('fiche-mot');
+        await bouton('Fermer').click();
+        await mots.nth(await mots.count() > 1 ? 1 : 0).click();
+        const revoir = bouton('À revoir bientôt');
+        await revoir.or(page.getByText('Bientôt en révision')).or(bouton('Signaler une erreur')).first().waitFor();
+        await page.waitForTimeout(100);
+        if (await revoir.count()) { await revoir.click(); await page.getByText(/en tête de tes prochaines révisions/).waitFor(); }
+        if (await bouton('Voir la fiche').count()) { await bouton('Voir la fiche').click(); await photo('fiche-mot-details'); }
+        await bouton('Signaler une erreur').click();
+        await photo('fiche-mot-signaler');
+        await bouton('Toute la phrase').or(bouton('Le sens')).first().click();
+        await page.getByRole('region', { name: 'Mot' }).getByRole('button', { name: 'Signaler', exact: true }).click();
+        await page.getByText(/^Signalé/).waitFor();
+        await bouton('Fermer').click();
+        await bouton('Voir le français').click();
+        await photo('lecteur-francais');
+      }
+      await bouton(/^Répondre aux/).click();
+      for (const [i, q] of l.questions.entries()) {
+        await page.getByText(`Question ${i + 1} sur`).waitFor();
+        if (i === 0) {
+          await photo('lecture-question');
+          await bouton(`Revoir le ${genre}`).click();
+          await page.locator('main [data-vue]').first().waitFor();
+          await bouton(/^(Répondre aux|Revenir aux)/).click();
+        }
+        await page.locator('main button[aria-pressed]').nth(i === 1 ? (q.bonne + 1) % q.choix.length : q.bonne).click();
+        await photo(i === 1 ? 'lecture-question-revoir' : 'lecture-question-juste');
+        await bouton('Continuer').click();
+      }
+      await page.getByRole('heading', { name: 'Lecture terminée' }).waitFor();
+      await photo('lecture-fin');
+      if ((await compter(page, 'journal')) <= avantLecture) signaler('lecture non enregistrée');
+      await bouton('Terminer').click();
+      await page.getByRole('heading', { level: 1, name: 'Lire' }).waitFor();
+    }
+    await photo('lire-apres');
+    await ecran('#/recherche', 'recherche');
+    for (const [nom, q] of [['francais', 'mère'], ['latin', 'khouya'], ['vide', 'xyzxyz']] as const) {
+      await page.getByRole('textbox').fill(q);
+      await photo(`recherche-${nom}`);
+    }
+    await page.getByRole('textbox').fill('khouya');
+    await page.locator('main li button').first().click();
+    await bouton('Fermer').waitFor();
+    await photo('recherche-fiche');
+    await ecran('#/notions', 'notions');
+    await ecran('#/notion/notion-pronoms', 'notion-etudiee');
+    await ecran('#/notion/notion-passe', 'notion-avenir');
+    await ecran('#/donnees', 'donnees');
   }
 
   for (const id of avant) {
@@ -214,6 +305,7 @@ async function jouer(largeur: number, hauteur: number, theme: 'light' | 'dark', 
     await page.waitForURL(/#\/unite\//);
     await bouton('Jouer le défi final').waitFor();
     await photo('unite-dispensee');
+    await lireEtChercher();
     await ecran('#/atelier', 'atelier');
     await bouton('Défi : une minute chrono').click();
     await derouler((s) => s.position === 2);
@@ -225,6 +317,8 @@ async function jouer(largeur: number, hauteur: number, theme: 'light' | 'dark', 
   await ecran('#/parcours', 'parcours-debut');
   await ecran('#/cahier', 'cahier-vide');
   await ecran('#/atelier', 'atelier-vide');
+  await ecran('#/lire', 'lire-ferme');
+  await ecran('#/notions', 'notions-debut');
   await page.goto(`${url}#/`);
 
   let lecons = 0;
@@ -297,6 +391,7 @@ async function jouer(largeur: number, hauteur: number, theme: 'light' | 'dark', 
   await photo('unite-terminee');
   await ecran('#/parcours', 'parcours');
   if (suivante) await ecran(`#/unite/${suivante}`, 'unite-suivante');
+  await lireEtChercher();
   await ecran('#/cahier', 'cahier-regles');
   for (const page_ of ['Verbes', 'Mots']) {
     await page.getByText(page_, { exact: true }).click();

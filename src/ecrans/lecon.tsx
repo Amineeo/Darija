@@ -3,40 +3,16 @@ import { accessible, type Contenu } from '../domaine/contenu.ts';
 import { typographier } from '../domaine/phrase.ts';
 import { DEFINITIONS, ERREURS, NOMS_TEMPS, formesPresentees, nomPersonne } from '../domaine/grammaire.ts';
 import type { Activite, ActiviteLecon } from '../domaine/seance.ts';
-import { ENCADRES, type Etape, type FormeVerbale, type Lecon, type Mot, type Phrase, type Segment, type Verbe } from '../schemas/index.ts';
+import { ENCADRES, type Etape, type FormeVerbale, type Lecon, type Mot, type Verbe } from '../schemas/index.ts';
 import { Bouton } from '../ui/composants/Bouton.tsx';
-import { FicheMot } from '../ui/composants/Panneaux.tsx';
-import { Bulle, ChoixVue, Legende, PhraseColoree } from '../ui/composants/Phrase.tsx';
+import { ChoixVue, Legende, PhraseColoree } from '../ui/composants/Phrase.tsx';
 import { Choix } from '../ui/composants/Saisies.tsx';
 import { Carte, Encadre } from '../ui/composants/Structure.tsx';
 import { Zellige } from '../ui/composants/Zellige.tsx';
 import { useOutils } from '../ui/contexte.ts';
+import { Phrases } from './mots.tsx';
 
-/** Personnage joué par l'apprenant : ses répliques sont à droite. */
-const MOI = 'Adam';
-
-/** Phrases où chaque mot se touche, avec la fiche du mot en bas d'écran. */
-export function Phrases({ phrases, francais, personnages }: { phrases: readonly { id: string; phrase: Phrase; personnage?: string }[]; francais: boolean; personnages?: boolean }) {
-  const { reglages } = useOutils();
-  const [choix, setChoix] = useState<{ id: string; i: number; segment: Segment } | null>(null);
-  const ligne = ({ id, phrase }: { id: string; phrase: Phrase }) => (
-    <PhraseColoree
-      phrase={phrase}
-      vue={reglages.vue}
-      francais={francais}
-      choisi={choix?.id === id ? choix.i : null}
-      onMot={(i) => { const segment = phrase.segments[i]; if (segment) setChoix({ id, i, segment }); }}
-    />
-  );
-  return (
-    <div className={`space-y-3 ${choix ? 'pb-48' : ''}`}>
-      {phrases.map((p) => personnages ? <Bulle key={p.id} personnage={p.personnage ?? ''} moi={p.personnage === MOI}>{ligne(p)}</Bulle> : <div key={p.id}>{ligne(p)}</div>)}
-      {choix && <FicheMot segment={choix.segment} onFermer={() => setChoix(null)} />}
-    </div>
-  );
-}
-
-function OutilsPhrase({ francais, onFrancais }: { francais: boolean; onFrancais?: () => void }) {
+export function OutilsPhrase({ francais, onFrancais }: { francais: boolean; onFrancais?: () => void }) {
   const { reglages, regler } = useOutils();
   const [legende, setLegende] = useState(false);
   return (

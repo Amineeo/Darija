@@ -62,7 +62,7 @@ export function Interrupteur({ nom, detail, actif, onChange }: { nom: string; de
   );
 }
 
-export function ChampTexte({ libelle, aide, erreur, valeur, onChange, desactive = false, arabe = false }: {
+export function ChampTexte({ libelle, aide, erreur, valeur, onChange, desactive = false, arabe = false, max }: {
   libelle: string;
   aide?: string;
   erreur?: string;
@@ -71,6 +71,8 @@ export function ChampTexte({ libelle, aide, erreur, valeur, onChange, desactive 
   desactive?: boolean;
   /** La saisie en cours est en écriture arabe. */
   arabe?: boolean;
+  /** Nombre maximal de caractères. */
+  max?: number;
 }) {
   const id = useId();
   return (
@@ -83,6 +85,7 @@ export function ChampTexte({ libelle, aide, erreur, valeur, onChange, desactive 
         dir={arabe ? 'rtl' : 'ltr'}
         enterKeyHint="done"
         disabled={desactive}
+        maxLength={max}
         onChange={(e) => onChange(e.target.value)}
         aria-invalid={erreur !== undefined}
         aria-describedby={`${id}-note`}
@@ -129,5 +132,18 @@ export function Choix({ latin, arabe, francais, etat, onClick, desactive = false
       {etat === 'juste' && <span className="sr-only">Bonne réponse</span>}
       {etat === 'revoir' && <span className="sr-only">À revoir</span>}
     </button>
+  );
+}
+
+const TOUCHES = ['3', '7', '9', '5', 'ch', 'gh'];
+
+/** Lettres de la darija absentes d'un clavier français. */
+export function Touches({ desactive = false, onTouche }: { desactive?: boolean; onTouche: (t: string) => void }) {
+  return (
+    <div role="group" aria-label="Lettres de la darija" className="mt-2 flex gap-2">
+      {TOUCHES.map((t) => (
+        <button key={t} type="button" disabled={desactive} onClick={() => onTouche(t)} className="min-h-11 min-w-11 flex-1 rounded-petit border-2 border-contour bg-surface font-semibold active:bg-trait disabled:text-doux">{t}</button>
+      ))}
+    </div>
   );
 }

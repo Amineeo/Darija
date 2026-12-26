@@ -12,7 +12,7 @@ Elles priment sur `SPEC.md` en cas d'écart.
 | Téléphone | iPhone 16e, dernière version d'iOS |
 | Orthographe | `chnou`, `koun`, `3end` ; jamais `o` ; autres formes acceptées à la saisie |
 | Verbe `kan` | « il était / elle était » en expressions dans l'unité 2, le reste en A2 |
-| Suite du contenu | Unités 6 à 8 écrites juste après la Phase 5 |
+| Suite du contenu | Unités 6 à 8 écrites juste après la Phase 5 (déplacé après la Phase 6) |
 | Autres paramètres | Valeurs `[défaut]` de la section 0 confirmées |
 | Révision unique par jour | S'applique aux éléments sortis de l'apprentissage ; les étapes d'apprentissage FSRS restent libres |
 | 30 % de mots anciens | Unité 1 dispensée |
@@ -147,3 +147,21 @@ Prises pendant les unités 3 à 5 :
 | `aji` et `chri` identiques à un homme et à une femme ; `sir`, `siri` pour « va » | formes de la source |
 | Dans un QCM, aucun sens connu de la phrase n'est proposé comme faux | « Et lui, qui est-ce ? » et « qui est-il ? » traduisent la même phrase |
 | Un fichier JavaScript par unité dans l'application publiée | un fichier de plus de 2 Mo n'est pas gardé hors ligne |
+
+## Phase 6
+
+Décision de l'utilisateur, 26 décembre 2026 : Phase 6 d'abord, puis unités 6 à 8 avant la Phase 7. Remplace « juste après la Phase 5 ».
+
+| Décision | Raison |
+|---|---|
+| Une lecture s'ouvre quand toutes les leçons de son unité sont faites ou dispensées | tous ses mots ont alors été présentés |
+| Le second bouton de la fiche est « À revoir bientôt », et non « ajouter aux révisions » | les mots des textes viennent des leçons : ils sont déjà en révision |
+| Un mot demandé revient avant son échéance, une seule fois, jamais deux fois le même jour ; sa réponse compte | sinon l'oubli constaté n'aurait aucun effet sur la suite |
+| Trois événements nouveaux : `lecture`, `demande`, `erreur_contenu` ; sauvegarde en version 3 | rien d'autre à stocker : tout se recalcule |
+| Une lecture terminée rapporte 15 points, 2 si elle est refaite, et compte dans le temps du jour (3 minutes au plus) | même règle que les leçons refaites |
+| Les questions d'une lecture ne changent aucune carte | elles portent sur le sens du texte, pas sur un mot |
+| Réplique écrite : elle doit être l'une des répliques prévues ; « presque » est expliqué et se corrige | aucune analyse libre du darija : elle ne serait pas fiable |
+| Les idées à exprimer sont affichées en français en mode « Écrire » | sans elles, il faudrait deviner la phrase attendue |
+| Signalement possible sur un mot, un verbe ou une phrase identifiée ; pas sur les répliques des situations | elles n'ont pas d'identifiant propre |
+| La recherche couvre tout le contenu rédigé ; ce qui n'est pas étudié porte le numéro de son unité | c'est un dictionnaire, pas un exercice |
+| Notion « Prête à étudier » : unité ouverte et prérequis remplis | ne pas annoncer une leçon encore fermée |

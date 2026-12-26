@@ -1,6 +1,6 @@
 import Dexie, { type EntityTable, type Table, type Transaction } from 'dexie';
 import { cleElement } from '../domaine/planificateur.ts';
-import type { ElementSuivi } from '../domaine/journal.ts';
+import { clesDemande, type ElementSuivi } from '../domaine/journal.ts';
 import type { Seance } from '../domaine/seance.ts';
 import type { Evenement, Reglages } from '../schemas/index.ts';
 
@@ -53,7 +53,7 @@ export class BaseDarija extends Dexie {
 
 export const versLigne = (e: Evenement): LigneJournal => ({
   ...e,
-  cles: e.type === 'reponse' ? e.effets.map((x) => cleElement(x.element)) : [],
+  cles: e.type === 'reponse' ? e.effets.map((x) => cleElement(x.element)) : e.type === 'demande' ? clesDemande(e) : [],
 });
 
 export function versEvenement(ligne: LigneJournal): Evenement {

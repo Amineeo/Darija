@@ -103,6 +103,7 @@ export function Donnees({ base, ctx }: { base: BaseDarija; ctx: Contexte }) {
           <Carte>
             {vide ? <p>Aucune réponse enregistrée pour l’instant.</p> : <Releve lignes={lignes(etat.resume)} />}
             <p className="mt-3 text-doux">Dernière sauvegarde : {etat.derniere ? date(etat.derniere) : 'jamais'}</p>
+            {etat.signalements > 0 && <p className="mt-1 text-doux">{nombre(etat.signalements, 'erreur')} signalée{etat.signalements > 1 ? 's' : ''}, dans ta sauvegarde</p>}
             {etat.conseillee && <p className="mt-1 font-semibold">Au moins 7 jours d’étude ne sont pas sauvegardés.</p>}
           </Carte>
           <div className="space-y-3">

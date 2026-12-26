@@ -1,5 +1,5 @@
 import { composerFile, REGLAGES_DEFAUT, secondesParRevision, type FileDuJour } from '../domaine/file.ts';
-import { creerReponse, type ReponseDonnee } from '../domaine/journal.ts';
+import { creerReponse, demandesEnAttente, type ReponseDonnee } from '../domaine/journal.ts';
 import type { Matiere } from '../domaine/matiere.ts';
 import { cleElement } from '../domaine/planificateur.ts';
 import { debutJour, jourEtude } from '../domaine/temps.ts';
@@ -33,12 +33,16 @@ export async function enregistrerReponse(base: BaseDarija, ctx: Contexte, donnee
     const cartes = new Map<string, EtatCarte>();
     for (const s of await base.elements.bulkGet([...new Set(cles)])) if (s) cartes.set(s.cle, s.carte);
     const { retention } = await lireReglages(base);
+    // Le journal entier n'est relu que si l'un de ces éléments a déjà été demandé.
+    const demandee = await base.journal.where('cles').anyOf([...new Set(cles)]).filter((e) => e.type === 'demande').first();
+    const demandes = demandee ? demandesEnAttente(await lireJournal(base)) : undefined;
     const reponse = creerReponse(donnee, (cle) => cartes.get(cle), {
       id: ctx.nouvelId(),
       instant: ctx.maintenant(),
       fuseau: ctx.fuseau(),
       retention,
       fabrique: ctx.fabrique,
+      demandes,
     });
     for (const { element, note, apres } of reponse.effets) {
       if (note !== null && apres) await base.elements.put({ cle: cleElement(element), element, carte: apres });
@@ -81,7 +85,7 @@ export async function lireJournal(base: BaseDarija): Promise<Evenement[]> {
 export async function lireFile(
   base: BaseDarija,
   ctx: Contexte,
-  contenu: { aDecouvrir: readonly ElementRef[]; disponible: (e: ElementRef) => boolean },
+  contenu: { aDecouvrir: readonly ElementRef[]; disponible: (e: ElementRef) => boolean; demandes?: ReadonlySet<string> },
 ): Promise<FileDuJour> {
   const instant = ctx.maintenant();
   const fuseau = ctx.fuseau();

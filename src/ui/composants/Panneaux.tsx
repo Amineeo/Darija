@@ -17,7 +17,8 @@ export function Panneau({ nom, place = 'fixe', children }: { nom: string; place?
   );
 }
 
-export function FicheMot({ segment, onFermer, ...reste }: { segment: Segment; onFermer: () => void; place?: 'fixe' | 'flux' }) {
+/** Le mot touché. `children` : ce que l'on peut faire de plus avec lui. */
+export function FicheMot({ segment, onFermer, children, ...reste }: { segment: Pick<Segment, 'arabe' | 'latin' | 'glose' | 'nature'>; onFermer: () => void; children?: ReactNode; place?: 'fixe' | 'flux' }) {
   return (
     <Panneau nom="Mot" {...reste}>
       <div className="flex items-start justify-between gap-3">
@@ -29,6 +30,7 @@ export function FicheMot({ segment, onFermer, ...reste }: { segment: Segment; on
       </div>
       <p className="text-titre3 font-bold">{segment.glose}</p>
       <p className="text-doux">{NOMS_NATURES[segment.nature]}</p>
+      {children}
     </Panneau>
   );
 }

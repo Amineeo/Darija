@@ -50,6 +50,8 @@ export interface EtatDonnees {
   resume: Resume;
   derniere: string | null;
   conseillee: boolean;
+  /** Erreurs signalées dans le contenu, jointes à la sauvegarde. */
+  signalements: number;
   copies: { id: number; date: string; contenu: string }[];
 }
 
@@ -62,6 +64,7 @@ export async function lireEtatDonnees(base: BaseDarija): Promise<EtatDonnees> {
       resume: resumer(await lireJournal(base)),
       derniere,
       conseillee: sauvegardeConseillee((await depuis.toArray()).map(versEvenement)),
+      signalements: await base.journal.where('type').equals('erreur_contenu').count(),
       copies: await base.copies_securite.orderBy('id').reverse().toArray(),
     };
   });

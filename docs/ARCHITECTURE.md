@@ -30,7 +30,7 @@ journal → cartes, maîtrise, points, série, badges
 
 À ajouter avec leur fonction : `enregistrements` (Phase 7), `bilans` (Phase 8). Déblocage, maîtrise et quêtes n'ont pas de table : ils se recalculent.
 
-Événements du journal : réponse, annulation, réglages, étape de leçon, signalement, test d'unité, mise en situation ; puis dépense. Forme exacte : `src/schemas/progression.ts`.
+Événements du journal : réponse, annulation, réglages, étape de leçon, signalement, test d'unité, mise en situation, lecture, demande de révision, erreur de contenu ; puis dépense. Forme exacte : `src/schemas/progression.ts`.
 
 ## Révision (Phase 2)
 
@@ -73,3 +73,17 @@ journal → cartes, maîtrise, points, série, badges
 
 Bilan, défi, atelier et rattrapage sont des séances : même table, même reprise, champ `genre`.
 Écrans : `Parcours`, `Unite`, `Atelier`, `Cahier`, `Bilan`, `Scene`.
+
+## Lecture, recherche et notions (Phase 6)
+
+| Fichier | Rôle |
+|---|---|
+| `src/domaine/lecture.ts` | dialogues et textes par unité, ouverture, meilleur résultat |
+| `src/domaine/recherche.ts` | index et classement des résultats, avec les graphies de `comparer.ts` |
+| `src/domaine/notions.ts` | état de chaque notion, prérequis et suites |
+| `src/domaine/replique.ts` | réplique écrite → choix de la situation |
+| `src/donnees/lecture.ts` | lecture terminée, demande de révision, erreur signalée |
+| `src/ecrans/mots.tsx` | phrases à toucher et fiche de mot, communes aux leçons, au cahier, au lecteur et à la recherche |
+
+Une demande (« À revoir bientôt ») reste active jusqu'à la prochaine réponse comptée de la carte : `demandesEnAttente` dans `journal.ts`.
+Écrans : `Lire`, `Lecteur`, `Recherche`, `Notions`.
