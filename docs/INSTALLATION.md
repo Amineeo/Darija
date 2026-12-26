@@ -10,7 +10,15 @@ Dans Safari, connecté à GitHub :
 ## 2. Fusionner
 **Fusionner dans `main` met l'application en ligne.** Ouvrir la pull request, toucher **Merge pull request**, puis **Confirm merge**. Compter quelques minutes ; l'avancement est dans l'onglet **Actions**, ligne « Publier ».
 
-Si « Publier » échoue en disant que `main` n'est pas autorisée : **Settings › Environments › github-pages › Deployment branches**, ajouter `main`, puis relancer depuis **Actions**.
+### Si « Publier » échoue à l'étape « deployer »
+Le contenu n'est pas en cause : ce sont deux réglages de GitHub. Voici ce qui a débloqué la première mise en ligne, le 26 décembre 2026. À faire une seule fois.
+
+1. **Autoriser la publication.** **Settings › Environments › github-pages**. Sous **Deployment branches and tags**, choisir **No restriction**.
+2. **Réinitialiser la source de Pages.** **Settings › Pages**, sous **Build and deployment** :
+   - menu **Source** : choisir **Deploy from a branch**, puis la branche **main**, puis **Save** ;
+   - attendre que « pages build and deployment » soit terminé dans l'onglet **Actions** ;
+   - revenir au menu **Source** et choisir **GitHub Actions**.
+3. **Relancer « Publier » en dernier.** Onglet **Actions**, dernière ligne « Publier », puis **Re-run all jobs**. L'étape 2 met en ligne les fichiers bruts du dépôt, qui ne s'affichent pas : c'est « Publier » qui remet la vraie application.
 
 ## 3. Installer sur l'iPhone, avant de commencer
 1. Ouvrir https://amineeo.github.io/Darija/ dans Safari.

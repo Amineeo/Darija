@@ -18,7 +18,7 @@ journal → cartes, maîtrise, points, série, badges
 | `src/pwa/` | cache hors ligne et mise à jour ; audio en Phase 7 |
 | `scripts/` | validation, sources, puis relecture, audio, bilan |
 
-## Base locale (version 1, figée à la première mise en ligne)
+## Base locale (version 1, figée depuis la mise en ligne du 26 décembre 2026)
 
 | Table | Clé | Index | Contenu |
 |---|---|---|---|
