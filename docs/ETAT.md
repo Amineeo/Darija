@@ -1,6 +1,6 @@
 # État du projet
 
-**Phase 8 (suivi) terminée sur la branche `claude/determined-ramanujan-ui6trl`, en attente de l'accord de l'utilisateur pour fusionner.** Phase 7 (audio) fusionnée le 26 décembre 2026 ; son, micro et mode avion restent à vérifier sur son iPhone. Ensuite : Phase 9 (section 16 de `SPEC.md`). Application en ligne : https://amineeo.github.io/Darija/
+**Phase 8 (suivi) fusionnée dans `main` le 26 décembre 2026, avec l'accord de l'utilisateur ; export et partage à vérifier sur son iPhone.** Phase 7 (audio) fusionnée le 26 décembre 2026 ; son, micro et mode avion restent à vérifier sur son iPhone. Ensuite : Phase 10 (recette) ; la Phase 9 (tuteur IA) seulement si l’utilisateur la demande. Application en ligne : https://amineeo.github.io/Darija/
 
 **Les versions 1 et 2 de la base sont figées** : l'utilisateur y a sa vraie progression. Tout changement de `src/donnees/base.ts` ajoute une version et un test de migration.
 
