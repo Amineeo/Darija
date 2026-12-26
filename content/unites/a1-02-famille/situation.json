@@ -514,9 +514,9 @@
       "id": "melange",
       "personnage": "Amina",
       "replique": {
-        "arabe": "ديالي؟ لا، العائلة ديالي ماشي هنا!",
-        "latin": "dyali? lla, l3a2ila dyali machi hna!",
-        "francais": "Ma famille ? Non, ma famille n’est pas ici !",
+        "arabe": "ديالي؟ لا، هادي ماشي العائلة ديالي!",
+        "latin": "dyali? lla, hadi machi l3a2ila dyali!",
+        "francais": "À moi ? Non, ce n’est pas ma famille !",
         "audio": null,
         "segments": [
           {
@@ -553,6 +553,28 @@
             ]
           },
           {
+            "arabe": "هادي",
+            "latin": "hadi",
+            "mot_id": "a1-02-hadi",
+            "nature": "pronom",
+            "glose": "celle-ci, c’est",
+            "francais_indices": [
+              3,
+              5
+            ]
+          },
+          {
+            "arabe": "ماشي",
+            "latin": "machi",
+            "mot_id": "a1-01-machi",
+            "nature": "negation",
+            "glose": "ne… pas",
+            "francais_indices": [
+              4,
+              6
+            ]
+          },
+          {
             "arabe": "العائلة",
             "latin": "l3a2ila",
             "mot_id": "a1-02-3a2ila",
@@ -571,7 +593,7 @@
             ],
             "glose": "la famille",
             "francais_indices": [
-              4
+              8
             ]
           },
           {
@@ -593,29 +615,7 @@
             ],
             "glose": "à moi : mon, ma",
             "francais_indices": [
-              3
-            ]
-          },
-          {
-            "arabe": "ماشي",
-            "latin": "machi",
-            "mot_id": "a1-01-machi",
-            "nature": "negation",
-            "glose": "ne… pas",
-            "francais_indices": [
-              5,
-              6,
               7
-            ]
-          },
-          {
-            "arabe": "هنا",
-            "latin": "hna",
-            "mot_id": "a1-01-hna",
-            "nature": "adverbe",
-            "glose": "ici",
-            "francais_indices": [
-              8
             ]
           }
         ]
@@ -746,7 +746,7 @@
             "latin": "hada",
             "mot_id": "a1-02-hada",
             "nature": "pronom",
-            "glose": "celui-ci, c’est",
+            "glose": "celui-ci, lui",
             "francais_indices": [
               1
             ]
@@ -1207,7 +1207,7 @@
       "replique": {
         "arabe": "العائلة ديالك كبيرة، تبارك الله!",
         "latin": "l3a2ila dyalek kbira, tbarkellah!",
-        "francais": "Ta famille est grande, que Dieu la bénisse !",
+        "francais": "Ta famille est grande, Dieu soit béni !",
         "audio": null,
         "segments": [
           {
@@ -1272,7 +1272,7 @@
                 "role": "suffixe"
               }
             ],
-            "glose": "grande, âgée",
+            "glose": "grande",
             "francais_indices": [
               3
             ]
@@ -1282,12 +1282,11 @@
             "latin": "tbarkellah",
             "mot_id": null,
             "nature": "expression",
-            "glose": "que Dieu bénisse, pour admirer sans porter malheur",
+            "glose": "béni soit Dieu : accompagne un compliment",
             "francais_indices": [
               4,
               5,
-              6,
-              7
+              6
             ]
           }
         ]

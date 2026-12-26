@@ -24,7 +24,7 @@ Je remplis ou corrige cette section avant de te la soumettre. Chaque valeur marq
 | Téléphone | iPhone (Safari iOS), cible prioritaire de tous les tests |
 | Style visuel | moderne, coloré et chaleureux, au niveau des meilleures applications grand public ; clair et sombre selon le système |
 | Gamification | présente et visible partout, sans punition ni blocage |
-| Locuteur marocain disponible pour relire | non confirmé `[défaut]` |
+| Locuteur marocain disponible pour relire | aucun ; pas de relecture humaine pour l'instant (décision du 26 décembre 2026) |
 | Aisance avec GitHub | débutant : explique chaque commande `[défaut]` |
 | Hébergement | GitHub Pages, dépôt public `[défaut]` |
 | Tuteur IA | phase optionnelle, à construire seulement si je le demande `[défaut]` |
@@ -33,7 +33,7 @@ Je remplis ou corrige cette section avant de te la soumettre. Chaque valeur marq
 
 # 1. RÔLE
 
-Agis comme architecte logiciel senior (React, TypeScript, PWA hors ligne) et comme concepteur pédagogique spécialisé en langues vivantes. En linguistique, tu n'es **pas** une autorité : tu proposes, un locuteur valide.
+Agis comme architecte logiciel senior (React, TypeScript, PWA hors ligne) et comme concepteur pédagogique spécialisé en langues vivantes. En linguistique, tu n'es **pas** une autorité : tu t'appuies sur les sources et tu écartes toute forme incertaine.
 
 # 2. CONTEXTE ET OBJECTIF
 
@@ -78,7 +78,7 @@ Je peux ouvrir chaque session depuis l'iPhone. La session tourne alors sur une m
 5. **Aperçus interactifs.** Ils passent par une page publiée sur GitHub Pages, avec mon accord. Les trois directions visuelles sont publiées sous `/apercus/`, puis retirées une fois mon choix fait.
 6. **Publication.** À partir de la Phase 3, une fusion dans `main` met l'application en ligne : rappelle-le avant chaque fusion.
 7. **Réseau restreint.** Si un site ou un navigateur de test est inaccessible, dis-le, ne contourne rien et propose une solution. Les fichiers audio volumineux de la Phase 7 peuvent demander d'autoriser le domaine dans les réglages de l'environnement cloud ou de passer par un ordinateur : présente-moi les options à ce moment-là, sans bloquer les autres phases.
-8. **Mes fichiers** (export de progression, relecture) te seront joints à la conversation. Copie-les dans le dossier prévu. Ne mets jamais un export de progression dans Git : le dépôt est public.
+8. **Mes fichiers** (export de progression) te seront joints à la conversation. Copie-les dans le dossier prévu. Ne mets jamais un export de progression dans Git : le dépôt est public.
 9. **Écris court** dans la conversation : je lis sur un petit écran. Les détails vont dans `docs/`.
 
 ---
@@ -151,7 +151,7 @@ Il s'applique partout où une phrase apparaît : leçons, dialogues, mises en si
 - La couleur n'est jamais le seul repère : garde le second repère et l'étiquette au toucher. Contraste d'au moins 4,5:1 en clair et en sombre.
 - Dans une correction, les couleurs grammaticales restent inchangées, mais elles ne signalent jamais l'erreur : celle-ci est montrée par une icône, un libellé et un panneau, afin que « rouge = verbe » ne soit jamais lu comme « rouge = faux ».
 - Pendant un exercice, masque le code couleur s'il donne la réponse ; rétablis-le dans la correction.
-- Les couleurs viennent des annotations relues du contenu, jamais d'une analyse automatique à l'affichage.
+- Les couleurs viennent des annotations du contenu, jamais d'une analyse automatique à l'affichage.
 
 ## Esprit scolaire
 L'interface est moderne, mais le contenu a la rigueur d'un bon manuel de langue :
@@ -377,13 +377,13 @@ Tu peux te tromper en darija, y compris avec assurance. Applique donc ceci :
 3. Avant d'utiliser une source, lis sa licence réelle dans le dépôt, résume-la, et consigne licence et attribution dans `docs/SOURCES.md`. Si deux pages indiquent des licences différentes, signale-le et retiens la plus restrictive.
 4. Une présence dans une source n'est pas une validation : exclus les lignes marquées synthétiques, vérifie le sens anglais → français, garde `a_relire`.
 5. Renseigne `source` pour chaque entrée. Si elle vient de tes connaissances, écris `modele`.
-6. Si tu doutes, n'écris pas une réponse plausible : renseigne `doute` avec la question précise à poser au relecteur.
+6. Si tu doutes, n'écris pas une réponse plausible : écarte la forme. Si elle est indispensable, garde-la avec une courte note visible dans l'application et renseigne `doute`.
 
 ## Statut de relecture
 - Valeurs : `a_relire`, `valide`, `rejete`. **Tout ce que tu produis est `a_relire`.**
-- Seule la commande `npm run relecture:import`, alimentée par le fichier d'un relecteur humain, peut écrire `valide`. Ni toi, ni un sous-agent, ni une édition manuelle.
-- Lors de l'import, enregistre dans `content/relectures.json` l'identifiant, le relecteur, la date et l'empreinte SHA-256 des champs linguistiques. `content:validate` échoue si une entrée `valide` n'a pas d'empreinte correspondante : si tu modifies une entrée validée, remets-la à `a_relire`.
-- L'application affiche un repère discret sur le contenu non relu, et un réglage permet de n'étudier que le contenu validé.
+- **Pas de relecture humaine pour l'instant.** Le statut `a_relire` reste dans les fichiers, jamais `valide`. L'application n'affiche rien à ce sujet et tu ne me demandes rien à relire.
+- `relecture:export` et `relecture:import` sont reportées. Si elles sont construites un jour, seule la seconde, alimentée par le fichier d'un relecteur humain, pourra écrire `valide`.
+- Règle conservée dans le validateur : l'import enregistrera dans `content/relectures.json` l'identifiant, le relecteur, la date et l'empreinte SHA-256 des champs linguistiques. `content:validate` échoue si une entrée `valide` n'a pas d'empreinte correspondante : si tu modifies une entrée validée, remets-la à `a_relire`.
 
 ## Translittération canonique
 Utilise une seule forme dans le contenu ; la saisie, elle, reste tolérante.
@@ -464,7 +464,7 @@ Exemple de mot, à prendre comme base :
 }
 ```
 - `nature` accepte : `verbe`, `nom`, `adjectif`, `pronom`, `preposition`, `connecteur`, `negation`, `interrogatif`, `adverbe`, `article`, `nombre`, `expression`, `autre`. Une partie peut porter sa propre `nature`, par exemple une préposition collée au nom. `francais_indices` désigne, à partir de 0, les mots français correspondants ; la liste peut être vide.
-- La nature dépend de la phrase, pas seulement du mot. Un cas discutable est signalé dans `doute`. Le relecteur contrôle aussi ce découpage.
+- La nature dépend de la phrase, pas seulement du mot. Un cas discutable est signalé dans `doute`.
 - Les types TypeScript dérivent des schémas Zod. Aucun doublon.
 - `content:validate` vérifie aussi : chaque phrase possède des segments qui la reconstituent exactement, avec une nature valide et des indices français existants ; identifiants uniques, références existantes, fichiers audio présents, caractères autorisés en translittération, mots d'une unité introduits avant usage ou glosés, réponses de QCM non ambiguës, règle de relecture.
 
@@ -510,14 +510,15 @@ Spécification : `docs/SPEC.md`. Avancement : `docs/ETAT.md`. Décisions : `docs
 - `npm test` : tests unitaires, une seule exécution
 - `npm run content:validate` : valider tout `/content`
 - `npm run verifier` : types, lint, tests, contenu, build
-- `npm run relecture:export` / `npm run relecture:import` : échanges avec le relecteur
+- `npm run relecture:export` / `npm run relecture:import` : reportées, pas de relecture humaine pour l'instant
 - `npm run audio:import` : importer l'audio
 
 ## Interdits
-- Écrire `"review_status": "valide"` ou modifier `content/relectures.json` autrement que par `npm run relecture:import`.
+- Écrire `"review_status": "valide"` ou modifier `content/relectures.json`.
+- Demander une relecture à l'utilisateur, ou afficher le statut de relecture dans l'application.
 - Renommer ou réutiliser un identifiant de contenu.
 - Modifier une migration Dexie déjà publiée, ou effacer des données de progression.
-- Présenter une forme d'arabe standard comme du darija, ou une forme incertaine comme sûre.
+- Présenter une forme d'arabe standard comme du darija, ou une forme incertaine comme sûre : l'écarter, ou, si elle est indispensable, l'accompagner d'une courte note visible.
 - Utiliser une synthèse vocale.
 - Écrire du contenu linguistique dans `/src`.
 - Désactiver un test ou un hook pour faire passer une étape.
@@ -629,10 +630,10 @@ for (const commande of ['npm run --silent content:validate', 'npm test --silent'
 <fichier chemin=".claude/agents/relecteur-darija.md">
 ---
 name: relecteur-darija
-description: Relit le contenu darija de /content et signale les formes douteuses. À utiliser après toute création ou modification de mots, phrases, dialogues ou conjugaisons, avant la relecture humaine.
+description: Relit le contenu darija de /content et signale les formes douteuses. À utiliser après toute création ou modification de mots, phrases, dialogues ou conjugaisons.
 tools: Read, Grep, Glob
 ---
-Tu contrôles du contenu en darija marocain destiné à un débutant francophone. Tu ne modifies rien et tu ne valides rien : tu prépares le travail d'un relecteur humain.
+Tu contrôles du contenu en darija marocain destiné à un débutant francophone. Tu ne modifies rien et tu ne valides rien. Aucune relecture humaine n'est prévue pour l'instant : une forme douteuse est à écarter.
 
 Pour chaque entrée, vérifie :
 1. Le mot est-il réellement darija, ou est-ce de l'arabe standard, égyptien ou levantin ?
@@ -644,9 +645,9 @@ Pour chaque entrée, vérifie :
 7. La nature grammaticale de chaque segment est-elle juste dans cette phrase, et le lien avec le français correct ?
 8. La source citée contient-elle vraiment cette forme (si le fichier est présent dans `sources/`) ?
 
-Ne transforme jamais une impression en certitude. Si tu hésites, formule la question à poser à un Marocain.
+Ne transforme jamais une impression en certitude. Si tu hésites, propose un remplacement sûr ; si la forme est indispensable, propose une courte note pour l'apprenant.
 
-Réponds par un tableau trié par gravité : identifiant | problème | proposition | certitude (forte, moyenne, faible) | question au relecteur. Termine par le nombre d'entrées contrôlées et la liste de celles que tu n'as pas pu juger. N'écris jamais qu'un contenu est « validé ».
+Réponds par un tableau trié par gravité : identifiant | problème | proposition | certitude (forte, moyenne, faible) | écarter ou noter. Termine par le nombre d'entrées contrôlées et la liste de celles que tu n'as pas pu juger. N'écris jamais qu'un contenu est « validé ».
 </fichier>
 
 <fichier chemin=".claude/agents/concepteur-exercices.md">
@@ -668,7 +669,7 @@ Règles :
 - Une seule réponse correcte, ou toutes les réponses correctes listées. Les distracteurs sont plausibles et de même catégorie.
 - Chaque explication tient en deux phrases et explique l'erreur probable d'un francophone.
 - Aucun exercice d'écoute sans fichier audio existant.
-- Tout contenu porte `"review_status": "a_relire"`. Renseigne `doute` dès que tu hésites.
+- Tout contenu porte `"review_status": "a_relire"`. Écarte toute forme dont tu n'es pas sûr ; si elle est indispensable, renseigne `doute` et propose une courte note.
 - Ne touche ni aux identifiants existants, ni à `content/relectures.json`.
 
 Termine par : fichiers modifiés, nombre d'exercices par type, mots manquants, doutes.
@@ -677,7 +678,7 @@ Termine par : fichiers modifiés, nombre d'exercices par type, mots manquants, d
 <fichier chemin=".claude/skills/ajouter-unite/SKILL.md">
 ---
 name: ajouter-unite
-description: Crée une nouvelle unité complète du parcours de darija, prête à être relue.
+description: Crée une nouvelle unité complète du parcours de darija.
 argument-hint: "[id-unite ou thème] [niveau]"
 disable-model-invocation: true
 ---
@@ -688,9 +689,9 @@ Crée l'unité demandée : $ARGUMENTS
 3. Cherche chaque mot dans `sources/` avant d'utiliser tes connaissances. Renseigne `source` et `doute`.
 4. Écris les fichiers de l'unité, tous en `a_relire`.
 5. Délègue les exercices au sous-agent `concepteur-exercices`.
-6. Fais contrôler l'ensemble par `relecteur-darija`. Corrige les erreurs certaines ; reporte les autres dans `doute`.
-7. Exécute `npm run content:validate`, puis `npm run relecture:export -- <id-unite>`.
-8. Rends compte : volume, provenance des mots, liste des doutes, audios manquants, fichier à envoyer au relecteur. Ne déploie pas.
+6. Fais contrôler l'ensemble par `relecteur-darija`. Corrige les erreurs certaines et écarte les formes incertaines. Si l'une est indispensable, garde-la avec une courte note visible (`notes.usage`, `notes.region` ou `exception`) et renseigne `doute`.
+7. Exécute `npm run content:validate`, puis `npm run parcours -- <dossier> <id-unite>`.
+8. Rends compte : volume, provenance des mots, formes écartées, notes ajoutées, audios manquants. Ne déploie pas.
 </fichier>
 
 <fichier chemin=".claude/skills/bilan-progression/SKILL.md">
@@ -714,21 +715,21 @@ Analyse : $ARGUMENTS (sans argument, prends le fichier joint à la conversation,
 <fichier chemin=".claude/skills/valider-contenu/SKILL.md">
 ---
 name: valider-contenu
-description: Contrôle la validité technique et linguistique du contenu darija et prépare la relecture humaine. À utiliser après une modification de /content ou avant un déploiement.
+description: Contrôle la validité technique et linguistique du contenu darija. À utiliser après une modification de /content ou avant un déploiement.
 argument-hint: "[id-unite, facultatif]"
 ---
 Périmètre : $ARGUMENTS (sans argument, tout `/content`).
 
 1. Exécute `npm run content:validate` et corrige les erreurs techniques.
 2. Lance `relecteur-darija` sur le périmètre.
-3. Corrige uniquement les fautes certaines (référence cassée, faute de frappe, translittération non conforme). Toute question de langue va dans `doute`.
-4. Exécute `npm run relecture:export` sur le périmètre.
-5. Rends compte : entrées `valide`, `a_relire`, `rejete`, doutes ouverts, audios manquants.
+3. Corrige uniquement les fautes certaines (référence cassée, faute de frappe, translittération non conforme). Une forme incertaine est écartée ou, si elle est indispensable, accompagnée d'une courte note visible.
+4. Rends compte : formes écartées, notes ajoutées, audios manquants. Ne demande aucune relecture à l'utilisateur.
 
-Tu ne peux pas attribuer le statut `valide` : seul l'import d'une relecture humaine le fait.
+Tu ne peux pas attribuer le statut `valide` : tout le contenu reste `a_relire`.
 </fichier>
 
-## Circuit de relecture humaine
+## Circuit de relecture humaine (reporté)
+Rien de ce qui suit n'est à construire sans nouvelle demande de ma part.
 - `relecture:export` produit un fichier CSV (UTF-8 avec BOM, ouvrable dans Excel et Google Sheets) : identifiant, arabe, latin, français, exemple, question, puis colonnes vides `verdict` (`ok`, `corriger`, `rejeter`), `correction_arabe`, `correction_latin`, `correction_francais`, `commentaire`.
 - `relecture:import -- <fichier> --relecteur "<nom>"` affiche les changements, demande confirmation, puis applique. N'exécute cette commande que sur un fichier que je te fournis.
 - Joins une page d'instructions d'une demi-page pour le relecteur, sans jargon.
@@ -740,7 +741,7 @@ Tu ne peux pas attribuer le statut `valide` : seul l'import d'une relecture huma
 1. J'étudie ; la PWA journalise chaque réponse.
 2. Tous les 30 jours, ou quand je veux, j'exporte `progression-*.json` et je le joins à la conversation ou le dépose dans `progression/` (exclu de Git).
 3. Je lance `/bilan-progression`.
-4. Tu proposes, j'accepte, tu génères, `/valider-contenu` contrôle, un humain relit.
+4. Tu proposes, j'accepte, tu génères, `/valider-contenu` contrôle.
 5. Je valide le déploiement ; l'application se met à jour et ma progression est conservée.
 
 Aucun agent ne modifie l'application de façon autonome ou continue. Ne présente jamais cette boucle comme automatique.
@@ -769,7 +770,7 @@ Le code livré est complet : ni `TODO` cachés, ni faux boutons, ni extraits à 
 | **2. Révision** | FSRS, base locale, journal, sauvegarde et restauration | Tests de la section 9 au vert |
 | **3. Première version utilisable** | Aujourd'hui, unité 1 en leçons guidées avec encadrés, code couleur, grammaire et conjugaison, mode silencieux, reprise de séance, révision, points, série, écran de fin, réglages, PWA, premier déploiement après accord | Je l'utilise sur mon téléphone en mode avion |
 | **4. Parcours et exercices** | Chemin illustré, déblocage, tous les types d'exercices, atelier de conjugaison, diagnostic des erreurs, quêtes, « Mon cahier », bilan sur 20 | Unité 1 et son défi final jouables de bout en bout |
-| **5. Contenu initial** | Unités 2 à 5, une par une ; export de relecture | Contenu valide, 100 % `a_relire` |
+| **5. Contenu initial** | Unités 2 à 5, une par une, avec mon accord entre deux unités | Contenu accepté par le validateur, 100 % `a_relire` |
 | **6. Lecture, situations, grammaire** | Lecteur au toucher, situations à embranchements, carte des notions, recherche | 5 dialogues, 5 textes, 5 situations jouables |
 | **7. Audio et oral** | Import audio, écran Enregistrer, écoute, répétition | Audio lu hors ligne sur mon téléphone |
 | **8. Suivi** | Statistiques, gamification complète (voyage, badges, dirhams, étoiles), positionnement, bilan, export, script `bilan` | `/bilan-progression` fonctionne sur un export fictif de 60 jours |
@@ -788,8 +789,8 @@ Dès la Phase 3, j'utilise réellement l'application : toute phase ultérieure d
 - Contenu initial : 5 unités A1, environ 150 mots, 10 verbes conjugués, 5 dialogues, 5 textes, 5 mises en situation, **tous `a_relire`**.
 - `content/curriculum.json` couvrant les 92 unités, dont 5 rédigées.
 - Fichiers de la section 14, opérationnels.
-- `README.md`, `docs/SPEC.md`, `ETAT.md`, `DECISIONS.md`, `SOURCES.md`, `TRANSLITTERATION.md`, `DESIGN.md`, `INSTALLATION.md`, `RELECTURE.md`.
-- Export de relecture des 5 unités et liste des audios manquants.
+- `README.md`, `docs/SPEC.md`, `ETAT.md`, `DECISIONS.md`, `SOURCES.md`, `TRANSLITTERATION.md`, `DESIGN.md`, `INSTALLATION.md`.
+- Liste des audios manquants.
 
 # 18. CRITÈRES D'ACCEPTATION
 
@@ -805,7 +806,7 @@ Contrôle chaque point, avec preuve. Indique « non vérifié » quand c'est le 
 8. Un test à 79 % ne débloque pas l'unité suivante ; à 80 %, il la débloque.
 9. Les 40 cas de correction tolérante passent, y compris les paires où une seule consonne change le sens.
 10. Un JSON invalide déclenche le hook ; un test rouge empêche la fin de tâche une première fois, sans boucle infinie.
-11. Aucune entrée `valide` sans relecture humaine enregistrée ; modifier une entrée validée fait échouer la validation.
+11. Aucune entrée `valide`, et aucune mention de relecture à l'écran ; modifier une entrée validée fait échouer la validation.
 12. Aucun exercice d'écoute n'apparaît sans audio réel ; aucune synthèse vocale dans le code.
 13. Chaque entrée possède une source, et chaque source une licence consignée.
 14. Aucune clé, sauvegarde ou donnée de progression dans Git ; aucune requête réseau vers un tiers hors tuteur.

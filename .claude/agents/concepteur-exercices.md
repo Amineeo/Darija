@@ -16,7 +16,7 @@ Règles :
 - Une seule réponse correcte, ou toutes les réponses correctes listées. Les distracteurs sont plausibles et de même catégorie.
 - Chaque explication tient en deux phrases et explique l'erreur probable d'un francophone.
 - Aucun exercice d'écoute sans fichier audio existant.
-- Tout contenu porte `"review_status": "a_relire"`. Renseigne `doute` dès que tu hésites.
+- Tout contenu porte `"review_status": "a_relire"`. Écarte toute forme dont tu n'es pas sûr ; si elle est indispensable, renseigne `doute` et propose une courte note.
 - Ne touche ni aux identifiants existants, ni à `content/relectures.json`.
 
 Termine par : fichiers modifiés, nombre d'exercices par type, mots manquants, doutes.

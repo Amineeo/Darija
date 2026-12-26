@@ -42,12 +42,14 @@ export interface Contenu {
   notions: Map<string, NotionCarte>;
   /** Phrases utilisables en révision ; l'exemple d'un mot porte l'identifiant du mot. */
   phrases: Map<string, Phrase>;
+  /** Mots de la leçon qui présente une phrase ou un exercice : il ne sert en révision qu'une fois cette leçon ouverte. */
+  ancres: Map<string, readonly string[]>;
 }
 
 export function indexer(curriculum: readonly EntreeCurriculum[], contenus: ReadonlyMap<string, ContenuUnite>, notions: readonly NotionCarte[] = []): Contenu {
   const c: Contenu = {
     unites: [...curriculum], lecons: [], mots: new Map(), verbes: new Map(), fiches: new Map(), exercices: new Map(), dialogues: new Map(), phrases: new Map(),
-    situations: new Map(), presentations: new Map(), notions: new Map(notions.map((n) => [n.id, n])),
+    situations: new Map(), presentations: new Map(), ancres: new Map(), notions: new Map(notions.map((n) => [n.id, n])),
   };
   for (const unite of curriculum) {
     const u = contenus.get(unite.id);
@@ -66,8 +68,27 @@ export function indexer(curriculum: readonly EntreeCurriculum[], contenus: Reado
     c.presentations.set(unite.id, u.unite);
     const { verbes, grammaire, dialogue, texte } = u;
     for (const p of [...verbes, ...grammaire, texte].flatMap((x) => x.phrases).concat(dialogue.repliques)) if (!p.retire) c.phrases.set(p.id, p);
+    ancrer(c, u);
   }
   return c;
+}
+
+/**
+ * Une phrase peut n'employer que des mots déjà connus et montrer pourtant une forme nouvelle
+ * (« il parle », avec les mots de l'unité précédente) : elle attend la leçon qui l'enseigne.
+ */
+function ancrer(c: Contenu, u: ContenuUnite): void {
+  const poser = (id: string, mots: readonly string[]) => { if (!c.ancres.has(id)) c.ancres.set(id, mots); };
+  for (const { etapes } of u.lecons) {
+    const mots = etapes.flatMap((e) => (e.temps === 'mots' ? e.mots : []));
+    for (const e of etapes) {
+      if ('exercices' in e) for (const id of e.exercices) poser(id, mots);
+      if (e.temps === 'regle') for (const p of u.grammaire.find((f) => f.notion_id === e.notion_id)?.phrases ?? []) poser(p.id, mots);
+      if (e.temps === 'situation') for (const p of u.dialogue.repliques.slice(e.de, e.a + 1)) poser(p.id, mots);
+    }
+  }
+  const tous = u.lecons.flatMap((l) => l.etapes.flatMap((e) => (e.temps === 'mots' ? e.mots : [])));
+  for (const p of u.texte.phrases) poser(p.id, tous);
 }
 
 /** Faux pour ce qui a été retiré : l'historique reste, l'élément n'est plus proposé. */
@@ -132,6 +153,12 @@ export function connus(c: Contenu, a: Avancement): Set<string> {
 
 /** Une phrase est accessible quand tous ses mots du parcours ont été présentés. */
 export const accessible = (p: Phrase, connus: ReadonlySet<string>) => p.segments.every((s) => s.mot_id === null || connus.has(s.mot_id));
+
+/** La leçon qui présente cette phrase ou cet exercice a été ouverte. */
+export const presente = (c: Contenu, id: string, connus: ReadonlySet<string>) => (c.ancres.get(id) ?? []).every((m) => connus.has(m));
+
+/** Phrases utilisables en révision avec ce qui a été appris. */
+export const phrasesAccessibles = (c: Contenu, connus: ReadonlySet<string>) => [...c.phrases].filter(([id, p]) => accessible(p, connus) && presente(c, id, connus));
 
 /** Ce qu'une leçon ajoute aux révisions, dans l'ordre où elle le présente. */
 export function elementsLecon(c: Contenu, lecon: Lecon): ElementRef[] {

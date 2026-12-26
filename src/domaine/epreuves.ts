@@ -2,7 +2,7 @@ import type { ElementRef, Exercice, Mot, Nature, NatureErreur, Phrase, Segment, 
 import { NOMS_NATURES } from './natures.ts';
 import type { Attendue } from './comparer.ts';
 import { DEFINITIONS } from './grammaire.ts';
-import { accessible, type Contenu } from './contenu.ts';
+import { accessible, phrasesAccessibles, presente, type Contenu } from './contenu.ts';
 import type { Hasard } from './hasard.ts';
 import type { Matiere } from './matiere.ts';
 
@@ -204,12 +204,12 @@ const memeTexte = (p: Phrase) => p.segments.map((s) => s.latin).join(' ');
 /** Tous les exercices possibles pour un élément, avec les seuls mots déjà présentés. */
 export function possibles(element: ElementRef, contenu: Contenu, connus: ReadonlySet<string>, hasard: Hasard): Possible[] {
   const sortie: Possible[] = [];
-  const phrases = [...contenu.phrases].filter(([, p]) => accessible(p, connus));
+  const phrases = phrasesAccessibles(contenu, connus);
 
   for (const e of contenu.exercices.values()) {
     const vises = elementsDe(e);
     if (!vises.some((x) => x.sorte === element.sorte && x.id === element.id && x.variante === element.variante)) continue;
-    if (!phrasesDe(e).every((p) => accessible(p, connus))) continue;
+    if (!presente(contenu, e.id, connus) || !phrasesDe(e).every((p) => accessible(p, connus))) continue;
     const pret = depuisExercice(e, hasard, contenu);
     if (pret) sortie.push({ phrase_id: e.id, exercice: e.type, creer: () => pret });
   }
@@ -239,7 +239,7 @@ export function possibles(element: ElementRef, contenu: Contenu, connus: Readonl
     const fiche = contenu.fiches.get(element.id);
     const regle = fiche?.regle[0] ?? null;
     for (const p of fiche?.phrases ?? []) {
-      if (p.retire || p.segments.length < 2 || !accessible(p, connus)) continue;
+      if (p.retire || p.segments.length < 2 || !accessible(p, connus) || !presente(contenu, p.id, connus)) continue;
       traduction(p.id, p, regle);
       sortie.push(...analyses(p.id, p, [element], regle, hasard));
       // Une même phrase française peut avoir plusieurs traductions dans le contenu : toutes sont acceptées.
@@ -254,7 +254,7 @@ export function possibles(element: ElementRef, contenu: Contenu, connus: Readonl
       });
     }
     for (const p of fiche?.phrases ?? []) {
-      if (p.retire || p.segments.length < 3 || !accessible(p, connus)) continue;
+      if (p.retire || p.segments.length < 3 || !accessible(p, connus) || !presente(contenu, p.id, connus)) continue;
       sortie.push({
         phrase_id: p.id,
         exercice: 'ordre',

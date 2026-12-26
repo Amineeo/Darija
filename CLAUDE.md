@@ -15,14 +15,15 @@ Spécification : `docs/SPEC.md`. Avancement : `docs/ETAT.md`. Décisions : `docs
 - `npm run verifier` : types, lint, tests, contenu, build
 - `npm run captures -- <dossier> [route…]` : photographier et contrôler les écrans du build
 - `npm run parcours -- <dossier>` : jouer l'unité entière dans le navigateur, sans réseau
-- `npm run relecture:export` / `npm run relecture:import` : échanges avec le relecteur
+- `npm run relecture:export` / `npm run relecture:import` : reportées, pas de relecture humaine pour l'instant
 - `npm run audio:import` : importer l'audio
 
 ## Interdits
-- Écrire `"review_status": "valide"` ou modifier `content/relectures.json` autrement que par `npm run relecture:import`.
+- Écrire `"review_status": "valide"` ou modifier `content/relectures.json`.
+- Demander une relecture à l'utilisateur, ou afficher le statut de relecture dans l'application.
 - Renommer ou réutiliser un identifiant de contenu.
 - Modifier une migration Dexie déjà publiée, ou effacer des données de progression.
-- Présenter une forme d'arabe standard comme du darija, ou une forme incertaine comme sûre.
+- Présenter une forme d'arabe standard comme du darija, ou une forme incertaine comme sûre : l'écarter, ou, si elle est indispensable, l'accompagner d'une courte note visible.
 - Utiliser une synthèse vocale.
 - Écrire du contenu linguistique dans `/src`.
 - Désactiver un test ou un hook pour faire passer une étape.

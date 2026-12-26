@@ -164,7 +164,8 @@ it('trente jours d’étude : unité terminée, cartes ≤ 20 %, types variés, 
     t.avancer(24 * 60);
   }
   const a = avancement((await lireJournal(base)).flatMap((e) => (e.type === 'etape' ? [e] : [])));
-  expect(a.terminees.size).toBe(contenu.lecons.length);
+  // Sans bilan réussi, l'unité suivante reste fermée.
+  expect([...a.terminees].sort()).toEqual(contenu.lecons.filter((l) => l.unite.numero === 1).map((l) => l.lecon.id).sort());
   expect(prochaineLecon(contenu, a)).toBeNull();
   expect(mots.size).toBeGreaterThan(30);
 }, 30_000);

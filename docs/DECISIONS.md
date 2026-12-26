@@ -7,7 +7,7 @@ Elles priment sur `SPEC.md` en cas d'écart.
 | Sujet | Décision |
 |---|---|
 | Niveau | Sait lire, mais n'a aucun vocabulaire. Remplace « ne lit pas l'arabe ». Lit l'alphabet arabe (confirmé) : l'arabe est mis en avant, le latin en appui |
-| Relecteur | Aucun. Tout le contenu reste `a_relire`, aucun enregistrement par un proche prévu |
+| Relecteur | Aucun. Tout le contenu reste `a_relire`, aucun enregistrement par un proche prévu. Précisé en Phase 5 |
 | Genre | L'application s'adresse à l'utilisateur au masculin ; l'autre forme est aussi enseignée |
 | Téléphone | iPhone 16e, dernière version d'iOS |
 | Orthographe | `chnou`, `koun`, `3end` ; jamais `o` ; autres formes acceptées à la saisie |
@@ -104,3 +104,32 @@ Elles priment sur `SPEC.md` en cas d'écart.
 | Notion maîtrisée : 85 % sur 3 jours différents, dont une production | section 7 ; les cinq degrés des mots viennent en Phase 8 |
 | Quêtes tirées du jour et de l'état de la veille | stables dans la journée, identiques après une restauration ; pas de récompense avant la Phase 8 |
 | Une leçon refaite rapporte 1 point par étape | refaire est utile, mais ne doit pas être le moyen le plus rapide de gagner des points |
+
+## Phase 5
+
+Décisions de l'utilisateur, 26 décembre 2026 :
+
+| Sujet | Décision |
+|---|---|
+| Relecture humaine | Aucune pour l'instant ; ne rien demander à relire |
+| Mention « Non relu par un locuteur » | Retirée de tous les écrans, « Moi › À propos » compris |
+| Statut `a_relire` | Reste dans les fichiers seulement, jamais `valide` |
+| `relecture:export` et `relecture:import` | Reportées, sans date |
+| Forme incertaine | Écartée ; si elle est indispensable, gardée avec une courte note dans l'application |
+| Rythme | Une unité à la fois, accord avant la suivante |
+
+Prises pendant l'unité 2 :
+
+| Décision | Raison |
+|---|---|
+| Deux notions ajoutées : `notion-possession-suffixe` et `notion-present-il-elle` | la famille se dit avec la fin du mot (`5ouya`, `5ouk`), pas avec `dyal` ; « il » et « elle » suivent « je » et « tu » |
+| `5ouya`, `5ti`, `jeddi`, `3emmi`, `5ali` présentés avec « mon » ou « ma » | la forme nue ne s'emploie presque jamais seule |
+| « ta mère » : `lwalida dyalek`, jamais `mok` | la forme courte sert aussi d'insulte |
+| `3endi` enseigné comme expression | indispensable pour parler de sa famille ; la règle vient dans l'unité 9 |
+| Verbes de l'unité 2 : `chaf` (voir) et `kan` (« il était », « elle était » seulement) | décision de la Phase 0 pour `kan` |
+| Un temps s'ouvre verbe par verbe dans l'atelier et le cahier | « il était » ne doit pas faire demander le passé de `hDer` |
+| La fiche d'un nouveau verbe montre les formes de ses phrases d'exemple | l'ancienne montrait toujours le présent « je, tu », faux pour `kan` |
+| Deux mots de même sens, ou une phrase à deux sens, ne s'opposent jamais dans une question | `baba` et `lwalid` ; `kathDer` : « tu parles » ou « elle parle » |
+| Une unité en `brouillon` n'entre pas dans l'application | elle peut être incomplète |
+| Une phrase ou un exercice attend la leçon qui l'enseigne, même fait de mots connus | « il parle » apparaissait dès l'unité 1 |
+| `dima` traduit par « tout le temps », jamais « toujours » | « toujours » peut se lire « encore », sens que `dima` n'a pas |

@@ -1,5 +1,5 @@
 import type { FormeVerbale, Personne, Phrase, Temps, Verbe } from '../schemas/index.ts';
-import { accessible, type Contenu } from './contenu.ts';
+import { phrasesAccessibles, type Contenu } from './contenu.ts';
 import { melanger, possibles, type Epreuve, type OptionChoix } from './epreuves.ts';
 import { NOMS_PERSONNES, NOMS_TEMPS, formesPresentees, memePersonne } from './grammaire.ts';
 import type { Hasard } from './hasard.ts';
@@ -30,7 +30,7 @@ export function etudie(contenu: Contenu, connus: ReadonlySet<string>): Etudie {
   const vues = new Set<string>();
   /** Temps déjà rencontrés, verbe par verbe : « il était » n'ouvre pas le passé des autres verbes. */
   const tempsVus = new Set<string>();
-  const phrases = [...contenu.phrases.values()].filter((p) => accessible(p, connus));
+  const phrases = phrasesAccessibles(contenu, connus).map(([, p]) => p);
   for (const verbe of verbes) {
     for (const f of formesPresentees(verbe, phrases)) {
       vues.add(cleForme(f));
@@ -123,8 +123,8 @@ export function composerAtelier(contenu: Contenu, connus: ReadonlySet<string>, c
     if (affirmative) ecrire('negatif', verbe, forme, enPhrase(verbe, affirmative), 'Mettre au négatif');
   }
   // Répondre à une question : seule la forme du verbe est demandée, elle vient du contenu.
-  for (const p of contenu.phrases.values()) {
-    if (!permis.includes('question') || !accessible(p, connus) || !p.francais.includes('?')) continue;
+  for (const [, p] of phrasesAccessibles(contenu, connus)) {
+    if (!permis.includes('question') || !p.francais.includes('?')) continue;
     for (const s of p.segments) {
       const demande = e.formes.find((x) => x.verbe.id === s.mot_id && x.forme.latin === s.latin && x.forme.personne.startsWith('2s') && s.glose && memePersonne(x.forme.personne, x.forme.temps, s.glose));
       const reponse = demande && cibles.find((x) => x.verbe === demande.verbe && cleForme(x.forme) === cleForme({ ...demande.forme, personne: '1s' }));

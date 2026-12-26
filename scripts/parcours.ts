@@ -1,11 +1,11 @@
 // Joue l'application comme un utilisateur : leçons, reprise après fermeture, bilan, défi final, atelier et révisions, en mode avion.
-// Usage : npm run parcours -- <dossier de captures>
+// Usage : npm run parcours -- <dossier de captures> [unité, la première par défaut]
 import { mkdirSync, readFileSync } from 'node:fs';
 import path from 'node:path';
 import { chromium, type Page } from 'playwright';
 import { preview } from 'vite';
 import type { Seance } from '../src/domaine/seance.ts';
-import type { Situation } from '../src/schemas/index.ts';
+import type { Curriculum, Situation } from '../src/schemas/index.ts';
 import { controler } from './lib/controle-ecran.ts';
 
 const dossier = process.argv[2] ?? 'test-results/parcours';
@@ -16,7 +16,13 @@ const url = serveur.resolvedUrls?.local[0] ?? `http://localhost:4181${base}`;
 const navigateur = await chromium.launch();
 const defauts = new Set<string>();
 const signaler = (d: string) => defauts.add(d);
-const UNITE = 'a1-01-saluer';
+const { unites } = JSON.parse(readFileSync('content/curriculum.json', 'utf8')) as Curriculum;
+const UNITE = process.argv[3] ?? 'a1-01-saluer';
+const rang = unites.findIndex((u) => u.id === UNITE);
+if (unites[rang]?.statut !== 'redigee') throw new Error(`unité non rédigée : ${UNITE}`);
+/** Unités à ouvrir d'abord par leur bilan. */
+const avant = unites.slice(0, rang).map((u) => u.id);
+const suivante = unites[rang + 1]?.id;
 const { noeuds } = JSON.parse(readFileSync(`content/unites/${UNITE}/situation.json`, 'utf8')) as Situation;
 /** Rang de la réplique qui mène à la fin voulue. */
 function versFin(noeud: string, fin: 'reussie' | 'maladroite') {
@@ -188,6 +194,15 @@ async function jouer(largeur: number, hauteur: number, theme: 'light' | 'dark', 
     await photo(`defi-${fin}`);
   }
 
+  for (const id of avant) {
+    await ecran(`#/unite/${id}`, 'unite-precedente');
+    await bouton(/Je connais déjà/).click();
+    await derouler(() => false);
+    if ((await titre()) !== 'Bilan réussi') signaler(`bilan sans faute refusé : ${id}`);
+    await bouton('Terminer').click();
+    await page.waitForURL(/#\/unite\//);
+  }
+
   if (deja) {
     // « Je connais déjà » : le bilan d'abord, sans une seule leçon.
     await ecran(`#/unite/${UNITE}`, 'unite-debut');
@@ -281,7 +296,7 @@ async function jouer(largeur: number, hauteur: number, theme: 'light' | 'dark', 
   await page.getByText('Réussi · toucher pour rejouer').waitFor();
   await photo('unite-terminee');
   await ecran('#/parcours', 'parcours');
-  await ecran('#/unite/a1-02-famille', 'unite-a-venir');
+  if (suivante) await ecran(`#/unite/${suivante}`, 'unite-suivante');
   await ecran('#/cahier', 'cahier-regles');
   for (const page_ of ['Verbes', 'Mots']) {
     await page.getByText(page_, { exact: true }).click();

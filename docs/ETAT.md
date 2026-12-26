@@ -1,6 +1,6 @@
 # État du projet
 
-**Phase 4 (parcours et exercices) validée le 26 décembre 2026.** Prochaine : Phase 5. Application en ligne : https://amineeo.github.io/Darija/
+**Phase 5 en cours : unité 2 « La famille » rédigée le 26 décembre 2026, en attente de l'accord de l'utilisateur.** Prochaine action, après son accord : unité 3 « Au café ». Application en ligne : https://amineeo.github.io/Darija/
 
 **La version 1 de la base est figée** : l'utilisateur y a sa vraie progression. Tout changement de `src/donnees/base.ts` ajoute une version et un test de migration.
 
@@ -20,25 +20,31 @@
   - le validateur exige 25 exercices possibles par notion, dans les trois familles.
 - `tests/phase3.json` : progression fictive écrite par la version en ligne. Elle prouve qu'une mise à jour ne perd rien ; ne pas la régénérer.
 - `npm run parcours` : unité entière, bilan raté puis réussi, défi, atelier et 4 séances de révision, sans réseau, à 390 et 360 px.
+- Phase 5, unité 2 « La famille », sur la branche `claude/dreamy-franklin-cbeca0`, pas encore fusionnée :
+  - 30 mots, 2 verbes (`chaf`, `kan`), 3 fiches, 5 leçons, 54 exercices, dialogue, texte, mise en situation ; contrôlée deux fois par `relecteur-darija` ;
+  - plus aucune mention de relecture à l'écran ; tout reste `a_relire` dans les fichiers ;
+  - « il » et « elle » dans l'atelier ; un temps s'ouvre verbe par verbe ;
+  - une phrase ou un exercice ne sert en révision qu'une fois sa leçon ouverte ;
+  - `npm run parcours -- <dossier> a1-02-famille` joue l'unité 2 après avoir ouvert la première par son bilan.
 
 ## Reste
-- Phases 5 à 10 (section 16 de `SPEC.md`).
-- Texte de l'unité 1 : rédigé, affiché en Phase 6.
+- Phase 5 : unités 3 à 5, une à la fois, avec accord avant chacune. Puis Phases 6 à 10 (section 16 de `SPEC.md`).
+- Textes des unités 1 et 2 : rédigés, affichés en Phase 6.
 - Dirhams, étoiles, niveaux, badges et récompense des quêtes : Phase 8.
 - Exercices d'écoute, de dictée et d'oral : Phase 7, avec l'audio.
 
 ## Commandes citées dans CLAUDE.md mais pas encore créées
-- `relecture:export` et `relecture:import` : Phase 5.
+- `relecture:export` et `relecture:import` : reportées sans date.
 - `audio:import` : Phase 7. `bilan` : Phase 8.
 
 ## Points connus
 - Source de Pages remise sur « GitHub Actions » le 26 décembre 2026. Si une exécution « pages build and deployment » réapparaît après une fusion, le réglage est à refaire : elle peut écraser l'application.
 - Réglages GitHub Pages qui ont débloqué la publication : `INSTALLATION.md`, section 2.
 - Partage et choix d'un fichier, installation, impression et mode avion non essayés sur iPhone : seul Chromium est disponible en session cloud.
-- Phrases incertaines : champ `doute` dans le contenu, à montrer au relecteur en Phase 5.
+- Formes incertaines : écartées, ou gardées avec une courte note visible. Le champ `doute` reste dans les fichiers.
 - `content/essais.json` ne sert qu'à la page des composants : jamais proposé à l'étude.
-- Le fichier JavaScript dépasse 500 ko (212 ko compressés), surtout du contenu : à découper par unité quand le contenu grandira.
+- Le fichier JavaScript dépasse 500 ko (plus avec l'unité 2), surtout du contenu : à découper par unité quand le contenu grandira.
 - `sources/` disparaît avec la machine : `npm run sources:telecharger`.
 - Hugging Face est bloqué dans l'environnement cloud (utile en Phase 7 seulement).
 - Une sauvegarde faite après la Phase 4 (version 2) ne s'ouvre pas dans une version antérieure ; l'inverse fonctionne.
-- L'atelier ne propose que le présent avec « je » et « tu » : c'est tout ce que l'unité 1 enseigne.
+- Ne pas lancer deux `npm run parcours` à la fois : le second refuse de construire l'application.

@@ -152,16 +152,19 @@ describe('bilan et déblocage', () => {
 
   it('« Je connais déjà » dispense des leçons ; les mots entrent au rythme du quota', async () => {
     await passerBilan(20);
-    const s = await lireSituation(base, t.ctx, contenu);
-    expect(prochaineLecon(contenu, s.avancement)).toBeNull();
-    expect(connus(contenu, s.avancement)).toEqual(motsJusqua(contenu, UNITE));
-    expect(elementsDispenses(contenu, s.avancement).length).toBeGreaterThan(30);
+    expect(prochaineLecon(contenu, (await lireSituation(base, t.ctx, contenu)).avancement)).toMatchObject({ rang: 1, unite: { id: DEUX } });
+    // Le quota se mesure sans les leçons suivantes, qui réemploient des mots de l'unité 1.
+    const seule = { ...contenu, lecons: contenu.lecons.filter((l) => l.unite.id === UNITE) };
+    const s = await lireSituation(base, t.ctx, seule);
+    expect(prochaineLecon(seule, s.avancement)).toBeNull();
+    expect(connus(seule, s.avancement)).toEqual(motsJusqua(seule, UNITE));
+    expect(elementsDispenses(seule, s.avancement).length).toBeGreaterThan(30);
     const mots = async () => (await base.elements.toArray()).filter((e) => e.element.variante === 'dar_fr').length;
     for (let jour = 0; jour < 12; jour++) {
       t.avancer(24 * 60);
       const avant = await mots();
-      let seance = await commencerSeance(base, t.ctx, contenu, { minutes: 15 });
-      while (seance && !estFinie(seance)) seance = (await repondre(base, t.ctx, seance, donnee(seance, 'exact'), contenu)).seance;
+      let seance = await commencerSeance(base, t.ctx, seule, { minutes: 15 });
+      while (seance && !estFinie(seance)) seance = (await repondre(base, t.ctx, seance, donnee(seance, 'exact'), seule)).seance;
       expect((await mots()) - avant).toBeLessThanOrEqual(7);
     }
     expect(await mots()).toBe(30);
