@@ -116,7 +116,7 @@ Décisions de l'utilisateur, 26 décembre 2026 :
 | Statut `a_relire` | Reste dans les fichiers seulement, jamais `valide` |
 | `relecture:export` et `relecture:import` | Reportées, sans date |
 | Forme incertaine | Écartée ; si elle est indispensable, gardée avec une courte note dans l'application |
-| Rythme | Une unité à la fois, accord avant la suivante |
+| Rythme | Une unité à la fois, accord avant la suivante ; le même jour, accord donné pour les unités 3, 4 et 5 à la suite |
 
 Prises pendant l'unité 2 :
 
@@ -133,3 +133,17 @@ Prises pendant l'unité 2 :
 | Une unité en `brouillon` n'entre pas dans l'application | elle peut être incomplète |
 | Une phrase ou un exercice attend la leçon qui l'enseigne, même fait de mots connus | « il parle » apparaissait dès l'unité 1 |
 | `dima` traduit par « tout le temps », jamais « toujours » | « toujours » peut se lire « encore », sens que `dima` n'a pas |
+
+Prises pendant les unités 3 à 5 :
+
+| Décision | Raison |
+|---|---|
+| Six notions ajoutées : `b` et `bla`, forme courte, quantité, prix, destination, lieu | chaque unité en présente trois ; elles servent dès la première commande, au souk et en taxi |
+| `bghit` rangé au présent, « je voudrais » en commandant, « je veux » sinon | la forme est celle d'un passé, le sens est présent |
+| `limoun` = orange, avec note sur `letchin` | l'usage change selon les régions |
+| « quelque chose de froid » : `chi 7aja barda` | `7aja` est féminin |
+| `ne99eS liya` affiché, `n9eS liya` accepté à la saisie | « baisser le prix » demande le 9 redoublé |
+| De 2 à 10 : `drahem` ; 20, 30, 50… : `derhem` ; 11 à 19 signalés, pas enseignés | un « l » ou un « r » s'ajoute de 11 à 19 : à voir plus tard |
+| `aji` et `chri` identiques à un homme et à une femme ; `sir`, `siri` pour « va » | formes de la source |
+| Dans un QCM, aucun sens connu de la phrase n'est proposé comme faux | « Et lui, qui est-ce ? » et « qui est-il ? » traduisent la même phrase |
+| Un fichier JavaScript par unité dans l'application publiée | un fichier de plus de 2 Mo n'est pas gardé hors ligne |

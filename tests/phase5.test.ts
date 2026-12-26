@@ -7,7 +7,7 @@ import { composerBilan } from '../src/domaine/bilan.ts';
 import { motsJusqua, phrasesAccessibles, presente } from '../src/domaine/contenu.ts';
 import { diagnostiquerForme, diagnostiquer } from '../src/domaine/diagnostic.ts';
 import { possibles } from '../src/domaine/epreuves.ts';
-import { formesPresentees } from '../src/domaine/grammaire.ts';
+import { formesPresentees, nomPersonne } from '../src/domaine/grammaire.ts';
 import { creerHasard } from '../src/domaine/hasard.ts';
 
 const FAMILLE = 'a1-02-famille';
@@ -66,23 +66,32 @@ describe('personnes et temps de l’unité 2', () => {
   });
 });
 
+it('« tu » sans préciser homme ou femme quand la forme est la même', () => {
+  const nom = (id: string, latin: string) => {
+    const v = verbe(id);
+    const f = v.formes.find((x) => x.personne === '2sm' && x.latin === latin);
+    if (!f) throw new Error(latin);
+    return nomPersonne(v, f, [f]);
+  };
+  expect(nom('a1-05-mcha', 'katmchi')).toBe('tu');
+  expect(nom('a1-02-chaf', 'katchouf')).toBe('tu, à un homme');
+});
+
 describe('questions sans double réponse', () => {
-  it('deux mots de même sens, ou une phrase à deux sens, ne s’opposent jamais', () => {
+  it.each([1, 2, 3])('deux mots de même sens, ou une phrase à deux sens, ne s’opposent jamais (tirage %i)', (graine) => {
     const parFrancais = new Map<string, Set<string>>();
     for (const p of contenu.phrases.values()) parFrancais.set(p.francais, (parFrancais.get(p.francais) ?? new Set()).add(texte(p)));
     const elements = [...contenu.mots.keys()].flatMap((id) => (['dar_fr', 'fr_dar'] as const).map((variante) => ({ sorte: 'mot' as const, id, variante })));
     let vues = 0;
-    for (let graine = 1; graine <= 3; graine++) {
-      for (const el of elements) {
-        for (const p of possibles(el, contenu, motsJusqua(contenu, derniere), creerHasard(graine))) {
-          if (p.exercice !== 'qcm' && p.exercice !== 'trou') continue;
-          const { forme, correction } = p.creer();
-          if (forme.type !== 'choix' || !correction) continue;
-          vues++;
-          const fausses = forme.options.filter((_, i) => i !== forme.bonne);
-          if (forme.surligne === null && forme.trou === null) for (const o of fausses) expect(parFrancais.get(o.francais ?? '')?.has(texte(correction)) ?? false, `${p.phrase_id} : ${o.francais}`).toBe(false);
-          else if (contenu.mots.get(el.id)?.francais.includes('mon père')) for (const o of fausses) expect(`${o.francais ?? ''} ${o.explication ?? ''}`).not.toMatch(/^mon père|« mon père »/);
-        }
+    for (const el of elements) {
+      for (const p of possibles(el, contenu, motsJusqua(contenu, derniere), creerHasard(graine))) {
+        if (p.exercice !== 'qcm' && p.exercice !== 'trou') continue;
+        const { forme, correction } = p.creer();
+        if (forme.type !== 'choix' || !correction) continue;
+        vues++;
+        const fausses = forme.options.filter((_, i) => i !== forme.bonne);
+        if (forme.surligne === null && forme.trou === null) for (const o of fausses) expect(parFrancais.get(o.francais ?? '')?.has(texte(correction)) ?? false, `${p.phrase_id} : ${o.francais}`).toBe(false);
+        else if (contenu.mots.get(el.id)?.francais.includes('mon père')) for (const o of fausses) expect(`${o.francais ?? ''} ${o.explication ?? ''}`).not.toMatch(/^mon père|« mon père »/);
       }
     }
     expect(vues).toBeGreaterThan(500);

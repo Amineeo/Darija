@@ -45,3 +45,10 @@ export function formesPresentees(verbe: Verbe, phrases: readonly Phrase[]): Form
   const segments = phrases.flatMap((p) => p.segments.filter((s) => s.mot_id === verbe.id));
   return verbe.formes.filter((f) => segments.some((s) => s.latin === f.latin && s.glose && memePersonne(f.personne, f.temps, s.glose)));
 }
+
+/** « tu » tout court quand la forme est la même pour un homme et une femme, et qu'une seule des deux est montrée. */
+export function nomPersonne(verbe: Verbe, f: FormeVerbale, montrees: readonly FormeVerbale[]): string {
+  const autre = f.personne === '2sm' ? '2sf' : f.personne === '2sf' ? '2sm' : null;
+  const jumelle = (x: FormeVerbale) => x.personne === autre && x.temps === f.temps && x.polarite === f.polarite && x.latin === f.latin;
+  return verbe.formes.some(jumelle) && !montrees.some(jumelle) ? 'tu' : NOMS_PERSONNES[f.personne];
+}

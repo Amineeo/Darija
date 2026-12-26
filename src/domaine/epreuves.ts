@@ -201,6 +201,18 @@ const phrasesDe = (e: Exercice): Phrase[] => {
 
 const memeTexte = (p: Phrase) => p.segments.map((s) => s.latin).join(' ');
 
+/** Tous les sens connus de chaque phrase, calculés une fois par contenu. */
+const sensParContenu = new WeakMap<Contenu, Map<string, Set<string>>>();
+function sensDe(contenu: Contenu, phrase: Phrase): Set<string> {
+  let table = sensParContenu.get(contenu);
+  if (!table) {
+    table = new Map();
+    for (const p of contenu.phrases.values()) table.set(memeTexte(p), (table.get(memeTexte(p)) ?? new Set()).add(sansPrecision(p.francais)));
+    sensParContenu.set(contenu, table);
+  }
+  return new Set([sansPrecision(phrase.francais), ...(table.get(memeTexte(phrase)) ?? [])]);
+}
+
 /** Tous les exercices possibles pour un élément, avec les seuls mots déjà présentés. */
 export function possibles(element: ElementRef, contenu: Contenu, connus: ReadonlySet<string>, hasard: Hasard): Possible[] {
   const sortie: Possible[] = [];
@@ -217,7 +229,7 @@ export function possibles(element: ElementRef, contenu: Contenu, connus: Readonl
   /** Choisir la traduction, parmi celles d'autres phrases connues. */
   const traduction = (id: string, phrase: Phrase, explication: string | null) => {
     // Tous les sens connus de la phrase seraient justes, même portés aussi par une autre phrase.
-    const vus = new Set([phrase, ...[...contenu.phrases.values()].filter((p) => memeTexte(p) === memeTexte(phrase))].map((p) => sansPrecision(p.francais)));
+    const vus = sensDe(contenu, phrase);
     const autres = melanger(phrases, hasard).flatMap(([, p]) => {
       const cle = sansPrecision(p.francais);
       // Une même phrase peut avoir deux sens (« kat- » : tu ou elle) : les deux seraient justes.

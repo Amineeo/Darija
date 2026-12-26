@@ -1,7 +1,7 @@
 import { useState, type ReactNode } from 'react';
 import { accessible, type Contenu } from '../domaine/contenu.ts';
 import { typographier } from '../domaine/phrase.ts';
-import { DEFINITIONS, ERREURS, NOMS_PERSONNES, NOMS_TEMPS, formesPresentees } from '../domaine/grammaire.ts';
+import { DEFINITIONS, ERREURS, NOMS_TEMPS, formesPresentees, nomPersonne } from '../domaine/grammaire.ts';
 import type { Activite, ActiviteLecon } from '../domaine/seance.ts';
 import { ENCADRES, type Etape, type FormeVerbale, type Lecon, type Mot, type Phrase, type Segment, type Verbe } from '../schemas/index.ts';
 import { Bouton } from '../ui/composants/Bouton.tsx';
@@ -108,7 +108,7 @@ function FicheVerbe({ verbe }: { verbe: Verbe }) {
           <dl className="divide-y divide-trait">
             {formes.filter((f) => f.temps === t).map((f) => (
               <div key={f.personne} className="flex min-h-14 flex-wrap items-center justify-between gap-x-3">
-                <dt className="text-petit text-doux">{NOMS_PERSONNES[f.personne]}</dt>
+                <dt className="text-petit text-doux">{nomPersonne(verbe, f, formes)}</dt>
                 <dd><Forme forme={f} /></dd>
               </div>
             ))}

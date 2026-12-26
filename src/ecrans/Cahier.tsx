@@ -1,7 +1,7 @@
 import { useEffect, useMemo, useState } from 'react';
 import { etudie } from '../domaine/atelier.ts';
 import { accessible, avancement, connus, elementsLecon, estFaite } from '../domaine/contenu.ts';
-import { NOMS_MODELES, NOMS_PERSONNES, NOMS_TEMPS } from '../domaine/grammaire.ts';
+import { NOMS_MODELES, NOMS_TEMPS, nomPersonne } from '../domaine/grammaire.ts';
 import { maitrises, NOUVELLE, type Maitrise } from '../domaine/maitrise.ts';
 import { typographier } from '../domaine/phrase.ts';
 import { lireJournal } from '../donnees/progression.ts';
@@ -74,7 +74,7 @@ export function Cahier() {
                 <dl className="mt-1 divide-y divide-trait">
                   {formes.map((f) => (
                     <div key={`${f.personne}${f.polarite}`} className="flex min-h-14 flex-wrap items-center justify-between gap-x-3">
-                      <dt className="text-petit text-doux">{NOMS_PERSONNES[f.personne]}{f.polarite === 'negatif' ? ', négatif' : ''}</dt>
+                      <dt className="text-petit text-doux">{nomPersonne(v, f, formes)}{f.polarite === 'negatif' ? ', négatif' : ''}</dt>
                       <dd className="ml-auto"><Forme forme={f} /></dd>
                     </div>
                   ))}

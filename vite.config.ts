@@ -33,5 +33,13 @@ export default defineConfig({
       },
     }),
   ],
+  // Un fichier par unité : le hors-ligne refuse un fichier de plus de 2 Mo, et une mise à jour ne recharge que l'unité modifiée.
+  build: {
+    rolldownOptions: {
+      output: {
+        codeSplitting: { groups: [{ debugName: 'unites', name: (id: string) => /content[\\/]unites[\\/]([\w-]+)/.exec(id)?.[1] ?? null }] },
+      },
+    },
+  },
   test: { include: ['tests/**/*.test.{ts,tsx}'] },
 });

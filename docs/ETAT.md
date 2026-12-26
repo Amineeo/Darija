@@ -1,6 +1,6 @@
 # État du projet
 
-**Phase 5 en cours : unité 2 « La famille » rédigée le 26 décembre 2026, en attente de l'accord de l'utilisateur.** Prochaine action, après son accord : unité 3 « Au café ». Application en ligne : https://amineeo.github.io/Darija/
+**Phase 5 : unités 1 et 2 en ligne ; unités 3, 4 et 5 rédigées le 26 décembre 2026 sur `claude/dreamy-franklin-cbeca0`, en attente de l'accord de l'utilisateur pour la fusion.** Prochaine action : fusion et publication après son accord, puis Phase 6. Application en ligne : https://amineeo.github.io/Darija/
 
 **La version 1 de la base est figée** : l'utilisateur y a sa vraie progression. Tout changement de `src/donnees/base.ts` ajoute une version et un test de migration.
 
@@ -20,16 +20,21 @@
   - le validateur exige 25 exercices possibles par notion, dans les trois familles.
 - `tests/phase3.json` : progression fictive écrite par la version en ligne. Elle prouve qu'une mise à jour ne perd rien ; ne pas la régénérer.
 - `npm run parcours` : unité entière, bilan raté puis réussi, défi, atelier et 4 séances de révision, sans réseau, à 390 et 360 px.
-- Phase 5, unité 2 « La famille », sur la branche `claude/dreamy-franklin-cbeca0`, pas encore fusionnée :
+- Phase 5, unité 2 « La famille », validée et en ligne depuis le 26 décembre 2026 :
   - 30 mots, 2 verbes (`chaf`, `kan`), 3 fiches, 5 leçons, 54 exercices, dialogue, texte, mise en situation ; contrôlée deux fois par `relecteur-darija` ;
   - plus aucune mention de relecture à l'écran ; tout reste `a_relire` dans les fichiers ;
   - « il » et « elle » dans l'atelier ; un temps s'ouvre verbe par verbe ;
   - une phrase ou un exercice ne sert en révision qu'une fois sa leçon ouverte ;
   - `npm run parcours -- <dossier> a1-02-famille` joue l'unité 2 après avoir ouvert la première par son bilan.
+- Phase 5, unités 3 « Au café », 4 « Les nombres et le souk », 5 « En taxi », pas encore fusionnées :
+  - chacune : 28 mots, 2 verbes, 3 fiches, 5 leçons, 54 exercices, dialogue, texte, mise en situation ; contenu contrôlé par `relecteur-darija`, exercices écrits par `concepteur-exercices` puis relus ;
+  - verbes : `bgha`, `chreb` ; `chra`, `kla` ; `mcha`, `ja` : tous ceux du contenu initial sont placés ;
+  - l'application publiée a un fichier par unité, tous gardés hors ligne ;
+  - `npm run parcours` joué en entier sur chacune, aucun défaut mesuré.
 
 ## Reste
-- Phase 5 : unités 3 à 5, une à la fois, avec accord avant chacune. Puis Phases 6 à 10 (section 16 de `SPEC.md`).
-- Textes des unités 1 et 2 : rédigés, affichés en Phase 6.
+- Phase 5 : fusion des unités 3 à 5, avec accord. Puis Phases 6 à 10 (section 16 de `SPEC.md`).
+- Textes des unités 1 à 5 : rédigés, affichés en Phase 6.
 - Dirhams, étoiles, niveaux, badges et récompense des quêtes : Phase 8.
 - Exercices d'écoute, de dictée et d'oral : Phase 7, avec l'audio.
 
@@ -43,7 +48,7 @@
 - Partage et choix d'un fichier, installation, impression et mode avion non essayés sur iPhone : seul Chromium est disponible en session cloud.
 - Formes incertaines : écartées, ou gardées avec une courte note visible. Le champ `doute` reste dans les fichiers.
 - `content/essais.json` ne sert qu'à la page des composants : jamais proposé à l'étude.
-- Le fichier JavaScript dépasse 500 ko (plus avec l'unité 2), surtout du contenu : à découper par unité quand le contenu grandira.
+- Tout le contenu est chargé au démarrage (365 ko compressés pour 5 unités) : à charger à la demande quand il gênera.
 - `sources/` disparaît avec la machine : `npm run sources:telecharger`.
 - Hugging Face est bloqué dans l'environnement cloud (utile en Phase 7 seulement).
 - Une sauvegarde faite après la Phase 4 (version 2) ne s'ouvre pas dans une version antérieure ; l'inverse fonctionne.
