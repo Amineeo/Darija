@@ -1601,6 +1601,81 @@
         ]
       },
       {
+        "arabe": "واش كيعجبك تشوف الماتش؟",
+        "latin": "wach kay3ejbek tchouf lmaTch?",
+        "francais": "Est-ce que tu aimes voir le match ?",
+        "audio": null,
+        "segments": [
+          {
+            "arabe": "واش",
+            "latin": "wach",
+            "mot_id": "a1-01-wach",
+            "nature": "interrogatif",
+            "glose": "est-ce que",
+            "francais_indices": [
+              0,
+              1
+            ]
+          },
+          {
+            "arabe": "كيعجبك",
+            "latin": "kay3ejbek",
+            "mot_id": null,
+            "nature": "verbe",
+            "glose": "te plaît",
+            "francais_indices": [
+              2,
+              3
+            ]
+          },
+          {
+            "arabe": "تشوف",
+            "latin": "tchouf",
+            "mot_id": "a1-02-chaf",
+            "nature": "verbe",
+            "parties": [
+              {
+                "latin": "t",
+                "arabe": "ت",
+                "role": "prefixe"
+              },
+              {
+                "latin": "chouf",
+                "arabe": "شوف",
+                "role": "radical"
+              }
+            ],
+            "glose": "voir, avec « elle »",
+            "francais_indices": [
+              4
+            ]
+          },
+          {
+            "arabe": "الماتش",
+            "latin": "lmaTch",
+            "mot_id": "a1-15-match",
+            "nature": "nom",
+            "parties": [
+              {
+                "latin": "l",
+                "arabe": "ال",
+                "role": "article"
+              },
+              {
+                "latin": "maTch",
+                "arabe": "ماتش",
+                "role": "radical"
+              }
+            ],
+            "glose": "le match",
+            "francais_indices": [
+              5,
+              6
+            ]
+          }
+        ]
+      },
+      {
         "arabe": "واش كتبغي تتفرّج فالماتش؟",
         "latin": "wach katbghi ttferrej flmaTch?",
         "francais": "Est-ce que tu aimes regarder le match ?",
@@ -3443,7 +3518,7 @@
       {
         "arabe": "كيعجبني نرتاح فالدار كتر.",
         "latin": "kay3jebni nerta7 fddar kter.",
-        "francais": "J’aime plus me reposer à la maison.",
+        "francais": "J’aime mieux me reposer à la maison.",
         "audio": null,
         "segments": [
           {
@@ -3519,16 +3594,14 @@
             "mot_id": "a1-15-kter",
             "nature": "adverbe",
             "glose": "plus, davantage",
-            "francais_indices": [
-              2
-            ]
+            "francais_indices": []
           }
         ]
       },
       {
         "arabe": "كيعجبني كتر نرتاح فالدار.",
         "latin": "kay3jebni kter nerta7 fddar.",
-        "francais": "J’aime plus me reposer à la maison.",
+        "francais": "J’aime mieux me reposer à la maison.",
         "audio": null,
         "segments": [
           {
@@ -3548,9 +3621,7 @@
             "mot_id": "a1-15-kter",
             "nature": "adverbe",
             "glose": "plus, davantage",
-            "francais_indices": [
-              2
-            ]
+            "francais_indices": []
           },
           {
             "arabe": "نرتاح",
@@ -8278,7 +8349,7 @@
     "id": "a1-15-l4-ex1",
     "type": "qcm",
     "consigne": "Choisir la bonne traduction",
-    "explication": "melliti veut dire « tu t’ennuies », même si sa fin ressemble au passé. « Fatigué » se dit 3eyyan.",
+    "explication": "melliti est au passé en darija, mais se traduit par un présent : « tu t’ennuies ». « Fatigué » se dit 3eyyan.",
     "cibles": [
       {
         "sorte": "mot",
@@ -9022,6 +9093,13 @@
         3,
         0,
         1
+      ],
+      [
+        4,
+        0,
+        1,
+        2,
+        3
       ],
       [
         0,
@@ -10025,9 +10103,9 @@
         ]
       },
       {
-        "arabe": "ما كنحسش براسي اليوم مزيان.",
-        "latin": "ma kan7essch brasi lyoum mezyan.",
-        "francais": "Je ne me sens pas, aujourd’hui, bien.",
+        "arabe": "ما كنحسش براسي بخير اليوم.",
+        "latin": "ma kan7essch brasi bi5ir lyoum.",
+        "francais": "Je ne me sens pas bien aujourd’hui.",
         "audio": null,
         "segments": [
           {
@@ -10054,19 +10132,70 @@
             ]
           },
           {
+            "arabe": "بخير",
+            "latin": "bi5ir",
+            "mot_id": null,
+            "nature": "adverbe",
+            "glose": "bien",
+            "francais_indices": [
+              5
+            ]
+          },
+          {
             "arabe": "اليوم",
             "latin": "lyoum",
             "mot_id": "a1-06-lyoum",
             "nature": "adverbe",
             "glose": "aujourd’hui",
             "francais_indices": [
+              6
+            ]
+          }
+        ]
+      },
+      {
+        "arabe": "اليوم، ما كنحسش براسي بخير.",
+        "latin": "lyoum, ma kan7essch brasi bi5ir.",
+        "francais": "Aujourd’hui, je ne me sens pas bien.",
+        "audio": null,
+        "segments": [
+          {
+            "arabe": "اليوم",
+            "latin": "lyoum",
+            "mot_id": "a1-06-lyoum",
+            "nature": "adverbe",
+            "glose": "aujourd’hui",
+            "francais_indices": [
+              0
+            ]
+          },
+          {
+            "arabe": "ما كنحسش",
+            "latin": "ma kan7essch",
+            "mot_id": "a1-15-kan7ess",
+            "nature": "verbe",
+            "glose": "je ne me sens pas",
+            "francais_indices": [
+              1,
+              2,
+              4,
               5
             ]
           },
           {
-            "arabe": "مزيان",
-            "latin": "mezyan",
-            "mot_id": "a1-01-mezyan",
+            "arabe": "براسي",
+            "latin": "brasi",
+            "mot_id": null,
+            "nature": "nom",
+            "glose": "avec ma tête : moi-même",
+            "francais_indices": [
+              3
+            ]
+          },
+          {
+            "arabe": "بخير",
+            "latin": "bi5ir",
+            "mot_id": null,
             "nature": "adverbe",
             "glose": "bien",
             "francais_indices": [

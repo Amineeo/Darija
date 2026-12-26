@@ -814,6 +814,13 @@
         1,
         2,
         3
+      ],
+      [
+        0,
+        1,
+        4,
+        2,
+        3
       ]
     ]
   },
@@ -2002,7 +2009,7 @@
     "id": "a1-16-l1-ex10",
     "type": "replique",
     "consigne": "Choisir la bonne réponse",
-    "explication": "fin demande un lieu. On ne répond par iyeh ou lla qu’à une question avec wach.",
+    "explication": "fin demande un lieu. iyeh et lla répondent à une question fermée, avec ou sans wach.",
     "cibles": [
       {
         "sorte": "notion",
@@ -2105,7 +2112,7 @@
           ]
         },
         "correcte": false,
-        "explication": "« Oui » répond à wach, pas à fin."
+        "explication": "« Oui » ne répond pas à fin."
       },
       {
         "phrase": {
@@ -2714,7 +2721,7 @@
     "depart": {
       "arabe": "كريم مسافر غدا لفرنسا.",
       "latin": "karim msafer ghedda lfransa.",
-      "francais": "Karim part en voyage demain en France.",
+      "francais": "Karim part en voyage en France demain.",
       "audio": null,
       "segments": [
         {
@@ -2746,7 +2753,7 @@
           "nature": "adverbe",
           "glose": "demain",
           "francais_indices": [
-            4
+            6
           ]
         },
         {
@@ -2760,7 +2767,7 @@
               "arabe": "ل",
               "role": "preposition",
               "francais_indices": [
-                5
+                4
               ]
             },
             {
@@ -2772,8 +2779,8 @@
           ],
           "glose": "en France",
           "francais_indices": [
-            5,
-            6
+            4,
+            5
           ]
         }
       ]
@@ -2782,7 +2789,7 @@
       {
         "arabe": "نادية مسافرة غدا لفرنسا.",
         "latin": "nadia msafra ghedda lfransa.",
-        "francais": "Nadia part en voyage demain en France.",
+        "francais": "Nadia part en voyage en France demain.",
         "audio": null,
         "segments": [
           {
@@ -2814,7 +2821,7 @@
             "nature": "adverbe",
             "glose": "demain",
             "francais_indices": [
-              4
+              6
             ]
           },
           {
@@ -2828,7 +2835,7 @@
                 "arabe": "ل",
                 "role": "preposition",
                 "francais_indices": [
-                  5
+                  4
                 ]
               },
               {
@@ -2840,7 +2847,74 @@
             ],
             "glose": "en France",
             "francais_indices": [
-              5,
+              4,
+              5
+            ]
+          }
+        ]
+      },
+      {
+        "arabe": "نادية مسافرة لفرنسا غدا.",
+        "latin": "nadia msafra lfransa ghedda.",
+        "francais": "Nadia part en voyage en France demain.",
+        "audio": null,
+        "segments": [
+          {
+            "arabe": "نادية",
+            "latin": "nadia",
+            "mot_id": null,
+            "nature": "nom",
+            "glose": "Nadia",
+            "francais_indices": [
+              0
+            ]
+          },
+          {
+            "arabe": "مسافرة",
+            "latin": "msafra",
+            "mot_id": "a1-16-msafer",
+            "nature": "adjectif",
+            "glose": "en voyage, au féminin",
+            "francais_indices": [
+              1,
+              2,
+              3
+            ]
+          },
+          {
+            "arabe": "لفرنسا",
+            "latin": "lfransa",
+            "mot_id": "a1-05-l",
+            "nature": "preposition",
+            "parties": [
+              {
+                "latin": "l",
+                "arabe": "ل",
+                "role": "preposition",
+                "francais_indices": [
+                  4
+                ]
+              },
+              {
+                "latin": "fransa",
+                "arabe": "فرنسا",
+                "role": "radical",
+                "nature": "nom"
+              }
+            ],
+            "glose": "en France",
+            "francais_indices": [
+              4,
+              5
+            ]
+          },
+          {
+            "arabe": "غدا",
+            "latin": "ghedda",
+            "mot_id": "a1-06-ghedda",
+            "nature": "adverbe",
+            "glose": "demain",
+            "francais_indices": [
               6
             ]
           }
@@ -3142,7 +3216,7 @@
     "id": "a1-16-l2-ex7",
     "type": "saisie",
     "consigne": "Écrire en darija",
-    "explication": "Aucun mot ne traduit « suis » : la fin -t de Tle3t suffit. kanTle3 dirait une habitude.",
+    "explication": "Aucun mot ne traduit « suis » : la fin -t de Tle3t suffit. kanTle3 dirait une habitude. Pour ce qu’on porte avec soi, dis plutôt blbagaj.",
     "cibles": [
       {
         "sorte": "notion",
@@ -6858,7 +6932,7 @@
     "id": "a1-16-l3-ex8",
     "type": "saisie",
     "consigne": "Écrire en darija",
-    "explication": "imta vient avant le verbe, pas à la fin. Tu parles à Samir : « son frère » devient 5ouk, « ton frère ».",
+    "explication": "imta vient en général avant le verbe. Tu parles à Samir : « son frère » devient 5ouk, « ton frère ».",
     "cibles": [
       {
         "sorte": "notion",
@@ -7633,6 +7707,178 @@
         ]
       },
       {
+        "arabe": "السفر كان زوين، ولكن عيّان.",
+        "latin": "ssfer kan zwin, walakin 3eyyan.",
+        "francais": "Le voyage était beau, mais je suis fatigué.",
+        "audio": null,
+        "segments": [
+          {
+            "arabe": "السفر",
+            "latin": "ssfer",
+            "mot_id": "a1-16-sfer",
+            "nature": "nom",
+            "parties": [
+              {
+                "latin": "s",
+                "arabe": "ال",
+                "role": "article"
+              },
+              {
+                "latin": "sfer",
+                "arabe": "سفر",
+                "role": "radical"
+              }
+            ],
+            "glose": "le voyage",
+            "francais_indices": [
+              0,
+              1
+            ]
+          },
+          {
+            "arabe": "كان",
+            "latin": "kan",
+            "mot_id": "a1-02-kan",
+            "nature": "verbe",
+            "parties": [
+              {
+                "latin": "kan",
+                "arabe": "كان",
+                "role": "radical"
+              }
+            ],
+            "glose": "il était",
+            "francais_indices": [
+              2
+            ]
+          },
+          {
+            "arabe": "زوين",
+            "latin": "zwin",
+            "mot_id": "a1-11-zwin",
+            "nature": "adjectif",
+            "glose": "beau",
+            "francais_indices": [
+              3
+            ]
+          },
+          {
+            "arabe": "ولكن",
+            "latin": "walakin",
+            "mot_id": "a1-02-walakin",
+            "nature": "connecteur",
+            "glose": "mais",
+            "francais_indices": [
+              4
+            ]
+          },
+          {
+            "arabe": "عيّان",
+            "latin": "3eyyan",
+            "mot_id": "a1-09-3eyyan",
+            "nature": "adjectif",
+            "glose": "fatigué",
+            "francais_indices": [
+              5,
+              6,
+              7
+            ]
+          }
+        ]
+      },
+      {
+        "arabe": "السفر كان زوين، ولكن عيّانة.",
+        "latin": "ssfer kan zwin, walakin 3eyyana.",
+        "francais": "Le voyage était beau, mais je suis fatiguée.",
+        "audio": null,
+        "segments": [
+          {
+            "arabe": "السفر",
+            "latin": "ssfer",
+            "mot_id": "a1-16-sfer",
+            "nature": "nom",
+            "parties": [
+              {
+                "latin": "s",
+                "arabe": "ال",
+                "role": "article"
+              },
+              {
+                "latin": "sfer",
+                "arabe": "سفر",
+                "role": "radical"
+              }
+            ],
+            "glose": "le voyage",
+            "francais_indices": [
+              0,
+              1
+            ]
+          },
+          {
+            "arabe": "كان",
+            "latin": "kan",
+            "mot_id": "a1-02-kan",
+            "nature": "verbe",
+            "parties": [
+              {
+                "latin": "kan",
+                "arabe": "كان",
+                "role": "radical"
+              }
+            ],
+            "glose": "il était",
+            "francais_indices": [
+              2
+            ]
+          },
+          {
+            "arabe": "زوين",
+            "latin": "zwin",
+            "mot_id": "a1-11-zwin",
+            "nature": "adjectif",
+            "glose": "beau",
+            "francais_indices": [
+              3
+            ]
+          },
+          {
+            "arabe": "ولكن",
+            "latin": "walakin",
+            "mot_id": "a1-02-walakin",
+            "nature": "connecteur",
+            "glose": "mais",
+            "francais_indices": [
+              4
+            ]
+          },
+          {
+            "arabe": "عيّانة",
+            "latin": "3eyyana",
+            "mot_id": "a1-09-3eyyan",
+            "nature": "adjectif",
+            "parties": [
+              {
+                "latin": "3eyyan",
+                "arabe": "عيّان",
+                "role": "radical"
+              },
+              {
+                "latin": "a",
+                "arabe": "ة",
+                "role": "suffixe"
+              }
+            ],
+            "glose": "fatiguée",
+            "francais_indices": [
+              5,
+              6,
+              7
+            ]
+          }
+        ]
+      },
+      {
         "arabe": "السفر كان مزيان، ولكن أنا عيّان.",
         "latin": "ssfer kan mezyan, walakin ana 3eyyan.",
         "francais": "Le voyage était bien, mais je suis fatigué.",
@@ -8229,6 +8475,98 @@
             "glose": "il était",
             "francais_indices": [
               9
+            ]
+          },
+          {
+            "arabe": "عامر",
+            "latin": "3amer",
+            "mot_id": "a1-16-3amer",
+            "nature": "adjectif",
+            "glose": "plein",
+            "francais_indices": [
+              10
+            ]
+          }
+        ]
+      },
+      {
+        "arabe": "سمحي ليا، تعطّلت، حيت كان الطوبيس عامر.",
+        "latin": "sm7i liya, t3eTTelt, 7it kan TToubis 3amer.",
+        "francais": "Pardon, je suis en retard, parce que le bus était plein.",
+        "audio": null,
+        "segments": [
+          {
+            "arabe": "سمحي ليا",
+            "latin": "sm7i liya",
+            "mot_id": null,
+            "nature": "expression",
+            "glose": "pardon, à une femme",
+            "francais_indices": [
+              0
+            ]
+          },
+          {
+            "arabe": "تعطّلت",
+            "latin": "t3eTTelt",
+            "mot_id": "a1-16-t3ettelt",
+            "nature": "verbe",
+            "glose": "j’ai pris du retard, je suis en retard",
+            "francais_indices": [
+              1,
+              2,
+              3,
+              4
+            ]
+          },
+          {
+            "arabe": "حيت",
+            "latin": "7it",
+            "mot_id": "a1-06-7it",
+            "nature": "connecteur",
+            "glose": "parce que",
+            "francais_indices": [
+              5,
+              6
+            ]
+          },
+          {
+            "arabe": "كان",
+            "latin": "kan",
+            "mot_id": "a1-02-kan",
+            "nature": "verbe",
+            "parties": [
+              {
+                "latin": "kan",
+                "arabe": "كان",
+                "role": "radical"
+              }
+            ],
+            "glose": "il était",
+            "francais_indices": [
+              9
+            ]
+          },
+          {
+            "arabe": "الطوبيس",
+            "latin": "TToubis",
+            "mot_id": "a1-12-toubis",
+            "nature": "nom",
+            "parties": [
+              {
+                "latin": "T",
+                "arabe": "ال",
+                "role": "article"
+              },
+              {
+                "latin": "Toubis",
+                "arabe": "طوبيس",
+                "role": "radical"
+              }
+            ],
+            "glose": "le bus",
+            "francais_indices": [
+              7,
+              8
             ]
           },
           {
@@ -9927,7 +10265,7 @@
     "id": "a1-16-l4-ex9",
     "type": "saisie",
     "consigne": "Écrire en darija",
-    "explication": "La question dit nsiti, « tu as oublié » ; tu réponds ma nsitch, « je n’ai pas oublié ». « Il est » se dit seulement houwa.",
+    "explication": "La question dit nsiti, « tu as oublié » ; tu réponds ma nsitch, « je n’ai pas oublié ». « Est » ne se traduit pas : houwa suffit. On peut aussi dire kayn.",
     "cibles": [
       {
         "sorte": "mot",
@@ -11900,7 +12238,7 @@
     "phrase": {
       "arabe": "كلينا الحوت حدا البحر، و الحساب ماشي غالي.",
       "latin": "klina l7out 7da lb7er, w l7sab machi ghali.",
-      "francais": "Nous avons mangé du poisson à côté de la mer, et l’addition n’est pas chère.",
+      "francais": "Nous avons mangé du poisson au bord de la mer, et l’addition n’est pas chère.",
       "audio": null,
       "segments": [
         {
@@ -13323,7 +13661,7 @@
     "id": "a1-16-l5-ex10",
     "type": "replique",
     "consigne": "Choisir la bonne réponse",
-    "explication": "Tri9 ssalama veut dire mot à mot « chemin de la paix ». Garde 3la slamtek pour son retour.",
+    "explication": "Tri9 ssalama souhaite une route sans danger : mot à mot, « chemin de la sécurité ». Garde 3la slamtek pour son retour.",
     "cibles": [
       {
         "sorte": "mot",
