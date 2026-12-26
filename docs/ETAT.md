@@ -1,6 +1,6 @@
 # État du projet
 
-**Phase 10 (recette) terminée sur la branche `claude/funny-lamport-eyu2y0`, à valider puis à fusionner.** Preuves critère par critère et essais à faire sur l'iPhone : `docs/RECETTE.md`. La Phase 9 (tuteur IA) est écartée pour l'instant, à la demande de l'utilisateur. Phases 0 à 8 dans `main`. Application en ligne : https://amineeo.github.io/Darija/
+**Phase 10 (recette) fusionnée dans `main` le 26 décembre 2026, avec l'accord de l'utilisateur ; essais sur son iPhone à faire.** Preuves critère par critère et essais à faire sur l'iPhone : `docs/RECETTE.md`. La Phase 9 (tuteur IA) est écartée pour l'instant, à la demande de l'utilisateur. Application en ligne : https://amineeo.github.io/Darija/
 
 **Les versions 1 et 2 de la base sont figées** : l'utilisateur y a sa vraie progression. Tout changement de `src/donnees/base.ts` ajoute une version et un test de migration.
 
