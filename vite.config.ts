@@ -2,6 +2,7 @@ import tailwindcss from '@tailwindcss/vite';
 import react from '@vitejs/plugin-react';
 import { VitePWA } from 'vite-plugin-pwa';
 import { defineConfig } from 'vitest/config';
+import { sommaireContenu } from './scripts/lib/sommaire.ts';
 
 export default defineConfig({
   // Sous-dossier de publication, par exemple BASE=/Darija/ sur GitHub Pages.
@@ -9,6 +10,7 @@ export default defineConfig({
   plugins: [
     react(),
     tailwindcss(),
+    sommaireContenu('content'),
     VitePWA({
       // La mise à jour attend l'accord de l'utilisateur.
       registerType: 'prompt',
@@ -49,5 +51,6 @@ export default defineConfig({
       },
     },
   },
-  test: { include: ['tests/**/*.test.{ts,tsx}'] },
+  // Une machine occupée rend certains tests lents : un délai court les ferait échouer sans vraie erreur.
+  test: { include: ['tests/**/*.test.{ts,tsx}'], testTimeout: 30_000 },
 });

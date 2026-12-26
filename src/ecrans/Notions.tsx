@@ -98,7 +98,7 @@ export function FicheNotion({ id }: { id: string }) {
     <Cadre onglet="parcours" titre={typographier(n.notion.titre)} retour={RETOUR}>
       <p className={`flex items-center gap-2 font-semibold ${etat.classe}`}><Icone nom={etat.icone} pleine={etat.pleine} taille="petite" />{etudiee ? libelleMaitrise(lu.maitrise.get(`notion:${id}:`) ?? NOUVELLE) : etat.nom}</p>
       {etudiee
-        ? <Regle notion_id={id} contenu={contenu} vus={lu.vus} />
+        ? <><h2 className="sr-only">La règle</h2><Regle notion_id={id} contenu={contenu} vus={lu.vus} /></>
         : unite && (
           <Carte>
             <p>{typographier(`Tu l’étudieras dans l’unité ${unite.numero}, « ${unite.titre} ».`)}</p>

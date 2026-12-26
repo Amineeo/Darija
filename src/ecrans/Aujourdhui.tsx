@@ -1,4 +1,5 @@
 import { useCallback, useEffect, useState } from 'react';
+import type { Contenu } from '../domaine/contenu.ts';
 import { expliquerSuspension } from '../domaine/file.ts';
 import { MS_JOUR_VALIDE } from '../domaine/recompenses.ts';
 import { commencerBilan, commencerDefi, commencerSeance, lireSituation, type Situation } from '../donnees/seances.ts';
@@ -27,7 +28,7 @@ const installee = () => window.matchMedia?.('(display-mode: standalone)').matche
 const precharges = new Set<string>();
 
 export function Aujourdhui() {
-  const { base, ctx, contenu, reglages, regler } = useOutils();
+  const { base, ctx, contenu, entier, reglages, regler } = useOutils();
   const { pret } = useEtatPwa();
   const { lu: sonsLus, gardes } = useSons();
   const [s, setS] = useState<Situation | 'erreur' | null>(null);
@@ -37,6 +38,14 @@ export function Aujourdhui() {
   const lire = useCallback(() => validerQuetes(base, ctx, contenu).then(() => lireSituation(base, ctx, contenu)).then(setS, () => setS('erreur')), [base, ctx, contenu]);
   // Le quota réglé change ce qui est proposé.
   useEffect(() => void lire(), [lire, reglages]);
+
+  // L'accueil affiché, le reste du contenu arrive : aucun autre écran n'attendra.
+  const affiche = s !== null;
+  useEffect(() => {
+    if (!affiche) return;
+    const attente = setTimeout(() => void entier().catch(() => undefined), 200);
+    return () => clearTimeout(attente);
+  }, [affiche, entier]);
 
   // Les unités étudiées, que les révisions reprennent, et la suivante : prêtes avant un départ sans réseau.
   const courante = s !== null && s !== 'erreur' ? s.unites.findIndex((u) => u.entree.id === s.unite?.entree.id) : -1;
@@ -49,12 +58,12 @@ export function Aujourdhui() {
     void telechargerSons(sons);
   });
 
-  const lancer = async (preparer: () => Promise<unknown>) => {
+  const lancer = async (preparer: (contenu: Contenu) => Promise<unknown>) => {
     setOccupe(true);
     // Demandé au premier geste utile ; la réponse n'empêche jamais d'étudier.
     void demanderStockagePersistant();
     try {
-      if (await preparer()) window.location.hash = '#/seance';
+      if (await preparer(await entier())) window.location.hash = '#/seance';
       else setVide(true);
     } catch {
       setS('erreur');
@@ -63,7 +72,7 @@ export function Aujourdhui() {
     }
   };
 
-  const commencer = (continuer = false) => lancer(() => commencerSeance(base, ctx, contenu, { minutes: reglages.minutes_seance, continuer, jouable: estJouable, micro: microPossible() }));
+  const commencer = (continuer = false) => lancer((tout) => commencerSeance(base, ctx, tout, { minutes: reglages.minutes_seance, continuer, jouable: estJouable, micro: microPossible() }));
 
   if (s === null) return <Cadre onglet="aujourdhui" titre="Aujourd’hui"><Etat type="chargement" titre="Préparation" /></Cadre>;
   if (s === 'erreur') {
@@ -71,7 +80,7 @@ export function Aujourdhui() {
   }
 
   const { enCours, file, lecon, permise, dues, unite, finale } = s;
-  const lancerFinale = () => void lancer(() => (finale === 'bilan' ? commencerBilan : commencerDefi)(base, ctx, contenu, unite?.entree.id ?? ''));
+  const lancerFinale = () => void lancer((tout) => (finale === 'bilan' ? commencerBilan : commencerDefi)(base, ctx, tout, unite?.entree.id ?? ''));
   const nomFinale = finale === 'bilan' ? 'Passer le bilan de l’unité' : 'Jouer le défi final';
   const minutes = Math.floor(s.serie.ms_du_jour / 60_000);
 

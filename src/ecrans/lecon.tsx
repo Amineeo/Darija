@@ -1,5 +1,6 @@
 import { useState, type ReactNode } from 'react';
 import { accessible, type Contenu } from '../domaine/contenu.ts';
+import { segmentsDe } from '../domaine/epreuves.ts';
 import { typographier } from '../domaine/phrase.ts';
 import { DEFINITIONS, ERREURS, NOMS_TEMPS, formesPresentees, nomPersonne } from '../domaine/grammaire.ts';
 import type { Activite, ActiviteLecon } from '../domaine/seance.ts';
@@ -162,6 +163,12 @@ function Decouverte({ etape, onSuite }: { etape: Extract<Etape, { temps: 'decouv
   );
 }
 
+/** La règle de la leçon porte-t-elle sur une négation ou un mot interrogatif ? Lu dans les annotations de son schéma. */
+export function enseigneNegation(lecon: Lecon, contenu: Contenu): boolean {
+  const schemas = lecon.etapes.flatMap((e) => (e.temps === 'regle' ? (contenu.fiches.get(e.notion_id)?.schema ?? []) : []));
+  return schemas.some((p) => ['negation', 'interrogatif'].some((n) => segmentsDe(p, n as 'negation' | 'interrogatif').length > 0));
+}
+
 /** Écrans d'une leçon qui n'appellent pas de réponse notée. */
 export function EcranLecon({ activite, lecon, vus, onSuite }: { activite: ActiviteLecon; lecon: Lecon; vus: ReadonlySet<string>; onSuite: () => void }) {
   const { contenu } = useOutils();
@@ -203,7 +210,7 @@ export function EcranLecon({ activite, lecon, vus, onSuite }: { activite: Activi
   if (etape.temps === 'emploi') corps = <Encadre titre="J’utilise"><p className="text-titre3">{typographier(etape.consigne)}</p></Encadre>;
   return (
     <>
-      <div className="flex-1 space-y-4">
+      <div data-negation={enseigneNegation(lecon, contenu) ? 'visible' : undefined} className="flex-1 space-y-4">
         {etape.temps !== 'regle' && etape.temps !== 'emploi' && <h1 className="text-titre2 font-bold">{etape.temps === 'mots' ? 'Nouveaux mots' : ENCADRES[etape.temps]}</h1>}
         {corps}
       </div>

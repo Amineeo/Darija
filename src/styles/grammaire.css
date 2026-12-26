@@ -9,7 +9,8 @@
   .nature-adjectif { color: var(--adjectif); }
   .nature-pronom { color: var(--pronom); }
 }
-[data-vue='analyse'], [data-negation='visible'] {
+/* Dans une leçon qui les enseigne, la négation et l'interrogation se voient aussi en vue « Essentiel ». */
+[data-vue='analyse'], [data-negation='visible'] [data-vue='essentiel'] {
   .nature-negation, .nature-interrogatif {
     color: var(--negation);
     outline: 1px solid currentColor;

@@ -8,7 +8,10 @@ import type { Reglages } from '../schemas/index.ts';
 export interface Outils {
   base: BaseDarija;
   ctx: Contexte;
+  /** Sur l'accueil, un simple sommaire jusqu'à l'arrivée du contenu entier. */
   contenu: Contenu;
+  /** Contenu entier, à demander depuis l'accueil avant de préparer une séance. */
+  entier: () => Promise<Contenu>;
   reglages: Reglages;
   decor: Decor;
   /** Relit le décor après un achat ou un choix. */
