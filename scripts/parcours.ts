@@ -80,7 +80,7 @@ async function jouer(largeur: number, hauteur: number, theme: 'light' | 'dark', 
     if (vus.has(nom)) return;
     vus.add(nom);
     await page.evaluate(() => document.fonts.ready.then(() => undefined));
-    await page.screenshot({ path: path.join(dossier, `${nom}-${largeur}-${theme === 'dark' ? 'sombre' : 'clair'}.png`), fullPage: true });
+    await page.screenshot({ path: path.join(dossier, `${nom}-${largeur}-${theme === 'dark' ? 'sombre' : 'clair'}.png`), fullPage: true, timeout: 20_000 });
     for (const d of await controler(page)) signaler(`${nom} ${largeur} › ${d}`);
   };
   const bouton = (nom: string | RegExp) => page.getByRole('button', { name: nom, exact: typeof nom === 'string' });

@@ -273,3 +273,15 @@ Plan des unités 11 à 16 accepté par l'utilisateur le 26 décembre 2026.
 | `3adatan` gardé avec une note visible | mot venu de l'arabe standard, un peu soigné ; `dima` suffit souvent |
 | Phrases d'écoute écartées quand la transcription ou la relecture laissait un doute | par exemple `hada ktab dyalha`, `kifach nbda?` |
 | Un exercice écrit n'est pas resservi s'il est la dernière phrase vue par l'une de ses cibles | la recette (critère 16-17) a montré le cas en ajoutant ces unités |
+
+## Unités A1 13 et 14
+
+| Décision | Raison |
+|---|---|
+| Six notions ajoutées à `content/grammaire.json` : « il pleut », `kayn` et le temps, « demain, il va », `liya`/`lik`, dicter un numéro, laisser un message | chaque unité enseigne trois notions |
+| « Il va + infinitif » et « à moi, à toi » vus sans la règle complète | la fiche du futur (`notion-futur`) reste au niveau A2 |
+| « Dis-lui que… » évité : seul « dis-lui de… » est enseigné | « que » (`belli`) n'est pas encore appris |
+| Mots écartés : brouillard, flaque, « windy » ; `maw3id` | sens ou genre incertain ; arabe standard, `randivou` suffit |
+| `ghadi` présenté comme « le plus souvent » invariable | `ghadya`, `ghadyin` s'entendent aussi ; la fiche le dit |
+| `moumkin`, et non `momkin` | le `o` seul est exclu de la translittération |
+| Trois phrases d'écoute changées d'enregistrement ou remplacées | la transcription automatique ne retrouvait pas le texte |

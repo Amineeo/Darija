@@ -1,0 +1,1057 @@
+{
+  "id": "a1-13-situation",
+  "titre": "Décider d’une sortie",
+  "mission": "Karim te propose une sortie. Dis-lui quel temps il fait, puis décidez ensemble quand sortir.",
+  "depart": "debut",
+  "noeuds": [
+    {
+      "id": "debut",
+      "personnage": "Karim",
+      "replique": {
+        "arabe": "سلام! يلاه نخرجو! كيداير الجو؟",
+        "latin": "salam! yallah n5erjou! kidayr jjaw?",
+        "francais": "Salut ! Allez, on sort ! Quel temps fait-il ?",
+        "audio": null,
+        "segments": [
+          {
+            "arabe": "سلام",
+            "latin": "salam",
+            "mot_id": "a1-01-salam",
+            "nature": "expression",
+            "glose": "salut",
+            "francais_indices": [
+              0
+            ]
+          },
+          {
+            "arabe": "يلاه",
+            "latin": "yallah",
+            "mot_id": "a1-13-yallah",
+            "nature": "expression",
+            "glose": "allons-y, allez",
+            "francais_indices": [
+              1
+            ]
+          },
+          {
+            "arabe": "نخرجو",
+            "latin": "n5erjou",
+            "mot_id": "a1-13-5rej",
+            "nature": "verbe",
+            "parties": [
+              {
+                "latin": "n",
+                "arabe": "ن",
+                "role": "prefixe"
+              },
+              {
+                "latin": "5erj",
+                "arabe": "خرج",
+                "role": "radical"
+              },
+              {
+                "latin": "ou",
+                "arabe": "و",
+                "role": "suffixe"
+              }
+            ],
+            "glose": "sortir, avec « nous »",
+            "francais_indices": [
+              2,
+              3
+            ]
+          },
+          {
+            "arabe": "كيداير",
+            "latin": "kidayr",
+            "mot_id": null,
+            "nature": "interrogatif",
+            "glose": "comment est",
+            "francais_indices": [
+              4
+            ]
+          },
+          {
+            "arabe": "الجو",
+            "latin": "jjaw",
+            "mot_id": "a1-13-jaw",
+            "nature": "nom",
+            "parties": [
+              {
+                "latin": "j",
+                "arabe": "ال",
+                "role": "article"
+              },
+              {
+                "latin": "jaw",
+                "arabe": "جو",
+                "role": "radical"
+              }
+            ],
+            "glose": "le temps",
+            "francais_indices": [
+              5,
+              6
+            ]
+          }
+        ]
+      },
+      "choix": [
+        {
+          "phrase": {
+            "arabe": "كتطيح الشتا، و كاين الريح.",
+            "latin": "katTi7 chchta, w kayn rri7.",
+            "francais": "Il pleut, et il y a du vent.",
+            "audio": null,
+            "segments": [
+              {
+                "arabe": "كتطيح",
+                "latin": "katTi7",
+                "mot_id": "a1-13-ta7",
+                "nature": "verbe",
+                "parties": [
+                  {
+                    "latin": "kat",
+                    "arabe": "كت",
+                    "role": "prefixe"
+                  },
+                  {
+                    "latin": "Ti7",
+                    "arabe": "طيح",
+                    "role": "radical"
+                  }
+                ],
+                "glose": "elle tombe",
+                "francais_indices": [
+                  0,
+                  1
+                ]
+              },
+              {
+                "arabe": "الشتا",
+                "latin": "chchta",
+                "mot_id": "a1-13-chta",
+                "nature": "nom",
+                "parties": [
+                  {
+                    "latin": "ch",
+                    "arabe": "ال",
+                    "role": "article"
+                  },
+                  {
+                    "latin": "chta",
+                    "arabe": "شتا",
+                    "role": "radical"
+                  }
+                ],
+                "glose": "la pluie",
+                "francais_indices": []
+              },
+              {
+                "arabe": "و",
+                "latin": "w",
+                "mot_id": "a1-01-w",
+                "nature": "connecteur",
+                "glose": "et",
+                "francais_indices": [
+                  2
+                ]
+              },
+              {
+                "arabe": "كاين",
+                "latin": "kayn",
+                "mot_id": "a1-07-kayn",
+                "nature": "expression",
+                "glose": "il y a",
+                "francais_indices": [
+                  3,
+                  4,
+                  5
+                ]
+              },
+              {
+                "arabe": "الريح",
+                "latin": "rri7",
+                "mot_id": "a1-13-ri7",
+                "nature": "nom",
+                "parties": [
+                  {
+                    "latin": "r",
+                    "arabe": "ال",
+                    "role": "article"
+                  },
+                  {
+                    "latin": "ri7",
+                    "arabe": "ريح",
+                    "role": "radical"
+                  }
+                ],
+                "glose": "le vent",
+                "francais_indices": [
+                  6,
+                  7
+                ]
+              }
+            ]
+          },
+          "suivant": "pluie"
+        },
+        {
+          "phrase": {
+            "arabe": "كيطيح الشتا.",
+            "latin": "kayTi7 chchta.",
+            "francais": "Il pleut.",
+            "audio": null,
+            "segments": [
+              {
+                "arabe": "كيطيح",
+                "latin": "kayTi7",
+                "mot_id": "a1-13-ta7",
+                "nature": "verbe",
+                "parties": [
+                  {
+                    "latin": "kay",
+                    "arabe": "كي",
+                    "role": "prefixe"
+                  },
+                  {
+                    "latin": "Ti7",
+                    "arabe": "طيح",
+                    "role": "radical"
+                  }
+                ],
+                "glose": "il tombe",
+                "francais_indices": [
+                  0,
+                  1
+                ]
+              },
+              {
+                "arabe": "الشتا",
+                "latin": "chchta",
+                "mot_id": "a1-13-chta",
+                "nature": "nom",
+                "parties": [
+                  {
+                    "latin": "ch",
+                    "arabe": "ال",
+                    "role": "article"
+                  },
+                  {
+                    "latin": "chta",
+                    "arabe": "شتا",
+                    "role": "radical"
+                  }
+                ],
+                "glose": "la pluie",
+                "francais_indices": []
+              }
+            ]
+          },
+          "suivant": "corrige"
+        }
+      ],
+      "fin": null
+    },
+    {
+      "id": "corrige",
+      "personnage": "Karim",
+      "replique": {
+        "arabe": "كتطيح الشتا؟",
+        "latin": "katTi7 chchta?",
+        "francais": "Il pleut ?",
+        "audio": null,
+        "segments": [
+          {
+            "arabe": "كتطيح",
+            "latin": "katTi7",
+            "mot_id": "a1-13-ta7",
+            "nature": "verbe",
+            "parties": [
+              {
+                "latin": "kat",
+                "arabe": "كت",
+                "role": "prefixe"
+              },
+              {
+                "latin": "Ti7",
+                "arabe": "طيح",
+                "role": "radical"
+              }
+            ],
+            "glose": "elle tombe",
+            "francais_indices": [
+              0,
+              1
+            ]
+          },
+          {
+            "arabe": "الشتا",
+            "latin": "chchta",
+            "mot_id": "a1-13-chta",
+            "nature": "nom",
+            "parties": [
+              {
+                "latin": "ch",
+                "arabe": "ال",
+                "role": "article"
+              },
+              {
+                "latin": "chta",
+                "arabe": "شتا",
+                "role": "radical"
+              }
+            ],
+            "glose": "la pluie",
+            "francais_indices": []
+          }
+        ]
+      },
+      "choix": [
+        {
+          "phrase": {
+            "arabe": "إيه، كتطيح الشتا بزاف.",
+            "latin": "iyeh, katTi7 chchta bezzaf.",
+            "francais": "Oui, il pleut beaucoup.",
+            "audio": null,
+            "segments": [
+              {
+                "arabe": "إيه",
+                "latin": "iyeh",
+                "mot_id": "a1-01-iyeh",
+                "nature": "expression",
+                "glose": "oui",
+                "francais_indices": [
+                  0
+                ]
+              },
+              {
+                "arabe": "كتطيح",
+                "latin": "katTi7",
+                "mot_id": "a1-13-ta7",
+                "nature": "verbe",
+                "parties": [
+                  {
+                    "latin": "kat",
+                    "arabe": "كت",
+                    "role": "prefixe"
+                  },
+                  {
+                    "latin": "Ti7",
+                    "arabe": "طيح",
+                    "role": "radical"
+                  }
+                ],
+                "glose": "elle tombe",
+                "francais_indices": [
+                  1,
+                  2
+                ]
+              },
+              {
+                "arabe": "الشتا",
+                "latin": "chchta",
+                "mot_id": "a1-13-chta",
+                "nature": "nom",
+                "parties": [
+                  {
+                    "latin": "ch",
+                    "arabe": "ال",
+                    "role": "article"
+                  },
+                  {
+                    "latin": "chta",
+                    "arabe": "شتا",
+                    "role": "radical"
+                  }
+                ],
+                "glose": "la pluie",
+                "francais_indices": []
+              },
+              {
+                "arabe": "بزاف",
+                "latin": "bezzaf",
+                "mot_id": "a1-03-bezzaf",
+                "nature": "adverbe",
+                "glose": "beaucoup, très",
+                "francais_indices": [
+                  3
+                ]
+              }
+            ]
+          },
+          "suivant": "pluie"
+        },
+        {
+          "phrase": {
+            "arabe": "ما عرفتش.",
+            "latin": "ma 3reftch.",
+            "francais": "Je ne sais pas.",
+            "audio": "a1-10/ecoute-3.mp3",
+            "segments": [
+              {
+                "arabe": "ما عرفتش",
+                "latin": "ma 3reftch",
+                "mot_id": "a1-10-3ref",
+                "nature": "verbe",
+                "glose": "je ne sais pas, je ne connais pas",
+                "francais_indices": [
+                  0,
+                  1,
+                  2,
+                  3
+                ]
+              }
+            ]
+          },
+          "suivant": "fin-seul"
+        }
+      ],
+      "fin": null
+    },
+    {
+      "id": "pluie",
+      "personnage": "Karim",
+      "replique": {
+        "arabe": "و غدا، واش غادي تطيح الشتا؟",
+        "latin": "w ghedda, wach ghadi tTi7 chchta?",
+        "francais": "Et demain, est-ce qu’il va pleuvoir ?",
+        "audio": null,
+        "segments": [
+          {
+            "arabe": "و",
+            "latin": "w",
+            "mot_id": "a1-01-w",
+            "nature": "connecteur",
+            "glose": "et",
+            "francais_indices": [
+              0
+            ]
+          },
+          {
+            "arabe": "غدا",
+            "latin": "ghedda",
+            "mot_id": "a1-06-ghedda",
+            "nature": "adverbe",
+            "glose": "demain",
+            "francais_indices": [
+              1
+            ]
+          },
+          {
+            "arabe": "واش",
+            "latin": "wach",
+            "mot_id": "a1-01-wach",
+            "nature": "interrogatif",
+            "glose": "est-ce que",
+            "francais_indices": [
+              2,
+              3
+            ]
+          },
+          {
+            "arabe": "غادي تطيح",
+            "latin": "ghadi tTi7",
+            "mot_id": "a1-13-ta7",
+            "nature": "verbe",
+            "glose": "tomber, futur, avec « elle »",
+            "francais_indices": [
+              4,
+              5
+            ]
+          },
+          {
+            "arabe": "الشتا",
+            "latin": "chchta",
+            "mot_id": "a1-13-chta",
+            "nature": "nom",
+            "parties": [
+              {
+                "latin": "ch",
+                "arabe": "ال",
+                "role": "article"
+              },
+              {
+                "latin": "chta",
+                "arabe": "شتا",
+                "role": "radical"
+              }
+            ],
+            "glose": "la pluie",
+            "francais_indices": [
+              6
+            ]
+          }
+        ]
+      },
+      "choix": [
+        {
+          "phrase": {
+            "arabe": "لا، غدا غادي يكون الجو زوين.",
+            "latin": "lla, ghedda ghadi ykoun jjaw zwin.",
+            "francais": "Non, demain il va faire beau.",
+            "audio": null,
+            "segments": [
+              {
+                "arabe": "لا",
+                "latin": "lla",
+                "mot_id": "a1-01-lla",
+                "nature": "expression",
+                "glose": "non",
+                "francais_indices": [
+                  0
+                ]
+              },
+              {
+                "arabe": "غدا",
+                "latin": "ghedda",
+                "mot_id": "a1-06-ghedda",
+                "nature": "adverbe",
+                "glose": "demain",
+                "francais_indices": [
+                  1
+                ]
+              },
+              {
+                "arabe": "غادي",
+                "latin": "ghadi",
+                "mot_id": null,
+                "nature": "verbe",
+                "glose": "marque le futur",
+                "francais_indices": [
+                  3
+                ]
+              },
+              {
+                "arabe": "يكون",
+                "latin": "ykoun",
+                "mot_id": "a1-02-kan",
+                "nature": "verbe",
+                "glose": "être, avec « il »",
+                "francais_indices": [
+                  4
+                ]
+              },
+              {
+                "arabe": "الجو",
+                "latin": "jjaw",
+                "mot_id": "a1-13-jaw",
+                "nature": "nom",
+                "parties": [
+                  {
+                    "latin": "j",
+                    "arabe": "ال",
+                    "role": "article"
+                  },
+                  {
+                    "latin": "jaw",
+                    "arabe": "جو",
+                    "role": "radical"
+                  }
+                ],
+                "glose": "le temps",
+                "francais_indices": [
+                  2
+                ]
+              },
+              {
+                "arabe": "زوين",
+                "latin": "zwin",
+                "mot_id": "a1-11-zwin",
+                "nature": "adjectif",
+                "glose": "beau",
+                "francais_indices": [
+                  5
+                ]
+              }
+            ]
+          },
+          "suivant": "quoi"
+        },
+        {
+          "phrase": {
+            "arabe": "البارح، طاحت الشتا.",
+            "latin": "lbare7, Ta7t chchta.",
+            "francais": "Hier, il a plu.",
+            "audio": null,
+            "segments": [
+              {
+                "arabe": "البارح",
+                "latin": "lbare7",
+                "mot_id": "a1-06-lbare7",
+                "nature": "adverbe",
+                "glose": "hier",
+                "francais_indices": [
+                  0
+                ]
+              },
+              {
+                "arabe": "طاحت",
+                "latin": "Ta7t",
+                "mot_id": "a1-13-ta7",
+                "nature": "verbe",
+                "parties": [
+                  {
+                    "latin": "Ta7",
+                    "arabe": "طاح",
+                    "role": "radical"
+                  },
+                  {
+                    "latin": "t",
+                    "arabe": "ت",
+                    "role": "suffixe"
+                  }
+                ],
+                "glose": "elle est tombée",
+                "francais_indices": [
+                  1,
+                  2,
+                  3
+                ]
+              },
+              {
+                "arabe": "الشتا",
+                "latin": "chchta",
+                "mot_id": "a1-13-chta",
+                "nature": "nom",
+                "parties": [
+                  {
+                    "latin": "ch",
+                    "arabe": "ال",
+                    "role": "article"
+                  },
+                  {
+                    "latin": "chta",
+                    "arabe": "شتا",
+                    "role": "radical"
+                  }
+                ],
+                "glose": "la pluie",
+                "francais_indices": []
+              }
+            ]
+          },
+          "suivant": "fin-hier"
+        }
+      ],
+      "fin": null
+    },
+    {
+      "id": "quoi",
+      "personnage": "Karim",
+      "replique": {
+        "arabe": "مزيان! فين نمشيو؟",
+        "latin": "mezyan! fin nmchiw?",
+        "francais": "Bien ! Où est-ce qu’on va ?",
+        "audio": null,
+        "segments": [
+          {
+            "arabe": "مزيان",
+            "latin": "mezyan",
+            "mot_id": "a1-01-mezyan",
+            "nature": "adverbe",
+            "glose": "bien",
+            "francais_indices": [
+              0
+            ]
+          },
+          {
+            "arabe": "فين",
+            "latin": "fin",
+            "mot_id": "a1-02-fin",
+            "nature": "interrogatif",
+            "glose": "où",
+            "francais_indices": [
+              1
+            ]
+          },
+          {
+            "arabe": "نمشيو",
+            "latin": "nmchiw",
+            "mot_id": "a1-05-mcha",
+            "nature": "verbe",
+            "glose": "aller, avec « nous »",
+            "francais_indices": [
+              4,
+              5
+            ]
+          }
+        ]
+      },
+      "choix": [
+        {
+          "phrase": {
+            "arabe": "يلاه نمشيو للجبل!",
+            "latin": "yallah nmchiw ljjbel!",
+            "francais": "Allez, on va à la montagne !",
+            "audio": null,
+            "segments": [
+              {
+                "arabe": "يلاه",
+                "latin": "yallah",
+                "mot_id": "a1-13-yallah",
+                "nature": "expression",
+                "glose": "allons-y, allez",
+                "francais_indices": [
+                  0
+                ]
+              },
+              {
+                "arabe": "نمشيو",
+                "latin": "nmchiw",
+                "mot_id": "a1-05-mcha",
+                "nature": "verbe",
+                "glose": "aller, avec « nous »",
+                "francais_indices": [
+                  1,
+                  2
+                ]
+              },
+              {
+                "arabe": "للجبل",
+                "latin": "ljjbel",
+                "mot_id": "a1-13-jbel",
+                "nature": "nom",
+                "parties": [
+                  {
+                    "latin": "l",
+                    "arabe": "ل",
+                    "role": "preposition",
+                    "nature": "preposition",
+                    "francais_indices": [
+                      3
+                    ]
+                  },
+                  {
+                    "latin": "jjbel",
+                    "arabe": "لجبل",
+                    "role": "radical"
+                  }
+                ],
+                "glose": "à la montagne",
+                "francais_indices": [
+                  3,
+                  4,
+                  5
+                ]
+              }
+            ]
+          },
+          "suivant": "fin-reussie"
+        },
+        {
+          "phrase": {
+            "arabe": "إلا بغيتي، نمشيو للغابة.",
+            "latin": "ila bghiti, nmchiw llghaba.",
+            "francais": "Si tu veux, on va dans la forêt.",
+            "audio": null,
+            "segments": [
+              {
+                "arabe": "إلا",
+                "latin": "ila",
+                "mot_id": "a1-13-ila",
+                "nature": "connecteur",
+                "glose": "si",
+                "francais_indices": [
+                  0
+                ]
+              },
+              {
+                "arabe": "بغيتي",
+                "latin": "bghiti",
+                "mot_id": "a1-03-bgha",
+                "nature": "verbe",
+                "parties": [
+                  {
+                    "latin": "bghi",
+                    "arabe": "بغي",
+                    "role": "radical"
+                  },
+                  {
+                    "latin": "ti",
+                    "arabe": "تي",
+                    "role": "suffixe"
+                  }
+                ],
+                "glose": "tu veux",
+                "francais_indices": [
+                  1,
+                  2
+                ]
+              },
+              {
+                "arabe": "نمشيو",
+                "latin": "nmchiw",
+                "mot_id": "a1-05-mcha",
+                "nature": "verbe",
+                "glose": "aller, avec « nous »",
+                "francais_indices": [
+                  3,
+                  4
+                ]
+              },
+              {
+                "arabe": "للغابة",
+                "latin": "llghaba",
+                "mot_id": "a1-13-ghaba",
+                "nature": "nom",
+                "parties": [
+                  {
+                    "latin": "l",
+                    "arabe": "ل",
+                    "role": "preposition",
+                    "nature": "preposition",
+                    "francais_indices": [
+                      5
+                    ]
+                  },
+                  {
+                    "latin": "lghaba",
+                    "arabe": "لغابة",
+                    "role": "radical"
+                  }
+                ],
+                "glose": "à la forêt",
+                "francais_indices": [
+                  5,
+                  6,
+                  7
+                ]
+              }
+            ]
+          },
+          "suivant": "fin-reussie"
+        }
+      ],
+      "fin": null
+    },
+    {
+      "id": "fin-reussie",
+      "personnage": "Karim",
+      "replique": {
+        "arabe": "واخا! نتلاقاو غدا فالصباح. خود كبّوط دافي!",
+        "latin": "wa5a! ntla9aw ghedda fSSba7. 5oud kebbouT dafi!",
+        "francais": "D’accord ! On se retrouve demain matin. Prends un manteau chaud !",
+        "audio": null,
+        "segments": [
+          {
+            "arabe": "واخا",
+            "latin": "wa5a",
+            "mot_id": "a1-03-wa5a",
+            "nature": "expression",
+            "glose": "d’accord",
+            "francais_indices": [
+              0,
+              1
+            ]
+          },
+          {
+            "arabe": "نتلاقاو",
+            "latin": "ntla9aw",
+            "mot_id": "a1-06-tla9a",
+            "nature": "verbe",
+            "parties": [
+              {
+                "latin": "n",
+                "arabe": "ن",
+                "role": "prefixe"
+              },
+              {
+                "latin": "tla9a",
+                "arabe": "تلاقا",
+                "role": "radical"
+              },
+              {
+                "latin": "w",
+                "arabe": "و",
+                "role": "suffixe"
+              }
+            ],
+            "glose": "se retrouver, avec « nous »",
+            "francais_indices": [
+              2,
+              3,
+              4
+            ]
+          },
+          {
+            "arabe": "غدا",
+            "latin": "ghedda",
+            "mot_id": "a1-06-ghedda",
+            "nature": "adverbe",
+            "glose": "demain",
+            "francais_indices": [
+              5
+            ]
+          },
+          {
+            "arabe": "فالصباح",
+            "latin": "fSSba7",
+            "mot_id": "a1-06-sba7",
+            "nature": "nom",
+            "parties": [
+              {
+                "latin": "f",
+                "arabe": "ف",
+                "role": "preposition",
+                "nature": "preposition"
+              },
+              {
+                "latin": "S",
+                "arabe": "ال",
+                "role": "article"
+              },
+              {
+                "latin": "Sba7",
+                "arabe": "صباح",
+                "role": "radical"
+              }
+            ],
+            "glose": "le matin",
+            "francais_indices": [
+              6
+            ]
+          },
+          {
+            "arabe": "خود",
+            "latin": "5oud",
+            "mot_id": "a1-09-5da",
+            "nature": "verbe",
+            "glose": "prends",
+            "francais_indices": [
+              7
+            ]
+          },
+          {
+            "arabe": "كبّوط",
+            "latin": "kebbouT",
+            "mot_id": "a1-11-kebbout",
+            "nature": "nom",
+            "glose": "manteau",
+            "francais_indices": [
+              8,
+              9
+            ]
+          },
+          {
+            "arabe": "دافي",
+            "latin": "dafi",
+            "mot_id": "a1-13-dafi",
+            "nature": "adjectif",
+            "glose": "chaud",
+            "francais_indices": [
+              10
+            ]
+          }
+        ]
+      },
+      "choix": [],
+      "fin": {
+        "type": "reussie",
+        "explication": "Tu as dit le temps qu’il fait, puis celui de demain avec ghadi. La sortie est décidée."
+      }
+    },
+    {
+      "id": "fin-hier",
+      "personnage": "Karim",
+      "replique": {
+        "arabe": "البارح؟ و غدا؟",
+        "latin": "lbare7? w ghedda?",
+        "francais": "Hier ? Et demain ?",
+        "audio": null,
+        "segments": [
+          {
+            "arabe": "البارح",
+            "latin": "lbare7",
+            "mot_id": "a1-06-lbare7",
+            "nature": "adverbe",
+            "glose": "hier",
+            "francais_indices": [
+              0
+            ]
+          },
+          {
+            "arabe": "و",
+            "latin": "w",
+            "mot_id": "a1-01-w",
+            "nature": "connecteur",
+            "glose": "et",
+            "francais_indices": [
+              1
+            ]
+          },
+          {
+            "arabe": "غدا",
+            "latin": "ghedda",
+            "mot_id": "a1-06-ghedda",
+            "nature": "adverbe",
+            "glose": "demain",
+            "francais_indices": [
+              2
+            ]
+          }
+        ]
+      },
+      "choix": [],
+      "fin": {
+        "type": "maladroite",
+        "explication": "Karim parlait de demain. Avec ghadi : « ghedda ghadi ykoun jjaw zwin »."
+      }
+    },
+    {
+      "id": "fin-seul",
+      "personnage": "Karim",
+      "replique": {
+        "arabe": "ماشي مشكل، بسلامة!",
+        "latin": "machi mouchkil, bslama!",
+        "francais": "Pas de problème, au revoir !",
+        "audio": null,
+        "segments": [
+          {
+            "arabe": "ماشي",
+            "latin": "machi",
+            "mot_id": "a1-01-machi",
+            "nature": "negation",
+            "glose": "ne… pas",
+            "francais_indices": [
+              0
+            ]
+          },
+          {
+            "arabe": "مشكل",
+            "latin": "mouchkil",
+            "mot_id": null,
+            "nature": "nom",
+            "glose": "problème",
+            "francais_indices": [
+              1,
+              2
+            ]
+          },
+          {
+            "arabe": "بسلامة",
+            "latin": "bslama",
+            "mot_id": "a1-01-bslama",
+            "nature": "expression",
+            "glose": "au revoir",
+            "francais_indices": [
+              3,
+              4
+            ]
+          }
+        ]
+      },
+      "choix": [],
+      "fin": {
+        "type": "maladroite",
+        "explication": "La sortie n’est pas décidée. Dis le temps qu’il fait : « katTi7 chchta », ou « jjaw zwin »."
+      }
+    }
+  ],
+  "source": {
+    "type": "modele",
+    "ref": null
+  },
+  "doute": null,
+  "review_status": "a_relire"
+}
