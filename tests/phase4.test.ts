@@ -96,8 +96,9 @@ describe('bilan et déblocage', () => {
     expect([15, 16].map((justes) => noteSur20({ justes, total: 20 }))).toEqual([15, 16]);
   });
 
-  it('pose 20 questions, quatre par compétence, toutes différentes et sans carte', () => {
-    for (let graine = 1; graine <= 40; graine++) {
+  // 40 tirages, par groupes de dix : la machine de publication est lente.
+  it.each([1, 11, 21, 31])('pose 20 questions, quatre par compétence, toutes différentes et sans carte (à partir du tirage %i)', (premiere) => {
+    for (let graine = premiere; graine < premiere + 10; graine++) {
       const q = composerBilan(contenu, UNITE, creerHasard(graine));
       expect(q).toHaveLength(QUESTIONS_BILAN);
       expect(new Set(q.map((x) => x.epreuve.phrase_id)).size).toBe(QUESTIONS_BILAN);
