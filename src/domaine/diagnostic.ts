@@ -2,7 +2,7 @@ import type { FormeVerbale, Mot, NatureErreur, Segment, Verbe } from '../schemas
 import { comparerReponse } from './comparer.ts';
 import type { Contenu } from './contenu.ts';
 import type { Epreuve } from './epreuves.ts';
-import { NOMS_PERSONNES, NOMS_TEMPS } from './grammaire.ts';
+import { NOMS_PERSONNES, NOMS_TEMPS, memePersonne } from './grammaire.ts';
 
 export interface Diagnostic {
   nature: NatureErreur;
@@ -90,9 +90,9 @@ export function diagnostiquer(contenu: Contenu, epreuve: Epreuve, saisie: string
   const mot = (s: Segment, lu: string): Diagnostic | null => {
     const verbe = s.mot_id ? contenu.verbes.get(s.mot_id) : undefined;
     if (verbe) {
-      const femme = s.glose?.includes('à une femme');
-      const personne = verbe.formes.find((f) => f.latin === s.latin && (femme ? f.personne === '2sf' : f.personne !== '2sf'))?.personne;
-      return diagnostiquerForme(verbe, s.latin, lu, verbes, /^tu /.test(s.glose ?? '') ? personne : undefined);
+      // « kat- » sert à « tu » et à « elle » : seule la glose dit laquelle des deux est attendue.
+      const personne = verbe.formes.find((f) => f.latin === s.latin && memePersonne(f.personne, f.temps, s.glose ?? ''))?.personne;
+      return diagnostiquerForme(verbe, s.latin, lu, verbes, personne);
     }
     const but = s.mot_id ? contenu.mots.get(s.mot_id) : undefined;
     const autre = but?.type === 'pronom' ? [...contenu.mots.values()].find((m) => m.type === 'pronom' && m !== but && memeMot(lu, m)) : undefined;

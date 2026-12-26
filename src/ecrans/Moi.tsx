@@ -27,7 +27,6 @@ export function Moi() {
     // En cas d'échec, les réglages restent utilisables : seul le relevé manque.
     void lireSituation(base, ctx, contenu).then(setS, () => undefined);
   }, [base, ctx, contenu]);
-  const relus = [...contenu.mots.values()].filter((m) => m.review_status === 'valide').length;
 
   return (
     <Cadre onglet="moi" titre="Moi">
@@ -67,7 +66,6 @@ export function Moi() {
       <section className="space-y-2 text-petit">
         <h2 className="text-titre2 font-bold">À propos</h2>
         <p>Application personnelle, gratuite et sans publicité. Rien n’est envoyé sur Internet : ta progression reste sur cet appareil.</p>
-        <p>{relus === 0 ? 'Aucun mot n’a encore été relu par un locuteur : des erreurs sont possibles.' : `${relus} mots relus par un locuteur.`}</p>
         <p>
           Une partie du contenu est adaptée de DODa (Darija Open Dataset), par Aissam Outchakoucht et Hamza Es-Samaali, sous licence{' '}
           <a className="inline-flex min-h-11 items-center underline" href="https://creativecommons.org/licenses/by-nc/4.0/deed.fr">CC BY-NC 4.0</a>

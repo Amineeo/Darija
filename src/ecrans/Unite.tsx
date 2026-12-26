@@ -9,7 +9,6 @@ import type { Evenement } from '../schemas/index.ts';
 import { Cadre } from '../ui/Cadre.tsx';
 import { Bouton } from '../ui/composants/Bouton.tsx';
 import { Icone, type NomIcone } from '../ui/composants/Icone.tsx';
-import { NonRelu } from '../ui/composants/Phrase.tsx';
 import { Carte, Etat } from '../ui/composants/Structure.tsx';
 import { Zellige } from '../ui/composants/Zellige.tsx';
 import { aller, useOutils } from '../ui/contexte.ts';
@@ -112,7 +111,7 @@ export function Unite({ id }: { id: string }) {
             </ul>
             {s.enCours && <p className="mt-2 text-petit text-doux">Commencer ici remplace ta séance en cours. Tes réponses restent enregistrées.</p>}
           </section>
-          {finie && culture && <Carte><h2 className="mb-1 text-titre3 font-bold">{typographier(culture.titre)}</h2><p>{typographier(culture.texte)}</p><div className="mt-3"><NonRelu /></div></Carte>}
+          {finie && culture && <Carte><h2 className="mb-1 text-titre3 font-bold">{typographier(culture.titre)}</h2><p>{typographier(culture.texte)}</p></Carte>}
         </>
       )}
     </Cadre>

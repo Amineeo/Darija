@@ -1,0 +1,1411 @@
+{
+  "id": "a1-02-situation",
+  "titre": "La mère de Youssef",
+  "mission": "Amina, la mère de Youssef, veut voir ta photo de famille. Présente les tiens sans te tromper de personne.",
+  "depart": "debut",
+  "noeuds": [
+    {
+      "id": "debut",
+      "personnage": "Amina",
+      "replique": {
+        "arabe": "مرحبا! أنا الواليدة ديال يوسف.",
+        "latin": "mer7ba! ana lwalida dyal youssef.",
+        "francais": "Bienvenue ! Je suis la mère de Youssef.",
+        "audio": null,
+        "segments": [
+          {
+            "arabe": "مرحبا",
+            "latin": "mer7ba",
+            "mot_id": null,
+            "nature": "expression",
+            "glose": "bienvenue",
+            "francais_indices": [
+              0
+            ]
+          },
+          {
+            "arabe": "أنا",
+            "latin": "ana",
+            "mot_id": "a1-01-ana",
+            "nature": "pronom",
+            "glose": "moi, je",
+            "francais_indices": [
+              1,
+              2
+            ]
+          },
+          {
+            "arabe": "الواليدة",
+            "latin": "lwalida",
+            "mot_id": "a1-02-lwalida",
+            "nature": "nom",
+            "parties": [
+              {
+                "latin": "l",
+                "arabe": "ال",
+                "role": "article"
+              },
+              {
+                "latin": "walida",
+                "arabe": "واليدة",
+                "role": "radical"
+              }
+            ],
+            "glose": "la mère",
+            "francais_indices": [
+              3,
+              4
+            ]
+          },
+          {
+            "arabe": "ديال",
+            "latin": "dyal",
+            "mot_id": "a1-02-dyal",
+            "nature": "preposition",
+            "glose": "de",
+            "francais_indices": [
+              5
+            ]
+          },
+          {
+            "arabe": "يوسف",
+            "latin": "youssef",
+            "mot_id": null,
+            "nature": "nom",
+            "glose": "Youssef",
+            "francais_indices": [
+              6
+            ]
+          }
+        ]
+      },
+      "choix": [
+        {
+          "phrase": {
+            "arabe": "متشرفين! أنا آدم.",
+            "latin": "metcherrfin! ana adam.",
+            "francais": "Enchanté ! Je suis Adam.",
+            "audio": null,
+            "segments": [
+              {
+                "arabe": "متشرفين",
+                "latin": "metcherrfin",
+                "mot_id": "a1-01-metcherrfin",
+                "nature": "expression",
+                "glose": "enchanté",
+                "francais_indices": [
+                  0
+                ]
+              },
+              {
+                "arabe": "أنا",
+                "latin": "ana",
+                "mot_id": "a1-01-ana",
+                "nature": "pronom",
+                "glose": "moi, je",
+                "francais_indices": [
+                  1,
+                  2
+                ]
+              },
+              {
+                "arabe": "آدم",
+                "latin": "adam",
+                "mot_id": null,
+                "nature": "nom",
+                "glose": "Adam",
+                "francais_indices": [
+                  3
+                ]
+              }
+            ]
+          },
+          "suivant": "photo"
+        },
+        {
+          "phrase": {
+            "arabe": "متشرفين! و نتا؟",
+            "latin": "metcherrfin! w nta?",
+            "francais": "Enchanté ! Et toi ? (à un homme)",
+            "audio": null,
+            "segments": [
+              {
+                "arabe": "متشرفين",
+                "latin": "metcherrfin",
+                "mot_id": "a1-01-metcherrfin",
+                "nature": "expression",
+                "glose": "enchanté",
+                "francais_indices": [
+                  0
+                ]
+              },
+              {
+                "arabe": "و",
+                "latin": "w",
+                "mot_id": "a1-01-w",
+                "nature": "connecteur",
+                "glose": "et",
+                "francais_indices": [
+                  1
+                ]
+              },
+              {
+                "arabe": "نتا",
+                "latin": "nta",
+                "mot_id": "a1-01-nta",
+                "nature": "pronom",
+                "glose": "toi, à un homme",
+                "francais_indices": [
+                  2
+                ]
+              }
+            ]
+          },
+          "suivant": "confusion"
+        }
+      ],
+      "fin": null
+    },
+    {
+      "id": "confusion",
+      "personnage": "Amina",
+      "replique": {
+        "arabe": "نتا؟ أنا مرا!",
+        "latin": "nta? ana mra!",
+        "francais": "Toi ? (à un homme) Je suis une femme !",
+        "audio": null,
+        "segments": [
+          {
+            "arabe": "نتا",
+            "latin": "nta",
+            "mot_id": "a1-01-nta",
+            "nature": "pronom",
+            "glose": "toi, à un homme",
+            "francais_indices": [
+              0
+            ]
+          },
+          {
+            "arabe": "أنا",
+            "latin": "ana",
+            "mot_id": "a1-01-ana",
+            "nature": "pronom",
+            "glose": "moi, je",
+            "francais_indices": [
+              4,
+              5
+            ]
+          },
+          {
+            "arabe": "مرا",
+            "latin": "mra",
+            "mot_id": "a1-02-mra",
+            "nature": "nom",
+            "glose": "femme",
+            "francais_indices": [
+              6,
+              7
+            ]
+          }
+        ]
+      },
+      "choix": [
+        {
+          "phrase": {
+            "arabe": "سمحي ليا! أنا آدم.",
+            "latin": "sm7i liya! ana adam.",
+            "francais": "Pardon ! Je suis Adam.",
+            "audio": null,
+            "segments": [
+              {
+                "arabe": "سمحي ليا",
+                "latin": "sm7i liya",
+                "mot_id": null,
+                "nature": "expression",
+                "glose": "pardon, à une femme",
+                "francais_indices": [
+                  0
+                ]
+              },
+              {
+                "arabe": "أنا",
+                "latin": "ana",
+                "mot_id": "a1-01-ana",
+                "nature": "pronom",
+                "glose": "moi, je",
+                "francais_indices": [
+                  1,
+                  2
+                ]
+              },
+              {
+                "arabe": "آدم",
+                "latin": "adam",
+                "mot_id": null,
+                "nature": "nom",
+                "glose": "Adam",
+                "francais_indices": [
+                  3
+                ]
+              }
+            ]
+          },
+          "suivant": "photo"
+        },
+        {
+          "phrase": {
+            "arabe": "بسلامة!",
+            "latin": "bslama!",
+            "francais": "Au revoir !",
+            "audio": null,
+            "segments": [
+              {
+                "arabe": "بسلامة",
+                "latin": "bslama",
+                "mot_id": "a1-01-bslama",
+                "nature": "expression",
+                "glose": "au revoir",
+                "francais_indices": [
+                  0,
+                  1
+                ]
+              }
+            ]
+          },
+          "suivant": "fin-seche"
+        }
+      ],
+      "fin": null
+    },
+    {
+      "id": "photo",
+      "personnage": "Amina",
+      "replique": {
+        "arabe": "واش هادي التصويرة ديالك؟",
+        "latin": "wach hadi ttSwira dyalek?",
+        "francais": "Est-ce que c’est ta photo ?",
+        "audio": null,
+        "segments": [
+          {
+            "arabe": "واش",
+            "latin": "wach",
+            "mot_id": "a1-01-wach",
+            "nature": "interrogatif",
+            "glose": "est-ce que",
+            "francais_indices": [
+              0,
+              1
+            ]
+          },
+          {
+            "arabe": "هادي",
+            "latin": "hadi",
+            "mot_id": "a1-02-hadi",
+            "nature": "pronom",
+            "glose": "celle-ci, c’est",
+            "francais_indices": [
+              2,
+              3
+            ]
+          },
+          {
+            "arabe": "التصويرة",
+            "latin": "ttSwira",
+            "mot_id": "a1-02-tswira",
+            "nature": "nom",
+            "parties": [
+              {
+                "latin": "t",
+                "arabe": "ال",
+                "role": "article"
+              },
+              {
+                "latin": "tSwira",
+                "arabe": "تصويرة",
+                "role": "radical"
+              }
+            ],
+            "glose": "la photo",
+            "francais_indices": [
+              5
+            ]
+          },
+          {
+            "arabe": "ديالك",
+            "latin": "dyalek",
+            "mot_id": "a1-02-dyal",
+            "nature": "pronom",
+            "parties": [
+              {
+                "latin": "dyal",
+                "arabe": "ديال",
+                "role": "radical"
+              },
+              {
+                "latin": "ek",
+                "arabe": "ك",
+                "role": "pronom"
+              }
+            ],
+            "glose": "à toi : ton, ta",
+            "francais_indices": [
+              4
+            ]
+          }
+        ]
+      },
+      "choix": [
+        {
+          "phrase": {
+            "arabe": "إيه، هادي العائلة ديالي.",
+            "latin": "iyeh, hadi l3a2ila dyali.",
+            "francais": "Oui, c’est ma famille.",
+            "audio": null,
+            "segments": [
+              {
+                "arabe": "إيه",
+                "latin": "iyeh",
+                "mot_id": "a1-01-iyeh",
+                "nature": "expression",
+                "glose": "oui",
+                "francais_indices": [
+                  0
+                ]
+              },
+              {
+                "arabe": "هادي",
+                "latin": "hadi",
+                "mot_id": "a1-02-hadi",
+                "nature": "pronom",
+                "glose": "celle-ci, c’est",
+                "francais_indices": [
+                  1,
+                  2
+                ]
+              },
+              {
+                "arabe": "العائلة",
+                "latin": "l3a2ila",
+                "mot_id": "a1-02-3a2ila",
+                "nature": "nom",
+                "parties": [
+                  {
+                    "latin": "l",
+                    "arabe": "ال",
+                    "role": "article"
+                  },
+                  {
+                    "latin": "3a2ila",
+                    "arabe": "عائلة",
+                    "role": "radical"
+                  }
+                ],
+                "glose": "la famille",
+                "francais_indices": [
+                  4
+                ]
+              },
+              {
+                "arabe": "ديالي",
+                "latin": "dyali",
+                "mot_id": "a1-02-dyal",
+                "nature": "pronom",
+                "parties": [
+                  {
+                    "latin": "dyal",
+                    "arabe": "ديال",
+                    "role": "radical"
+                  },
+                  {
+                    "latin": "i",
+                    "arabe": "ي",
+                    "role": "pronom"
+                  }
+                ],
+                "glose": "à moi : mon, ma",
+                "francais_indices": [
+                  3
+                ]
+              }
+            ]
+          },
+          "suivant": "frere"
+        },
+        {
+          "phrase": {
+            "arabe": "إيه، هادي العائلة ديالك.",
+            "latin": "iyeh, hadi l3a2ila dyalek.",
+            "francais": "Oui, c’est ta famille.",
+            "audio": null,
+            "segments": [
+              {
+                "arabe": "إيه",
+                "latin": "iyeh",
+                "mot_id": "a1-01-iyeh",
+                "nature": "expression",
+                "glose": "oui",
+                "francais_indices": [
+                  0
+                ]
+              },
+              {
+                "arabe": "هادي",
+                "latin": "hadi",
+                "mot_id": "a1-02-hadi",
+                "nature": "pronom",
+                "glose": "celle-ci, c’est",
+                "francais_indices": [
+                  1,
+                  2
+                ]
+              },
+              {
+                "arabe": "العائلة",
+                "latin": "l3a2ila",
+                "mot_id": "a1-02-3a2ila",
+                "nature": "nom",
+                "parties": [
+                  {
+                    "latin": "l",
+                    "arabe": "ال",
+                    "role": "article"
+                  },
+                  {
+                    "latin": "3a2ila",
+                    "arabe": "عائلة",
+                    "role": "radical"
+                  }
+                ],
+                "glose": "la famille",
+                "francais_indices": [
+                  4
+                ]
+              },
+              {
+                "arabe": "ديالك",
+                "latin": "dyalek",
+                "mot_id": "a1-02-dyal",
+                "nature": "pronom",
+                "parties": [
+                  {
+                    "latin": "dyal",
+                    "arabe": "ديال",
+                    "role": "radical"
+                  },
+                  {
+                    "latin": "ek",
+                    "arabe": "ك",
+                    "role": "pronom"
+                  }
+                ],
+                "glose": "à toi : ton, ta",
+                "francais_indices": [
+                  3
+                ]
+              }
+            ]
+          },
+          "suivant": "melange"
+        }
+      ],
+      "fin": null
+    },
+    {
+      "id": "melange",
+      "personnage": "Amina",
+      "replique": {
+        "arabe": "ديالي؟ لا، العائلة ديالي ماشي هنا!",
+        "latin": "dyali? lla, l3a2ila dyali machi hna!",
+        "francais": "Ma famille ? Non, ma famille n’est pas ici !",
+        "audio": null,
+        "segments": [
+          {
+            "arabe": "ديالي",
+            "latin": "dyali",
+            "mot_id": "a1-02-dyal",
+            "nature": "pronom",
+            "parties": [
+              {
+                "latin": "dyal",
+                "arabe": "ديال",
+                "role": "radical"
+              },
+              {
+                "latin": "i",
+                "arabe": "ي",
+                "role": "pronom"
+              }
+            ],
+            "glose": "à moi : mon, ma",
+            "francais_indices": [
+              0,
+              1
+            ]
+          },
+          {
+            "arabe": "لا",
+            "latin": "lla",
+            "mot_id": "a1-01-lla",
+            "nature": "expression",
+            "glose": "non",
+            "francais_indices": [
+              2
+            ]
+          },
+          {
+            "arabe": "العائلة",
+            "latin": "l3a2ila",
+            "mot_id": "a1-02-3a2ila",
+            "nature": "nom",
+            "parties": [
+              {
+                "latin": "l",
+                "arabe": "ال",
+                "role": "article"
+              },
+              {
+                "latin": "3a2ila",
+                "arabe": "عائلة",
+                "role": "radical"
+              }
+            ],
+            "glose": "la famille",
+            "francais_indices": [
+              4
+            ]
+          },
+          {
+            "arabe": "ديالي",
+            "latin": "dyali",
+            "mot_id": "a1-02-dyal",
+            "nature": "pronom",
+            "parties": [
+              {
+                "latin": "dyal",
+                "arabe": "ديال",
+                "role": "radical"
+              },
+              {
+                "latin": "i",
+                "arabe": "ي",
+                "role": "pronom"
+              }
+            ],
+            "glose": "à moi : mon, ma",
+            "francais_indices": [
+              3
+            ]
+          },
+          {
+            "arabe": "ماشي",
+            "latin": "machi",
+            "mot_id": "a1-01-machi",
+            "nature": "negation",
+            "glose": "ne… pas",
+            "francais_indices": [
+              5,
+              6,
+              7
+            ]
+          },
+          {
+            "arabe": "هنا",
+            "latin": "hna",
+            "mot_id": "a1-01-hna",
+            "nature": "adverbe",
+            "glose": "ici",
+            "francais_indices": [
+              8
+            ]
+          }
+        ]
+      },
+      "choix": [
+        {
+          "phrase": {
+            "arabe": "سمحي ليا! هادي العائلة ديالي.",
+            "latin": "sm7i liya! hadi l3a2ila dyali.",
+            "francais": "Pardon ! C’est ma famille.",
+            "audio": null,
+            "segments": [
+              {
+                "arabe": "سمحي ليا",
+                "latin": "sm7i liya",
+                "mot_id": null,
+                "nature": "expression",
+                "glose": "pardon, à une femme",
+                "francais_indices": [
+                  0
+                ]
+              },
+              {
+                "arabe": "هادي",
+                "latin": "hadi",
+                "mot_id": "a1-02-hadi",
+                "nature": "pronom",
+                "glose": "celle-ci, c’est",
+                "francais_indices": [
+                  1,
+                  2
+                ]
+              },
+              {
+                "arabe": "العائلة",
+                "latin": "l3a2ila",
+                "mot_id": "a1-02-3a2ila",
+                "nature": "nom",
+                "parties": [
+                  {
+                    "latin": "l",
+                    "arabe": "ال",
+                    "role": "article"
+                  },
+                  {
+                    "latin": "3a2ila",
+                    "arabe": "عائلة",
+                    "role": "radical"
+                  }
+                ],
+                "glose": "la famille",
+                "francais_indices": [
+                  4
+                ]
+              },
+              {
+                "arabe": "ديالي",
+                "latin": "dyali",
+                "mot_id": "a1-02-dyal",
+                "nature": "pronom",
+                "parties": [
+                  {
+                    "latin": "dyal",
+                    "arabe": "ديال",
+                    "role": "radical"
+                  },
+                  {
+                    "latin": "i",
+                    "arabe": "ي",
+                    "role": "pronom"
+                  }
+                ],
+                "glose": "à moi : mon, ma",
+                "francais_indices": [
+                  3
+                ]
+              }
+            ]
+          },
+          "suivant": "frere"
+        },
+        {
+          "phrase": {
+            "arabe": "بسلامة!",
+            "latin": "bslama!",
+            "francais": "Au revoir !",
+            "audio": null,
+            "segments": [
+              {
+                "arabe": "بسلامة",
+                "latin": "bslama",
+                "mot_id": "a1-01-bslama",
+                "nature": "expression",
+                "glose": "au revoir",
+                "francais_indices": [
+                  0,
+                  1
+                ]
+              }
+            ]
+          },
+          "suivant": "fin-seche"
+        }
+      ],
+      "fin": null
+    },
+    {
+      "id": "frere",
+      "personnage": "Amina",
+      "replique": {
+        "arabe": "و هادا، شكون؟",
+        "latin": "w hada, chkoun?",
+        "francais": "Et lui, qui est-ce ?",
+        "audio": null,
+        "segments": [
+          {
+            "arabe": "و",
+            "latin": "w",
+            "mot_id": "a1-01-w",
+            "nature": "connecteur",
+            "glose": "et",
+            "francais_indices": [
+              0
+            ]
+          },
+          {
+            "arabe": "هادا",
+            "latin": "hada",
+            "mot_id": "a1-02-hada",
+            "nature": "pronom",
+            "glose": "celui-ci, c’est",
+            "francais_indices": [
+              1
+            ]
+          },
+          {
+            "arabe": "شكون",
+            "latin": "chkoun",
+            "mot_id": "a1-01-chkoun",
+            "nature": "interrogatif",
+            "glose": "qui",
+            "francais_indices": [
+              2,
+              3
+            ]
+          }
+        ]
+      },
+      "choix": [
+        {
+          "phrase": {
+            "arabe": "هادا خويا.",
+            "latin": "hada 5ouya.",
+            "francais": "C’est mon frère.",
+            "audio": null,
+            "segments": [
+              {
+                "arabe": "هادا",
+                "latin": "hada",
+                "mot_id": "a1-02-hada",
+                "nature": "pronom",
+                "glose": "celui-ci, c’est",
+                "francais_indices": [
+                  0,
+                  1
+                ]
+              },
+              {
+                "arabe": "خويا",
+                "latin": "5ouya",
+                "mot_id": "a1-02-5ouya",
+                "nature": "nom",
+                "parties": [
+                  {
+                    "latin": "5ou",
+                    "arabe": "خو",
+                    "role": "radical"
+                  },
+                  {
+                    "latin": "ya",
+                    "arabe": "يا",
+                    "role": "pronom",
+                    "nature": "pronom"
+                  }
+                ],
+                "glose": "mon frère",
+                "francais_indices": [
+                  2,
+                  3
+                ]
+              }
+            ]
+          },
+          "suivant": "marie"
+        },
+        {
+          "phrase": {
+            "arabe": "هادا خوك.",
+            "latin": "hada 5ouk.",
+            "francais": "C’est ton frère.",
+            "audio": null,
+            "segments": [
+              {
+                "arabe": "هادا",
+                "latin": "hada",
+                "mot_id": "a1-02-hada",
+                "nature": "pronom",
+                "glose": "celui-ci, c’est",
+                "francais_indices": [
+                  0,
+                  1
+                ]
+              },
+              {
+                "arabe": "خوك",
+                "latin": "5ouk",
+                "mot_id": "a1-02-5ouya",
+                "nature": "nom",
+                "parties": [
+                  {
+                    "latin": "5ou",
+                    "arabe": "خو",
+                    "role": "radical"
+                  },
+                  {
+                    "latin": "k",
+                    "arabe": "ك",
+                    "role": "pronom",
+                    "nature": "pronom"
+                  }
+                ],
+                "glose": "ton frère",
+                "francais_indices": [
+                  2,
+                  3
+                ]
+              }
+            ]
+          },
+          "suivant": "surprise"
+        }
+      ],
+      "fin": null
+    },
+    {
+      "id": "surprise",
+      "personnage": "Amina",
+      "replique": {
+        "arabe": "خويا؟ لا، خويا كبير!",
+        "latin": "5ouya? lla, 5ouya kbir!",
+        "francais": "Mon frère ? Non, mon frère est âgé !",
+        "audio": null,
+        "segments": [
+          {
+            "arabe": "خويا",
+            "latin": "5ouya",
+            "mot_id": "a1-02-5ouya",
+            "nature": "nom",
+            "parties": [
+              {
+                "latin": "5ou",
+                "arabe": "خو",
+                "role": "radical"
+              },
+              {
+                "latin": "ya",
+                "arabe": "يا",
+                "role": "pronom",
+                "nature": "pronom"
+              }
+            ],
+            "glose": "mon frère",
+            "francais_indices": [
+              0,
+              1
+            ]
+          },
+          {
+            "arabe": "لا",
+            "latin": "lla",
+            "mot_id": "a1-01-lla",
+            "nature": "expression",
+            "glose": "non",
+            "francais_indices": [
+              2
+            ]
+          },
+          {
+            "arabe": "خويا",
+            "latin": "5ouya",
+            "mot_id": "a1-02-5ouya",
+            "nature": "nom",
+            "parties": [
+              {
+                "latin": "5ou",
+                "arabe": "خو",
+                "role": "radical"
+              },
+              {
+                "latin": "ya",
+                "arabe": "يا",
+                "role": "pronom",
+                "nature": "pronom"
+              }
+            ],
+            "glose": "mon frère",
+            "francais_indices": [
+              3,
+              4
+            ]
+          },
+          {
+            "arabe": "كبير",
+            "latin": "kbir",
+            "mot_id": "a1-02-kbir",
+            "nature": "adjectif",
+            "glose": "grand, âgé",
+            "francais_indices": [
+              5,
+              6
+            ]
+          }
+        ]
+      },
+      "choix": [
+        {
+          "phrase": {
+            "arabe": "سمحي ليا! هادا خويا.",
+            "latin": "sm7i liya! hada 5ouya.",
+            "francais": "Pardon ! C’est mon frère.",
+            "audio": null,
+            "segments": [
+              {
+                "arabe": "سمحي ليا",
+                "latin": "sm7i liya",
+                "mot_id": null,
+                "nature": "expression",
+                "glose": "pardon, à une femme",
+                "francais_indices": [
+                  0
+                ]
+              },
+              {
+                "arabe": "هادا",
+                "latin": "hada",
+                "mot_id": "a1-02-hada",
+                "nature": "pronom",
+                "glose": "celui-ci, c’est",
+                "francais_indices": [
+                  1,
+                  2
+                ]
+              },
+              {
+                "arabe": "خويا",
+                "latin": "5ouya",
+                "mot_id": "a1-02-5ouya",
+                "nature": "nom",
+                "parties": [
+                  {
+                    "latin": "5ou",
+                    "arabe": "خو",
+                    "role": "radical"
+                  },
+                  {
+                    "latin": "ya",
+                    "arabe": "يا",
+                    "role": "pronom",
+                    "nature": "pronom"
+                  }
+                ],
+                "glose": "mon frère",
+                "francais_indices": [
+                  3,
+                  4
+                ]
+              }
+            ]
+          },
+          "suivant": "marie"
+        },
+        {
+          "phrase": {
+            "arabe": "بسلامة!",
+            "latin": "bslama!",
+            "francais": "Au revoir !",
+            "audio": null,
+            "segments": [
+              {
+                "arabe": "بسلامة",
+                "latin": "bslama",
+                "mot_id": "a1-01-bslama",
+                "nature": "expression",
+                "glose": "au revoir",
+                "francais_indices": [
+                  0,
+                  1
+                ]
+              }
+            ]
+          },
+          "suivant": "fin-seche"
+        }
+      ],
+      "fin": null
+    },
+    {
+      "id": "marie",
+      "personnage": "Amina",
+      "replique": {
+        "arabe": "واش هو مزوج؟",
+        "latin": "wach houwa mzewwej?",
+        "francais": "Est-ce qu’il est marié ?",
+        "audio": null,
+        "segments": [
+          {
+            "arabe": "واش",
+            "latin": "wach",
+            "mot_id": "a1-01-wach",
+            "nature": "interrogatif",
+            "glose": "est-ce que",
+            "francais_indices": [
+              0,
+              1
+            ]
+          },
+          {
+            "arabe": "هو",
+            "latin": "houwa",
+            "mot_id": "a1-01-houwa",
+            "nature": "pronom",
+            "glose": "lui, il",
+            "francais_indices": [
+              2
+            ]
+          },
+          {
+            "arabe": "مزوج",
+            "latin": "mzewwej",
+            "mot_id": "a1-02-mzewwej",
+            "nature": "adjectif",
+            "glose": "marié",
+            "francais_indices": [
+              3,
+              4
+            ]
+          }
+        ]
+      },
+      "choix": [
+        {
+          "phrase": {
+            "arabe": "إيه، و هادي مراتو.",
+            "latin": "iyeh, w hadi mratou.",
+            "francais": "Oui, et c’est sa femme.",
+            "audio": null,
+            "segments": [
+              {
+                "arabe": "إيه",
+                "latin": "iyeh",
+                "mot_id": "a1-01-iyeh",
+                "nature": "expression",
+                "glose": "oui",
+                "francais_indices": [
+                  0
+                ]
+              },
+              {
+                "arabe": "و",
+                "latin": "w",
+                "mot_id": "a1-01-w",
+                "nature": "connecteur",
+                "glose": "et",
+                "francais_indices": [
+                  1
+                ]
+              },
+              {
+                "arabe": "هادي",
+                "latin": "hadi",
+                "mot_id": "a1-02-hadi",
+                "nature": "pronom",
+                "glose": "celle-ci, c’est",
+                "francais_indices": [
+                  2,
+                  3
+                ]
+              },
+              {
+                "arabe": "مراتو",
+                "latin": "mratou",
+                "mot_id": "a1-02-mra",
+                "nature": "nom",
+                "parties": [
+                  {
+                    "latin": "mrat",
+                    "arabe": "مرات",
+                    "role": "radical"
+                  },
+                  {
+                    "latin": "ou",
+                    "arabe": "و",
+                    "role": "pronom",
+                    "nature": "pronom"
+                  }
+                ],
+                "glose": "sa femme, à lui",
+                "francais_indices": [
+                  4,
+                  5
+                ]
+              }
+            ]
+          },
+          "suivant": "fin-reussie"
+        },
+        {
+          "phrase": {
+            "arabe": "إيه، و هادي مراتي.",
+            "latin": "iyeh, w hadi mrati.",
+            "francais": "Oui, et c’est ma femme.",
+            "audio": null,
+            "segments": [
+              {
+                "arabe": "إيه",
+                "latin": "iyeh",
+                "mot_id": "a1-01-iyeh",
+                "nature": "expression",
+                "glose": "oui",
+                "francais_indices": [
+                  0
+                ]
+              },
+              {
+                "arabe": "و",
+                "latin": "w",
+                "mot_id": "a1-01-w",
+                "nature": "connecteur",
+                "glose": "et",
+                "francais_indices": [
+                  1
+                ]
+              },
+              {
+                "arabe": "هادي",
+                "latin": "hadi",
+                "mot_id": "a1-02-hadi",
+                "nature": "pronom",
+                "glose": "celle-ci, c’est",
+                "francais_indices": [
+                  2,
+                  3
+                ]
+              },
+              {
+                "arabe": "مراتي",
+                "latin": "mrati",
+                "mot_id": "a1-02-mra",
+                "nature": "nom",
+                "parties": [
+                  {
+                    "latin": "mrat",
+                    "arabe": "مرات",
+                    "role": "radical"
+                  },
+                  {
+                    "latin": "i",
+                    "arabe": "ي",
+                    "role": "pronom",
+                    "nature": "pronom"
+                  }
+                ],
+                "glose": "ma femme",
+                "francais_indices": [
+                  4,
+                  5
+                ]
+              }
+            ]
+          },
+          "suivant": "fin-melee"
+        }
+      ],
+      "fin": null
+    },
+    {
+      "id": "fin-reussie",
+      "personnage": "Amina",
+      "replique": {
+        "arabe": "العائلة ديالك كبيرة، تبارك الله!",
+        "latin": "l3a2ila dyalek kbira, tbarkellah!",
+        "francais": "Ta famille est grande, que Dieu la bénisse !",
+        "audio": null,
+        "segments": [
+          {
+            "arabe": "العائلة",
+            "latin": "l3a2ila",
+            "mot_id": "a1-02-3a2ila",
+            "nature": "nom",
+            "parties": [
+              {
+                "latin": "l",
+                "arabe": "ال",
+                "role": "article"
+              },
+              {
+                "latin": "3a2ila",
+                "arabe": "عائلة",
+                "role": "radical"
+              }
+            ],
+            "glose": "la famille",
+            "francais_indices": [
+              1,
+              2
+            ]
+          },
+          {
+            "arabe": "ديالك",
+            "latin": "dyalek",
+            "mot_id": "a1-02-dyal",
+            "nature": "pronom",
+            "parties": [
+              {
+                "latin": "dyal",
+                "arabe": "ديال",
+                "role": "radical"
+              },
+              {
+                "latin": "ek",
+                "arabe": "ك",
+                "role": "pronom"
+              }
+            ],
+            "glose": "à toi : ton, ta",
+            "francais_indices": [
+              0
+            ]
+          },
+          {
+            "arabe": "كبيرة",
+            "latin": "kbira",
+            "mot_id": "a1-02-kbir",
+            "nature": "adjectif",
+            "parties": [
+              {
+                "latin": "kbir",
+                "arabe": "كبير",
+                "role": "radical"
+              },
+              {
+                "latin": "a",
+                "arabe": "ة",
+                "role": "suffixe"
+              }
+            ],
+            "glose": "grande, âgée",
+            "francais_indices": [
+              3
+            ]
+          },
+          {
+            "arabe": "تبارك الله",
+            "latin": "tbarkellah",
+            "mot_id": null,
+            "nature": "expression",
+            "glose": "que Dieu bénisse, pour admirer sans porter malheur",
+            "francais_indices": [
+              4,
+              5,
+              6,
+              7
+            ]
+          }
+        ]
+      },
+      "choix": [],
+      "fin": {
+        "type": "reussie",
+        "explication": "Tu as présenté ta famille en distinguant « mon », « ton » et « son »."
+      }
+    },
+    {
+      "id": "fin-melee",
+      "personnage": "Amina",
+      "replique": {
+        "arabe": "مراتك؟ و خوك؟",
+        "latin": "mratek? w 5ouk?",
+        "francais": "Ta femme ? Et ton frère ?",
+        "audio": null,
+        "segments": [
+          {
+            "arabe": "مراتك",
+            "latin": "mratek",
+            "mot_id": "a1-02-mra",
+            "nature": "nom",
+            "parties": [
+              {
+                "latin": "mrat",
+                "arabe": "مرات",
+                "role": "radical"
+              },
+              {
+                "latin": "ek",
+                "arabe": "ك",
+                "role": "pronom",
+                "nature": "pronom"
+              }
+            ],
+            "glose": "ta femme",
+            "francais_indices": [
+              0,
+              1
+            ]
+          },
+          {
+            "arabe": "و",
+            "latin": "w",
+            "mot_id": "a1-01-w",
+            "nature": "connecteur",
+            "glose": "et",
+            "francais_indices": [
+              2
+            ]
+          },
+          {
+            "arabe": "خوك",
+            "latin": "5ouk",
+            "mot_id": "a1-02-5ouya",
+            "nature": "nom",
+            "parties": [
+              {
+                "latin": "5ou",
+                "arabe": "خو",
+                "role": "radical"
+              },
+              {
+                "latin": "k",
+                "arabe": "ك",
+                "role": "pronom",
+                "nature": "pronom"
+              }
+            ],
+            "glose": "ton frère",
+            "francais_indices": [
+              3,
+              4
+            ]
+          }
+        ]
+      },
+      "choix": [],
+      "fin": {
+        "type": "maladroite",
+        "explication": "« mrati », c’est ma femme. Pour la femme de ton frère, dis « mratou » : -ou renvoie à lui."
+      }
+    },
+    {
+      "id": "fin-seche",
+      "personnage": "Amina",
+      "replique": {
+        "arabe": "بسلامة!",
+        "latin": "bslama!",
+        "francais": "Au revoir !",
+        "audio": null,
+        "segments": [
+          {
+            "arabe": "بسلامة",
+            "latin": "bslama",
+            "mot_id": "a1-01-bslama",
+            "nature": "expression",
+            "glose": "au revoir",
+            "francais_indices": [
+              0,
+              1
+            ]
+          }
+        ]
+      },
+      "choix": [],
+      "fin": {
+        "type": "maladroite",
+        "explication": "Partir après une erreur paraît froid. Excuse-toi, corrige-toi, et la conversation reprend."
+      }
+    }
+  ],
+  "source": {
+    "type": "modele",
+    "ref": null
+  },
+  "doute": null,
+  "review_status": "a_relire"
+}

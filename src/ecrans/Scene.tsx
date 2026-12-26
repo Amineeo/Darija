@@ -4,7 +4,7 @@ import type { Seance } from '../domaine/seance.ts';
 import { abandonnerSeance, choisirReplique, commencerDefi, terminerDefi } from '../donnees/seances.ts';
 import { Bouton, BoutonIcone } from '../ui/composants/Bouton.tsx';
 import { Icone } from '../ui/composants/Icone.tsx';
-import { Bulle, NonRelu, PhraseColoree } from '../ui/composants/Phrase.tsx';
+import { Bulle, PhraseColoree } from '../ui/composants/Phrase.tsx';
 import { Choix } from '../ui/composants/Saisies.tsx';
 import { Encadre, Etat } from '../ui/composants/Structure.tsx';
 import { useOutils } from '../ui/contexte.ts';
@@ -90,7 +90,6 @@ export function Scene({ seance, onSeance, onQuitter }: { seance: Seance; onSeanc
             ))}
           </div>
         )}
-        <NonRelu />
         {echec && <p role="alert" className="font-semibold text-revoir">L’enregistrement a échoué. Réessaie : rien n’a été perdu.</p>}
       </div>
       {fin ? (

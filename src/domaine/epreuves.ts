@@ -199,6 +199,8 @@ const phrasesDe = (e: Exercice): Phrase[] => {
   return 'phrase' in e && e.phrase ? [e.phrase] : [];
 };
 
+const memeTexte = (p: Phrase) => p.segments.map((s) => s.latin).join(' ');
+
 /** Tous les exercices possibles pour un élément, avec les seuls mots déjà présentés. */
 export function possibles(element: ElementRef, contenu: Contenu, connus: ReadonlySet<string>, hasard: Hasard): Possible[] {
   const sortie: Possible[] = [];
@@ -217,7 +219,8 @@ export function possibles(element: ElementRef, contenu: Contenu, connus: Readonl
     const vus = new Set([sansPrecision(phrase.francais)]);
     const autres = melanger(phrases, hasard).flatMap(([, p]) => {
       const cle = sansPrecision(p.francais);
-      if (vus.has(cle)) return [];
+      // Une même phrase peut avoir deux sens (« kat- » : tu ou elle) : les deux seraient justes.
+      if (vus.has(cle) || memeTexte(p) === memeTexte(phrase)) return [];
       vus.add(cle);
       return [p.francais];
     });
@@ -268,7 +271,10 @@ export function possibles(element: ElementRef, contenu: Contenu, connus: Readonl
   const formes = new Map<string, Segment>();
   for (const [, p] of phrases) for (const s of p.segments) if (s.mot_id && s.glose) formes.set(s.latin, s);
   const voisins = (s: Segment, nature: Nature, memeMot: boolean) => {
-    const autres = melanger([...formes.values()].filter((f) => f.latin !== s.latin && f.glose !== s.glose && (f.mot_id === s.mot_id) === memeMot), hasard);
+    // Deux mots de même sens (« mon père ») ne s'opposent jamais dans une question.
+    const sens = contenu.mots.get(s.mot_id ?? '')?.francais ?? [];
+    const synonyme = (f: Segment) => f.mot_id !== s.mot_id && (contenu.mots.get(f.mot_id ?? '')?.francais.some((x) => sens.includes(x)) ?? false);
+    const autres = melanger([...formes.values()].filter((f) => f.latin !== s.latin && f.glose !== s.glose && !synonyme(f) && (f.mot_id === s.mot_id) === memeMot), hasard);
     return [...autres.filter((f) => f.nature === nature), ...autres.filter((f) => f.nature !== nature)].slice(0, 2);
   };
   const veutDire = (s: Segment): OptionChoix => ({ arabe: s.arabe, latin: s.latin, explication: `« ${s.latin} » veut dire « ${s.glose} ».` });

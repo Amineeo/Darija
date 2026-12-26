@@ -1,12 +1,12 @@
 import { useState, type ReactNode } from 'react';
 import { accessible, type Contenu } from '../domaine/contenu.ts';
 import { typographier } from '../domaine/phrase.ts';
-import { DEFINITIONS, ERREURS, NOMS_PERSONNES } from '../domaine/grammaire.ts';
+import { DEFINITIONS, ERREURS, NOMS_PERSONNES, NOMS_TEMPS, formesPresentees } from '../domaine/grammaire.ts';
 import type { Activite, ActiviteLecon } from '../domaine/seance.ts';
 import { ENCADRES, type Etape, type FormeVerbale, type Lecon, type Mot, type Phrase, type Segment, type Verbe } from '../schemas/index.ts';
 import { Bouton } from '../ui/composants/Bouton.tsx';
 import { FicheMot } from '../ui/composants/Panneaux.tsx';
-import { Bulle, ChoixVue, Legende, NonRelu, PhraseColoree } from '../ui/composants/Phrase.tsx';
+import { Bulle, ChoixVue, Legende, PhraseColoree } from '../ui/composants/Phrase.tsx';
 import { Choix } from '../ui/composants/Saisies.tsx';
 import { Carte, Encadre } from '../ui/composants/Structure.tsx';
 import { Zellige } from '../ui/composants/Zellige.tsx';
@@ -61,7 +61,6 @@ function Dialogue({ etape, contenu }: { etape: Extract<Etape, { temps: 'situatio
       <p className="font-semibold">Lire l’échange et deviner le sens. Toucher un mot pour l’aide.</p>
       <OutilsPhrase francais={francais} onFrancais={() => setFrancais(!francais)} />
       <Phrases personnages francais={francais} phrases={d.repliques.slice(etape.de, etape.a + 1).map((r) => ({ id: r.id, phrase: r, personnage: r.personnage }))} />
-      <NonRelu />
     </>
   );
 }
@@ -94,23 +93,29 @@ export function Forme({ forme }: { forme: FormeVerbale }) {
   );
 }
 
-/** Premier contact avec un verbe : « je » et « tu » seulement, jamais un tableau complet. */
-const PREMIERES = ['1s', '2sm', '2sf'] as const;
+/** Premier contact avec un verbe : seulement les formes de ses phrases d'exemple, jamais un tableau complet. */
 function FicheVerbe({ verbe }: { verbe: Verbe }) {
+  const { reglages } = useOutils();
+  const formes = formesPresentees(verbe, verbe.phrases);
+  const temps = [...new Set(formes.map((f) => f.temps))];
+  const exemple = verbe.phrases[0];
   return (
     <Carte>
       <p className="text-titre3 font-bold text-action">{verbe.francais.join(', ')}</p>
-      <dl className="mt-1 divide-y divide-trait">
-        {PREMIERES.map((personne) => {
-          const f = verbe.formes.find((x) => x.temps === 'present' && x.polarite === 'affirmatif' && x.personne === personne);
-          return f && (
-            <div key={personne} className="flex min-h-14 flex-wrap items-center justify-between gap-x-3">
-              <dt className="text-petit text-doux">{NOMS_PERSONNES[personne]}</dt>
-              <dd><Forme forme={f} /></dd>
-            </div>
-          );
-        })}
-      </dl>
+      {temps.map((t) => (
+        <div key={t}>
+          <p className="mt-1 text-petit font-semibold">{NOMS_TEMPS[t]}</p>
+          <dl className="divide-y divide-trait">
+            {formes.filter((f) => f.temps === t).map((f) => (
+              <div key={f.personne} className="flex min-h-14 flex-wrap items-center justify-between gap-x-3">
+                <dt className="text-petit text-doux">{NOMS_PERSONNES[f.personne]}</dt>
+                <dd><Forme forme={f} /></dd>
+              </div>
+            ))}
+          </dl>
+        </div>
+      ))}
+      {exemple && <div className="mt-2"><PhraseColoree phrase={exemple} vue={reglages.vue} /></div>}
     </Carte>
   );
 }
@@ -157,7 +162,6 @@ export function Regle({ notion_id, contenu, vus }: { notion_id: string; contenu:
         <p className="mt-1">{typographier(f.contre_exemple.explication)}</p>
         {f.exception && <><h3 className="mt-4 mb-1 font-bold">À savoir</h3><p>{typographier(f.exception)}</p></>}
       </Carte>
-      <NonRelu />
     </>
   );
 }
@@ -211,7 +215,6 @@ export function EcranLecon({ activite, lecon, vus, onSuite }: { activite: Activi
           const verbe = contenu.verbes.get(id);
           return mot ? <FicheNouveau key={id} mot={mot} /> : verbe && <FicheVerbe key={id} verbe={verbe} />;
         })}
-        <NonRelu />
       </>
     );
   }

@@ -4,7 +4,7 @@ import { typographier } from '../domaine/phrase.ts';
 import { Essais } from '../schemas/index.ts';
 import { Bouton, BoutonIcone } from '../ui/composants/Bouton.tsx';
 import { Annonce, FicheMot, PanneauCorrection } from '../ui/composants/Panneaux.tsx';
-import { Bulle, ChoixVue, Legende, NonRelu, PhraseColoree, type Vue } from '../ui/composants/Phrase.tsx';
+import { Bulle, ChoixVue, Legende, PhraseColoree, type Vue } from '../ui/composants/Phrase.tsx';
 import { Etoiles, Quete, Releve, Serie } from '../ui/composants/Progres.tsx';
 import { ChampTexte, Choix, Interrupteur, Pastilles, Segments } from '../ui/composants/Saisies.tsx';
 import { BarreProgression, Carte, Chemin, Encadre, Etat, Navigation, type Onglet } from '../ui/composants/Structure.tsx';
@@ -106,7 +106,6 @@ export function Composants() {
             <PhraseColoree phrase={p} vue={vue} choisi={mot?.phrase === i ? mot.segment : null} onMot={(s) => setMot({ phrase: i, segment: s })} />
           </Bulle>
         ))}
-        <NonRelu />
         <Cas nom="Légende"><Legende /></Cas>
         {exercice && <Cas nom="Mot à trouver, sans couleur"><Carte><PhraseColoree phrase={exercice} vue="aucune" trou={1} grande /></Carte></Cas>}
       </Section>

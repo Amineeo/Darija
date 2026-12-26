@@ -2,7 +2,6 @@ import type { ReactNode } from 'react';
 import { NOMS_NATURES } from '../../domaine/natures.ts';
 import { decouperFrancais, decouperLigne, typographier } from '../../domaine/phrase.ts';
 import type { Nature, Phrase, Segment } from '../../schemas/index.ts';
-import { Icone } from './Icone.tsx';
 import { Segments } from './Saisies.tsx';
 
 export type Vue = 'essentiel' | 'analyse' | 'aucune';
@@ -96,14 +95,6 @@ export function PhraseColoree({ phrase, vue, trou, francais = true, grande = fal
       <p lang="ary-Latn" className="text-latin font-medium">{ligne('latin')}</p>
       {francais && <p className="text-corps text-doux">{ligneFrancaise()}</p>}
     </div>
-  );
-}
-
-export function NonRelu() {
-  return (
-    <p className="flex items-center gap-1.5 text-petit text-doux">
-      <Icone nom="revoir" taille="petite" /> Non relu par un locuteur
-    </p>
   );
 }
 

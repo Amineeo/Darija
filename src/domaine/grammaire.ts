@@ -1,4 +1,4 @@
-import type { Nature, NatureErreur, Personne, Temps } from '../schemas/index.ts';
+import type { FormeVerbale, Nature, NatureErreur, Personne, Phrase, Temps, Verbe } from '../schemas/index.ts';
 
 /** Vocabulaire grammatical français : noms et définitions simples. Aucune forme de darija ici. */
 export const NOMS_PERSONNES: Record<Personne, string> = {
@@ -23,3 +23,25 @@ export const ERREURS: Record<NatureErreur, { nom: string; rappel: string }> = {
   negation: { nom: 'La négation', rappel: 'Sans le mot ou la marque de négation, la phrase dit le contraire.' },
   vocabulaire: { nom: 'Le vocabulaire', rappel: 'Le sens du mot est à revoir.' },
 };
+
+/** Reconnaît la personne d'après la glose : deux personnes partagent souvent la même forme. */
+export function memePersonne(personne: Personne, temps: Temps, glose: string): boolean {
+  const femme = glose.includes('à une femme');
+  if (temps === 'imperatif') return personne === (femme ? '2sf' : glose.includes('à plusieurs') ? '2p' : '2sm');
+  switch (personne) {
+    case '1s': return /^j(e |['’])/.test(glose);
+    case '2sm': return /^tu /.test(glose) && !femme;
+    case '2sf': return /^tu /.test(glose) && femme;
+    case '3sm': return /^il /.test(glose);
+    case '3sf': return /^elle /.test(glose);
+    case '1p': return /^nous /.test(glose);
+    case '2p': return /^vous /.test(glose);
+    case '3p': return /^(ils|elles) /.test(glose);
+  }
+}
+
+/** Formes d'un verbe rencontrées dans ces phrases, dans l'ordre du tableau. */
+export function formesPresentees(verbe: Verbe, phrases: readonly Phrase[]): FormeVerbale[] {
+  const segments = phrases.flatMap((p) => p.segments.filter((s) => s.mot_id === verbe.id));
+  return verbe.formes.filter((f) => segments.some((s) => s.latin === f.latin && s.glose && memePersonne(f.personne, f.temps, s.glose)));
+}

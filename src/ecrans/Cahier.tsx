@@ -9,7 +9,7 @@ import { lireJournal } from '../donnees/progression.ts';
 import type { Evenement, Mot } from '../schemas/index.ts';
 import { Cadre } from '../ui/Cadre.tsx';
 import { Bouton } from '../ui/composants/Bouton.tsx';
-import { NonRelu, PhraseColoree } from '../ui/composants/Phrase.tsx';
+import { PhraseColoree } from '../ui/composants/Phrase.tsx';
 import { Segments } from '../ui/composants/Saisies.tsx';
 import { Carte, Etat } from '../ui/composants/Structure.tsx';
 import { useOutils } from '../ui/contexte.ts';
@@ -105,7 +105,6 @@ export function Cahier() {
           </Carte>
         </section>
       ))}
-      {!vide && page !== 'regles' && <NonRelu />}
     </Cadre>
   );
 }

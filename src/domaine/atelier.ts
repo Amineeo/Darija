@@ -1,7 +1,7 @@
 import type { FormeVerbale, Personne, Phrase, Temps, Verbe } from '../schemas/index.ts';
 import { accessible, type Contenu } from './contenu.ts';
 import { melanger, possibles, type Epreuve, type OptionChoix } from './epreuves.ts';
-import { NOMS_PERSONNES, NOMS_TEMPS } from './grammaire.ts';
+import { NOMS_PERSONNES, NOMS_TEMPS, formesPresentees, memePersonne } from './grammaire.ts';
 import type { Hasard } from './hasard.ts';
 import { varier } from './seance.ts';
 
@@ -11,22 +11,6 @@ export type TypeAtelier = (typeof TYPES_ATELIER)[number];
 export const MS_DEFI = 60_000;
 export const QUESTIONS_ATELIER = 10;
 const QUESTIONS_DEFI = 40;
-
-/** Reconnaît la personne d'après la glose : deux personnes partagent souvent la même forme. */
-function memePersonne(personne: Personne, temps: Temps, glose: string): boolean {
-  const femme = glose.includes('à une femme');
-  if (temps === 'imperatif') return personne === (femme ? '2sf' : glose.includes('à plusieurs') ? '2p' : '2sm');
-  switch (personne) {
-    case '1s': return /^j(e |['’])/.test(glose);
-    case '2sm': return /^tu /.test(glose) && !femme;
-    case '2sf': return /^tu /.test(glose) && femme;
-    case '3sm': return /^il /.test(glose);
-    case '3sf': return /^elle /.test(glose);
-    case '1p': return /^nous /.test(glose);
-    case '2p': return /^vous /.test(glose);
-    case '3p': return /^(ils|elles) /.test(glose);
-  }
-}
 
 export interface Etudie {
   verbes: Verbe[];
@@ -43,15 +27,17 @@ const cleForme = (f: FormeVerbale) => `${f.temps}/${f.personne}/${f.polarite}`;
 /** Ce que l'on peut montrer et demander : jamais un temps ni une personne que les leçons n'ont pas présentés. */
 export function etudie(contenu: Contenu, connus: ReadonlySet<string>): Etudie {
   const verbes = [...contenu.verbes.values()].filter((v) => !v.retire && connus.has(v.id));
-  const vues = new Map<string, FormeVerbale>();
-  for (const p of contenu.phrases.values()) {
-    if (!accessible(p, connus)) continue;
-    for (const s of p.segments) {
-      const verbe = s.mot_id ? contenu.verbes.get(s.mot_id) : undefined;
-      for (const f of verbe?.formes ?? []) if (f.latin === s.latin && s.glose && memePersonne(f.personne, f.temps, s.glose)) vues.set(cleForme(f), f);
+  const vues = new Set<string>();
+  /** Temps déjà rencontrés, verbe par verbe : « il était » n'ouvre pas le passé des autres verbes. */
+  const tempsVus = new Set<string>();
+  const phrases = [...contenu.phrases.values()].filter((p) => accessible(p, connus));
+  for (const verbe of verbes) {
+    for (const f of formesPresentees(verbe, phrases)) {
+      vues.add(cleForme(f));
+      tempsVus.add(`${verbe.id}/${f.temps}`);
     }
   }
-  const formes = verbes.flatMap((verbe) => verbe.formes.filter((f) => vues.has(cleForme(f))).map((forme) => ({ verbe, forme })));
+  const formes = verbes.flatMap((verbe) => verbe.formes.filter((f) => tempsVus.has(`${verbe.id}/${f.temps}`) && vues.has(cleForme(f))).map((forme) => ({ verbe, forme })));
   const uniques = <T>(liste: T[]) => [...new Set(liste)];
   return {
     verbes, formes,
