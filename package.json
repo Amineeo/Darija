@@ -16,7 +16,8 @@
     "test": "vitest run",
     "content:validate": "node scripts/valider-contenu.ts",
     "sources:telecharger": "node scripts/telecharger-sources.ts",
-    "verifier": "node scripts/verifier.ts"
+    "verifier": "node scripts/verifier.ts",
+    "captures": "vite build --logLevel warn && node scripts/captures.ts"
   },
   "dependencies": {
     "react": "19.3.1",
@@ -25,6 +26,9 @@
   },
   "devDependencies": {
     "@eslint/js": "10.0.1",
+    "@fontsource-variable/alexandria": "6.0.0",
+    "@fontsource-variable/noto-kufi-arabic": "6.0.0",
+    "@phosphor-icons/core": "2.1.1",
     "@tailwindcss/vite": "4.3.5",
     "@testing-library/dom": "10.4.2",
     "@testing-library/react": "16.3.3",
@@ -35,6 +39,7 @@
     "eslint": "10.17.0",
     "eslint-plugin-react-hooks": "7.1.1",
     "jsdom": "31.3.0",
+    "playwright": "1.63.0",
     "tailwindcss": "4.3.5",
     "typescript": "6.0.3",
     "typescript-eslint": "8.77.0",

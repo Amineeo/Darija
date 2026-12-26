@@ -41,4 +41,10 @@ Elles priment sur `SPEC.md` en cas d'écart.
 |---|---|
 | Aperçus publiés sur GitHub Pages depuis la branche, dossier `/docs` | accord de l'utilisateur ; aucune fusion nécessaire |
 | Mêmes couleurs grammaticales dans les trois directions | le code couleur ne dépend pas du style |
-| Préposition collée : en arabe, le mot garde sa couleur principale et reçoit les pointillés orange | évite de casser la liaison des lettres ; à revoir selon le test sur iPhone |
+| **Direction Zellige** | choix de l'utilisateur |
+| Préposition collée colorée seule, en arabe aussi | liaison des lettres vérifiée sur l'iPhone de l'utilisateur |
+| Arabe en Noto Kufi Arabic | Alexandria n'a pas ڭ, qui se serait détaché du mot ; dessin très proche |
+| Une partie de segment peut porter `arabe` et `francais_indices` | colorer la même préposition dans les trois lignes |
+| Réponse à revoir en bleu | le rouge est réservé au verbe |
+| Icônes `@phosphor-icons/core` | un seul jeu, embarqué, sans bibliothèque à l'exécution |
+| Playwright 1.63.0 | version du navigateur installé dans la session cloud |

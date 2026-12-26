@@ -41,6 +41,7 @@ Entrées rédigées sans source externe : `source.type = "modele"`. Les 44 titre
 
 React, Zod, Vite, Tailwind CSS, Vitest, ESLint : licence MIT. TypeScript : Apache 2.0.
 
-## Aperçus visuels (provisoires)
+## Design
 
-Polices sous SIL OFL 1.1, voir `docs/apercus/polices/LICENCE.txt`. Icônes Phosphor, licence MIT. Illustrations et motifs originaux.
+- Polices Alexandria et Noto Kufi Arabic : SIL OFL 1.1, à citer dans « Moi › À propos ».
+- Icônes Phosphor : MIT. Motifs de zellige : originaux.

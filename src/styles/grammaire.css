@@ -1,0 +1,28 @@
+/* Code couleur grammatical (section 4 bis). Une nature garde la même couleur partout. */
+[data-vue='essentiel'], [data-vue='analyse'] {
+  .nature-verbe { color: var(--verbe); text-decoration: underline solid 2px; text-underline-offset: 0.28em; }
+  .nature-preposition { color: var(--preposition); text-decoration: underline dotted 3px; text-underline-offset: 0.28em; }
+  .nature-connecteur { color: var(--connecteur); text-decoration: underline double 1.5px; text-underline-offset: 0.28em; }
+}
+[data-vue='analyse'] {
+  .nature-nom { color: var(--nom); }
+  .nature-adjectif { color: var(--adjectif); }
+  .nature-pronom { color: var(--pronom); }
+}
+[data-vue='analyse'], [data-negation='visible'] {
+  .nature-negation, .nature-interrogatif {
+    color: var(--negation);
+    outline: 1px solid currentColor;
+    outline-offset: 1px;
+    border-radius: 4px;
+    margin-inline: 3px;
+  }
+}
+/* Dans un verbe, en latin : radical en gras, préfixe et suffixe plus légers. En arabe, la graisse reste
+   uniforme pour ne pas marquer les liaisons. */
+[data-vue='essentiel'], [data-vue='analyse'] {
+  [lang='ary-Latn'] .nature-verbe .role-radical { font-weight: 700; }
+  [lang='ary-Latn'] .nature-verbe :is(.role-prefixe, .role-suffixe) { font-weight: 400; }
+}
+.mot { border-radius: 5px; }
+.mot-choisi { background: var(--surligne); box-shadow: 0 0 0 3px var(--surligne); }
