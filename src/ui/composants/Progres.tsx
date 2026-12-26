@@ -27,7 +27,7 @@ export function Quete({ texte, valeur, total }: { texte: string; valeur: number;
     <div className="flex min-h-14 items-center gap-3">
       <span className={finie ? 'text-action' : 'text-doux'}><Icone nom={finie ? 'juste' : 'quete'} pleine={finie} /></span>
       <div className="flex-1">
-        <p className="flex justify-between gap-2 font-medium"><span>{texte}</span><span className="text-doux">{finie ? 'Réussie' : `${valeur} / ${total}`}</span></p>
+        <p className="flex justify-between gap-2 font-medium"><span>{texte}</span><span className="whitespace-nowrap text-doux">{finie ? 'Réussie' : `${valeur} / ${total}`}</span></p>
         <div className="mt-1.5 flex"><BarreProgression nom={texte} valeur={Math.min(valeur, total)} total={total} /></div>
       </div>
     </div>

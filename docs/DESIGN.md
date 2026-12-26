@@ -52,6 +52,11 @@ Catalogue vivant : route `#/composants`. Valeurs : `src/styles/variables.css`, s
 - Cibles : 44 px au minimum, 56 px pour les actions.
 - Durées : 150, 220 et 300 ms, sur `transform` et `opacity`. Coupées par `prefers-reduced-motion` ou `data-animations="reduites"`.
 - Thème : celui du système, ou forcé par `data-theme` sur `<html>`.
+- Impression : toujours en clair, sans navigation ; une fiche ne se coupe pas entre deux pages.
+
+## Choix
+- `Segments` : une valeur parmi quelques-unes. `Pastilles` : plusieurs valeurs, chacune cochée d'un signe, jamais par la couleur seule.
+- États d'une unité sur le chemin : terminée, en cours, ouverte, verrouillée, à venir.
 
 ## Icônes
 Phosphor, contour au repos, plein pour l'onglet actif et les récompenses. Une icône nouvelle s'ajoute dans `Icone.tsx`.

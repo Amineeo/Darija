@@ -29,9 +29,9 @@ export function decouperLigne(ligne: string, segments: readonly string[]): Morce
   return morceaux;
 }
 
-/** Espace insécable avant la ponctuation double : « ? » ne passe jamais seul à la ligne. */
+/** Apostrophe courbe, et espace insécable : « ? » ne passe jamais seul à la ligne. */
 export const typographier = (francais: string) =>
-  francais.replace(/ (?=[?!:;»])/g, '\u00a0').replace(/« /g, '«\u00a0');
+  francais.replace(/ (?=[?!:;»])/g, '\u00a0').replace(/« /g, '«\u00a0').replace(/(?<=\p{L})'(?=\p{L})/gu, '’');
 
 /**
  * Découpe une phrase française en mots numérotés à partir de 0. L'élision compte pour un mot

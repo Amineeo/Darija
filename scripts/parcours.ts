@@ -151,7 +151,7 @@ async function jouer(largeur: number, hauteur: number, theme: 'light' | 'dark', 
   async function derouler(rater: (s: Seance) => boolean, aChaque?: (s: Seance) => Promise<void>) {
     await page.waitForURL(/#\/seance$/);
     for (let pas = 0; pas < 120; pas++) {
-      await page.getByRole('progressbar').or(bouton(/^(Terminer|Plus tard)$/)).first().waitFor();
+      await page.getByRole('progressbar', { name: 'Avancement de la séance' }).or(bouton(/^(Terminer|Plus tard)$/)).first().waitFor();
       const s = await lireSeance(page);
       if (!s) throw new Error('séance perdue');
       if (s.position >= s.activites.length) return s;
@@ -160,7 +160,7 @@ async function jouer(largeur: number, hauteur: number, theme: 'light' | 'dark', 
       const ratable = a?.type === 'epreuve' && a.reprise === 0 && a.epreuve.forme.type !== 'relier' && a.epreuve.forme.type !== 'carte';
       await activite(s, ratable && rater(s));
       // L'écran suivant est affiché quand la barre a bougé.
-      await page.waitForFunction((n) => document.querySelector('[role=progressbar]')?.getAttribute('aria-valuenow') !== String(n) || [...document.querySelectorAll('button')].some((b) => b.textContent === 'Terminer' || b.textContent === 'Plus tard'), s.position);
+      await page.waitForFunction((n) => document.querySelector('[aria-label="Avancement de la séance"]')?.getAttribute('aria-valuenow') !== String(n) || [...document.querySelectorAll('button')].some((b) => b.textContent === 'Terminer' || b.textContent === 'Plus tard'), s.position);
     }
     throw new Error('séance sans fin');
   }
@@ -230,7 +230,7 @@ async function jouer(largeur: number, hauteur: number, theme: 'light' | 'dark', 
       await bouton('Reprendre ma séance').waitFor();
       await photo('accueil-reprise');
       await bouton('Reprendre ma séance').click();
-      await page.getByRole('progressbar').waitFor();
+      await page.getByRole('progressbar', { name: 'Avancement de la séance' }).waitFor();
       const apres = await lireSeance(page);
       if (apres?.position !== s.position || apres.id !== s.id) signaler('la séance ne reprend pas à la même question');
     });
@@ -257,6 +257,13 @@ async function jouer(largeur: number, hauteur: number, theme: 'light' | 'dark', 
   await photo('fin-rattrapage');
   await bouton('Terminer').click();
   await page.waitForURL(/#\/unite\//);
+  // Une seconde série si la première n'a pas tout couvert.
+  await bouton('Passer le bilan').or(bouton('Revoir mes erreurs')).first().waitFor();
+  if (await bouton('Revoir mes erreurs').count()) {
+    await bouton('Revoir mes erreurs').click();
+    await derouler(() => false);
+    await bouton('Terminer').click();
+  }
   await bouton('Passer le bilan').waitFor();
   await photo('unite-bilan-a-refaire');
   await bouton('Passer le bilan').click();
@@ -284,6 +291,8 @@ async function jouer(largeur: number, hauteur: number, theme: 'light' | 'dark', 
   await bouton('Commencer').click();
   await derouler((s) => s.position < 3);
   await photo('fin-atelier');
+  await bouton('Terminer').click();
+  await page.waitForURL(/#\/atelier$/);
 
   /** Révisions, quelques jours plus tard : cartes et exercices tirés du contenu connu. */
   let revisions = 0;

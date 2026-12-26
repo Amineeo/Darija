@@ -65,7 +65,7 @@ export function ResultatBilan({ seance, onSeance }: { seance: Seance; onSeance: 
             !reussi
               ? 'Il faut 16 sur 20 pour ouvrir l’unité suivante. Revois d’abord ce qui a été raté, puis retente : les questions changeront.'
               : premiere && suivante
-                ? suivante.statut === 'planifiee' ? `Prochaine unité : ${suivante.titre}. Elle est encore en préparation.` : `Unité ouverte : ${suivante.titre}.`
+                ? `${suivante.statut === 'planifiee' ? `Prochaine unité : ${suivante.titre}. Elle est encore en préparation.` : `Unité ouverte : ${suivante.titre}.`}${situation ? ' Il te reste aussi le défi final.' : ''}`
                 : situation ? 'Il te reste le défi final, si tu ne l’as pas encore joué.' : 'Unité acquise.',
           )}
         </p>

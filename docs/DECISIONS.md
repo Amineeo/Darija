@@ -84,3 +84,23 @@ Elles priment sur `SPEC.md` en cas d'écart.
 | Combo, niveaux et quêtes reportés aux Phases 4 et 8 | ils supposent plusieurs unités |
 | La publication refait tous les contrôles avant de mettre en ligne | un défaut bloque la mise en ligne |
 | Version 1 de la base figée dès la première mise en ligne | ensuite, toute évolution passe par une migration |
+
+## Phase 4
+
+| Décision | Raison |
+|---|---|
+| Pas de version 2 de la base ; tables `unites` et `maitrise` jamais créées | **écart avec l'architecture validée** : déblocage et maîtrise se recalculent depuis le journal ; aucune migration à risquer |
+| Deux événements nouveaux, `test` et `situation` ; sauvegarde en version 2 | une ancienne application doit refuser un fichier qu'elle ne comprend pas ; la version 1 reste lue |
+| Ordre : leçons, bilan, défi final | le bilan ouvre la suite, le défi conclut ; le défi ne bloque pas l'unité suivante |
+| Mise en situation jouée dès la Phase 4, comme défi final | **avancée depuis la Phase 6** : la condition de sortie exige un défi jouable |
+| Bilan : 4 questions par compétence, sans carte, sans indice ni reprise ; note arrondie vers le bas | 15,8 ne doit jamais s'afficher 16 |
+| « Je connais déjà » = le bilan lui-même ; les mots dispensés entrent en révision au rythme du quota | une seule épreuve à maintenir, pas d'avalanche de cartes |
+| « Revoir mes erreurs » jusqu'à avoir tout réussi, puis « Passer le bilan » ; le bilan reste accessible à tout moment | guider sans enfermer |
+| Rappel après 2 erreurs de même nature, sauf vocabulaire, bilan et chrono | un mot oublié n'appelle pas une règle ; la question revient déjà en fin de séance |
+| Pas d'explication quand la faute n'est pas reconnue avec certitude | mieux vaut se taire que se tromper |
+| Atelier limité aux verbes, temps et personnes déjà étudiés, et aux formes enregistrées | aucune forme calculée, donc aucune forme inventée |
+| Défi d'une minute : seul le temps de réponse compte, la correction arrête le chrono | lire l'explication ne coûte rien |
+| Une association note chaque mot séparément, et seulement ceux qui sont dus | une paire fausse ne pénalise pas les autres |
+| Notion maîtrisée : 85 % sur 3 jours différents, dont une production | section 7 ; les cinq degrés des mots viennent en Phase 8 |
+| Quêtes tirées du jour et de l'état de la veille | stables dans la journée, identiques après une restauration ; pas de récompense avant la Phase 8 |
+| Une leçon refaite rapporte 1 point par étape | refaire est utile, mais ne doit pas être le moyen le plus rapide de gagner des points |

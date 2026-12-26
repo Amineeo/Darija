@@ -37,7 +37,8 @@
 @media print {
   :root, :root[data-theme] { color-scheme: light; }
   html, body { background: none; }
-  .fiche { break-inside: avoid; }
+  .fiche, main section > * { break-inside: avoid; }
+  main section > :first-child { break-after: avoid; }
 }
 
 @keyframes pose { from { transform: scale(0.4); opacity: 0; } }

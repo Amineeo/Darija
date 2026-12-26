@@ -1,5 +1,8 @@
-import type { EntreeCurriculum, Evenement, TestFait } from '../schemas/index.ts';
+import type { ElementRef, EntreeCurriculum, Evenement, TestFait } from '../schemas/index.ts';
 import { estFaite, estOuverte, estReussi, type Avancement, type Contenu, type LeconSituee } from './contenu.ts';
+import { reponsesActives } from './journal.ts';
+import { cleElement } from './planificateur.ts';
+import { reussie } from './recompenses.ts';
 
 /** `ouverte` : accessible, mais ce n'est pas là que se trouve la suite. */
 export type EtatUnite = 'terminee' | 'encours' | 'ouverte' | 'verrouillee' | 'avenir';
@@ -46,8 +49,14 @@ export function etapeFinale(u: UniteSuivie | undefined): 'bilan' | 'defi' | null
 }
 
 export const testsDe = (journal: readonly Evenement[], unite_id: string): TestFait[] => journal.flatMap((e) => (e.type === 'test' && e.unite_id === unite_id ? [e] : []));
-/** Dernier bilan, s'il a été manqué et qu'aucun autre n'a réussi. */
-export function bilanARattraper(journal: readonly Evenement[], unite_id: string): TestFait | null {
+/** Éléments ratés au dernier bilan manqué, et pas réussis depuis. Vide : l'heure est à un nouvel essai. */
+export function erreursARevoir(journal: readonly Evenement[], unite_id: string): ElementRef[] {
   const tests = testsDe(journal, unite_id);
-  return tests.some(estReussi) ? null : (tests.at(-1) ?? null);
+  const dernier = tests.at(-1);
+  if (!dernier || tests.some(estReussi)) return [];
+  const reponses = reponsesActives(journal);
+  const debut = journal.indexOf(dernier);
+  const reussis = new Set(reponses.filter((r) => journal.indexOf(r) > debut && reussie(r)).flatMap((r) => r.effets.map((e) => cleElement(e.element))));
+  const rates = reponses.filter((r) => r.seance_id === dernier.seance_id && !reussie(r)).flatMap((r) => r.effets.map((e) => e.element));
+  return [...new Map(rates.map((e) => [cleElement(e), e])).values()].filter((e) => !reussis.has(cleElement(e)));
 }

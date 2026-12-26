@@ -8,7 +8,7 @@ import { composerBilan, noteSur20, QUESTIONS_BILAN } from '../src/domaine/bilan.
 import { avancement, connus, elementsDispenses, estOuverte, estReussi, motsJusqua, prochaineLecon } from '../src/domaine/contenu.ts';
 import { creerHasard } from '../src/domaine/hasard.ts';
 import { rejouer } from '../src/domaine/journal.ts';
-import { etapeFinale, suivreUnites } from '../src/domaine/parcours.ts';
+import { erreursARevoir, etapeFinale, suivreUnites } from '../src/domaine/parcours.ts';
 import { lireSauvegarde } from '../src/domaine/sauvegarde.ts';
 import { estFinie, type Seance } from '../src/domaine/seance.ts';
 import { BaseDarija } from '../src/donnees/base.ts';
@@ -115,9 +115,16 @@ describe('bilan et déblocage', () => {
     let a = avancement(await lireJournal(base));
     expect(estOuverte(contenu, a, DEUX)).toBe(false);
 
-    const cible = non(await commencerRattrapage(base, t.ctx, contenu, UNITE));
+    let cible = non(await commencerRattrapage(base, t.ctx, contenu, UNITE));
     const rates = new Set((await lireJournal(base)).flatMap((e) => (e.type === 'reponse' ? e.effets.filter((x) => x.resultat === 'faux').map((x) => x.element.id) : [])));
     for (const x of cible.activites) if (x.type === 'epreuve') expect(x.epreuve.elements.some((e) => rates.has(e.id))).toBe(true);
+
+    // Une fois tout réussi, l'heure est à un nouvel essai.
+    for (let i = 0; i < 6 && erreursARevoir(await lireJournal(base), UNITE).length > 0; i++) {
+      cible = non(await commencerRattrapage(base, t.ctx, contenu, UNITE));
+      while (!estFinie(cible)) cible = (await repondre(base, t.ctx, cible, donnee(cible, 'exact'), contenu)).seance;
+    }
+    expect(erreursARevoir(await lireJournal(base), UNITE)).toEqual([]);
 
     t.avancer(30);
     const cles = (s: Seance) => s.activites.flatMap((x) => (x.type === 'epreuve' ? [`${x.epreuve.phrase_id}|${x.epreuve.exercice}`] : []));

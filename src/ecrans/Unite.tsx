@@ -1,7 +1,7 @@
 import { useEffect, useState } from 'react';
 import { ecrireNote, noteSur20 } from '../domaine/bilan.ts';
 import { estFaite, type LeconSituee } from '../domaine/contenu.ts';
-import { bilanARattraper, testsDe } from '../domaine/parcours.ts';
+import { erreursARevoir, testsDe } from '../domaine/parcours.ts';
 import { typographier } from '../domaine/phrase.ts';
 import { lireJournal } from '../donnees/progression.ts';
 import { commencerBilan, commencerDefi, commencerRattrapage, commencerSeance, lireSituation, type Situation } from '../donnees/seances.ts';
@@ -46,7 +46,7 @@ export function Unite({ id }: { id: string }) {
   const { s, journal } = lu;
   const tests = testsDe(journal, id);
   const meilleure = Math.max(...tests.map(noteSur20));
-  const aRattraper = bilanARattraper(journal, id);
+  const aRattraper = erreursARevoir(journal, id).length > 0;
   const culture = contenu.presentations.get(id)?.note_culturelle;
   const situation = contenu.situations.get(id);
   const accessible = u.etat !== 'avenir' && u.etat !== 'verrouillee';

@@ -5,7 +5,7 @@ import { secondesParRevision, type FileDuJour } from '../domaine/file.ts';
 import { creerHasard } from '../domaine/hasard.ts';
 import { reponsesActives, type ReponseDonnee } from '../domaine/journal.ts';
 import type { Matiere } from '../domaine/matiere.ts';
-import { bilanARattraper, etapeFinale, suivreUnites, uniteCourante, type UniteSuivie } from '../domaine/parcours.ts';
+import { erreursARevoir, etapeFinale, suivreUnites, uniteCourante, type UniteSuivie } from '../domaine/parcours.ts';
 import { cleElement } from '../domaine/planificateur.ts';
 import { quetes, type Quetes } from '../domaine/quetes.ts';
 import { bilanSeance, motsDecouverts, points, reussie, serie, total, type BilanSeance, type Serie } from '../domaine/recompenses.ts';
@@ -162,9 +162,7 @@ const EXERCICES_RATTRAPAGE = 12;
 export async function commencerRattrapage(base: BaseDarija, ctx: Contexte, contenu: Contenu, unite_id: string): Promise<Seance | null> {
   const debut = ctx.maintenant();
   const journal = await lireJournal(base);
-  const test = bilanARattraper(journal, unite_id);
-  const rates = reponsesActives(journal).filter((r) => test && r.seance_id === test.seance_id && !reussie(r)).flatMap((r) => r.effets.map((e) => e.element));
-  const elements = [...new Map(rates.map((e) => [cleElement(e), e])).values()].filter((e) => disponible(contenu, e));
+  const elements = erreursARevoir(journal, unite_id).filter((e) => disponible(contenu, e));
   // Le bilan a montré toute l'unité, même à qui n'en a pas suivi les leçons.
   const vus = new Set([...connus(contenu, avancement(journal)), ...motsJusqua(contenu, unite_id)]);
   const activites = composerCiblee(contenu, vus, elements, EXERCICES_RATTRAPAGE, await lirePassees(base, elements), creerHasard(Date.parse(debut)));

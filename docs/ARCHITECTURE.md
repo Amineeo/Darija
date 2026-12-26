@@ -28,9 +28,9 @@ journal → cartes, maîtrise, points, série, badges
 | `copies_securite` | id | date | copie avant restauration |
 | `seances` | id | – | séance en cours, une au plus, hors sauvegarde |
 
-À ajouter avec leur fonction : `unites`, `maitrise` (Phase 4), `enregistrements` (Phase 7), `bilans` (Phase 8).
+À ajouter avec leur fonction : `enregistrements` (Phase 7), `bilans` (Phase 8). Déblocage, maîtrise et quêtes n'ont pas de table : ils se recalculent.
 
-Événements du journal : réponse, annulation, réglages, étape de leçon, signalement ; puis test d'unité et dépense. Forme exacte : `src/schemas/progression.ts`.
+Événements du journal : réponse, annulation, réglages, étape de leçon, signalement, test d'unité, mise en situation ; puis dépense. Forme exacte : `src/schemas/progression.ts`.
 
 ## Révision (Phase 2)
 
@@ -59,3 +59,17 @@ journal → cartes, maîtrise, points, série, badges
 | `src/ecrans/` | `Aujourdhui`, `Seance` (avec `lecon`, `epreuves`), `Moi`, `Donnees` |
 
 `npm run parcours` joue l'unité entière dans Chromium, coupe le réseau en pleine séance et contrôle chaque écran.
+
+## Parcours et exercices (Phase 4)
+
+| Fichier de `src/domaine/` | Rôle |
+|---|---|
+| `parcours.ts` | état de chaque unité, dernière étape, erreurs à revoir |
+| `bilan.ts` | tirage des 20 questions, note |
+| `atelier.ts` | formes étudiées → exercices de conjugaison |
+| `diagnostic.ts` | réponse fausse → nature de l'erreur et explication, ou rien |
+| `maitrise.ts`, `quetes.ts` | recalculés depuis le journal |
+| `natures.ts`, `grammaire.ts` | noms et définitions en français |
+
+Bilan, défi, atelier et rattrapage sont des séances : même table, même reprise, champ `genre`.
+Écrans : `Parcours`, `Unite`, `Atelier`, `Cahier`, `Bilan`, `Scene`.

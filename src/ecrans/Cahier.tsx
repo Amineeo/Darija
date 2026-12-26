@@ -75,7 +75,7 @@ export function Cahier() {
                   {formes.map((f) => (
                     <div key={`${f.personne}${f.polarite}`} className="flex min-h-14 flex-wrap items-center justify-between gap-x-3">
                       <dt className="text-petit text-doux">{NOMS_PERSONNES[f.personne]}{f.polarite === 'negatif' ? ', négatif' : ''}</dt>
-                      <dd><Forme forme={f} /></dd>
+                      <dd className="ml-auto"><Forme forme={f} /></dd>
                     </div>
                   ))}
                 </dl>
