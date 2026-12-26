@@ -7,5 +7,5 @@ export default ts.config(
   js.configs.recommended,
   ...ts.configs.strict,
   reactHooks.configs.flat.recommended,
-  { files: ['**/*.{ts,tsx}'], rules: { 'no-undef': 'off' } },
+  { files: ['**/*.{ts,tsx}'], rules: { 'no-undef': 'off', '@typescript-eslint/no-unused-vars': ['error', { ignoreRestSiblings: true }] } },
 );

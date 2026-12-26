@@ -1,5 +1,5 @@
 import type { ReactNode } from 'react';
-import type { Segment } from '../../schemas/index.ts';
+import type { Resultat, Segment } from '../../schemas/index.ts';
 import { Bouton, BoutonIcone } from './Bouton.tsx';
 import { Icone } from './Icone.tsx';
 import { NOMS_NATURES } from './Phrase.tsx';
@@ -33,7 +33,6 @@ export function FicheMot({ segment, onFermer, ...reste }: { segment: Segment; on
   );
 }
 
-export type Resultat = 'exact' | 'variante' | 'presque' | 'faux';
 const TITRES: Record<Resultat, string> = {
   exact: 'Exact',
   variante: 'Exact, autre écriture',
