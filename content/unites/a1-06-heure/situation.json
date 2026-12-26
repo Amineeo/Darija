@@ -1,0 +1,1561 @@
+{
+  "id": "a1-06-situation",
+  "titre": "Un ami très occupé",
+  "mission": "Tu veux voir Youssef cette semaine. Trouve un jour, une heure et un lieu.",
+  "depart": "debut",
+  "noeuds": [
+    {
+      "id": "debut",
+      "personnage": "Youssef",
+      "replique": {
+        "arabe": "سلام! لاباس؟",
+        "latin": "salam! labas?",
+        "francais": "Bonjour ! Ça va ?",
+        "audio": null,
+        "segments": [
+          {
+            "arabe": "سلام",
+            "latin": "salam",
+            "mot_id": "a1-01-salam",
+            "nature": "expression",
+            "glose": "salut",
+            "francais_indices": [
+              0
+            ]
+          },
+          {
+            "arabe": "لاباس",
+            "latin": "labas",
+            "mot_id": "a1-01-labas",
+            "nature": "expression",
+            "glose": "ça va",
+            "francais_indices": [
+              1,
+              2
+            ]
+          }
+        ]
+      },
+      "choix": [
+        {
+          "phrase": {
+            "arabe": "لاباس! واش نتا مسالي غدا فالعشية؟",
+            "latin": "labas! wach nta msali ghedda fl3chiya?",
+            "francais": "Ça va ! Est-ce que tu es disponible demain en fin d’après-midi ?",
+            "audio": null,
+            "segments": [
+              {
+                "arabe": "لاباس",
+                "latin": "labas",
+                "mot_id": "a1-01-labas",
+                "nature": "expression",
+                "glose": "ça va",
+                "francais_indices": [
+                  0,
+                  1
+                ]
+              },
+              {
+                "arabe": "واش",
+                "latin": "wach",
+                "mot_id": "a1-01-wach",
+                "nature": "interrogatif",
+                "glose": "est-ce que",
+                "francais_indices": [
+                  2,
+                  3
+                ]
+              },
+              {
+                "arabe": "نتا",
+                "latin": "nta",
+                "mot_id": "a1-01-nta",
+                "nature": "pronom",
+                "glose": "toi, à un homme",
+                "francais_indices": [
+                  4,
+                  5
+                ]
+              },
+              {
+                "arabe": "مسالي",
+                "latin": "msali",
+                "mot_id": "a1-06-msali",
+                "nature": "adjectif",
+                "glose": "disponible",
+                "francais_indices": [
+                  6
+                ]
+              },
+              {
+                "arabe": "غدا",
+                "latin": "ghedda",
+                "mot_id": "a1-06-ghedda",
+                "nature": "adverbe",
+                "glose": "demain",
+                "francais_indices": [
+                  7
+                ]
+              },
+              {
+                "arabe": "فالعشية",
+                "latin": "fl3chiya",
+                "mot_id": "a1-06-3chiya",
+                "nature": "nom",
+                "parties": [
+                  {
+                    "latin": "f",
+                    "arabe": "ف",
+                    "role": "preposition",
+                    "nature": "preposition",
+                    "francais_indices": [
+                      8
+                    ]
+                  },
+                  {
+                    "latin": "l",
+                    "arabe": "ال",
+                    "role": "article"
+                  },
+                  {
+                    "latin": "3chiya",
+                    "arabe": "عشية",
+                    "role": "radical"
+                  }
+                ],
+                "glose": "en fin d’après-midi",
+                "francais_indices": [
+                  8,
+                  9,
+                  10,
+                  11
+                ]
+              }
+            ]
+          },
+          "suivant": "occupe"
+        },
+        {
+          "phrase": {
+            "arabe": "لاباس! أجي دابا للبحر!",
+            "latin": "labas! aji daba llb7er!",
+            "francais": "Ça va ! Viens maintenant à la plage !",
+            "audio": null,
+            "segments": [
+              {
+                "arabe": "لاباس",
+                "latin": "labas",
+                "mot_id": "a1-01-labas",
+                "nature": "expression",
+                "glose": "ça va",
+                "francais_indices": [
+                  0,
+                  1
+                ]
+              },
+              {
+                "arabe": "أجي",
+                "latin": "aji",
+                "mot_id": "a1-05-ja",
+                "nature": "verbe",
+                "parties": [
+                  {
+                    "latin": "aji",
+                    "arabe": "أجي",
+                    "role": "radical"
+                  }
+                ],
+                "glose": "viens",
+                "francais_indices": [
+                  2
+                ]
+              },
+              {
+                "arabe": "دابا",
+                "latin": "daba",
+                "mot_id": "a1-02-daba",
+                "nature": "adverbe",
+                "glose": "maintenant",
+                "francais_indices": [
+                  3
+                ]
+              },
+              {
+                "arabe": "للبحر",
+                "latin": "llb7er",
+                "mot_id": "a1-05-l",
+                "nature": "preposition",
+                "parties": [
+                  {
+                    "latin": "l",
+                    "arabe": "ل",
+                    "role": "preposition"
+                  },
+                  {
+                    "latin": "l",
+                    "arabe": "ل",
+                    "role": "article"
+                  },
+                  {
+                    "latin": "b7er",
+                    "arabe": "بحر",
+                    "role": "radical",
+                    "nature": "nom"
+                  }
+                ],
+                "glose": "à la mer, à la plage",
+                "francais_indices": [
+                  4,
+                  5,
+                  6
+                ]
+              }
+            ]
+          },
+          "suivant": "travail"
+        }
+      ],
+      "fin": null
+    },
+    {
+      "id": "travail",
+      "personnage": "Youssef",
+      "replique": {
+        "arabe": "دابا؟ لا، أنا فالخدمة!",
+        "latin": "daba? lla, ana fl5edma!",
+        "francais": "Maintenant ? Non, je suis au travail !",
+        "audio": null,
+        "segments": [
+          {
+            "arabe": "دابا",
+            "latin": "daba",
+            "mot_id": "a1-02-daba",
+            "nature": "adverbe",
+            "glose": "maintenant",
+            "francais_indices": [
+              0
+            ]
+          },
+          {
+            "arabe": "لا",
+            "latin": "lla",
+            "mot_id": "a1-01-lla",
+            "nature": "expression",
+            "glose": "non",
+            "francais_indices": [
+              1
+            ]
+          },
+          {
+            "arabe": "أنا",
+            "latin": "ana",
+            "mot_id": "a1-01-ana",
+            "nature": "pronom",
+            "glose": "moi, je",
+            "francais_indices": [
+              2,
+              3
+            ]
+          },
+          {
+            "arabe": "فالخدمة",
+            "latin": "fl5edma",
+            "mot_id": null,
+            "nature": "nom",
+            "parties": [
+              {
+                "latin": "f",
+                "arabe": "ف",
+                "role": "preposition",
+                "nature": "preposition",
+                "francais_indices": [
+                  4
+                ]
+              },
+              {
+                "latin": "l",
+                "arabe": "ال",
+                "role": "article"
+              },
+              {
+                "latin": "5edma",
+                "arabe": "خدمة",
+                "role": "radical"
+              }
+            ],
+            "glose": "au travail",
+            "francais_indices": [
+              4,
+              5
+            ]
+          }
+        ]
+      },
+      "choix": [
+        {
+          "phrase": {
+            "arabe": "سمح ليا! واش نتا مسالي غدا؟",
+            "latin": "sm7 liya! wach nta msali ghedda?",
+            "francais": "Pardon ! Est-ce que tu es disponible demain ?",
+            "audio": null,
+            "segments": [
+              {
+                "arabe": "سمح ليا",
+                "latin": "sm7 liya",
+                "mot_id": null,
+                "nature": "expression",
+                "glose": "pardon, à un homme",
+                "francais_indices": [
+                  0
+                ]
+              },
+              {
+                "arabe": "واش",
+                "latin": "wach",
+                "mot_id": "a1-01-wach",
+                "nature": "interrogatif",
+                "glose": "est-ce que",
+                "francais_indices": [
+                  1,
+                  2
+                ]
+              },
+              {
+                "arabe": "نتا",
+                "latin": "nta",
+                "mot_id": "a1-01-nta",
+                "nature": "pronom",
+                "glose": "toi, à un homme",
+                "francais_indices": [
+                  3,
+                  4
+                ]
+              },
+              {
+                "arabe": "مسالي",
+                "latin": "msali",
+                "mot_id": "a1-06-msali",
+                "nature": "adjectif",
+                "glose": "disponible",
+                "francais_indices": [
+                  5
+                ]
+              },
+              {
+                "arabe": "غدا",
+                "latin": "ghedda",
+                "mot_id": "a1-06-ghedda",
+                "nature": "adverbe",
+                "glose": "demain",
+                "francais_indices": [
+                  6
+                ]
+              }
+            ]
+          },
+          "suivant": "occupe"
+        },
+        {
+          "phrase": {
+            "arabe": "واخا، بسلامة.",
+            "latin": "wa5a, bslama.",
+            "francais": "D’accord, au revoir.",
+            "audio": null,
+            "segments": [
+              {
+                "arabe": "واخا",
+                "latin": "wa5a",
+                "mot_id": "a1-03-wa5a",
+                "nature": "expression",
+                "glose": "d’accord",
+                "francais_indices": [
+                  0,
+                  1
+                ]
+              },
+              {
+                "arabe": "بسلامة",
+                "latin": "bslama",
+                "mot_id": "a1-01-bslama",
+                "nature": "expression",
+                "glose": "au revoir",
+                "francais_indices": [
+                  2,
+                  3
+                ]
+              }
+            ]
+          },
+          "suivant": "fin-seche"
+        }
+      ],
+      "fin": null
+    },
+    {
+      "id": "occupe",
+      "personnage": "Youssef",
+      "replique": {
+        "arabe": "غدا أنا مشغول، حيت عندي رانديفو مع الطبيب.",
+        "latin": "ghedda ana mechghoul, 7it 3endi randivou m3a TTbib.",
+        "francais": "Demain, je suis occupé, parce que j’ai rendez-vous avec le médecin.",
+        "audio": null,
+        "segments": [
+          {
+            "arabe": "غدا",
+            "latin": "ghedda",
+            "mot_id": "a1-06-ghedda",
+            "nature": "adverbe",
+            "glose": "demain",
+            "francais_indices": [
+              0
+            ]
+          },
+          {
+            "arabe": "أنا",
+            "latin": "ana",
+            "mot_id": "a1-01-ana",
+            "nature": "pronom",
+            "glose": "moi, je",
+            "francais_indices": [
+              1,
+              2
+            ]
+          },
+          {
+            "arabe": "مشغول",
+            "latin": "mechghoul",
+            "mot_id": "a1-06-mechghoul",
+            "nature": "adjectif",
+            "glose": "occupé",
+            "francais_indices": [
+              3
+            ]
+          },
+          {
+            "arabe": "حيت",
+            "latin": "7it",
+            "mot_id": "a1-06-7it",
+            "nature": "connecteur",
+            "glose": "parce que",
+            "francais_indices": [
+              4,
+              5
+            ]
+          },
+          {
+            "arabe": "عندي",
+            "latin": "3endi",
+            "mot_id": "a1-02-3endi",
+            "nature": "expression",
+            "parties": [
+              {
+                "latin": "3end",
+                "arabe": "عند",
+                "role": "radical"
+              },
+              {
+                "latin": "i",
+                "arabe": "ي",
+                "role": "pronom"
+              }
+            ],
+            "glose": "j’ai",
+            "francais_indices": [
+              6,
+              7
+            ]
+          },
+          {
+            "arabe": "رانديفو",
+            "latin": "randivou",
+            "mot_id": "a1-06-randivou",
+            "nature": "nom",
+            "glose": "rendez-vous",
+            "francais_indices": [
+              8
+            ]
+          },
+          {
+            "arabe": "مع",
+            "latin": "m3a",
+            "mot_id": "a1-02-m3a",
+            "nature": "preposition",
+            "glose": "avec",
+            "francais_indices": [
+              9
+            ]
+          },
+          {
+            "arabe": "الطبيب",
+            "latin": "TTbib",
+            "mot_id": "a1-02-tbib",
+            "nature": "nom",
+            "parties": [
+              {
+                "latin": "T",
+                "arabe": "ال",
+                "role": "article"
+              },
+              {
+                "latin": "Tbib",
+                "arabe": "طبيب",
+                "role": "radical"
+              }
+            ],
+            "glose": "le médecin",
+            "francais_indices": [
+              10,
+              11
+            ]
+          }
+        ]
+      },
+      "choix": [
+        {
+          "phrase": {
+            "arabe": "واخا. و نهار السبت، إمتا كتسالي؟",
+            "latin": "wa5a. w nhar ssebt, imta katsali?",
+            "francais": "D’accord. Et samedi, quand finis-tu ?",
+            "audio": null,
+            "segments": [
+              {
+                "arabe": "واخا",
+                "latin": "wa5a",
+                "mot_id": "a1-03-wa5a",
+                "nature": "expression",
+                "glose": "d’accord",
+                "francais_indices": [
+                  0,
+                  1
+                ]
+              },
+              {
+                "arabe": "و",
+                "latin": "w",
+                "mot_id": "a1-01-w",
+                "nature": "connecteur",
+                "glose": "et",
+                "francais_indices": [
+                  2
+                ]
+              },
+              {
+                "arabe": "نهار",
+                "latin": "nhar",
+                "mot_id": "a1-06-nhar",
+                "nature": "nom",
+                "glose": "jour",
+                "francais_indices": [
+                  3
+                ]
+              },
+              {
+                "arabe": "السبت",
+                "latin": "ssebt",
+                "mot_id": "a1-06-sebt",
+                "nature": "nom",
+                "parties": [
+                  {
+                    "latin": "s",
+                    "arabe": "ال",
+                    "role": "article"
+                  },
+                  {
+                    "latin": "sebt",
+                    "arabe": "سبت",
+                    "role": "radical"
+                  }
+                ],
+                "glose": "samedi",
+                "francais_indices": [
+                  3
+                ]
+              },
+              {
+                "arabe": "إمتا",
+                "latin": "imta",
+                "mot_id": "a1-06-imta",
+                "nature": "interrogatif",
+                "glose": "quand",
+                "francais_indices": [
+                  4
+                ]
+              },
+              {
+                "arabe": "كتسالي",
+                "latin": "katsali",
+                "mot_id": "a1-06-sala",
+                "nature": "verbe",
+                "parties": [
+                  {
+                    "latin": "kat",
+                    "arabe": "كت",
+                    "role": "prefixe"
+                  },
+                  {
+                    "latin": "sali",
+                    "arabe": "سالي",
+                    "role": "radical"
+                  }
+                ],
+                "glose": "tu finis",
+                "francais_indices": [
+                  5
+                ]
+              }
+            ]
+          },
+          "suivant": "heure"
+        },
+        {
+          "phrase": {
+            "arabe": "علاش نتا ديما مشغول؟",
+            "latin": "3lach nta dima mechghoul?",
+            "francais": "Pourquoi es-tu tout le temps occupé ?",
+            "audio": null,
+            "segments": [
+              {
+                "arabe": "علاش",
+                "latin": "3lach",
+                "mot_id": "a1-06-3lach",
+                "nature": "interrogatif",
+                "glose": "pourquoi",
+                "francais_indices": [
+                  0
+                ]
+              },
+              {
+                "arabe": "نتا",
+                "latin": "nta",
+                "mot_id": "a1-01-nta",
+                "nature": "pronom",
+                "glose": "toi, à un homme",
+                "francais_indices": [
+                  1
+                ]
+              },
+              {
+                "arabe": "ديما",
+                "latin": "dima",
+                "mot_id": "a1-02-dima",
+                "nature": "adverbe",
+                "glose": "tout le temps",
+                "francais_indices": [
+                  2,
+                  3,
+                  4
+                ]
+              },
+              {
+                "arabe": "مشغول",
+                "latin": "mechghoul",
+                "mot_id": "a1-06-mechghoul",
+                "nature": "adjectif",
+                "glose": "occupé",
+                "francais_indices": [
+                  5
+                ]
+              }
+            ]
+          },
+          "suivant": "reproche"
+        }
+      ],
+      "fin": null
+    },
+    {
+      "id": "reproche",
+      "personnage": "Youssef",
+      "replique": {
+        "arabe": "حيت عندي بزاف ديال الخدمة، أ خويا!",
+        "latin": "7it 3endi bezzaf dyal l5edma, a 5ouya!",
+        "francais": "Parce que j’ai beaucoup de travail, mon frère !",
+        "audio": null,
+        "segments": [
+          {
+            "arabe": "حيت",
+            "latin": "7it",
+            "mot_id": "a1-06-7it",
+            "nature": "connecteur",
+            "glose": "parce que",
+            "francais_indices": [
+              0,
+              1
+            ]
+          },
+          {
+            "arabe": "عندي",
+            "latin": "3endi",
+            "mot_id": "a1-02-3endi",
+            "nature": "expression",
+            "parties": [
+              {
+                "latin": "3end",
+                "arabe": "عند",
+                "role": "radical"
+              },
+              {
+                "latin": "i",
+                "arabe": "ي",
+                "role": "pronom"
+              }
+            ],
+            "glose": "j’ai",
+            "francais_indices": [
+              2,
+              3
+            ]
+          },
+          {
+            "arabe": "بزاف",
+            "latin": "bezzaf",
+            "mot_id": "a1-03-bezzaf",
+            "nature": "adverbe",
+            "glose": "beaucoup, très",
+            "francais_indices": [
+              4
+            ]
+          },
+          {
+            "arabe": "ديال",
+            "latin": "dyal",
+            "mot_id": "a1-02-dyal",
+            "nature": "preposition",
+            "glose": "de",
+            "francais_indices": [
+              5
+            ]
+          },
+          {
+            "arabe": "الخدمة",
+            "latin": "l5edma",
+            "mot_id": null,
+            "nature": "nom",
+            "parties": [
+              {
+                "latin": "l",
+                "arabe": "ال",
+                "role": "article"
+              },
+              {
+                "latin": "5edma",
+                "arabe": "خدمة",
+                "role": "radical"
+              }
+            ],
+            "glose": "le travail",
+            "francais_indices": [
+              6
+            ]
+          },
+          {
+            "arabe": "أ",
+            "latin": "a",
+            "mot_id": null,
+            "nature": "expression",
+            "glose": "ô, pour appeler",
+            "francais_indices": [
+              7,
+              8
+            ]
+          },
+          {
+            "arabe": "خويا",
+            "latin": "5ouya",
+            "mot_id": "a1-02-5ouya",
+            "nature": "nom",
+            "parties": [
+              {
+                "latin": "5ou",
+                "arabe": "خو",
+                "role": "radical"
+              },
+              {
+                "latin": "ya",
+                "arabe": "يا",
+                "role": "pronom",
+                "nature": "pronom"
+              }
+            ],
+            "glose": "mon frère",
+            "francais_indices": [
+              7,
+              8
+            ]
+          }
+        ]
+      },
+      "choix": [
+        {
+          "phrase": {
+            "arabe": "سمح ليا. و نهار السبت، إمتا كتسالي؟",
+            "latin": "sm7 liya. w nhar ssebt, imta katsali?",
+            "francais": "Pardon. Et samedi, quand finis-tu ?",
+            "audio": null,
+            "segments": [
+              {
+                "arabe": "سمح ليا",
+                "latin": "sm7 liya",
+                "mot_id": null,
+                "nature": "expression",
+                "glose": "pardon, à un homme",
+                "francais_indices": [
+                  0
+                ]
+              },
+              {
+                "arabe": "و",
+                "latin": "w",
+                "mot_id": "a1-01-w",
+                "nature": "connecteur",
+                "glose": "et",
+                "francais_indices": [
+                  1
+                ]
+              },
+              {
+                "arabe": "نهار",
+                "latin": "nhar",
+                "mot_id": "a1-06-nhar",
+                "nature": "nom",
+                "glose": "jour",
+                "francais_indices": [
+                  2
+                ]
+              },
+              {
+                "arabe": "السبت",
+                "latin": "ssebt",
+                "mot_id": "a1-06-sebt",
+                "nature": "nom",
+                "parties": [
+                  {
+                    "latin": "s",
+                    "arabe": "ال",
+                    "role": "article"
+                  },
+                  {
+                    "latin": "sebt",
+                    "arabe": "سبت",
+                    "role": "radical"
+                  }
+                ],
+                "glose": "samedi",
+                "francais_indices": [
+                  2
+                ]
+              },
+              {
+                "arabe": "إمتا",
+                "latin": "imta",
+                "mot_id": "a1-06-imta",
+                "nature": "interrogatif",
+                "glose": "quand",
+                "francais_indices": [
+                  3
+                ]
+              },
+              {
+                "arabe": "كتسالي",
+                "latin": "katsali",
+                "mot_id": "a1-06-sala",
+                "nature": "verbe",
+                "parties": [
+                  {
+                    "latin": "kat",
+                    "arabe": "كت",
+                    "role": "prefixe"
+                  },
+                  {
+                    "latin": "sali",
+                    "arabe": "سالي",
+                    "role": "radical"
+                  }
+                ],
+                "glose": "tu finis",
+                "francais_indices": [
+                  4
+                ]
+              }
+            ]
+          },
+          "suivant": "heure"
+        },
+        {
+          "phrase": {
+            "arabe": "صافي، بسلامة!",
+            "latin": "Safi, bslama!",
+            "francais": "C’est bon, au revoir !",
+            "audio": null,
+            "segments": [
+              {
+                "arabe": "صافي",
+                "latin": "Safi",
+                "mot_id": "a1-04-safi",
+                "nature": "expression",
+                "glose": "c’est bon, d’accord",
+                "francais_indices": [
+                  0,
+                  1,
+                  2
+                ]
+              },
+              {
+                "arabe": "بسلامة",
+                "latin": "bslama",
+                "mot_id": "a1-01-bslama",
+                "nature": "expression",
+                "glose": "au revoir",
+                "francais_indices": [
+                  3,
+                  4
+                ]
+              }
+            ]
+          },
+          "suivant": "fin-seche"
+        }
+      ],
+      "fin": null
+    },
+    {
+      "id": "heure",
+      "personnage": "Youssef",
+      "replique": {
+        "arabe": "نهار السبت، كنسالي مع الربعة.",
+        "latin": "nhar ssebt, kansali m3a rreb3a.",
+        "francais": "Le samedi, je finis à quatre heures.",
+        "audio": null,
+        "segments": [
+          {
+            "arabe": "نهار",
+            "latin": "nhar",
+            "mot_id": "a1-06-nhar",
+            "nature": "nom",
+            "glose": "jour",
+            "francais_indices": [
+              0,
+              1
+            ]
+          },
+          {
+            "arabe": "السبت",
+            "latin": "ssebt",
+            "mot_id": "a1-06-sebt",
+            "nature": "nom",
+            "parties": [
+              {
+                "latin": "s",
+                "arabe": "ال",
+                "role": "article"
+              },
+              {
+                "latin": "sebt",
+                "arabe": "سبت",
+                "role": "radical"
+              }
+            ],
+            "glose": "samedi",
+            "francais_indices": [
+              0,
+              1
+            ]
+          },
+          {
+            "arabe": "كنسالي",
+            "latin": "kansali",
+            "mot_id": "a1-06-sala",
+            "nature": "verbe",
+            "parties": [
+              {
+                "latin": "kan",
+                "arabe": "كن",
+                "role": "prefixe"
+              },
+              {
+                "latin": "sali",
+                "arabe": "سالي",
+                "role": "radical"
+              }
+            ],
+            "glose": "je finis",
+            "francais_indices": [
+              2,
+              3
+            ]
+          },
+          {
+            "arabe": "مع",
+            "latin": "m3a",
+            "mot_id": "a1-02-m3a",
+            "nature": "preposition",
+            "glose": "avec ; devant une heure : à",
+            "francais_indices": [
+              4
+            ]
+          },
+          {
+            "arabe": "الربعة",
+            "latin": "rreb3a",
+            "mot_id": "a1-04-reb3a",
+            "nature": "nombre",
+            "parties": [
+              {
+                "latin": "r",
+                "arabe": "ال",
+                "role": "article"
+              },
+              {
+                "latin": "reb3a",
+                "arabe": "ربعة",
+                "role": "radical"
+              }
+            ],
+            "glose": "quatre heures",
+            "francais_indices": [
+              5,
+              6
+            ]
+          }
+        ]
+      },
+      "choix": [
+        {
+          "phrase": {
+            "arabe": "مزيان! نتلاقاو مع الخمسة قدام السوق.",
+            "latin": "mezyan! ntla9aw m3a l5emsa 9eddam ssou9.",
+            "francais": "C’est bien ! On se retrouve à cinq heures devant le souk.",
+            "audio": null,
+            "segments": [
+              {
+                "arabe": "مزيان",
+                "latin": "mezyan",
+                "mot_id": "a1-01-mezyan",
+                "nature": "adverbe",
+                "glose": "bien",
+                "francais_indices": [
+                  0,
+                  1,
+                  2
+                ]
+              },
+              {
+                "arabe": "نتلاقاو",
+                "latin": "ntla9aw",
+                "mot_id": "a1-06-tla9a",
+                "nature": "verbe",
+                "parties": [
+                  {
+                    "latin": "n",
+                    "arabe": "ن",
+                    "role": "prefixe"
+                  },
+                  {
+                    "latin": "tla9a",
+                    "arabe": "تلاقا",
+                    "role": "radical"
+                  },
+                  {
+                    "latin": "w",
+                    "arabe": "و",
+                    "role": "suffixe"
+                  }
+                ],
+                "glose": "se retrouver, avec « nous »",
+                "francais_indices": [
+                  3,
+                  4,
+                  5
+                ]
+              },
+              {
+                "arabe": "مع",
+                "latin": "m3a",
+                "mot_id": "a1-02-m3a",
+                "nature": "preposition",
+                "glose": "avec ; devant une heure : à",
+                "francais_indices": [
+                  6
+                ]
+              },
+              {
+                "arabe": "الخمسة",
+                "latin": "l5emsa",
+                "mot_id": "a1-04-5emsa",
+                "nature": "nombre",
+                "parties": [
+                  {
+                    "latin": "l",
+                    "arabe": "ال",
+                    "role": "article"
+                  },
+                  {
+                    "latin": "5emsa",
+                    "arabe": "خمسة",
+                    "role": "radical"
+                  }
+                ],
+                "glose": "cinq heures",
+                "francais_indices": [
+                  7,
+                  8
+                ]
+              },
+              {
+                "arabe": "قدام",
+                "latin": "9eddam",
+                "mot_id": "a1-05-9eddam",
+                "nature": "preposition",
+                "glose": "devant, en face de",
+                "francais_indices": [
+                  9
+                ]
+              },
+              {
+                "arabe": "السوق",
+                "latin": "ssou9",
+                "mot_id": "a1-04-sou9",
+                "nature": "nom",
+                "parties": [
+                  {
+                    "latin": "s",
+                    "arabe": "ال",
+                    "role": "article"
+                  },
+                  {
+                    "latin": "sou9",
+                    "arabe": "سوق",
+                    "role": "radical"
+                  }
+                ],
+                "glose": "le souk",
+                "francais_indices": [
+                  10,
+                  11
+                ]
+              }
+            ]
+          },
+          "suivant": "fin-reussie"
+        },
+        {
+          "phrase": {
+            "arabe": "مزيان! نتلاقاو مع التلاتة قدام السوق.",
+            "latin": "mezyan! ntla9aw m3a ttlata 9eddam ssou9.",
+            "francais": "C’est bien ! On se retrouve à trois heures devant le souk.",
+            "audio": null,
+            "segments": [
+              {
+                "arabe": "مزيان",
+                "latin": "mezyan",
+                "mot_id": "a1-01-mezyan",
+                "nature": "adverbe",
+                "glose": "bien",
+                "francais_indices": [
+                  0,
+                  1,
+                  2
+                ]
+              },
+              {
+                "arabe": "نتلاقاو",
+                "latin": "ntla9aw",
+                "mot_id": "a1-06-tla9a",
+                "nature": "verbe",
+                "parties": [
+                  {
+                    "latin": "n",
+                    "arabe": "ن",
+                    "role": "prefixe"
+                  },
+                  {
+                    "latin": "tla9a",
+                    "arabe": "تلاقا",
+                    "role": "radical"
+                  },
+                  {
+                    "latin": "w",
+                    "arabe": "و",
+                    "role": "suffixe"
+                  }
+                ],
+                "glose": "se retrouver, avec « nous »",
+                "francais_indices": [
+                  3,
+                  4,
+                  5
+                ]
+              },
+              {
+                "arabe": "مع",
+                "latin": "m3a",
+                "mot_id": "a1-02-m3a",
+                "nature": "preposition",
+                "glose": "avec ; devant une heure : à",
+                "francais_indices": [
+                  6
+                ]
+              },
+              {
+                "arabe": "التلاتة",
+                "latin": "ttlata",
+                "mot_id": "a1-04-tlata",
+                "nature": "nombre",
+                "parties": [
+                  {
+                    "latin": "t",
+                    "arabe": "ال",
+                    "role": "article"
+                  },
+                  {
+                    "latin": "tlata",
+                    "arabe": "تلاتة",
+                    "role": "radical"
+                  }
+                ],
+                "glose": "trois heures",
+                "francais_indices": [
+                  7,
+                  8
+                ]
+              },
+              {
+                "arabe": "قدام",
+                "latin": "9eddam",
+                "mot_id": "a1-05-9eddam",
+                "nature": "preposition",
+                "glose": "devant, en face de",
+                "francais_indices": [
+                  9
+                ]
+              },
+              {
+                "arabe": "السوق",
+                "latin": "ssou9",
+                "mot_id": "a1-04-sou9",
+                "nature": "nom",
+                "parties": [
+                  {
+                    "latin": "s",
+                    "arabe": "ال",
+                    "role": "article"
+                  },
+                  {
+                    "latin": "sou9",
+                    "arabe": "سوق",
+                    "role": "radical"
+                  }
+                ],
+                "glose": "le souk",
+                "francais_indices": [
+                  10,
+                  11
+                ]
+              }
+            ]
+          },
+          "suivant": "fin-tot"
+        }
+      ],
+      "fin": null
+    },
+    {
+      "id": "fin-reussie",
+      "personnage": "Youssef",
+      "replique": {
+        "arabe": "واخا! نهار السبت، مع الخمسة، قدام السوق. بسلامة!",
+        "latin": "wa5a! nhar ssebt, m3a l5emsa, 9eddam ssou9. bslama!",
+        "francais": "D’accord ! Samedi, à cinq heures, devant le souk. Au revoir !",
+        "audio": null,
+        "segments": [
+          {
+            "arabe": "واخا",
+            "latin": "wa5a",
+            "mot_id": "a1-03-wa5a",
+            "nature": "expression",
+            "glose": "d’accord",
+            "francais_indices": [
+              0,
+              1
+            ]
+          },
+          {
+            "arabe": "نهار",
+            "latin": "nhar",
+            "mot_id": "a1-06-nhar",
+            "nature": "nom",
+            "glose": "jour",
+            "francais_indices": [
+              2
+            ]
+          },
+          {
+            "arabe": "السبت",
+            "latin": "ssebt",
+            "mot_id": "a1-06-sebt",
+            "nature": "nom",
+            "parties": [
+              {
+                "latin": "s",
+                "arabe": "ال",
+                "role": "article"
+              },
+              {
+                "latin": "sebt",
+                "arabe": "سبت",
+                "role": "radical"
+              }
+            ],
+            "glose": "samedi",
+            "francais_indices": [
+              2
+            ]
+          },
+          {
+            "arabe": "مع",
+            "latin": "m3a",
+            "mot_id": "a1-02-m3a",
+            "nature": "preposition",
+            "glose": "avec ; devant une heure : à",
+            "francais_indices": [
+              3
+            ]
+          },
+          {
+            "arabe": "الخمسة",
+            "latin": "l5emsa",
+            "mot_id": "a1-04-5emsa",
+            "nature": "nombre",
+            "parties": [
+              {
+                "latin": "l",
+                "arabe": "ال",
+                "role": "article"
+              },
+              {
+                "latin": "5emsa",
+                "arabe": "خمسة",
+                "role": "radical"
+              }
+            ],
+            "glose": "cinq heures",
+            "francais_indices": [
+              4,
+              5
+            ]
+          },
+          {
+            "arabe": "قدام",
+            "latin": "9eddam",
+            "mot_id": "a1-05-9eddam",
+            "nature": "preposition",
+            "glose": "devant, en face de",
+            "francais_indices": [
+              6
+            ]
+          },
+          {
+            "arabe": "السوق",
+            "latin": "ssou9",
+            "mot_id": "a1-04-sou9",
+            "nature": "nom",
+            "parties": [
+              {
+                "latin": "s",
+                "arabe": "ال",
+                "role": "article"
+              },
+              {
+                "latin": "sou9",
+                "arabe": "سوق",
+                "role": "radical"
+              }
+            ],
+            "glose": "le souk",
+            "francais_indices": [
+              7,
+              8
+            ]
+          },
+          {
+            "arabe": "بسلامة",
+            "latin": "bslama",
+            "mot_id": "a1-01-bslama",
+            "nature": "expression",
+            "glose": "au revoir",
+            "francais_indices": [
+              9,
+              10
+            ]
+          }
+        ]
+      },
+      "choix": [],
+      "fin": {
+        "type": "reussie",
+        "explication": "Tu as trouvé un jour, une heure et un lieu qui conviennent à Youssef."
+      }
+    },
+    {
+      "id": "fin-tot",
+      "personnage": "Youssef",
+      "replique": {
+        "arabe": "مع التلاتة؟ لا! أنا كنسالي مع الربعة!",
+        "latin": "m3a ttlata? lla! ana kansali m3a rreb3a!",
+        "francais": "À trois heures ? Non ! Je finis à quatre heures !",
+        "audio": null,
+        "segments": [
+          {
+            "arabe": "مع",
+            "latin": "m3a",
+            "mot_id": "a1-02-m3a",
+            "nature": "preposition",
+            "glose": "avec ; devant une heure : à",
+            "francais_indices": [
+              0
+            ]
+          },
+          {
+            "arabe": "التلاتة",
+            "latin": "ttlata",
+            "mot_id": "a1-04-tlata",
+            "nature": "nombre",
+            "parties": [
+              {
+                "latin": "t",
+                "arabe": "ال",
+                "role": "article"
+              },
+              {
+                "latin": "tlata",
+                "arabe": "تلاتة",
+                "role": "radical"
+              }
+            ],
+            "glose": "trois heures",
+            "francais_indices": [
+              1,
+              2
+            ]
+          },
+          {
+            "arabe": "لا",
+            "latin": "lla",
+            "mot_id": "a1-01-lla",
+            "nature": "expression",
+            "glose": "non",
+            "francais_indices": [
+              3
+            ]
+          },
+          {
+            "arabe": "أنا",
+            "latin": "ana",
+            "mot_id": "a1-01-ana",
+            "nature": "pronom",
+            "glose": "moi, je",
+            "francais_indices": [
+              4,
+              5
+            ]
+          },
+          {
+            "arabe": "كنسالي",
+            "latin": "kansali",
+            "mot_id": "a1-06-sala",
+            "nature": "verbe",
+            "parties": [
+              {
+                "latin": "kan",
+                "arabe": "كن",
+                "role": "prefixe"
+              },
+              {
+                "latin": "sali",
+                "arabe": "سالي",
+                "role": "radical"
+              }
+            ],
+            "glose": "je finis",
+            "francais_indices": [
+              4,
+              5
+            ]
+          },
+          {
+            "arabe": "مع",
+            "latin": "m3a",
+            "mot_id": "a1-02-m3a",
+            "nature": "preposition",
+            "glose": "avec ; devant une heure : à",
+            "francais_indices": [
+              6
+            ]
+          },
+          {
+            "arabe": "الربعة",
+            "latin": "rreb3a",
+            "mot_id": "a1-04-reb3a",
+            "nature": "nombre",
+            "parties": [
+              {
+                "latin": "r",
+                "arabe": "ال",
+                "role": "article"
+              },
+              {
+                "latin": "reb3a",
+                "arabe": "ربعة",
+                "role": "radical"
+              }
+            ],
+            "glose": "quatre heures",
+            "francais_indices": [
+              7,
+              8
+            ]
+          }
+        ]
+      },
+      "choix": [],
+      "fin": {
+        "type": "maladroite",
+        "explication": "À trois heures, Youssef travaille encore. Il finit m3a rreb3a : propose une heure plus tardive."
+      }
+    },
+    {
+      "id": "fin-seche",
+      "personnage": "Youssef",
+      "replique": {
+        "arabe": "بسلامة!",
+        "latin": "bslama!",
+        "francais": "Au revoir !",
+        "audio": null,
+        "segments": [
+          {
+            "arabe": "بسلامة",
+            "latin": "bslama",
+            "mot_id": "a1-01-bslama",
+            "nature": "expression",
+            "glose": "au revoir",
+            "francais_indices": [
+              0,
+              1
+            ]
+          }
+        ]
+      },
+      "choix": [],
+      "fin": {
+        "type": "maladroite",
+        "explication": "Tu pars sans rendez-vous. Propose un autre jour : « w nhar ssebt? »."
+      }
+    }
+  ],
+  "source": {
+    "type": "modele",
+    "ref": null
+  },
+  "doute": null,
+  "review_status": "a_relire"
+}

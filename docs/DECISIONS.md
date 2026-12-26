@@ -165,3 +165,18 @@ Décision de l'utilisateur, 26 décembre 2026 : Phase 6 d'abord, puis unités 6 
 | Signalement possible sur un mot, un verbe ou une phrase identifiée ; pas sur les répliques des situations | elles n'ont pas d'identifiant propre |
 | La recherche couvre tout le contenu rédigé ; ce qui n'est pas étudié porte le numéro de son unité | c'est un dictionnaire, pas un exercice |
 | Notion « Prête à étudier » : unité ouverte et prérequis remplis | ne pas annoncer une leçon encore fermée |
+
+## Unité 6
+
+Plan accepté par l'utilisateur le 26 décembre 2026.
+
+| Décision | Raison |
+|---|---|
+| Deux notions ajoutées : `notion-moment` et `notion-heure` | dire le jour et dire l'heure demandent chacun une règle |
+| `imta` enseigné, `fou9ach` et `we9tach` en note et acceptés à la recherche | les trois se disent ; `imta` est le plus fréquent dans DODa |
+| « à cinq heures » : `m3a l5emsa` | forme de la source ; note : aussi « vers cinq heures » |
+| `llaroub` écrit avec `ou` | la translittération exclut `o` ; note sur « llarob » |
+| « Nous » arrive avec `ntla9aw` et `kantla9aw`, sans notion à part | indispensable pour un rendez-vous ; expliqué par la découverte de la leçon 5 |
+| `msali` traduit par « disponible » | « libre » est déjà `5awi`, pour un taxi ou une place |
+| `l5edma`, « le travail », glosé sans être un mot de l'unité | 30 mots déjà prévus au plan |
+| Le passé de `sala` et le futur ne sont pas enseignés | prévus en A2 |
