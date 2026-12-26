@@ -1,0 +1,4 @@
+#!/bin/sh
+# Contrôle complet avant chaque envoi : le hook Stop ne voit pas les changements déjà validés.
+[ -d node_modules ] || exit 0
+exec npm run --silent verifier
