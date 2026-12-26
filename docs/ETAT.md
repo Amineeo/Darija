@@ -59,7 +59,7 @@
   - défauts corrigés : liste dans `docs/RECETTE.md` ;
   - `TAILLE="Très grande"` devant `node scripts/parcours.ts` joue une unité avec ce réglage.
 
-- Unités 9 « Le corps et la santé » (29 mots, verbes `n3es`, `5da`, 54 exercices) et 10 « S'orienter en ville » (30 mots, verbes `3ref`, `sewwel`, 55 exercices), écrites le 26 décembre 2026, **sur la branche, en attente de l'accord de l'utilisateur pour fusionner** :
+- Unités 9 « Le corps et la santé » (29 mots, verbes `n3es`, `5da`, 54 exercices) et 10 « S'orienter en ville » (30 mots, verbes `3ref`, `sewwel`, 55 exercices), écrites le 26 décembre 2026, validées et fusionnées le même jour avec l'accord de l'utilisateur :
   - chacune : 3 fiches, 5 leçons, dialogue, texte, mise en situation, 30 et 34 enregistrements réels ;
   - contrôlées par `relecteur-darija`, puis de nouveau pour les exercices ; corrections faites ; choix dans `docs/DECISIONS.md` ;
   - `npm run parcours` joué en entier sur chacune.
