@@ -31,7 +31,7 @@ Les 23 critères de la section 18 de `SPEC.md`. « Navigateur » veut dire Chrom
 **Hors critères, non vérifié : la justesse du darija.** Aucun locuteur n'a relu le contenu ni écouté les enregistrements.
 
 ## Défauts trouvés et corrigés
-- Accueil lent à la première ouverture : il s'affiche maintenant avant le reste du contenu.
+- Accueil lent à la première ouverture : il s'affiche maintenant avant le reste du contenu. Contrepartie, mesurée avec 2 138 réponses et un processeur ralenti quatre fois, application déjà installée : accueil en 1,1 s comme avant, mais première question en 2,9 s au lieu de 2,4 s si l'on touche « Commencer » aussitôt.
 - Les leçons sur la négation ne l'encadraient pas en vue « Essentiel ».
 - « il n'y a pas » s'affichait en quatre petits cadres au lieu d'un.
 - En taille « Très grande », les touches « 3 7 9 5 ch gh » dépassaient de l'écran.
