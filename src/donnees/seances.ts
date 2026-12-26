@@ -1,14 +1,18 @@
-import { avancement, connus, disponible, elementsLecon, etapesRestantes, prochaineLecon, type Avancement, type Contenu, type LeconSituee } from '../domaine/contenu.ts';
+import { composerAtelier, MS_DEFI, type ChoixAtelier } from '../domaine/atelier.ts';
+import { clesBilan, composerBilan, detailler } from '../domaine/bilan.ts';
+import { avancement, connus, disponible, elementsDispenses, elementsLecon, etapesRestantes, motsJusqua, prochaineLecon, type Avancement, type Contenu, type LeconSituee } from '../domaine/contenu.ts';
 import { secondesParRevision, type FileDuJour } from '../domaine/file.ts';
 import { creerHasard } from '../domaine/hasard.ts';
-import type { ReponseDonnee } from '../domaine/journal.ts';
+import { reponsesActives, type ReponseDonnee } from '../domaine/journal.ts';
 import type { Matiere } from '../domaine/matiere.ts';
+import { erreursARevoir, etapeFinale, suivreUnites, uniteCourante, type UniteSuivie } from '../domaine/parcours.ts';
 import { cleElement } from '../domaine/planificateur.ts';
-import { bilanSeance, motsDecouverts, points, serie, total, type BilanSeance, type Serie } from '../domaine/recompenses.ts';
-import { avancer, composerActivites, VERSION_SEANCE, type Repere, type Seance } from '../domaine/seance.ts';
+import { quetes, type Quetes } from '../domaine/quetes.ts';
+import { bilanSeance, motsDecouverts, points, reussie, serie, total, type BilanSeance, type Serie } from '../domaine/recompenses.ts';
+import { avancer, chronometrer, composerActivites, composerCiblee, pardonner, remedier, VERSION_SEANCE, type Activite, type Repere, type Seance } from '../domaine/seance.ts';
 import { jourEtude } from '../domaine/temps.ts';
 import { sauvegardeConseillee } from '../domaine/sauvegarde.ts';
-import { DUREE_ETAPE_MAX_MS, type Evenement, type Reglages, type Reponse } from '../schemas/index.ts';
+import { DUREE_ETAPE_MAX_MS, DUREE_SITUATION_MAX_MS, type ElementRef, type Reglages, type Reponse, type TestFait } from '../schemas/index.ts';
 import { versLigne, type BaseDarija } from './base.ts';
 import type { Contexte } from './contexte.ts';
 import { annulerDerniereReponse, enregistrerReponse, lireFile, lireJournal, lireReglages, matieresPassees } from './progression.ts';
@@ -38,18 +42,27 @@ export interface Situation {
   motsDuJour: number;
   elements: number;
   sauvegarde: boolean;
+  unites: UniteSuivie[];
+  /** Unité affichée : celle de la leçon suivante, sinon la plus avancée. */
+  unite: UniteSuivie | undefined;
+  /** Ce qui reste quand les leçons de l'unité sont faites. */
+  finale: 'bilan' | 'defi' | null;
+  /** Éléments qu'une séance proposerait de réviser. */
+  dues: number;
+  dispenses: ReadonlySet<string>;
+  quetes: Quetes;
 }
-
-const etapesDe = (journal: readonly Evenement[]) => avancement(journal.flatMap((e) => (e.type === 'etape' ? [e] : [])));
 
 export async function lireSituation(base: BaseDarija, ctx: Contexte, contenu: Contenu): Promise<Situation> {
   const [journal, reglages, enCours, elements, derniere] = await Promise.all([
     lireJournal(base), lireReglages(base), seanceEnCours(base), base.elements.count(), base.reglages.get('derniere_sauvegarde'),
   ]);
-  const a = etapesDe(journal);
+  const a = avancement(journal);
   const lecon = prochaineLecon(contenu, a);
+  const dispensees = elementsDispenses(contenu, a);
+  const dispenses = new Set(dispensees.map(cleElement));
   const file = await lireFile(base, ctx, {
-    aDecouvrir: lecon ? elementsLecon(contenu, lecon.lecon) : [],
+    aDecouvrir: [...dispensees, ...(lecon ? elementsLecon(contenu, lecon.lecon) : [])],
     disponible: (e) => disponible(contenu, e),
   });
   const jour = jourEtude(ctx.maintenant(), ctx.fuseau());
@@ -57,46 +70,161 @@ export async function lireSituation(base: BaseDarija, ctx: Contexte, contenu: Co
   const commencee = lecon !== null && a.etapes.has(lecon.lecon.id);
   // Une leçon ne se coupe pas en deux jours pour un mot de trop : la première du jour passe toujours.
   const quota = motsDuJour === 0 ? reglages.nouveaux_par_jour > 0 : motsDuJour + (lecon?.lecon.nouveaux.length ?? 0) <= reglages.nouveaux_par_jour;
-  const unite = lecon?.unite.id ?? contenu.lecons.at(-1)?.unite.id;
+  const unites = suivreUnites(contenu, a);
+  const courante = lecon?.unite ?? uniteCourante(contenu, a);
+  const unite = unites.find((u) => u.entree.id === courante?.id);
   const depuis = derniere?.cle === 'derniere_sauvegarde' ? derniere.valeur : '';
   return {
     reglages, enCours, file, lecon, commencee, avancement: a, motsDuJour, elements,
     permise: lecon !== null && (commencee || (quota && file.suspension?.raison !== 'retard')),
-    terminees: contenu.lecons.filter((l) => l.unite.id === unite && a.terminees.has(l.lecon.id)).length,
+    terminees: unite?.faites ?? 0,
+    unites, unite, dispenses,
+    finale: lecon ? null : etapeFinale(unite),
+    dues: file.apprentissage.length + file.revisions.length + file.nouveaux.filter((e) => e.variante === 'fr_dar' || dispenses.has(cleElement(e))).length,
+    quetes: quetes(journal, jour, contenu),
     serie: serie(journal, jour),
     points: total(points(journal)),
     sauvegarde: sauvegardeConseillee(journal.filter((e) => e.instant > depuis)),
   };
 }
 
-/** Prépare et enregistre une séance. `continuer` : l'utilisateur demande la leçon suivante au-delà du quota. */
-export async function commencerSeance(base: BaseDarija, ctx: Contexte, contenu: Contenu, choix: { minutes: number; continuer?: boolean }): Promise<Seance | null> {
-  const s = await lireSituation(base, ctx, contenu);
-  const suivis = (await base.elements.toArray()).filter((x) => disponible(contenu, x.element));
-  const candidats = [...s.file.apprentissage, ...s.file.revisions].map((x) => x.element).concat(s.file.nouveaux);
-  const passees = new Map<string, Matiere[]>();
-  for (const e of candidats.length > 0 ? candidats : suivis.map((x) => x.element)) passees.set(cleElement(e), await matieresPassees(base, e));
-  const recentes = await base.journal.orderBy('rang').reverse().limit(200).toArray();
-  const debut = ctx.maintenant();
-  const activites = composerActivites({
-    contenu,
-    connus: connus(contenu, s.avancement),
-    file: s.file,
-    suivis,
-    lecon: s.lecon && (s.permise || choix.continuer) ? { situee: s.lecon, restantes: etapesRestantes(s.lecon.lecon, s.avancement) } : null,
-    minutes: choix.minutes,
-    secondes: secondesParRevision(recentes),
-    silencieux: s.reglages.silencieux,
-    passees: (cle) => passees.get(cle) ?? [],
-    hasard: creerHasard(Date.parse(debut)),
-  });
-  if (activites.length === 0) return null;
-  const seance: Seance = { id: ctx.nouvelId(), version: VERSION_SEANCE, debut, minutes: choix.minutes, activites, position: 0, ms_ecrans: 0 };
+/** Remplace la séance en cours : ses réponses et ses étapes sont déjà dans le journal. */
+async function ouvrir(base: BaseDarija, ctx: Contexte, plus: Pick<Seance, 'debut' | 'activites'> & Partial<Seance>): Promise<Seance | null> {
+  if (plus.activites.length === 0) return null;
+  const seance: Seance = { id: ctx.nouvelId(), version: VERSION_SEANCE, minutes: 0, position: 0, ms_ecrans: 0, ...plus };
   await base.transaction('rw', base.seances, async () => {
     await base.seances.clear();
     await base.seances.add(seance);
   });
   return seance;
+}
+
+const lirePassees = async (base: BaseDarija, elements: readonly ElementRef[]) => {
+  const passees = new Map<string, Matiere[]>();
+  for (const e of elements) passees.set(cleElement(e), await matieresPassees(base, e));
+  return (cle: string) => passees.get(cle) ?? [];
+};
+
+/** Prépare et enregistre une séance. `lecon_id` : reprendre une leçon déjà faite. `continuer` : l'utilisateur demande la leçon suivante au-delà du quota. */
+export async function commencerSeance(base: BaseDarija, ctx: Contexte, contenu: Contenu, choix: { minutes: number; continuer?: boolean; lecon_id?: string }): Promise<Seance | null> {
+  const s = await lireSituation(base, ctx, contenu);
+  const suivis = (await base.elements.toArray()).filter((x) => disponible(contenu, x.element));
+  const candidats = [...s.file.apprentissage, ...s.file.revisions].map((x) => x.element).concat(s.file.nouveaux);
+  const passees = await lirePassees(base, candidats.length > 0 ? candidats : suivis.map((x) => x.element));
+  const refaite = contenu.lecons.find((l) => l.lecon.id === choix.lecon_id);
+  const recentes = await base.journal.orderBy('rang').reverse().limit(200).toArray();
+  const debut = ctx.maintenant();
+  const situee = refaite ?? (s.permise || choix.continuer ? s.lecon : null);
+  const activites = composerActivites({
+    contenu,
+    connus: connus(contenu, s.avancement),
+    file: s.file,
+    suivis,
+    lecon: situee && { situee, restantes: refaite ? refaite.lecon.etapes.map((etape, rang) => ({ etape, rang })) : etapesRestantes(situee.lecon, s.avancement) },
+    dispenses: s.dispenses,
+    minutes: choix.minutes,
+    secondes: secondesParRevision(recentes),
+    silencieux: s.reglages.silencieux,
+    passees,
+    hasard: creerHasard(Date.parse(debut)),
+  });
+  return ouvrir(base, ctx, { debut, minutes: choix.minutes, activites });
+}
+
+const simple = (epreuve: Extract<Activite, { type: 'epreuve' }>['epreuve']): Activite => ({ type: 'epreuve', epreuve, repere: null, reprise: 0 });
+
+/** Bilan noté sur 20. Chaque tentative tire d'autres questions que la précédente. */
+export async function commencerBilan(base: BaseDarija, ctx: Contexte, contenu: Contenu, unite_id: string): Promise<Seance | null> {
+  const debut = ctx.maintenant();
+  const journal = await lireJournal(base);
+  const dernier = journal.findLast((e) => e.type === 'test' && e.unite_id === unite_id);
+  const vues = clesBilan(reponsesActives(journal).filter((r) => dernier?.type === 'test' && r.seance_id === dernier.seance_id));
+  const questions = composerBilan(contenu, unite_id, creerHasard(Date.parse(debut)), vues);
+  return ouvrir(base, ctx, { debut, genre: 'bilan', unite_id, activites: questions.map(({ epreuve, competence }) => ({ type: 'epreuve', epreuve, repere: null, reprise: 0, competence })) });
+}
+
+/** Défi final : la mise en situation de l'unité, jouée réplique par réplique. */
+export async function commencerDefi(base: BaseDarija, ctx: Contexte, contenu: Contenu, unite_id: string): Promise<Seance | null> {
+  const situation = contenu.situations.get(unite_id);
+  if (!situation) return null;
+  return ouvrir(base, ctx, { debut: ctx.maintenant(), genre: 'defi', unite_id, activites: [{ type: 'scene', repere: null, unite_id, noeud: situation.depart, choix: null }] });
+}
+
+export async function commencerAtelier(base: BaseDarija, ctx: Contexte, contenu: Contenu, choix: ChoixAtelier): Promise<Seance | null> {
+  const debut = ctx.maintenant();
+  const a = avancement(await lireJournal(base));
+  const activites = composerAtelier(contenu, connus(contenu, a), choix, creerHasard(Date.parse(debut))).map(simple);
+  return ouvrir(base, ctx, { debut, genre: 'atelier', activites, ...(choix.defi ? { chrono: { limite_ms: MS_DEFI, ecoule_ms: 0 } } : {}) });
+}
+
+const EXERCICES_RATTRAPAGE = 12;
+/** Après un bilan manqué : ce qui a été raté, avec d'autres phrases. */
+export async function commencerRattrapage(base: BaseDarija, ctx: Contexte, contenu: Contenu, unite_id: string): Promise<Seance | null> {
+  const debut = ctx.maintenant();
+  const journal = await lireJournal(base);
+  const elements = erreursARevoir(journal, unite_id).filter((e) => disponible(contenu, e));
+  // Le bilan a montré toute l'unité, même à qui n'en a pas suivi les leçons.
+  const vus = new Set([...connus(contenu, avancement(journal)), ...motsJusqua(contenu, unite_id)]);
+  const activites = composerCiblee(contenu, vus, elements, EXERCICES_RATTRAPAGE, await lirePassees(base, elements), creerHasard(Date.parse(debut)));
+  return ouvrir(base, ctx, { debut, genre: 'ciblee', unite_id, activites });
+}
+
+/** Répond dans une mise en situation : la réplique suivante s'ajoute à la séance. */
+export async function choisirReplique(base: BaseDarija, contenu: Contenu, s: Seance, choix: number, duree_ms: number): Promise<Seance> {
+  const a = s.activites[s.position];
+  if (a?.type !== 'scene') return s;
+  const suivant = contenu.situations.get(a.unite_id)?.noeuds.find((n) => n.id === a.noeud)?.choix[choix]?.suivant;
+  if (suivant === undefined) return s;
+  const suite: Seance = {
+    ...s,
+    position: s.position + 1,
+    ms_ecrans: s.ms_ecrans + Math.min(DUREE_ETAPE_MAX_MS, Math.max(0, duree_ms)),
+    activites: [...s.activites.slice(0, s.position), { ...a, choix }, { type: 'scene', repere: null, unite_id: a.unite_id, noeud: suivant, choix: null }],
+  };
+  await base.seances.put(suite);
+  return suite;
+}
+
+/** Note la fin atteinte et referme le défi. Rejouer un défi terminé n'écrit rien de plus. */
+export async function terminerDefi(base: BaseDarija, ctx: Contexte, contenu: Contenu, s: Seance): Promise<void> {
+  const a = s.activites[s.position];
+  const situation = a?.type === 'scene' ? contenu.situations.get(a.unite_id) : undefined;
+  const noeud = a?.type === 'scene' ? situation?.noeuds.find((n) => n.id === a.noeud) : undefined;
+  if (!situation || !noeud?.fin) return;
+  const { fin } = noeud;
+  await base.transaction('rw', base.seances, base.journal, async () => {
+    // Un double toucher retrouve une séance déjà refermée.
+    if (!(await base.seances.get(s.id))) return;
+    await base.journal.add(versLigne({
+      type: 'situation', id: ctx.nouvelId(), instant: ctx.maintenant(), fuseau: ctx.fuseau(), seance_id: s.id, situation_id: situation.id, fin: noeud.id,
+      reussie: fin.type === 'reussie', duree_ms: Math.min(DUREE_SITUATION_MAX_MS, Math.round(s.ms_ecrans)),
+    }));
+    await base.seances.clear();
+  });
+}
+
+/**
+ * Note un bilan terminé, une seule fois : rouvrir l'écran de résultat retrouve la même note.
+ * L'entrée porte un identifiant tiré de la séance, que le journal refuserait en double.
+ */
+export async function terminerBilan(base: BaseDarija, ctx: Contexte, s: Seance): Promise<{ test: TestFait; premiere: boolean }> {
+  const id = `bilan-${s.id}`;
+  return base.transaction('rw', base.journal, async () => {
+    const journal = await lireJournal(base);
+    const autres = avancement(journal.filter((e) => e.id !== id));
+    const deja = journal.find((e) => e.id === id);
+    const unite_id = s.unite_id ?? '';
+    const premiere = !autres.reussies.has(unite_id);
+    if (deja?.type === 'test') return { test: deja, premiere };
+    const justes = reponsesActives(journal).filter((r) => r.seance_id === s.id).map(reussie);
+    const test: TestFait = {
+      type: 'test', id, instant: ctx.maintenant(), fuseau: ctx.fuseau(), seance_id: s.id, unite_id,
+      justes: justes.filter(Boolean).length, total: s.activites.length,
+      details: detailler(s.activites.map((a) => (a.type === 'epreuve' ? a.competence : undefined)), justes),
+    };
+    await base.journal.add(versLigne(test));
+    return { test, premiere };
+  });
 }
 
 /** Termine l'étape si `repere` le demande, puis enregistre la nouvelle position. */
@@ -122,12 +250,18 @@ export async function passerEcran(base: BaseDarija, ctx: Contexte, s: Seance, du
 }
 
 /** Réponse, cartes et position dans la séance : tout est écrit d'un bloc, avant l'affichage de la correction. */
-export async function repondre(base: BaseDarija, ctx: Contexte, s: Seance, donnee: Omit<ReponseDonnee, 'seance_id'>): Promise<{ seance: Seance; reponse: Reponse }> {
+export async function repondre(base: BaseDarija, ctx: Contexte, s: Seance, donnee: Omit<ReponseDonnee, 'seance_id'>, contenu?: Contenu): Promise<{ seance: Seance; reponse: Reponse }> {
   const reussi = donnee.elements.every((e) => e.resultat === 'exact' || e.resultat === 'variante');
   const a = s.activites[s.position];
   return base.transaction('rw', base.seances, base.journal, base.elements, base.reglages, async () => {
     const reponse = await enregistrerReponse(base, ctx, { ...donnee, seance_id: s.id });
-    return { reponse, seance: await enregistrerPosition(base, ctx, avancer(s, reussi), a?.repere ?? null) };
+    let suite: Seance = { ...chronometrer(avancer(s, reussi), donnee.duree_ms), combo: reussi ? (s.combo ?? 0) + 1 : 0 };
+    if (!reussi && contenu && a?.type === 'epreuve' && a.reprise === 0) {
+      const nature = donnee.elements.find((e) => e.nature_erreur !== null)?.nature_erreur ?? null;
+      const appris = connus(contenu, avancement(await lireJournal(base)));
+      suite = remedier(suite, a.epreuve, nature, contenu, appris, creerHasard(Date.parse(reponse.instant)));
+    }
+    return { reponse, seance: await enregistrerPosition(base, ctx, suite, a?.repere ?? null) };
   });
 }
 
@@ -138,15 +272,14 @@ export async function contester(base: BaseDarija, ctx: Contexte, s: Seance, donn
     if (!annulee) return s;
     await enregistrerReponse(base, ctx, { ...donnee, seance_id: s.id, elements: donnee.elements.map((e) => ({ ...e, resultat: 'variante', nature_erreur: null })) });
     await base.journal.add(versLigne({ type: 'signalement', id: ctx.nouvelId(), instant: ctx.maintenant(), fuseau: ctx.fuseau(), reponse_id: annulee.id }));
-    const derniere = s.activites.at(-1);
-    const reprise = derniere?.type === 'epreuve' && derniere.reprise > 0 && derniere.epreuve.phrase_id === donnee.phrase_id;
-    const seance = reprise ? { ...s, activites: s.activites.slice(0, -1) } : s;
+    const seance = pardonner(s, donnee.phrase_id, donnee.elements.find((e) => e.nature_erreur !== null)?.nature_erreur ?? null);
     await base.seances.put(seance);
     return seance;
   });
 }
 
-export async function lireBilan(base: BaseDarija, ctx: Contexte, s: Seance): Promise<{ bilan: BilanSeance; serie: Serie }> {
+export async function lireBilan(base: BaseDarija, ctx: Contexte, contenu: Contenu, s: Seance): Promise<{ bilan: BilanSeance; serie: Serie; quetes: Quetes }> {
   const journal = await lireJournal(base);
-  return { bilan: bilanSeance(journal, s.id), serie: serie(journal, jourEtude(ctx.maintenant(), ctx.fuseau())) };
+  const jour = jourEtude(ctx.maintenant(), ctx.fuseau());
+  return { bilan: bilanSeance(journal, s.id), serie: serie(journal, jour), quetes: quetes(journal, jour, contenu) };
 }

@@ -6,7 +6,7 @@ import { Bouton, BoutonIcone } from '../ui/composants/Bouton.tsx';
 import { Annonce, FicheMot, PanneauCorrection } from '../ui/composants/Panneaux.tsx';
 import { Bulle, ChoixVue, Legende, NonRelu, PhraseColoree, type Vue } from '../ui/composants/Phrase.tsx';
 import { Etoiles, Quete, Releve, Serie } from '../ui/composants/Progres.tsx';
-import { ChampTexte, Choix, Interrupteur, Segments } from '../ui/composants/Saisies.tsx';
+import { ChampTexte, Choix, Interrupteur, Pastilles, Segments } from '../ui/composants/Saisies.tsx';
 import { BarreProgression, Carte, Chemin, Encadre, Etat, Navigation, type Onglet } from '../ui/composants/Structure.tsx';
 import { BandeauZellige, Zellige } from '../ui/composants/Zellige.tsx';
 
@@ -35,6 +35,7 @@ function Cas({ nom, children }: { nom: string; children: ReactNode }) {
 /** Catalogue de tous les composants dans tous leurs états. */
 export function Composants() {
   const [duree, setDuree] = useState(10);
+  const [types, setTypes] = useState<readonly string[]>(['completer']);
   const [silence, setSilence] = useState(true);
   const [saisie, setSaisie] = useState('');
   const [vue, setVue] = useState<Vue>('essentiel');
@@ -84,6 +85,7 @@ export function Composants() {
 
       <Section titre="Choix et saisie">
         <Segments nom="Durée" valeur={duree} onChange={setDuree} options={[3, 5, 10, 15].map((v) => ({ valeur: v, texte: `${v} min` }))} />
+        <Pastilles nom="Exercices" valeurs={types} onChange={setTypes} options={[{ valeur: 'completer', texte: 'Compléter une phrase' }, { valeur: 'personne', texte: 'Changer de personne' }]} />
         <Interrupteur nom="Mode silencieux" detail="Sans son ni micro" actif={silence} onChange={setSilence} />
         <ChampTexte libelle="Ta réponse" aide="En lettres latines ou arabes" valeur={saisie} onChange={setSaisie} />
         <ChampTexte libelle="Nom du fichier" erreur="Ce fichier n’est pas une sauvegarde Darija" valeur="photo.jpg" onChange={rien} />
@@ -122,6 +124,7 @@ export function Composants() {
         {exercice && (
           <>
             <Cas nom="Exact"><PanneauCorrection place="flux" resultat="exact" explication="Le verbe prend la forme courte." onContinuer={rien} /></Cas>
+            <Cas nom="Exact, suite de bonnes réponses"><PanneauCorrection place="flux" resultat="exact" combo={5} onContinuer={rien} /></Cas>
             <Cas nom="Exact, autre écriture"><PanneauCorrection place="flux" resultat="variante" explication="Dans l’application, ce mot s’écrit autrement." onContinuer={rien} /></Cas>
             <Cas nom="Presque"><PanneauCorrection place="flux" resultat="presque" explication="Une consonne double a été oubliée." onContinuer={rien} onContester={rien}><PhraseColoree phrase={exercice} vue="essentiel" /></PanneauCorrection></Cas>
             <Cas nom="À revoir"><PanneauCorrection place="flux" resultat="faux" explication="Ce verbe est au passé. Ici, il faut la forme courte." onContinuer={rien} onContester={rien}><PhraseColoree phrase={exercice} vue="essentiel" /></PanneauCorrection></Cas>
@@ -136,6 +139,7 @@ export function Composants() {
           unites={[
             { id: '1', nom: 'Saluer', note: '5 étoiles', etat: 'terminee', carreaux: 8 },
             { id: '2', nom: 'Au café', note: 'Leçon 2 sur 5', etat: 'encours', carreaux: 3 },
+            { id: '5', nom: 'La famille', note: 'Leçon 1 sur 5', etat: 'ouverte', carreaux: 0 },
             { id: '3', nom: 'Le souk', note: 'Après « Au café »', etat: 'verrouillee', carreaux: 0 },
             { id: '4', nom: 'L’heure', note: 'À venir', etat: 'avenir', carreaux: 0 },
           ]}

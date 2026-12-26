@@ -27,6 +27,13 @@ import coche from '@phosphor-icons/core/regular/check.svg?raw';
 import effacer from '@phosphor-icons/core/regular/backspace.svg?raw';
 import indice from '@phosphor-icons/core/regular/lightbulb.svg?raw';
 import points from '@phosphor-icons/core/regular/lightning.svg?raw';
+import retour from '@phosphor-icons/core/regular/arrow-left.svg?raw';
+import precedent from '@phosphor-icons/core/regular/caret-left.svg?raw';
+import suivant from '@phosphor-icons/core/regular/caret-right.svg?raw';
+import imprimer from '@phosphor-icons/core/regular/printer.svg?raw';
+import chrono from '@phosphor-icons/core/regular/timer.svg?raw';
+import bilan from '@phosphor-icons/core/regular/exam.svg?raw';
+import defi from '@phosphor-icons/core/regular/chats-circle.svg?raw';
 import accueilPlein from '@phosphor-icons/core/fill/house-simple-fill.svg?raw';
 import parcoursPlein from '@phosphor-icons/core/fill/path-fill.svg?raw';
 import lirePlein from '@phosphor-icons/core/fill/book-open-fill.svg?raw';
@@ -37,7 +44,7 @@ import justePlein from '@phosphor-icons/core/fill/check-circle-fill.svg?raw';
 import pointsPlein from '@phosphor-icons/core/fill/lightning-fill.svg?raw';
 import revoirPlein from '@phosphor-icons/core/fill/info-fill.svg?raw';
 
-const CONTOURS = { accueil, parcours, lire, moi, fermer, juste, revoir, serie, quete, silence, cahier, conjugaison, legende, traduire, verrou, etoile, reviser, signaler, horsligne, erreur, chargement, maj, son, chercher, coche, effacer, indice, points } as const;
+const CONTOURS = { accueil, parcours, lire, moi, fermer, juste, revoir, serie, quete, silence, cahier, conjugaison, legende, traduire, verrou, etoile, reviser, signaler, horsligne, erreur, chargement, maj, son, chercher, coche, effacer, indice, points, retour, precedent, suivant, imprimer, chrono, bilan, defi } as const;
 const PLEINES: Partial<Record<NomIcone, string>> = {
   accueil: accueilPlein,
   parcours: parcoursPlein,

@@ -1,5 +1,6 @@
 import { useEffect, useId, useMemo, useRef, useState } from 'react';
 import { comparerReponse, EXPLICATIONS } from '../domaine/comparer.ts';
+import { DEFINITIONS } from '../domaine/grammaire.ts';
 import { cleJetons, formesConnues, type Epreuve, type Forme } from '../domaine/epreuves.ts';
 import { apercu, cleElement, libelleDelai, NOMS_NOTES, NOTES } from '../domaine/planificateur.ts';
 import { typographier } from '../domaine/phrase.ts';
@@ -7,7 +8,7 @@ import type { EtatCarte, Note, Resultat } from '../schemas/index.ts';
 import { Bouton } from '../ui/composants/Bouton.tsx';
 import { Icone } from '../ui/composants/Icone.tsx';
 import { PhraseColoree } from '../ui/composants/Phrase.tsx';
-import { ChampTexte, Choix } from '../ui/composants/Saisies.tsx';
+import { ChampTexte, CHOIX, Choix } from '../ui/composants/Saisies.tsx';
 import { Carte } from '../ui/composants/Structure.tsx';
 import { useOutils } from '../ui/contexte.ts';
 
@@ -28,6 +29,8 @@ interface Props<T extends Forme['type']> {
   forme: Extract<Forme, { type: T }>;
   corrigee: boolean;
   onReponse: (r: Reponse) => void;
+  /** Un bilan se passe sans indice. */
+  sansIndice?: boolean;
 }
 
 function Consigne({ epreuve }: { epreuve: Epreuve }) {
@@ -106,7 +109,7 @@ function JeuOrdre({ epreuve, forme, corrigee, onReponse }: Props<'ordre'>) {
 
 const TOUCHES = ['3', '7', '9', '5', 'ch', 'gh'];
 
-function JeuEcrire({ epreuve, forme, corrigee, onReponse }: Props<'ecrire'>) {
+function JeuEcrire({ epreuve, forme, corrigee, onReponse, sansIndice = false }: Props<'ecrire'>) {
   const { contenu, reglages } = useOutils();
   const [saisie, setSaisie] = useState('');
   const [indice, setIndice] = useState(false);
@@ -158,7 +161,7 @@ function JeuEcrire({ epreuve, forme, corrigee, onReponse }: Props<'ecrire'>) {
       {/* Sous le champ, et non en bas d'écran : le clavier ne le cache pas. */}
       <button type="submit" hidden aria-hidden="true" tabIndex={-1} />
       <Bouton disabled={saisie.trim() === '' || corrigee} onClick={valider}>Vérifier</Bouton>
-      <Bouton variante="discret" icone="indice" disabled={indice || corrigee} onClick={() => setIndice(true)}>Voir un indice</Bouton>
+      {!sansIndice && <Bouton variante="discret" icone="indice" disabled={indice || corrigee} onClick={() => setIndice(true)}>Voir un indice</Bouton>}
     </form>
   );
 }
@@ -198,6 +201,7 @@ function JeuRelier({ epreuve, forme, corrigee, onReponse }: Props<'relier'>) {
   return (
     <div className="flex-1 space-y-5">
       <Consigne epreuve={epreuve} />
+      {forme.phrase && <Carte><PhraseColoree phrase={forme.phrase} vue="aucune" /></Carte>}
       <div className="grid grid-cols-2 gap-3">
         <div className="space-y-3">
           {forme.paires.map((p, i) => (
@@ -215,6 +219,45 @@ function JeuRelier({ epreuve, forme, corrigee, onReponse }: Props<'relier'>) {
       </div>
       <p role="status" className="min-h-6 text-doux">{message}</p>
     </div>
+  );
+}
+
+/** Désigner dans la phrase les mots d'une nature. Les couleurs, qui donneraient la réponse, sont coupées. */
+function JeuReperer({ epreuve, forme, corrigee, onReponse }: Props<'reperer'>) {
+  const [choisis, setChoisis] = useState<readonly number[]>([]);
+  const unique = forme.bonnes.length === 1;
+  const basculer = (i: number) => setChoisis(choisis.includes(i) ? choisis.filter((x) => x !== i) : unique ? [i] : [...choisis, i]);
+  const valider = () => {
+    const juste = choisis.length === forme.bonnes.length && forme.bonnes.every((i) => choisis.includes(i));
+    const rates = forme.bonnes.flatMap((i) => (choisis.includes(i) ? [] : (forme.phrase.segments[i]?.latin ?? [])));
+    onReponse({
+      resultat: juste ? 'exact' : 'faux', saisie: choisis.map((i) => forme.phrase.segments[i]?.latin ?? '').join(' '), indice: false,
+      explication: juste || rates.length === 0 ? undefined : `Il fallait : ${rates.join(', ')}.`,
+    });
+  };
+  return (
+    <>
+      <div className="flex-1 space-y-5">
+        <Consigne epreuve={epreuve} />
+        {DEFINITIONS[forme.nature] && <p className="text-doux">{DEFINITIONS[forme.nature]}</p>}
+        <Carte><PhraseColoree phrase={forme.phrase} vue="aucune" grande /></Carte>
+        <div className="flex flex-wrap gap-2">
+          {forme.phrase.segments.map((s, i) => {
+            const etat = corrigee ? (forme.bonnes.includes(i) ? 'juste' : choisis.includes(i) ? 'revoir' : 'repos') : choisis.includes(i) ? 'choisi' : 'repos';
+            return (
+              <button key={i} type="button" aria-pressed={choisis.includes(i)} disabled={corrigee} onClick={() => basculer(i)} className={`flex min-h-14 items-center gap-2 rounded-moyen border-2 px-4 py-1 font-medium active:scale-98 ${CHOIX[etat]}`}>
+                {(etat === 'juste' || etat === 'revoir') && <><Icone nom={etat} pleine taille="petite" /><span className="sr-only">{etat === 'juste' ? 'À trouver' : 'À revoir'}</span></>}
+                <span className="text-center">
+                  <span lang="ary" dir="rtl" className="block font-arabe text-arabe">{s.arabe}</span>
+                  <span lang="ary-Latn" className="block text-latin">{s.latin}</span>
+                </span>
+              </button>
+            );
+          })}
+        </div>
+      </div>
+      <Bouton disabled={choisis.length === 0 || corrigee} onClick={valider}>Vérifier</Bouton>
+    </>
   );
 }
 
@@ -256,18 +299,19 @@ function JeuCarte({ epreuve, forme, onReponse }: Props<'carte'>) {
   );
 }
 
-export function JeuEpreuve({ epreuve, reprise, corrigee, onReponse }: { epreuve: Epreuve; reprise: boolean; corrigee: boolean; onReponse: (r: Reponse) => void }) {
+export function JeuEpreuve({ epreuve, numero, reprise, corrigee, sansIndice, onReponse }: { epreuve: Epreuve; numero: string; reprise: boolean; corrigee: boolean; sansIndice: boolean; onReponse: (r: Reponse) => void }) {
   const id = useId();
   const commun = { epreuve, corrigee, onReponse };
   const { forme } = epreuve;
   return (
     <section aria-labelledby={id} className="flex flex-1 flex-col gap-5">
       <p id={id} className="flex items-center gap-1.5 text-petit font-semibold text-doux">
-        {reprise ? <><Icone nom="reviser" taille="petite" /> On y revient</> : 'Exercice'}
+        {reprise ? <><Icone nom="reviser" taille="petite" /> On y revient</> : numero}
       </p>
       {forme.type === 'choix' && <JeuChoix {...commun} forme={forme} />}
       {forme.type === 'ordre' && <JeuOrdre {...commun} forme={forme} />}
-      {forme.type === 'ecrire' && <JeuEcrire {...commun} forme={forme} />}
+      {forme.type === 'ecrire' && <JeuEcrire {...commun} sansIndice={sansIndice} forme={forme} />}
+      {forme.type === 'reperer' && <JeuReperer {...commun} forme={forme} />}
       {forme.type === 'relier' && <JeuRelier {...commun} forme={forme} />}
       {forme.type === 'carte' && <JeuCarte {...commun} forme={forme} />}
     </section>

@@ -1,5 +1,5 @@
 import { z } from 'zod';
-import { IdContenu, IdNotion } from './communs.ts';
+import { IdContenu, IdNotion, IdUnite } from './communs.ts';
 import { NatureErreur, Temps } from './lexique.ts';
 
 /** Instant UTC à la milliseconde : l'ordre alphabétique est l'ordre du temps. */
@@ -81,6 +81,12 @@ export const Reglages = z
 
 /** Une étape de leçon peut demander de lire un dialogue entier. */
 export const DUREE_ETAPE_MAX_MS = 180_000;
+export const DUREE_SITUATION_MAX_MS = 600_000;
+
+/** Les cinq rubriques du bilan d'unité. */
+export const COMPETENCES = ['comprendre', 'vocabulaire', 'grammaire', 'conjugaison', 'exprimer'] as const;
+export const Competence = z.enum(COMPETENCES);
+const Compte = { justes: z.int().min(0), total: z.int().positive() };
 
 const base = { id: z.string().min(1), instant: Instant, fuseau: Fuseau };
 
@@ -114,17 +120,42 @@ export const Evenement = z.discriminatedUnion('type', [
     })
     .strict(),
   /** « Ma réponse était correcte aussi » : la réponse contestée reste lisible dans le journal. */
+  /** Bilan d'unité terminé. La réussite se déduit du compte : elle n'est jamais stockée. */
+  z
+    .object({
+      ...base,
+      type: z.literal('test'),
+      seance_id: z.string().min(1),
+      unite_id: IdUnite,
+      ...Compte,
+      details: z.array(z.object({ competence: Competence, ...Compte }).strict()),
+    })
+    .strict()
+    .refine((t) => t.justes <= t.total, { message: 'plus de bonnes réponses que de questions' }),
+  /** Défi final joué jusqu'à l'une de ses fins. */
+  z
+    .object({
+      ...base,
+      type: z.literal('situation'),
+      seance_id: z.string().min(1),
+      situation_id: IdContenu,
+      fin: z.string().min(1),
+      reussie: z.boolean(),
+      duree_ms: z.int().min(0).max(DUREE_SITUATION_MAX_MS),
+    })
+    .strict(),
   z.object({ ...base, type: z.literal('signalement'), reponse_id: z.string().min(1) }).strict(),
   z.object({ ...base, type: z.literal('annulation'), reponse_id: z.string().min(1) }).strict(),
   z.object({ ...base, type: z.literal('reglages'), reglages: Reglages }).strict(),
 ]);
 
-export const VERSION_SAUVEGARDE = 1;
+/** 2 : bilans d'unité et défis dans le journal (Phase 4). Une sauvegarde de version 1 se lit telle quelle. */
+export const VERSION_SAUVEGARDE = 2;
 /** Les cartes n'y figurent pas : elles se reconstituent exactement depuis le journal. */
 export const Sauvegarde = z
   .object({
     application: z.literal('darija'),
-    schema_version: z.literal(VERSION_SAUVEGARDE),
+    schema_version: z.union([z.literal(1), z.literal(VERSION_SAUVEGARDE)]),
     exporte_le: Instant,
     reglages: Reglages,
     journal: z.array(Evenement),
@@ -140,5 +171,7 @@ export type Effet = z.infer<typeof Effet>;
 export type Reglages = z.infer<typeof Reglages>;
 export type Evenement = z.infer<typeof Evenement>;
 export type EtapeFaite = Extract<Evenement, { type: 'etape' }>;
+export type TestFait = Extract<Evenement, { type: 'test' }>;
+export type Competence = z.infer<typeof Competence>;
 export type Reponse = Extract<Evenement, { type: 'reponse' }>;
 export type Sauvegarde = z.infer<typeof Sauvegarde>;

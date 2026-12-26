@@ -1,8 +1,8 @@
 import type { ReactNode } from 'react';
+import { NOMS_NATURES } from '../../domaine/natures.ts';
 import type { Resultat, Segment } from '../../schemas/index.ts';
 import { Bouton, BoutonIcone } from './Bouton.tsx';
 import { Icone } from './Icone.tsx';
-import { NOMS_NATURES } from './Phrase.tsx';
 
 /** Panneau qui monte du bas. `place` : dans le flux, pour la page des composants. */
 export function Panneau({ nom, place = 'fixe', children }: { nom: string; place?: 'fixe' | 'flux'; children: ReactNode }) {
@@ -41,9 +41,11 @@ const TITRES: Record<Resultat, string> = {
 };
 
 /** L'erreur est dite par l'icône, le titre et l'explication ; jamais par du rouge. */
-export function PanneauCorrection({ resultat, explication, children, onContinuer, onContester, ...reste }: {
+export function PanneauCorrection({ resultat, explication, combo = 0, children, onContinuer, onContester, ...reste }: {
   resultat: Resultat;
   explication?: ReactNode;
+  /** Bonnes réponses d'affilée, annoncées à partir de trois. */
+  combo?: number;
   children?: ReactNode;
   onContinuer: () => void;
   onContester?: () => void;
@@ -54,6 +56,7 @@ export function PanneauCorrection({ resultat, explication, children, onContinuer
     <Panneau nom="Correction" {...reste}>
       <p className={`flex items-center gap-2 text-titre2 font-bold ${juste ? 'text-action' : 'text-revoir'}`}>
         <Icone nom={juste ? 'juste' : 'revoir'} pleine /> {TITRES[resultat]}
+        {combo > 2 && <span className="ml-auto text-corps">{combo} d’affilée</span>}
       </p>
       {explication && <p className="mt-1">{explication}</p>}
       {children && <div className="mt-2">{children}</div>}

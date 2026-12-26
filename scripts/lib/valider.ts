@@ -1,4 +1,7 @@
 import type { z } from 'zod';
+import { indexer, motsJusqua, type ContenuUnite as UniteComplete } from '../../src/domaine/contenu.ts';
+import { possibles } from '../../src/domaine/epreuves.ts';
+import { creerHasard } from '../../src/domaine/hasard.ts';
 import { erreursPhrase } from '../../src/domaine/phrase.ts';
 import {
   CarteGrammaire,
@@ -43,6 +46,10 @@ const FICHIERS_UNITE = {
 } as const;
 type NomFichier = keyof typeof FICHIERS_UNITE;
 type ContenuUnite = { [K in NomFichier]?: z.infer<(typeof FICHIERS_UNITE)[K]> };
+
+/** Section 7 de docs/SPEC.md. */
+const EXERCICES_PAR_NOTION = 25;
+const FAMILLES: Record<string, string[]> = { reconnaître: ['qcm', 'analyse'], manipuler: ['ordre', 'trou', 'conjugaison', 'transformation'], produire: ['saisie', 'transformation'] };
 
 type Objet = Record<string, unknown>;
 const estObjet = (v: unknown): v is Objet => typeof v === 'object' && v !== null && !Array.isArray(v);
@@ -365,6 +372,20 @@ export function validerContenu(
       for (const n of noeuds.keys()) if (!atteints.has(n)) faute(`${s.id} : nœud ${n} inatteignable`);
       for (const type of ['reussie', 'maladroite']) {
         if (![...atteints].some((n) => noeuds.get(n)?.fin?.type === type)) faute(`${s.id} : aucune fin ${type}`);
+      }
+    }
+  }
+
+  // --- Matière minimale : ce que le générateur sait réellement tirer du contenu --------
+  if (erreurs.length === 0 && curriculum && carte) {
+    const completes = new Map([...contenus].filter(([id]) => unites.get(id)?.statut === 'redigee').map(([id, c]) => [id, Object.fromEntries(Object.entries(c).map(([nom, v]) => [nom.replace('.json', ''), v])) as unknown as UniteComplete]));
+    const index = indexer(curriculum.unites, completes, carte.notions);
+    for (const [id, u] of completes) {
+      for (const { notion_id } of u.grammaire) {
+        const liste = possibles({ sorte: 'notion', id: notion_id, variante: null }, index, motsJusqua(index, id), creerHasard(1));
+        const nombre = new Set(liste.map((p) => `${p.phrase_id}|${p.exercice}`)).size;
+        if (nombre < EXERCICES_PAR_NOTION) erreurs.push(`${id} : ${notion_id} n'offre que ${nombre} exercices possibles sur ${EXERCICES_PAR_NOTION}`);
+        for (const [but, types] of Object.entries(FAMILLES)) if (!liste.some((p) => types.includes(p.exercice))) erreurs.push(`${id} : ${notion_id} n'a aucun exercice pour ${but}`);
       }
     }
   }

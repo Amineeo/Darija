@@ -122,6 +122,9 @@ export const NotionEnseignee = z
   })
   .strict();
 
+export type Temps = z.infer<typeof Temps>;
+export type Personne = z.infer<typeof Personne>;
+export type FormeVerbale = z.infer<typeof FormeVerbale>;
 export type NatureErreur = z.infer<typeof NatureErreur>;
 export type Mot = z.infer<typeof Mot>;
 export type Verbe = z.infer<typeof Verbe>;

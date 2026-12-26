@@ -7,7 +7,7 @@ import { preview } from 'vite';
 import { controler } from './lib/controle-ecran.ts';
 
 const [dossier = 'test-results/captures', ...demandees] = process.argv.slice(2);
-const routes = demandees.length > 0 ? demandees : ['#/', '#/moi', '#/donnees', '#/composants'];
+const routes = demandees.length > 0 ? demandees : ['#/', '#/parcours', '#/unite/a1-01-saluer', '#/atelier', '#/cahier', '#/moi', '#/donnees', '#/composants'];
 mkdirSync(dossier, { recursive: true });
 const serveur = await preview({ preview: { port: 4179 } });
 const url = serveur.resolvedUrls?.local[0] ?? 'http://localhost:4179/';

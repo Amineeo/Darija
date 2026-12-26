@@ -64,6 +64,7 @@ export const Unite = z
   })
   .strict();
 
+export type NotionCarte = z.infer<typeof NotionCarte>;
 export type Unite = z.infer<typeof Unite>;
 export type Curriculum = z.infer<typeof Curriculum>;
 export type EntreeCurriculum = z.infer<typeof EntreeCurriculum>;

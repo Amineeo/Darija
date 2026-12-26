@@ -18,3 +18,5 @@ export function useOutils(): Outils {
   if (!outils) throw new Error('Écran affiché hors de l’application');
   return outils;
 }
+
+export const aller = (route: string) => { window.location.hash = route; };

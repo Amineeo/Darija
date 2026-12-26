@@ -1,6 +1,7 @@
 import curriculumBrut from '../content/curriculum.json';
+import notionsBrutes from '../content/grammaire.json';
 import { indexer, type ContenuUnite } from './domaine/contenu.ts';
-import type { Curriculum } from './schemas/index.ts';
+import type { CarteGrammaire, Curriculum } from './schemas/index.ts';
 
 /**
  * Contenu embarqué. Il n'est pas revalidé au démarrage : `content:validate` bloque déjà le build,
@@ -14,4 +15,4 @@ for (const [chemin, donnees] of Object.entries(fichiers)) {
   unites.set(unite, { ...unites.get(unite), [nom.replace('.json', '')]: donnees });
 }
 
-export const contenu = indexer((curriculumBrut as Curriculum).unites, unites as unknown as Map<string, ContenuUnite>);
+export const contenu = indexer((curriculumBrut as Curriculum).unites, unites as unknown as Map<string, ContenuUnite>, (notionsBrutes as CarteGrammaire).notions);

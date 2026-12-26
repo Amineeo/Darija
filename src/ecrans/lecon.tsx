@@ -1,8 +1,9 @@
 import { useState, type ReactNode } from 'react';
 import { accessible, type Contenu } from '../domaine/contenu.ts';
 import { typographier } from '../domaine/phrase.ts';
-import type { Activite } from '../domaine/seance.ts';
-import { ENCADRES, type Etape, type Lecon, type Mot, type Phrase, type Segment, type Verbe } from '../schemas/index.ts';
+import { DEFINITIONS, ERREURS, NOMS_PERSONNES } from '../domaine/grammaire.ts';
+import type { Activite, ActiviteLecon } from '../domaine/seance.ts';
+import { ENCADRES, type Etape, type FormeVerbale, type Lecon, type Mot, type Phrase, type Segment, type Verbe } from '../schemas/index.ts';
 import { Bouton } from '../ui/composants/Bouton.tsx';
 import { FicheMot } from '../ui/composants/Panneaux.tsx';
 import { Bulle, ChoixVue, Legende, NonRelu, PhraseColoree } from '../ui/composants/Phrase.tsx';
@@ -15,7 +16,7 @@ import { useOutils } from '../ui/contexte.ts';
 const MOI = 'Adam';
 
 /** Phrases où chaque mot se touche, avec la fiche du mot en bas d'écran. */
-function Phrases({ phrases, francais, personnages }: { phrases: readonly { id: string; phrase: Phrase; personnage?: string }[]; francais: boolean; personnages?: boolean }) {
+export function Phrases({ phrases, francais, personnages }: { phrases: readonly { id: string; phrase: Phrase; personnage?: string }[]; francais: boolean; personnages?: boolean }) {
   const { reglages } = useOutils();
   const [choix, setChoix] = useState<{ id: string; i: number; segment: Segment } | null>(null);
   const ligne = ({ id, phrase }: { id: string; phrase: Phrase }) => (
@@ -45,7 +46,7 @@ function OutilsPhrase({ francais, onFrancais }: { francais: boolean; onFrancais?
         {onFrancais && <Bouton variante="discret" icone="traduire" aria-pressed={francais} onClick={onFrancais}>{francais ? 'Masquer le français' : 'Voir le français'}</Bouton>}
         <Bouton variante="discret" icone="legende" aria-pressed={legende} onClick={() => setLegende(!legende)}>Légende</Bouton>
       </div>
-      {legende && <Carte><Legende /></Carte>}
+      {legende && <Carte><Legende /><ul className="mt-3 space-y-1 text-petit">{Object.values(DEFINITIONS).map((d) => <li key={d}>{typographier(d)}</li>)}</ul></Carte>}
     </div>
   );
 }
@@ -81,22 +82,31 @@ function FicheNouveau({ mot }: { mot: Mot }) {
   );
 }
 
+/** Forme verbale colorée : le radical ressort, le début et la fin changent. */
+export function Forme({ forme }: { forme: FormeVerbale }) {
+  // Les parties ne portent pas l'espace de « ma … ch » : la forme s'affiche alors d'un bloc.
+  const entiere = forme.parties.map((p) => p.latin).join('') === forme.latin;
+  return (
+    <span data-vue="essentiel" className="flex items-baseline gap-4">
+      <span lang="ary-Latn" className="text-latin"><span className="nature-verbe">{entiere ? forme.parties.map((p, i) => <span key={i} className={`role-${p.role}`}>{p.latin}</span>) : forme.latin}</span></span>
+      <span lang="ary" dir="rtl" className="font-arabe text-arabe font-medium"><span className="nature-verbe">{forme.arabe}</span></span>
+    </span>
+  );
+}
+
 /** Premier contact avec un verbe : « je » et « tu » seulement, jamais un tableau complet. */
-const PREMIERES = [['1s', 'je'], ['2sm', 'tu, à un homme'], ['2sf', 'tu, à une femme']] as const;
+const PREMIERES = ['1s', '2sm', '2sf'] as const;
 function FicheVerbe({ verbe }: { verbe: Verbe }) {
   return (
     <Carte>
       <p className="text-titre3 font-bold text-action">{verbe.francais.join(', ')}</p>
       <dl className="mt-1 divide-y divide-trait">
-        {PREMIERES.map(([personne, nom]) => {
+        {PREMIERES.map((personne) => {
           const f = verbe.formes.find((x) => x.temps === 'present' && x.polarite === 'affirmatif' && x.personne === personne);
           return f && (
             <div key={personne} className="flex min-h-14 flex-wrap items-center justify-between gap-x-3">
-              <dt className="text-petit text-doux">{nom}</dt>
-              <dd className="flex items-baseline gap-4">
-                <span lang="ary-Latn" className="text-latin"><span className="nature-verbe">{f.parties.map((p, i) => <span key={i} className={`role-${p.role}`}>{p.latin}</span>)}</span></span>
-                <span lang="ary" dir="rtl" className="font-arabe text-arabe font-medium"><span className="nature-verbe">{f.arabe}</span></span>
-              </dd>
+              <dt className="text-petit text-doux">{NOMS_PERSONNES[personne]}</dt>
+              <dd><Forme forme={f} /></dd>
             </div>
           );
         })}
@@ -105,7 +115,30 @@ function FicheVerbe({ verbe }: { verbe: Verbe }) {
   );
 }
 
-function Regle({ notion_id, contenu, vus }: { notion_id: string; contenu: Contenu; vus: ReadonlySet<string> }) {
+/** Après deux erreurs de même nature : l'essentiel en un écran, avant deux exercices ciblés. */
+export function Rappel({ activite, vus, onSuite }: { activite: Extract<Activite, { type: 'rappel' }>; vus: ReadonlySet<string>; onSuite: () => void }) {
+  const { contenu, reglages } = useOutils();
+  const { nom, rappel } = ERREURS[activite.nature];
+  const fiche = activite.notion_id ? contenu.fiches.get(activite.notion_id) : undefined;
+  const propre = fiche?.erreurs_probables.find((e) => e.nature === activite.nature);
+  const exemples = fiche?.phrases.filter((p) => accessible(p, vus)).slice(0, 2) ?? [];
+  return (
+    <>
+      <div className="flex-1 space-y-4">
+        <p className="font-semibold text-doux">Deux erreurs du même type : un rappel rapide</p>
+        <h1 className="text-titre2 font-bold">{nom}</h1>
+        <Encadre titre="Je retiens">
+          <p>{typographier(rappel)}</p>
+          {propre && <p className="mt-2 font-semibold">{typographier(propre.explication)}</p>}
+        </Encadre>
+        {exemples.length > 0 && <Carte><div className="space-y-3">{exemples.map((p) => <PhraseColoree key={p.id} phrase={p} vue={reglages.vue} />)}</div></Carte>}
+      </div>
+      <Bouton onClick={onSuite}>{activite.cibles > 0 ? `M’entraîner : ${activite.cibles} exercice${activite.cibles > 1 ? 's' : ''}` : 'Continuer'}</Bouton>
+    </>
+  );
+}
+
+export function Regle({ notion_id, contenu, vus }: { notion_id: string; contenu: Contenu; vus: ReadonlySet<string> }) {
   const f = contenu.fiches.get(notion_id);
   if (!f) return null;
   const exemples = f.phrases.filter((p) => accessible(p, vus)).slice(0, 2);
@@ -149,7 +182,7 @@ function Decouverte({ etape, onSuite }: { etape: Extract<Etape, { temps: 'decouv
 }
 
 /** Écrans d'une leçon qui n'appellent pas de réponse notée. */
-export function EcranLecon({ activite, lecon, vus, onSuite }: { activite: Exclude<Activite, { type: 'epreuve' }>; lecon: Lecon; vus: ReadonlySet<string>; onSuite: () => void }) {
+export function EcranLecon({ activite, lecon, vus, onSuite }: { activite: ActiviteLecon; lecon: Lecon; vus: ReadonlySet<string>; onSuite: () => void }) {
   const { contenu } = useOutils();
   const etape = lecon.etapes[activite.repere.etape];
   if (activite.type === 'ouverture' || !etape) {
