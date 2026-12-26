@@ -6,7 +6,7 @@ Elles priment sur `SPEC.md` en cas d'écart.
 
 | Sujet | Décision |
 |---|---|
-| Niveau | Sait lire, mais n'a aucun vocabulaire. Remplace « ne lit pas l'arabe ». Interprété comme : lit l'alphabet arabe (à confirmer) |
+| Niveau | Sait lire, mais n'a aucun vocabulaire. Remplace « ne lit pas l'arabe ». Lit l'alphabet arabe (confirmé) : l'arabe est mis en avant, le latin en appui |
 | Relecteur | Aucun. Tout le contenu reste `a_relire`, aucun enregistrement par un proche prévu |
 | Genre | L'application s'adresse à l'utilisateur au masculin ; l'autre forme est aussi enseignée |
 | Téléphone | iPhone 16e, dernière version d'iOS |
@@ -34,3 +34,11 @@ Elles priment sur `SPEC.md` en cas d'écart.
 | `npm run verifier` avant chaque envoi Git et sur GitHub | le hook de fin ne voit pas ce qui est déjà validé dans Git |
 | `PROMPT.md` déplacé vers `docs/SPEC.md` | un seul exemplaire |
 | Titres de notions en `a_relire` | ils contiennent du darija |
+
+## Phase 1 bis
+
+| Décision | Raison |
+|---|---|
+| Aperçus publiés sur GitHub Pages depuis la branche, dossier `/docs` | accord de l'utilisateur ; aucune fusion nécessaire |
+| Mêmes couleurs grammaticales dans les trois directions | le code couleur ne dépend pas du style |
+| Préposition collée : en arabe, le mot garde sa couleur principale et reçoit les pointillés orange | évite de casser la liaison des lettres ; à revoir selon le test sur iPhone |
