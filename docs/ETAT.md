@@ -68,7 +68,7 @@
   - chacune : 3 fiches, 5 leçons, dialogue, texte, mise en situation, 33 et 35 enregistrements réels ;
   - contrôlées par `relecteur-darija`, puis de nouveau pour les exercices et les phrases d'écoute ; corrections faites ; choix dans `docs/DECISIONS.md` ;
   - `npm run parcours` joué en entier sur chacune.
-- Unités 13 « Le temps qu'il fait » (30 mots, verbes `5rej`, `Ta7`, 54 exercices) et 14 « Le téléphone » (30 mots, verbes `3eyyeT`, `SifeT`, 54 exercices), écrites le 26 décembre 2026, sur la branche, en attente de l'accord pour la fusion :
+- Unités 13 « Le temps qu'il fait » (30 mots, verbes `5rej`, `Ta7`, 54 exercices) et 14 « Le téléphone » (30 mots, verbes `3eyyeT`, `SifeT`, 54 exercices), écrites le 26 décembre 2026, validées et fusionnées le même jour avec l'accord de l'utilisateur :
   - chacune : 3 fiches, 5 leçons, dialogue, texte, mise en situation, 38 et 40 enregistrements réels ;
   - contrôlées par `relecteur-darija`, puis de nouveau pour les exercices et les phrases d'écoute ; corrections faites ; choix dans `docs/DECISIONS.md` ;
   - `npm run parcours` joué en entier sur chacune.
