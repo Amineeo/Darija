@@ -42,7 +42,7 @@ export function Positionnement() {
               <ul className="space-y-3">
                 {[
                   `De ${QUESTIONS_MIN} à ${questionsMax(test)} questions, qui s’adaptent à tes réponses.`,
-                  `Il porte sur ${pluriel(unites.length, 'unité')} de niveau A1, à partir de « ${premiere?.titre ?? ''} ». Rien n’est encore rédigé au-delà.`,
+                  `Il porte sur ${pluriel(unites.length, 'unité')}, à partir de « ${premiere?.titre ?? ''} ».`,
                   'Il ne change aucune révision et ne referme aucune unité.',
                   'Une question te bloque ? Réponds « Je ne sais pas » : c’est une réponse utile.',
                 ].map((t) => <li key={t} className="flex gap-3"><span className="text-action"><Icone nom="juste" pleine /></span><span>{typographier(t)}</span></li>)}
@@ -84,7 +84,7 @@ export function ResultatPositionnement({ seance }: { seance: Seance }) {
             ? <p>{typographier('Le test n’ouvre pas d’unité de plus. Les leçons partent de là : tu iras vite sur ce que tu connais.')}</p>
             : <><p className="font-semibold">Unités ouvertes et dispensées de leçon</p><ul className="mt-2 space-y-2">{acquises.map((id) => <li key={id} className="flex gap-2"><span className="text-action"><Icone nom="juste" pleine /></span>{typographier(contenu.unites.find((u) => u.id === id)?.titre ?? '')}</li>)}</ul><p className="mt-3 text-petit text-doux">Leurs mots entreront peu à peu dans tes révisions, et leurs leçons restent accessibles.</p></>}
         </Carte>
-        {!depart && <p className="text-doux">Le test ne mesure que le niveau A1 : c’est tout ce qui est rédigé.</p>}
+        {!depart && <p className="text-doux">Le test ne va pas plus loin que les unités déjà rédigées.</p>}
       </div>
       <Bouton onClick={quitter}>{depart ? 'Voir cette unité' : 'Voir le parcours'}</Bouton>
     </>

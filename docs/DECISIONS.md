@@ -298,3 +298,20 @@ Plan des unités 11 à 16 accepté par l'utilisateur le 26 décembre 2026.
 | `machi` devant un adjectif, sans compter `ma b3idch` comme une faute | les deux s'entendent ; l'unité 10 enseigne déjà `ma b3idch` |
 | `lgitar` présenté comme « le plus souvent » masculin, avec `kanDreb lgitar` signalé | usage variable |
 | `lhiwaya` (« loisir ») écarté | arabe standard |
+
+## Unités A2 17 et 18
+
+Plan accepté par l'utilisateur le 26 décembre 2026.
+
+| Décision | Raison |
+|---|---|
+| Quatre notions ajoutées à `content/grammaire.json` : « un autre, encore », dire ce qui ne va pas, le passé négatif, raconter | chaque unité enseigne trois notions |
+| « autre » au féminin : `ou5ra`, avec `5ra` accepté après un nom et une note visible | la forme courte, dite seule, est un mot grossier |
+| Un plat « manque de sel » : `5aSSou`, `5aSSha` | `na9eS` non confirmé dans ce sens |
+| « serviette » (`servyita`) et « sauce » (`SalSa`) écartés | formes non trouvées dans les sources |
+| `frit` au masculin singulier, avec une note visible | le genre varie selon les locuteurs |
+| Anniversaire : `3id milad`, `3id miladi` ; `3id lmilad` accepté à la saisie seulement | avec l'article, on comprend d'abord « Noël » |
+| `hadchi lli` et `ssimana lli fatet` appris en bloc | la relative (`lli`) sera expliquée plus tard |
+| « jamais » laissé de côté dans la fiche du passé négatif | une notion à part |
+| Phrases d'écoute écartées au moindre écart avec la transcription, ou en contradiction avec le contenu | par exemple `5bar 5ayba`, alors que l'unité enseigne `5bar` au masculin |
+| Deux tests mis à jour, sans baisser d'exigence : exercice d'association joué avec le contenu, `notion-passe` désormais rédigée | premiers exercices d'association écrits, première notion du passé |
