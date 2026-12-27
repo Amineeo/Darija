@@ -90,7 +90,7 @@
   - contenu, puis exercices, contrôlés par `relecteur-darija` ; corrections faites ; phrases d'écoute seulement comparées à une transcription automatique ; choix dans `docs/DECISIONS.md` ;
   - `npm run parcours` joué en entier sur chacune, `npm run parcours:suivi` joué avec 20 unités.
 
-- Unités A2 21 « À l'hôtel » (31 mots, verbes `sedd`, `beddel`) et 22 « Le quartier » (30 mots, verbes `daz`, `l9a`), écrites le 27 décembre 2026 sur un plan accepté ; **sur la branche de travail, pas encore fusionnées** :
+- Unités A2 21 « À l'hôtel » (31 mots, verbes `sedd`, `beddel`) et 22 « Le quartier » (30 mots, verbes `daz`, `l9a`), écrites, validées et fusionnées le 27 décembre 2026 avec l’accord de l’utilisateur :
   - chacune : 3 fiches, 5 leçons, 54 exercices, dialogue, texte, mise en situation ; 52 et 41 enregistrements réels ;
   - contenu, puis exercices, contrôlés par `relecteur-darija` ; corrections faites ; phrases d'écoute seulement comparées à une transcription automatique ; choix dans `docs/DECISIONS.md`.
 
