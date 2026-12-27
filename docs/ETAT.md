@@ -120,7 +120,7 @@
   - chacune : 3 fiches, 5 leçons, 54 exercices, dialogue, texte, mise en situation ; 41 et 48 enregistrements réels ;
   - contenu et exercices contrôlés par `relecteur-darija` ; corrections faites, non relues une seconde fois ; phrases d'écoute seulement comparées à une transcription automatique ; choix dans `docs/DECISIONS.md` ;
   - `npm run parcours` joué en entier sur chacune, l'une après l'autre, puis `npm run parcours:suivi` avec 32 unités : aucun défaut mesuré.
-- Unités A2 33 « À l'administration » (30 mots, verbes `3emmer`, `dfe3`) et 34 « Animaux et campagne » (30 mots, verbes `rkeb`, `bat`), écrites le 27 décembre 2026, sur la branche, pas encore fusionnées :
+- Unités A2 33 « À l'administration » (30 mots, verbes `3emmer`, `dfe3`) et 34 « Animaux et campagne » (30 mots, verbes `rkeb`, `bat`), écrites, fusionnées et en ligne le 27 décembre 2026, avec l'accord de l'utilisateur :
   - chacune : 3 fiches, 5 leçons, 54 exercices, dialogue, texte, mise en situation ; 41 et 54 enregistrements réels ;
   - contenu et exercices contrôlés par `relecteur-darija` ; corrections faites, non relues une seconde fois ; phrases d'écoute seulement comparées à une transcription automatique ; choix dans `docs/DECISIONS.md` ;
   - `npm run parcours` joué en entier sur chacune, l'une après l'autre, puis `npm run parcours:suivi` avec 34 unités : aucun défaut mesuré, sauf que le tirage n'a donné aucune dictée dans certaines parties de l'unité 33 ; rejouée, elle en a donné quatre sur un des deux formats.
