@@ -97,7 +97,7 @@
 - Unités A2 23 « Pharmacie et médecin » (31 mots, verbes `7ess`, `sta3mel`) et 24 « La cuisine marocaine » (31 mots, verbes `9eTTe3`, `7eTT`), écrites le 27 décembre 2026, **en attente de l'accord de l'utilisateur pour la fusion** :
   - chacune : 3 fiches, 5 leçons, 54 exercices, dialogue, texte, mise en situation ; 62 et 48 enregistrements réels, dont une partie fait entendre des mots des unités précédentes ;
   - contenu, puis exercices et écoute, contrôlés par `relecteur-darija` ; corrections faites ; phrases d'écoute seulement comparées à une transcription automatique ; choix dans `docs/DECISIONS.md` ;
-  - `npm run parcours` et `npm run parcours:suivi` : en cours au moment de cet enregistrement.
+  - `npm run parcours` joué en entier sur chacune, `npm run parcours:suivi` joué avec 24 unités, aucun défaut mesuré.
 
 ## Reste
 - Phase 9 seulement si l'utilisateur la demande. Contenu suivant : les unités A2 25 à 28, deux à la fois, sans plan préalable (accord donné le 27 décembre 2026) ; accord avant chaque fusion.
