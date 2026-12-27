@@ -131,7 +131,7 @@
 - Unités B1 37 « Raconter un souvenir » (34 mots, verbes `39el`, `kber`) et 38 « Le récit au passé » (31 mots, verbes `gal`, `3ach`), écrites le 27 décembre 2026, **pas encore fusionnées** : elles ouvrent le niveau B1.
   - chacune : 3 fiches, 5 leçons, 55 exercices, dialogue, texte, mise en situation ; 54 et 63 enregistrements réels ;
   - contenu et exercices contrôlés par `relecteur-darija` ; corrections faites, non relues une seconde fois ; phrases d'écoute seulement comparées à une transcription automatique ; choix dans `docs/DECISIONS.md` ;
-  - `npm run parcours` joué en entier sur chacune, l'une après l'autre, puis `npm run parcours:suivi` avec 38 unités : aucun défaut mesuré ; l'unité 37 a été jouée deux fois, le premier tirage n'ayant donné aucune dictée. Seule la couleur de six verbes français a été corrigée ensuite, sans rejouer.
+  - `npm run parcours` joué en entier sur chacune, l'une après l'autre, puis `npm run parcours:suivi` avec 38 unités : aucun défaut mesuré, sauf que l'unité 37, jouée deux fois, n'a tiré aucune dictée. Elle en contient bien 27, autant que les autres unités (18 à 44) ; la dictée a été jouée sur l'unité 38. Seule la couleur de six verbes français a été corrigée ensuite, sans rejouer.
 - Bilan de fin d'unité, corrigé le 27 décembre 2026 : il pouvait reposer la phrase vue la veille pour un verbe ou une notion ; il l'évite tant qu'il en reste d'autres (test ajouté).
 - Calcul des exercices allégé le 27 décembre 2026, avec les unités 33 et 34 : un test dépassait 30 secondes parce que le contenu a grandi. `src/domaine/epreuves.ts` range les phrases par mot ; 18 935 exercices comparés avant et après, tous identiques ; le test passe de 25 à 9 secondes.
 
