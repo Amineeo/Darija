@@ -116,9 +116,13 @@
   - l'ouverture d'une séance relisait l'historique une fois par élément connu ; une seule lecture suffit, avec le même résultat ;
   - la fabrication des exercices refaisait trois calculs à chaque élément ; ils sont gardés en mémoire, 41 423 exercices comparés avant et après, tous identiques. Deux tests dépassaient 30 secondes à cause de cette lenteur : à surveiller quand le contenu grandira ;
   - `scripts/parcours.ts` attend 20 secondes au lieu de 5, car quatre écrans se jouent à la fois ; en échange, il signale tout calcul de l'application qui fige l'écran plus de 2,5 secondes.
+- Unités A2 31 « Le sport » (30 mots, verbes `rbe7`, `5ser`) et 32 « Les fêtes » (30 mots, verbes `3Ta`, `zar`), écrites le 27 décembre 2026 sur la branche `claude/busy-heisenberg-v5bwg7`, **pas encore fusionnées** :
+  - chacune : 3 fiches, 5 leçons, 54 exercices, dialogue, texte, mise en situation ; 41 et 48 enregistrements réels ;
+  - contenu et exercices contrôlés par `relecteur-darija` ; corrections faites, non relues une seconde fois ; phrases d'écoute seulement comparées à une transcription automatique ; choix dans `docs/DECISIONS.md` ;
+  - `npm run parcours` joué en entier sur chacune, l'une après l'autre, puis `npm run parcours:suivi` avec 32 unités : aucun défaut mesuré.
 
 ## Reste
-- Phase 9 seulement si l'utilisateur la demande. Contenu suivant : les unités A2 31 et 32, pas encore demandées ; accord avant chaque fusion.
+- Phase 9 seulement si l'utilisateur la demande. Unités A2 31 et 32 : accord de l'utilisateur attendu avant la fusion. Contenu suivant : les unités A2 33 et 34, pas encore demandées.
 - Plan accepté le 26 décembre 2026, deux unités à la fois, accord avant chaque fusion : 13 « Le temps qu'il fait » (sortir, tomber), 14 « Le téléphone » (appeler, envoyer), 15 « Goûts et envies » (préférer, jouer), 16 « Bilan A1 » (monter, arriver ; une vingtaine de mots nouveaux, trajet Chefchaouen-Casablanca).
 - Textes sans enregistrement : `docs/AUDIO_MANQUANT.md`. Surtout les dialogues, les textes et les phrases de leçon.
 
@@ -127,7 +131,7 @@
 
 ## Points connus
 - Le parcours de l'unité 12 s'est arrêté deux fois sur un délai de 5 secondes (une photo d'écran, puis le retour à l'unité après « Terminer »), avec d'autres contrôles en parallèle ; joué seul, il passe en entier. La photo a de nouveau dépassé 5 secondes sur l'unité 14, deux parcours à la fois : `scripts/parcours.ts` lui laisse maintenant 20 secondes. Cause du second arrêt non établie : si « Terminer » reste sans effet, chercher dans `src/ecrans/Seance.tsx`.
-- Les enregistrements des unités 9 à 30 ont été comparés à leur texte par transcription automatique ; personne ne les a écoutés.
+- Les enregistrements des unités 9 à 32 ont été comparés à leur texte par transcription automatique ; personne ne les a écoutés.
 - `/bilan-progression` enregistre ses bilans dans `docs/bilans/`, donc dans un dépôt public : demander à l'utilisateur avant le premier vrai bilan.
 - Le test de positionnement grandira avec les unités : `src/domaine/positionnement.ts` garde 15 à 25 questions jusqu'à 16 unités, vérifié par un test.
 - Source de Pages remise sur « GitHub Actions » le 26 décembre 2026. Si une exécution « pages build and deployment » réapparaît après une fusion, le réglage est à refaire : elle peut écraser l'application.

@@ -420,3 +420,19 @@ Plan accepté par l'utilisateur le 27 décembre 2026.
 | Notes sur « siri » et « prougram » retirées | aucune source |
 | Une erreur de bilan sans exercice pour la revoir n'empêche plus de repasser le bilan | le bouton « Revoir mes erreurs » restait sans effet ; le verbe revient dans les révisions ordinaires |
 | Délai du parcours automatique porté de 5 à 20 secondes, avec une alerte au-delà de 2,5 secondes de calcul | quatre écrans se partagent le navigateur ; la lenteur propre à l'application reste surveillée |
+
+## Unités A2 31 et 32
+
+Écrites sans plan préalable, à la demande de l'utilisateur.
+
+| Décision | Raison |
+|---|---|
+| Six notions ajoutées à `content/grammaire.json` : pratiquer un sport, donner un score, le superlatif, souhaiter une fête, avant et après une fête, offrir | chaque unité enseigne trois notions |
+| `kanl3eb` pour un jeu, `kandir` pour une autre activité ; `kanl3eb rriyaDa` et `kanl3eb lkaraTi` acceptés et signalés | la règle aide à choisir, mais DODa donne aussi `l3eb` pour le sport en général |
+| Score : `jouj lwa7ed` enseigné, les variantes sans `l-` ou avec `b-` acceptées | plusieurs usages, aucun n'est faux |
+| `9bel l3id` enseigné, `9bel men l3id` signalé et accepté | les deux sont attestés dans DODa |
+| `men be3d` en orange devant un nom, neutre quand il signifie « ensuite » | préposition dans un cas, adverbe dans l'autre |
+| `3Titou` : deux sens, « je lui ai donné » et « vous avez donné », signalés dans la fiche | la forme est la même |
+| `walou` sans -ch : `ma 3Titou walou` | usage dominant dans DODa |
+| `koul 3am w nta b5ir` présenté pour le nouvel an, les fêtes et les anniversaires | les trois usages existent |
+| `3achoura` présentée comme fête des enfants et jour religieux | rester exact et respectueux |

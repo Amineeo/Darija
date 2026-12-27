@@ -1,0 +1,1408 @@
+{
+  "id": "a2-32-situation",
+  "titre": "Une fête en famille",
+  "mission": "C’est l3id SSghir. La mère de Hajar t’ouvre la porte. Tu es Adam. Présente tes vœux, offre ton cadeau, et prends congé poliment.",
+  "depart": "debut",
+  "noeuds": [
+    {
+      "id": "debut",
+      "personnage": "Nadia",
+      "replique": {
+        "arabe": "أهلا، دخل! مرحبا بيك!",
+        "latin": "ahlan, d5el! mer7ba bik!",
+        "francais": "Bonjour, entre ! Sois le bienvenu !",
+        "audio": null,
+        "segments": [
+          {
+            "arabe": "أهلا",
+            "latin": "ahlan",
+            "mot_id": null,
+            "nature": "expression",
+            "glose": "bonjour, bienvenue",
+            "francais_indices": [
+              0
+            ]
+          },
+          {
+            "arabe": "دخل",
+            "latin": "d5el",
+            "mot_id": "a2-22-d5el",
+            "nature": "verbe",
+            "glose": "entre",
+            "francais_indices": [
+              1
+            ]
+          },
+          {
+            "arabe": "مرحبا",
+            "latin": "mer7ba",
+            "mot_id": null,
+            "nature": "expression",
+            "glose": "bienvenue",
+            "francais_indices": [
+              2,
+              3,
+              4
+            ]
+          },
+          {
+            "arabe": "بيك",
+            "latin": "bik",
+            "mot_id": null,
+            "nature": "pronom",
+            "parties": [
+              {
+                "arabe": "بي",
+                "latin": "bi",
+                "nature": "preposition",
+                "role": "preposition"
+              },
+              {
+                "arabe": "ك",
+                "latin": "k",
+                "role": "pronom"
+              }
+            ],
+            "glose": "à toi",
+            "francais_indices": []
+          }
+        ]
+      },
+      "choix": [
+        {
+          "phrase": {
+            "arabe": "عيدك مبروك، أ لالّة!",
+            "latin": "3idek mebrouk, a lalla!",
+            "francais": "Bonne fête, madame !",
+            "audio": null,
+            "segments": [
+              {
+                "arabe": "عيدك مبروك",
+                "latin": "3idek mebrouk",
+                "mot_id": "a2-32-3idek-mebrouk",
+                "nature": "expression",
+                "glose": "bonne fête",
+                "francais_indices": [
+                  0,
+                  1
+                ]
+              },
+              {
+                "arabe": "أ",
+                "latin": "a",
+                "mot_id": null,
+                "nature": "expression",
+                "glose": "ô, pour appeler",
+                "francais_indices": []
+              },
+              {
+                "arabe": "لالّة",
+                "latin": "lalla",
+                "mot_id": null,
+                "nature": "nom",
+                "glose": "madame",
+                "francais_indices": [
+                  2
+                ]
+              }
+            ]
+          },
+          "suivant": "voeux"
+        },
+        {
+          "phrase": {
+            "arabe": "عيد ميلاد سعيد، أ لالّة!",
+            "latin": "3id milad sa3id, a lalla!",
+            "francais": "Joyeux anniversaire, madame !",
+            "audio": null,
+            "segments": [
+              {
+                "arabe": "عيد ميلاد سعيد",
+                "latin": "3id milad sa3id",
+                "mot_id": "a2-18-3id-milad",
+                "nature": "expression",
+                "glose": "joyeux anniversaire",
+                "francais_indices": [
+                  0,
+                  1
+                ]
+              },
+              {
+                "arabe": "أ",
+                "latin": "a",
+                "mot_id": null,
+                "nature": "expression",
+                "glose": "ô, pour appeler",
+                "francais_indices": []
+              },
+              {
+                "arabe": "لالّة",
+                "latin": "lalla",
+                "mot_id": null,
+                "nature": "nom",
+                "glose": "madame",
+                "francais_indices": [
+                  2
+                ]
+              }
+            ]
+          },
+          "suivant": "erreur"
+        }
+      ],
+      "fin": null
+    },
+    {
+      "id": "erreur",
+      "personnage": "Nadia",
+      "replique": {
+        "arabe": "عيد ميلادي؟ لا، اليوم العيد الصغير!",
+        "latin": "3id miladi? lla, lyoum l3id SSghir!",
+        "francais": "Mon anniversaire ? Non, aujourd’hui, c’est la petite fête !",
+        "audio": null,
+        "segments": [
+          {
+            "arabe": "عيد ميلادي",
+            "latin": "3id miladi",
+            "mot_id": "a2-18-3id-milad",
+            "nature": "nom",
+            "parties": [
+              {
+                "arabe": "عيد ميلاد",
+                "latin": "3id milad",
+                "role": "radical"
+              },
+              {
+                "arabe": "ي",
+                "latin": "i",
+                "nature": "pronom",
+                "role": "pronom"
+              }
+            ],
+            "glose": "mon anniversaire",
+            "francais_indices": [
+              0,
+              1
+            ]
+          },
+          {
+            "arabe": "لا",
+            "latin": "lla",
+            "mot_id": "a1-01-lla",
+            "nature": "expression",
+            "glose": "non",
+            "francais_indices": [
+              2
+            ]
+          },
+          {
+            "arabe": "اليوم",
+            "latin": "lyoum",
+            "mot_id": "a1-06-lyoum",
+            "nature": "adverbe",
+            "glose": "aujourd’hui",
+            "francais_indices": [
+              3
+            ]
+          },
+          {
+            "arabe": "العيد الصغير",
+            "latin": "l3id SSghir",
+            "mot_id": "a2-32-l3id-sghir",
+            "nature": "expression",
+            "glose": "la fête de fin de ramadan",
+            "francais_indices": [
+              4,
+              5,
+              6,
+              7,
+              8
+            ]
+          }
+        ]
+      },
+      "choix": [
+        {
+          "phrase": {
+            "arabe": "سمحي ليا! عيدك مبروك!",
+            "latin": "sme7i liya! 3idek mebrouk!",
+            "francais": "Pardon ! Bonne fête !",
+            "audio": null,
+            "segments": [
+              {
+                "arabe": "سمحي ليا",
+                "latin": "sme7i liya",
+                "mot_id": null,
+                "nature": "expression",
+                "glose": "pardon, à une femme",
+                "francais_indices": [
+                  0
+                ]
+              },
+              {
+                "arabe": "عيدك مبروك",
+                "latin": "3idek mebrouk",
+                "mot_id": "a2-32-3idek-mebrouk",
+                "nature": "expression",
+                "glose": "bonne fête",
+                "francais_indices": [
+                  1,
+                  2
+                ]
+              }
+            ]
+          },
+          "suivant": "voeux"
+        },
+        {
+          "phrase": {
+            "arabe": "مبارك مسعود!",
+            "latin": "mbarek mes3oud!",
+            "francais": "Félicitations !",
+            "audio": null,
+            "segments": [
+              {
+                "arabe": "مبارك مسعود",
+                "latin": "mbarek mes3oud",
+                "mot_id": "a2-32-mbarek-mes3oud",
+                "nature": "expression",
+                "glose": "félicitations",
+                "francais_indices": [
+                  0
+                ]
+              }
+            ]
+          },
+          "suivant": "fin-confuse"
+        }
+      ],
+      "fin": null
+    },
+    {
+      "id": "voeux",
+      "personnage": "Nadia",
+      "replique": {
+        "arabe": "الله يبارك فيك، أ ولدي! و شنو هادشي؟",
+        "latin": "llah ybarek fik, a weldi! w chnou hadchi?",
+        "francais": "Merci, mon fils ! Et qu’est-ce que c’est ?",
+        "audio": null,
+        "segments": [
+          {
+            "arabe": "الله يبارك فيك",
+            "latin": "llah ybarek fik",
+            "mot_id": "a2-25-llah-ybarek",
+            "nature": "expression",
+            "glose": "merci, en réponse à des félicitations",
+            "francais_indices": [
+              0
+            ]
+          },
+          {
+            "arabe": "أ",
+            "latin": "a",
+            "mot_id": null,
+            "nature": "expression",
+            "glose": "ô, pour appeler",
+            "francais_indices": []
+          },
+          {
+            "arabe": "ولدي",
+            "latin": "weldi",
+            "mot_id": "a1-02-weld",
+            "nature": "nom",
+            "parties": [
+              {
+                "arabe": "ولد",
+                "latin": "weld",
+                "role": "radical"
+              },
+              {
+                "arabe": "ي",
+                "latin": "i",
+                "nature": "pronom",
+                "role": "pronom"
+              }
+            ],
+            "glose": "mon fils",
+            "francais_indices": [
+              1,
+              2
+            ]
+          },
+          {
+            "arabe": "و",
+            "latin": "w",
+            "mot_id": "a1-01-w",
+            "nature": "connecteur",
+            "glose": "et",
+            "francais_indices": [
+              3
+            ]
+          },
+          {
+            "arabe": "شنو",
+            "latin": "chnou",
+            "mot_id": "a1-01-chnou",
+            "nature": "interrogatif",
+            "glose": "quoi",
+            "francais_indices": [
+              4,
+              5,
+              6
+            ]
+          },
+          {
+            "arabe": "هادشي",
+            "latin": "hadchi",
+            "mot_id": "a1-04-hadchi",
+            "nature": "pronom",
+            "glose": "ça, tout ça",
+            "francais_indices": [
+              7,
+              8
+            ]
+          }
+        ]
+      },
+      "choix": [
+        {
+          "phrase": {
+            "arabe": "جبت ليكم الحلوة.",
+            "latin": "jebt likoum l7elwa.",
+            "francais": "Je vous ai apporté des gâteaux.",
+            "audio": null,
+            "segments": [
+              {
+                "arabe": "جبت",
+                "latin": "jebt",
+                "mot_id": "a2-17-jab",
+                "nature": "verbe",
+                "parties": [
+                  {
+                    "arabe": "جب",
+                    "latin": "jeb",
+                    "role": "radical"
+                  },
+                  {
+                    "arabe": "ت",
+                    "latin": "t",
+                    "role": "suffixe"
+                  }
+                ],
+                "glose": "j’ai apporté",
+                "francais_indices": [
+                  2,
+                  3
+                ]
+              },
+              {
+                "arabe": "ليكم",
+                "latin": "likoum",
+                "mot_id": "a1-14-liya",
+                "nature": "preposition",
+                "parties": [
+                  {
+                    "arabe": "لي",
+                    "latin": "li",
+                    "nature": "preposition",
+                    "role": "preposition"
+                  },
+                  {
+                    "arabe": "كم",
+                    "latin": "koum",
+                    "nature": "pronom",
+                    "role": "pronom"
+                  }
+                ],
+                "glose": "à vous",
+                "francais_indices": [
+                  0,
+                  1
+                ]
+              },
+              {
+                "arabe": "الحلوة",
+                "latin": "l7elwa",
+                "mot_id": "a1-03-7elwa",
+                "nature": "nom",
+                "parties": [
+                  {
+                    "arabe": "ال",
+                    "latin": "l",
+                    "role": "article"
+                  },
+                  {
+                    "arabe": "حلوة",
+                    "latin": "7elwa",
+                    "role": "radical"
+                  }
+                ],
+                "glose": "le gâteau",
+                "francais_indices": [
+                  4,
+                  5
+                ]
+              }
+            ]
+          },
+          "suivant": "cadeau"
+        },
+        {
+          "phrase": {
+            "arabe": "والو، هادا غير كادو.",
+            "latin": "walou, hada ghir kadou.",
+            "francais": "Rien, c’est juste un cadeau.",
+            "audio": null,
+            "segments": [
+              {
+                "arabe": "والو",
+                "latin": "walou",
+                "mot_id": "a1-15-walou",
+                "nature": "pronom",
+                "glose": "rien",
+                "francais_indices": [
+                  0
+                ]
+              },
+              {
+                "arabe": "هادا",
+                "latin": "hada",
+                "mot_id": "a1-02-hada",
+                "nature": "pronom",
+                "glose": "celui-ci, c’est",
+                "francais_indices": [
+                  1,
+                  2
+                ]
+              },
+              {
+                "arabe": "غير",
+                "latin": "ghir",
+                "mot_id": "a1-04-ghir",
+                "nature": "adverbe",
+                "glose": "seulement",
+                "francais_indices": [
+                  3
+                ]
+              },
+              {
+                "arabe": "كادو",
+                "latin": "kadou",
+                "mot_id": "a2-18-kadou",
+                "nature": "nom",
+                "glose": "cadeau",
+                "francais_indices": [
+                  4,
+                  5
+                ]
+              }
+            ]
+          },
+          "suivant": "cadeau"
+        },
+        {
+          "phrase": {
+            "arabe": "هادشي ديالي.",
+            "latin": "hadchi dyali.",
+            "francais": "C’est à moi.",
+            "audio": null,
+            "segments": [
+              {
+                "arabe": "هادشي",
+                "latin": "hadchi",
+                "mot_id": "a1-04-hadchi",
+                "nature": "pronom",
+                "glose": "ça, tout ça",
+                "francais_indices": [
+                  0,
+                  1
+                ]
+              },
+              {
+                "arabe": "ديالي",
+                "latin": "dyali",
+                "mot_id": "a1-02-dyal",
+                "nature": "pronom",
+                "parties": [
+                  {
+                    "arabe": "ديال",
+                    "latin": "dyal",
+                    "role": "radical"
+                  },
+                  {
+                    "arabe": "ي",
+                    "latin": "i",
+                    "role": "pronom"
+                  }
+                ],
+                "glose": "à moi : mon, ma",
+                "francais_indices": [
+                  2,
+                  3
+                ]
+              }
+            ]
+          },
+          "suivant": "fin-paquet"
+        }
+      ],
+      "fin": null
+    },
+    {
+      "id": "cadeau",
+      "personnage": "Nadia",
+      "replique": {
+        "arabe": "علاش كلّفتي راسك؟ ڭلس، كول معانا!",
+        "latin": "3lach kellefti rasek? gles, koul m3ana!",
+        "francais": "Pourquoi t’es-tu mis en frais ? Assieds-toi, mange avec nous !",
+        "audio": null,
+        "segments": [
+          {
+            "arabe": "علاش كلّفتي راسك",
+            "latin": "3lach kellefti rasek",
+            "mot_id": "a2-25-kellefti-rasek",
+            "nature": "expression",
+            "glose": "il ne fallait pas",
+            "francais_indices": [
+              0,
+              1,
+              2,
+              3,
+              4,
+              5
+            ]
+          },
+          {
+            "arabe": "ڭلس",
+            "latin": "gles",
+            "mot_id": "a2-18-gles",
+            "nature": "verbe",
+            "parties": [
+              {
+                "arabe": "ڭلس",
+                "latin": "gles",
+                "role": "radical"
+              }
+            ],
+            "glose": "s’asseoir, ordre",
+            "francais_indices": [
+              6
+            ]
+          },
+          {
+            "arabe": "كول",
+            "latin": "koul",
+            "mot_id": "a1-04-kla",
+            "nature": "verbe",
+            "parties": [
+              {
+                "arabe": "كول",
+                "latin": "koul",
+                "role": "radical"
+              }
+            ],
+            "glose": "mange",
+            "francais_indices": [
+              7
+            ]
+          },
+          {
+            "arabe": "معانا",
+            "latin": "m3ana",
+            "mot_id": "a1-02-m3a",
+            "nature": "preposition",
+            "parties": [
+              {
+                "arabe": "معا",
+                "latin": "m3a",
+                "nature": "preposition",
+                "role": "radical"
+              },
+              {
+                "arabe": "نا",
+                "latin": "na",
+                "nature": "pronom",
+                "role": "pronom"
+              }
+            ],
+            "glose": "avec nous",
+            "francais_indices": [
+              8,
+              9
+            ]
+          }
+        ]
+      },
+      "choix": [
+        {
+          "phrase": {
+            "arabe": "شكرا، البريوات بنينين بزاف!",
+            "latin": "choukran, lbriwat bninin bezzaf!",
+            "francais": "Merci, les briouates sont très bonnes !",
+            "audio": null,
+            "segments": [
+              {
+                "arabe": "شكرا",
+                "latin": "choukran",
+                "mot_id": "a1-01-choukran",
+                "nature": "expression",
+                "glose": "merci",
+                "francais_indices": [
+                  0
+                ]
+              },
+              {
+                "arabe": "البريوات",
+                "latin": "lbriwat",
+                "mot_id": "a2-32-briwat",
+                "nature": "nom",
+                "parties": [
+                  {
+                    "latin": "l",
+                    "arabe": "ال",
+                    "role": "article",
+                    "nature": "article"
+                  },
+                  {
+                    "latin": "briwat",
+                    "arabe": "بريوات",
+                    "role": "radical"
+                  }
+                ],
+                "glose": "les briouates",
+                "francais_indices": [
+                  1,
+                  2
+                ]
+              },
+              {
+                "arabe": "بنينين",
+                "latin": "bninin",
+                "mot_id": "a1-03-bnin",
+                "nature": "adjectif",
+                "parties": [
+                  {
+                    "arabe": "بنين",
+                    "latin": "bnin",
+                    "role": "radical"
+                  },
+                  {
+                    "arabe": "ين",
+                    "latin": "in",
+                    "role": "suffixe"
+                  }
+                ],
+                "glose": "bons, au pluriel",
+                "francais_indices": [
+                  3,
+                  5
+                ]
+              },
+              {
+                "arabe": "بزاف",
+                "latin": "bezzaf",
+                "mot_id": "a1-03-bezzaf",
+                "nature": "adverbe",
+                "glose": "beaucoup, très",
+                "francais_indices": [
+                  4
+                ]
+              }
+            ]
+          },
+          "suivant": "depart"
+        },
+        {
+          "phrase": {
+            "arabe": "لا، ما بغيتش.",
+            "latin": "lla, ma bghitch.",
+            "francais": "Non, je ne veux pas.",
+            "audio": null,
+            "segments": [
+              {
+                "arabe": "لا",
+                "latin": "lla",
+                "mot_id": "a1-01-lla",
+                "nature": "expression",
+                "glose": "non",
+                "francais_indices": [
+                  0
+                ]
+              },
+              {
+                "arabe": "ما بغيتش",
+                "latin": "ma bghitch",
+                "mot_id": "a1-03-bgha",
+                "nature": "verbe",
+                "glose": "je ne veux pas",
+                "francais_indices": [
+                  1,
+                  2,
+                  3,
+                  4
+                ]
+              }
+            ]
+          },
+          "suivant": "insiste"
+        }
+      ],
+      "fin": null
+    },
+    {
+      "id": "insiste",
+      "personnage": "Nadia",
+      "replique": {
+        "arabe": "ولكن اليوم العيد! غير واحدة!",
+        "latin": "walakin lyoum l3id! ghir wa7da!",
+        "francais": "Mais aujourd’hui, c’est la fête ! Juste une !",
+        "audio": null,
+        "segments": [
+          {
+            "arabe": "ولكن",
+            "latin": "walakin",
+            "mot_id": "a1-02-walakin",
+            "nature": "connecteur",
+            "glose": "mais",
+            "francais_indices": [
+              0
+            ]
+          },
+          {
+            "arabe": "اليوم",
+            "latin": "lyoum",
+            "mot_id": "a1-06-lyoum",
+            "nature": "adverbe",
+            "glose": "aujourd’hui",
+            "francais_indices": [
+              1
+            ]
+          },
+          {
+            "arabe": "العيد",
+            "latin": "l3id",
+            "mot_id": "a2-25-3id",
+            "nature": "nom",
+            "parties": [
+              {
+                "arabe": "ال",
+                "latin": "l",
+                "nature": "article",
+                "role": "article"
+              },
+              {
+                "arabe": "عيد",
+                "latin": "3id",
+                "role": "radical"
+              }
+            ],
+            "glose": "la fête religieuse",
+            "francais_indices": [
+              2,
+              3,
+              4,
+              5
+            ]
+          },
+          {
+            "arabe": "غير",
+            "latin": "ghir",
+            "mot_id": "a1-04-ghir",
+            "nature": "adverbe",
+            "glose": "seulement",
+            "francais_indices": [
+              6
+            ]
+          },
+          {
+            "arabe": "واحدة",
+            "latin": "wa7da",
+            "mot_id": "a1-14-wa7ed",
+            "nature": "nombre",
+            "parties": [
+              {
+                "arabe": "واحد",
+                "latin": "wa7d",
+                "role": "radical"
+              },
+              {
+                "arabe": "ة",
+                "latin": "a",
+                "role": "suffixe"
+              }
+            ],
+            "glose": "une",
+            "francais_indices": [
+              7
+            ]
+          }
+        ]
+      },
+      "choix": [
+        {
+          "phrase": {
+            "arabe": "واخا، غير واحدة. شكرا!",
+            "latin": "wa5a, ghir wa7da. choukran!",
+            "francais": "D’accord, juste une. Merci !",
+            "audio": null,
+            "segments": [
+              {
+                "arabe": "واخا",
+                "latin": "wa5a",
+                "mot_id": "a1-03-wa5a",
+                "nature": "expression",
+                "glose": "d’accord",
+                "francais_indices": [
+                  0,
+                  1
+                ]
+              },
+              {
+                "arabe": "غير",
+                "latin": "ghir",
+                "mot_id": "a1-04-ghir",
+                "nature": "adverbe",
+                "glose": "seulement",
+                "francais_indices": [
+                  2
+                ]
+              },
+              {
+                "arabe": "واحدة",
+                "latin": "wa7da",
+                "mot_id": "a1-14-wa7ed",
+                "nature": "nombre",
+                "parties": [
+                  {
+                    "arabe": "واحد",
+                    "latin": "wa7d",
+                    "role": "radical"
+                  },
+                  {
+                    "arabe": "ة",
+                    "latin": "a",
+                    "role": "suffixe"
+                  }
+                ],
+                "glose": "une",
+                "francais_indices": [
+                  3
+                ]
+              },
+              {
+                "arabe": "شكرا",
+                "latin": "choukran",
+                "mot_id": "a1-01-choukran",
+                "nature": "expression",
+                "glose": "merci",
+                "francais_indices": [
+                  4
+                ]
+              }
+            ]
+          },
+          "suivant": "depart"
+        },
+        {
+          "phrase": {
+            "arabe": "لا، عندي الخدمة.",
+            "latin": "lla, 3endi l5edma.",
+            "francais": "Non, j’ai du travail.",
+            "audio": null,
+            "segments": [
+              {
+                "arabe": "لا",
+                "latin": "lla",
+                "mot_id": "a1-01-lla",
+                "nature": "expression",
+                "glose": "non",
+                "francais_indices": [
+                  0
+                ]
+              },
+              {
+                "arabe": "عندي",
+                "latin": "3endi",
+                "mot_id": "a1-02-3endi",
+                "nature": "expression",
+                "parties": [
+                  {
+                    "arabe": "عند",
+                    "latin": "3end",
+                    "role": "radical"
+                  },
+                  {
+                    "arabe": "ي",
+                    "latin": "i",
+                    "role": "pronom"
+                  }
+                ],
+                "glose": "j’ai",
+                "francais_indices": [
+                  1,
+                  2
+                ]
+              },
+              {
+                "arabe": "الخدمة",
+                "latin": "l5edma",
+                "mot_id": null,
+                "nature": "nom",
+                "parties": [
+                  {
+                    "arabe": "ال",
+                    "latin": "l",
+                    "role": "article"
+                  },
+                  {
+                    "arabe": "خدمة",
+                    "latin": "5edma",
+                    "role": "radical"
+                  }
+                ],
+                "glose": "le travail",
+                "francais_indices": [
+                  3,
+                  4
+                ]
+              }
+            ]
+          },
+          "suivant": "fin-froide"
+        }
+      ],
+      "fin": null
+    },
+    {
+      "id": "depart",
+      "personnage": "Nadia",
+      "replique": {
+        "arabe": "بالصحّة! غادي تمشي دابا؟",
+        "latin": "bSSe77a! ghadi tmchi daba?",
+        "francais": "À ta santé ! Tu vas partir maintenant ?",
+        "audio": null,
+        "segments": [
+          {
+            "arabe": "بالصحّة",
+            "latin": "bSSe77a",
+            "mot_id": "a1-09-se77a",
+            "nature": "expression",
+            "glose": "bon appétit : « avec la santé »",
+            "francais_indices": [
+              0,
+              1,
+              2
+            ]
+          },
+          {
+            "arabe": "غادي تمشي",
+            "latin": "ghadi tmchi",
+            "mot_id": "a1-05-mcha",
+            "nature": "verbe",
+            "glose": "tu vas partir",
+            "francais_indices": [
+              3,
+              4,
+              5
+            ]
+          },
+          {
+            "arabe": "دابا",
+            "latin": "daba",
+            "mot_id": "a1-02-daba",
+            "nature": "adverbe",
+            "glose": "maintenant",
+            "francais_indices": [
+              6
+            ]
+          }
+        ]
+      },
+      "choix": [
+        {
+          "phrase": {
+            "arabe": "إيه. شكرا بزاف، و سلّمي على هاجر!",
+            "latin": "iyeh. choukran bezzaf, w sellmi 3la hajar!",
+            "francais": "Oui. Merci beaucoup, et passe le bonjour à Hajar !",
+            "audio": null,
+            "segments": [
+              {
+                "arabe": "إيه",
+                "latin": "iyeh",
+                "mot_id": "a1-01-iyeh",
+                "nature": "expression",
+                "glose": "oui",
+                "francais_indices": [
+                  0
+                ]
+              },
+              {
+                "arabe": "شكرا",
+                "latin": "choukran",
+                "mot_id": "a1-01-choukran",
+                "nature": "expression",
+                "glose": "merci",
+                "francais_indices": [
+                  1
+                ]
+              },
+              {
+                "arabe": "بزاف",
+                "latin": "bezzaf",
+                "mot_id": "a1-03-bezzaf",
+                "nature": "adverbe",
+                "glose": "beaucoup, très",
+                "francais_indices": [
+                  2
+                ]
+              },
+              {
+                "arabe": "و",
+                "latin": "w",
+                "mot_id": "a1-01-w",
+                "nature": "connecteur",
+                "glose": "et",
+                "francais_indices": [
+                  3
+                ]
+              },
+              {
+                "arabe": "سلّمي",
+                "latin": "sellmi",
+                "mot_id": "a2-32-sellem",
+                "nature": "verbe",
+                "parties": [
+                  {
+                    "latin": "sellm",
+                    "arabe": "سلّم",
+                    "role": "radical"
+                  },
+                  {
+                    "latin": "i",
+                    "arabe": "ي",
+                    "role": "suffixe"
+                  }
+                ],
+                "glose": "salue, à une femme",
+                "francais_indices": [
+                  4
+                ]
+              },
+              {
+                "arabe": "على",
+                "latin": "3la",
+                "mot_id": "a1-05-3la",
+                "nature": "preposition",
+                "glose": "sur, à",
+                "francais_indices": [
+                  5,
+                  6,
+                  7
+                ]
+              },
+              {
+                "arabe": "هاجر",
+                "latin": "hajar",
+                "mot_id": null,
+                "nature": "nom",
+                "glose": "Hajar",
+                "francais_indices": [
+                  8
+                ]
+              }
+            ]
+          },
+          "suivant": "fin-ok"
+        },
+        {
+          "phrase": {
+            "arabe": "إيه. بسلامة.",
+            "latin": "iyeh. bslama.",
+            "francais": "Oui. Au revoir.",
+            "audio": null,
+            "segments": [
+              {
+                "arabe": "إيه",
+                "latin": "iyeh",
+                "mot_id": "a1-01-iyeh",
+                "nature": "expression",
+                "glose": "oui",
+                "francais_indices": [
+                  0
+                ]
+              },
+              {
+                "arabe": "بسلامة",
+                "latin": "bslama",
+                "mot_id": "a1-01-bslama",
+                "nature": "expression",
+                "glose": "au revoir",
+                "francais_indices": [
+                  1,
+                  2
+                ]
+              }
+            ]
+          },
+          "suivant": "fin-courte"
+        }
+      ],
+      "fin": null
+    },
+    {
+      "id": "fin-ok",
+      "personnage": "Nadia",
+      "replique": {
+        "arabe": "الله يبارك فيك! زورنا مرة خرا!",
+        "latin": "llah ybarek fik! zourna merra 5ra!",
+        "francais": "Merci ! Reviens nous voir une autre fois !",
+        "audio": null,
+        "segments": [
+          {
+            "arabe": "الله يبارك فيك",
+            "latin": "llah ybarek fik",
+            "mot_id": "a2-25-llah-ybarek",
+            "nature": "expression",
+            "glose": "merci, en réponse à des félicitations",
+            "francais_indices": [
+              0
+            ]
+          },
+          {
+            "arabe": "زورنا",
+            "latin": "zourna",
+            "mot_id": "a2-32-zar",
+            "nature": "verbe",
+            "parties": [
+              {
+                "latin": "zour",
+                "arabe": "زور",
+                "role": "radical"
+              },
+              {
+                "latin": "na",
+                "arabe": "نا",
+                "role": "pronom",
+                "nature": "pronom"
+              }
+            ],
+            "glose": "rends-nous visite",
+            "francais_indices": [
+              1,
+              2,
+              3
+            ]
+          },
+          {
+            "arabe": "مرة خرا",
+            "latin": "merra 5ra",
+            "mot_id": "a2-25-merra-5ra",
+            "nature": "expression",
+            "glose": "une autre fois ; encore une fois",
+            "francais_indices": [
+              4,
+              5,
+              6
+            ]
+          }
+        ]
+      },
+      "choix": [],
+      "fin": {
+        "type": "reussie",
+        "explication": "Le bon vœu, un cadeau, une bouchée et un bonjour à la famille : Nadia t’invite déjà à revenir."
+      }
+    },
+    {
+      "id": "fin-courte",
+      "personnage": "Nadia",
+      "replique": {
+        "arabe": "بسلامة…",
+        "latin": "bslama…",
+        "francais": "Au revoir…",
+        "audio": "a1-01/bslama.mp3",
+        "segments": [
+          {
+            "arabe": "بسلامة",
+            "latin": "bslama",
+            "mot_id": "a1-01-bslama",
+            "nature": "expression",
+            "glose": "au revoir",
+            "francais_indices": [
+              0,
+              1
+            ]
+          }
+        ]
+      },
+      "choix": [],
+      "fin": {
+        "type": "maladroite",
+        "explication": "Tu pars sans remercier. Dis plutôt : « choukran bezzaf, sellmi 3la hajar ! »."
+      }
+    },
+    {
+      "id": "fin-froide",
+      "personnage": "Nadia",
+      "replique": {
+        "arabe": "أه… واخا.",
+        "latin": "ah… wa5a.",
+        "francais": "Ah… D’accord.",
+        "audio": null,
+        "segments": [
+          {
+            "arabe": "أه",
+            "latin": "ah",
+            "mot_id": null,
+            "nature": "expression",
+            "glose": "ah",
+            "francais_indices": [
+              0
+            ]
+          },
+          {
+            "arabe": "واخا",
+            "latin": "wa5a",
+            "mot_id": "a1-03-wa5a",
+            "nature": "expression",
+            "glose": "d’accord",
+            "francais_indices": [
+              1,
+              2
+            ]
+          }
+        ]
+      },
+      "choix": [],
+      "fin": {
+        "type": "maladroite",
+        "explication": "Refuser net un jour de fête peut blesser. Prends au moins une bouchée : « wa5a, ghir wa7da »."
+      }
+    },
+    {
+      "id": "fin-paquet",
+      "personnage": "Nadia",
+      "replique": {
+        "arabe": "أه… مزيان.",
+        "latin": "ah… mezyan.",
+        "francais": "Ah… C’est bien.",
+        "audio": null,
+        "segments": [
+          {
+            "arabe": "أه",
+            "latin": "ah",
+            "mot_id": null,
+            "nature": "expression",
+            "glose": "ah",
+            "francais_indices": [
+              0
+            ]
+          },
+          {
+            "arabe": "مزيان",
+            "latin": "mezyan",
+            "mot_id": "a1-01-mezyan",
+            "nature": "adverbe",
+            "glose": "bien",
+            "francais_indices": [
+              1,
+              2,
+              3
+            ]
+          }
+        ]
+      },
+      "choix": [],
+      "fin": {
+        "type": "maladroite",
+        "explication": "Tu arrives avec un paquet et tu le gardes. Dis plutôt : « jebt likoum l7elwa »."
+      }
+    },
+    {
+      "id": "fin-confuse",
+      "personnage": "Nadia",
+      "replique": {
+        "arabe": "مبارك مسعود؟ ما كاين لا ولد لا عرس!",
+        "latin": "mbarek mes3oud? ma kayn la weld la 3ers!",
+        "francais": "Félicitations ? Il n’y a ni bébé ni mariage !",
+        "audio": null,
+        "segments": [
+          {
+            "arabe": "مبارك مسعود",
+            "latin": "mbarek mes3oud",
+            "mot_id": "a2-32-mbarek-mes3oud",
+            "nature": "expression",
+            "glose": "félicitations",
+            "francais_indices": [
+              0
+            ]
+          },
+          {
+            "arabe": "ما كاين",
+            "latin": "ma kayn",
+            "mot_id": "a1-07-kayn",
+            "nature": "verbe",
+            "glose": "il n’y a pas",
+            "francais_indices": [
+              1,
+              2,
+              3,
+              4
+            ]
+          },
+          {
+            "arabe": "لا",
+            "latin": "la",
+            "mot_id": null,
+            "nature": "adverbe",
+            "glose": "ni",
+            "francais_indices": [
+              5
+            ]
+          },
+          {
+            "arabe": "ولد",
+            "latin": "weld",
+            "mot_id": "a1-02-weld",
+            "nature": "nom",
+            "glose": "garçon, fils",
+            "francais_indices": [
+              6
+            ]
+          },
+          {
+            "arabe": "لا",
+            "latin": "la",
+            "mot_id": null,
+            "nature": "adverbe",
+            "glose": "ni",
+            "francais_indices": [
+              7
+            ]
+          },
+          {
+            "arabe": "عرس",
+            "latin": "3ers",
+            "mot_id": "a2-18-3ers",
+            "nature": "nom",
+            "glose": "mariage",
+            "francais_indices": [
+              8
+            ]
+          }
+        ]
+      },
+      "choix": [],
+      "fin": {
+        "type": "maladroite",
+        "explication": "mbarek mes3oud est pour une naissance ou un mariage. Pour l3id : « 3idek mebrouk »."
+      }
+    }
+  ],
+  "source": {
+    "type": "modele",
+    "ref": null
+  },
+  "doute": null,
+  "review_status": "a_relire"
+}
