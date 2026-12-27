@@ -4,8 +4,8 @@
   "contexte": "À Casablanca, Karim présente sa grand-mère à Adam et à Salma. Elle sort les vieilles photos.",
   "repliques": [
     {
-      "arabe": "مرحبا بيكم! أجي تشوف، أ آدم. هاد تصاور قدام بزاف.",
-      "latin": "mer7ba bikoum! aji tchouf, a adam. had tSawer 9dam bezzaf.",
+      "arabe": "مرحبا بيكم! أجي تشوف، أ آدم. هاد التصاور قدام بزاف.",
+      "latin": "mer7ba bikoum! aji tchouf, a adam. had ttSawer 9dam bezzaf.",
       "francais": "Bienvenue ! Viens voir, Adam. Ces photos sont très vieilles.",
       "audio": null,
       "segments": [
@@ -53,7 +53,7 @@
               "role": "radical"
             }
           ],
-          "glose": "voir, avec « elle »",
+          "glose": "voir, avec « tu »",
           "francais_indices": [
             2
           ]
@@ -89,11 +89,23 @@
           ]
         },
         {
-          "arabe": "تصاور",
-          "latin": "tSawer",
+          "arabe": "التصاور",
+          "latin": "ttSawer",
           "mot_id": "a2-20-tsawer",
           "nature": "nom",
-          "glose": "photos",
+          "parties": [
+            {
+              "arabe": "ال",
+              "latin": "t",
+              "role": "article"
+            },
+            {
+              "arabe": "تصاور",
+              "latin": "tSawer",
+              "role": "radical"
+            }
+          ],
+          "glose": "les photos",
           "francais_indices": [
             5
           ]
@@ -772,7 +784,7 @@
               "role": "pronom"
             }
           ],
-          "glose": "sur elle ; avec 3reD : elle",
+          "glose": "d’elle",
           "francais_indices": [
             3,
             4,
@@ -1133,24 +1145,17 @@
       "personnage": "Jedda"
     },
     {
-      "arabe": "كول ليلة، كنت كنعاود حجاية ل كريم.",
+      "arabe": "كل ليلة، كنت كنعاود حجاية ل كريم.",
       "latin": "koul lila, kount kan3awed 7jaya l karim.",
       "francais": "Chaque soir, je racontais un conte à Karim.",
       "audio": null,
       "segments": [
         {
-          "arabe": "كول",
+          "arabe": "كل",
           "latin": "koul",
-          "mot_id": "a1-04-kla",
-          "nature": "verbe",
-          "parties": [
-            {
-              "arabe": "كول",
-              "latin": "koul",
-              "role": "radical"
-            }
-          ],
-          "glose": "mange",
+          "mot_id": null,
+          "nature": "autre",
+          "glose": "chaque",
           "francais_indices": [
             0
           ]
@@ -1441,8 +1446,8 @@
       "personnage": "Adam"
     },
     {
-      "arabe": "هادا راجلي، الله يرحمو. كان حشمان، ما كيبغيش التصاور.",
-      "latin": "hada rajli, llah yre7mou. kan 7echman, ma kaybghich ttSawer.",
+      "arabe": "هادا راجلي، الله يرحمو. كان حشمان، ما كانش كيبغي التصاور.",
+      "latin": "hada rajli, llah yre7mou. kan 7echman, ma kanch kaybghi ttSawer.",
       "francais": "C’est mon mari, paix à son âme. Il était timide, il n’aimait pas les photos.",
       "audio": null,
       "segments": [
@@ -1523,11 +1528,36 @@
           ]
         },
         {
-          "arabe": "ما كيبغيش",
-          "latin": "ma kaybghich",
+          "arabe": "ما كانش",
+          "latin": "ma kanch",
+          "mot_id": "a1-02-kan",
+          "nature": "verbe",
+          "glose": "il n’était pas",
+          "francais_indices": [
+            11,
+            12,
+            13,
+            14
+          ]
+        },
+        {
+          "arabe": "كيبغي",
+          "latin": "kaybghi",
           "mot_id": "a1-03-bgha",
           "nature": "verbe",
-          "glose": "il n’aime pas",
+          "parties": [
+            {
+              "arabe": "كي",
+              "latin": "kay",
+              "role": "prefixe"
+            },
+            {
+              "arabe": "بغي",
+              "latin": "bghi",
+              "role": "radical"
+            }
+          ],
+          "glose": "il aime",
           "francais_indices": [
             11,
             12,
@@ -1732,7 +1762,7 @@
           "latin": "wa7ed",
           "mot_id": "a1-14-wa7ed",
           "nature": "nombre",
-          "glose": "un",
+          "glose": "une",
           "francais_indices": [
             4
           ]

@@ -370,8 +370,8 @@
         "review_status": "a_relire"
       },
       {
-        "arabe": "فقت ف ليلة.",
-        "latin": "fe9t f lila.",
+        "arabe": "فقت ف الليل.",
+        "latin": "fe9t f llil.",
         "francais": "Je me suis réveillé dans la nuit.",
         "audio": null,
         "segments": [
@@ -411,11 +411,23 @@
             ]
           },
           {
-            "arabe": "ليلة",
-            "latin": "lila",
-            "mot_id": null,
+            "arabe": "الليل",
+            "latin": "llil",
+            "mot_id": "a1-06-lil",
             "nature": "nom",
-            "glose": "la nuit",
+            "parties": [
+              {
+                "arabe": "ال",
+                "latin": "l",
+                "role": "article"
+              },
+              {
+                "arabe": "ليل",
+                "latin": "lil",
+                "role": "radical"
+              }
+            ],
+            "glose": "le nuit, soir",
             "francais_indices": [
               5,
               6
@@ -550,8 +562,8 @@
         "review_status": "a_relire"
       },
       {
-        "arabe": "المشّ طاح من شرجم.",
-        "latin": "lmech Ta7 men cherjem.",
+        "arabe": "المشّ طاح من الشرجم.",
+        "latin": "lmech Ta7 men chcherjem.",
         "francais": "Le chat est tombé de la fenêtre.",
         "audio": null,
         "segments": [
@@ -601,11 +613,23 @@
             ]
           },
           {
-            "arabe": "شرجم",
-            "latin": "cherjem",
+            "arabe": "الشرجم",
+            "latin": "chcherjem",
             "mot_id": "a1-07-cherjem",
             "nature": "nom",
-            "glose": "fenêtre",
+            "parties": [
+              {
+                "arabe": "ال",
+                "latin": "ch",
+                "role": "article"
+              },
+              {
+                "arabe": "شرجم",
+                "latin": "cherjem",
+                "role": "radical"
+              }
+            ],
+            "glose": "la fenêtre",
             "francais_indices": [
               5,
               6
@@ -867,9 +891,9 @@
         "review_status": "a_relire"
       },
       {
-        "arabe": "داز واحد الطاكسي، و دزنا حنا.",
-        "latin": "daz wa7ed TTaksi, w dezna 7na.",
-        "francais": "Il est passé un taxi, et nous sommes passés, nous.",
+        "arabe": "داز كريم، و أنا دزت من بعدو.",
+        "latin": "daz karim, w ana dezt men be3dou.",
+        "francais": "Karim est passé, et moi, je suis passé après lui.",
         "audio": null,
         "segments": [
           {
@@ -886,41 +910,18 @@
             ],
             "glose": "il est passé",
             "francais_indices": [
-              0,
               1,
               2
             ]
           },
           {
-            "arabe": "واحد",
-            "latin": "wa7ed",
-            "mot_id": "a1-14-wa7ed",
-            "nature": "nombre",
-            "glose": "un",
-            "francais_indices": [
-              3
-            ]
-          },
-          {
-            "arabe": "الطاكسي",
-            "latin": "TTaksi",
-            "mot_id": "a1-05-taksi",
+            "arabe": "كريم",
+            "latin": "karim",
+            "mot_id": null,
             "nature": "nom",
-            "parties": [
-              {
-                "arabe": "ال",
-                "latin": "T",
-                "role": "article"
-              },
-              {
-                "arabe": "طاكسي",
-                "latin": "Taksi",
-                "role": "radical"
-              }
-            ],
-            "glose": "le taxi",
+            "glose": "Karim",
             "francais_indices": [
-              4
+              0
             ]
           },
           {
@@ -930,12 +931,22 @@
             "nature": "connecteur",
             "glose": "et",
             "francais_indices": [
-              5
+              3
             ]
           },
           {
-            "arabe": "دزنا",
-            "latin": "dezna",
+            "arabe": "أنا",
+            "latin": "ana",
+            "mot_id": "a1-01-ana",
+            "nature": "pronom",
+            "glose": "moi, je",
+            "francais_indices": [
+              4
+            ]
+          },
+          {
+            "arabe": "دزت",
+            "latin": "dezt",
             "mot_id": "a2-22-daz",
             "nature": "verbe",
             "parties": [
@@ -945,25 +956,26 @@
                 "role": "radical"
               },
               {
-                "arabe": "نا",
-                "latin": "na",
+                "arabe": "ت",
+                "latin": "t",
                 "role": "suffixe"
               }
             ],
-            "glose": "nous sommes passés",
+            "glose": "je suis passé",
             "francais_indices": [
+              5,
               6,
-              7,
-              8
+              7
             ]
           },
           {
-            "arabe": "حنا",
-            "latin": "7na",
-            "mot_id": null,
-            "nature": "pronom",
-            "glose": "nous",
+            "arabe": "من بعدو",
+            "latin": "men be3dou",
+            "mot_id": "a1-05-men-be3d",
+            "nature": "expression",
+            "glose": "après lui",
             "francais_indices": [
+              8,
               9
             ]
           }
@@ -1172,7 +1184,7 @@
       },
       "explication": "galt est « elle a dit ». Pour « je », le a tombe : goult."
     },
-    "exception": "Le même changement touche les pronoms : goult lik, mais gal lik. Avec dar, « faire », la voyelle devient e : dert.",
+    "exception": "Seul le verbe change, pas le pronom : goult lik, gal lik. Avec dar, « faire », la voyelle devient e : dert.",
     "erreurs_probables": [
       {
         "nature": "personne",
@@ -1182,7 +1194,7 @@
       {
         "nature": "personne",
         "erreur": "houma goulou",
-        "explication": "goulou est un ordre, ou un présent. Au passé, « ils ont dit » : galou."
+        "explication": "goulou est un ordre : « dites ! ». Au passé, « ils ont dit » : galou."
       },
       {
         "nature": "temps",
@@ -2314,7 +2326,7 @@
                 "role": "radical"
               }
             ],
-            "glose": "elle fait",
+            "glose": "tu fais",
             "francais_indices": [
               1
             ]
@@ -2621,7 +2633,7 @@
     "notion_id": "notion-commencer",
     "regle": [
       "bda, « commencer à » : bdit kan-, bditi kat-, bda kay-. Le second verbe garde ka- et la même personne.",
-      "b9a, « rester à, ne pas arrêter de » : b9it kan-, b9a kay-.",
+      "b9a, « rester à, ne pas arrêter de » : b9it kan-, b9a kay-. Avec la négation, c’est « ne… plus » : ma b9ach kay-.",
       "Pour l’avenir, le second verbe est court : ghadi nebda nhDer."
     ],
     "schema": {
@@ -3012,7 +3024,7 @@
             "latin": "b9a",
             "mot_id": "a2-18-b9it",
             "nature": "verbe",
-            "glose": "il reste",
+            "glose": "il a continué à",
             "francais_indices": [
               0,
               1,
@@ -3441,7 +3453,7 @@
                 "role": "radical"
               }
             ],
-            "glose": "la nuit",
+            "glose": "le noir",
             "francais_indices": [
               8,
               9
@@ -3671,8 +3683,8 @@
       },
       {
         "nature": "temps",
-        "erreur": "ghadi nebda kanhDer",
-        "explication": "Après ghadi nebda, la forme courte : ghadi nebda nhDer."
+        "erreur": "ghadi bdit nhDer",
+        "explication": "Après ghadi, bda prend la forme courte : ghadi nebda nhDer."
       },
       {
         "nature": "vocabulaire",

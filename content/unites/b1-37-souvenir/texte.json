@@ -3,8 +3,8 @@
   "titre": "Les étés chez ma grand-mère",
   "phrases": [
     {
-      "arabe": "ملّي كنت صغيرة، كنت كندوز الصيف عند جدّة ف العروبية.",
-      "latin": "melli kount Sghira, kount kandouz SSif 3end jedda f l3roubiya.",
+      "arabe": "ملّي كنت صغيرة، كنت كندوّز الصيف عند جدّة ف العروبية.",
+      "latin": "melli kount Sghira, kount kandouwwez SSif 3end jedda f l3roubiya.",
       "francais": "Quand j’étais petite, je passais l’été chez ma grand-mère, à la campagne.",
       "audio": null,
       "segments": [
@@ -87,23 +87,23 @@
           ]
         },
         {
-          "arabe": "كندوز",
-          "latin": "kandouz",
-          "mot_id": "a2-22-daz",
+          "arabe": "كندوّز",
+          "latin": "kandouwwez",
+          "mot_id": null,
           "nature": "verbe",
           "parties": [
             {
-              "arabe": "كن",
               "latin": "kan",
+              "arabe": "كن",
               "role": "prefixe"
             },
             {
-              "arabe": "دوز",
-              "latin": "douz",
+              "latin": "douwwez",
+              "arabe": "دوّز",
               "role": "radical"
             }
           ],
-          "glose": "je passe",
+          "glose": "je passe (un moment)",
           "francais_indices": [
             4,
             5
@@ -197,24 +197,17 @@
       "review_status": "a_relire"
     },
     {
-      "arabe": "كول صباح، كنت كنفيق بكري حيت الفرّوج كان كيغوّت.",
+      "arabe": "كل صباح، كنت كنفيق بكري حيت الفرّوج كان كيغوّت.",
       "latin": "koul Sba7, kount kanfi9 bekri 7it lferrouj kan kayghewwet.",
       "francais": "Chaque matin, je me réveillais tôt parce que le coq criait.",
       "audio": null,
       "segments": [
         {
-          "arabe": "كول",
+          "arabe": "كل",
           "latin": "koul",
-          "mot_id": "a1-04-kla",
-          "nature": "verbe",
-          "parties": [
-            {
-              "arabe": "كول",
-              "latin": "koul",
-              "role": "radical"
-            }
-          ],
-          "glose": "mange",
+          "mot_id": null,
+          "nature": "autre",
+          "glose": "chaque",
           "francais_indices": [
             0
           ]
@@ -1071,8 +1064,8 @@
       "review_status": "a_relire"
     },
     {
-      "arabe": "ولكن ريحة الخبز سخون ديما كتفكّرني بيها: بحال إلا أنا باقا صغيرة.",
-      "latin": "walakin ri7at l5oubz s5oun dima katfekkerni biha: b7al ila ana ba9a Sghira.",
+      "arabe": "ولكن ريحة الخبز السخون ديما كتفكّرني بيها: بحال إلا أنا باقا صغيرة.",
+      "latin": "walakin ri7at l5oubz ss5oun dima katfekkerni biha: b7al ila ana ba9a Sghira.",
       "francais": "Mais l’odeur du pain chaud me la rappelle toujours : comme si j’étais encore petite.",
       "audio": null,
       "segments": [
@@ -1121,11 +1114,24 @@
           ]
         },
         {
-          "arabe": "سخون",
-          "latin": "s5oun",
+          "arabe": "السخون",
+          "latin": "ss5oun",
           "mot_id": "a1-03-s5oun",
           "nature": "adjectif",
-          "glose": "chaud",
+          "parties": [
+            {
+              "arabe": "ال",
+              "latin": "s",
+              "nature": "article",
+              "role": "article"
+            },
+            {
+              "arabe": "سخون",
+              "latin": "s5oun",
+              "role": "radical"
+            }
+          ],
+          "glose": "chaud, chaude",
           "francais_indices": [
             5
           ]
@@ -1261,7 +1267,7 @@
         "À Casablanca"
       ],
       "bonne": 0,
-      "explication": "kount kandouz SSif 3end jedda f l3roubiya."
+      "explication": "kount kandouwwez SSif 3end jedda f l3roubiya."
     },
     {
       "id": "b1-37-texte-q2",
@@ -1283,7 +1289,7 @@
         "L’odeur du pain chaud"
       ],
       "bonne": 2,
-      "explication": "ri7at l5oubz s5oun dima katfekkerni biha."
+      "explication": "ri7at l5oubz ss5oun dima katfekkerni biha."
     }
   ],
   "source": {

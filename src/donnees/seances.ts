@@ -153,8 +153,10 @@ export async function commencerBilan(base: BaseDarija, ctx: Contexte, contenu: C
   const debut = ctx.maintenant();
   const journal = await lireJournal(base);
   const dernier = journal.findLast((e) => e.type === 'test' && e.unite_id === unite_id);
-  const vues = clesBilan(reponsesActives(journal).filter((r) => dernier?.type === 'test' && r.seance_id === dernier.seance_id));
-  const questions = composerBilan(contenu, unite_id, creerHasard(Date.parse(debut)), vues);
+  const reponses = reponsesActives(journal);
+  const vues = clesBilan(reponses.filter((r) => dernier?.type === 'test' && r.seance_id === dernier.seance_id));
+  const dernieres = new Map(reponses.flatMap((r) => r.effets.flatMap((e) => (e.element.sorte === 'mot' || r.phrase_id === null ? [] : [[cleElement(e.element), r.phrase_id] as const]))));
+  const questions = composerBilan(contenu, unite_id, creerHasard(Date.parse(debut)), vues, new Set(dernieres.values()));
   return ouvrir(base, ctx, { debut, genre: 'bilan', unite_id, activites: questions.map(({ epreuve, competence }) => ({ type: 'epreuve', epreuve, repere: null, reprise: 0, competence })) });
 }
 

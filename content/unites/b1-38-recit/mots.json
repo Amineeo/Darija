@@ -1178,8 +1178,8 @@
     "theme": "recits",
     "niveau": "B1",
     "exemple": {
-      "arabe": "شكون خبّا ساروت؟",
-      "latin": "chkoun 5ebba sarout?",
+      "arabe": "شكون خبّا الساروت؟",
+      "latin": "chkoun 5ebba ssarout?",
       "francais": "Qui a caché la clé ?",
       "audio": null,
       "segments": [
@@ -1205,11 +1205,23 @@
           ]
         },
         {
-          "arabe": "ساروت",
-          "latin": "sarout",
+          "arabe": "الساروت",
+          "latin": "ssarout",
           "mot_id": "a1-07-sarout",
           "nature": "nom",
-          "glose": "clé",
+          "parties": [
+            {
+              "arabe": "ال",
+              "latin": "s",
+              "role": "article"
+            },
+            {
+              "arabe": "ساروت",
+              "latin": "sarout",
+              "role": "radical"
+            }
+          ],
+          "glose": "la clé",
           "francais_indices": [
             3,
             4
@@ -1314,7 +1326,7 @@
       "region": null,
       "registre": "courant",
       "arabe_standard": null,
-      "usage": "« Je ne te crois pas » : ma kanti9ch bik."
+      "usage": "« Je ne te crois pas » : ma kanti9ch bik. Au passé, « tu as cru » : ti9ti. On entend aussi te9ti."
     },
     "emprunt": null,
     "source": {
@@ -1782,8 +1794,8 @@
     "theme": "recits",
     "niveau": "B1",
     "exemple": {
-      "arabe": "واخا تسلّف ليا البيكالة؟",
-      "latin": "wa5a tsellef liya lpikala?",
+      "arabe": "واخا تسلّفني البيكالة؟",
+      "latin": "wa5a tsellefni lpikala?",
       "francais": "Tu veux bien me prêter le vélo ?",
       "audio": null,
       "segments": [
@@ -1792,7 +1804,7 @@
           "latin": "wa5a",
           "mot_id": "a1-03-wa5a",
           "nature": "expression",
-          "glose": "d’accord",
+          "glose": "tu veux bien",
           "francais_indices": [
             0,
             1,
@@ -1800,36 +1812,11 @@
           ]
         },
         {
-          "arabe": "تسلّف",
-          "latin": "tsellef",
+          "arabe": "تسلّفني",
+          "latin": "tsellefni",
           "mot_id": "b1-38-sellef",
           "nature": "verbe",
-          "glose": "prêter, avec « tu »",
-          "francais_indices": [
-            3,
-            4
-          ]
-        },
-        {
-          "arabe": "ليا",
-          "latin": "liya",
-          "mot_id": "a1-14-liya",
-          "nature": "preposition",
-          "parties": [
-            {
-              "arabe": "ل",
-              "latin": "l",
-              "nature": "preposition",
-              "role": "preposition"
-            },
-            {
-              "arabe": "يا",
-              "latin": "iya",
-              "nature": "pronom",
-              "role": "pronom"
-            }
-          ],
-          "glose": "à moi, me",
+          "glose": "me prêter, avec « tu »",
           "francais_indices": [
             3,
             4
@@ -1866,7 +1853,7 @@
       "region": null,
       "registre": "courant",
       "arabe_standard": null,
-      "usage": "Avec l, on prête : sellef liya, « il m’a prêté ». tsellef men…, c’est emprunter."
+      "usage": "sellefni, « il m’a prêté ». tsellef men…, c’est l’inverse : emprunter à quelqu’un."
     },
     "emprunt": null,
     "source": {
@@ -2056,15 +2043,27 @@
     "niveau": "B1",
     "exemple": {
       "arabe": "كانت غير حلمة.",
-      "latin": "kanet ghir 7elma.",
+      "latin": "kant ghir 7elma.",
       "francais": "C’était seulement un rêve.",
       "audio": null,
       "segments": [
         {
           "arabe": "كانت",
-          "latin": "kanet",
+          "latin": "kant",
           "mot_id": "a1-02-kan",
           "nature": "verbe",
+          "parties": [
+            {
+              "arabe": "كان",
+              "latin": "kan",
+              "role": "radical"
+            },
+            {
+              "arabe": "ت",
+              "latin": "t",
+              "role": "suffixe"
+            }
+          ],
           "glose": "elle était",
           "francais_indices": [
             0,

@@ -110,6 +110,15 @@ describe('bilan et déblocage', () => {
     }
   });
 
+  it('le bilan évite la dernière phrase vue pour un verbe ou une notion', () => {
+    for (let graine = 1; graine <= 5; graine++) {
+      const verbes = composerBilan(contenu, UNITE, creerHasard(graine)).filter((x) => x.competence === 'conjugaison').map((x) => x.epreuve.phrase_id);
+      const suivant = composerBilan(contenu, UNITE, creerHasard(graine), new Set(), new Set(verbes));
+      expect(suivant).toHaveLength(QUESTIONS_BILAN);
+      expect(suivant.filter((x) => verbes.includes(x.epreuve.phrase_id))).toEqual([]);
+    }
+  });
+
   it('une erreur sans exercice pour la revoir ne bloque pas le bilan', async () => {
     const LOISIRS = 'a2-30-loisirs';
     // « kanmchi » à produire : un ancien verbe, présent dans le bilan, sans exercice écrit.

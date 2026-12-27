@@ -4,7 +4,7 @@
   "contexte": "À Casablanca, dans un café, Karim raconte à Adam et à Salma ce qui lui est arrivé la nuit dernière.",
   "repliques": [
     {
-      "arabe": "ما غاديش تيقو شنو وقع ليا البارح!",
+      "arabe": "ما غاديش تّيقو شنو وقع ليا البارح!",
       "latin": "ma ghadich tti9ou chnou w9e3 liya lbare7!",
       "francais": "Vous n’allez pas croire ce qui m’est arrivé hier !",
       "audio": null,
@@ -41,7 +41,7 @@
           ]
         },
         {
-          "arabe": "تيقو",
+          "arabe": "تّيقو",
           "latin": "tti9ou",
           "mot_id": "b1-38-kanti9",
           "nature": "verbe",
@@ -611,7 +611,7 @@
               "role": "radical"
             }
           ],
-          "glose": "la nuit",
+          "glose": "le noir",
           "francais_indices": [
             8
           ]
@@ -897,9 +897,9 @@
       "personnage": "Adam"
     },
     {
-      "arabe": "إيه. و لقيت جارتي الكبيرة واقفة ف الضلام، مع واحد الشمعة!",
-      "latin": "iyeh. w l9it jarti lkbira wa9fa f DDlam, m3a wa7ed chchem3a!",
-      "francais": "Oui. Et j’ai trouvé ma vieille voisine debout dans le noir, avec une bougie !",
+      "arabe": "إيه. و لقيت جارتي الكبيرة واقفة ف الضلام، و ف يدّها شمعة!",
+      "latin": "iyeh. w l9it jarti lkbira wa9fa f DDlam, w f yeddha chem3a!",
+      "francais": "Oui. Et j’ai trouvé ma vieille voisine debout dans le noir, et une bougie à la main !",
       "audio": null,
       "segments": [
         {
@@ -979,7 +979,7 @@
               "role": "suffixe"
             }
           ],
-          "glose": "grande, aînée",
+          "glose": "âgée",
           "francais_indices": [
             6
           ]
@@ -1021,52 +1021,64 @@
               "role": "radical"
             }
           ],
-          "glose": "la nuit",
+          "glose": "le noir",
           "francais_indices": [
             10,
             11
           ]
         },
         {
-          "arabe": "مع",
-          "latin": "m3a",
-          "mot_id": "a1-02-m3a",
-          "nature": "preposition",
-          "glose": "avec",
+          "arabe": "و",
+          "latin": "w",
+          "mot_id": "a1-01-w",
+          "nature": "connecteur",
+          "glose": "et",
           "francais_indices": [
             12
           ]
         },
         {
-          "arabe": "واحد",
-          "latin": "wa7ed",
-          "mot_id": "a1-14-wa7ed",
-          "nature": "nombre",
-          "glose": "un",
+          "arabe": "ف",
+          "latin": "f",
+          "mot_id": "a1-01-f",
+          "nature": "preposition",
+          "glose": "dans",
           "francais_indices": [
-            13
+            15
           ]
         },
         {
-          "arabe": "الشمعة",
-          "latin": "chchem3a",
-          "mot_id": "a2-32-chem3a",
+          "arabe": "يدّها",
+          "latin": "yeddha",
+          "mot_id": "a1-09-yedd",
           "nature": "nom",
           "parties": [
             {
-              "latin": "ch",
-              "arabe": "ال",
-              "role": "article",
-              "nature": "article"
+              "latin": "yedd",
+              "arabe": "يدّ",
+              "role": "radical"
             },
             {
-              "latin": "chem3a",
-              "arabe": "شمعة",
-              "role": "radical"
+              "latin": "ha",
+              "arabe": "ها",
+              "role": "pronom",
+              "nature": "pronom"
             }
           ],
-          "glose": "la bougie",
+          "glose": "sa main, à elle",
           "francais_indices": [
+            16,
+            17
+          ]
+        },
+        {
+          "arabe": "شمعة",
+          "latin": "chem3a",
+          "mot_id": "a2-32-chem3a",
+          "nature": "nom",
+          "glose": "bougie",
+          "francais_indices": [
+            13,
             14
           ]
         }
@@ -1160,7 +1172,7 @@
               "role": "pronom"
             }
           ],
-          "glose": "sur vous ; avec mebrouk : à vous",
+          "glose": "à vous",
           "francais_indices": [
             0,
             1,
@@ -1288,7 +1300,7 @@
               "role": "suffixe"
             }
           ],
-          "glose": "elle veut",
+          "glose": "elle voulait",
           "francais_indices": [
             2
           ]
@@ -1689,8 +1701,8 @@
       "personnage": "Karim"
     },
     {
-      "arabe": "هاد القصّة فشكل! و أنا كنت متيقّن بلي الجنّ!",
-      "latin": "had l9iSSa fchkel! w ana kount mti99en belli jjenn!",
+      "arabe": "هاد القصّة فشكل! و أنا كنت متيقّن بلي هاداك الجنّ!",
+      "latin": "had l9iSSa fchkel! w ana kount mti99en belli hadak jjenn!",
       "francais": "Cette histoire est bizarre ! Et moi, j’étais sûr que c’était le djinn !",
       "audio": null,
       "segments": [
@@ -1804,6 +1816,17 @@
           ]
         },
         {
+          "arabe": "هاداك",
+          "latin": "hadak",
+          "mot_id": "a2-19-hadak",
+          "nature": "pronom",
+          "glose": "celui-là",
+          "francais_indices": [
+            10,
+            11
+          ]
+        },
+        {
           "arabe": "الجنّ",
           "latin": "jjenn",
           "mot_id": "b1-38-jenn",
@@ -1823,8 +1846,6 @@
           ],
           "glose": "le djinn",
           "francais_indices": [
-            10,
-            11,
             12,
             13
           ]

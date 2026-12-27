@@ -28,8 +28,9 @@ const cleQuestion = (phrase_id: string, exercice: string) => `${phrase_id}|${exe
 /**
  * Tire un bilan : quatre questions par compétence, sans phrase répétée, une compétence après l'autre.
  * `dejaVues` : questions du bilan précédent, évitées tant qu'il en reste d'autres.
+ * `dernieres` : dernière phrase vue pour chaque notion ou verbe, évitée de même.
  */
-export function composerBilan(contenu: Contenu, unite_id: string, hasard: Hasard, dejaVues: ReadonlySet<string> = new Set()): QuestionBilan[] {
+export function composerBilan(contenu: Contenu, unite_id: string, hasard: Hasard, dejaVues: ReadonlySet<string> = new Set(), dernieres: ReadonlySet<string> = new Set()): QuestionBilan[] {
   const connus = motsJusqua(contenu, unite_id);
   const lecons = contenu.lecons.filter((l) => l.unite.id === unite_id);
   const elements = lecons.flatMap((l) => elementsLecon(contenu, l.lecon));
@@ -67,6 +68,7 @@ export function composerBilan(contenu: Contenu, unite_id: string, hasard: Hasard
         }
       }
     };
+    passer((p) => !dejaVues.has(cleQuestion(p.phrase_id, p.exercice)) && !dernieres.has(p.phrase_id));
     passer((p) => !dejaVues.has(cleQuestion(p.phrase_id, p.exercice)));
     passer(() => true);
     return sortie;

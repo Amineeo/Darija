@@ -470,3 +470,22 @@ Plan accepté par l'utilisateur le 27 décembre 2026.
 | `sbab` enseigné, `sabab` signalé et présent dans une écoute | les deux s'entendent |
 | Une phrase d'écoute retirée (`5aSSni sarout 5ra`) | elle met la clé au féminin, le cours l'emploie au masculin |
 | Deux phrases d'écoute gardées malgré une tournure soignée (`3endi amal annak`, `nej3louhoum`) | elles sont réellement dites, et ne servent qu'à l'écoute |
+
+## Unités B1 37 et 38
+
+Écrites sans plan préalable, à la demande de l'utilisateur.
+
+| Décision | Raison |
+|---|---|
+| Quatre notions ajoutées à `content/grammaire.json` : l'enfance, le souvenir, le décor et l'événement, commencer et continuer | chaque unité enseigne trois notions |
+| « Se souvenir de » : `39el 3la` et `ba9i 3a9el 3la` ; `tfekkert` signalé, sans `3la` | DODa atteste les deux constructions |
+| `ma kountch kanl3eb` enseigné, `kount ma kanl3ebch` signalé et accepté | les deux s'entendent ; la négation sur `kan` est la plus sûre |
+| « Il m'a prêté » : `sellefni`, `tsellefni` ; `tsellef liya` seulement accepté à la saisie | DODa ne donne que le pronom collé au verbe |
+| Passer un moment : `kandouwwez`, jamais `kandouz` | `daz` veut dire passer quelque part |
+| `mfechchcha` au féminin, `mfechcha` accepté | l'arabe porte trois ش |
+| `melli`, `fach` et `mnin` pour « quand » dans un récit ; `imta` seulement en question | usage dominant dans DODa |
+| `gal` écrit avec ڭ ; `gelt` et `golt` signalés | l'arabe گ est exclu par le projet |
+| `tenjra`, `m9elle9` et `batal` retirés de l'unité 38, remplacés par `kan9sed`, `bdde7k` et `7ma9` | les trois premiers sont déjà enseignés en A2 |
+| `ma kayn chi 7edd` et `ghadi nebda kanhDer` jamais présentés comme faux | ils s'entendent peut-être |
+| Le mot « djinn » expliqué dans la note culturelle : beaucoup évitent de le prononcer | rester exact et respectueux |
+| Le bilan évite la dernière phrase vue pour chaque notion ou verbe | un bilan pouvait reposer la phrase de la veille ; trouvé par le test de recette |
