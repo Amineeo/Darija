@@ -114,6 +114,7 @@
 - Deux défauts de l'application corrigés le 27 décembre 2026, avec les unités 29 et 30 :
   - après un bilan manqué, « Revoir mes erreurs » ne faisait rien, et empêchait de repasser le bilan, quand il ne restait que d'anciens verbes sans exercice pour les revoir ; l'écran propose maintenant « Passer le bilan » (test ajouté) ;
   - l'ouverture d'une séance relisait l'historique une fois par élément connu ; une seule lecture suffit, avec le même résultat ;
+  - la fabrication des exercices refaisait trois calculs à chaque élément ; ils sont gardés en mémoire, 41 423 exercices comparés avant et après, tous identiques. Deux tests dépassaient 30 secondes à cause de cette lenteur : à surveiller quand le contenu grandira ;
   - `scripts/parcours.ts` attend 20 secondes au lieu de 5, car quatre écrans se jouent à la fois ; en échange, il signale tout calcul de l'application qui fige l'écran plus de 2,5 secondes.
 
 ## Reste

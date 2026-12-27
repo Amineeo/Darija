@@ -82,9 +82,10 @@ describe('questions sans double réponse', () => {
     const parFrancais = new Map<string, Set<string>>();
     for (const p of contenu.phrases.values()) parFrancais.set(p.francais, (parFrancais.get(p.francais) ?? new Set()).add(texte(p)));
     const elements = [...contenu.mots.keys()].flatMap((id) => (['dar_fr', 'fr_dar'] as const).map((variante) => ({ sorte: 'mot' as const, id, variante })));
+    const connus = motsJusqua(contenu, derniere);
     let vues = 0;
     for (const el of elements) {
-      for (const p of possibles(el, contenu, motsJusqua(contenu, derniere), creerHasard(graine))) {
+      for (const p of possibles(el, contenu, connus, creerHasard(graine))) {
         if (p.exercice !== 'qcm' && p.exercice !== 'trou') continue;
         const { forme, correction } = p.creer();
         if (forme.type !== 'choix' || !correction) continue;

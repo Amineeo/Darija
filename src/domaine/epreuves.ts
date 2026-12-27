@@ -5,6 +5,7 @@ import { DEFINITIONS } from './grammaire.ts';
 import { accessible, phrasesAccessibles, phrasesAudibles, presente, type Contenu } from './contenu.ts';
 import type { Hasard } from './hasard.ts';
 import type { Matiere } from './matiere.ts';
+import { cleElement } from './planificateur.ts';
 
 export interface OptionChoix {
   arabe?: string;
@@ -226,17 +227,53 @@ export const epreuveOrale = (id: string, phrase: Phrase & { audio: string }): Ep
 /** Une dictée plus longue ferait travailler la mémoire plus que l'oreille. */
 const DICTEE_MAX = 5;
 
+/** Exercices écrits qui visent chaque élément, dans l'ordre du contenu, calculés une fois par contenu. */
+const exercicesParContenu = new WeakMap<Contenu, Map<string, Exercice[]>>();
+function exercicesVisant(contenu: Contenu, element: ElementRef): readonly Exercice[] {
+  let table = exercicesParContenu.get(contenu);
+  if (!table) {
+    table = new Map();
+    for (const e of contenu.exercices.values()) {
+      for (const cle of new Set(elementsDe(e).map(cleElement))) {
+        const liste = table.get(cle);
+        if (liste) liste.push(e);
+        else table.set(cle, [e]);
+      }
+    }
+    exercicesParContenu.set(contenu, table);
+  }
+  return table.get(cleElement(element)) ?? [];
+}
+
+interface Acquis {
+  contenu: Contenu;
+  taille: number;
+  phrases: ReturnType<typeof phrasesAccessibles>;
+  /** Formes réellement rencontrées : une seule entrée par graphie. */
+  formes: Map<string, Segment>;
+}
+/** Ce que les mots connus rendent lisible. Une séance interroge des centaines d'éléments avec le même ensemble de mots. */
+const acquisParConnus = new WeakMap<ReadonlySet<string>, Acquis>();
+function acquisDe(contenu: Contenu, connus: ReadonlySet<string>): Acquis {
+  const garde = acquisParConnus.get(connus);
+  if (garde && garde.contenu === contenu && garde.taille === connus.size) return garde;
+  const phrases = phrasesAccessibles(contenu, connus);
+  const formes = new Map<string, Segment>();
+  for (const [, p] of phrases) for (const s of p.segments) if (s.mot_id && s.glose) formes.set(s.latin, s);
+  const acquis = { contenu, taille: connus.size, phrases, formes };
+  acquisParConnus.set(connus, acquis);
+  return acquis;
+}
+
 /**
  * Tous les exercices possibles pour un élément, avec les seuls mots déjà présentés.
  * Les exercices sonores n'y figurent que si `jouable` est donné : il dit quel son peut être lu maintenant.
  */
 export function possibles(element: ElementRef, contenu: Contenu, connus: ReadonlySet<string>, hasard: Hasard, jouable?: (audio: string) => boolean): Possible[] {
   const sortie: Possible[] = [];
-  const phrases = phrasesAccessibles(contenu, connus);
+  const { phrases, formes } = acquisDe(contenu, connus);
 
-  for (const e of contenu.exercices.values()) {
-    const vises = elementsDe(e);
-    if (!vises.some((x) => x.sorte === element.sorte && x.id === element.id && x.variante === element.variante)) continue;
+  for (const e of exercicesVisant(contenu, element)) {
     if (!presente(contenu, e.id, connus) || !phrasesDe(e).every((p) => accessible(p, connus))) continue;
     const pret = depuisExercice(e, hasard, contenu);
     if (pret) sortie.push({ phrase_id: e.id, exercice: e.type, creer: () => pret });
@@ -299,9 +336,6 @@ export function possibles(element: ElementRef, contenu: Contenu, connus: Readonl
     return sortie;
   }
 
-  // Formes réellement rencontrées : une seule entrée par graphie.
-  const formes = new Map<string, Segment>();
-  for (const [, p] of phrases) for (const s of p.segments) if (s.mot_id && s.glose) formes.set(s.latin, s);
   const voisins = (s: Segment, nature: Nature, memeMot: boolean) => {
     // Deux mots de même sens (« mon père ») ne s'opposent jamais dans une question.
     const sens = contenu.mots.get(s.mot_id ?? '')?.francais ?? [];
