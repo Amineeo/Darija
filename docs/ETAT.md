@@ -124,7 +124,7 @@
   - chacune : 3 fiches, 5 leçons, 54 exercices, dialogue, texte, mise en situation ; 41 et 54 enregistrements réels ;
   - contenu et exercices contrôlés par `relecteur-darija` ; corrections faites, non relues une seconde fois ; phrases d'écoute seulement comparées à une transcription automatique ; choix dans `docs/DECISIONS.md` ;
   - `npm run parcours` joué en entier sur chacune, l'une après l'autre, puis `npm run parcours:suivi` avec 34 unités : aucun défaut mesuré, sauf que le tirage n'a donné aucune dictée dans certaines parties de l'unité 33 ; rejouée, elle en a donné quatre sur un des deux formats.
-- Unités A2 35 « Petits problèmes » (30 mots, verbes `chfer`, `nsa`) et 36 « Bilan A2 » (21 mots, verbes `wellef`, `wella`), écrites le 27 décembre 2026, sur la branche, en attente de l'accord de l'utilisateur. Le niveau A2 est complet :
+- Unités A2 35 « Petits problèmes » (30 mots, verbes `chfer`, `nsa`) et 36 « Bilan A2 » (21 mots, verbes `wellef`, `wella`), écrites, fusionnées et en ligne le 27 décembre 2026, avec l'accord de l'utilisateur. Le niveau A2 est complet :
   - chacune : 3 fiches, 5 leçons, 54 exercices, dialogue, texte, mise en situation ; 54 et 55 enregistrements réels ;
   - contenu et exercices contrôlés par `relecteur-darija` ; corrections faites, non relues une seconde fois ; phrases d'écoute seulement comparées à une transcription automatique ; choix dans `docs/DECISIONS.md` ;
   - `npm run parcours` joué en entier sur chacune, l'une après l'autre, puis `npm run parcours:suivi` avec 36 unités : aucun défaut mesuré ; l'unité 35 a été jouée deux fois, le premier tirage n'ayant donné aucune dictée dans un des deux formats.
