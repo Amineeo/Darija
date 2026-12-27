@@ -1,0 +1,1355 @@
+{
+  "id": "a2-33-situation",
+  "titre": "Au guichet",
+  "mission": "Tu es à l’arrondissement pour un certificat de résidence. L’employé t’appelle. Demande ton papier, présente ton dossier, et repars avec le reçu.",
+  "depart": "debut",
+  "noeuds": [
+    {
+      "id": "debut",
+      "personnage": "l’employé",
+      "replique": {
+        "arabe": "تفضل! شنو بغيتي؟",
+        "latin": "tfeDDel! chnou bghiti?",
+        "francais": "Je t’en prie ! Qu’est-ce que tu veux ?",
+        "audio": null,
+        "segments": [
+          {
+            "arabe": "تفضل",
+            "latin": "tfeDDel",
+            "mot_id": "a1-03-tfeddel",
+            "nature": "expression",
+            "glose": "je t’en prie, voilà",
+            "francais_indices": [
+              0,
+              1,
+              2,
+              3
+            ]
+          },
+          {
+            "arabe": "شنو",
+            "latin": "chnou",
+            "mot_id": "a1-01-chnou",
+            "nature": "interrogatif",
+            "glose": "quoi",
+            "francais_indices": [
+              4,
+              5,
+              6
+            ]
+          },
+          {
+            "arabe": "بغيتي",
+            "latin": "bghiti",
+            "mot_id": "a1-03-bgha",
+            "nature": "verbe",
+            "parties": [
+              {
+                "arabe": "بغي",
+                "latin": "bghi",
+                "role": "radical"
+              },
+              {
+                "arabe": "تي",
+                "latin": "ti",
+                "role": "suffixe"
+              }
+            ],
+            "glose": "tu veux",
+            "francais_indices": [
+              7,
+              8
+            ]
+          }
+        ]
+      },
+      "choix": [
+        {
+          "phrase": {
+            "arabe": "بغيت شهادة السكنى، عافاك.",
+            "latin": "bghit chahadat ssekna, 3afak.",
+            "francais": "Je voudrais un certificat de résidence, s’il vous plaît.",
+            "audio": null,
+            "segments": [
+              {
+                "arabe": "بغيت",
+                "latin": "bghit",
+                "mot_id": "a1-03-bgha",
+                "nature": "verbe",
+                "parties": [
+                  {
+                    "arabe": "بغي",
+                    "latin": "bghi",
+                    "role": "radical"
+                  },
+                  {
+                    "arabe": "ت",
+                    "latin": "t",
+                    "role": "suffixe"
+                  }
+                ],
+                "glose": "je veux",
+                "francais_indices": [
+                  0,
+                  1
+                ]
+              },
+              {
+                "arabe": "شهادة السكنى",
+                "latin": "chahadat ssekna",
+                "mot_id": "a2-33-chahadat-ssekna",
+                "nature": "expression",
+                "glose": "certificat de résidence",
+                "francais_indices": [
+                  2,
+                  3,
+                  4,
+                  5
+                ]
+              },
+              {
+                "arabe": "عافاك",
+                "latin": "3afak",
+                "mot_id": "a1-03-3afak",
+                "nature": "expression",
+                "glose": "s’il te plaît",
+                "francais_indices": [
+                  6,
+                  7,
+                  8,
+                  9
+                ]
+              }
+            ]
+          },
+          "suivant": "papiers"
+        },
+        {
+          "phrase": {
+            "arabe": "أنا ساكن ف الرباط.",
+            "latin": "ana saken f rrbaT.",
+            "francais": "Moi, j’habite à Rabat.",
+            "audio": null,
+            "segments": [
+              {
+                "arabe": "أنا",
+                "latin": "ana",
+                "mot_id": "a1-01-ana",
+                "nature": "pronom",
+                "glose": "moi, je",
+                "francais_indices": [
+                  0
+                ]
+              },
+              {
+                "arabe": "ساكن",
+                "latin": "saken",
+                "mot_id": "a1-07-saken",
+                "nature": "adjectif",
+                "glose": "j’habite, tu habites, il habite",
+                "francais_indices": [
+                  1,
+                  2
+                ]
+              },
+              {
+                "arabe": "ف",
+                "latin": "f",
+                "mot_id": "a1-01-f",
+                "nature": "preposition",
+                "glose": "dans",
+                "francais_indices": [
+                  3
+                ]
+              },
+              {
+                "arabe": "الرباط",
+                "latin": "rrbaT",
+                "mot_id": null,
+                "nature": "nom",
+                "glose": "Rabat",
+                "francais_indices": [
+                  4
+                ]
+              }
+            ]
+          },
+          "suivant": "erreur"
+        }
+      ],
+      "fin": null
+    },
+    {
+      "id": "erreur",
+      "personnage": "l’employé",
+      "replique": {
+        "arabe": "مزيان، ولكن شنو كتحتاج؟",
+        "latin": "mezyan, walakin chnou kat7taj?",
+        "francais": "Très bien, mais de quoi as-tu besoin ?",
+        "audio": null,
+        "segments": [
+          {
+            "arabe": "مزيان",
+            "latin": "mezyan",
+            "mot_id": "a1-01-mezyan",
+            "nature": "adverbe",
+            "glose": "bien",
+            "francais_indices": [
+              0,
+              1
+            ]
+          },
+          {
+            "arabe": "ولكن",
+            "latin": "walakin",
+            "mot_id": "a1-02-walakin",
+            "nature": "connecteur",
+            "glose": "mais",
+            "francais_indices": [
+              2
+            ]
+          },
+          {
+            "arabe": "شنو",
+            "latin": "chnou",
+            "mot_id": "a1-01-chnou",
+            "nature": "interrogatif",
+            "glose": "quoi",
+            "francais_indices": [
+              3,
+              4
+            ]
+          },
+          {
+            "arabe": "كتحتاج",
+            "latin": "kat7taj",
+            "mot_id": "a2-33-kan7taj",
+            "nature": "verbe",
+            "parties": [
+              {
+                "latin": "kat",
+                "arabe": "كت",
+                "role": "prefixe"
+              },
+              {
+                "latin": "7taj",
+                "arabe": "حتاج",
+                "role": "radical"
+              }
+            ],
+            "glose": "tu as besoin de",
+            "francais_indices": [
+              5,
+              6
+            ]
+          }
+        ]
+      },
+      "choix": [
+        {
+          "phrase": {
+            "arabe": "كنحتاج شهادة السكنى، عافاك.",
+            "latin": "kan7taj chahadat ssekna, 3afak.",
+            "francais": "J’ai besoin d’un certificat de résidence, s’il vous plaît.",
+            "audio": null,
+            "segments": [
+              {
+                "arabe": "كنحتاج",
+                "latin": "kan7taj",
+                "mot_id": "a2-33-kan7taj",
+                "nature": "verbe",
+                "parties": [
+                  {
+                    "latin": "kan",
+                    "arabe": "كن",
+                    "role": "prefixe"
+                  },
+                  {
+                    "latin": "7taj",
+                    "arabe": "حتاج",
+                    "role": "radical"
+                  }
+                ],
+                "glose": "j’ai besoin de",
+                "francais_indices": [
+                  0,
+                  1,
+                  2
+                ]
+              },
+              {
+                "arabe": "شهادة السكنى",
+                "latin": "chahadat ssekna",
+                "mot_id": "a2-33-chahadat-ssekna",
+                "nature": "expression",
+                "glose": "certificat de résidence",
+                "francais_indices": [
+                  3,
+                  4,
+                  5,
+                  6,
+                  7
+                ]
+              },
+              {
+                "arabe": "عافاك",
+                "latin": "3afak",
+                "mot_id": "a1-03-3afak",
+                "nature": "expression",
+                "glose": "s’il te plaît",
+                "francais_indices": [
+                  8,
+                  9,
+                  10,
+                  11
+                ]
+              }
+            ]
+          },
+          "suivant": "papiers"
+        },
+        {
+          "phrase": {
+            "arabe": "والو، شكرا.",
+            "latin": "walou, choukran.",
+            "francais": "Rien, merci.",
+            "audio": "a1-03/ecoute-15.mp3",
+            "segments": [
+              {
+                "arabe": "والو",
+                "latin": "walou",
+                "mot_id": "a1-15-walou",
+                "nature": "pronom",
+                "glose": "rien",
+                "francais_indices": [
+                  0
+                ]
+              },
+              {
+                "arabe": "شكرا",
+                "latin": "choukran",
+                "mot_id": "a1-01-choukran",
+                "nature": "expression",
+                "glose": "merci",
+                "francais_indices": [
+                  1
+                ]
+              }
+            ]
+          },
+          "suivant": "fin-vide"
+        }
+      ],
+      "fin": null
+    },
+    {
+      "id": "papiers",
+      "personnage": "l’employé",
+      "replique": {
+        "arabe": "واش معاك الپاسپور و الكونطرا؟",
+        "latin": "wach m3ak lpaspour w lkounTra?",
+        "francais": "Est-ce que tu as avec toi le passeport et le contrat ?",
+        "audio": null,
+        "segments": [
+          {
+            "arabe": "واش",
+            "latin": "wach",
+            "mot_id": "a1-01-wach",
+            "nature": "interrogatif",
+            "glose": "est-ce que",
+            "francais_indices": [
+              0,
+              1
+            ]
+          },
+          {
+            "arabe": "معاك",
+            "latin": "m3ak",
+            "mot_id": "a1-02-m3a",
+            "nature": "preposition",
+            "parties": [
+              {
+                "arabe": "معا",
+                "latin": "m3a",
+                "nature": "preposition",
+                "role": "radical"
+              },
+              {
+                "arabe": "ك",
+                "latin": "k",
+                "nature": "pronom",
+                "role": "pronom"
+              }
+            ],
+            "glose": "avec toi",
+            "francais_indices": [
+              2,
+              3,
+              4,
+              5
+            ]
+          },
+          {
+            "arabe": "الپاسپور",
+            "latin": "lpaspour",
+            "mot_id": "a2-20-paspour",
+            "nature": "nom",
+            "parties": [
+              {
+                "arabe": "ال",
+                "latin": "l",
+                "role": "article"
+              },
+              {
+                "arabe": "پاسپور",
+                "latin": "paspour",
+                "role": "radical"
+              }
+            ],
+            "glose": "le passeport",
+            "francais_indices": [
+              6,
+              7
+            ]
+          },
+          {
+            "arabe": "و",
+            "latin": "w",
+            "mot_id": "a1-01-w",
+            "nature": "connecteur",
+            "glose": "et",
+            "francais_indices": [
+              8
+            ]
+          },
+          {
+            "arabe": "الكونطرا",
+            "latin": "lkounTra",
+            "mot_id": "a2-27-kountra",
+            "nature": "nom",
+            "parties": [
+              {
+                "arabe": "ال",
+                "latin": "l",
+                "role": "article"
+              },
+              {
+                "arabe": "كونطرا",
+                "latin": "kounTra",
+                "role": "radical"
+              }
+            ],
+            "glose": "le contrat",
+            "francais_indices": [
+              9,
+              10
+            ]
+          }
+        ]
+      },
+      "choix": [
+        {
+          "phrase": {
+            "arabe": "إيه، ها هوما.",
+            "latin": "iyeh, ha houma.",
+            "francais": "Oui, les voilà.",
+            "audio": null,
+            "segments": [
+              {
+                "arabe": "إيه",
+                "latin": "iyeh",
+                "mot_id": "a1-01-iyeh",
+                "nature": "expression",
+                "glose": "oui",
+                "francais_indices": [
+                  0
+                ]
+              },
+              {
+                "arabe": "ها هوما",
+                "latin": "ha houma",
+                "mot_id": null,
+                "nature": "expression",
+                "glose": "les voilà",
+                "francais_indices": [
+                  1,
+                  2
+                ]
+              }
+            ]
+          },
+          "suivant": "stimara"
+        },
+        {
+          "phrase": {
+            "arabe": "مازال ما جبتهمش.",
+            "latin": "mazal ma jebthoumch.",
+            "francais": "Je ne les ai pas encore apportés.",
+            "audio": null,
+            "segments": [
+              {
+                "arabe": "مازال",
+                "latin": "mazal",
+                "mot_id": "a1-13-mazal",
+                "nature": "adverbe",
+                "glose": "encore, pas encore",
+                "francais_indices": [
+                  4,
+                  5
+                ]
+              },
+              {
+                "arabe": "ما جبتهمش",
+                "latin": "ma jebthoumch",
+                "mot_id": "a2-17-jab",
+                "nature": "verbe",
+                "glose": "je ne les ai pas apportés",
+                "francais_indices": [
+                  0,
+                  1,
+                  2,
+                  3,
+                  6
+                ]
+              }
+            ]
+          },
+          "suivant": "fin-papiers"
+        }
+      ],
+      "fin": null
+    },
+    {
+      "id": "stimara",
+      "personnage": "l’employé",
+      "replique": {
+        "arabe": "مزيان. و الاستمارة، واش عمّرتيها؟",
+        "latin": "mezyan. w listimara, wach 3emmertiha?",
+        "francais": "Bien. Et le formulaire, est-ce que tu l’as rempli ?",
+        "audio": null,
+        "segments": [
+          {
+            "arabe": "مزيان",
+            "latin": "mezyan",
+            "mot_id": "a1-01-mezyan",
+            "nature": "adverbe",
+            "glose": "bien",
+            "francais_indices": [
+              0
+            ]
+          },
+          {
+            "arabe": "و",
+            "latin": "w",
+            "mot_id": "a1-01-w",
+            "nature": "connecteur",
+            "glose": "et",
+            "francais_indices": [
+              1
+            ]
+          },
+          {
+            "arabe": "الاستمارة",
+            "latin": "listimara",
+            "mot_id": "a2-33-istimara",
+            "nature": "nom",
+            "parties": [
+              {
+                "latin": "l",
+                "arabe": "ال",
+                "role": "article",
+                "nature": "article"
+              },
+              {
+                "latin": "istimara",
+                "arabe": "استمارة",
+                "role": "radical"
+              }
+            ],
+            "glose": "le formulaire",
+            "francais_indices": [
+              2,
+              3
+            ]
+          },
+          {
+            "arabe": "واش",
+            "latin": "wach",
+            "mot_id": "a1-01-wach",
+            "nature": "interrogatif",
+            "glose": "est-ce que",
+            "francais_indices": [
+              4,
+              5
+            ]
+          },
+          {
+            "arabe": "عمّرتيها",
+            "latin": "3emmertiha",
+            "mot_id": "a2-33-3emmer",
+            "nature": "verbe",
+            "parties": [
+              {
+                "latin": "3emmer",
+                "arabe": "عمّر",
+                "role": "radical"
+              },
+              {
+                "latin": "ti",
+                "arabe": "تي",
+                "role": "suffixe"
+              },
+              {
+                "latin": "ha",
+                "arabe": "ها",
+                "role": "pronom",
+                "nature": "pronom"
+              }
+            ],
+            "glose": "tu l’as rempli",
+            "francais_indices": [
+              6,
+              7,
+              8,
+              9
+            ]
+          }
+        ]
+      },
+      "choix": [
+        {
+          "phrase": {
+            "arabe": "مازال… صافي، دابا عمّرتها!",
+            "latin": "mazal… Safi, daba 3emmertha!",
+            "francais": "Pas encore… Ça y est, maintenant, je l’ai rempli !",
+            "audio": null,
+            "segments": [
+              {
+                "arabe": "مازال",
+                "latin": "mazal",
+                "mot_id": "a1-13-mazal",
+                "nature": "adverbe",
+                "glose": "encore, pas encore",
+                "francais_indices": [
+                  0,
+                  1
+                ]
+              },
+              {
+                "arabe": "صافي",
+                "latin": "Safi",
+                "mot_id": "a1-04-safi",
+                "nature": "expression",
+                "glose": "c’est bon, d’accord",
+                "francais_indices": [
+                  2,
+                  3,
+                  4
+                ]
+              },
+              {
+                "arabe": "دابا",
+                "latin": "daba",
+                "mot_id": "a1-02-daba",
+                "nature": "adverbe",
+                "glose": "maintenant",
+                "francais_indices": [
+                  5
+                ]
+              },
+              {
+                "arabe": "عمّرتها",
+                "latin": "3emmertha",
+                "mot_id": "a2-33-3emmer",
+                "nature": "verbe",
+                "parties": [
+                  {
+                    "latin": "3emmer",
+                    "arabe": "عمّر",
+                    "role": "radical"
+                  },
+                  {
+                    "latin": "t",
+                    "arabe": "ت",
+                    "role": "suffixe"
+                  },
+                  {
+                    "latin": "ha",
+                    "arabe": "ها",
+                    "role": "pronom",
+                    "nature": "pronom"
+                  }
+                ],
+                "glose": "je l’ai rempli",
+                "francais_indices": [
+                  6,
+                  7,
+                  8,
+                  9
+                ]
+              }
+            ]
+          },
+          "suivant": "wesl"
+        },
+        {
+          "phrase": {
+            "arabe": "إيه، عمّرتها ف الدار.",
+            "latin": "iyeh, 3emmertha f ddar.",
+            "francais": "Oui, je l’ai rempli à la maison.",
+            "audio": null,
+            "segments": [
+              {
+                "arabe": "إيه",
+                "latin": "iyeh",
+                "mot_id": "a1-01-iyeh",
+                "nature": "expression",
+                "glose": "oui",
+                "francais_indices": [
+                  0
+                ]
+              },
+              {
+                "arabe": "عمّرتها",
+                "latin": "3emmertha",
+                "mot_id": "a2-33-3emmer",
+                "nature": "verbe",
+                "parties": [
+                  {
+                    "latin": "3emmer",
+                    "arabe": "عمّر",
+                    "role": "radical"
+                  },
+                  {
+                    "latin": "t",
+                    "arabe": "ت",
+                    "role": "suffixe"
+                  },
+                  {
+                    "latin": "ha",
+                    "arabe": "ها",
+                    "role": "pronom",
+                    "nature": "pronom"
+                  }
+                ],
+                "glose": "je l’ai rempli",
+                "francais_indices": [
+                  1,
+                  2,
+                  3,
+                  4
+                ]
+              },
+              {
+                "arabe": "ف",
+                "latin": "f",
+                "mot_id": "a1-01-f",
+                "nature": "preposition",
+                "glose": "dans",
+                "francais_indices": [
+                  5
+                ]
+              },
+              {
+                "arabe": "الدار",
+                "latin": "ddar",
+                "mot_id": "a1-02-ddar",
+                "nature": "nom",
+                "parties": [
+                  {
+                    "arabe": "ال",
+                    "latin": "d",
+                    "role": "article"
+                  },
+                  {
+                    "arabe": "دار",
+                    "latin": "dar",
+                    "role": "radical"
+                  }
+                ],
+                "glose": "la maison",
+                "francais_indices": [
+                  6,
+                  7
+                ]
+              }
+            ]
+          },
+          "suivant": "wesl"
+        }
+      ],
+      "fin": null
+    },
+    {
+      "id": "wesl",
+      "personnage": "l’employé",
+      "replique": {
+        "arabe": "صافي، الدوسي كامل. رجع غدا!",
+        "latin": "Safi, ddousi kamel. rje3 ghedda!",
+        "francais": "C’est bon, le dossier est complet. Reviens demain !",
+        "audio": null,
+        "segments": [
+          {
+            "arabe": "صافي",
+            "latin": "Safi",
+            "mot_id": "a1-04-safi",
+            "nature": "expression",
+            "glose": "c’est bon, d’accord",
+            "francais_indices": [
+              0,
+              1,
+              2
+            ]
+          },
+          {
+            "arabe": "الدوسي",
+            "latin": "ddousi",
+            "mot_id": "a2-33-dousi",
+            "nature": "nom",
+            "parties": [
+              {
+                "latin": "d",
+                "arabe": "ال",
+                "role": "article",
+                "nature": "article"
+              },
+              {
+                "latin": "dousi",
+                "arabe": "دوسي",
+                "role": "radical"
+              }
+            ],
+            "glose": "le dossier",
+            "francais_indices": [
+              3,
+              4
+            ]
+          },
+          {
+            "arabe": "كامل",
+            "latin": "kamel",
+            "mot_id": "a2-21-kamel",
+            "nature": "adjectif",
+            "glose": "complet",
+            "francais_indices": [
+              5,
+              6
+            ]
+          },
+          {
+            "arabe": "رجع",
+            "latin": "rje3",
+            "mot_id": null,
+            "nature": "verbe",
+            "glose": "reviens",
+            "francais_indices": [
+              7
+            ]
+          },
+          {
+            "arabe": "غدا",
+            "latin": "ghedda",
+            "mot_id": "a1-06-ghedda",
+            "nature": "adverbe",
+            "glose": "demain",
+            "francais_indices": [
+              8
+            ]
+          }
+        ]
+      },
+      "choix": [
+        {
+          "phrase": {
+            "arabe": "واش تعطيني الوصل، عافاك؟",
+            "latin": "wach t3Tini lweSl, 3afak?",
+            "francais": "Est-ce que vous me donnez le reçu, s’il vous plaît ?",
+            "audio": null,
+            "segments": [
+              {
+                "arabe": "واش",
+                "latin": "wach",
+                "mot_id": "a1-01-wach",
+                "nature": "interrogatif",
+                "glose": "est-ce que",
+                "francais_indices": [
+                  0,
+                  1
+                ]
+              },
+              {
+                "arabe": "تعطيني",
+                "latin": "t3Tini",
+                "mot_id": "a2-32-3ta",
+                "nature": "verbe",
+                "parties": [
+                  {
+                    "latin": "t",
+                    "arabe": "ت",
+                    "role": "prefixe"
+                  },
+                  {
+                    "latin": "3Ti",
+                    "arabe": "عطي",
+                    "role": "radical"
+                  },
+                  {
+                    "latin": "ni",
+                    "arabe": "ني",
+                    "role": "pronom",
+                    "nature": "pronom"
+                  }
+                ],
+                "glose": "tu me donnes",
+                "francais_indices": [
+                  2,
+                  3,
+                  4
+                ]
+              },
+              {
+                "arabe": "الوصل",
+                "latin": "lweSl",
+                "mot_id": "a2-33-wesl",
+                "nature": "nom",
+                "parties": [
+                  {
+                    "latin": "l",
+                    "arabe": "ال",
+                    "role": "article",
+                    "nature": "article"
+                  },
+                  {
+                    "latin": "weSl",
+                    "arabe": "وصل",
+                    "role": "radical"
+                  }
+                ],
+                "glose": "le reçu",
+                "francais_indices": [
+                  5,
+                  6
+                ]
+              },
+              {
+                "arabe": "عافاك",
+                "latin": "3afak",
+                "mot_id": "a1-03-3afak",
+                "nature": "expression",
+                "glose": "s’il te plaît",
+                "francais_indices": [
+                  7,
+                  8,
+                  9,
+                  10
+                ]
+              }
+            ]
+          },
+          "suivant": "fin-ok"
+        },
+        {
+          "phrase": {
+            "arabe": "لا، بغيتها دابا!",
+            "latin": "lla, bghitha daba!",
+            "francais": "Non, je le veux maintenant !",
+            "audio": null,
+            "segments": [
+              {
+                "arabe": "لا",
+                "latin": "lla",
+                "mot_id": "a1-01-lla",
+                "nature": "expression",
+                "glose": "non",
+                "francais_indices": [
+                  0
+                ]
+              },
+              {
+                "arabe": "بغيتها",
+                "latin": "bghitha",
+                "mot_id": "a1-03-bgha",
+                "nature": "verbe",
+                "parties": [
+                  {
+                    "latin": "bghit",
+                    "arabe": "بغيت",
+                    "role": "radical"
+                  },
+                  {
+                    "latin": "ha",
+                    "arabe": "ها",
+                    "role": "pronom",
+                    "nature": "pronom"
+                  }
+                ],
+                "glose": "je la veux",
+                "francais_indices": [
+                  1,
+                  2,
+                  3
+                ]
+              },
+              {
+                "arabe": "دابا",
+                "latin": "daba",
+                "mot_id": "a1-02-daba",
+                "nature": "adverbe",
+                "glose": "maintenant",
+                "francais_indices": [
+                  4
+                ]
+              }
+            ]
+          },
+          "suivant": "fin-presse"
+        }
+      ],
+      "fin": null
+    },
+    {
+      "id": "fin-ok",
+      "personnage": "l’employé",
+      "replique": {
+        "arabe": "تفضل، ها هو الوصل. غدا فالصباح إن شاء الله!",
+        "latin": "tfeDDel, ha houwa lweSl. ghedda fSSba7 nchallah!",
+        "francais": "Je t’en prie, voilà le reçu. Demain matin, si Dieu veut !",
+        "audio": null,
+        "segments": [
+          {
+            "arabe": "تفضل",
+            "latin": "tfeDDel",
+            "mot_id": "a1-03-tfeddel",
+            "nature": "expression",
+            "glose": "je t’en prie, voilà",
+            "francais_indices": [
+              0,
+              1,
+              2,
+              3
+            ]
+          },
+          {
+            "arabe": "ها هو",
+            "latin": "ha houwa",
+            "mot_id": null,
+            "nature": "expression",
+            "glose": "le voilà",
+            "francais_indices": [
+              4
+            ]
+          },
+          {
+            "arabe": "الوصل",
+            "latin": "lweSl",
+            "mot_id": "a2-33-wesl",
+            "nature": "nom",
+            "parties": [
+              {
+                "latin": "l",
+                "arabe": "ال",
+                "role": "article",
+                "nature": "article"
+              },
+              {
+                "latin": "weSl",
+                "arabe": "وصل",
+                "role": "radical"
+              }
+            ],
+            "glose": "le reçu",
+            "francais_indices": [
+              5,
+              6
+            ]
+          },
+          {
+            "arabe": "غدا",
+            "latin": "ghedda",
+            "mot_id": "a1-06-ghedda",
+            "nature": "adverbe",
+            "glose": "demain",
+            "francais_indices": [
+              7
+            ]
+          },
+          {
+            "arabe": "فالصباح",
+            "latin": "fSSba7",
+            "mot_id": "a1-06-sba7",
+            "nature": "nom",
+            "parties": [
+              {
+                "arabe": "ف",
+                "latin": "f",
+                "nature": "preposition",
+                "role": "preposition"
+              },
+              {
+                "arabe": "ال",
+                "latin": "S",
+                "role": "article"
+              },
+              {
+                "arabe": "صباح",
+                "latin": "Sba7",
+                "role": "radical"
+              }
+            ],
+            "glose": "le matin",
+            "francais_indices": [
+              8
+            ]
+          },
+          {
+            "arabe": "إن شاء الله",
+            "latin": "nchallah",
+            "mot_id": "a2-20-nchallah",
+            "nature": "expression",
+            "glose": "si Dieu veut, j’espère",
+            "francais_indices": [
+              9,
+              10,
+              11
+            ]
+          }
+        ]
+      },
+      "choix": [],
+      "fin": {
+        "type": "reussie",
+        "explication": "Demande claire, dossier complet et reçu en poche : tu n’as plus qu’à revenir demain."
+      }
+    },
+    {
+      "id": "fin-presse",
+      "personnage": "l’employé",
+      "replique": {
+        "arabe": "غدا، أ سيدي. هادا هو القانون.",
+        "latin": "ghedda, a sidi. hada houwa l9anoun.",
+        "francais": "Demain, monsieur. C’est ça, la règle.",
+        "audio": null,
+        "segments": [
+          {
+            "arabe": "غدا",
+            "latin": "ghedda",
+            "mot_id": "a1-06-ghedda",
+            "nature": "adverbe",
+            "glose": "demain",
+            "francais_indices": [
+              0
+            ]
+          },
+          {
+            "arabe": "أ",
+            "latin": "a",
+            "mot_id": null,
+            "nature": "expression",
+            "glose": "ô, pour appeler",
+            "francais_indices": []
+          },
+          {
+            "arabe": "سيدي",
+            "latin": "sidi",
+            "mot_id": null,
+            "nature": "nom",
+            "glose": "monsieur",
+            "francais_indices": [
+              1
+            ]
+          },
+          {
+            "arabe": "هادا",
+            "latin": "hada",
+            "mot_id": "a1-02-hada",
+            "nature": "pronom",
+            "glose": "celui-ci, c’est",
+            "francais_indices": [
+              2,
+              3
+            ]
+          },
+          {
+            "arabe": "هو",
+            "latin": "houwa",
+            "mot_id": "a1-01-houwa",
+            "nature": "pronom",
+            "glose": "lui, il",
+            "francais_indices": [
+              4
+            ]
+          },
+          {
+            "arabe": "القانون",
+            "latin": "l9anoun",
+            "mot_id": "a2-33-9anoun",
+            "nature": "nom",
+            "parties": [
+              {
+                "latin": "l",
+                "arabe": "ال",
+                "role": "article",
+                "nature": "article"
+              },
+              {
+                "latin": "9anoun",
+                "arabe": "قانون",
+                "role": "radical"
+              }
+            ],
+            "glose": "la loi",
+            "francais_indices": [
+              5,
+              6
+            ]
+          }
+        ]
+      },
+      "choix": [],
+      "fin": {
+        "type": "maladroite",
+        "explication": "S’énerver n’avance à rien. Demande plutôt ton reçu : « wach t3Tini lweSl, 3afak? »."
+      }
+    },
+    {
+      "id": "fin-papiers",
+      "personnage": "l’employé",
+      "replique": {
+        "arabe": "بلا وراق، ما كايناش الشهادة. رجع غدا!",
+        "latin": "bla wra9, ma kaynach chchahada. rje3 ghedda!",
+        "francais": "Sans papiers, il n’y a pas d’attestation. Reviens demain !",
+        "audio": null,
+        "segments": [
+          {
+            "arabe": "بلا",
+            "latin": "bla",
+            "mot_id": "a1-03-bla",
+            "nature": "preposition",
+            "glose": "sans",
+            "francais_indices": [
+              0
+            ]
+          },
+          {
+            "arabe": "وراق",
+            "latin": "wra9",
+            "mot_id": "a1-16-wer9a",
+            "nature": "nom",
+            "glose": "billets, au pluriel",
+            "francais_indices": [
+              1
+            ]
+          },
+          {
+            "arabe": "ما كايناش",
+            "latin": "ma kaynach",
+            "mot_id": "a1-07-kayn",
+            "nature": "negation",
+            "glose": "il n’y a pas, pour un nom féminin",
+            "francais_indices": [
+              2,
+              3,
+              4,
+              5,
+              6
+            ]
+          },
+          {
+            "arabe": "الشهادة",
+            "latin": "chchahada",
+            "mot_id": "a2-33-chahada",
+            "nature": "nom",
+            "parties": [
+              {
+                "latin": "ch",
+                "arabe": "ال",
+                "role": "article",
+                "nature": "article"
+              },
+              {
+                "latin": "chahada",
+                "arabe": "شهادة",
+                "role": "radical"
+              }
+            ],
+            "glose": "l’attestation",
+            "francais_indices": [
+              7,
+              8
+            ]
+          },
+          {
+            "arabe": "رجع",
+            "latin": "rje3",
+            "mot_id": null,
+            "nature": "verbe",
+            "glose": "reviens",
+            "francais_indices": [
+              9
+            ]
+          },
+          {
+            "arabe": "غدا",
+            "latin": "ghedda",
+            "mot_id": "a1-06-ghedda",
+            "nature": "adverbe",
+            "glose": "demain",
+            "francais_indices": [
+              10
+            ]
+          }
+        ]
+      },
+      "choix": [],
+      "fin": {
+        "type": "maladroite",
+        "explication": "Il te manque les papiers. La prochaine fois, demande d’abord : « chnou lwra9 lli 5aSSni? »."
+      }
+    },
+    {
+      "id": "fin-vide",
+      "personnage": "l’employé",
+      "replique": {
+        "arabe": "واخا. بسلامة.",
+        "latin": "wa5a. bslama.",
+        "francais": "D’accord. Au revoir.",
+        "audio": null,
+        "segments": [
+          {
+            "arabe": "واخا",
+            "latin": "wa5a",
+            "mot_id": "a1-03-wa5a",
+            "nature": "expression",
+            "glose": "d’accord",
+            "francais_indices": [
+              0,
+              1
+            ]
+          },
+          {
+            "arabe": "بسلامة",
+            "latin": "bslama",
+            "mot_id": "a1-01-bslama",
+            "nature": "expression",
+            "glose": "au revoir",
+            "francais_indices": [
+              2,
+              3
+            ]
+          }
+        ]
+      },
+      "choix": [],
+      "fin": {
+        "type": "maladroite",
+        "explication": "Tu repars sans ton papier. Dis simplement : « bghit chahadat ssekna, 3afak »."
+      }
+    }
+  ],
+  "source": {
+    "type": "modele",
+    "ref": null
+  },
+  "doute": null,
+  "review_status": "a_relire"
+}

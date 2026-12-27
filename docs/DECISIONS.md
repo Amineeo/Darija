@@ -436,3 +436,20 @@ Plan accepté par l'utilisateur le 27 décembre 2026.
 | `walou` sans -ch : `ma 3Titou walou` | usage dominant dans DODa |
 | `koul 3am w nta b5ir` présenté pour le nouvel an, les fêtes et les anniversaires | les trois usages existent |
 | `3achoura` présentée comme fête des enfants et jour religieux | rester exact et respectueux |
+
+## Unités A2 33 et 34
+
+Écrites sans plan préalable, à la demande de l'utilisateur.
+
+| Décision | Raison |
+|---|---|
+| Six notions ajoutées à `content/grammaire.json` : demander un document, mon papier, pas encore, compter les animaux, le groupe et l'unité, plus de et moins de | chaque unité enseigne trois notions |
+| La carte d'identité se demande à `lkoumisariya`, dans le texte et dans la note de `lakart` | c'est la police qui la délivre ; une phrase de DODa le dit aussi |
+| Latin `moudda`, identifiant `a2-33-mouda` inchangé, `mouda` accepté | l'arabe porte une chadda, et DODa écrit « lmodda » |
+| `bghit wa7ed chahadat ssekna` accepté, jamais présenté comme une faute | tournure naturelle, attestée dans DODa |
+| Place de `mazal` : devant la négation, ou en fin de phrase ; seul `ma mazal dfe3tch` est donné comme faux | l'ordre avec `mazal` au milieu s'entend peut-être |
+| Aucune liste officielle de pièces ni aucun prix de timbre | non vérifiés, et ils varient |
+| `rkeb 3la` enseigné pour un animal, `rkeb f` pour un véhicule ; `rkebt l3awd` sans petit mot signalé | DODa atteste surtout la forme sans petit mot |
+| `mhedden` gardé pour un lieu calme | le mot est attesté pour une personne ; emploi pour un lieu à confirmer |
+| Deux phrases d'écoute retirées (`kter men 9niya`, `l2a3chab wella l3eTriya`) | la première contredit la fiche, la seconde est proche de l'arabe standard |
+| `mkelle5` glosé « bête (insultant) » dans l'écoute | le mot peut blesser |

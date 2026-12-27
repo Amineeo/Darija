@@ -250,7 +250,9 @@ interface Acquis {
   taille: number;
   phrases: ReturnType<typeof phrasesAccessibles>;
   /** Formes réellement rencontrées : une seule entrée par graphie. */
-  formes: Map<string, Segment>;
+  formes: Segment[];
+  /** Rang, dans `phrases`, de celles qui emploient chaque mot. */
+  rangs: Map<string, number[]>;
 }
 /** Ce que les mots connus rendent lisible. Une séance interroge des centaines d'éléments avec le même ensemble de mots. */
 const acquisParConnus = new WeakMap<ReadonlySet<string>, Acquis>();
@@ -260,7 +262,15 @@ function acquisDe(contenu: Contenu, connus: ReadonlySet<string>): Acquis {
   const phrases = phrasesAccessibles(contenu, connus);
   const formes = new Map<string, Segment>();
   for (const [, p] of phrases) for (const s of p.segments) if (s.mot_id && s.glose) formes.set(s.latin, s);
-  const acquis = { contenu, taille: connus.size, phrases, formes };
+  const rangs = new Map<string, number[]>();
+  phrases.forEach(([, p], i) => {
+    for (const mot of new Set(p.segments.flatMap((s) => s.mot_id ?? []))) {
+      const liste = rangs.get(mot);
+      if (liste) liste.push(i);
+      else rangs.set(mot, [i]);
+    }
+  });
+  const acquis = { contenu, taille: connus.size, phrases, formes: [...formes.values()], rangs };
   acquisParConnus.set(connus, acquis);
   return acquis;
 }
@@ -271,7 +281,9 @@ function acquisDe(contenu: Contenu, connus: ReadonlySet<string>): Acquis {
  */
 export function possibles(element: ElementRef, contenu: Contenu, connus: ReadonlySet<string>, hasard: Hasard, jouable?: (audio: string) => boolean): Possible[] {
   const sortie: Possible[] = [];
-  const { phrases, formes } = acquisDe(contenu, connus);
+  const { phrases, formes, rangs } = acquisDe(contenu, connus);
+  /** Phrases qui emploient le mot demandé, dans l'ordre du contenu. */
+  const siennes = (rangs.get(element.id) ?? []).flatMap((i) => { const p = phrases[i]; return p ? [p] : []; });
 
   for (const e of exercicesVisant(contenu, element)) {
     if (!presente(contenu, e.id, connus) || !phrasesDe(e).every((p) => accessible(p, connus))) continue;
@@ -283,12 +295,13 @@ export function possibles(element: ElementRef, contenu: Contenu, connus: Readonl
   const traduction = (id: string, phrase: Phrase, explication: string | null, son?: string) => {
     // Tous les sens connus de la phrase seraient justes, même portés aussi par une autre phrase.
     const vus = sensDe(contenu, phrase);
+    const lui = memeTexte(phrase);
     const autres: string[] = [];
     for (const [, p] of melanger(phrases, hasard)) {
       if (autres.length === 2) break;
       const cle = sansPrecision(p.francais);
       // Une même phrase peut avoir deux sens (« kat- » : tu ou elle) : les deux seraient justes.
-      if (vus.has(cle) || memeTexte(p) === memeTexte(phrase)) continue;
+      if (vus.has(cle) || memeTexte(p) === lui) continue;
       vus.add(cle);
       autres.push(p.francais);
     }
@@ -336,16 +349,18 @@ export function possibles(element: ElementRef, contenu: Contenu, connus: Readonl
     return sortie;
   }
 
+  // Toutes les questions portent sur le même mot : le tri par mot se fait une fois.
+  const memes = formes.filter((f) => f.mot_id === element.id);
+  // Deux mots de même sens (« mon père ») ne s'opposent jamais dans une question.
+  const sens = new Set(contenu.mots.get(element.id)?.francais);
+  const differentes = formes.filter((f) => f.mot_id !== element.id && !contenu.mots.get(f.mot_id ?? '')?.francais.some((x) => sens.has(x)));
   const voisins = (s: Segment, nature: Nature, memeMot: boolean) => {
-    // Deux mots de même sens (« mon père ») ne s'opposent jamais dans une question.
-    const sens = contenu.mots.get(s.mot_id ?? '')?.francais ?? [];
-    const synonyme = (f: Segment) => f.mot_id !== s.mot_id && (contenu.mots.get(f.mot_id ?? '')?.francais.some((x) => sens.includes(x)) ?? false);
-    const autres = melanger([...formes.values()].filter((f) => f.latin !== s.latin && f.glose !== s.glose && !synonyme(f) && (f.mot_id === s.mot_id) === memeMot), hasard);
+    const autres = melanger((memeMot ? memes : differentes).filter((f) => f.latin !== s.latin && f.glose !== s.glose), hasard);
     return [...autres.filter((f) => f.nature === nature), ...autres.filter((f) => f.nature !== nature)].slice(0, 2);
   };
   const veutDire = (s: Segment): OptionChoix => ({ arabe: s.arabe, latin: s.latin, explication: `« ${s.latin} » veut dire « ${s.glose} ».` });
 
-  for (const [id, phrase] of phrases) {
+  for (const [id, phrase] of siennes) {
     const i = phrase.segments.findIndex((s) => s.mot_id === element.id);
     const s = phrase.segments[i];
     if (!s?.glose) continue;
@@ -392,7 +407,7 @@ export function possibles(element: ElementRef, contenu: Contenu, connus: Readonl
     }
   }
   if (element.sorte === 'mot' && element.variante === 'dar_fr') {
-    for (const [id, phrase] of phrases) if (phrase.segments.length > 1 && phrase.segments.some((s) => s.mot_id === element.id)) traduction(id, phrase, null);
+    for (const [id, phrase] of siennes) if (phrase.segments.length > 1) traduction(id, phrase, null);
     const mot = contenu.mots.get(element.id);
     const sens = new Set([mot?.francais[0]]);
     const compagnons = melanger([...contenu.mots.values()].filter((m) => !m.retire && connus.has(m.id)), hasard).filter((m) => !m.francais.some((f) => mot?.francais.includes(f)) && !sens.has(m.francais[0]) && sens.add(m.francais[0]));
