@@ -79,7 +79,7 @@
   - le niveau A1 est complet : 16 unités, 464 mots, 32 verbes.
 - Révision : une phrase ne revient plus deux fois de suite pour une notion ou un temps, même par un exercice qui les vise en plus d'autre chose, ou par le rappel après deux erreurs (`src/domaine/seance.ts`).
 
-- Unités A2 17 « Au restaurant » (33 mots, verbes `Tleb`, `jab`) et 18 « Raconter hier » (34 mots, verbes `rje3`, `gles`), écrites le 26 décembre 2026 sur la branche `claude/adoring-goodall-e5hb2l`, **en attente de l'accord de l'utilisateur avant la fusion** :
+- Unités A2 17 « Au restaurant » (33 mots, verbes `Tleb`, `jab`) et 18 « Raconter hier » (34 mots, verbes `rje3`, `gles`), écrites le 26 décembre 2026, validées et fusionnées le 27 décembre 2026 avec l'accord de l'utilisateur :
   - chacune : 3 fiches, 5 leçons, 54 exercices, dialogue, texte, mise en situation, 41 enregistrements réels ;
   - contenu, puis exercices, contrôlés par `relecteur-darija` ; corrections faites ; phrases d'écoute seulement comparées à une transcription automatique ; choix dans `docs/DECISIONS.md` ;
   - `npm run parcours` joué en entier sur chacune, `npm run parcours:suivi` joué avec 18 unités ;
