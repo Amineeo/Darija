@@ -1,0 +1,1568 @@
+{
+  "id": "a2-23-situation",
+  "titre": "À la pharmacie",
+  "mission": "Tu as mal à l’estomac depuis hier et tu as vomi. Tu es allergique à un médicament, laspirin. Explique-le au pharmacien et comprends son conseil.",
+  "depart": "debut",
+  "noeuds": [
+    {
+      "id": "debut",
+      "personnage": "Hicham",
+      "replique": {
+        "arabe": "سلام! مالك؟",
+        "latin": "salam! malek?",
+        "francais": "Bonjour ! Qu’est-ce que tu as ?",
+        "audio": null,
+        "segments": [
+          {
+            "arabe": "سلام",
+            "latin": "salam",
+            "mot_id": "a1-01-salam",
+            "nature": "expression",
+            "glose": "salut",
+            "francais_indices": [
+              0
+            ]
+          },
+          {
+            "arabe": "مالك",
+            "latin": "malek",
+            "mot_id": "a1-09-malek",
+            "nature": "interrogatif",
+            "glose": "qu’est-ce que tu as ?",
+            "francais_indices": [
+              1,
+              2,
+              3,
+              4,
+              5
+            ]
+          }
+        ]
+      },
+      "choix": [
+        {
+          "phrase": {
+            "arabe": "كتضرّني المعدة، و تقيّيت البارح.",
+            "latin": "katDerrni lm3da, w t9eyyit lbare7.",
+            "francais": "J’ai mal à l’estomac, et j’ai vomi hier.",
+            "audio": null,
+            "segments": [
+              {
+                "arabe": "كتضرّني",
+                "latin": "katDerrni",
+                "mot_id": "a1-09-kayderrni",
+                "nature": "verbe",
+                "parties": [
+                  {
+                    "latin": "kat",
+                    "arabe": "كت",
+                    "role": "prefixe"
+                  },
+                  {
+                    "latin": "Derr",
+                    "arabe": "ضرّ",
+                    "role": "radical"
+                  },
+                  {
+                    "latin": "ni",
+                    "arabe": "ني",
+                    "role": "pronom",
+                    "nature": "pronom"
+                  }
+                ],
+                "glose": "elle me fait mal",
+                "francais_indices": [
+                  0,
+                  1,
+                  2,
+                  3
+                ]
+              },
+              {
+                "arabe": "المعدة",
+                "latin": "lm3da",
+                "mot_id": "a2-23-m3da",
+                "nature": "nom",
+                "parties": [
+                  {
+                    "latin": "l",
+                    "arabe": "ال",
+                    "role": "article"
+                  },
+                  {
+                    "latin": "m3da",
+                    "arabe": "معدة",
+                    "role": "radical"
+                  }
+                ],
+                "glose": "l’estomac",
+                "francais_indices": [
+                  4,
+                  5
+                ]
+              },
+              {
+                "arabe": "و",
+                "latin": "w",
+                "mot_id": "a1-01-w",
+                "nature": "connecteur",
+                "glose": "et",
+                "francais_indices": [
+                  6
+                ]
+              },
+              {
+                "arabe": "تقيّيت",
+                "latin": "t9eyyit",
+                "mot_id": "a2-23-kant9eyya",
+                "nature": "verbe",
+                "parties": [
+                  {
+                    "latin": "t9eyyi",
+                    "arabe": "تقيّي",
+                    "role": "radical"
+                  },
+                  {
+                    "latin": "t",
+                    "arabe": "ت",
+                    "role": "suffixe"
+                  }
+                ],
+                "glose": "j’ai vomi",
+                "francais_indices": [
+                  7,
+                  8,
+                  9
+                ]
+              },
+              {
+                "arabe": "البارح",
+                "latin": "lbare7",
+                "mot_id": "a1-06-lbare7",
+                "nature": "adverbe",
+                "glose": "hier",
+                "francais_indices": [
+                  10
+                ]
+              }
+            ]
+          },
+          "suivant": "quand"
+        },
+        {
+          "phrase": {
+            "arabe": "أنا مريض.",
+            "latin": "ana mriD.",
+            "francais": "Je suis malade.",
+            "audio": "a1-09/ecoute-1.mp3",
+            "segments": [
+              {
+                "arabe": "أنا",
+                "latin": "ana",
+                "mot_id": "a1-01-ana",
+                "nature": "pronom",
+                "glose": "moi, je",
+                "francais_indices": [
+                  0,
+                  1
+                ]
+              },
+              {
+                "arabe": "مريض",
+                "latin": "mriD",
+                "mot_id": "a1-09-mrid",
+                "nature": "adjectif",
+                "glose": "malade",
+                "francais_indices": [
+                  2
+                ]
+              }
+            ]
+          },
+          "suivant": "ou"
+        },
+        {
+          "phrase": {
+            "arabe": "بغيت شي دوا.",
+            "latin": "bghit chi dwa.",
+            "francais": "Je voudrais un médicament.",
+            "audio": null,
+            "segments": [
+              {
+                "arabe": "بغيت",
+                "latin": "bghit",
+                "mot_id": "a1-03-bgha",
+                "nature": "verbe",
+                "parties": [
+                  {
+                    "latin": "bghi",
+                    "arabe": "بغي",
+                    "role": "radical"
+                  },
+                  {
+                    "latin": "t",
+                    "arabe": "ت",
+                    "role": "suffixe"
+                  }
+                ],
+                "glose": "je veux",
+                "francais_indices": [
+                  0,
+                  1
+                ]
+              },
+              {
+                "arabe": "شي",
+                "latin": "chi",
+                "mot_id": null,
+                "nature": "article",
+                "glose": "un certain, du",
+                "francais_indices": [
+                  2
+                ]
+              },
+              {
+                "arabe": "دوا",
+                "latin": "dwa",
+                "mot_id": "a1-09-dwa",
+                "nature": "nom",
+                "glose": "médicament",
+                "francais_indices": [
+                  3
+                ]
+              }
+            ]
+          },
+          "suivant": "ou"
+        }
+      ],
+      "fin": null
+    },
+    {
+      "id": "ou",
+      "personnage": "Hicham",
+      "replique": {
+        "arabe": "واخا، ولكن شنو كيضرّك؟",
+        "latin": "wa5a, walakin chnou kayDerrek?",
+        "francais": "D’accord, mais qu’est-ce qui te fait mal ?",
+        "audio": null,
+        "segments": [
+          {
+            "arabe": "واخا",
+            "latin": "wa5a",
+            "mot_id": "a1-03-wa5a",
+            "nature": "expression",
+            "glose": "d’accord",
+            "francais_indices": [
+              0,
+              1
+            ]
+          },
+          {
+            "arabe": "ولكن",
+            "latin": "walakin",
+            "mot_id": "a1-02-walakin",
+            "nature": "connecteur",
+            "glose": "mais",
+            "francais_indices": [
+              2
+            ]
+          },
+          {
+            "arabe": "شنو",
+            "latin": "chnou",
+            "mot_id": "a1-01-chnou",
+            "nature": "interrogatif",
+            "glose": "quoi",
+            "francais_indices": [
+              3,
+              4,
+              5
+            ]
+          },
+          {
+            "arabe": "كيضرّك",
+            "latin": "kayDerrek",
+            "mot_id": "a1-09-kayderrni",
+            "nature": "verbe",
+            "parties": [
+              {
+                "latin": "kay",
+                "arabe": "كي",
+                "role": "prefixe"
+              },
+              {
+                "latin": "Derr",
+                "arabe": "ضرّ",
+                "role": "radical"
+              },
+              {
+                "latin": "ek",
+                "arabe": "ك",
+                "role": "pronom",
+                "nature": "pronom"
+              }
+            ],
+            "glose": "il te fait mal",
+            "francais_indices": [
+              6,
+              7,
+              8
+            ]
+          }
+        ]
+      },
+      "choix": [
+        {
+          "phrase": {
+            "arabe": "المعدة. و تقيّيت البارح.",
+            "latin": "lm3da. w t9eyyit lbare7.",
+            "francais": "L’estomac. Et j’ai vomi hier.",
+            "audio": null,
+            "segments": [
+              {
+                "arabe": "المعدة",
+                "latin": "lm3da",
+                "mot_id": "a2-23-m3da",
+                "nature": "nom",
+                "parties": [
+                  {
+                    "latin": "l",
+                    "arabe": "ال",
+                    "role": "article"
+                  },
+                  {
+                    "latin": "m3da",
+                    "arabe": "معدة",
+                    "role": "radical"
+                  }
+                ],
+                "glose": "l’estomac",
+                "francais_indices": [
+                  0,
+                  1
+                ]
+              },
+              {
+                "arabe": "و",
+                "latin": "w",
+                "mot_id": "a1-01-w",
+                "nature": "connecteur",
+                "glose": "et",
+                "francais_indices": [
+                  2
+                ]
+              },
+              {
+                "arabe": "تقيّيت",
+                "latin": "t9eyyit",
+                "mot_id": "a2-23-kant9eyya",
+                "nature": "verbe",
+                "parties": [
+                  {
+                    "latin": "t9eyyi",
+                    "arabe": "تقيّي",
+                    "role": "radical"
+                  },
+                  {
+                    "latin": "t",
+                    "arabe": "ت",
+                    "role": "suffixe"
+                  }
+                ],
+                "glose": "j’ai vomi",
+                "francais_indices": [
+                  3,
+                  4,
+                  5
+                ]
+              },
+              {
+                "arabe": "البارح",
+                "latin": "lbare7",
+                "mot_id": "a1-06-lbare7",
+                "nature": "adverbe",
+                "glose": "hier",
+                "francais_indices": [
+                  6
+                ]
+              }
+            ]
+          },
+          "suivant": "quand"
+        },
+        {
+          "phrase": {
+            "arabe": "والو.",
+            "latin": "walou.",
+            "francais": "Rien.",
+            "audio": null,
+            "segments": [
+              {
+                "arabe": "والو",
+                "latin": "walou",
+                "mot_id": "a1-15-walou",
+                "nature": "pronom",
+                "glose": "rien",
+                "francais_indices": [
+                  0
+                ]
+              }
+            ]
+          },
+          "suivant": "fin-vague"
+        }
+      ],
+      "fin": null
+    },
+    {
+      "id": "quand",
+      "personnage": "Hicham",
+      "replique": {
+        "arabe": "من إمتا؟",
+        "latin": "men imta?",
+        "francais": "Depuis quand ?",
+        "audio": null,
+        "segments": [
+          {
+            "arabe": "من إمتا",
+            "latin": "men imta",
+            "mot_id": "a2-23-men-imta",
+            "nature": "interrogatif",
+            "glose": "depuis quand",
+            "francais_indices": [
+              0,
+              1
+            ]
+          }
+        ]
+      },
+      "choix": [
+        {
+          "phrase": {
+            "arabe": "من البارح.",
+            "latin": "men lbare7.",
+            "francais": "Depuis hier.",
+            "audio": null,
+            "segments": [
+              {
+                "arabe": "من",
+                "latin": "men",
+                "mot_id": "a1-01-men",
+                "nature": "preposition",
+                "glose": "de",
+                "francais_indices": [
+                  0
+                ]
+              },
+              {
+                "arabe": "البارح",
+                "latin": "lbare7",
+                "mot_id": "a1-06-lbare7",
+                "nature": "adverbe",
+                "glose": "hier",
+                "francais_indices": [
+                  1
+                ]
+              }
+            ]
+          },
+          "suivant": "allergie"
+        },
+        {
+          "phrase": {
+            "arabe": "هادي نهار.",
+            "latin": "hadi nhar.",
+            "francais": "Ça fait un jour.",
+            "audio": null,
+            "segments": [
+              {
+                "arabe": "هادي",
+                "latin": "hadi",
+                "mot_id": null,
+                "nature": "autre",
+                "glose": "ça fait, depuis ; avec un passé, il y a",
+                "francais_indices": [
+                  0,
+                  1
+                ]
+              },
+              {
+                "arabe": "نهار",
+                "latin": "nhar",
+                "mot_id": "a1-06-nhar",
+                "nature": "nom",
+                "glose": "jour",
+                "francais_indices": [
+                  2,
+                  3
+                ]
+              }
+            ]
+          },
+          "suivant": "allergie"
+        }
+      ],
+      "fin": null
+    },
+    {
+      "id": "allergie",
+      "personnage": "Hicham",
+      "replique": {
+        "arabe": "واش عندك شي حساسية؟",
+        "latin": "wach 3endek chi 7essasiya?",
+        "francais": "Est-ce que tu as une allergie ?",
+        "audio": "a1-09/ecoute-20.mp3",
+        "segments": [
+          {
+            "arabe": "واش",
+            "latin": "wach",
+            "mot_id": "a1-01-wach",
+            "nature": "interrogatif",
+            "glose": "est-ce que",
+            "francais_indices": [
+              0,
+              1
+            ]
+          },
+          {
+            "arabe": "عندك",
+            "latin": "3endek",
+            "mot_id": "a1-02-3endi",
+            "nature": "expression",
+            "parties": [
+              {
+                "latin": "3end",
+                "arabe": "عند",
+                "role": "radical"
+              },
+              {
+                "latin": "ek",
+                "arabe": "ك",
+                "role": "pronom"
+              }
+            ],
+            "glose": "tu as",
+            "francais_indices": [
+              2,
+              3
+            ]
+          },
+          {
+            "arabe": "شي",
+            "latin": "chi",
+            "mot_id": null,
+            "nature": "article",
+            "glose": "un certain, du",
+            "francais_indices": [
+              4
+            ]
+          },
+          {
+            "arabe": "حساسية",
+            "latin": "7essasiya",
+            "mot_id": "a1-09-7essasiya",
+            "nature": "nom",
+            "glose": "allergie",
+            "francais_indices": [
+              5
+            ]
+          }
+        ]
+      },
+      "choix": [
+        {
+          "phrase": {
+            "arabe": "إيه، عندي حساسية من لاسبيرين.",
+            "latin": "iyeh, 3endi 7essasiya men laspirin.",
+            "francais": "Oui, j’ai une allergie à l’aspirine.",
+            "audio": null,
+            "segments": [
+              {
+                "arabe": "إيه",
+                "latin": "iyeh",
+                "mot_id": "a1-01-iyeh",
+                "nature": "expression",
+                "glose": "oui",
+                "francais_indices": [
+                  0
+                ]
+              },
+              {
+                "arabe": "عندي",
+                "latin": "3endi",
+                "mot_id": "a1-02-3endi",
+                "nature": "expression",
+                "parties": [
+                  {
+                    "latin": "3end",
+                    "arabe": "عند",
+                    "role": "radical"
+                  },
+                  {
+                    "latin": "i",
+                    "arabe": "ي",
+                    "role": "pronom"
+                  }
+                ],
+                "glose": "j’ai",
+                "francais_indices": [
+                  1,
+                  2
+                ]
+              },
+              {
+                "arabe": "حساسية",
+                "latin": "7essasiya",
+                "mot_id": "a1-09-7essasiya",
+                "nature": "nom",
+                "glose": "allergie",
+                "francais_indices": [
+                  3,
+                  4
+                ]
+              },
+              {
+                "arabe": "من",
+                "latin": "men",
+                "mot_id": "a1-01-men",
+                "nature": "preposition",
+                "glose": "de",
+                "francais_indices": [
+                  5
+                ]
+              },
+              {
+                "arabe": "لاسبيرين",
+                "latin": "laspirin",
+                "mot_id": null,
+                "nature": "nom",
+                "glose": "l’aspirine",
+                "francais_indices": [
+                  6,
+                  7
+                ]
+              }
+            ]
+          },
+          "suivant": "conseil"
+        },
+        {
+          "phrase": {
+            "arabe": "لا، ما عنديش.",
+            "latin": "lla, ma 3endich.",
+            "francais": "Non, je n’en ai pas.",
+            "audio": null,
+            "segments": [
+              {
+                "arabe": "لا",
+                "latin": "lla",
+                "mot_id": "a1-01-lla",
+                "nature": "expression",
+                "glose": "non",
+                "francais_indices": [
+                  0
+                ]
+              },
+              {
+                "arabe": "ما عنديش",
+                "latin": "ma 3endich",
+                "mot_id": "a1-02-3endi",
+                "nature": "negation",
+                "glose": "je n’ai pas",
+                "francais_indices": [
+                  1,
+                  2,
+                  3,
+                  4,
+                  5
+                ]
+              }
+            ]
+          },
+          "suivant": "fin-danger"
+        }
+      ],
+      "fin": null
+    },
+    {
+      "id": "conseil",
+      "personnage": "Hicham",
+      "replique": {
+        "arabe": "مزيان. خود هاد الكينة، جوج مرات فنهار، و عنداك تاخد لاسبيرين!",
+        "latin": "mezyan. 5oud had lkina, jouj merrat fnhar, w 3endak ta5oud laspirin!",
+        "francais": "Bien. Prends ce comprimé, deux fois par jour, et ne prends surtout pas d’aspirine !",
+        "audio": null,
+        "segments": [
+          {
+            "arabe": "مزيان",
+            "latin": "mezyan",
+            "mot_id": "a1-01-mezyan",
+            "nature": "adverbe",
+            "glose": "bien",
+            "francais_indices": [
+              0
+            ]
+          },
+          {
+            "arabe": "خود",
+            "latin": "5oud",
+            "mot_id": "a1-09-5da",
+            "nature": "verbe",
+            "glose": "prends",
+            "francais_indices": [
+              1
+            ]
+          },
+          {
+            "arabe": "هاد",
+            "latin": "had",
+            "mot_id": null,
+            "nature": "pronom",
+            "glose": "ce, cette",
+            "francais_indices": [
+              2
+            ]
+          },
+          {
+            "arabe": "الكينة",
+            "latin": "lkina",
+            "mot_id": "a2-23-kina",
+            "nature": "nom",
+            "parties": [
+              {
+                "latin": "l",
+                "arabe": "ال",
+                "role": "article"
+              },
+              {
+                "latin": "kina",
+                "arabe": "كينة",
+                "role": "radical"
+              }
+            ],
+            "glose": "le comprimé, le cachet",
+            "francais_indices": [
+              3
+            ]
+          },
+          {
+            "arabe": "جوج مرات",
+            "latin": "jouj merrat",
+            "mot_id": "a1-09-merra",
+            "nature": "nombre",
+            "glose": "deux fois",
+            "francais_indices": [
+              4,
+              5
+            ]
+          },
+          {
+            "arabe": "فنهار",
+            "latin": "fnhar",
+            "mot_id": "a1-06-nhar",
+            "nature": "nom",
+            "parties": [
+              {
+                "latin": "f",
+                "arabe": "ف",
+                "role": "preposition",
+                "nature": "preposition"
+              },
+              {
+                "latin": "nhar",
+                "arabe": "نهار",
+                "role": "radical"
+              }
+            ],
+            "glose": "par jour",
+            "francais_indices": [
+              6,
+              7
+            ]
+          },
+          {
+            "arabe": "و",
+            "latin": "w",
+            "mot_id": "a1-01-w",
+            "nature": "connecteur",
+            "glose": "et",
+            "francais_indices": [
+              8
+            ]
+          },
+          {
+            "arabe": "عنداك",
+            "latin": "3endak",
+            "mot_id": "a2-23-3endak",
+            "nature": "expression",
+            "glose": "attention à ne pas",
+            "francais_indices": [
+              9,
+              10,
+              11,
+              12
+            ]
+          },
+          {
+            "arabe": "تاخد",
+            "latin": "ta5oud",
+            "mot_id": "a1-09-5da",
+            "nature": "verbe",
+            "glose": "prendre, avec « tu »",
+            "francais_indices": []
+          },
+          {
+            "arabe": "لاسبيرين",
+            "latin": "laspirin",
+            "mot_id": null,
+            "nature": "nom",
+            "glose": "l’aspirine",
+            "francais_indices": [
+              13,
+              14
+            ]
+          }
+        ]
+      },
+      "choix": [
+        {
+          "phrase": {
+            "arabe": "واخا. واش خاصّني نشوف طبيب؟",
+            "latin": "wa5a. wach 5aSSni nchouf Tbib?",
+            "francais": "D’accord. Est-ce que je dois voir un médecin ?",
+            "audio": null,
+            "segments": [
+              {
+                "arabe": "واخا",
+                "latin": "wa5a",
+                "mot_id": "a1-03-wa5a",
+                "nature": "expression",
+                "glose": "d’accord",
+                "francais_indices": [
+                  0,
+                  1
+                ]
+              },
+              {
+                "arabe": "واش",
+                "latin": "wach",
+                "mot_id": "a1-01-wach",
+                "nature": "interrogatif",
+                "glose": "est-ce que",
+                "francais_indices": [
+                  2,
+                  3
+                ]
+              },
+              {
+                "arabe": "خاصّني",
+                "latin": "5aSSni",
+                "mot_id": "a1-16-5assni",
+                "nature": "verbe",
+                "parties": [
+                  {
+                    "latin": "5aSS",
+                    "arabe": "خاصّ",
+                    "role": "radical"
+                  },
+                  {
+                    "latin": "ni",
+                    "arabe": "ني",
+                    "role": "pronom",
+                    "nature": "pronom"
+                  }
+                ],
+                "glose": "il me faut : je dois",
+                "francais_indices": [
+                  4,
+                  5
+                ]
+              },
+              {
+                "arabe": "نشوف",
+                "latin": "nchouf",
+                "mot_id": "a1-02-chaf",
+                "nature": "verbe",
+                "parties": [
+                  {
+                    "latin": "n",
+                    "arabe": "ن",
+                    "role": "prefixe"
+                  },
+                  {
+                    "latin": "chouf",
+                    "arabe": "شوف",
+                    "role": "radical"
+                  }
+                ],
+                "glose": "voir, avec « je »",
+                "francais_indices": [
+                  6
+                ]
+              },
+              {
+                "arabe": "طبيب",
+                "latin": "Tbib",
+                "mot_id": "a1-02-tbib",
+                "nature": "nom",
+                "glose": "médecin",
+                "francais_indices": [
+                  7,
+                  8
+                ]
+              }
+            ]
+          },
+          "suivant": "medecin"
+        },
+        {
+          "phrase": {
+            "arabe": "واخا، ناخد لاسبيرين.",
+            "latin": "wa5a, na5oud laspirin.",
+            "francais": "D’accord, je prends de l’aspirine.",
+            "audio": null,
+            "segments": [
+              {
+                "arabe": "واخا",
+                "latin": "wa5a",
+                "mot_id": "a1-03-wa5a",
+                "nature": "expression",
+                "glose": "d’accord",
+                "francais_indices": [
+                  0,
+                  1
+                ]
+              },
+              {
+                "arabe": "ناخد",
+                "latin": "na5oud",
+                "mot_id": "a1-09-5da",
+                "nature": "verbe",
+                "parties": [
+                  {
+                    "latin": "n",
+                    "arabe": "ن",
+                    "role": "prefixe"
+                  },
+                  {
+                    "latin": "a5oud",
+                    "arabe": "اخد",
+                    "role": "radical"
+                  }
+                ],
+                "glose": "prendre, avec « je »",
+                "francais_indices": [
+                  2,
+                  3
+                ]
+              },
+              {
+                "arabe": "لاسبيرين",
+                "latin": "laspirin",
+                "mot_id": null,
+                "nature": "nom",
+                "glose": "l’aspirine",
+                "francais_indices": [
+                  4,
+                  5,
+                  6
+                ]
+              }
+            ]
+          },
+          "suivant": "fin-contresens"
+        }
+      ],
+      "fin": null
+    },
+    {
+      "id": "medecin",
+      "personnage": "Hicham",
+      "replique": {
+        "arabe": "ماشي ضروري دابا. إلا بقيتي مريض يوماين، خاصّك تشوف طبيب.",
+        "latin": "machi Darouri daba. ila b9iti mriD youmayn, 5aSSek tchouf Tbib.",
+        "francais": "Ce n’est pas indispensable pour l’instant. Si tu restes malade deux jours, tu dois voir un médecin.",
+        "audio": null,
+        "segments": [
+          {
+            "arabe": "ماشي",
+            "latin": "machi",
+            "mot_id": "a1-01-machi",
+            "nature": "negation",
+            "glose": "ne… pas",
+            "francais_indices": [
+              0,
+              1,
+              2,
+              3
+            ]
+          },
+          {
+            "arabe": "ضروري",
+            "latin": "Darouri",
+            "mot_id": "a2-23-darouri",
+            "nature": "expression",
+            "glose": "il faut absolument ; indispensable",
+            "francais_indices": [
+              4
+            ]
+          },
+          {
+            "arabe": "دابا",
+            "latin": "daba",
+            "mot_id": "a1-02-daba",
+            "nature": "adverbe",
+            "glose": "maintenant",
+            "francais_indices": [
+              5,
+              6,
+              7
+            ]
+          },
+          {
+            "arabe": "إلا",
+            "latin": "ila",
+            "mot_id": "a1-13-ila",
+            "nature": "connecteur",
+            "glose": "si",
+            "francais_indices": [
+              8
+            ]
+          },
+          {
+            "arabe": "بقيتي",
+            "latin": "b9iti",
+            "mot_id": "a2-18-b9it",
+            "nature": "verbe",
+            "parties": [
+              {
+                "latin": "b9i",
+                "arabe": "بقي",
+                "role": "radical"
+              },
+              {
+                "latin": "ti",
+                "arabe": "تي",
+                "role": "suffixe"
+              }
+            ],
+            "glose": "tu es resté",
+            "francais_indices": [
+              9,
+              10
+            ]
+          },
+          {
+            "arabe": "مريض",
+            "latin": "mriD",
+            "mot_id": "a1-09-mrid",
+            "nature": "adjectif",
+            "glose": "malade",
+            "francais_indices": [
+              11
+            ]
+          },
+          {
+            "arabe": "يوماين",
+            "latin": "youmayn",
+            "mot_id": "a2-23-youmayn",
+            "nature": "nombre",
+            "glose": "deux jours",
+            "francais_indices": [
+              12,
+              13
+            ]
+          },
+          {
+            "arabe": "خاصّك",
+            "latin": "5aSSek",
+            "mot_id": "a1-16-5assni",
+            "nature": "verbe",
+            "parties": [
+              {
+                "latin": "5aSS",
+                "arabe": "خاصّ",
+                "role": "radical"
+              },
+              {
+                "latin": "ek",
+                "arabe": "ك",
+                "role": "pronom",
+                "nature": "pronom"
+              }
+            ],
+            "glose": "il te faut : tu dois",
+            "francais_indices": [
+              14,
+              15
+            ]
+          },
+          {
+            "arabe": "تشوف",
+            "latin": "tchouf",
+            "mot_id": "a1-02-chaf",
+            "nature": "verbe",
+            "parties": [
+              {
+                "latin": "t",
+                "arabe": "ت",
+                "role": "prefixe"
+              },
+              {
+                "latin": "chouf",
+                "arabe": "شوف",
+                "role": "radical"
+              }
+            ],
+            "glose": "voir, avec « elle »",
+            "francais_indices": [
+              16
+            ]
+          },
+          {
+            "arabe": "طبيب",
+            "latin": "Tbib",
+            "mot_id": "a1-02-tbib",
+            "nature": "nom",
+            "glose": "médecin",
+            "francais_indices": [
+              17,
+              18
+            ]
+          }
+        ]
+      },
+      "choix": [
+        {
+          "phrase": {
+            "arabe": "فهمت. شكرا على النصيحة!",
+            "latin": "fhemt. choukran 3la nnaSi7a!",
+            "francais": "J’ai compris. Merci pour le conseil !",
+            "audio": null,
+            "segments": [
+              {
+                "arabe": "فهمت",
+                "latin": "fhemt",
+                "mot_id": null,
+                "nature": "verbe",
+                "parties": [
+                  {
+                    "latin": "fhem",
+                    "arabe": "فهم",
+                    "role": "radical"
+                  },
+                  {
+                    "latin": "t",
+                    "arabe": "ت",
+                    "role": "suffixe"
+                  }
+                ],
+                "glose": "j’ai compris",
+                "francais_indices": [
+                  0,
+                  1,
+                  2
+                ]
+              },
+              {
+                "arabe": "شكرا",
+                "latin": "choukran",
+                "mot_id": "a1-01-choukran",
+                "nature": "expression",
+                "glose": "merci",
+                "francais_indices": [
+                  3
+                ]
+              },
+              {
+                "arabe": "على",
+                "latin": "3la",
+                "mot_id": "a1-05-3la",
+                "nature": "preposition",
+                "glose": "sur, à",
+                "francais_indices": [
+                  4
+                ]
+              },
+              {
+                "arabe": "النصيحة",
+                "latin": "nnaSi7a",
+                "mot_id": "a2-23-nasi7a",
+                "nature": "nom",
+                "parties": [
+                  {
+                    "latin": "n",
+                    "arabe": "ال",
+                    "role": "article"
+                  },
+                  {
+                    "latin": "naSi7a",
+                    "arabe": "نصيحة",
+                    "role": "radical"
+                  }
+                ],
+                "glose": "le conseil",
+                "francais_indices": [
+                  5,
+                  6
+                ]
+              }
+            ]
+          },
+          "suivant": "fin-reussie"
+        },
+        {
+          "phrase": {
+            "arabe": "واخا، نرتاح اليوم. بشحال الدوا؟",
+            "latin": "wa5a, nerta7 lyoum. bch7al ddwa?",
+            "francais": "D’accord, je me repose aujourd’hui. Combien coûte le médicament ?",
+            "audio": null,
+            "segments": [
+              {
+                "arabe": "واخا",
+                "latin": "wa5a",
+                "mot_id": "a1-03-wa5a",
+                "nature": "expression",
+                "glose": "d’accord",
+                "francais_indices": [
+                  0,
+                  1
+                ]
+              },
+              {
+                "arabe": "نرتاح",
+                "latin": "nerta7",
+                "mot_id": "a1-12-kanerta7",
+                "nature": "verbe",
+                "parties": [
+                  {
+                    "latin": "n",
+                    "arabe": "ن",
+                    "role": "prefixe"
+                  },
+                  {
+                    "latin": "erta7",
+                    "arabe": "رتاح",
+                    "role": "radical"
+                  }
+                ],
+                "glose": "se reposer, avec « je »",
+                "francais_indices": [
+                  2,
+                  3,
+                  4
+                ]
+              },
+              {
+                "arabe": "اليوم",
+                "latin": "lyoum",
+                "mot_id": "a1-06-lyoum",
+                "nature": "adverbe",
+                "glose": "aujourd’hui",
+                "francais_indices": [
+                  5
+                ]
+              },
+              {
+                "arabe": "بشحال",
+                "latin": "bch7al",
+                "mot_id": "a1-04-bch7al",
+                "nature": "interrogatif",
+                "parties": [
+                  {
+                    "latin": "b",
+                    "arabe": "ب",
+                    "role": "preposition"
+                  },
+                  {
+                    "latin": "ch7al",
+                    "arabe": "شحال",
+                    "role": "radical"
+                  }
+                ],
+                "glose": "à combien",
+                "francais_indices": [
+                  6,
+                  7
+                ]
+              },
+              {
+                "arabe": "الدوا",
+                "latin": "ddwa",
+                "mot_id": "a1-09-dwa",
+                "nature": "nom",
+                "parties": [
+                  {
+                    "latin": "d",
+                    "arabe": "ال",
+                    "role": "article"
+                  },
+                  {
+                    "latin": "dwa",
+                    "arabe": "دوا",
+                    "role": "radical"
+                  }
+                ],
+                "glose": "le médicament",
+                "francais_indices": [
+                  8,
+                  9
+                ]
+              }
+            ]
+          },
+          "suivant": "fin-prix"
+        }
+      ],
+      "fin": null
+    },
+    {
+      "id": "fin-reussie",
+      "personnage": "Hicham",
+      "replique": {
+        "arabe": "الله يشافيك!",
+        "latin": "llah ychafik!",
+        "francais": "Bon rétablissement !",
+        "audio": null,
+        "segments": [
+          {
+            "arabe": "الله يشافيك",
+            "latin": "llah ychafik",
+            "mot_id": "a1-09-ychafik",
+            "nature": "expression",
+            "glose": "bon rétablissement",
+            "francais_indices": [
+              0,
+              1
+            ]
+          }
+        ]
+      },
+      "choix": [],
+      "fin": {
+        "type": "reussie",
+        "explication": "Tu as dit où tu as mal, depuis quand, et signalé ton allergie. Tu sais quoi prendre et quand consulter."
+      }
+    },
+    {
+      "id": "fin-prix",
+      "personnage": "Hicham",
+      "replique": {
+        "arabe": "عشرين درهم. الله يشافيك!",
+        "latin": "3echrin derhem. llah ychafik!",
+        "francais": "Vingt dirhams. Bon rétablissement !",
+        "audio": null,
+        "segments": [
+          {
+            "arabe": "عشرين",
+            "latin": "3echrin",
+            "mot_id": "a1-04-3echrin",
+            "nature": "nombre",
+            "glose": "vingt",
+            "francais_indices": [
+              0
+            ]
+          },
+          {
+            "arabe": "درهم",
+            "latin": "derhem",
+            "mot_id": "a1-03-derhem",
+            "nature": "nom",
+            "glose": "dirham",
+            "francais_indices": [
+              1
+            ]
+          },
+          {
+            "arabe": "الله يشافيك",
+            "latin": "llah ychafik",
+            "mot_id": "a1-09-ychafik",
+            "nature": "expression",
+            "glose": "bon rétablissement",
+            "francais_indices": [
+              2,
+              3
+            ]
+          }
+        ]
+      },
+      "choix": [],
+      "fin": {
+        "type": "reussie",
+        "explication": "Le pharmacien a tout compris : le symptôme, la durée et l’allergie. Repose-toi bien !"
+      }
+    },
+    {
+      "id": "fin-vague",
+      "personnage": "Hicham",
+      "replique": {
+        "arabe": "والو؟ ما فهمتش...",
+        "latin": "walou? ma fhemtch...",
+        "francais": "Rien ? Je n’ai pas compris...",
+        "audio": null,
+        "segments": [
+          {
+            "arabe": "والو",
+            "latin": "walou",
+            "mot_id": "a1-15-walou",
+            "nature": "pronom",
+            "glose": "rien",
+            "francais_indices": [
+              0
+            ]
+          },
+          {
+            "arabe": "ما فهمتش",
+            "latin": "ma fhemtch",
+            "mot_id": null,
+            "nature": "verbe",
+            "glose": "je n’ai pas compris",
+            "francais_indices": [
+              1,
+              2,
+              3,
+              4,
+              5
+            ]
+          }
+        ]
+      },
+      "choix": [],
+      "fin": {
+        "type": "maladroite",
+        "explication": "Dis où tu as mal : « katDerrni lm3da »."
+      }
+    },
+    {
+      "id": "fin-danger",
+      "personnage": "Hicham",
+      "replique": {
+        "arabe": "واخا، هاك لاسبيرين.",
+        "latin": "wa5a, hak laspirin.",
+        "francais": "D’accord, voici de l’aspirine.",
+        "audio": null,
+        "segments": [
+          {
+            "arabe": "واخا",
+            "latin": "wa5a",
+            "mot_id": "a1-03-wa5a",
+            "nature": "expression",
+            "glose": "d’accord",
+            "francais_indices": [
+              0,
+              1
+            ]
+          },
+          {
+            "arabe": "هاك",
+            "latin": "hak",
+            "mot_id": null,
+            "nature": "expression",
+            "glose": "tiens, voici",
+            "francais_indices": [
+              2
+            ]
+          },
+          {
+            "arabe": "لاسبيرين",
+            "latin": "laspirin",
+            "mot_id": null,
+            "nature": "nom",
+            "glose": "l’aspirine",
+            "francais_indices": [
+              3,
+              4,
+              5
+            ]
+          }
+        ]
+      },
+      "choix": [],
+      "fin": {
+        "type": "maladroite",
+        "explication": "Tu es allergique à l’aspirine ! Il fallait le dire : « 3endi 7essasiya men laspirin ». Et l’aspirine est déconseillée quand on a mal à l’estomac."
+      }
+    },
+    {
+      "id": "fin-contresens",
+      "personnage": "Hicham",
+      "replique": {
+        "arabe": "لا! لاسبيرين ممنوع عليك!",
+        "latin": "lla! laspirin mamnou3 3lik!",
+        "francais": "Non ! L’aspirine est interdite pour toi !",
+        "audio": null,
+        "segments": [
+          {
+            "arabe": "لا",
+            "latin": "lla",
+            "mot_id": "a1-01-lla",
+            "nature": "expression",
+            "glose": "non",
+            "francais_indices": [
+              0
+            ]
+          },
+          {
+            "arabe": "لاسبيرين",
+            "latin": "laspirin",
+            "mot_id": null,
+            "nature": "nom",
+            "glose": "l’aspirine",
+            "francais_indices": [
+              1,
+              2
+            ]
+          },
+          {
+            "arabe": "ممنوع",
+            "latin": "mamnou3",
+            "mot_id": "a2-23-mamnou3",
+            "nature": "adjectif",
+            "glose": "interdit",
+            "francais_indices": [
+              3,
+              4
+            ]
+          },
+          {
+            "arabe": "عليك",
+            "latin": "3lik",
+            "mot_id": "a1-05-3la",
+            "nature": "preposition",
+            "parties": [
+              {
+                "latin": "3l",
+                "arabe": "عل",
+                "role": "radical",
+                "nature": "preposition"
+              },
+              {
+                "latin": "ik",
+                "arabe": "يك",
+                "role": "pronom",
+                "nature": "pronom"
+              }
+            ],
+            "glose": "sur toi ; ici : toi",
+            "francais_indices": [
+              5,
+              6
+            ]
+          }
+        ]
+      },
+      "choix": [],
+      "fin": {
+        "type": "maladroite",
+        "explication": "« 3endak ta5oud » veut dire « ne prends surtout pas » : 3endak met en garde, sans négation."
+      }
+    }
+  ],
+  "source": {
+    "type": "modele",
+    "ref": null
+  },
+  "doute": null,
+  "review_status": "a_relire"
+}

@@ -348,3 +348,20 @@ Plan accepté par l'utilisateur le 27 décembre 2026.
 | Notes visibles pour `siktour`, `merkez` et `jami3a` | attestés, mais un autre mot est courant à l'oral |
 | Phrases d'écoute écartées quand la transcription s'éloigne du texte ; d'autres ajoutées pour des mots anciens | même règle que pour les unités 19 et 20, et seuil de 85 % de mots entendus fixé par un test |
 | Un test mis à jour, sans baisser d'exigence : `notion-demonstratifs` est rédigée, `notion-obligation` sert d'exemple de notion à venir | première notion de l'unité 21 écrite |
+
+## Unités A2 23 et 24
+
+Écrites sans plan préalable, à la demande de l'utilisateur le 27 décembre 2026 ; l'accord avant chaque fusion reste nécessaire.
+
+| Décision | Raison |
+|---|---|
+| Quatre notions ajoutées à `content/grammaire.json` : « depuis », déconseiller et mettre en garde, les étapes d'une recette, « jusqu'à ce que » | chaque unité enseigne trois notions |
+| « Pansement » (`lasi9`) écarté | trop peu attesté dans DODa |
+| `kina` pour « comprimé », `fanida` signalé dans une note | les deux sont attestés dans DODa |
+| `klinik` au masculin, avec une note visible, et jamais accordé dans les phrases | la source l'accorde au masculin ; le féminin s'entend aussi |
+| « Pas besoin de » : `machi Darouri`, et non `ma 5aSSekch` | `ma 5aSSekch` se comprend comme une interdiction |
+| `za3louk` gardé sans référence DODa dans `source` | plat très connu, une seule occurrence, dans une conversation |
+| `7ta tkoun 7sen`, `7elwat` et `3endak t9eTTe3 yeddek` écartés | peu naturels selon la relecture |
+| Phrase d'écoute « hadchi machi dorigin » écartée | emprunt peu clair pour un débutant |
+| Phrases d'écoute ajoutées pour des mots anciens | seuil de 85 % de mots entendus fixé par un test |
+| Un test mis à jour, sans baisser d'exigence : `notion-obligation` est rédigée, `notion-pronoms-complements` sert d'exemple de notion à venir | première notion de l'unité 23 écrite |
