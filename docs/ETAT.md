@@ -94,7 +94,7 @@
   - chacune : 3 fiches, 5 leçons, 54 exercices, dialogue, texte, mise en situation ; 52 et 41 enregistrements réels ;
   - contenu, puis exercices, contrôlés par `relecteur-darija` ; corrections faites ; phrases d'écoute seulement comparées à une transcription automatique ; choix dans `docs/DECISIONS.md`.
 
-- Unités A2 23 « Pharmacie et médecin » (31 mots, verbes `7ess`, `sta3mel`) et 24 « La cuisine marocaine » (31 mots, verbes `9eTTe3`, `7eTT`), écrites le 27 décembre 2026, **en attente de l'accord de l'utilisateur pour la fusion** :
+- Unités A2 23 « Pharmacie et médecin » (31 mots, verbes `7ess`, `sta3mel`) et 24 « La cuisine marocaine » (31 mots, verbes `9eTTe3`, `7eTT`), écrites, validées et fusionnées le 27 décembre 2026 avec l'accord de l'utilisateur :
   - chacune : 3 fiches, 5 leçons, 54 exercices, dialogue, texte, mise en situation ; 62 et 48 enregistrements réels, dont une partie fait entendre des mots des unités précédentes ;
   - contenu, puis exercices et écoute, contrôlés par `relecteur-darija` ; corrections faites ; phrases d'écoute seulement comparées à une transcription automatique ; choix dans `docs/DECISIONS.md` ;
   - `npm run parcours` joué en entier sur chacune, `npm run parcours:suivi` joué avec 24 unités, aucun défaut mesuré.
