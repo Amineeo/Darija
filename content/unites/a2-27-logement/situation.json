@@ -1,0 +1,1827 @@
+{
+  "id": "a2-27-situation",
+  "titre": "Visiter un appartement",
+  "mission": "Un agent te fait visiter un appartement à Rabat. Pose les bonnes questions, dis ce qui te plaît ou non, et ne paie rien sans contrat.",
+  "depart": "debut",
+  "noeuds": [
+    {
+      "id": "debut",
+      "personnage": "L’agent",
+      "replique": {
+        "arabe": "سلام! نتا اللي كتقلّب على پارطما؟",
+        "latin": "salam! nta lli kat9elleb 3la parTma?",
+        "francais": "Bonjour ! C’est toi qui cherches un appartement ?",
+        "audio": null,
+        "segments": [
+          {
+            "arabe": "سلام",
+            "latin": "salam",
+            "mot_id": "a1-01-salam",
+            "nature": "expression",
+            "glose": "salut",
+            "francais_indices": [
+              0
+            ]
+          },
+          {
+            "arabe": "نتا",
+            "latin": "nta",
+            "mot_id": "a1-01-nta",
+            "nature": "pronom",
+            "glose": "toi, à un homme",
+            "francais_indices": [
+              1,
+              2,
+              3
+            ]
+          },
+          {
+            "arabe": "اللي",
+            "latin": "lli",
+            "mot_id": null,
+            "nature": "connecteur",
+            "glose": "qui, que",
+            "francais_indices": [
+              4
+            ]
+          },
+          {
+            "arabe": "كتقلّب",
+            "latin": "kat9elleb",
+            "mot_id": "a2-27-9elleb",
+            "nature": "verbe",
+            "parties": [
+              {
+                "latin": "kat",
+                "arabe": "كت",
+                "role": "prefixe"
+              },
+              {
+                "latin": "9elleb",
+                "arabe": "قلّب",
+                "role": "radical"
+              }
+            ],
+            "glose": "tu cherches",
+            "francais_indices": [
+              5
+            ]
+          },
+          {
+            "arabe": "على",
+            "latin": "3la",
+            "mot_id": "a1-05-3la",
+            "nature": "preposition",
+            "glose": "sur, à",
+            "francais_indices": []
+          },
+          {
+            "arabe": "پارطما",
+            "latin": "parTma",
+            "mot_id": "a2-27-partma",
+            "nature": "nom",
+            "glose": "appartement",
+            "francais_indices": [
+              6,
+              7
+            ]
+          }
+        ]
+      },
+      "choix": [
+        {
+          "phrase": {
+            "arabe": "إيه، بغيت پارطما مفرّشة.",
+            "latin": "iyeh, bghit parTma mferrcha.",
+            "francais": "Oui, je voudrais un appartement meublé.",
+            "audio": null,
+            "segments": [
+              {
+                "arabe": "إيه",
+                "latin": "iyeh",
+                "mot_id": "a1-01-iyeh",
+                "nature": "expression",
+                "glose": "oui",
+                "francais_indices": [
+                  0
+                ]
+              },
+              {
+                "arabe": "بغيت",
+                "latin": "bghit",
+                "mot_id": "a1-03-bgha",
+                "nature": "verbe",
+                "parties": [
+                  {
+                    "latin": "bghi",
+                    "arabe": "بغي",
+                    "role": "radical"
+                  },
+                  {
+                    "latin": "t",
+                    "arabe": "ت",
+                    "role": "suffixe"
+                  }
+                ],
+                "glose": "je veux",
+                "francais_indices": [
+                  1,
+                  2
+                ]
+              },
+              {
+                "arabe": "پارطما",
+                "latin": "parTma",
+                "mot_id": "a2-27-partma",
+                "nature": "nom",
+                "glose": "appartement",
+                "francais_indices": [
+                  3,
+                  4
+                ]
+              },
+              {
+                "arabe": "مفرّشة",
+                "latin": "mferrcha",
+                "mot_id": "a2-27-mferrech",
+                "nature": "adjectif",
+                "parties": [
+                  {
+                    "latin": "mferrch",
+                    "arabe": "مفرّش",
+                    "role": "radical"
+                  },
+                  {
+                    "latin": "a",
+                    "arabe": "ة",
+                    "role": "suffixe"
+                  }
+                ],
+                "glose": "meublée",
+                "francais_indices": [
+                  5
+                ]
+              }
+            ]
+          },
+          "suivant": "visite"
+        },
+        {
+          "phrase": {
+            "arabe": "إيه، بغيت جوج بيوت و صالون.",
+            "latin": "iyeh, bghit jouj byout w Saloun.",
+            "francais": "Oui, je voudrais deux pièces et un salon.",
+            "audio": null,
+            "segments": [
+              {
+                "arabe": "إيه",
+                "latin": "iyeh",
+                "mot_id": "a1-01-iyeh",
+                "nature": "expression",
+                "glose": "oui",
+                "francais_indices": [
+                  0
+                ]
+              },
+              {
+                "arabe": "بغيت",
+                "latin": "bghit",
+                "mot_id": "a1-03-bgha",
+                "nature": "verbe",
+                "parties": [
+                  {
+                    "latin": "bghi",
+                    "arabe": "بغي",
+                    "role": "radical"
+                  },
+                  {
+                    "latin": "t",
+                    "arabe": "ت",
+                    "role": "suffixe"
+                  }
+                ],
+                "glose": "je veux",
+                "francais_indices": [
+                  1,
+                  2
+                ]
+              },
+              {
+                "arabe": "جوج",
+                "latin": "jouj",
+                "mot_id": "a1-04-jouj",
+                "nature": "nombre",
+                "glose": "deux",
+                "francais_indices": [
+                  3
+                ]
+              },
+              {
+                "arabe": "بيوت",
+                "latin": "byout",
+                "mot_id": "a1-07-bit",
+                "nature": "nom",
+                "glose": "chambres, au pluriel",
+                "francais_indices": [
+                  4
+                ]
+              },
+              {
+                "arabe": "و",
+                "latin": "w",
+                "mot_id": "a1-01-w",
+                "nature": "connecteur",
+                "glose": "et",
+                "francais_indices": [
+                  5
+                ]
+              },
+              {
+                "arabe": "صالون",
+                "latin": "Saloun",
+                "mot_id": "a1-07-saloun",
+                "nature": "nom",
+                "glose": "salon",
+                "francais_indices": [
+                  6,
+                  7
+                ]
+              }
+            ]
+          },
+          "suivant": "visite"
+        }
+      ],
+      "fin": null
+    },
+    {
+      "id": "visite",
+      "personnage": "L’agent",
+      "replique": {
+        "arabe": "هاهي! واش عجباتك؟",
+        "latin": "hahiya! wach 3ejbatek?",
+        "francais": "Le voici ! Est-ce qu’il te plaît ?",
+        "audio": null,
+        "segments": [
+          {
+            "arabe": "هاهي",
+            "latin": "hahiya",
+            "mot_id": null,
+            "nature": "expression",
+            "glose": "la voici",
+            "francais_indices": [
+              0,
+              1
+            ]
+          },
+          {
+            "arabe": "واش",
+            "latin": "wach",
+            "mot_id": "a1-01-wach",
+            "nature": "interrogatif",
+            "glose": "est-ce que",
+            "francais_indices": [
+              2,
+              3
+            ]
+          },
+          {
+            "arabe": "عجباتك",
+            "latin": "3ejbatek",
+            "mot_id": null,
+            "nature": "verbe",
+            "parties": [
+              {
+                "latin": "3ejbat",
+                "arabe": "عجبات",
+                "role": "radical"
+              },
+              {
+                "latin": "ek",
+                "arabe": "ك",
+                "role": "pronom",
+                "nature": "pronom"
+              }
+            ],
+            "glose": "elle t’a plu",
+            "francais_indices": [
+              4,
+              5,
+              6
+            ]
+          }
+        ]
+      },
+      "choix": [
+        {
+          "phrase": {
+            "arabe": "زوينة، ولكن البيت مضيّق.",
+            "latin": "zwina, walakin lbit mDeyye9.",
+            "francais": "Il est beau, mais la chambre est étroite.",
+            "audio": null,
+            "segments": [
+              {
+                "arabe": "زوينة",
+                "latin": "zwina",
+                "mot_id": "a1-11-zwin",
+                "nature": "adjectif",
+                "parties": [
+                  {
+                    "latin": "zwin",
+                    "arabe": "زوين",
+                    "role": "radical"
+                  },
+                  {
+                    "latin": "a",
+                    "arabe": "ة",
+                    "role": "suffixe"
+                  }
+                ],
+                "glose": "belle",
+                "francais_indices": [
+                  0,
+                  1,
+                  2
+                ]
+              },
+              {
+                "arabe": "ولكن",
+                "latin": "walakin",
+                "mot_id": "a1-02-walakin",
+                "nature": "connecteur",
+                "glose": "mais",
+                "francais_indices": [
+                  3
+                ]
+              },
+              {
+                "arabe": "البيت",
+                "latin": "lbit",
+                "mot_id": "a1-07-bit",
+                "nature": "nom",
+                "parties": [
+                  {
+                    "latin": "l",
+                    "arabe": "ال",
+                    "role": "article"
+                  },
+                  {
+                    "latin": "bit",
+                    "arabe": "بيت",
+                    "role": "radical"
+                  }
+                ],
+                "glose": "la chambre, la pièce",
+                "francais_indices": [
+                  4,
+                  5
+                ]
+              },
+              {
+                "arabe": "مضيّق",
+                "latin": "mDeyye9",
+                "mot_id": "a2-27-mdeyye9",
+                "nature": "adjectif",
+                "glose": "étroit, petit",
+                "francais_indices": [
+                  6,
+                  7
+                ]
+              }
+            ]
+          },
+          "suivant": "prix"
+        },
+        {
+          "phrase": {
+            "arabe": "كبيرة و مشمّشة! بشحال الكرا؟",
+            "latin": "kbira w mchemmcha! bch7al lkra?",
+            "francais": "Il est grand et ensoleillé ! À combien est le loyer ?",
+            "audio": null,
+            "segments": [
+              {
+                "arabe": "كبيرة",
+                "latin": "kbira",
+                "mot_id": "a1-02-kbir",
+                "nature": "adjectif",
+                "parties": [
+                  {
+                    "latin": "kbir",
+                    "arabe": "كبير",
+                    "role": "radical"
+                  },
+                  {
+                    "latin": "a",
+                    "arabe": "ة",
+                    "role": "suffixe"
+                  }
+                ],
+                "glose": "grande",
+                "francais_indices": [
+                  0,
+                  1,
+                  2
+                ]
+              },
+              {
+                "arabe": "و",
+                "latin": "w",
+                "mot_id": "a1-01-w",
+                "nature": "connecteur",
+                "glose": "et",
+                "francais_indices": [
+                  3
+                ]
+              },
+              {
+                "arabe": "مشمّشة",
+                "latin": "mchemmcha",
+                "mot_id": "a2-27-mchemmech",
+                "nature": "adjectif",
+                "parties": [
+                  {
+                    "latin": "mchemmch",
+                    "arabe": "مشمّش",
+                    "role": "radical"
+                  },
+                  {
+                    "latin": "a",
+                    "arabe": "ة",
+                    "role": "suffixe"
+                  }
+                ],
+                "glose": "ensoleillée",
+                "francais_indices": [
+                  4
+                ]
+              },
+              {
+                "arabe": "بشحال",
+                "latin": "bch7al",
+                "mot_id": "a1-04-bch7al",
+                "nature": "interrogatif",
+                "parties": [
+                  {
+                    "latin": "b",
+                    "arabe": "ب",
+                    "role": "preposition",
+                    "francais_indices": [
+                      5
+                    ]
+                  },
+                  {
+                    "latin": "ch7al",
+                    "arabe": "شحال",
+                    "role": "radical"
+                  }
+                ],
+                "glose": "à combien",
+                "francais_indices": [
+                  5,
+                  6,
+                  7
+                ]
+              },
+              {
+                "arabe": "الكرا",
+                "latin": "lkra",
+                "mot_id": "a1-07-kra",
+                "nature": "nom",
+                "parties": [
+                  {
+                    "latin": "l",
+                    "arabe": "ال",
+                    "role": "article"
+                  },
+                  {
+                    "latin": "kra",
+                    "arabe": "كرا",
+                    "role": "radical"
+                  }
+                ],
+                "glose": "le loyer",
+                "francais_indices": [
+                  8,
+                  9
+                ]
+              }
+            ]
+          },
+          "suivant": "prix"
+        }
+      ],
+      "fin": null
+    },
+    {
+      "id": "prix",
+      "personnage": "L’agent",
+      "replique": {
+        "arabe": "الكرا ربع آلاف درهم كل شهر.",
+        "latin": "lkra reb3 alaf derhem koul chher.",
+        "francais": "Le loyer est de quatre mille dirhams par mois.",
+        "audio": null,
+        "segments": [
+          {
+            "arabe": "الكرا",
+            "latin": "lkra",
+            "mot_id": "a1-07-kra",
+            "nature": "nom",
+            "parties": [
+              {
+                "latin": "l",
+                "arabe": "ال",
+                "role": "article"
+              },
+              {
+                "latin": "kra",
+                "arabe": "كرا",
+                "role": "radical"
+              }
+            ],
+            "glose": "le loyer",
+            "francais_indices": [
+              0,
+              1,
+              2,
+              3
+            ]
+          },
+          {
+            "arabe": "ربع آلاف",
+            "latin": "reb3 alaf",
+            "mot_id": null,
+            "nature": "nombre",
+            "glose": "quatre mille",
+            "francais_indices": [
+              4,
+              5
+            ]
+          },
+          {
+            "arabe": "درهم",
+            "latin": "derhem",
+            "mot_id": "a1-03-derhem",
+            "nature": "nom",
+            "glose": "dirham",
+            "francais_indices": [
+              6
+            ]
+          },
+          {
+            "arabe": "كل شهر",
+            "latin": "koul chher",
+            "mot_id": "a2-27-koul-chher",
+            "nature": "expression",
+            "glose": "chaque mois, par mois",
+            "francais_indices": [
+              7,
+              8
+            ]
+          }
+        ]
+      },
+      "choix": [
+        {
+          "phrase": {
+            "arabe": "الضو و الما عليّا ولا على مول الدار؟",
+            "latin": "DDou w lma 3liya wella 3la moul ddar?",
+            "francais": "L’électricité et l’eau sont à ma charge ou à celle du propriétaire ?",
+            "audio": null,
+            "segments": [
+              {
+                "arabe": "الضو",
+                "latin": "DDou",
+                "mot_id": "a1-07-dou",
+                "nature": "nom",
+                "parties": [
+                  {
+                    "latin": "D",
+                    "arabe": "ال",
+                    "role": "article"
+                  },
+                  {
+                    "latin": "Dou",
+                    "arabe": "ضو",
+                    "role": "radical"
+                  }
+                ],
+                "glose": "la lumière, l’électricité",
+                "francais_indices": [
+                  0,
+                  1
+                ]
+              },
+              {
+                "arabe": "و",
+                "latin": "w",
+                "mot_id": "a1-01-w",
+                "nature": "connecteur",
+                "glose": "et",
+                "francais_indices": [
+                  2
+                ]
+              },
+              {
+                "arabe": "الما",
+                "latin": "lma",
+                "mot_id": "a1-03-lma",
+                "nature": "nom",
+                "parties": [
+                  {
+                    "latin": "l",
+                    "arabe": "ال",
+                    "role": "article"
+                  },
+                  {
+                    "latin": "ma",
+                    "arabe": "ما",
+                    "role": "radical"
+                  }
+                ],
+                "glose": "l’eau, de l’eau",
+                "francais_indices": [
+                  3,
+                  4
+                ]
+              },
+              {
+                "arabe": "عليّا",
+                "latin": "3liya",
+                "mot_id": null,
+                "nature": "preposition",
+                "glose": "à ma charge",
+                "francais_indices": [
+                  5,
+                  6,
+                  7,
+                  8
+                ]
+              },
+              {
+                "arabe": "ولا",
+                "latin": "wella",
+                "mot_id": "a1-03-wella",
+                "nature": "connecteur",
+                "glose": "ou",
+                "francais_indices": [
+                  9
+                ]
+              },
+              {
+                "arabe": "على",
+                "latin": "3la",
+                "mot_id": "a1-05-3la",
+                "nature": "preposition",
+                "glose": "sur, à",
+                "francais_indices": [
+                  10,
+                  11
+                ]
+              },
+              {
+                "arabe": "مول الدار",
+                "latin": "moul ddar",
+                "mot_id": "a1-07-moul-ddar",
+                "nature": "nom",
+                "glose": "le propriétaire",
+                "francais_indices": [
+                  12,
+                  13
+                ]
+              }
+            ]
+          },
+          "suivant": "eau"
+        },
+        {
+          "phrase": {
+            "arabe": "غالي! نقص ليا شوية.",
+            "latin": "ghali! ne99eS liya chwiya.",
+            "francais": "C’est cher ! Baisse-moi le prix un peu.",
+            "audio": null,
+            "segments": [
+              {
+                "arabe": "غالي",
+                "latin": "ghali",
+                "mot_id": "a1-04-ghali",
+                "nature": "adjectif",
+                "glose": "cher",
+                "francais_indices": [
+                  0,
+                  1,
+                  2
+                ]
+              },
+              {
+                "arabe": "نقص ليا",
+                "latin": "ne99eS liya",
+                "mot_id": "a1-04-n9es",
+                "nature": "expression",
+                "glose": "baisse-moi le prix",
+                "francais_indices": [
+                  3,
+                  4,
+                  5
+                ]
+              },
+              {
+                "arabe": "شوية",
+                "latin": "chwiya",
+                "mot_id": "a1-01-chwiya",
+                "nature": "adverbe",
+                "glose": "un peu",
+                "francais_indices": [
+                  6,
+                  7
+                ]
+              }
+            ]
+          },
+          "suivant": "charges"
+        }
+      ],
+      "fin": null
+    },
+    {
+      "id": "eau",
+      "personnage": "L’agent",
+      "replique": {
+        "arabe": "الما على مول الدار، و الضو عليك. عطيني التسبيق دابا!",
+        "latin": "lma 3la moul ddar, w DDou 3lik. 3Tini ttesbi9 daba!",
+        "francais": "L’eau est à la charge du propriétaire, et l’électricité à la tienne. Donne-moi l’avance maintenant !",
+        "audio": null,
+        "segments": [
+          {
+            "arabe": "الما",
+            "latin": "lma",
+            "mot_id": "a1-03-lma",
+            "nature": "nom",
+            "parties": [
+              {
+                "latin": "l",
+                "arabe": "ال",
+                "role": "article"
+              },
+              {
+                "latin": "ma",
+                "arabe": "ما",
+                "role": "radical"
+              }
+            ],
+            "glose": "l’eau, de l’eau",
+            "francais_indices": [
+              0,
+              1
+            ]
+          },
+          {
+            "arabe": "على",
+            "latin": "3la",
+            "mot_id": "a1-05-3la",
+            "nature": "preposition",
+            "glose": "sur, à",
+            "francais_indices": [
+              2,
+              3,
+              4,
+              5
+            ]
+          },
+          {
+            "arabe": "مول الدار",
+            "latin": "moul ddar",
+            "mot_id": "a1-07-moul-ddar",
+            "nature": "nom",
+            "glose": "le propriétaire",
+            "francais_indices": [
+              6,
+              7
+            ]
+          },
+          {
+            "arabe": "و",
+            "latin": "w",
+            "mot_id": "a1-01-w",
+            "nature": "connecteur",
+            "glose": "et",
+            "francais_indices": [
+              8
+            ]
+          },
+          {
+            "arabe": "الضو",
+            "latin": "DDou",
+            "mot_id": "a1-07-dou",
+            "nature": "nom",
+            "parties": [
+              {
+                "latin": "D",
+                "arabe": "ال",
+                "role": "article"
+              },
+              {
+                "latin": "Dou",
+                "arabe": "ضو",
+                "role": "radical"
+              }
+            ],
+            "glose": "la lumière, l’électricité",
+            "francais_indices": [
+              9,
+              10
+            ]
+          },
+          {
+            "arabe": "عليك",
+            "latin": "3lik",
+            "mot_id": "a1-05-3la",
+            "nature": "preposition",
+            "glose": "à ta charge",
+            "francais_indices": [
+              11,
+              12,
+              13
+            ]
+          },
+          {
+            "arabe": "عطيني",
+            "latin": "3Tini",
+            "mot_id": "a1-04-3tini",
+            "nature": "verbe",
+            "parties": [
+              {
+                "latin": "3Ti",
+                "arabe": "عطي",
+                "role": "radical"
+              },
+              {
+                "latin": "ni",
+                "arabe": "ني",
+                "role": "suffixe"
+              }
+            ],
+            "glose": "donne-moi",
+            "francais_indices": [
+              14
+            ]
+          },
+          {
+            "arabe": "التسبيق",
+            "latin": "ttesbi9",
+            "mot_id": "a2-27-tesbi9",
+            "nature": "nom",
+            "parties": [
+              {
+                "latin": "t",
+                "arabe": "ال",
+                "role": "article"
+              },
+              {
+                "latin": "tesbi9",
+                "arabe": "تسبيق",
+                "role": "radical"
+              }
+            ],
+            "glose": "l’avance",
+            "francais_indices": [
+              15,
+              16
+            ]
+          },
+          {
+            "arabe": "دابا",
+            "latin": "daba",
+            "mot_id": "a1-02-daba",
+            "nature": "adverbe",
+            "glose": "maintenant",
+            "francais_indices": [
+              17
+            ]
+          }
+        ]
+      },
+      "choix": [
+        {
+          "phrase": {
+            "arabe": "بغيت نشوف الكونطرا قبل.",
+            "latin": "bghit nchouf lkounTra 9bel.",
+            "francais": "Je voudrais voir le contrat avant.",
+            "audio": null,
+            "segments": [
+              {
+                "arabe": "بغيت",
+                "latin": "bghit",
+                "mot_id": "a1-03-bgha",
+                "nature": "verbe",
+                "parties": [
+                  {
+                    "latin": "bghi",
+                    "arabe": "بغي",
+                    "role": "radical"
+                  },
+                  {
+                    "latin": "t",
+                    "arabe": "ت",
+                    "role": "suffixe"
+                  }
+                ],
+                "glose": "je veux",
+                "francais_indices": [
+                  0,
+                  1
+                ]
+              },
+              {
+                "arabe": "نشوف",
+                "latin": "nchouf",
+                "mot_id": "a1-02-chaf",
+                "nature": "verbe",
+                "parties": [
+                  {
+                    "latin": "n",
+                    "arabe": "ن",
+                    "role": "prefixe"
+                  },
+                  {
+                    "latin": "chouf",
+                    "arabe": "شوف",
+                    "role": "radical"
+                  }
+                ],
+                "glose": "voir, avec « je »",
+                "francais_indices": [
+                  2
+                ]
+              },
+              {
+                "arabe": "الكونطرا",
+                "latin": "lkounTra",
+                "mot_id": "a2-27-kountra",
+                "nature": "nom",
+                "parties": [
+                  {
+                    "latin": "l",
+                    "arabe": "ال",
+                    "role": "article"
+                  },
+                  {
+                    "latin": "kounTra",
+                    "arabe": "كونطرا",
+                    "role": "radical"
+                  }
+                ],
+                "glose": "le contrat",
+                "francais_indices": [
+                  3,
+                  4
+                ]
+              },
+              {
+                "arabe": "قبل",
+                "latin": "9bel",
+                "mot_id": "a1-12-9bel",
+                "nature": "preposition",
+                "glose": "avant",
+                "francais_indices": [
+                  5
+                ]
+              }
+            ]
+          },
+          "suivant": "fin-contrat"
+        },
+        {
+          "phrase": {
+            "arabe": "واخا، هاك الفلوس.",
+            "latin": "wa5a, hak lflous.",
+            "francais": "D’accord, voici l’argent.",
+            "audio": null,
+            "segments": [
+              {
+                "arabe": "واخا",
+                "latin": "wa5a",
+                "mot_id": "a1-03-wa5a",
+                "nature": "expression",
+                "glose": "d’accord",
+                "francais_indices": [
+                  0,
+                  1
+                ]
+              },
+              {
+                "arabe": "هاك",
+                "latin": "hak",
+                "mot_id": null,
+                "nature": "expression",
+                "glose": "tiens, voici",
+                "francais_indices": [
+                  2
+                ]
+              },
+              {
+                "arabe": "الفلوس",
+                "latin": "lflous",
+                "mot_id": "a1-03-flous",
+                "nature": "nom",
+                "parties": [
+                  {
+                    "latin": "l",
+                    "arabe": "ال",
+                    "role": "article"
+                  },
+                  {
+                    "latin": "flous",
+                    "arabe": "فلوس",
+                    "role": "radical"
+                  }
+                ],
+                "glose": "l’argent",
+                "francais_indices": [
+                  3,
+                  4
+                ]
+              }
+            ]
+          },
+          "suivant": "fin-avance"
+        },
+        {
+          "phrase": {
+            "arabe": "خاصّني نفكّر. نعيّط عليك غدا.",
+            "latin": "5aSSni nfekker. n3eyyeT 3lik ghedda.",
+            "francais": "Je dois réfléchir. Je t’appelle demain.",
+            "audio": null,
+            "segments": [
+              {
+                "arabe": "خاصّني",
+                "latin": "5aSSni",
+                "mot_id": "a1-16-5assni",
+                "nature": "verbe",
+                "parties": [
+                  {
+                    "latin": "5aSS",
+                    "arabe": "خاصّ",
+                    "role": "radical"
+                  },
+                  {
+                    "latin": "ni",
+                    "arabe": "ني",
+                    "role": "pronom",
+                    "nature": "pronom"
+                  }
+                ],
+                "glose": "il me faut : je dois",
+                "francais_indices": [
+                  0,
+                  1
+                ]
+              },
+              {
+                "arabe": "نفكّر",
+                "latin": "nfekker",
+                "mot_id": "a2-19-nfekker",
+                "nature": "verbe",
+                "parties": [
+                  {
+                    "latin": "n",
+                    "arabe": "ن",
+                    "role": "prefixe"
+                  },
+                  {
+                    "latin": "fekker",
+                    "arabe": "فكّر",
+                    "role": "radical"
+                  }
+                ],
+                "glose": "réfléchir, avec « je »",
+                "francais_indices": [
+                  2
+                ]
+              },
+              {
+                "arabe": "نعيّط",
+                "latin": "n3eyyeT",
+                "mot_id": "a1-14-3eyyet",
+                "nature": "verbe",
+                "parties": [
+                  {
+                    "latin": "n",
+                    "arabe": "ن",
+                    "role": "prefixe"
+                  },
+                  {
+                    "latin": "3eyyeT",
+                    "arabe": "عيّط",
+                    "role": "radical"
+                  }
+                ],
+                "glose": "appeler, avec « je »",
+                "francais_indices": [
+                  3,
+                  5
+                ]
+              },
+              {
+                "arabe": "عليك",
+                "latin": "3lik",
+                "mot_id": "a1-05-3la",
+                "nature": "preposition",
+                "parties": [
+                  {
+                    "latin": "3l",
+                    "arabe": "عل",
+                    "role": "radical",
+                    "nature": "preposition"
+                  },
+                  {
+                    "latin": "ik",
+                    "arabe": "يك",
+                    "role": "pronom",
+                    "nature": "pronom"
+                  }
+                ],
+                "glose": "sur toi ; ici : toi",
+                "francais_indices": [
+                  4
+                ]
+              },
+              {
+                "arabe": "غدا",
+                "latin": "ghedda",
+                "mot_id": "a1-06-ghedda",
+                "nature": "adverbe",
+                "glose": "demain",
+                "francais_indices": [
+                  6
+                ]
+              }
+            ]
+          },
+          "suivant": "fin-reflechir"
+        }
+      ],
+      "fin": null
+    },
+    {
+      "id": "charges",
+      "personnage": "L’agent",
+      "replique": {
+        "arabe": "تلت آلاف، و الضو و الما عليك. عطيني التسبيق دابا!",
+        "latin": "telt alaf, w DDou w lma 3lik. 3Tini ttesbi9 daba!",
+        "francais": "Trois mille, et l’électricité et l’eau sont à ta charge. Donne-moi l’avance maintenant !",
+        "audio": null,
+        "segments": [
+          {
+            "arabe": "تلت آلاف",
+            "latin": "telt alaf",
+            "mot_id": null,
+            "nature": "nombre",
+            "glose": "trois mille",
+            "francais_indices": [
+              0,
+              1
+            ]
+          },
+          {
+            "arabe": "و",
+            "latin": "w",
+            "mot_id": "a1-01-w",
+            "nature": "connecteur",
+            "glose": "et",
+            "francais_indices": [
+              2
+            ]
+          },
+          {
+            "arabe": "الضو",
+            "latin": "DDou",
+            "mot_id": "a1-07-dou",
+            "nature": "nom",
+            "parties": [
+              {
+                "latin": "D",
+                "arabe": "ال",
+                "role": "article"
+              },
+              {
+                "latin": "Dou",
+                "arabe": "ضو",
+                "role": "radical"
+              }
+            ],
+            "glose": "la lumière, l’électricité",
+            "francais_indices": [
+              3,
+              4
+            ]
+          },
+          {
+            "arabe": "و",
+            "latin": "w",
+            "mot_id": "a1-01-w",
+            "nature": "connecteur",
+            "glose": "et",
+            "francais_indices": [
+              5
+            ]
+          },
+          {
+            "arabe": "الما",
+            "latin": "lma",
+            "mot_id": "a1-03-lma",
+            "nature": "nom",
+            "parties": [
+              {
+                "latin": "l",
+                "arabe": "ال",
+                "role": "article"
+              },
+              {
+                "latin": "ma",
+                "arabe": "ما",
+                "role": "radical"
+              }
+            ],
+            "glose": "l’eau, de l’eau",
+            "francais_indices": [
+              6,
+              7
+            ]
+          },
+          {
+            "arabe": "عليك",
+            "latin": "3lik",
+            "mot_id": "a1-05-3la",
+            "nature": "preposition",
+            "glose": "à ta charge",
+            "francais_indices": [
+              8,
+              9,
+              10,
+              11
+            ]
+          },
+          {
+            "arabe": "عطيني",
+            "latin": "3Tini",
+            "mot_id": "a1-04-3tini",
+            "nature": "verbe",
+            "parties": [
+              {
+                "latin": "3Ti",
+                "arabe": "عطي",
+                "role": "radical"
+              },
+              {
+                "latin": "ni",
+                "arabe": "ني",
+                "role": "suffixe"
+              }
+            ],
+            "glose": "donne-moi",
+            "francais_indices": [
+              12
+            ]
+          },
+          {
+            "arabe": "التسبيق",
+            "latin": "ttesbi9",
+            "mot_id": "a2-27-tesbi9",
+            "nature": "nom",
+            "parties": [
+              {
+                "latin": "t",
+                "arabe": "ال",
+                "role": "article"
+              },
+              {
+                "latin": "tesbi9",
+                "arabe": "تسبيق",
+                "role": "radical"
+              }
+            ],
+            "glose": "l’avance",
+            "francais_indices": [
+              13,
+              14
+            ]
+          },
+          {
+            "arabe": "دابا",
+            "latin": "daba",
+            "mot_id": "a1-02-daba",
+            "nature": "adverbe",
+            "glose": "maintenant",
+            "francais_indices": [
+              15
+            ]
+          }
+        ]
+      },
+      "choix": [
+        {
+          "phrase": {
+            "arabe": "بغيت نشوف الكونطرا قبل.",
+            "latin": "bghit nchouf lkounTra 9bel.",
+            "francais": "Je voudrais voir le contrat avant.",
+            "audio": null,
+            "segments": [
+              {
+                "arabe": "بغيت",
+                "latin": "bghit",
+                "mot_id": "a1-03-bgha",
+                "nature": "verbe",
+                "parties": [
+                  {
+                    "latin": "bghi",
+                    "arabe": "بغي",
+                    "role": "radical"
+                  },
+                  {
+                    "latin": "t",
+                    "arabe": "ت",
+                    "role": "suffixe"
+                  }
+                ],
+                "glose": "je veux",
+                "francais_indices": [
+                  0,
+                  1
+                ]
+              },
+              {
+                "arabe": "نشوف",
+                "latin": "nchouf",
+                "mot_id": "a1-02-chaf",
+                "nature": "verbe",
+                "parties": [
+                  {
+                    "latin": "n",
+                    "arabe": "ن",
+                    "role": "prefixe"
+                  },
+                  {
+                    "latin": "chouf",
+                    "arabe": "شوف",
+                    "role": "radical"
+                  }
+                ],
+                "glose": "voir, avec « je »",
+                "francais_indices": [
+                  2
+                ]
+              },
+              {
+                "arabe": "الكونطرا",
+                "latin": "lkounTra",
+                "mot_id": "a2-27-kountra",
+                "nature": "nom",
+                "parties": [
+                  {
+                    "latin": "l",
+                    "arabe": "ال",
+                    "role": "article"
+                  },
+                  {
+                    "latin": "kounTra",
+                    "arabe": "كونطرا",
+                    "role": "radical"
+                  }
+                ],
+                "glose": "le contrat",
+                "francais_indices": [
+                  3,
+                  4
+                ]
+              },
+              {
+                "arabe": "قبل",
+                "latin": "9bel",
+                "mot_id": "a1-12-9bel",
+                "nature": "preposition",
+                "glose": "avant",
+                "francais_indices": [
+                  5
+                ]
+              }
+            ]
+          },
+          "suivant": "fin-contrat"
+        },
+        {
+          "phrase": {
+            "arabe": "واخا، هاك الفلوس.",
+            "latin": "wa5a, hak lflous.",
+            "francais": "D’accord, voici l’argent.",
+            "audio": null,
+            "segments": [
+              {
+                "arabe": "واخا",
+                "latin": "wa5a",
+                "mot_id": "a1-03-wa5a",
+                "nature": "expression",
+                "glose": "d’accord",
+                "francais_indices": [
+                  0,
+                  1
+                ]
+              },
+              {
+                "arabe": "هاك",
+                "latin": "hak",
+                "mot_id": null,
+                "nature": "expression",
+                "glose": "tiens, voici",
+                "francais_indices": [
+                  2
+                ]
+              },
+              {
+                "arabe": "الفلوس",
+                "latin": "lflous",
+                "mot_id": "a1-03-flous",
+                "nature": "nom",
+                "parties": [
+                  {
+                    "latin": "l",
+                    "arabe": "ال",
+                    "role": "article"
+                  },
+                  {
+                    "latin": "flous",
+                    "arabe": "فلوس",
+                    "role": "radical"
+                  }
+                ],
+                "glose": "l’argent",
+                "francais_indices": [
+                  3,
+                  4
+                ]
+              }
+            ]
+          },
+          "suivant": "fin-avance"
+        },
+        {
+          "phrase": {
+            "arabe": "خاصّني نفكّر. نعيّط عليك غدا.",
+            "latin": "5aSSni nfekker. n3eyyeT 3lik ghedda.",
+            "francais": "Je dois réfléchir. Je t’appelle demain.",
+            "audio": null,
+            "segments": [
+              {
+                "arabe": "خاصّني",
+                "latin": "5aSSni",
+                "mot_id": "a1-16-5assni",
+                "nature": "verbe",
+                "parties": [
+                  {
+                    "latin": "5aSS",
+                    "arabe": "خاصّ",
+                    "role": "radical"
+                  },
+                  {
+                    "latin": "ni",
+                    "arabe": "ني",
+                    "role": "pronom",
+                    "nature": "pronom"
+                  }
+                ],
+                "glose": "il me faut : je dois",
+                "francais_indices": [
+                  0,
+                  1
+                ]
+              },
+              {
+                "arabe": "نفكّر",
+                "latin": "nfekker",
+                "mot_id": "a2-19-nfekker",
+                "nature": "verbe",
+                "parties": [
+                  {
+                    "latin": "n",
+                    "arabe": "ن",
+                    "role": "prefixe"
+                  },
+                  {
+                    "latin": "fekker",
+                    "arabe": "فكّر",
+                    "role": "radical"
+                  }
+                ],
+                "glose": "réfléchir, avec « je »",
+                "francais_indices": [
+                  2
+                ]
+              },
+              {
+                "arabe": "نعيّط",
+                "latin": "n3eyyeT",
+                "mot_id": "a1-14-3eyyet",
+                "nature": "verbe",
+                "parties": [
+                  {
+                    "latin": "n",
+                    "arabe": "ن",
+                    "role": "prefixe"
+                  },
+                  {
+                    "latin": "3eyyeT",
+                    "arabe": "عيّط",
+                    "role": "radical"
+                  }
+                ],
+                "glose": "appeler, avec « je »",
+                "francais_indices": [
+                  3,
+                  5
+                ]
+              },
+              {
+                "arabe": "عليك",
+                "latin": "3lik",
+                "mot_id": "a1-05-3la",
+                "nature": "preposition",
+                "parties": [
+                  {
+                    "latin": "3l",
+                    "arabe": "عل",
+                    "role": "radical",
+                    "nature": "preposition"
+                  },
+                  {
+                    "latin": "ik",
+                    "arabe": "يك",
+                    "role": "pronom",
+                    "nature": "pronom"
+                  }
+                ],
+                "glose": "sur toi ; ici : toi",
+                "francais_indices": [
+                  4
+                ]
+              },
+              {
+                "arabe": "غدا",
+                "latin": "ghedda",
+                "mot_id": "a1-06-ghedda",
+                "nature": "adverbe",
+                "glose": "demain",
+                "francais_indices": [
+                  6
+                ]
+              }
+            ]
+          },
+          "suivant": "fin-reflechir"
+        }
+      ],
+      "fin": null
+    },
+    {
+      "id": "fin-contrat",
+      "personnage": "L’agent",
+      "replique": {
+        "arabe": "عندك الحق. هاهي، قراها مزيان و سيني.",
+        "latin": "3endek l7e99. hahiya, 9raha mezyan w sini.",
+        "francais": "Tu as raison. Le voici, lis-le bien et signe.",
+        "audio": null,
+        "segments": [
+          {
+            "arabe": "عندك",
+            "latin": "3endek",
+            "mot_id": "a1-02-3endi",
+            "nature": "expression",
+            "parties": [
+              {
+                "latin": "3end",
+                "arabe": "عند",
+                "role": "radical"
+              },
+              {
+                "latin": "ek",
+                "arabe": "ك",
+                "role": "pronom"
+              }
+            ],
+            "glose": "tu as",
+            "francais_indices": [
+              0,
+              1
+            ]
+          },
+          {
+            "arabe": "الحق",
+            "latin": "l7e99",
+            "mot_id": null,
+            "nature": "nom",
+            "glose": "le droit, la raison",
+            "francais_indices": [
+              2
+            ]
+          },
+          {
+            "arabe": "هاهي",
+            "latin": "hahiya",
+            "mot_id": null,
+            "nature": "expression",
+            "glose": "la voici",
+            "francais_indices": [
+              3,
+              4
+            ]
+          },
+          {
+            "arabe": "قراها",
+            "latin": "9raha",
+            "mot_id": "a1-12-kan9ra",
+            "nature": "verbe",
+            "parties": [
+              {
+                "latin": "9ra",
+                "arabe": "قرا",
+                "role": "radical"
+              },
+              {
+                "latin": "ha",
+                "arabe": "ها",
+                "role": "pronom",
+                "nature": "pronom"
+              }
+            ],
+            "glose": "lis-la",
+            "francais_indices": [
+              5
+            ]
+          },
+          {
+            "arabe": "مزيان",
+            "latin": "mezyan",
+            "mot_id": "a1-01-mezyan",
+            "nature": "adverbe",
+            "glose": "bien",
+            "francais_indices": [
+              6
+            ]
+          },
+          {
+            "arabe": "و",
+            "latin": "w",
+            "mot_id": "a1-01-w",
+            "nature": "connecteur",
+            "glose": "et",
+            "francais_indices": [
+              7
+            ]
+          },
+          {
+            "arabe": "سيني",
+            "latin": "sini",
+            "mot_id": "a2-27-nsini",
+            "nature": "verbe",
+            "glose": "signe",
+            "francais_indices": [
+              8
+            ]
+          }
+        ]
+      },
+      "choix": [],
+      "fin": {
+        "type": "reussie",
+        "explication": "Tu as posé les bonnes questions, et tu lis le contrat avant de payer. Parfait !"
+      }
+    },
+    {
+      "id": "fin-reflechir",
+      "personnage": "L’agent",
+      "replique": {
+        "arabe": "ما كاينش مشكل، خود راحتك.",
+        "latin": "ma kaynch mouchkil, 5oud ra7tek.",
+        "francais": "Pas de problème, prends ton temps.",
+        "audio": null,
+        "segments": [
+          {
+            "arabe": "ما كاينش",
+            "latin": "ma kaynch",
+            "mot_id": "a1-07-kayn",
+            "nature": "negation",
+            "glose": "il n’y a pas",
+            "francais_indices": [
+              0
+            ]
+          },
+          {
+            "arabe": "مشكل",
+            "latin": "mouchkil",
+            "mot_id": "a1-14-mouchkil",
+            "nature": "nom",
+            "glose": "problème",
+            "francais_indices": [
+              1,
+              2
+            ]
+          },
+          {
+            "arabe": "خود راحتك",
+            "latin": "5oud ra7tek",
+            "mot_id": "a2-25-5oud-ra7tek",
+            "nature": "expression",
+            "glose": "mets-toi à l’aise, prends ton temps",
+            "francais_indices": [
+              3,
+              4,
+              5
+            ]
+          }
+        ]
+      },
+      "choix": [],
+      "fin": {
+        "type": "reussie",
+        "explication": "Prendre le temps de réfléchir est toujours une bonne idée. Tu peux comparer avec un autre appartement."
+      }
+    },
+    {
+      "id": "fin-avance",
+      "personnage": "L’agent",
+      "replique": {
+        "arabe": "شكرا! الكونطرا… من بعد، إن شاء الله.",
+        "latin": "choukran! lkounTra… men be3d, nchallah.",
+        "francais": "Merci ! Le contrat… plus tard, si Dieu veut.",
+        "audio": null,
+        "segments": [
+          {
+            "arabe": "شكرا",
+            "latin": "choukran",
+            "mot_id": "a1-01-choukran",
+            "nature": "expression",
+            "glose": "merci",
+            "francais_indices": [
+              0
+            ]
+          },
+          {
+            "arabe": "الكونطرا",
+            "latin": "lkounTra",
+            "mot_id": "a2-27-kountra",
+            "nature": "nom",
+            "parties": [
+              {
+                "latin": "l",
+                "arabe": "ال",
+                "role": "article"
+              },
+              {
+                "latin": "kounTra",
+                "arabe": "كونطرا",
+                "role": "radical"
+              }
+            ],
+            "glose": "le contrat",
+            "francais_indices": [
+              1,
+              2
+            ]
+          },
+          {
+            "arabe": "من بعد",
+            "latin": "men be3d",
+            "mot_id": "a1-05-men-be3d",
+            "nature": "adverbe",
+            "glose": "après, ensuite",
+            "francais_indices": [
+              3,
+              4
+            ]
+          },
+          {
+            "arabe": "إن شاء الله",
+            "latin": "nchallah",
+            "mot_id": "a2-20-nchallah",
+            "nature": "expression",
+            "glose": "si Dieu veut, j’espère",
+            "francais_indices": [
+              5,
+              6,
+              7
+            ]
+          }
+        ]
+      },
+      "choix": [],
+      "fin": {
+        "type": "maladroite",
+        "explication": "Tu as payé sans contrat. Demande d’abord : « bghit nchouf lkounTra 9bel »."
+      }
+    }
+  ],
+  "source": {
+    "type": "modele",
+    "ref": null
+  },
+  "doute": null,
+  "review_status": "a_relire"
+}

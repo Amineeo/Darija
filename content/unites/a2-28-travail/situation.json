@@ -1,0 +1,1260 @@
+{
+  "id": "a2-28-situation",
+  "titre": "L’entretien",
+  "mission": "Une directrice de Rabat te reçoit pour un travail. Présente ton métier, parle de ton expérience, et demande les horaires et le salaire avec tact.",
+  "depart": "debut",
+  "noeuds": [
+    {
+      "id": "debut",
+      "personnage": "La directrice",
+      "replique": {
+        "arabe": "مرحبا! فاش خدّام دابا؟",
+        "latin": "mer7ba! fach 5eddam daba?",
+        "francais": "Bienvenue ! Dans quoi travailles-tu maintenant ?",
+        "audio": null,
+        "segments": [
+          {
+            "arabe": "مرحبا",
+            "latin": "mer7ba",
+            "mot_id": "a2-25-mer7ba",
+            "nature": "expression",
+            "glose": "volontiers ; bienvenue",
+            "francais_indices": [
+              0
+            ]
+          },
+          {
+            "arabe": "فاش",
+            "latin": "fach",
+            "mot_id": null,
+            "nature": "interrogatif",
+            "glose": "dans quoi, en quoi",
+            "francais_indices": [
+              1,
+              2
+            ]
+          },
+          {
+            "arabe": "خدّام",
+            "latin": "5eddam",
+            "mot_id": "a2-26-5eddam",
+            "nature": "adjectif",
+            "glose": "qui travaille",
+            "francais_indices": [
+              3
+            ]
+          },
+          {
+            "arabe": "دابا",
+            "latin": "daba",
+            "mot_id": "a1-02-daba",
+            "nature": "adverbe",
+            "glose": "maintenant",
+            "francais_indices": [
+              4
+            ]
+          }
+        ]
+      },
+      "choix": [
+        {
+          "phrase": {
+            "arabe": "أنا مهندس، خدّام عند راسي.",
+            "latin": "ana mouhandis, 5eddam 3end rasi.",
+            "francais": "Je suis ingénieur, je travaille à mon compte.",
+            "audio": null,
+            "segments": [
+              {
+                "arabe": "أنا",
+                "latin": "ana",
+                "mot_id": "a1-01-ana",
+                "nature": "pronom",
+                "glose": "moi, je",
+                "francais_indices": [
+                  0
+                ]
+              },
+              {
+                "arabe": "مهندس",
+                "latin": "mouhandis",
+                "mot_id": "a2-28-mouhandis",
+                "nature": "nom",
+                "glose": "ingénieur",
+                "francais_indices": [
+                  1,
+                  2
+                ]
+              },
+              {
+                "arabe": "خدّام",
+                "latin": "5eddam",
+                "mot_id": "a2-26-5eddam",
+                "nature": "adjectif",
+                "glose": "qui travaille",
+                "francais_indices": [
+                  3,
+                  4
+                ]
+              },
+              {
+                "arabe": "عند راسي",
+                "latin": "3end rasi",
+                "mot_id": "a2-28-3end-rasi",
+                "nature": "expression",
+                "glose": "à mon compte",
+                "francais_indices": [
+                  5,
+                  6,
+                  7
+                ]
+              }
+            ]
+          },
+          "suivant": "experience"
+        },
+        {
+          "phrase": {
+            "arabe": "ماشي شغلك!",
+            "latin": "machi choughlek!",
+            "francais": "Ce n’est pas ton affaire !",
+            "audio": null,
+            "segments": [
+              {
+                "arabe": "ماشي",
+                "latin": "machi",
+                "mot_id": "a1-01-machi",
+                "nature": "negation",
+                "glose": "ne… pas",
+                "francais_indices": [
+                  0,
+                  1,
+                  2,
+                  3
+                ]
+              },
+              {
+                "arabe": "شغلك",
+                "latin": "choughlek",
+                "mot_id": "a2-28-choughl",
+                "nature": "nom",
+                "parties": [
+                  {
+                    "latin": "choughl",
+                    "arabe": "شغل",
+                    "role": "radical"
+                  },
+                  {
+                    "latin": "ek",
+                    "arabe": "ك",
+                    "role": "pronom",
+                    "nature": "pronom"
+                  }
+                ],
+                "glose": "ton affaire",
+                "francais_indices": [
+                  4,
+                  5
+                ]
+              }
+            ]
+          },
+          "suivant": "fin-sec"
+        }
+      ],
+      "fin": null
+    },
+    {
+      "id": "experience",
+      "personnage": "La directrice",
+      "replique": {
+        "arabe": "مزيان. واش عندك تجربة؟",
+        "latin": "mezyan. wach 3endek tejriba?",
+        "francais": "Bien. Est-ce que tu as de l’expérience ?",
+        "audio": null,
+        "segments": [
+          {
+            "arabe": "مزيان",
+            "latin": "mezyan",
+            "mot_id": "a1-01-mezyan",
+            "nature": "adverbe",
+            "glose": "bien",
+            "francais_indices": [
+              0
+            ]
+          },
+          {
+            "arabe": "واش",
+            "latin": "wach",
+            "mot_id": "a1-01-wach",
+            "nature": "interrogatif",
+            "glose": "est-ce que",
+            "francais_indices": [
+              1,
+              2
+            ]
+          },
+          {
+            "arabe": "عندك",
+            "latin": "3endek",
+            "mot_id": "a1-02-3endi",
+            "nature": "expression",
+            "parties": [
+              {
+                "latin": "3end",
+                "arabe": "عند",
+                "role": "radical"
+              },
+              {
+                "latin": "ek",
+                "arabe": "ك",
+                "role": "pronom"
+              }
+            ],
+            "glose": "tu as",
+            "francais_indices": [
+              3,
+              4
+            ]
+          },
+          {
+            "arabe": "تجربة",
+            "latin": "tejriba",
+            "mot_id": "a2-28-tejriba",
+            "nature": "nom",
+            "glose": "expérience",
+            "francais_indices": [
+              5,
+              6,
+              7
+            ]
+          }
+        ]
+      },
+      "choix": [
+        {
+          "phrase": {
+            "arabe": "إيه، خدمت عامين ف شركة كبيرة.",
+            "latin": "iyeh, 5demt 3amayn f charika kbira.",
+            "francais": "Oui, j’ai travaillé deux ans dans une grande entreprise.",
+            "audio": null,
+            "segments": [
+              {
+                "arabe": "إيه",
+                "latin": "iyeh",
+                "mot_id": "a1-01-iyeh",
+                "nature": "expression",
+                "glose": "oui",
+                "francais_indices": [
+                  0
+                ]
+              },
+              {
+                "arabe": "خدمت",
+                "latin": "5demt",
+                "mot_id": "a1-12-5dem",
+                "nature": "verbe",
+                "parties": [
+                  {
+                    "latin": "5dem",
+                    "arabe": "خدم",
+                    "role": "radical"
+                  },
+                  {
+                    "latin": "t",
+                    "arabe": "ت",
+                    "role": "suffixe"
+                  }
+                ],
+                "glose": "j’ai travaillé",
+                "francais_indices": [
+                  1,
+                  2,
+                  3
+                ]
+              },
+              {
+                "arabe": "عامين",
+                "latin": "3amayn",
+                "mot_id": "a2-26-3amayn",
+                "nature": "nombre",
+                "glose": "deux ans",
+                "francais_indices": [
+                  4,
+                  5
+                ]
+              },
+              {
+                "arabe": "ف",
+                "latin": "f",
+                "mot_id": "a1-01-f",
+                "nature": "preposition",
+                "glose": "dans",
+                "francais_indices": [
+                  6
+                ]
+              },
+              {
+                "arabe": "شركة",
+                "latin": "charika",
+                "mot_id": "a2-26-charika",
+                "nature": "nom",
+                "glose": "entreprise",
+                "francais_indices": [
+                  9
+                ]
+              },
+              {
+                "arabe": "كبيرة",
+                "latin": "kbira",
+                "mot_id": "a1-02-kbir",
+                "nature": "adjectif",
+                "parties": [
+                  {
+                    "latin": "kbir",
+                    "arabe": "كبير",
+                    "role": "radical"
+                  },
+                  {
+                    "latin": "a",
+                    "arabe": "ة",
+                    "role": "suffixe"
+                  }
+                ],
+                "glose": "grande",
+                "francais_indices": [
+                  7,
+                  8
+                ]
+              }
+            ]
+          },
+          "suivant": "equipe"
+        },
+        {
+          "phrase": {
+            "arabe": "شوية: درت ستاج فيه شهرين.",
+            "latin": "chwiya: dert staj fih chehrayn.",
+            "francais": "Un peu : j’ai fait un stage de deux mois.",
+            "audio": null,
+            "segments": [
+              {
+                "arabe": "شوية",
+                "latin": "chwiya",
+                "mot_id": "a1-01-chwiya",
+                "nature": "adverbe",
+                "glose": "un peu",
+                "francais_indices": [
+                  0,
+                  1
+                ]
+              },
+              {
+                "arabe": "درت",
+                "latin": "dert",
+                "mot_id": "a1-01-dar",
+                "nature": "verbe",
+                "parties": [
+                  {
+                    "latin": "der",
+                    "arabe": "در",
+                    "role": "radical"
+                  },
+                  {
+                    "latin": "t",
+                    "arabe": "ت",
+                    "role": "suffixe"
+                  }
+                ],
+                "glose": "j’ai fait",
+                "francais_indices": [
+                  2,
+                  3,
+                  4
+                ]
+              },
+              {
+                "arabe": "ستاج",
+                "latin": "staj",
+                "mot_id": "a2-26-staj",
+                "nature": "nom",
+                "glose": "stage",
+                "francais_indices": [
+                  5,
+                  6
+                ]
+              },
+              {
+                "arabe": "فيه",
+                "latin": "fih",
+                "mot_id": "a2-22-fih",
+                "nature": "preposition",
+                "parties": [
+                  {
+                    "latin": "fi",
+                    "arabe": "في",
+                    "role": "radical",
+                    "nature": "preposition"
+                  },
+                  {
+                    "latin": "h",
+                    "arabe": "ه",
+                    "role": "pronom",
+                    "nature": "pronom"
+                  }
+                ],
+                "glose": "dedans ; dans lui",
+                "francais_indices": [
+                  7
+                ]
+              },
+              {
+                "arabe": "شهرين",
+                "latin": "chehrayn",
+                "mot_id": "a1-13-chher",
+                "nature": "nombre",
+                "parties": [
+                  {
+                    "latin": "chehr",
+                    "arabe": "شهر",
+                    "role": "radical"
+                  },
+                  {
+                    "latin": "ayn",
+                    "arabe": "ين",
+                    "role": "suffixe"
+                  }
+                ],
+                "glose": "deux mois",
+                "francais_indices": [
+                  8,
+                  9
+                ]
+              }
+            ]
+          },
+          "suivant": "equipe"
+        }
+      ],
+      "fin": null
+    },
+    {
+      "id": "equipe",
+      "personnage": "La directrice",
+      "replique": {
+        "arabe": "هنا الفرقة صغيرة، و الخدمة بزاف.",
+        "latin": "hna lfer9a Sghira, w l5edma bezzaf.",
+        "francais": "Ici l’équipe est petite, et il y a beaucoup de travail.",
+        "audio": null,
+        "segments": [
+          {
+            "arabe": "هنا",
+            "latin": "hna",
+            "mot_id": "a1-01-hna",
+            "nature": "adverbe",
+            "glose": "ici",
+            "francais_indices": [
+              0
+            ]
+          },
+          {
+            "arabe": "الفرقة",
+            "latin": "lfer9a",
+            "mot_id": "a2-28-fer9a",
+            "nature": "nom",
+            "parties": [
+              {
+                "latin": "l",
+                "arabe": "ال",
+                "role": "article"
+              },
+              {
+                "latin": "fer9a",
+                "arabe": "فرقة",
+                "role": "radical"
+              }
+            ],
+            "glose": "l’équipe",
+            "francais_indices": [
+              1,
+              2
+            ]
+          },
+          {
+            "arabe": "صغيرة",
+            "latin": "Sghira",
+            "mot_id": "a1-02-sghir",
+            "nature": "adjectif",
+            "parties": [
+              {
+                "latin": "Sghir",
+                "arabe": "صغير",
+                "role": "radical"
+              },
+              {
+                "latin": "a",
+                "arabe": "ة",
+                "role": "suffixe"
+              }
+            ],
+            "glose": "petite, jeune",
+            "francais_indices": [
+              3,
+              4
+            ]
+          },
+          {
+            "arabe": "و",
+            "latin": "w",
+            "mot_id": "a1-01-w",
+            "nature": "connecteur",
+            "glose": "et",
+            "francais_indices": [
+              5
+            ]
+          },
+          {
+            "arabe": "الخدمة",
+            "latin": "l5edma",
+            "mot_id": "a1-12-5edma",
+            "nature": "nom",
+            "parties": [
+              {
+                "latin": "l",
+                "arabe": "ال",
+                "role": "article"
+              },
+              {
+                "latin": "5edma",
+                "arabe": "خدمة",
+                "role": "radical"
+              }
+            ],
+            "glose": "le travail",
+            "francais_indices": [
+              10,
+              11
+            ]
+          },
+          {
+            "arabe": "بزاف",
+            "latin": "bezzaf",
+            "mot_id": "a1-03-bezzaf",
+            "nature": "adverbe",
+            "glose": "beaucoup, très",
+            "francais_indices": [
+              6,
+              7,
+              8,
+              9
+            ]
+          }
+        ]
+      },
+      "choix": [
+        {
+          "phrase": {
+            "arabe": "ما كاينش مشكل، كنخدم مزيان مع الناس.",
+            "latin": "ma kaynch mouchkil, kan5dem mezyan m3a nnas.",
+            "francais": "Pas de problème, je travaille bien avec les gens.",
+            "audio": null,
+            "segments": [
+              {
+                "arabe": "ما كاينش",
+                "latin": "ma kaynch",
+                "mot_id": "a1-07-kayn",
+                "nature": "negation",
+                "glose": "il n’y a pas",
+                "francais_indices": [
+                  0
+                ]
+              },
+              {
+                "arabe": "مشكل",
+                "latin": "mouchkil",
+                "mot_id": "a1-14-mouchkil",
+                "nature": "nom",
+                "glose": "problème",
+                "francais_indices": [
+                  1,
+                  2
+                ]
+              },
+              {
+                "arabe": "كنخدم",
+                "latin": "kan5dem",
+                "mot_id": "a1-12-5dem",
+                "nature": "verbe",
+                "parties": [
+                  {
+                    "latin": "kan",
+                    "arabe": "كن",
+                    "role": "prefixe"
+                  },
+                  {
+                    "latin": "5dem",
+                    "arabe": "خدم",
+                    "role": "radical"
+                  }
+                ],
+                "glose": "je travaille",
+                "francais_indices": [
+                  3,
+                  4
+                ]
+              },
+              {
+                "arabe": "مزيان",
+                "latin": "mezyan",
+                "mot_id": "a1-01-mezyan",
+                "nature": "adverbe",
+                "glose": "bien",
+                "francais_indices": [
+                  5
+                ]
+              },
+              {
+                "arabe": "مع",
+                "latin": "m3a",
+                "mot_id": "a1-02-m3a",
+                "nature": "preposition",
+                "glose": "avec",
+                "francais_indices": [
+                  6
+                ]
+              },
+              {
+                "arabe": "الناس",
+                "latin": "nnas",
+                "mot_id": "a1-16-nas",
+                "nature": "nom",
+                "parties": [
+                  {
+                    "latin": "n",
+                    "arabe": "ال",
+                    "role": "article"
+                  },
+                  {
+                    "latin": "nas",
+                    "arabe": "ناس",
+                    "role": "radical"
+                  }
+                ],
+                "glose": "les gens",
+                "francais_indices": [
+                  7,
+                  8
+                ]
+              }
+            ]
+          },
+          "suivant": "questions"
+        },
+        {
+          "phrase": {
+            "arabe": "أنا معڭاز شوية.",
+            "latin": "ana m3gaz chwiya.",
+            "francais": "Je suis un peu paresseux.",
+            "audio": null,
+            "segments": [
+              {
+                "arabe": "أنا",
+                "latin": "ana",
+                "mot_id": "a1-01-ana",
+                "nature": "pronom",
+                "glose": "moi, je",
+                "francais_indices": [
+                  0
+                ]
+              },
+              {
+                "arabe": "معڭاز",
+                "latin": "m3gaz",
+                "mot_id": "a2-28-m3gaz",
+                "nature": "adjectif",
+                "glose": "paresseux",
+                "francais_indices": [
+                  1,
+                  4
+                ]
+              },
+              {
+                "arabe": "شوية",
+                "latin": "chwiya",
+                "mot_id": "a1-01-chwiya",
+                "nature": "adverbe",
+                "glose": "un peu",
+                "francais_indices": [
+                  2,
+                  3
+                ]
+              }
+            ]
+          },
+          "suivant": "fin-m3gaz"
+        }
+      ],
+      "fin": null
+    },
+    {
+      "id": "questions",
+      "personnage": "La directrice",
+      "replique": {
+        "arabe": "مزيان! واش عندك شي سؤال؟",
+        "latin": "mezyan! wach 3endek chi sou2al?",
+        "francais": "Bien ! Est-ce que tu as une question ?",
+        "audio": null,
+        "segments": [
+          {
+            "arabe": "مزيان",
+            "latin": "mezyan",
+            "mot_id": "a1-01-mezyan",
+            "nature": "adverbe",
+            "glose": "bien",
+            "francais_indices": [
+              0
+            ]
+          },
+          {
+            "arabe": "واش",
+            "latin": "wach",
+            "mot_id": "a1-01-wach",
+            "nature": "interrogatif",
+            "glose": "est-ce que",
+            "francais_indices": [
+              1,
+              2
+            ]
+          },
+          {
+            "arabe": "عندك",
+            "latin": "3endek",
+            "mot_id": "a1-02-3endi",
+            "nature": "expression",
+            "parties": [
+              {
+                "latin": "3end",
+                "arabe": "عند",
+                "role": "radical"
+              },
+              {
+                "latin": "ek",
+                "arabe": "ك",
+                "role": "pronom"
+              }
+            ],
+            "glose": "tu as",
+            "francais_indices": [
+              3,
+              4
+            ]
+          },
+          {
+            "arabe": "شي",
+            "latin": "chi",
+            "mot_id": null,
+            "nature": "article",
+            "glose": "un certain, du",
+            "francais_indices": [
+              5
+            ]
+          },
+          {
+            "arabe": "سؤال",
+            "latin": "sou2al",
+            "mot_id": null,
+            "nature": "nom",
+            "glose": "question",
+            "francais_indices": [
+              6
+            ]
+          }
+        ]
+      },
+      "choix": [
+        {
+          "phrase": {
+            "arabe": "شحال من ساعة ف النهار؟",
+            "latin": "ch7al men sa3a f nnhar?",
+            "francais": "Combien d’heures par jour ?",
+            "audio": null,
+            "segments": [
+              {
+                "arabe": "شحال",
+                "latin": "ch7al",
+                "mot_id": "a1-03-ch7al",
+                "nature": "interrogatif",
+                "glose": "combien",
+                "francais_indices": [
+                  0
+                ]
+              },
+              {
+                "arabe": "من",
+                "latin": "men",
+                "mot_id": "a1-01-men",
+                "nature": "preposition",
+                "glose": "de",
+                "francais_indices": [
+                  1
+                ]
+              },
+              {
+                "arabe": "ساعة",
+                "latin": "sa3a",
+                "mot_id": "a1-06-sa3a",
+                "nature": "nom",
+                "glose": "heure",
+                "francais_indices": [
+                  2
+                ]
+              },
+              {
+                "arabe": "ف",
+                "latin": "f",
+                "mot_id": "a1-01-f",
+                "nature": "preposition",
+                "glose": "dans",
+                "francais_indices": [
+                  3
+                ]
+              },
+              {
+                "arabe": "النهار",
+                "latin": "nnhar",
+                "mot_id": "a1-06-nhar",
+                "nature": "nom",
+                "parties": [
+                  {
+                    "latin": "n",
+                    "arabe": "ال",
+                    "role": "article"
+                  },
+                  {
+                    "latin": "nhar",
+                    "arabe": "نهار",
+                    "role": "radical"
+                  }
+                ],
+                "glose": "le jour",
+                "francais_indices": [
+                  4
+                ]
+              }
+            ]
+          },
+          "suivant": "fin-horaires"
+        },
+        {
+          "phrase": {
+            "arabe": "عافاك، شحال الصالير؟",
+            "latin": "3afak, ch7al SSalir?",
+            "francais": "S’il vous plaît, de combien est le salaire ?",
+            "audio": null,
+            "segments": [
+              {
+                "arabe": "عافاك",
+                "latin": "3afak",
+                "mot_id": "a1-03-3afak",
+                "nature": "expression",
+                "glose": "s’il te plaît",
+                "francais_indices": [
+                  0,
+                  1,
+                  2,
+                  3
+                ]
+              },
+              {
+                "arabe": "شحال",
+                "latin": "ch7al",
+                "mot_id": "a1-03-ch7al",
+                "nature": "interrogatif",
+                "glose": "combien",
+                "francais_indices": [
+                  4,
+                  5,
+                  6
+                ]
+              },
+              {
+                "arabe": "الصالير",
+                "latin": "SSalir",
+                "mot_id": "a2-28-salir",
+                "nature": "nom",
+                "parties": [
+                  {
+                    "latin": "S",
+                    "arabe": "ال",
+                    "role": "article"
+                  },
+                  {
+                    "latin": "Salir",
+                    "arabe": "صالير",
+                    "role": "radical"
+                  }
+                ],
+                "glose": "le salaire",
+                "francais_indices": [
+                  7,
+                  8
+                ]
+              }
+            ]
+          },
+          "suivant": "fin-salaire"
+        }
+      ],
+      "fin": null
+    },
+    {
+      "id": "fin-horaires",
+      "personnage": "La directrice",
+      "replique": {
+        "arabe": "تمن سوايع، و يوماين ديال العطلة. تقدر تبدا التنين!",
+        "latin": "tmen swaye3, w youmayn dyal l3ouTla. t9der tebda ttnin!",
+        "francais": "Huit heures, et deux jours de repos. Tu peux commencer lundi !",
+        "audio": null,
+        "segments": [
+          {
+            "arabe": "تمن سوايع",
+            "latin": "tmen swaye3",
+            "mot_id": "a1-06-sa3a",
+            "nature": "nombre",
+            "glose": "huit heures (durée)",
+            "francais_indices": [
+              0,
+              1
+            ]
+          },
+          {
+            "arabe": "و",
+            "latin": "w",
+            "mot_id": "a1-01-w",
+            "nature": "connecteur",
+            "glose": "et",
+            "francais_indices": [
+              2
+            ]
+          },
+          {
+            "arabe": "يوماين",
+            "latin": "youmayn",
+            "mot_id": "a2-23-youmayn",
+            "nature": "nombre",
+            "glose": "deux jours",
+            "francais_indices": [
+              3,
+              4
+            ]
+          },
+          {
+            "arabe": "ديال",
+            "latin": "dyal",
+            "mot_id": "a1-02-dyal",
+            "nature": "preposition",
+            "glose": "de",
+            "francais_indices": [
+              5
+            ]
+          },
+          {
+            "arabe": "العطلة",
+            "latin": "l3ouTla",
+            "mot_id": "a1-12-3outla",
+            "nature": "nom",
+            "parties": [
+              {
+                "latin": "l",
+                "arabe": "ال",
+                "role": "article"
+              },
+              {
+                "latin": "3ouTla",
+                "arabe": "عطلة",
+                "role": "radical"
+              }
+            ],
+            "glose": "le congé, les vacances",
+            "francais_indices": [
+              6
+            ]
+          },
+          {
+            "arabe": "تقدر",
+            "latin": "t9der",
+            "mot_id": "a1-14-n9der",
+            "nature": "verbe",
+            "parties": [
+              {
+                "latin": "t",
+                "arabe": "ت",
+                "role": "prefixe"
+              },
+              {
+                "latin": "9der",
+                "arabe": "قدر",
+                "role": "radical"
+              }
+            ],
+            "glose": "tu peux",
+            "francais_indices": [
+              7,
+              8
+            ]
+          },
+          {
+            "arabe": "تبدا",
+            "latin": "tebda",
+            "mot_id": "a1-12-kanbda",
+            "nature": "verbe",
+            "parties": [
+              {
+                "latin": "te",
+                "arabe": "ت",
+                "role": "prefixe"
+              },
+              {
+                "latin": "bda",
+                "arabe": "بدا",
+                "role": "radical"
+              }
+            ],
+            "glose": "commencer, avec « tu »",
+            "francais_indices": [
+              9
+            ]
+          },
+          {
+            "arabe": "التنين",
+            "latin": "ttnin",
+            "mot_id": "a1-06-tnin",
+            "nature": "nom",
+            "parties": [
+              {
+                "latin": "t",
+                "arabe": "ال",
+                "role": "article"
+              },
+              {
+                "latin": "tnin",
+                "arabe": "تنين",
+                "role": "radical"
+              }
+            ],
+            "glose": "lundi",
+            "francais_indices": [
+              10
+            ]
+          }
+        ]
+      },
+      "choix": [],
+      "fin": {
+        "type": "reussie",
+        "explication": "Tu as parlé de ton métier, de ton expérience et des horaires. Tu commences lundi !"
+      }
+    },
+    {
+      "id": "fin-salaire",
+      "personnage": "La directrice",
+      "replique": {
+        "arabe": "خمس آلاف درهم. متّافقين؟",
+        "latin": "5ems alaf derhem. mttaf9in?",
+        "francais": "Cinq mille dirhams. Nous sommes d’accord ?",
+        "audio": null,
+        "segments": [
+          {
+            "arabe": "خمس آلاف",
+            "latin": "5ems alaf",
+            "mot_id": null,
+            "nature": "nombre",
+            "glose": "cinq mille",
+            "francais_indices": [
+              0,
+              1
+            ]
+          },
+          {
+            "arabe": "درهم",
+            "latin": "derhem",
+            "mot_id": "a1-03-derhem",
+            "nature": "nom",
+            "glose": "dirham",
+            "francais_indices": [
+              2
+            ]
+          },
+          {
+            "arabe": "متّافقين",
+            "latin": "mttaf9in",
+            "mot_id": "a2-27-mttafe9",
+            "nature": "adjectif",
+            "parties": [
+              {
+                "latin": "mttaf9",
+                "arabe": "متّافق",
+                "role": "radical"
+              },
+              {
+                "latin": "in",
+                "arabe": "ين",
+                "role": "suffixe"
+              }
+            ],
+            "glose": "d’accord, à plusieurs",
+            "francais_indices": [
+              3,
+              4,
+              5,
+              6
+            ]
+          }
+        ]
+      },
+      "choix": [],
+      "fin": {
+        "type": "reussie",
+        "explication": "Tu as posé la question du salaire poliment, à la fin de l’entretien. C’est le bon moment."
+      }
+    },
+    {
+      "id": "fin-sec",
+      "personnage": "La directrice",
+      "replique": {
+        "arabe": "شكرا، بسلامة.",
+        "latin": "choukran, bslama.",
+        "francais": "Merci, au revoir.",
+        "audio": null,
+        "segments": [
+          {
+            "arabe": "شكرا",
+            "latin": "choukran",
+            "mot_id": "a1-01-choukran",
+            "nature": "expression",
+            "glose": "merci",
+            "francais_indices": [
+              0
+            ]
+          },
+          {
+            "arabe": "بسلامة",
+            "latin": "bslama",
+            "mot_id": "a1-01-bslama",
+            "nature": "expression",
+            "glose": "au revoir",
+            "francais_indices": [
+              1,
+              2
+            ]
+          }
+        ]
+      },
+      "choix": [],
+      "fin": {
+        "type": "maladroite",
+        "explication": "« machi choughlek » est très sec. Pour répondre : « ana mouhandis, 5eddam 3end rasi »."
+      }
+    },
+    {
+      "id": "fin-m3gaz",
+      "personnage": "La directrice",
+      "replique": {
+        "arabe": "عندنا الخدمة بزاف هنا، سمح ليا.",
+        "latin": "3endna l5edma bezzaf hna, sme7 liya.",
+        "francais": "Nous avons beaucoup de travail ici, désolée.",
+        "audio": null,
+        "segments": [
+          {
+            "arabe": "عندنا",
+            "latin": "3endna",
+            "mot_id": "a2-25-3endna",
+            "nature": "preposition",
+            "parties": [
+              {
+                "latin": "3end",
+                "arabe": "عند",
+                "role": "preposition",
+                "nature": "preposition"
+              },
+              {
+                "latin": "na",
+                "arabe": "نا",
+                "role": "pronom",
+                "nature": "pronom"
+              }
+            ],
+            "glose": "chez nous ; nous avons",
+            "francais_indices": [
+              0,
+              1
+            ]
+          },
+          {
+            "arabe": "الخدمة",
+            "latin": "l5edma",
+            "mot_id": "a1-12-5edma",
+            "nature": "nom",
+            "parties": [
+              {
+                "latin": "l",
+                "arabe": "ال",
+                "role": "article"
+              },
+              {
+                "latin": "5edma",
+                "arabe": "خدمة",
+                "role": "radical"
+              }
+            ],
+            "glose": "le travail",
+            "francais_indices": [
+              3,
+              4
+            ]
+          },
+          {
+            "arabe": "بزاف",
+            "latin": "bezzaf",
+            "mot_id": "a1-03-bezzaf",
+            "nature": "adverbe",
+            "glose": "beaucoup, très",
+            "francais_indices": [
+              2
+            ]
+          },
+          {
+            "arabe": "هنا",
+            "latin": "hna",
+            "mot_id": "a1-01-hna",
+            "nature": "adverbe",
+            "glose": "ici",
+            "francais_indices": [
+              5
+            ]
+          },
+          {
+            "arabe": "سمح ليا",
+            "latin": "sme7 liya",
+            "mot_id": null,
+            "nature": "expression",
+            "glose": "pardon, à un homme",
+            "francais_indices": [
+              6
+            ]
+          }
+        ]
+      },
+      "choix": [],
+      "fin": {
+        "type": "maladroite",
+        "explication": "Dans un entretien, parle plutôt de tes qualités : « kan5dem mezyan m3a nnas »."
+      }
+    }
+  ],
+  "source": {
+    "type": "modele",
+    "ref": null
+  },
+  "doute": null,
+  "review_status": "a_relire"
+}

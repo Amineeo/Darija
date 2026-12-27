@@ -382,3 +382,22 @@ Plan accepté par l'utilisateur le 27 décembre 2026.
 | Dans l'unité 19, `lmama` analysé « à ma mère » et non « la ma mère » | erreur d'écriture arabe trouvée à la relecture |
 | Phrases d'écoute ajoutées pour des mots anciens | seuil de 85 % de mots entendus fixé par un test |
 | Un test mis à jour, sans baisser d'exigence : `notion-pronoms-complements` est rédigée, `notion-accord-adjectif` sert d'exemple de notion à venir | première notion de l'unité 25 écrite |
+
+## Unités A2 27 et 28
+
+Écrites sans plan préalable, comme les unités 23 à 26.
+
+| Décision | Raison |
+|---|---|
+| Quatre notions ajoutées à `content/grammaire.json` : visiter un logement, l'état d'une chose, dire son métier, le duel | chaque unité enseigne trois notions |
+| `fiha telt byout` enseigné comme le plus naturel, sans déclarer `3endha` impossible | la seconde forme s'entend aussi |
+| `me9Tou3` avec T emphatique, expliqué par `9Te3`, forme simple de `9eTTe3` | l'arabe a un ط ; `9eTTe3` donnerait `m9eTTe3` |
+| `l7anout` reste masculin | c'est le choix des unités 5, 21 et 22, attesté dans DODa |
+| `Damana` gardé pour la caution, avec une note et un `doute` | sens « garantie » attesté, emploi pour un logement à confirmer |
+| `ch7al lkra?` accepté à côté de `bch7al lkra?` | attesté dans DODa |
+| Aucun montant donné pour la commission du semsar | non vérifié |
+| Féminin de `trisyan`, `ploumbi`, `mikanisyan` présenté comme rare et mal fixé | aucune source |
+| Duel limité à `sa3tayn`, `youmayn`, `chehrayn`, `3amayn` ; `jouj` ailleurs | seules formes courantes utiles à ce niveau |
+| Enregistrement « mihna w7daniya » écarté pour `Sa7afi`, un plus simple pris à la place | tournure d'arabe standard |
+| Phrases des verbes marquées `modele`, seul le verbe garde sa référence DODa | la source atteste le verbe, pas la phrase |
+| Un test mis à jour, sans baisser d'exigence : `notion-accord-adjectif` est rédigée, `notion-kan-imparfait` sert d'exemple de notion à venir | première notion de l'unité 27 écrite |
