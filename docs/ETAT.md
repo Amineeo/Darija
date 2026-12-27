@@ -85,7 +85,7 @@
   - `npm run parcours` joué en entier sur chacune, `npm run parcours:suivi` joué avec 18 unités ;
   - test de positionnement : ses textes ne parlent plus du seul niveau A1.
 
-- Unités A2 19 « Achats et négociation » (35 mots, verbes `ba3`, `5tar`) et 20 « Voyager » (32 mots, verbes `7jez`, `wejjed`), écrites le 27 décembre 2026, **sur la branche, en attente de l'accord de l'utilisateur pour fusionner** :
+- Unités A2 19 « Achats et négociation » (35 mots, verbes `ba3`, `5tar`) et 20 « Voyager » (32 mots, verbes `7jez`, `wejjed`), écrites, validées et fusionnées le 27 décembre 2026 avec l'accord de l'utilisateur :
   - chacune : 3 fiches, 5 leçons, 54 exercices, dialogue, texte, mise en situation ; 53 et 52 enregistrements réels, dont une partie fait entendre des mots des unités précédentes restés muets ;
   - contenu, puis exercices, contrôlés par `relecteur-darija` ; corrections faites ; phrases d'écoute seulement comparées à une transcription automatique ; choix dans `docs/DECISIONS.md` ;
   - `npm run parcours` joué en entier sur chacune, `npm run parcours:suivi` joué avec 20 unités.
