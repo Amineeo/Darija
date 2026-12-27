@@ -127,7 +127,7 @@
 - Unités A2 35 « Petits problèmes » (30 mots, verbes `chfer`, `nsa`) et 36 « Bilan A2 » (21 mots, verbes `wellef`, `wella`), écrites le 27 décembre 2026, sur la branche, en attente de l'accord de l'utilisateur. Le niveau A2 est complet :
   - chacune : 3 fiches, 5 leçons, 54 exercices, dialogue, texte, mise en situation ; 54 et 55 enregistrements réels ;
   - contenu et exercices contrôlés par `relecteur-darija` ; corrections faites, non relues une seconde fois ; phrases d'écoute seulement comparées à une transcription automatique ; choix dans `docs/DECISIONS.md` ;
-  - `npm run parcours` : en cours.
+  - `npm run parcours` joué en entier sur chacune, l'une après l'autre, puis `npm run parcours:suivi` avec 36 unités : aucun défaut mesuré ; l'unité 35 a été jouée deux fois, le premier tirage n'ayant donné aucune dictée dans un des deux formats.
 - Calcul des exercices allégé le 27 décembre 2026, avec les unités 33 et 34 : un test dépassait 30 secondes parce que le contenu a grandi. `src/domaine/epreuves.ts` range les phrases par mot ; 18 935 exercices comparés avant et après, tous identiques ; le test passe de 25 à 9 secondes.
 
 ## Reste
