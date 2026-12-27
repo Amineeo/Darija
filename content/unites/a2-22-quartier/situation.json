@@ -1,0 +1,1824 @@
+{
+  "id": "a2-22-situation",
+  "titre": "Guider un voisin",
+  "mission": "Samir vient d’arriver dans ta ruelle. Il cherche le four et la pharmacie. Le four est à côté du hammam ; la pharmacie est derrière la mosquée. Guide-le.",
+  "depart": "debut",
+  "noeuds": [
+    {
+      "id": "debut",
+      "personnage": "Samir",
+      "replique": {
+        "arabe": "سلام! أنا جديد هنا. واش كاين شي فرّان فهاد السيكتور؟",
+        "latin": "salam! ana jdid hna. wach kayn chi ferran fhad ssiktour?",
+        "francais": "Bonjour ! Je suis nouveau ici. Est-ce qu’il y a un four dans ce quartier ?",
+        "audio": null,
+        "segments": [
+          {
+            "arabe": "سلام",
+            "latin": "salam",
+            "mot_id": "a1-01-salam",
+            "nature": "expression",
+            "glose": "salut",
+            "francais_indices": [
+              0
+            ]
+          },
+          {
+            "arabe": "أنا",
+            "latin": "ana",
+            "mot_id": "a1-01-ana",
+            "nature": "pronom",
+            "glose": "moi, je",
+            "francais_indices": [
+              1,
+              2
+            ]
+          },
+          {
+            "arabe": "جديد",
+            "latin": "jdid",
+            "mot_id": "a1-07-jdid",
+            "nature": "adjectif",
+            "glose": "neuf, nouveau",
+            "francais_indices": [
+              3
+            ]
+          },
+          {
+            "arabe": "هنا",
+            "latin": "hna",
+            "mot_id": "a1-01-hna",
+            "nature": "adverbe",
+            "glose": "ici",
+            "francais_indices": [
+              4
+            ]
+          },
+          {
+            "arabe": "واش",
+            "latin": "wach",
+            "mot_id": "a1-01-wach",
+            "nature": "interrogatif",
+            "glose": "est-ce que",
+            "francais_indices": [
+              5,
+              6
+            ]
+          },
+          {
+            "arabe": "كاين",
+            "latin": "kayn",
+            "mot_id": "a1-07-kayn",
+            "nature": "expression",
+            "glose": "il y a",
+            "francais_indices": [
+              7,
+              8,
+              9
+            ]
+          },
+          {
+            "arabe": "شي",
+            "latin": "chi",
+            "mot_id": null,
+            "nature": "article",
+            "glose": "un certain, du",
+            "francais_indices": [
+              10
+            ]
+          },
+          {
+            "arabe": "فرّان",
+            "latin": "ferran",
+            "mot_id": "a2-22-ferran",
+            "nature": "nom",
+            "glose": "four (du quartier)",
+            "francais_indices": [
+              11
+            ]
+          },
+          {
+            "arabe": "فهاد",
+            "latin": "fhad",
+            "mot_id": null,
+            "nature": "pronom",
+            "parties": [
+              {
+                "latin": "f",
+                "arabe": "ف",
+                "role": "preposition",
+                "nature": "preposition",
+                "francais_indices": [
+                  12
+                ]
+              },
+              {
+                "latin": "had",
+                "arabe": "هاد",
+                "role": "radical"
+              }
+            ],
+            "glose": "de ce, dans ce",
+            "francais_indices": [
+              12,
+              13
+            ]
+          },
+          {
+            "arabe": "السيكتور",
+            "latin": "ssiktour",
+            "mot_id": "a2-22-siktour",
+            "nature": "nom",
+            "parties": [
+              {
+                "latin": "s",
+                "arabe": "ال",
+                "role": "article"
+              },
+              {
+                "latin": "siktour",
+                "arabe": "سيكتور",
+                "role": "radical"
+              }
+            ],
+            "glose": "le quartier, le secteur",
+            "francais_indices": [
+              14
+            ]
+          }
+        ]
+      },
+      "choix": [
+        {
+          "phrase": {
+            "arabe": "مرحبا بيك! إيه، راه حدا الحمّام.",
+            "latin": "mer7ba bik! iyeh, rah 7da l7emmam.",
+            "francais": "Bienvenue à toi ! Oui, il est à côté du hammam.",
+            "audio": null,
+            "segments": [
+              {
+                "arabe": "مرحبا بيك",
+                "latin": "mer7ba bik",
+                "mot_id": "a1-16-mer7ba-bik",
+                "nature": "expression",
+                "glose": "bienvenue à toi",
+                "francais_indices": [
+                  0,
+                  1,
+                  2
+                ]
+              },
+              {
+                "arabe": "إيه",
+                "latin": "iyeh",
+                "mot_id": "a1-01-iyeh",
+                "nature": "expression",
+                "glose": "oui",
+                "francais_indices": [
+                  3
+                ]
+              },
+              {
+                "arabe": "راه",
+                "latin": "rah",
+                "mot_id": "a2-22-rah",
+                "nature": "autre",
+                "glose": "il est (bien) là",
+                "francais_indices": [
+                  4,
+                  5
+                ]
+              },
+              {
+                "arabe": "حدا",
+                "latin": "7da",
+                "mot_id": "a1-05-7da",
+                "nature": "preposition",
+                "glose": "à côté de",
+                "francais_indices": [
+                  6,
+                  7,
+                  8
+                ]
+              },
+              {
+                "arabe": "الحمّام",
+                "latin": "l7emmam",
+                "mot_id": "a1-07-7emmam",
+                "nature": "nom",
+                "parties": [
+                  {
+                    "latin": "l",
+                    "arabe": "ال",
+                    "role": "article"
+                  },
+                  {
+                    "latin": "7emmam",
+                    "arabe": "حمّام",
+                    "role": "radical"
+                  }
+                ],
+                "glose": "la salle de bains",
+                "francais_indices": [
+                  9
+                ]
+              }
+            ]
+          },
+          "suivant": "hammam"
+        },
+        {
+          "phrase": {
+            "arabe": "إيه، كاين.",
+            "latin": "iyeh, kayn.",
+            "francais": "Oui, il y en a un.",
+            "audio": null,
+            "segments": [
+              {
+                "arabe": "إيه",
+                "latin": "iyeh",
+                "mot_id": "a1-01-iyeh",
+                "nature": "expression",
+                "glose": "oui",
+                "francais_indices": [
+                  0
+                ]
+              },
+              {
+                "arabe": "كاين",
+                "latin": "kayn",
+                "mot_id": "a1-07-kayn",
+                "nature": "expression",
+                "glose": "il y a",
+                "francais_indices": [
+                  1,
+                  2,
+                  3,
+                  4,
+                  5
+                ]
+              }
+            ]
+          },
+          "suivant": "ou"
+        },
+        {
+          "phrase": {
+            "arabe": "ما عرفتش.",
+            "latin": "ma 3reftch.",
+            "francais": "Je ne sais pas.",
+            "audio": "a1-10/ecoute-3.mp3",
+            "segments": [
+              {
+                "arabe": "ما عرفتش",
+                "latin": "ma 3reftch",
+                "mot_id": "a1-10-3ref",
+                "nature": "verbe",
+                "glose": "je ne sais pas, je ne connais pas",
+                "francais_indices": [
+                  0,
+                  1,
+                  2,
+                  3
+                ]
+              }
+            ]
+          },
+          "suivant": "fin-seche"
+        }
+      ],
+      "fin": null
+    },
+    {
+      "id": "ou",
+      "personnage": "Samir",
+      "replique": {
+        "arabe": "و فين جا، عافاك؟",
+        "latin": "w fin ja, 3afak?",
+        "francais": "Et où se trouve-t-il, s’il te plaît ?",
+        "audio": null,
+        "segments": [
+          {
+            "arabe": "و",
+            "latin": "w",
+            "mot_id": "a1-01-w",
+            "nature": "connecteur",
+            "glose": "et",
+            "francais_indices": [
+              0
+            ]
+          },
+          {
+            "arabe": "فين جا",
+            "latin": "fin ja",
+            "mot_id": "a1-10-fin-ja",
+            "nature": "interrogatif",
+            "glose": "où se trouve ?, pour un nom masculin",
+            "francais_indices": [
+              1,
+              2,
+              3
+            ]
+          },
+          {
+            "arabe": "عافاك",
+            "latin": "3afak",
+            "mot_id": "a1-03-3afak",
+            "nature": "expression",
+            "glose": "s’il te plaît",
+            "francais_indices": [
+              4,
+              5,
+              6,
+              7
+            ]
+          }
+        ]
+      },
+      "choix": [
+        {
+          "phrase": {
+            "arabe": "حدا الحمّام. تبع هاد الدرب.",
+            "latin": "7da l7emmam. tbe3 had dderb.",
+            "francais": "À côté du hammam. Suis cette ruelle.",
+            "audio": null,
+            "segments": [
+              {
+                "arabe": "حدا",
+                "latin": "7da",
+                "mot_id": "a1-05-7da",
+                "nature": "preposition",
+                "glose": "à côté de",
+                "francais_indices": [
+                  0,
+                  1,
+                  2
+                ]
+              },
+              {
+                "arabe": "الحمّام",
+                "latin": "l7emmam",
+                "mot_id": "a1-07-7emmam",
+                "nature": "nom",
+                "parties": [
+                  {
+                    "latin": "l",
+                    "arabe": "ال",
+                    "role": "article"
+                  },
+                  {
+                    "latin": "7emmam",
+                    "arabe": "حمّام",
+                    "role": "radical"
+                  }
+                ],
+                "glose": "la salle de bains",
+                "francais_indices": [
+                  3
+                ]
+              },
+              {
+                "arabe": "تبع",
+                "latin": "tbe3",
+                "mot_id": "a2-22-tbe3",
+                "nature": "verbe",
+                "glose": "suis (un chemin)",
+                "francais_indices": [
+                  4
+                ]
+              },
+              {
+                "arabe": "هاد",
+                "latin": "had",
+                "mot_id": null,
+                "nature": "pronom",
+                "glose": "ce, cette",
+                "francais_indices": [
+                  5
+                ]
+              },
+              {
+                "arabe": "الدرب",
+                "latin": "dderb",
+                "mot_id": "a2-22-derb",
+                "nature": "nom",
+                "parties": [
+                  {
+                    "latin": "d",
+                    "arabe": "ال",
+                    "role": "article"
+                  },
+                  {
+                    "latin": "derb",
+                    "arabe": "درب",
+                    "role": "radical"
+                  }
+                ],
+                "glose": "la ruelle",
+                "francais_indices": [
+                  6
+                ]
+              }
+            ]
+          },
+          "suivant": "pharmacie"
+        },
+        {
+          "phrase": {
+            "arabe": "لهيه، حدا الحمّام.",
+            "latin": "lhih, 7da l7emmam.",
+            "francais": "Là-bas, à côté du hammam.",
+            "audio": null,
+            "segments": [
+              {
+                "arabe": "لهيه",
+                "latin": "lhih",
+                "mot_id": "a2-21-lhih",
+                "nature": "adverbe",
+                "glose": "là-bas",
+                "francais_indices": [
+                  0
+                ]
+              },
+              {
+                "arabe": "حدا",
+                "latin": "7da",
+                "mot_id": "a1-05-7da",
+                "nature": "preposition",
+                "glose": "à côté de",
+                "francais_indices": [
+                  1,
+                  2,
+                  3
+                ]
+              },
+              {
+                "arabe": "الحمّام",
+                "latin": "l7emmam",
+                "mot_id": "a1-07-7emmam",
+                "nature": "nom",
+                "parties": [
+                  {
+                    "latin": "l",
+                    "arabe": "ال",
+                    "role": "article"
+                  },
+                  {
+                    "latin": "7emmam",
+                    "arabe": "حمّام",
+                    "role": "radical"
+                  }
+                ],
+                "glose": "la salle de bains",
+                "francais_indices": [
+                  4
+                ]
+              }
+            ]
+          },
+          "suivant": "hammam"
+        }
+      ],
+      "fin": null
+    },
+    {
+      "id": "hammam",
+      "personnage": "Samir",
+      "replique": {
+        "arabe": "و الحمّام، منين ندوز؟",
+        "latin": "w l7emmam, mnin ndouz?",
+        "francais": "Et le hammam, par où passer ?",
+        "audio": null,
+        "segments": [
+          {
+            "arabe": "و",
+            "latin": "w",
+            "mot_id": "a1-01-w",
+            "nature": "connecteur",
+            "glose": "et",
+            "francais_indices": [
+              0
+            ]
+          },
+          {
+            "arabe": "الحمّام",
+            "latin": "l7emmam",
+            "mot_id": "a1-07-7emmam",
+            "nature": "nom",
+            "parties": [
+              {
+                "latin": "l",
+                "arabe": "ال",
+                "role": "article"
+              },
+              {
+                "latin": "7emmam",
+                "arabe": "حمّام",
+                "role": "radical"
+              }
+            ],
+            "glose": "la salle de bains",
+            "francais_indices": [
+              1,
+              2
+            ]
+          },
+          {
+            "arabe": "منين",
+            "latin": "mnin",
+            "mot_id": "a1-01-mnin",
+            "nature": "interrogatif",
+            "glose": "d’où",
+            "francais_indices": [
+              3,
+              4
+            ]
+          },
+          {
+            "arabe": "ندوز",
+            "latin": "ndouz",
+            "mot_id": "a2-22-daz",
+            "nature": "verbe",
+            "parties": [
+              {
+                "latin": "n",
+                "arabe": "ن",
+                "role": "prefixe"
+              },
+              {
+                "latin": "douz",
+                "arabe": "دوز",
+                "role": "radical"
+              }
+            ],
+            "glose": "passer, avec « je »",
+            "francais_indices": [
+              5
+            ]
+          }
+        ]
+      },
+      "choix": [
+        {
+          "phrase": {
+            "arabe": "تبع هاد الدرب، غادي تلقاه على ليمن.",
+            "latin": "tbe3 had dderb, ghadi tl9ah 3la limen.",
+            "francais": "Suis cette ruelle, tu vas le trouver sur la droite.",
+            "audio": null,
+            "segments": [
+              {
+                "arabe": "تبع",
+                "latin": "tbe3",
+                "mot_id": "a2-22-tbe3",
+                "nature": "verbe",
+                "glose": "suis (un chemin)",
+                "francais_indices": [
+                  0
+                ]
+              },
+              {
+                "arabe": "هاد",
+                "latin": "had",
+                "mot_id": null,
+                "nature": "pronom",
+                "glose": "ce, cette",
+                "francais_indices": [
+                  1
+                ]
+              },
+              {
+                "arabe": "الدرب",
+                "latin": "dderb",
+                "mot_id": "a2-22-derb",
+                "nature": "nom",
+                "parties": [
+                  {
+                    "latin": "d",
+                    "arabe": "ال",
+                    "role": "article"
+                  },
+                  {
+                    "latin": "derb",
+                    "arabe": "درب",
+                    "role": "radical"
+                  }
+                ],
+                "glose": "la ruelle",
+                "francais_indices": [
+                  2
+                ]
+              },
+              {
+                "arabe": "غادي تلقاه",
+                "latin": "ghadi tl9ah",
+                "mot_id": "a2-22-l9a",
+                "nature": "verbe",
+                "glose": "tu vas le trouver",
+                "francais_indices": [
+                  3,
+                  4,
+                  5,
+                  6
+                ]
+              },
+              {
+                "arabe": "على",
+                "latin": "3la",
+                "mot_id": "a1-05-3la",
+                "nature": "preposition",
+                "glose": "sur, à",
+                "francais_indices": [
+                  7
+                ]
+              },
+              {
+                "arabe": "ليمن",
+                "latin": "limen",
+                "mot_id": "a1-05-limen",
+                "nature": "nom",
+                "glose": "la droite",
+                "francais_indices": [
+                  8,
+                  9
+                ]
+              }
+            ]
+          },
+          "suivant": "pharmacie"
+        },
+        {
+          "phrase": {
+            "arabe": "دوز حدا مول الحانوت، و زيد لقدام.",
+            "latin": "douz 7da moul l7anout, w zid l9eddam.",
+            "francais": "Passe à côté de l’épicier, et avance.",
+            "audio": null,
+            "segments": [
+              {
+                "arabe": "دوز",
+                "latin": "douz",
+                "mot_id": "a2-22-daz",
+                "nature": "verbe",
+                "parties": [
+                  {
+                    "latin": "douz",
+                    "arabe": "دوز",
+                    "role": "radical"
+                  }
+                ],
+                "glose": "passer, ordre",
+                "francais_indices": [
+                  0
+                ]
+              },
+              {
+                "arabe": "حدا",
+                "latin": "7da",
+                "mot_id": "a1-05-7da",
+                "nature": "preposition",
+                "glose": "à côté de",
+                "francais_indices": [
+                  1,
+                  2,
+                  3
+                ]
+              },
+              {
+                "arabe": "مول الحانوت",
+                "latin": "moul l7anout",
+                "mot_id": "a2-22-moul-l7anout",
+                "nature": "nom",
+                "glose": "l’épicier",
+                "francais_indices": [
+                  4,
+                  5
+                ]
+              },
+              {
+                "arabe": "و",
+                "latin": "w",
+                "mot_id": "a1-01-w",
+                "nature": "connecteur",
+                "glose": "et",
+                "francais_indices": [
+                  6
+                ]
+              },
+              {
+                "arabe": "زيد",
+                "latin": "zid",
+                "mot_id": "a2-17-zid",
+                "nature": "verbe",
+                "glose": "ajoute",
+                "francais_indices": [
+                  7
+                ]
+              },
+              {
+                "arabe": "لقدام",
+                "latin": "l9eddam",
+                "mot_id": "a2-22-l9eddam",
+                "nature": "adverbe",
+                "glose": "en avant, un peu plus loin",
+                "francais_indices": []
+              }
+            ]
+          },
+          "suivant": "pharmacie"
+        }
+      ],
+      "fin": null
+    },
+    {
+      "id": "pharmacie",
+      "personnage": "Samir",
+      "replique": {
+        "arabe": "فهمت، شكرا! و الفرماسيان؟",
+        "latin": "fhemt, choukran! w lfarmasyan?",
+        "francais": "J’ai compris, merci ! Et la pharmacie ?",
+        "audio": null,
+        "segments": [
+          {
+            "arabe": "فهمت",
+            "latin": "fhemt",
+            "mot_id": null,
+            "nature": "verbe",
+            "parties": [
+              {
+                "latin": "fhem",
+                "arabe": "فهم",
+                "role": "radical"
+              },
+              {
+                "latin": "t",
+                "arabe": "ت",
+                "role": "suffixe"
+              }
+            ],
+            "glose": "j’ai compris",
+            "francais_indices": [
+              0,
+              1,
+              2
+            ]
+          },
+          {
+            "arabe": "شكرا",
+            "latin": "choukran",
+            "mot_id": "a1-01-choukran",
+            "nature": "expression",
+            "glose": "merci",
+            "francais_indices": [
+              3
+            ]
+          },
+          {
+            "arabe": "و",
+            "latin": "w",
+            "mot_id": "a1-01-w",
+            "nature": "connecteur",
+            "glose": "et",
+            "francais_indices": [
+              4
+            ]
+          },
+          {
+            "arabe": "الفرماسيان",
+            "latin": "lfarmasyan",
+            "mot_id": "a1-09-farmasyan",
+            "nature": "nom",
+            "parties": [
+              {
+                "latin": "l",
+                "arabe": "ال",
+                "role": "article"
+              },
+              {
+                "latin": "farmasyan",
+                "arabe": "فرماسيان",
+                "role": "radical"
+              }
+            ],
+            "glose": "la pharmacie",
+            "francais_indices": [
+              5,
+              6
+            ]
+          }
+        ]
+      },
+      "choix": [
+        {
+          "phrase": {
+            "arabe": "دور على الليسر، غادي تلقا الجامع. الفرماسيان موراه.",
+            "latin": "dour 3la lliser, ghadi tl9a jjame3. lfarmasyan mourah.",
+            "francais": "Tourne à gauche, tu vas trouver la mosquée. La pharmacie est derrière elle.",
+            "audio": null,
+            "segments": [
+              {
+                "arabe": "دور",
+                "latin": "dour",
+                "mot_id": "a1-05-dour",
+                "nature": "verbe",
+                "parties": [
+                  {
+                    "latin": "dour",
+                    "arabe": "دور",
+                    "role": "radical"
+                  }
+                ],
+                "glose": "tourne",
+                "francais_indices": [
+                  0
+                ]
+              },
+              {
+                "arabe": "على",
+                "latin": "3la",
+                "mot_id": "a1-05-3la",
+                "nature": "preposition",
+                "glose": "sur, à",
+                "francais_indices": [
+                  1
+                ]
+              },
+              {
+                "arabe": "الليسر",
+                "latin": "lliser",
+                "mot_id": "a1-05-liser",
+                "nature": "nom",
+                "glose": "la gauche",
+                "francais_indices": [
+                  2
+                ]
+              },
+              {
+                "arabe": "غادي تلقا",
+                "latin": "ghadi tl9a",
+                "mot_id": "a2-22-l9a",
+                "nature": "verbe",
+                "glose": "tu vas trouver",
+                "francais_indices": [
+                  3,
+                  4,
+                  5
+                ]
+              },
+              {
+                "arabe": "الجامع",
+                "latin": "jjame3",
+                "mot_id": "a1-05-jame3",
+                "nature": "nom",
+                "parties": [
+                  {
+                    "latin": "j",
+                    "arabe": "ال",
+                    "role": "article"
+                  },
+                  {
+                    "latin": "jame3",
+                    "arabe": "جامع",
+                    "role": "radical"
+                  }
+                ],
+                "glose": "la mosquée",
+                "francais_indices": [
+                  6,
+                  7
+                ]
+              },
+              {
+                "arabe": "الفرماسيان",
+                "latin": "lfarmasyan",
+                "mot_id": "a1-09-farmasyan",
+                "nature": "nom",
+                "parties": [
+                  {
+                    "latin": "l",
+                    "arabe": "ال",
+                    "role": "article"
+                  },
+                  {
+                    "latin": "farmasyan",
+                    "arabe": "فرماسيان",
+                    "role": "radical"
+                  }
+                ],
+                "glose": "la pharmacie",
+                "francais_indices": [
+                  8,
+                  9,
+                  10
+                ]
+              },
+              {
+                "arabe": "موراه",
+                "latin": "mourah",
+                "mot_id": "a2-22-mourah",
+                "nature": "preposition",
+                "parties": [
+                  {
+                    "latin": "moura",
+                    "arabe": "مورا",
+                    "role": "radical",
+                    "nature": "preposition"
+                  },
+                  {
+                    "latin": "h",
+                    "arabe": "ه",
+                    "role": "pronom",
+                    "nature": "pronom"
+                  }
+                ],
+                "glose": "derrière lui",
+                "francais_indices": [
+                  11,
+                  12
+                ]
+              }
+            ]
+          },
+          "suivant": "repere"
+        },
+        {
+          "phrase": {
+            "arabe": "الفرماسيان قدام الجامع.",
+            "latin": "lfarmasyan 9eddam jjame3.",
+            "francais": "La pharmacie est devant la mosquée.",
+            "audio": null,
+            "segments": [
+              {
+                "arabe": "الفرماسيان",
+                "latin": "lfarmasyan",
+                "mot_id": "a1-09-farmasyan",
+                "nature": "nom",
+                "parties": [
+                  {
+                    "latin": "l",
+                    "arabe": "ال",
+                    "role": "article"
+                  },
+                  {
+                    "latin": "farmasyan",
+                    "arabe": "فرماسيان",
+                    "role": "radical"
+                  }
+                ],
+                "glose": "la pharmacie",
+                "francais_indices": [
+                  0,
+                  1,
+                  2
+                ]
+              },
+              {
+                "arabe": "قدام",
+                "latin": "9eddam",
+                "mot_id": "a1-05-9eddam",
+                "nature": "preposition",
+                "glose": "devant, en face de",
+                "francais_indices": [
+                  3
+                ]
+              },
+              {
+                "arabe": "الجامع",
+                "latin": "jjame3",
+                "mot_id": "a1-05-jame3",
+                "nature": "nom",
+                "parties": [
+                  {
+                    "latin": "j",
+                    "arabe": "ال",
+                    "role": "article"
+                  },
+                  {
+                    "latin": "jame3",
+                    "arabe": "جامع",
+                    "role": "radical"
+                  }
+                ],
+                "glose": "la mosquée",
+                "francais_indices": [
+                  4,
+                  5
+                ]
+              }
+            ]
+          },
+          "suivant": "fin-perdue"
+        },
+        {
+          "phrase": {
+            "arabe": "تما.",
+            "latin": "temma.",
+            "francais": "Là-bas.",
+            "audio": null,
+            "segments": [
+              {
+                "arabe": "تما",
+                "latin": "temma",
+                "mot_id": "a1-05-temma",
+                "nature": "adverbe",
+                "glose": "là-bas",
+                "francais_indices": [
+                  0
+                ]
+              }
+            ]
+          },
+          "suivant": "loin"
+        }
+      ],
+      "fin": null
+    },
+    {
+      "id": "loin",
+      "personnage": "Samir",
+      "replique": {
+        "arabe": "تما؟ ولكن حدا أشمن بلاصة؟",
+        "latin": "temma? walakin 7da achmen blaSa?",
+        "francais": "Là-bas ? Mais à côté de quel endroit ?",
+        "audio": null,
+        "segments": [
+          {
+            "arabe": "تما",
+            "latin": "temma",
+            "mot_id": "a1-05-temma",
+            "nature": "adverbe",
+            "glose": "là-bas",
+            "francais_indices": [
+              0
+            ]
+          },
+          {
+            "arabe": "ولكن",
+            "latin": "walakin",
+            "mot_id": "a1-02-walakin",
+            "nature": "connecteur",
+            "glose": "mais",
+            "francais_indices": [
+              1
+            ]
+          },
+          {
+            "arabe": "حدا",
+            "latin": "7da",
+            "mot_id": "a1-05-7da",
+            "nature": "preposition",
+            "glose": "à côté de",
+            "francais_indices": [
+              2,
+              3,
+              4
+            ]
+          },
+          {
+            "arabe": "أشمن",
+            "latin": "achmen",
+            "mot_id": "a1-11-achmen",
+            "nature": "interrogatif",
+            "glose": "quel, quelle",
+            "francais_indices": [
+              5
+            ]
+          },
+          {
+            "arabe": "بلاصة",
+            "latin": "blaSa",
+            "mot_id": "a1-05-blasa",
+            "nature": "nom",
+            "glose": "place, endroit",
+            "francais_indices": [
+              6
+            ]
+          }
+        ]
+      },
+      "choix": [
+        {
+          "phrase": {
+            "arabe": "مورا الجامع. سير نيشان.",
+            "latin": "moura jjame3. sir nichan.",
+            "francais": "Derrière la mosquée. Va tout droit.",
+            "audio": null,
+            "segments": [
+              {
+                "arabe": "مورا",
+                "latin": "moura",
+                "mot_id": "a1-10-moura",
+                "nature": "preposition",
+                "glose": "derrière",
+                "francais_indices": [
+                  0
+                ]
+              },
+              {
+                "arabe": "الجامع",
+                "latin": "jjame3",
+                "mot_id": "a1-05-jame3",
+                "nature": "nom",
+                "parties": [
+                  {
+                    "latin": "j",
+                    "arabe": "ال",
+                    "role": "article"
+                  },
+                  {
+                    "latin": "jame3",
+                    "arabe": "جامع",
+                    "role": "radical"
+                  }
+                ],
+                "glose": "la mosquée",
+                "francais_indices": [
+                  1,
+                  2
+                ]
+              },
+              {
+                "arabe": "سير",
+                "latin": "sir",
+                "mot_id": "a1-05-mcha",
+                "nature": "verbe",
+                "parties": [
+                  {
+                    "latin": "sir",
+                    "arabe": "سير",
+                    "role": "radical"
+                  }
+                ],
+                "glose": "va",
+                "francais_indices": [
+                  3
+                ]
+              },
+              {
+                "arabe": "نيشان",
+                "latin": "nichan",
+                "mot_id": "a1-05-nichan",
+                "nature": "adverbe",
+                "glose": "tout droit",
+                "francais_indices": [
+                  4,
+                  5
+                ]
+              }
+            ]
+          },
+          "suivant": "repere"
+        },
+        {
+          "phrase": {
+            "arabe": "سوّل مول الحانوت.",
+            "latin": "sewwel moul l7anout.",
+            "francais": "Demande à l’épicier.",
+            "audio": null,
+            "segments": [
+              {
+                "arabe": "سوّل",
+                "latin": "sewwel",
+                "mot_id": "a1-10-sewwel",
+                "nature": "verbe",
+                "glose": "demander, ordre, avec « tu »",
+                "francais_indices": [
+                  0,
+                  1
+                ]
+              },
+              {
+                "arabe": "مول الحانوت",
+                "latin": "moul l7anout",
+                "mot_id": "a2-22-moul-l7anout",
+                "nature": "nom",
+                "glose": "l’épicier",
+                "francais_indices": [
+                  2,
+                  3
+                ]
+              }
+            ]
+          },
+          "suivant": "fin-seche"
+        }
+      ],
+      "fin": null
+    },
+    {
+      "id": "repere",
+      "personnage": "Samir",
+      "replique": {
+        "arabe": "مورا الجامع... و شنو كاين حداه؟",
+        "latin": "moura jjame3... w chnou kayn 7dah?",
+        "francais": "Derrière la mosquée... Et qu’est-ce qu’il y a à côté d’elle ?",
+        "audio": null,
+        "segments": [
+          {
+            "arabe": "مورا",
+            "latin": "moura",
+            "mot_id": "a1-10-moura",
+            "nature": "preposition",
+            "glose": "derrière",
+            "francais_indices": [
+              0
+            ]
+          },
+          {
+            "arabe": "الجامع",
+            "latin": "jjame3",
+            "mot_id": "a1-05-jame3",
+            "nature": "nom",
+            "parties": [
+              {
+                "latin": "j",
+                "arabe": "ال",
+                "role": "article"
+              },
+              {
+                "latin": "jame3",
+                "arabe": "جامع",
+                "role": "radical"
+              }
+            ],
+            "glose": "la mosquée",
+            "francais_indices": [
+              1,
+              2
+            ]
+          },
+          {
+            "arabe": "و",
+            "latin": "w",
+            "mot_id": "a1-01-w",
+            "nature": "connecteur",
+            "glose": "et",
+            "francais_indices": [
+              3
+            ]
+          },
+          {
+            "arabe": "شنو",
+            "latin": "chnou",
+            "mot_id": "a1-01-chnou",
+            "nature": "interrogatif",
+            "glose": "quoi",
+            "francais_indices": [
+              4,
+              5,
+              6
+            ]
+          },
+          {
+            "arabe": "كاين",
+            "latin": "kayn",
+            "mot_id": "a1-07-kayn",
+            "nature": "expression",
+            "glose": "il y a",
+            "francais_indices": [
+              7,
+              8,
+              9
+            ]
+          },
+          {
+            "arabe": "حداه",
+            "latin": "7dah",
+            "mot_id": "a2-22-7daya",
+            "nature": "preposition",
+            "parties": [
+              {
+                "latin": "7da",
+                "arabe": "حدا",
+                "role": "radical",
+                "nature": "preposition"
+              },
+              {
+                "latin": "h",
+                "arabe": "ه",
+                "role": "pronom",
+                "nature": "pronom"
+              }
+            ],
+            "glose": "à côté de lui",
+            "francais_indices": [
+              10,
+              11,
+              12,
+              13
+            ]
+          }
+        ]
+      },
+      "choix": [
+        {
+          "phrase": {
+            "arabe": "حداه ڭاراج، و قدامو شجرة كبيرة.",
+            "latin": "7dah garaj, w 9eddamou chejra kbira.",
+            "francais": "À côté d’elle, il y a un garage, et devant elle, un grand arbre.",
+            "audio": null,
+            "segments": [
+              {
+                "arabe": "حداه",
+                "latin": "7dah",
+                "mot_id": "a2-22-7daya",
+                "nature": "preposition",
+                "parties": [
+                  {
+                    "latin": "7da",
+                    "arabe": "حدا",
+                    "role": "radical",
+                    "nature": "preposition"
+                  },
+                  {
+                    "latin": "h",
+                    "arabe": "ه",
+                    "role": "pronom",
+                    "nature": "pronom"
+                  }
+                ],
+                "glose": "à côté de lui",
+                "francais_indices": [
+                  0,
+                  1,
+                  2,
+                  3
+                ]
+              },
+              {
+                "arabe": "ڭاراج",
+                "latin": "garaj",
+                "mot_id": "a2-22-garaj",
+                "nature": "nom",
+                "glose": "garage",
+                "francais_indices": [
+                  4,
+                  5,
+                  6,
+                  7,
+                  8
+                ]
+              },
+              {
+                "arabe": "و",
+                "latin": "w",
+                "mot_id": "a1-01-w",
+                "nature": "connecteur",
+                "glose": "et",
+                "francais_indices": [
+                  9
+                ]
+              },
+              {
+                "arabe": "قدامو",
+                "latin": "9eddamou",
+                "mot_id": "a2-22-9eddami",
+                "nature": "preposition",
+                "parties": [
+                  {
+                    "latin": "9eddam",
+                    "arabe": "قدام",
+                    "role": "radical",
+                    "nature": "preposition"
+                  },
+                  {
+                    "latin": "ou",
+                    "arabe": "و",
+                    "role": "pronom",
+                    "nature": "pronom"
+                  }
+                ],
+                "glose": "devant lui",
+                "francais_indices": [
+                  10,
+                  11
+                ]
+              },
+              {
+                "arabe": "شجرة",
+                "latin": "chejra",
+                "mot_id": "a2-22-chejra",
+                "nature": "nom",
+                "glose": "arbre",
+                "francais_indices": [
+                  14
+                ]
+              },
+              {
+                "arabe": "كبيرة",
+                "latin": "kbira",
+                "mot_id": "a1-02-kbir",
+                "nature": "adjectif",
+                "parties": [
+                  {
+                    "latin": "kbir",
+                    "arabe": "كبير",
+                    "role": "radical"
+                  },
+                  {
+                    "latin": "a",
+                    "arabe": "ة",
+                    "role": "suffixe"
+                  }
+                ],
+                "glose": "grande",
+                "francais_indices": [
+                  12,
+                  13
+                ]
+              }
+            ]
+          },
+          "suivant": "fin-reussie"
+        },
+        {
+          "phrase": {
+            "arabe": "أجي معايا، البلاصة قريبة.",
+            "latin": "aji m3aya, lblaSa 9riba.",
+            "francais": "Viens avec moi, l’endroit est proche.",
+            "audio": null,
+            "segments": [
+              {
+                "arabe": "أجي",
+                "latin": "aji",
+                "mot_id": "a1-05-ja",
+                "nature": "verbe",
+                "parties": [
+                  {
+                    "latin": "aji",
+                    "arabe": "أجي",
+                    "role": "radical"
+                  }
+                ],
+                "glose": "viens",
+                "francais_indices": [
+                  0
+                ]
+              },
+              {
+                "arabe": "معايا",
+                "latin": "m3aya",
+                "mot_id": "a1-02-m3a",
+                "nature": "preposition",
+                "parties": [
+                  {
+                    "latin": "m3a",
+                    "arabe": "معا",
+                    "role": "radical",
+                    "nature": "preposition"
+                  },
+                  {
+                    "latin": "ya",
+                    "arabe": "يا",
+                    "role": "pronom",
+                    "nature": "pronom"
+                  }
+                ],
+                "glose": "avec moi",
+                "francais_indices": [
+                  1,
+                  2
+                ]
+              },
+              {
+                "arabe": "البلاصة",
+                "latin": "lblaSa",
+                "mot_id": "a1-05-blasa",
+                "nature": "nom",
+                "parties": [
+                  {
+                    "latin": "l",
+                    "arabe": "ال",
+                    "role": "article"
+                  },
+                  {
+                    "latin": "blaSa",
+                    "arabe": "بلاصة",
+                    "role": "radical"
+                  }
+                ],
+                "glose": "la place, l’endroit",
+                "francais_indices": [
+                  3,
+                  4
+                ]
+              },
+              {
+                "arabe": "قريبة",
+                "latin": "9riba",
+                "mot_id": "a1-05-9rib",
+                "nature": "adjectif",
+                "parties": [
+                  {
+                    "latin": "9rib",
+                    "arabe": "قريب",
+                    "role": "radical"
+                  },
+                  {
+                    "latin": "a",
+                    "arabe": "ة",
+                    "role": "suffixe"
+                  }
+                ],
+                "glose": "près, proche, au féminin",
+                "francais_indices": [
+                  5,
+                  6
+                ]
+              }
+            ]
+          },
+          "suivant": "fin-ensemble"
+        }
+      ],
+      "fin": null
+    },
+    {
+      "id": "fin-reussie",
+      "personnage": "Samir",
+      "replique": {
+        "arabe": "شكرا بزاف! نتا جار مزيان!",
+        "latin": "choukran bezzaf! nta jar mezyan!",
+        "francais": "Merci beaucoup ! Tu es un bon voisin !",
+        "audio": null,
+        "segments": [
+          {
+            "arabe": "شكرا",
+            "latin": "choukran",
+            "mot_id": "a1-01-choukran",
+            "nature": "expression",
+            "glose": "merci",
+            "francais_indices": [
+              0
+            ]
+          },
+          {
+            "arabe": "بزاف",
+            "latin": "bezzaf",
+            "mot_id": "a1-03-bezzaf",
+            "nature": "adverbe",
+            "glose": "beaucoup, très",
+            "francais_indices": [
+              1
+            ]
+          },
+          {
+            "arabe": "نتا",
+            "latin": "nta",
+            "mot_id": "a1-01-nta",
+            "nature": "pronom",
+            "glose": "toi, à un homme",
+            "francais_indices": [
+              6
+            ]
+          },
+          {
+            "arabe": "جار",
+            "latin": "jar",
+            "mot_id": "a1-07-jar",
+            "nature": "nom",
+            "glose": "voisin",
+            "francais_indices": [
+              4,
+              5
+            ]
+          },
+          {
+            "arabe": "مزيان",
+            "latin": "mezyan",
+            "mot_id": "a1-01-mezyan",
+            "nature": "adverbe",
+            "glose": "bien",
+            "francais_indices": [
+              2,
+              3
+            ]
+          }
+        ]
+      },
+      "choix": [],
+      "fin": {
+        "type": "reussie",
+        "explication": "Tu as donné des repères clairs : le hammam, la mosquée, le garage et l’arbre. Samir trouvera tout seul."
+      }
+    },
+    {
+      "id": "fin-ensemble",
+      "personnage": "Samir",
+      "replique": {
+        "arabe": "واخا، يلاه! شكرا بزاف!",
+        "latin": "wa5a, yallah! choukran bezzaf!",
+        "francais": "D’accord, allons-y ! Merci beaucoup !",
+        "audio": null,
+        "segments": [
+          {
+            "arabe": "واخا",
+            "latin": "wa5a",
+            "mot_id": "a1-03-wa5a",
+            "nature": "expression",
+            "glose": "d’accord",
+            "francais_indices": [
+              0,
+              1
+            ]
+          },
+          {
+            "arabe": "يلاه",
+            "latin": "yallah",
+            "mot_id": "a1-13-yallah",
+            "nature": "expression",
+            "glose": "allons-y, allez",
+            "francais_indices": [
+              2
+            ]
+          },
+          {
+            "arabe": "شكرا",
+            "latin": "choukran",
+            "mot_id": "a1-01-choukran",
+            "nature": "expression",
+            "glose": "merci",
+            "francais_indices": [
+              3
+            ]
+          },
+          {
+            "arabe": "بزاف",
+            "latin": "bezzaf",
+            "mot_id": "a1-03-bezzaf",
+            "nature": "adverbe",
+            "glose": "beaucoup, très",
+            "francais_indices": [
+              4
+            ]
+          }
+        ]
+      },
+      "choix": [],
+      "fin": {
+        "type": "reussie",
+        "explication": "Tu as indiqué le four et tu accompagnes Samir jusqu’à la pharmacie : voilà un bon voisin."
+      }
+    },
+    {
+      "id": "fin-perdue",
+      "personnage": "Samir",
+      "replique": {
+        "arabe": "قدام الجامع؟ كاين غير الڭزّار! تلفت...",
+        "latin": "9eddam jjame3? kayn ghir lgezzar! tleft...",
+        "francais": "Devant la mosquée ? Il y a seulement le boucher ! Je me suis perdu...",
+        "audio": null,
+        "segments": [
+          {
+            "arabe": "قدام",
+            "latin": "9eddam",
+            "mot_id": "a1-05-9eddam",
+            "nature": "preposition",
+            "glose": "devant, en face de",
+            "francais_indices": [
+              0
+            ]
+          },
+          {
+            "arabe": "الجامع",
+            "latin": "jjame3",
+            "mot_id": "a1-05-jame3",
+            "nature": "nom",
+            "parties": [
+              {
+                "latin": "j",
+                "arabe": "ال",
+                "role": "article"
+              },
+              {
+                "latin": "jame3",
+                "arabe": "جامع",
+                "role": "radical"
+              }
+            ],
+            "glose": "la mosquée",
+            "francais_indices": [
+              1,
+              2
+            ]
+          },
+          {
+            "arabe": "كاين",
+            "latin": "kayn",
+            "mot_id": "a1-07-kayn",
+            "nature": "expression",
+            "glose": "il y a",
+            "francais_indices": [
+              3,
+              4,
+              5
+            ]
+          },
+          {
+            "arabe": "غير",
+            "latin": "ghir",
+            "mot_id": "a1-04-ghir",
+            "nature": "adverbe",
+            "glose": "seulement",
+            "francais_indices": [
+              6
+            ]
+          },
+          {
+            "arabe": "الڭزّار",
+            "latin": "lgezzar",
+            "mot_id": "a2-22-gezzar",
+            "nature": "nom",
+            "parties": [
+              {
+                "latin": "l",
+                "arabe": "ال",
+                "role": "article"
+              },
+              {
+                "latin": "gezzar",
+                "arabe": "ڭزّار",
+                "role": "radical"
+              }
+            ],
+            "glose": "le boucher",
+            "francais_indices": [
+              7,
+              8
+            ]
+          },
+          {
+            "arabe": "تلفت",
+            "latin": "tleft",
+            "mot_id": "a1-10-tleft",
+            "nature": "verbe",
+            "glose": "je me suis perdu",
+            "francais_indices": [
+              9,
+              10,
+              11,
+              12
+            ]
+          }
+        ]
+      },
+      "choix": [],
+      "fin": {
+        "type": "maladroite",
+        "explication": "La pharmacie est derrière la mosquée : « lfarmasyan moura jjame3 », ou « mourah »."
+      }
+    },
+    {
+      "id": "fin-seche",
+      "personnage": "Samir",
+      "replique": {
+        "arabe": "أه... واخا، شكرا.",
+        "latin": "ah... wa5a, choukran.",
+        "francais": "Ah... d’accord, merci.",
+        "audio": null,
+        "segments": [
+          {
+            "arabe": "أه",
+            "latin": "ah",
+            "mot_id": null,
+            "nature": "expression",
+            "glose": "ah",
+            "francais_indices": [
+              0
+            ]
+          },
+          {
+            "arabe": "واخا",
+            "latin": "wa5a",
+            "mot_id": "a1-03-wa5a",
+            "nature": "expression",
+            "glose": "d’accord",
+            "francais_indices": [
+              1,
+              2
+            ]
+          },
+          {
+            "arabe": "شكرا",
+            "latin": "choukran",
+            "mot_id": "a1-01-choukran",
+            "nature": "expression",
+            "glose": "merci",
+            "francais_indices": [
+              3
+            ]
+          }
+        ]
+      },
+      "choix": [],
+      "fin": {
+        "type": "maladroite",
+        "explication": "Samir repart sans savoir où aller. Donne un repère : le four est « 7da l7emmam », la pharmacie « moura jjame3 »."
+      }
+    }
+  ],
+  "source": {
+    "type": "modele",
+    "ref": null
+  },
+  "doute": null,
+  "review_status": "a_relire"
+}
