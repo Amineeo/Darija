@@ -70,7 +70,13 @@ const compter = (page: Page, table: string) =>
 async function jouer(largeur: number, hauteur: number, theme: 'light' | 'dark', deja = false) {
   const contexte = await navigateur.newContext({ viewport: { width: largeur, height: hauteur }, colorScheme: theme, deviceScaleFactor: 2, reducedMotion: 'reduce', hasTouch: true });
   const page = await contexte.newPage();
-  page.setDefaultTimeout(5000);
+  // Quatre écrans se dessinent dans un même navigateur : un clic peut attendre son tour. La lenteur de l'application, elle, se mesure à part.
+  page.setDefaultTimeout(20_000);
+  await page.addInitScript(() => {
+    new PerformanceObserver((liste) => {
+      for (const t of liste.getEntries()) if (t.duration > 2500) console.error(`application figée ${Math.round(t.duration)} ms sur ${location.hash}`);
+    }).observe({ entryTypes: ['longtask'] });
+  });
   page.on('pageerror', (e) => signaler(String(e)));
   page.on('console', (m) => { if (m.type() === 'error') signaler(`console : ${m.text()}`); });
   page.on('request', (r) => { if (!r.url().startsWith(url) && !/^(data|blob):/.test(r.url())) signaler(`requête externe : ${r.url()}`); });

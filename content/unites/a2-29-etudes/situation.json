@@ -1,0 +1,1757 @@
+{
+  "id": "a2-29-situation",
+  "titre": "En classe de darija",
+  "mission": "Tu arrives en classe de darija à Rabat. Dis ce qui te manque, demande le sens d’un mot, et prépare l’examen de demain.",
+  "depart": "debut",
+  "noeuds": [
+    {
+      "id": "debut",
+      "personnage": "Le professeur",
+      "replique": {
+        "arabe": "مرحبا! يلاه، حلّ الصفحة عشرة.",
+        "latin": "mer7ba! yallah, 7ell SSaf7a 3echra.",
+        "francais": "Bienvenue ! Allez, ouvre la page dix.",
+        "audio": null,
+        "segments": [
+          {
+            "arabe": "مرحبا",
+            "latin": "mer7ba",
+            "mot_id": "a2-25-mer7ba",
+            "nature": "expression",
+            "glose": "volontiers ; bienvenue",
+            "francais_indices": [
+              0
+            ]
+          },
+          {
+            "arabe": "يلاه",
+            "latin": "yallah",
+            "mot_id": "a1-13-yallah",
+            "nature": "expression",
+            "glose": "allons-y, allez",
+            "francais_indices": [
+              1
+            ]
+          },
+          {
+            "arabe": "حلّ",
+            "latin": "7ell",
+            "mot_id": "a1-07-7ell",
+            "nature": "verbe",
+            "glose": "ouvrir, ordre, avec « tu »",
+            "francais_indices": [
+              2
+            ]
+          },
+          {
+            "arabe": "الصفحة",
+            "latin": "SSaf7a",
+            "mot_id": "a2-29-saf7a",
+            "nature": "nom",
+            "parties": [
+              {
+                "latin": "S",
+                "arabe": "ال",
+                "role": "article"
+              },
+              {
+                "latin": "Saf7a",
+                "arabe": "صفحة",
+                "role": "radical"
+              }
+            ],
+            "glose": "la page",
+            "francais_indices": [
+              3,
+              4
+            ]
+          },
+          {
+            "arabe": "عشرة",
+            "latin": "3echra",
+            "mot_id": "a1-04-3echra",
+            "nature": "nombre",
+            "glose": "dix",
+            "francais_indices": [
+              5
+            ]
+          }
+        ]
+      },
+      "choix": [
+        {
+          "phrase": {
+            "arabe": "سمح ليا، ما عنديش ستيلو. نقدر نتسلّف واحد؟",
+            "latin": "sme7 liya, ma 3endich stilou. n9der ntsellef wa7ed?",
+            "francais": "Excusez-moi, je n’ai pas de stylo. Je peux en emprunter un ?",
+            "audio": null,
+            "segments": [
+              {
+                "arabe": "سمح ليا",
+                "latin": "sme7 liya",
+                "mot_id": null,
+                "nature": "expression",
+                "glose": "pardon, à un homme",
+                "francais_indices": [
+                  0
+                ]
+              },
+              {
+                "arabe": "ما عنديش",
+                "latin": "ma 3endich",
+                "mot_id": "a1-02-3endi",
+                "nature": "negation",
+                "glose": "je n’ai pas",
+                "francais_indices": [
+                  1,
+                  2,
+                  3,
+                  4
+                ]
+              },
+              {
+                "arabe": "ستيلو",
+                "latin": "stilou",
+                "mot_id": "a2-29-stilou",
+                "nature": "nom",
+                "glose": "stylo",
+                "francais_indices": [
+                  5,
+                  6
+                ]
+              },
+              {
+                "arabe": "نقدر",
+                "latin": "n9der",
+                "mot_id": "a1-14-n9der",
+                "nature": "verbe",
+                "glose": "je peux",
+                "francais_indices": [
+                  7,
+                  8
+                ]
+              },
+              {
+                "arabe": "نتسلّف",
+                "latin": "ntsellef",
+                "mot_id": "a2-29-tsellef",
+                "nature": "verbe",
+                "parties": [
+                  {
+                    "latin": "n",
+                    "arabe": "ن",
+                    "role": "prefixe"
+                  },
+                  {
+                    "latin": "tsellef",
+                    "arabe": "تسلّف",
+                    "role": "radical"
+                  }
+                ],
+                "glose": "emprunter, avec « je »",
+                "francais_indices": [
+                  9,
+                  10
+                ]
+              },
+              {
+                "arabe": "واحد",
+                "latin": "wa7ed",
+                "mot_id": "a1-14-wa7ed",
+                "nature": "nombre",
+                "glose": "un",
+                "francais_indices": [
+                  11
+                ]
+              }
+            ]
+          },
+          "suivant": "stilou"
+        },
+        {
+          "phrase": {
+            "arabe": "سمح ليا، ما سمعتش: إينا صفحة؟",
+            "latin": "sme7 liya, ma sme3tch: ina Saf7a?",
+            "francais": "Excusez-moi, je n’ai pas entendu : quelle page ?",
+            "audio": null,
+            "segments": [
+              {
+                "arabe": "سمح ليا",
+                "latin": "sme7 liya",
+                "mot_id": null,
+                "nature": "expression",
+                "glose": "pardon, à un homme",
+                "francais_indices": [
+                  0
+                ]
+              },
+              {
+                "arabe": "ما سمعتش",
+                "latin": "ma sme3tch",
+                "mot_id": "a2-21-sme3t",
+                "nature": "verbe",
+                "glose": "je n’ai pas entendu",
+                "francais_indices": [
+                  1,
+                  2,
+                  3,
+                  4,
+                  5
+                ]
+              },
+              {
+                "arabe": "إينا",
+                "latin": "ina",
+                "mot_id": "a1-15-ina",
+                "nature": "interrogatif",
+                "glose": "quel, quelle",
+                "francais_indices": [
+                  6
+                ]
+              },
+              {
+                "arabe": "صفحة",
+                "latin": "Saf7a",
+                "mot_id": "a2-29-saf7a",
+                "nature": "nom",
+                "glose": "page",
+                "francais_indices": [
+                  7
+                ]
+              }
+            ]
+          },
+          "suivant": "page"
+        }
+      ],
+      "fin": null
+    },
+    {
+      "id": "stilou",
+      "personnage": "Le professeur",
+      "replique": {
+        "arabe": "هاك. شوف ف الصبّورة: واش فهمتي هاد الكلمة؟",
+        "latin": "hak. chouf f SSebboura: wach fhemti had lkelma?",
+        "francais": "Tiens. Regarde au tableau : est-ce que tu as compris ce mot ?",
+        "audio": null,
+        "segments": [
+          {
+            "arabe": "هاك",
+            "latin": "hak",
+            "mot_id": null,
+            "nature": "expression",
+            "glose": "tiens, voici",
+            "francais_indices": [
+              0
+            ]
+          },
+          {
+            "arabe": "شوف",
+            "latin": "chouf",
+            "mot_id": "a1-02-chaf",
+            "nature": "verbe",
+            "glose": "voir, ordre, avec « tu »",
+            "francais_indices": [
+              1
+            ]
+          },
+          {
+            "arabe": "ف",
+            "latin": "f",
+            "mot_id": "a1-01-f",
+            "nature": "preposition",
+            "glose": "dans",
+            "francais_indices": [
+              2
+            ]
+          },
+          {
+            "arabe": "الصبّورة",
+            "latin": "SSebboura",
+            "mot_id": "a2-29-saboura",
+            "nature": "nom",
+            "parties": [
+              {
+                "latin": "S",
+                "arabe": "ال",
+                "role": "article"
+              },
+              {
+                "latin": "Sebboura",
+                "arabe": "صبّورة",
+                "role": "radical"
+              }
+            ],
+            "glose": "le tableau",
+            "francais_indices": [
+              3
+            ]
+          },
+          {
+            "arabe": "واش",
+            "latin": "wach",
+            "mot_id": "a1-01-wach",
+            "nature": "interrogatif",
+            "glose": "est-ce que",
+            "francais_indices": [
+              4,
+              5
+            ]
+          },
+          {
+            "arabe": "فهمتي",
+            "latin": "fhemti",
+            "mot_id": "a2-29-fhem",
+            "nature": "verbe",
+            "parties": [
+              {
+                "latin": "fhem",
+                "arabe": "فهم",
+                "role": "radical"
+              },
+              {
+                "latin": "ti",
+                "arabe": "تي",
+                "role": "suffixe"
+              }
+            ],
+            "glose": "tu as compris",
+            "francais_indices": [
+              6,
+              7,
+              8
+            ]
+          },
+          {
+            "arabe": "هاد",
+            "latin": "had",
+            "mot_id": null,
+            "nature": "pronom",
+            "glose": "ce, cette",
+            "francais_indices": [
+              9
+            ]
+          },
+          {
+            "arabe": "الكلمة",
+            "latin": "lkelma",
+            "mot_id": "a2-29-kelma",
+            "nature": "nom",
+            "parties": [
+              {
+                "latin": "l",
+                "arabe": "ال",
+                "role": "article"
+              },
+              {
+                "latin": "kelma",
+                "arabe": "كلمة",
+                "role": "radical"
+              }
+            ],
+            "glose": "le mot",
+            "francais_indices": [
+              10
+            ]
+          }
+        ]
+      },
+      "choix": [
+        {
+          "phrase": {
+            "arabe": "لا، ما فهمتهاش. شنو كتعني؟",
+            "latin": "lla, ma fhemthach. chnou kat3ni?",
+            "francais": "Non, je ne l’ai pas compris. Que veut-il dire ?",
+            "audio": null,
+            "segments": [
+              {
+                "arabe": "لا",
+                "latin": "lla",
+                "mot_id": "a1-01-lla",
+                "nature": "expression",
+                "glose": "non",
+                "francais_indices": [
+                  0
+                ]
+              },
+              {
+                "arabe": "ما فهمتهاش",
+                "latin": "ma fhemthach",
+                "mot_id": "a2-29-fhem",
+                "nature": "verbe",
+                "glose": "je ne l’ai pas comprise",
+                "francais_indices": [
+                  1,
+                  2,
+                  3,
+                  4,
+                  5,
+                  6
+                ]
+              },
+              {
+                "arabe": "شنو",
+                "latin": "chnou",
+                "mot_id": "a1-01-chnou",
+                "nature": "interrogatif",
+                "glose": "quoi",
+                "francais_indices": [
+                  7
+                ]
+              },
+              {
+                "arabe": "كتعني",
+                "latin": "kat3ni",
+                "mot_id": "a2-29-kat3ni",
+                "nature": "verbe",
+                "parties": [
+                  {
+                    "latin": "kat",
+                    "arabe": "كت",
+                    "role": "prefixe"
+                  },
+                  {
+                    "latin": "3ni",
+                    "arabe": "عني",
+                    "role": "radical"
+                  }
+                ],
+                "glose": "elle signifie",
+                "francais_indices": [
+                  8,
+                  9
+                ]
+              }
+            ]
+          },
+          "suivant": "sens"
+        },
+        {
+          "phrase": {
+            "arabe": "إيه، فهمت كولشي.",
+            "latin": "iyeh, fhemt koulchi.",
+            "francais": "Oui, j’ai tout compris.",
+            "audio": null,
+            "segments": [
+              {
+                "arabe": "إيه",
+                "latin": "iyeh",
+                "mot_id": "a1-01-iyeh",
+                "nature": "expression",
+                "glose": "oui",
+                "francais_indices": [
+                  0
+                ]
+              },
+              {
+                "arabe": "فهمت",
+                "latin": "fhemt",
+                "mot_id": "a2-29-fhem",
+                "nature": "verbe",
+                "parties": [
+                  {
+                    "latin": "fhem",
+                    "arabe": "فهم",
+                    "role": "radical"
+                  },
+                  {
+                    "latin": "t",
+                    "arabe": "ت",
+                    "role": "suffixe"
+                  }
+                ],
+                "glose": "j’ai compris",
+                "francais_indices": [
+                  1,
+                  2,
+                  4
+                ]
+              },
+              {
+                "arabe": "كولشي",
+                "latin": "koulchi",
+                "mot_id": "a1-07-koulchi",
+                "nature": "pronom",
+                "glose": "tout",
+                "francais_indices": [
+                  3
+                ]
+              }
+            ]
+          },
+          "suivant": "devine"
+        }
+      ],
+      "fin": null
+    },
+    {
+      "id": "page",
+      "personnage": "Le professeur",
+      "replique": {
+        "arabe": "الصفحة عشرة. واش فهمتي الكلمة اللولة؟",
+        "latin": "SSaf7a 3echra. wach fhemti lkelma llewla?",
+        "francais": "La page dix. Est-ce que tu as compris le premier mot ?",
+        "audio": null,
+        "segments": [
+          {
+            "arabe": "الصفحة",
+            "latin": "SSaf7a",
+            "mot_id": "a2-29-saf7a",
+            "nature": "nom",
+            "parties": [
+              {
+                "latin": "S",
+                "arabe": "ال",
+                "role": "article"
+              },
+              {
+                "latin": "Saf7a",
+                "arabe": "صفحة",
+                "role": "radical"
+              }
+            ],
+            "glose": "la page",
+            "francais_indices": [
+              0,
+              1
+            ]
+          },
+          {
+            "arabe": "عشرة",
+            "latin": "3echra",
+            "mot_id": "a1-04-3echra",
+            "nature": "nombre",
+            "glose": "dix",
+            "francais_indices": [
+              2
+            ]
+          },
+          {
+            "arabe": "واش",
+            "latin": "wach",
+            "mot_id": "a1-01-wach",
+            "nature": "interrogatif",
+            "glose": "est-ce que",
+            "francais_indices": [
+              3,
+              4
+            ]
+          },
+          {
+            "arabe": "فهمتي",
+            "latin": "fhemti",
+            "mot_id": "a2-29-fhem",
+            "nature": "verbe",
+            "parties": [
+              {
+                "latin": "fhem",
+                "arabe": "فهم",
+                "role": "radical"
+              },
+              {
+                "latin": "ti",
+                "arabe": "تي",
+                "role": "suffixe"
+              }
+            ],
+            "glose": "tu as compris",
+            "francais_indices": [
+              10
+            ]
+          },
+          {
+            "arabe": "الكلمة",
+            "latin": "lkelma",
+            "mot_id": "a2-29-kelma",
+            "nature": "nom",
+            "parties": [
+              {
+                "latin": "l",
+                "arabe": "ال",
+                "role": "article"
+              },
+              {
+                "latin": "kelma",
+                "arabe": "كلمة",
+                "role": "radical"
+              }
+            ],
+            "glose": "le mot",
+            "francais_indices": [
+              8,
+              9
+            ]
+          },
+          {
+            "arabe": "اللولة",
+            "latin": "llewla",
+            "mot_id": "a1-10-lewwel",
+            "nature": "adjectif",
+            "parties": [
+              {
+                "latin": "l",
+                "arabe": "ال",
+                "role": "article"
+              },
+              {
+                "latin": "lewla",
+                "arabe": "لولة",
+                "role": "radical"
+              }
+            ],
+            "glose": "la première",
+            "francais_indices": [
+              5,
+              6,
+              7
+            ]
+          }
+        ]
+      },
+      "choix": [
+        {
+          "phrase": {
+            "arabe": "لا، ما فهمتهاش. شنو كتعني؟",
+            "latin": "lla, ma fhemthach. chnou kat3ni?",
+            "francais": "Non, je ne l’ai pas compris. Que veut-il dire ?",
+            "audio": null,
+            "segments": [
+              {
+                "arabe": "لا",
+                "latin": "lla",
+                "mot_id": "a1-01-lla",
+                "nature": "expression",
+                "glose": "non",
+                "francais_indices": [
+                  0
+                ]
+              },
+              {
+                "arabe": "ما فهمتهاش",
+                "latin": "ma fhemthach",
+                "mot_id": "a2-29-fhem",
+                "nature": "verbe",
+                "glose": "je ne l’ai pas comprise",
+                "francais_indices": [
+                  1,
+                  2,
+                  3,
+                  4,
+                  5,
+                  6
+                ]
+              },
+              {
+                "arabe": "شنو",
+                "latin": "chnou",
+                "mot_id": "a1-01-chnou",
+                "nature": "interrogatif",
+                "glose": "quoi",
+                "francais_indices": [
+                  7
+                ]
+              },
+              {
+                "arabe": "كتعني",
+                "latin": "kat3ni",
+                "mot_id": "a2-29-kat3ni",
+                "nature": "verbe",
+                "parties": [
+                  {
+                    "latin": "kat",
+                    "arabe": "كت",
+                    "role": "prefixe"
+                  },
+                  {
+                    "latin": "3ni",
+                    "arabe": "عني",
+                    "role": "radical"
+                  }
+                ],
+                "glose": "elle signifie",
+                "francais_indices": [
+                  8,
+                  9
+                ]
+              }
+            ]
+          },
+          "suivant": "sens"
+        },
+        {
+          "phrase": {
+            "arabe": "إيه، فهمت كولشي.",
+            "latin": "iyeh, fhemt koulchi.",
+            "francais": "Oui, j’ai tout compris.",
+            "audio": null,
+            "segments": [
+              {
+                "arabe": "إيه",
+                "latin": "iyeh",
+                "mot_id": "a1-01-iyeh",
+                "nature": "expression",
+                "glose": "oui",
+                "francais_indices": [
+                  0
+                ]
+              },
+              {
+                "arabe": "فهمت",
+                "latin": "fhemt",
+                "mot_id": "a2-29-fhem",
+                "nature": "verbe",
+                "parties": [
+                  {
+                    "latin": "fhem",
+                    "arabe": "فهم",
+                    "role": "radical"
+                  },
+                  {
+                    "latin": "t",
+                    "arabe": "ت",
+                    "role": "suffixe"
+                  }
+                ],
+                "glose": "j’ai compris",
+                "francais_indices": [
+                  1,
+                  2,
+                  4
+                ]
+              },
+              {
+                "arabe": "كولشي",
+                "latin": "koulchi",
+                "mot_id": "a1-07-koulchi",
+                "nature": "pronom",
+                "glose": "tout",
+                "francais_indices": [
+                  3
+                ]
+              }
+            ]
+          },
+          "suivant": "devine"
+        }
+      ],
+      "fin": null
+    },
+    {
+      "id": "devine",
+      "personnage": "Le professeur",
+      "replique": {
+        "arabe": "بصّح؟ ڭول ليّا: شنو معناها؟",
+        "latin": "bSSe7? goul liya: chnou m3naha?",
+        "francais": "Vraiment ? Dis-moi : qu’est-ce que ça veut dire ?",
+        "audio": null,
+        "segments": [
+          {
+            "arabe": "بصّح",
+            "latin": "bSSe7",
+            "mot_id": "a1-15-bsse7",
+            "nature": "adverbe",
+            "glose": "vraiment, c’est vrai",
+            "francais_indices": [
+              0
+            ]
+          },
+          {
+            "arabe": "ڭول ليّا",
+            "latin": "goul liya",
+            "mot_id": "a1-14-goul",
+            "nature": "verbe",
+            "glose": "dis-moi",
+            "francais_indices": [
+              1
+            ]
+          },
+          {
+            "arabe": "شنو",
+            "latin": "chnou",
+            "mot_id": "a1-01-chnou",
+            "nature": "interrogatif",
+            "glose": "quoi",
+            "francais_indices": [
+              2,
+              3,
+              4
+            ]
+          },
+          {
+            "arabe": "معناها",
+            "latin": "m3naha",
+            "mot_id": "a2-29-m3na",
+            "nature": "nom",
+            "parties": [
+              {
+                "latin": "m3na",
+                "arabe": "معنا",
+                "role": "radical"
+              },
+              {
+                "latin": "ha",
+                "arabe": "ها",
+                "role": "pronom",
+                "nature": "pronom"
+              }
+            ],
+            "glose": "son sens : elle veut dire",
+            "francais_indices": [
+              5,
+              6,
+              7
+            ]
+          }
+        ]
+      },
+      "choix": [
+        {
+          "phrase": {
+            "arabe": "سمح ليا، ما عرفتش. شنو كتعني؟",
+            "latin": "sme7 liya, ma 3reftch. chnou kat3ni?",
+            "francais": "Pardon, je ne sais pas. Que veut-il dire ?",
+            "audio": null,
+            "segments": [
+              {
+                "arabe": "سمح ليا",
+                "latin": "sme7 liya",
+                "mot_id": null,
+                "nature": "expression",
+                "glose": "pardon, à un homme",
+                "francais_indices": [
+                  0
+                ]
+              },
+              {
+                "arabe": "ما عرفتش",
+                "latin": "ma 3reftch",
+                "mot_id": "a1-10-3ref",
+                "nature": "verbe",
+                "glose": "je ne sais pas, je ne connais pas",
+                "francais_indices": [
+                  1,
+                  2,
+                  3,
+                  4
+                ]
+              },
+              {
+                "arabe": "شنو",
+                "latin": "chnou",
+                "mot_id": "a1-01-chnou",
+                "nature": "interrogatif",
+                "glose": "quoi",
+                "francais_indices": [
+                  5
+                ]
+              },
+              {
+                "arabe": "كتعني",
+                "latin": "kat3ni",
+                "mot_id": "a2-29-kat3ni",
+                "nature": "verbe",
+                "parties": [
+                  {
+                    "latin": "kat",
+                    "arabe": "كت",
+                    "role": "prefixe"
+                  },
+                  {
+                    "latin": "3ni",
+                    "arabe": "عني",
+                    "role": "radical"
+                  }
+                ],
+                "glose": "elle signifie",
+                "francais_indices": [
+                  6,
+                  7
+                ]
+              }
+            ]
+          },
+          "suivant": "sens"
+        },
+        {
+          "phrase": {
+            "arabe": "هاد السؤال ماشي مزيان!",
+            "latin": "had ssou2al machi mezyan!",
+            "francais": "Cette question n’est pas bonne !",
+            "audio": null,
+            "segments": [
+              {
+                "arabe": "هاد",
+                "latin": "had",
+                "mot_id": null,
+                "nature": "pronom",
+                "glose": "ce, cette",
+                "francais_indices": [
+                  0
+                ]
+              },
+              {
+                "arabe": "السؤال",
+                "latin": "ssou2al",
+                "mot_id": "a2-29-sou2al",
+                "nature": "nom",
+                "parties": [
+                  {
+                    "latin": "s",
+                    "arabe": "ال",
+                    "role": "article"
+                  },
+                  {
+                    "latin": "sou2al",
+                    "arabe": "سؤال",
+                    "role": "radical"
+                  }
+                ],
+                "glose": "la question",
+                "francais_indices": [
+                  1
+                ]
+              },
+              {
+                "arabe": "ماشي",
+                "latin": "machi",
+                "mot_id": "a1-01-machi",
+                "nature": "negation",
+                "glose": "ne… pas",
+                "francais_indices": [
+                  2,
+                  3,
+                  4
+                ]
+              },
+              {
+                "arabe": "مزيان",
+                "latin": "mezyan",
+                "mot_id": "a1-01-mezyan",
+                "nature": "adjectif",
+                "glose": "bon, gentil",
+                "francais_indices": [
+                  5
+                ]
+              }
+            ]
+          },
+          "suivant": "fin-sec"
+        }
+      ],
+      "fin": null
+    },
+    {
+      "id": "sens",
+      "personnage": "Le professeur",
+      "replique": {
+        "arabe": "«نتيجة» هي اللي كنجيبو ف المتحان. فهمتي دابا؟",
+        "latin": "«natija» hiya lli kanjibou f lmti7an. fhemti daba?",
+        "francais": "« Natija », c’est ce que nous obtenons à l’examen. Tu as compris maintenant ?",
+        "audio": null,
+        "segments": [
+          {
+            "arabe": "نتيجة",
+            "latin": "natija",
+            "mot_id": "a2-29-natija",
+            "nature": "nom",
+            "glose": "résultat",
+            "francais_indices": [
+              0
+            ]
+          },
+          {
+            "arabe": "هي",
+            "latin": "hiya",
+            "mot_id": "a1-01-hiya",
+            "nature": "pronom",
+            "glose": "elle",
+            "francais_indices": [
+              1,
+              2
+            ]
+          },
+          {
+            "arabe": "اللي",
+            "latin": "lli",
+            "mot_id": null,
+            "nature": "connecteur",
+            "glose": "qui, que",
+            "francais_indices": [
+              3,
+              4
+            ]
+          },
+          {
+            "arabe": "كنجيبو",
+            "latin": "kanjibou",
+            "mot_id": "a2-17-jab",
+            "nature": "verbe",
+            "parties": [
+              {
+                "latin": "kan",
+                "arabe": "كن",
+                "role": "prefixe"
+              },
+              {
+                "latin": "jib",
+                "arabe": "جيب",
+                "role": "radical"
+              },
+              {
+                "latin": "ou",
+                "arabe": "و",
+                "role": "suffixe"
+              }
+            ],
+            "glose": "nous apportons",
+            "francais_indices": [
+              5,
+              6
+            ]
+          },
+          {
+            "arabe": "ف",
+            "latin": "f",
+            "mot_id": "a1-01-f",
+            "nature": "preposition",
+            "glose": "dans",
+            "francais_indices": [
+              7
+            ]
+          },
+          {
+            "arabe": "المتحان",
+            "latin": "lmti7an",
+            "mot_id": "a2-29-mti7an",
+            "nature": "nom",
+            "parties": [
+              {
+                "latin": "l",
+                "arabe": "ال",
+                "role": "article"
+              },
+              {
+                "latin": "mti7an",
+                "arabe": "متحان",
+                "role": "radical"
+              }
+            ],
+            "glose": "l’examen",
+            "francais_indices": [
+              8,
+              9
+            ]
+          },
+          {
+            "arabe": "فهمتي",
+            "latin": "fhemti",
+            "mot_id": "a2-29-fhem",
+            "nature": "verbe",
+            "parties": [
+              {
+                "latin": "fhem",
+                "arabe": "فهم",
+                "role": "radical"
+              },
+              {
+                "latin": "ti",
+                "arabe": "تي",
+                "role": "suffixe"
+              }
+            ],
+            "glose": "tu as compris",
+            "francais_indices": [
+              10,
+              11,
+              12
+            ]
+          },
+          {
+            "arabe": "دابا",
+            "latin": "daba",
+            "mot_id": "a1-02-daba",
+            "nature": "adverbe",
+            "glose": "maintenant",
+            "francais_indices": [
+              13
+            ]
+          }
+        ]
+      },
+      "choix": [
+        {
+          "phrase": {
+            "arabe": "إيه، فهمت. شكرا أ أستاد!",
+            "latin": "iyeh, fhemt. choukran a oustad!",
+            "francais": "Oui, j’ai compris. Merci professeur !",
+            "audio": null,
+            "segments": [
+              {
+                "arabe": "إيه",
+                "latin": "iyeh",
+                "mot_id": "a1-01-iyeh",
+                "nature": "expression",
+                "glose": "oui",
+                "francais_indices": [
+                  0
+                ]
+              },
+              {
+                "arabe": "فهمت",
+                "latin": "fhemt",
+                "mot_id": "a2-29-fhem",
+                "nature": "verbe",
+                "parties": [
+                  {
+                    "latin": "fhem",
+                    "arabe": "فهم",
+                    "role": "radical"
+                  },
+                  {
+                    "latin": "t",
+                    "arabe": "ت",
+                    "role": "suffixe"
+                  }
+                ],
+                "glose": "j’ai compris",
+                "francais_indices": [
+                  1,
+                  2,
+                  3
+                ]
+              },
+              {
+                "arabe": "شكرا",
+                "latin": "choukran",
+                "mot_id": "a1-01-choukran",
+                "nature": "expression",
+                "glose": "merci",
+                "francais_indices": [
+                  4
+                ]
+              },
+              {
+                "arabe": "أ",
+                "latin": "a",
+                "mot_id": null,
+                "nature": "expression",
+                "glose": "ô, pour appeler",
+                "francais_indices": []
+              },
+              {
+                "arabe": "أستاد",
+                "latin": "oustad",
+                "mot_id": "a2-28-oustad",
+                "nature": "nom",
+                "glose": "professeur",
+                "francais_indices": [
+                  5
+                ]
+              }
+            ]
+          },
+          "suivant": "examen"
+        },
+        {
+          "phrase": {
+            "arabe": "عاود عافاك، بشوية.",
+            "latin": "3awed 3afak, bchwiya.",
+            "francais": "Répétez s’il vous plaît, lentement.",
+            "audio": null,
+            "segments": [
+              {
+                "arabe": "عاود",
+                "latin": "3awed",
+                "mot_id": "a1-14-3awed",
+                "nature": "verbe",
+                "glose": "recommence, répète",
+                "francais_indices": [
+                  0
+                ]
+              },
+              {
+                "arabe": "عافاك",
+                "latin": "3afak",
+                "mot_id": "a1-03-3afak",
+                "nature": "expression",
+                "glose": "s’il te plaît",
+                "francais_indices": [
+                  1,
+                  2,
+                  3,
+                  4
+                ]
+              },
+              {
+                "arabe": "بشوية",
+                "latin": "bchwiya",
+                "mot_id": "a1-05-bchwiya",
+                "nature": "adverbe",
+                "glose": "doucement",
+                "francais_indices": [
+                  5
+                ]
+              }
+            ]
+          },
+          "suivant": "fin-encore"
+        }
+      ],
+      "fin": null
+    },
+    {
+      "id": "examen",
+      "personnage": "Le professeur",
+      "replique": {
+        "arabe": "مزيان. المتحان غدا! واش عندك شي سؤال؟",
+        "latin": "mezyan. lmti7an ghedda! wach 3endek chi sou2al?",
+        "francais": "Bien. L’examen est demain ! Est-ce que tu as une question ?",
+        "audio": null,
+        "segments": [
+          {
+            "arabe": "مزيان",
+            "latin": "mezyan",
+            "mot_id": "a1-01-mezyan",
+            "nature": "adverbe",
+            "glose": "bien",
+            "francais_indices": [
+              0
+            ]
+          },
+          {
+            "arabe": "المتحان",
+            "latin": "lmti7an",
+            "mot_id": "a2-29-mti7an",
+            "nature": "nom",
+            "parties": [
+              {
+                "latin": "l",
+                "arabe": "ال",
+                "role": "article"
+              },
+              {
+                "latin": "mti7an",
+                "arabe": "متحان",
+                "role": "radical"
+              }
+            ],
+            "glose": "l’examen",
+            "francais_indices": [
+              1,
+              2
+            ]
+          },
+          {
+            "arabe": "غدا",
+            "latin": "ghedda",
+            "mot_id": "a1-06-ghedda",
+            "nature": "adverbe",
+            "glose": "demain",
+            "francais_indices": [
+              3,
+              4
+            ]
+          },
+          {
+            "arabe": "واش",
+            "latin": "wach",
+            "mot_id": "a1-01-wach",
+            "nature": "interrogatif",
+            "glose": "est-ce que",
+            "francais_indices": [
+              5,
+              6
+            ]
+          },
+          {
+            "arabe": "عندك",
+            "latin": "3endek",
+            "mot_id": "a1-02-3endi",
+            "nature": "expression",
+            "parties": [
+              {
+                "latin": "3end",
+                "arabe": "عند",
+                "role": "radical"
+              },
+              {
+                "latin": "ek",
+                "arabe": "ك",
+                "role": "pronom"
+              }
+            ],
+            "glose": "tu as",
+            "francais_indices": [
+              7,
+              8
+            ]
+          },
+          {
+            "arabe": "شي",
+            "latin": "chi",
+            "mot_id": null,
+            "nature": "article",
+            "glose": "un certain, du",
+            "francais_indices": [
+              9
+            ]
+          },
+          {
+            "arabe": "سؤال",
+            "latin": "sou2al",
+            "mot_id": "a2-29-sou2al",
+            "nature": "nom",
+            "glose": "question",
+            "francais_indices": [
+              10
+            ]
+          }
+        ]
+      },
+      "choix": [
+        {
+          "phrase": {
+            "arabe": "إيه: إينا دروس نراجع؟",
+            "latin": "iyeh: ina drous nraje3?",
+            "francais": "Oui : quelles leçons dois-je réviser ?",
+            "audio": null,
+            "segments": [
+              {
+                "arabe": "إيه",
+                "latin": "iyeh",
+                "mot_id": "a1-01-iyeh",
+                "nature": "expression",
+                "glose": "oui",
+                "francais_indices": [
+                  0
+                ]
+              },
+              {
+                "arabe": "إينا",
+                "latin": "ina",
+                "mot_id": "a1-15-ina",
+                "nature": "interrogatif",
+                "glose": "quel, quelle",
+                "francais_indices": [
+                  1
+                ]
+              },
+              {
+                "arabe": "دروس",
+                "latin": "drous",
+                "mot_id": "a2-29-ders",
+                "nature": "nom",
+                "glose": "leçons",
+                "francais_indices": [
+                  2
+                ]
+              },
+              {
+                "arabe": "نراجع",
+                "latin": "nraje3",
+                "mot_id": "a2-29-nraje3",
+                "nature": "verbe",
+                "parties": [
+                  {
+                    "latin": "n",
+                    "arabe": "ن",
+                    "role": "prefixe"
+                  },
+                  {
+                    "latin": "raje3",
+                    "arabe": "راجع",
+                    "role": "radical"
+                  }
+                ],
+                "glose": "réviser, avec « je »",
+                "francais_indices": [
+                  3,
+                  4
+                ]
+              }
+            ]
+          },
+          "suivant": "fin-reviser"
+        },
+        {
+          "phrase": {
+            "arabe": "لا، أنا ما كنراجعش!",
+            "latin": "lla, ana ma kanraje3ch!",
+            "francais": "Non, moi, je ne révise pas !",
+            "audio": null,
+            "segments": [
+              {
+                "arabe": "لا",
+                "latin": "lla",
+                "mot_id": "a1-01-lla",
+                "nature": "expression",
+                "glose": "non",
+                "francais_indices": [
+                  0
+                ]
+              },
+              {
+                "arabe": "أنا",
+                "latin": "ana",
+                "mot_id": "a1-01-ana",
+                "nature": "pronom",
+                "glose": "moi, je",
+                "francais_indices": [
+                  1
+                ]
+              },
+              {
+                "arabe": "ما كنراجعش",
+                "latin": "ma kanraje3ch",
+                "mot_id": "a2-29-nraje3",
+                "nature": "verbe",
+                "glose": "je ne révise pas",
+                "francais_indices": [
+                  2,
+                  3,
+                  4,
+                  5
+                ]
+              }
+            ]
+          },
+          "suivant": "fin-paresse"
+        }
+      ],
+      "fin": null
+    },
+    {
+      "id": "fin-reviser",
+      "personnage": "Le professeur",
+      "replique": {
+        "arabe": "راجع ڭاع الدروس، و غادي تنجح!",
+        "latin": "raje3 ga3 ddrous, w ghadi tnje7!",
+        "francais": "Révise toutes les leçons, et tu vas réussir !",
+        "audio": null,
+        "segments": [
+          {
+            "arabe": "راجع",
+            "latin": "raje3",
+            "mot_id": "a2-29-nraje3",
+            "nature": "verbe",
+            "glose": "révise ; il a révisé",
+            "francais_indices": [
+              0
+            ]
+          },
+          {
+            "arabe": "ڭاع",
+            "latin": "ga3",
+            "mot_id": null,
+            "nature": "adjectif",
+            "glose": "tous, toutes",
+            "francais_indices": [
+              1
+            ]
+          },
+          {
+            "arabe": "الدروس",
+            "latin": "ddrous",
+            "mot_id": "a2-29-ders",
+            "nature": "nom",
+            "parties": [
+              {
+                "latin": "d",
+                "arabe": "ال",
+                "role": "article"
+              },
+              {
+                "latin": "drous",
+                "arabe": "دروس",
+                "role": "radical"
+              }
+            ],
+            "glose": "les leçons",
+            "francais_indices": [
+              2,
+              3
+            ]
+          },
+          {
+            "arabe": "و",
+            "latin": "w",
+            "mot_id": "a1-01-w",
+            "nature": "connecteur",
+            "glose": "et",
+            "francais_indices": [
+              4
+            ]
+          },
+          {
+            "arabe": "غادي تنجح",
+            "latin": "ghadi tnje7",
+            "mot_id": "a2-29-nje7",
+            "nature": "verbe",
+            "glose": "tu vas réussir",
+            "francais_indices": [
+              5,
+              6,
+              7
+            ]
+          }
+        ]
+      },
+      "choix": [],
+      "fin": {
+        "type": "reussie",
+        "explication": "Tu as demandé le sens d’un mot et ce qu’il faut réviser. Bonne chance pour demain !"
+      }
+    },
+    {
+      "id": "fin-encore",
+      "personnage": "Le professeur",
+      "replique": {
+        "arabe": "واخا. جبتي نقطة مزيانة: هادي نتيجة مزيانة.",
+        "latin": "wa5a. jebti nou9Ta mezyana: hadi natija mezyana.",
+        "francais": "D’accord. Tu as eu une bonne note : c’est un bon résultat.",
+        "audio": null,
+        "segments": [
+          {
+            "arabe": "واخا",
+            "latin": "wa5a",
+            "mot_id": "a1-03-wa5a",
+            "nature": "expression",
+            "glose": "d’accord",
+            "francais_indices": [
+              0,
+              1
+            ]
+          },
+          {
+            "arabe": "جبتي",
+            "latin": "jebti",
+            "mot_id": "a2-17-jab",
+            "nature": "verbe",
+            "parties": [
+              {
+                "latin": "jeb",
+                "arabe": "جب",
+                "role": "radical"
+              },
+              {
+                "latin": "ti",
+                "arabe": "تي",
+                "role": "suffixe"
+              }
+            ],
+            "glose": "tu as apporté",
+            "francais_indices": [
+              2,
+              3,
+              4
+            ]
+          },
+          {
+            "arabe": "نقطة",
+            "latin": "nou9Ta",
+            "mot_id": "a2-29-nou9ta",
+            "nature": "nom",
+            "glose": "note",
+            "francais_indices": [
+              7
+            ]
+          },
+          {
+            "arabe": "مزيانة",
+            "latin": "mezyana",
+            "mot_id": "a1-01-mezyan",
+            "nature": "adjectif",
+            "parties": [
+              {
+                "latin": "mezyan",
+                "arabe": "مزيان",
+                "role": "radical"
+              },
+              {
+                "latin": "a",
+                "arabe": "ة",
+                "role": "suffixe"
+              }
+            ],
+            "glose": "bonne",
+            "francais_indices": [
+              5,
+              6
+            ]
+          },
+          {
+            "arabe": "هادي",
+            "latin": "hadi",
+            "mot_id": "a1-02-hadi",
+            "nature": "pronom",
+            "glose": "celle-ci, c’est",
+            "francais_indices": [
+              8,
+              9
+            ]
+          },
+          {
+            "arabe": "نتيجة",
+            "latin": "natija",
+            "mot_id": "a2-29-natija",
+            "nature": "nom",
+            "glose": "résultat",
+            "francais_indices": [
+              12
+            ]
+          },
+          {
+            "arabe": "مزيانة",
+            "latin": "mezyana",
+            "mot_id": "a1-01-mezyan",
+            "nature": "adjectif",
+            "parties": [
+              {
+                "latin": "mezyan",
+                "arabe": "مزيان",
+                "role": "radical"
+              },
+              {
+                "latin": "a",
+                "arabe": "ة",
+                "role": "suffixe"
+              }
+            ],
+            "glose": "bonne",
+            "francais_indices": [
+              10,
+              11
+            ]
+          }
+        ]
+      },
+      "choix": [],
+      "fin": {
+        "type": "reussie",
+        "explication": "« 3awed 3afak, bchwiya » : c’est la phrase à garder pour toutes les conversations."
+      }
+    },
+    {
+      "id": "fin-sec",
+      "personnage": "Le professeur",
+      "replique": {
+        "arabe": "واخا. إلا ما فهمتيش، ڭول ليّا.",
+        "latin": "wa5a. ila ma fhemtich, goul liya.",
+        "francais": "D’accord. Si tu n’as pas compris, dis-le-moi.",
+        "audio": null,
+        "segments": [
+          {
+            "arabe": "واخا",
+            "latin": "wa5a",
+            "mot_id": "a1-03-wa5a",
+            "nature": "expression",
+            "glose": "d’accord",
+            "francais_indices": [
+              0,
+              1
+            ]
+          },
+          {
+            "arabe": "إلا",
+            "latin": "ila",
+            "mot_id": "a1-13-ila",
+            "nature": "connecteur",
+            "glose": "si",
+            "francais_indices": [
+              2
+            ]
+          },
+          {
+            "arabe": "ما فهمتيش",
+            "latin": "ma fhemtich",
+            "mot_id": "a2-29-fhem",
+            "nature": "verbe",
+            "glose": "tu n’as pas compris",
+            "francais_indices": [
+              3,
+              4,
+              5,
+              6,
+              7
+            ]
+          },
+          {
+            "arabe": "ڭول ليّا",
+            "latin": "goul liya",
+            "mot_id": "a1-14-goul",
+            "nature": "verbe",
+            "glose": "dis-moi",
+            "francais_indices": [
+              8
+            ]
+          }
+        ]
+      },
+      "choix": [],
+      "fin": {
+        "type": "maladroite",
+        "explication": "Dire que la question est mauvaise vexe le professeur. « ma fhemtch, chnou kat3ni ? » suffit."
+      }
+    },
+    {
+      "id": "fin-paresse",
+      "personnage": "Le professeur",
+      "replique": {
+        "arabe": "إلا ما راجعتيش، ما غاديش تنجح!",
+        "latin": "ila ma raje3tich, ma ghadich tnje7!",
+        "francais": "Si tu ne révises pas, tu ne vas pas réussir !",
+        "audio": null,
+        "segments": [
+          {
+            "arabe": "إلا",
+            "latin": "ila",
+            "mot_id": "a1-13-ila",
+            "nature": "connecteur",
+            "glose": "si",
+            "francais_indices": [
+              0
+            ]
+          },
+          {
+            "arabe": "ما راجعتيش",
+            "latin": "ma raje3tich",
+            "mot_id": "a2-29-nraje3",
+            "nature": "verbe",
+            "glose": "tu n’as pas révisé",
+            "francais_indices": [
+              1,
+              2,
+              3,
+              4
+            ]
+          },
+          {
+            "arabe": "ما غاديش تنجح",
+            "latin": "ma ghadich tnje7",
+            "mot_id": "a2-29-nje7",
+            "nature": "verbe",
+            "glose": "ne pas aller réussir, avec « tu »",
+            "francais_indices": [
+              5,
+              6,
+              7,
+              8,
+              9
+            ]
+          }
+        ]
+      },
+      "choix": [],
+      "fin": {
+        "type": "maladroite",
+        "explication": "Demande plutôt : « ina drous nraje3 ? »"
+      }
+    }
+  ],
+  "source": {
+    "type": "modele",
+    "ref": null
+  },
+  "doute": null,
+  "review_status": "a_relire"
+}

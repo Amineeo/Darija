@@ -401,3 +401,22 @@ Plan accepté par l'utilisateur le 27 décembre 2026.
 | Enregistrement « mihna w7daniya » écarté pour `Sa7afi`, un plus simple pris à la place | tournure d'arabe standard |
 | Phrases des verbes marquées `modele`, seul le verbe garde sa référence DODa | la source atteste le verbe, pas la phrase |
 | Un test mis à jour, sans baisser d'exigence : `notion-accord-adjectif` est rédigée, `notion-kan-imparfait` sert d'exemple de notion à venir | première notion de l'unité 27 écrite |
+
+## Unités A2 29 et 30
+
+Écrites sans plan préalable, comme les unités 23 à 28.
+
+| Décision | Raison |
+|---|---|
+| Six notions ajoutées à `content/grammaire.json` : demander un sens, savoir faire, tous et aucun, nommer une activité, déjà et jamais, proposer une sortie | chaque unité enseigne trois notions |
+| `Sebboura` écrit avec deux b, identifiant `a2-29-saboura` inchangé | l'arabe porte une chadda, et DODa l'écrit ainsi |
+| `m3na` noté « souvent féminin à l'oral », sans exercice sur son genre | DODa donne « kayna lm3na » |
+| `tmarin` gardé, `ttamarin` signalé dans une note | les deux formes existent, DODa préfère la seconde |
+| `7ta` et `walou` sans -ch | attesté dans DODa |
+| `3lach la` enseigné, `3lach lla` accepté et signalé | les deux sont attestés |
+| `chnou ban lik` gardé, `ach ban lik` signalé comme plus fréquent | cohérence avec les autres `chnou` du cours |
+| `nstamte3`, `moumti3`, `aghani`, `we9t lfaragh` accompagnés d'une note | formes comprises de tous mais un peu soignées |
+| Aucun accord avec `lapisin` | genre non fixé dans les sources |
+| Notes sur « siri » et « prougram » retirées | aucune source |
+| Une erreur de bilan sans exercice pour la revoir n'empêche plus de repasser le bilan | le bouton « Revoir mes erreurs » restait sans effet ; le verbe revient dans les révisions ordinaires |
+| Délai du parcours automatique porté de 5 à 20 secondes, avec une alerte au-delà de 2,5 secondes de calcul | quatre écrans se partagent le navigateur ; la lenteur propre à l'application reste surveillée |

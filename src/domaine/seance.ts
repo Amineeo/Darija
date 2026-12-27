@@ -278,13 +278,17 @@ export function pardonner(s: Seance, phrase_id: string | null, nature: NatureErr
   return { ...s, activites, ...(nature && n !== null ? { erreurs: { ...s.erreurs, [nature]: n } } : {}) };
 }
 
+/** Exercices qui peuvent retravailler un élément dans une séance ciblée. */
+export const ciblables = (contenu: Contenu, connus: ReadonlySet<string>, e: ElementRef, hasard: Hasard) =>
+  possibles(e, contenu, connus, hasard).filter((p) => p.exercice !== 'carte' && !SONORES.includes(p.exercice));
+
 /** Révision ciblée : deux exercices différents par élément, les plus variés possibles. */
 export function composerCiblee(contenu: Contenu, connus: ReadonlySet<string>, elements: readonly ElementRef[], nombre: number, passees: (cle: string) => readonly Matiere[], hasard: Hasard): Activite[] {
   const suite: Epreuve[] = [];
   for (let tour = 0; tour < 2; tour++) {
     for (const e of elements) {
       if (suite.length >= nombre) break;
-      const libres = possibles(e, contenu, connus, hasard).filter((p) => p.exercice !== 'carte' && !SONORES.includes(p.exercice) && !suite.some((x) => x.phrase_id === p.phrase_id));
+      const libres = ciblables(contenu, connus, e, hasard).filter((p) => !suite.some((x) => x.phrase_id === p.phrase_id));
       const choix = choisirMatiere(libres, passees(cleElement(e)), hasard);
       if (choix) suite.push(choix.creer());
     }

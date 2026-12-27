@@ -103,13 +103,21 @@
   - chacune : 3 fiches, 5 leçons, 54 exercices, dialogue, texte, mise en situation ; 29 et 44 enregistrements réels, dont une partie fait entendre des mots des unités précédentes ;
   - contenu, puis exercices et écoute, contrôlés par `relecteur-darija` ; corrections faites ; phrases d'écoute seulement comparées à une transcription automatique ; choix dans `docs/DECISIONS.md` ;
   - `npm run parcours` joué en entier sur chacune, `npm run parcours:suivi` joué avec 26 unités, aucun défaut mesuré ; premier essai de l'unité 25 arrêté sur un délai de 5 secondes, avec les tests lancés en même temps, rejoué en entier ensuite.
-- Unités A2 27 « Trouver un logement » (30 mots, verbes `9elleb`, `kra`) et 28 « Le travail » (30 mots, verbes `kteb`, `5elleS`), écrites le 27 décembre 2026, en attente de l'accord de l'utilisateur pour la fusion :
+- Unités A2 27 « Trouver un logement » (30 mots, verbes `9elleb`, `kra`) et 28 « Le travail » (30 mots, verbes `kteb`, `5elleS`), écrites, fusionnées et en ligne le 27 décembre 2026, avec l'accord de l'utilisateur :
   - chacune : 3 fiches, 5 leçons, 54 exercices, dialogue, texte, mise en situation ; 50 et 57 enregistrements réels ;
   - contenu, exercices et écoute contrôlés par `relecteur-darija` ; corrections faites, non relues une seconde fois ; phrases d'écoute seulement comparées à une transcription automatique ; choix dans `docs/DECISIONS.md` ;
   - `npm run parcours` joué en entier sur chacune, `npm run parcours:suivi` joué avec 28 unités, aucun défaut mesuré ; premier essai de l'unité 28 arrêté sur un délai de 5 secondes, avec un autre parcours lancé en même temps, rejoué seul et en entier ensuite.
+- Unités A2 29 « Les études » (30 mots, verbes `fhem`, `nje7`) et 30 « Les loisirs » (30 mots, verbes `sme3`, `tferrej`), écrites le 27 décembre 2026, en attente de l'accord de l'utilisateur pour la fusion :
+  - chacune : 3 fiches, 5 leçons, 54 exercices, dialogue, texte, mise en situation ; 52 et 49 enregistrements réels ;
+  - contenu, exercices et écoute contrôlés par `relecteur-darija` ; corrections faites, non relues une seconde fois ; phrases d'écoute seulement comparées à une transcription automatique ; choix dans `docs/DECISIONS.md` ;
+  - `npm run parcours` joué en entier sur chacune, `npm run parcours:suivi` joué avec 30 unités : aucun défaut mesuré au dernier essai, après plusieurs essais arrêtés qui ont révélé les deux défauts ci-dessous. Un autre essai de l'unité 29 s'est arrêté parce que le tirage n'avait donné aucune dictée dans une des parties ; rejoué ensuite.
+- Deux défauts de l'application corrigés le 27 décembre 2026, avec les unités 29 et 30 :
+  - après un bilan manqué, « Revoir mes erreurs » ne faisait rien, et empêchait de repasser le bilan, quand il ne restait que d'anciens verbes sans exercice pour les revoir ; l'écran propose maintenant « Passer le bilan » (test ajouté) ;
+  - l'ouverture d'une séance relisait l'historique une fois par élément connu ; une seule lecture suffit, avec le même résultat ;
+  - `scripts/parcours.ts` attend 20 secondes au lieu de 5, car quatre écrans se jouent à la fois ; en échange, il signale tout calcul de l'application qui fige l'écran plus de 2,5 secondes.
 
 ## Reste
-- Phase 9 seulement si l'utilisateur la demande. Contenu suivant : les unités A2 29 à 32, pas encore demandées ; accord avant chaque fusion.
+- Phase 9 seulement si l'utilisateur la demande. Contenu suivant : les unités A2 31 et 32, pas encore demandées ; accord avant chaque fusion.
 - Plan accepté le 26 décembre 2026, deux unités à la fois, accord avant chaque fusion : 13 « Le temps qu'il fait » (sortir, tomber), 14 « Le téléphone » (appeler, envoyer), 15 « Goûts et envies » (préférer, jouer), 16 « Bilan A1 » (monter, arriver ; une vingtaine de mots nouveaux, trajet Chefchaouen-Casablanca).
 - Textes sans enregistrement : `docs/AUDIO_MANQUANT.md`. Surtout les dialogues, les textes et les phrases de leçon.
 
@@ -118,7 +126,7 @@
 
 ## Points connus
 - Le parcours de l'unité 12 s'est arrêté deux fois sur un délai de 5 secondes (une photo d'écran, puis le retour à l'unité après « Terminer »), avec d'autres contrôles en parallèle ; joué seul, il passe en entier. La photo a de nouveau dépassé 5 secondes sur l'unité 14, deux parcours à la fois : `scripts/parcours.ts` lui laisse maintenant 20 secondes. Cause du second arrêt non établie : si « Terminer » reste sans effet, chercher dans `src/ecrans/Seance.tsx`.
-- Les enregistrements des unités 9 à 28 ont été comparés à leur texte par transcription automatique ; personne ne les a écoutés.
+- Les enregistrements des unités 9 à 30 ont été comparés à leur texte par transcription automatique ; personne ne les a écoutés.
 - `/bilan-progression` enregistre ses bilans dans `docs/bilans/`, donc dans un dépôt public : demander à l'utilisateur avant le premier vrai bilan.
 - Le test de positionnement grandira avec les unités : `src/domaine/positionnement.ts` garde 15 à 25 questions jusqu'à 16 unités, vérifié par un test.
 - Source de Pages remise sur « GitHub Actions » le 26 décembre 2026. Si une exécution « pages build and deployment » réapparaît après une fusion, le réglage est à refaire : elle peut écraser l'application.

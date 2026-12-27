@@ -1,7 +1,7 @@
 import { useEffect, useState } from 'react';
-import { ecrireNote, noteSur20 } from '../domaine/bilan.ts';
+import { ecrireNote, noteSur20, resteARattraper } from '../domaine/bilan.ts';
 import { ecoutesUnite, estFaite, type LeconSituee } from '../domaine/contenu.ts';
-import { erreursARevoir, testsDe } from '../domaine/parcours.ts';
+import { testsDe } from '../domaine/parcours.ts';
 import { typographier } from '../domaine/phrase.ts';
 import { lireRecompenses, type Recompenses } from '../donnees/suivi.ts';
 import { Etoiles } from '../ui/composants/Etoiles.tsx';
@@ -51,7 +51,7 @@ export function Unite({ id }: { id: string }) {
   const fragiles = maitrise?.fragiles ?? [];
   const tests = testsDe(journal, id);
   const meilleure = Math.max(...tests.map(noteSur20));
-  const aRattraper = erreursARevoir(journal, id).length > 0;
+  const aRattraper = resteARattraper(contenu, journal, id);
   const audibles = ecoutesUnite(contenu, id).length;
   const culture = contenu.presentations.get(id)?.note_culturelle;
   const situation = contenu.situations.get(id);

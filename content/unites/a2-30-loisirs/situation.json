@@ -1,0 +1,1579 @@
+{
+  "id": "a2-30-situation",
+  "titre": "On sort ?",
+  "mission": "Ton amie Salma s’ennuie. Propose une sortie qui lui plaît, puis mettez-vous d’accord sur l’heure et le lieu.",
+  "depart": "debut",
+  "noeuds": [
+    {
+      "id": "debut",
+      "personnage": "Salma",
+      "replique": {
+        "arabe": "ملّيت! شنو نديرو اليوم؟",
+        "latin": "mellit! chnou ndirou lyoum?",
+        "francais": "Je m’ennuie ! Qu’est-ce qu’on fait aujourd’hui ?",
+        "audio": null,
+        "segments": [
+          {
+            "arabe": "ملّيت",
+            "latin": "mellit",
+            "mot_id": "a1-15-mellit",
+            "nature": "verbe",
+            "glose": "je m’ennuie, j’en ai assez",
+            "francais_indices": [
+              0,
+              1,
+              2
+            ]
+          },
+          {
+            "arabe": "شنو",
+            "latin": "chnou",
+            "mot_id": "a1-01-chnou",
+            "nature": "interrogatif",
+            "glose": "quoi",
+            "francais_indices": [
+              3,
+              4,
+              5
+            ]
+          },
+          {
+            "arabe": "نديرو",
+            "latin": "ndirou",
+            "mot_id": "a1-01-dar",
+            "nature": "verbe",
+            "glose": "faire, avec « nous »",
+            "francais_indices": [
+              6,
+              7
+            ]
+          },
+          {
+            "arabe": "اليوم",
+            "latin": "lyoum",
+            "mot_id": "a1-06-lyoum",
+            "nature": "adverbe",
+            "glose": "aujourd’hui",
+            "francais_indices": [
+              8
+            ]
+          }
+        ]
+      },
+      "choix": [
+        {
+          "phrase": {
+            "arabe": "شنو بان ليك نمشيو للمسرح؟",
+            "latin": "chnou ban lik nmchiw llmasra7?",
+            "francais": "Ça te dit d’aller au théâtre ?",
+            "audio": null,
+            "segments": [
+              {
+                "arabe": "شنو بان ليك",
+                "latin": "chnou ban lik",
+                "mot_id": "a2-30-ban-lik",
+                "nature": "expression",
+                "glose": "qu’en dis-tu ? ça te dit ?",
+                "francais_indices": [
+                  0,
+                  1,
+                  2
+                ]
+              },
+              {
+                "arabe": "نمشيو",
+                "latin": "nmchiw",
+                "mot_id": "a1-05-mcha",
+                "nature": "verbe",
+                "glose": "aller, avec « nous »",
+                "francais_indices": [
+                  3,
+                  4
+                ]
+              },
+              {
+                "arabe": "للمسرح",
+                "latin": "llmasra7",
+                "mot_id": "a2-30-masra7",
+                "nature": "nom",
+                "parties": [
+                  {
+                    "latin": "l",
+                    "arabe": "ل",
+                    "role": "preposition",
+                    "nature": "preposition",
+                    "francais_indices": [
+                      5
+                    ]
+                  },
+                  {
+                    "latin": "lmasra7",
+                    "arabe": "لمسرح",
+                    "role": "radical"
+                  }
+                ],
+                "glose": "au théâtre",
+                "francais_indices": [
+                  5,
+                  6
+                ]
+              }
+            ]
+          },
+          "suivant": "theatre"
+        },
+        {
+          "phrase": {
+            "arabe": "يلاه نتفرّجو ف شي مسلسل.",
+            "latin": "yallah ntferrjou f chi mousalsal.",
+            "francais": "Allez, regardons une série.",
+            "audio": null,
+            "segments": [
+              {
+                "arabe": "يلاه",
+                "latin": "yallah",
+                "mot_id": "a1-13-yallah",
+                "nature": "expression",
+                "glose": "allons-y, allez",
+                "francais_indices": [
+                  0
+                ]
+              },
+              {
+                "arabe": "نتفرّجو",
+                "latin": "ntferrjou",
+                "mot_id": "a2-30-tferrej",
+                "nature": "verbe",
+                "parties": [
+                  {
+                    "latin": "n",
+                    "arabe": "ن",
+                    "role": "prefixe"
+                  },
+                  {
+                    "latin": "tferrj",
+                    "arabe": "تفرّج",
+                    "role": "radical"
+                  },
+                  {
+                    "latin": "ou",
+                    "arabe": "و",
+                    "role": "suffixe"
+                  }
+                ],
+                "glose": "regarder, avec « nous »",
+                "francais_indices": [
+                  1
+                ]
+              },
+              {
+                "arabe": "ف",
+                "latin": "f",
+                "mot_id": "a1-01-f",
+                "nature": "preposition",
+                "glose": "dans",
+                "francais_indices": []
+              },
+              {
+                "arabe": "شي",
+                "latin": "chi",
+                "mot_id": null,
+                "nature": "article",
+                "glose": "un certain, du",
+                "francais_indices": [
+                  2
+                ]
+              },
+              {
+                "arabe": "مسلسل",
+                "latin": "mousalsal",
+                "mot_id": "a2-30-mousalsal",
+                "nature": "nom",
+                "glose": "série, feuilleton",
+                "francais_indices": [
+                  3
+                ]
+              }
+            ]
+          },
+          "suivant": "tele"
+        }
+      ],
+      "fin": null
+    },
+    {
+      "id": "theatre",
+      "personnage": "Salma",
+      "replique": {
+        "arabe": "علاش لا! شحال التيكي؟",
+        "latin": "3lach la! ch7al ttiki?",
+        "francais": "Pourquoi pas ! Combien coûte le ticket ?",
+        "audio": null,
+        "segments": [
+          {
+            "arabe": "علاش لا",
+            "latin": "3lach la",
+            "mot_id": "a2-30-3lach-la",
+            "nature": "expression",
+            "glose": "pourquoi pas",
+            "francais_indices": [
+              0,
+              1
+            ]
+          },
+          {
+            "arabe": "شحال",
+            "latin": "ch7al",
+            "mot_id": "a1-03-ch7al",
+            "nature": "interrogatif",
+            "glose": "combien",
+            "francais_indices": [
+              2,
+              3
+            ]
+          },
+          {
+            "arabe": "التيكي",
+            "latin": "ttiki",
+            "mot_id": "a2-30-tiki",
+            "nature": "nom",
+            "parties": [
+              {
+                "latin": "t",
+                "arabe": "ال",
+                "role": "article"
+              },
+              {
+                "latin": "tiki",
+                "arabe": "تيكي",
+                "role": "radical"
+              }
+            ],
+            "glose": "le ticket",
+            "francais_indices": [
+              4,
+              5
+            ]
+          }
+        ]
+      },
+      "choix": [
+        {
+          "phrase": {
+            "arabe": "تمانين درهم، ماشي غالي.",
+            "latin": "tmanin derhem, machi ghali.",
+            "francais": "Quatre-vingts dirhams, ce n’est pas cher.",
+            "audio": null,
+            "segments": [
+              {
+                "arabe": "تمانين",
+                "latin": "tmanin",
+                "mot_id": null,
+                "nature": "nombre",
+                "glose": "quatre-vingts",
+                "francais_indices": [
+                  0
+                ]
+              },
+              {
+                "arabe": "درهم",
+                "latin": "derhem",
+                "mot_id": "a1-03-derhem",
+                "nature": "nom",
+                "glose": "dirham",
+                "francais_indices": [
+                  1
+                ]
+              },
+              {
+                "arabe": "ماشي",
+                "latin": "machi",
+                "mot_id": "a1-01-machi",
+                "nature": "negation",
+                "glose": "ne… pas",
+                "francais_indices": [
+                  2,
+                  3,
+                  4,
+                  5
+                ]
+              },
+              {
+                "arabe": "غالي",
+                "latin": "ghali",
+                "mot_id": "a1-04-ghali",
+                "nature": "adjectif",
+                "glose": "cher",
+                "francais_indices": [
+                  6
+                ]
+              }
+            ]
+          },
+          "suivant": "heure"
+        },
+        {
+          "phrase": {
+            "arabe": "ما عرفتش، نشوف ف الأنترنيت.",
+            "latin": "ma 3reftch, nchouf f lantirnit.",
+            "francais": "Je ne sais pas, je regarde sur Internet.",
+            "audio": null,
+            "segments": [
+              {
+                "arabe": "ما عرفتش",
+                "latin": "ma 3reftch",
+                "mot_id": "a1-10-3ref",
+                "nature": "verbe",
+                "glose": "je ne sais pas, je ne connais pas",
+                "francais_indices": [
+                  0,
+                  1,
+                  2,
+                  3
+                ]
+              },
+              {
+                "arabe": "نشوف",
+                "latin": "nchouf",
+                "mot_id": "a1-02-chaf",
+                "nature": "verbe",
+                "parties": [
+                  {
+                    "latin": "n",
+                    "arabe": "ن",
+                    "role": "prefixe"
+                  },
+                  {
+                    "latin": "chouf",
+                    "arabe": "شوف",
+                    "role": "radical"
+                  }
+                ],
+                "glose": "voir, avec « je »",
+                "francais_indices": [
+                  4,
+                  5
+                ]
+              },
+              {
+                "arabe": "ف",
+                "latin": "f",
+                "mot_id": "a1-01-f",
+                "nature": "preposition",
+                "glose": "dans",
+                "francais_indices": [
+                  6
+                ]
+              },
+              {
+                "arabe": "الأنترنيت",
+                "latin": "lantirnit",
+                "mot_id": "a1-14-antirnit",
+                "nature": "nom",
+                "parties": [
+                  {
+                    "latin": "l",
+                    "arabe": "ال",
+                    "role": "article"
+                  },
+                  {
+                    "latin": "antirnit",
+                    "arabe": "أنترنيت",
+                    "role": "radical"
+                  }
+                ],
+                "glose": "l’internet",
+                "francais_indices": [
+                  7
+                ]
+              }
+            ]
+          },
+          "suivant": "heure"
+        }
+      ],
+      "fin": null
+    },
+    {
+      "id": "tele",
+      "personnage": "Salma",
+      "replique": {
+        "arabe": "لا، المسلسلات مملّين! بغيت نخرج.",
+        "latin": "lla, lmousalsalat moumillin! bghit n5rej.",
+        "francais": "Non, les séries sont ennuyeuses ! Je veux sortir.",
+        "audio": null,
+        "segments": [
+          {
+            "arabe": "لا",
+            "latin": "lla",
+            "mot_id": "a1-01-lla",
+            "nature": "expression",
+            "glose": "non",
+            "francais_indices": [
+              0
+            ]
+          },
+          {
+            "arabe": "المسلسلات",
+            "latin": "lmousalsalat",
+            "mot_id": "a2-30-mousalsal",
+            "nature": "nom",
+            "parties": [
+              {
+                "latin": "l",
+                "arabe": "ال",
+                "role": "article"
+              },
+              {
+                "latin": "mousalsalat",
+                "arabe": "مسلسلات",
+                "role": "radical"
+              }
+            ],
+            "glose": "les séries",
+            "francais_indices": [
+              1,
+              2
+            ]
+          },
+          {
+            "arabe": "مملّين",
+            "latin": "moumillin",
+            "mot_id": "a2-30-moumil",
+            "nature": "adjectif",
+            "parties": [
+              {
+                "latin": "moumill",
+                "arabe": "مملّ",
+                "role": "radical"
+              },
+              {
+                "latin": "in",
+                "arabe": "ين",
+                "role": "suffixe"
+              }
+            ],
+            "glose": "ennuyeux, au pluriel",
+            "francais_indices": [
+              3,
+              4
+            ]
+          },
+          {
+            "arabe": "بغيت",
+            "latin": "bghit",
+            "mot_id": "a1-03-bgha",
+            "nature": "verbe",
+            "parties": [
+              {
+                "latin": "bghi",
+                "arabe": "بغي",
+                "role": "radical"
+              },
+              {
+                "latin": "t",
+                "arabe": "ت",
+                "role": "suffixe"
+              }
+            ],
+            "glose": "je veux",
+            "francais_indices": [
+              5,
+              6
+            ]
+          },
+          {
+            "arabe": "نخرج",
+            "latin": "n5rej",
+            "mot_id": "a1-13-5rej",
+            "nature": "verbe",
+            "parties": [
+              {
+                "latin": "n",
+                "arabe": "ن",
+                "role": "prefixe"
+              },
+              {
+                "latin": "5rej",
+                "arabe": "خرج",
+                "role": "radical"
+              }
+            ],
+            "glose": "sortir, avec « je »",
+            "francais_indices": [
+              7
+            ]
+          }
+        ]
+      },
+      "choix": [
+        {
+          "phrase": {
+            "arabe": "واخا، يلاه نتساراو ف الجردة.",
+            "latin": "wa5a, yallah ntsaraw f jjerda.",
+            "francais": "D’accord, allons nous promener au jardin.",
+            "audio": null,
+            "segments": [
+              {
+                "arabe": "واخا",
+                "latin": "wa5a",
+                "mot_id": "a1-03-wa5a",
+                "nature": "expression",
+                "glose": "d’accord",
+                "francais_indices": [
+                  0,
+                  1
+                ]
+              },
+              {
+                "arabe": "يلاه",
+                "latin": "yallah",
+                "mot_id": "a1-13-yallah",
+                "nature": "expression",
+                "glose": "allons-y, allez",
+                "francais_indices": [
+                  2
+                ]
+              },
+              {
+                "arabe": "نتساراو",
+                "latin": "ntsaraw",
+                "mot_id": "a2-30-ntsara",
+                "nature": "verbe",
+                "parties": [
+                  {
+                    "latin": "n",
+                    "arabe": "ن",
+                    "role": "prefixe"
+                  },
+                  {
+                    "latin": "tsara",
+                    "arabe": "تسارا",
+                    "role": "radical"
+                  },
+                  {
+                    "latin": "w",
+                    "arabe": "و",
+                    "role": "suffixe"
+                  }
+                ],
+                "glose": "se promener, avec « nous »",
+                "francais_indices": [
+                  3,
+                  4
+                ]
+              },
+              {
+                "arabe": "ف",
+                "latin": "f",
+                "mot_id": "a1-01-f",
+                "nature": "preposition",
+                "glose": "dans",
+                "francais_indices": [
+                  5
+                ]
+              },
+              {
+                "arabe": "الجردة",
+                "latin": "jjerda",
+                "mot_id": "a1-07-jerda",
+                "nature": "nom",
+                "parties": [
+                  {
+                    "latin": "j",
+                    "arabe": "ال",
+                    "role": "article"
+                  },
+                  {
+                    "latin": "jerda",
+                    "arabe": "جردة",
+                    "role": "radical"
+                  }
+                ],
+                "glose": "le jardin",
+                "francais_indices": [
+                  6
+                ]
+              }
+            ]
+          },
+          "suivant": "jardin"
+        },
+        {
+          "phrase": {
+            "arabe": "لا، أنا عيّان، بغيت ننعس.",
+            "latin": "lla, ana 3eyyan, bghit nn3es.",
+            "francais": "Non, moi, je suis fatigué, je veux dormir.",
+            "audio": null,
+            "segments": [
+              {
+                "arabe": "لا",
+                "latin": "lla",
+                "mot_id": "a1-01-lla",
+                "nature": "expression",
+                "glose": "non",
+                "francais_indices": [
+                  0
+                ]
+              },
+              {
+                "arabe": "أنا",
+                "latin": "ana",
+                "mot_id": "a1-01-ana",
+                "nature": "pronom",
+                "glose": "moi, je",
+                "francais_indices": [
+                  1
+                ]
+              },
+              {
+                "arabe": "عيّان",
+                "latin": "3eyyan",
+                "mot_id": "a1-09-3eyyan",
+                "nature": "adjectif",
+                "glose": "fatigué",
+                "francais_indices": [
+                  2,
+                  3,
+                  4
+                ]
+              },
+              {
+                "arabe": "بغيت",
+                "latin": "bghit",
+                "mot_id": "a1-03-bgha",
+                "nature": "verbe",
+                "parties": [
+                  {
+                    "latin": "bghi",
+                    "arabe": "بغي",
+                    "role": "radical"
+                  },
+                  {
+                    "latin": "t",
+                    "arabe": "ت",
+                    "role": "suffixe"
+                  }
+                ],
+                "glose": "je veux",
+                "francais_indices": [
+                  5,
+                  6
+                ]
+              },
+              {
+                "arabe": "ننعس",
+                "latin": "nn3es",
+                "mot_id": "a1-09-n3es",
+                "nature": "verbe",
+                "parties": [
+                  {
+                    "latin": "n",
+                    "arabe": "ن",
+                    "role": "prefixe"
+                  },
+                  {
+                    "latin": "n3es",
+                    "arabe": "نعس",
+                    "role": "radical"
+                  }
+                ],
+                "glose": "dormir, avec « je »",
+                "francais_indices": [
+                  7
+                ]
+              }
+            ]
+          },
+          "suivant": "fin-dormir"
+        }
+      ],
+      "fin": null
+    },
+    {
+      "id": "heure",
+      "personnage": "Salma",
+      "replique": {
+        "arabe": "مزيان! إمتا نتلاقاو، و فين؟",
+        "latin": "mezyan! imta ntla9aw, w fin?",
+        "francais": "Bien ! Quand est-ce qu’on se retrouve, et où ?",
+        "audio": null,
+        "segments": [
+          {
+            "arabe": "مزيان",
+            "latin": "mezyan",
+            "mot_id": "a1-01-mezyan",
+            "nature": "adverbe",
+            "glose": "bien",
+            "francais_indices": [
+              0
+            ]
+          },
+          {
+            "arabe": "إمتا",
+            "latin": "imta",
+            "mot_id": "a1-06-imta",
+            "nature": "interrogatif",
+            "glose": "quand",
+            "francais_indices": [
+              1
+            ]
+          },
+          {
+            "arabe": "نتلاقاو",
+            "latin": "ntla9aw",
+            "mot_id": "a1-06-tla9a",
+            "nature": "verbe",
+            "parties": [
+              {
+                "latin": "n",
+                "arabe": "ن",
+                "role": "prefixe"
+              },
+              {
+                "latin": "tla9a",
+                "arabe": "تلاقا",
+                "role": "radical"
+              },
+              {
+                "latin": "w",
+                "arabe": "و",
+                "role": "suffixe"
+              }
+            ],
+            "glose": "se retrouver, avec « nous »",
+            "francais_indices": [
+              2,
+              3,
+              4,
+              5,
+              6
+            ]
+          },
+          {
+            "arabe": "و",
+            "latin": "w",
+            "mot_id": "a1-01-w",
+            "nature": "connecteur",
+            "glose": "et",
+            "francais_indices": [
+              7
+            ]
+          },
+          {
+            "arabe": "فين",
+            "latin": "fin",
+            "mot_id": "a1-02-fin",
+            "nature": "interrogatif",
+            "glose": "où",
+            "francais_indices": [
+              8
+            ]
+          }
+        ]
+      },
+      "choix": [
+        {
+          "phrase": {
+            "arabe": "مع السبعة، قدام المسرح.",
+            "latin": "m3a sseb3a, 9eddam lmasra7.",
+            "francais": "À sept heures, devant le théâtre.",
+            "audio": null,
+            "segments": [
+              {
+                "arabe": "مع",
+                "latin": "m3a",
+                "mot_id": "a1-02-m3a",
+                "nature": "preposition",
+                "glose": "avec",
+                "francais_indices": [
+                  0
+                ]
+              },
+              {
+                "arabe": "السبعة",
+                "latin": "sseb3a",
+                "mot_id": "a1-04-seb3a",
+                "nature": "nombre",
+                "parties": [
+                  {
+                    "latin": "s",
+                    "arabe": "ال",
+                    "role": "article"
+                  },
+                  {
+                    "latin": "seb3a",
+                    "arabe": "سبعة",
+                    "role": "radical"
+                  }
+                ],
+                "glose": "sept heures",
+                "francais_indices": [
+                  1,
+                  2
+                ]
+              },
+              {
+                "arabe": "قدام",
+                "latin": "9eddam",
+                "mot_id": "a1-05-9eddam",
+                "nature": "preposition",
+                "glose": "devant, en face de",
+                "francais_indices": [
+                  3
+                ]
+              },
+              {
+                "arabe": "المسرح",
+                "latin": "lmasra7",
+                "mot_id": "a2-30-masra7",
+                "nature": "nom",
+                "parties": [
+                  {
+                    "latin": "l",
+                    "arabe": "ال",
+                    "role": "article"
+                  },
+                  {
+                    "latin": "masra7",
+                    "arabe": "مسرح",
+                    "role": "radical"
+                  }
+                ],
+                "glose": "le théâtre",
+                "francais_indices": [
+                  4,
+                  5
+                ]
+              }
+            ]
+          },
+          "suivant": "fin-theatre"
+        },
+        {
+          "phrase": {
+            "arabe": "ما عرفتش، من بعد.",
+            "latin": "ma 3reftch, men be3d.",
+            "francais": "Je ne sais pas, plus tard.",
+            "audio": null,
+            "segments": [
+              {
+                "arabe": "ما عرفتش",
+                "latin": "ma 3reftch",
+                "mot_id": "a1-10-3ref",
+                "nature": "verbe",
+                "glose": "je ne sais pas, je ne connais pas",
+                "francais_indices": [
+                  0,
+                  1,
+                  2,
+                  3
+                ]
+              },
+              {
+                "arabe": "من بعد",
+                "latin": "men be3d",
+                "mot_id": "a1-05-men-be3d",
+                "nature": "adverbe",
+                "glose": "après, ensuite",
+                "francais_indices": [
+                  4,
+                  5
+                ]
+              }
+            ]
+          },
+          "suivant": "fin-flou"
+        }
+      ],
+      "fin": null
+    },
+    {
+      "id": "jardin",
+      "personnage": "Salma",
+      "replique": {
+        "arabe": "فكرة زوينة! شنو بان ليك نديرو پيكنيك؟",
+        "latin": "fikra zwina! chnou ban lik ndirou piknik?",
+        "francais": "Bonne idée ! Ça te dit de faire un pique-nique ?",
+        "audio": null,
+        "segments": [
+          {
+            "arabe": "فكرة",
+            "latin": "fikra",
+            "mot_id": "a1-15-fikra",
+            "nature": "nom",
+            "glose": "idée",
+            "francais_indices": [
+              1
+            ]
+          },
+          {
+            "arabe": "زوينة",
+            "latin": "zwina",
+            "mot_id": "a1-11-zwin",
+            "nature": "adjectif",
+            "parties": [
+              {
+                "latin": "zwin",
+                "arabe": "زوين",
+                "role": "radical"
+              },
+              {
+                "latin": "a",
+                "arabe": "ة",
+                "role": "suffixe"
+              }
+            ],
+            "glose": "belle",
+            "francais_indices": [
+              0
+            ]
+          },
+          {
+            "arabe": "شنو بان ليك",
+            "latin": "chnou ban lik",
+            "mot_id": "a2-30-ban-lik",
+            "nature": "expression",
+            "glose": "qu’en dis-tu ? ça te dit ?",
+            "francais_indices": [
+              2,
+              3,
+              4
+            ]
+          },
+          {
+            "arabe": "نديرو",
+            "latin": "ndirou",
+            "mot_id": "a1-01-dar",
+            "nature": "verbe",
+            "glose": "faire, avec « nous »",
+            "francais_indices": [
+              5,
+              6
+            ]
+          },
+          {
+            "arabe": "پيكنيك",
+            "latin": "piknik",
+            "mot_id": "a2-30-piknik",
+            "nature": "nom",
+            "glose": "pique-nique",
+            "francais_indices": [
+              7,
+              8
+            ]
+          }
+        ]
+      },
+      "choix": [
+        {
+          "phrase": {
+            "arabe": "علاش لا! أنا نجيب العصير و الحلوة.",
+            "latin": "3lach la! ana njib l3aSir w l7elwa.",
+            "francais": "Pourquoi pas ! Moi, j’apporte le jus et les gâteaux.",
+            "audio": null,
+            "segments": [
+              {
+                "arabe": "علاش لا",
+                "latin": "3lach la",
+                "mot_id": "a2-30-3lach-la",
+                "nature": "expression",
+                "glose": "pourquoi pas",
+                "francais_indices": [
+                  0,
+                  1
+                ]
+              },
+              {
+                "arabe": "أنا",
+                "latin": "ana",
+                "mot_id": "a1-01-ana",
+                "nature": "pronom",
+                "glose": "moi, je",
+                "francais_indices": [
+                  2
+                ]
+              },
+              {
+                "arabe": "نجيب",
+                "latin": "njib",
+                "mot_id": "a2-17-jab",
+                "nature": "verbe",
+                "parties": [
+                  {
+                    "latin": "n",
+                    "arabe": "ن",
+                    "role": "prefixe"
+                  },
+                  {
+                    "latin": "jib",
+                    "arabe": "جيب",
+                    "role": "radical"
+                  }
+                ],
+                "glose": "apporter, avec « je »",
+                "francais_indices": [
+                  3,
+                  4
+                ]
+              },
+              {
+                "arabe": "العصير",
+                "latin": "l3aSir",
+                "mot_id": "a1-03-3asir",
+                "nature": "nom",
+                "parties": [
+                  {
+                    "latin": "l",
+                    "arabe": "ال",
+                    "role": "article"
+                  },
+                  {
+                    "latin": "3aSir",
+                    "arabe": "عصير",
+                    "role": "radical"
+                  }
+                ],
+                "glose": "le jus",
+                "francais_indices": [
+                  5,
+                  6
+                ]
+              },
+              {
+                "arabe": "و",
+                "latin": "w",
+                "mot_id": "a1-01-w",
+                "nature": "connecteur",
+                "glose": "et",
+                "francais_indices": [
+                  7
+                ]
+              },
+              {
+                "arabe": "الحلوة",
+                "latin": "l7elwa",
+                "mot_id": "a1-03-7elwa",
+                "nature": "nom",
+                "parties": [
+                  {
+                    "latin": "l",
+                    "arabe": "ال",
+                    "role": "article"
+                  },
+                  {
+                    "latin": "7elwa",
+                    "arabe": "حلوة",
+                    "role": "radical"
+                  }
+                ],
+                "glose": "le gâteau",
+                "francais_indices": [
+                  8,
+                  9
+                ]
+              }
+            ]
+          },
+          "suivant": "fin-piknik"
+        },
+        {
+          "phrase": {
+            "arabe": "لا، الپيكنيك مملّ!",
+            "latin": "lla, lpiknik moumil!",
+            "francais": "Non, le pique-nique, c’est ennuyeux !",
+            "audio": null,
+            "segments": [
+              {
+                "arabe": "لا",
+                "latin": "lla",
+                "mot_id": "a1-01-lla",
+                "nature": "expression",
+                "glose": "non",
+                "francais_indices": [
+                  0
+                ]
+              },
+              {
+                "arabe": "الپيكنيك",
+                "latin": "lpiknik",
+                "mot_id": "a2-30-piknik",
+                "nature": "nom",
+                "parties": [
+                  {
+                    "latin": "l",
+                    "arabe": "ال",
+                    "role": "article"
+                  },
+                  {
+                    "latin": "piknik",
+                    "arabe": "پيكنيك",
+                    "role": "radical"
+                  }
+                ],
+                "glose": "le pique-nique",
+                "francais_indices": [
+                  1,
+                  2
+                ]
+              },
+              {
+                "arabe": "مملّ",
+                "latin": "moumil",
+                "mot_id": "a2-30-moumil",
+                "nature": "adjectif",
+                "glose": "ennuyeux",
+                "francais_indices": [
+                  3,
+                  4,
+                  5
+                ]
+              }
+            ]
+          },
+          "suivant": "fin-moumil"
+        }
+      ],
+      "fin": null
+    },
+    {
+      "id": "fin-theatre",
+      "personnage": "Salma",
+      "replique": {
+        "arabe": "متّافقين! غادي يكون ممتع.",
+        "latin": "mttaf9in! ghadi ykoun moumti3.",
+        "francais": "D’accord ! Ça va être agréable.",
+        "audio": null,
+        "segments": [
+          {
+            "arabe": "متّافقين",
+            "latin": "mttaf9in",
+            "mot_id": "a2-27-mttafe9",
+            "nature": "adjectif",
+            "parties": [
+              {
+                "latin": "mttaf9",
+                "arabe": "متّافق",
+                "role": "radical"
+              },
+              {
+                "latin": "in",
+                "arabe": "ين",
+                "role": "suffixe"
+              }
+            ],
+            "glose": "d’accord, à plusieurs",
+            "francais_indices": [
+              0,
+              1
+            ]
+          },
+          {
+            "arabe": "غادي يكون",
+            "latin": "ghadi ykoun",
+            "mot_id": "a1-02-kan",
+            "nature": "verbe",
+            "glose": "être, au passé, futur, avec « il »",
+            "francais_indices": [
+              2,
+              3,
+              4
+            ]
+          },
+          {
+            "arabe": "ممتع",
+            "latin": "moumti3",
+            "mot_id": "a2-30-moumti3",
+            "nature": "adjectif",
+            "glose": "agréable, passionnant",
+            "francais_indices": [
+              5
+            ]
+          }
+        ]
+      },
+      "choix": [],
+      "fin": {
+        "type": "reussie",
+        "explication": "Tu as proposé une sortie, puis fixé l’heure et le lieu. Il ne reste plus qu’à y aller !"
+      }
+    },
+    {
+      "id": "fin-piknik",
+      "personnage": "Salma",
+      "replique": {
+        "arabe": "واعر! و أنا نجيب لعبة.",
+        "latin": "wa3er! w ana njib lou3ba.",
+        "francais": "Super ! Et moi, j’apporte un jeu.",
+        "audio": null,
+        "segments": [
+          {
+            "arabe": "واعر",
+            "latin": "wa3er",
+            "mot_id": "a1-15-wa3er",
+            "nature": "adjectif",
+            "glose": "super",
+            "francais_indices": [
+              0
+            ]
+          },
+          {
+            "arabe": "و",
+            "latin": "w",
+            "mot_id": "a1-01-w",
+            "nature": "connecteur",
+            "glose": "et",
+            "francais_indices": [
+              1
+            ]
+          },
+          {
+            "arabe": "أنا",
+            "latin": "ana",
+            "mot_id": "a1-01-ana",
+            "nature": "pronom",
+            "glose": "moi, je",
+            "francais_indices": [
+              2
+            ]
+          },
+          {
+            "arabe": "نجيب",
+            "latin": "njib",
+            "mot_id": "a2-17-jab",
+            "nature": "verbe",
+            "parties": [
+              {
+                "latin": "n",
+                "arabe": "ن",
+                "role": "prefixe"
+              },
+              {
+                "latin": "jib",
+                "arabe": "جيب",
+                "role": "radical"
+              }
+            ],
+            "glose": "apporter, avec « je »",
+            "francais_indices": [
+              3,
+              4
+            ]
+          },
+          {
+            "arabe": "لعبة",
+            "latin": "lou3ba",
+            "mot_id": "a2-30-lou3ba",
+            "nature": "nom",
+            "glose": "jeu ; jouet",
+            "francais_indices": [
+              5,
+              6
+            ]
+          }
+        ]
+      },
+      "choix": [],
+      "fin": {
+        "type": "reussie",
+        "explication": "Salma est contente : tu as changé d’idée pour lui faire plaisir et tu apportes quelque chose."
+      }
+    },
+    {
+      "id": "fin-flou",
+      "personnage": "Salma",
+      "replique": {
+        "arabe": "واخا… إلا عرفتي إمتا، عيّط عليا.",
+        "latin": "wa5a… ila 3refti imta, 3eyyeT 3liya.",
+        "francais": "D’accord… Si tu sais quand, appelle-moi.",
+        "audio": null,
+        "segments": [
+          {
+            "arabe": "واخا",
+            "latin": "wa5a",
+            "mot_id": "a1-03-wa5a",
+            "nature": "expression",
+            "glose": "d’accord",
+            "francais_indices": [
+              0,
+              1
+            ]
+          },
+          {
+            "arabe": "إلا",
+            "latin": "ila",
+            "mot_id": "a1-13-ila",
+            "nature": "connecteur",
+            "glose": "si",
+            "francais_indices": [
+              2
+            ]
+          },
+          {
+            "arabe": "عرفتي",
+            "latin": "3refti",
+            "mot_id": "a1-10-3ref",
+            "nature": "verbe",
+            "parties": [
+              {
+                "latin": "3ref",
+                "arabe": "عرف",
+                "role": "radical"
+              },
+              {
+                "latin": "ti",
+                "arabe": "تي",
+                "role": "suffixe"
+              }
+            ],
+            "glose": "tu sais, tu connais",
+            "francais_indices": [
+              3,
+              4
+            ]
+          },
+          {
+            "arabe": "إمتا",
+            "latin": "imta",
+            "mot_id": "a1-06-imta",
+            "nature": "interrogatif",
+            "glose": "quand",
+            "francais_indices": [
+              5
+            ]
+          },
+          {
+            "arabe": "عيّط",
+            "latin": "3eyyeT",
+            "mot_id": "a1-14-3eyyet",
+            "nature": "verbe",
+            "glose": "appeler, ordre, avec « tu »",
+            "francais_indices": [
+              6
+            ]
+          },
+          {
+            "arabe": "عليا",
+            "latin": "3liya",
+            "mot_id": null,
+            "nature": "preposition",
+            "parties": [
+              {
+                "latin": "3l",
+                "arabe": "عل",
+                "role": "radical"
+              },
+              {
+                "latin": "iya",
+                "arabe": "يا",
+                "role": "pronom",
+                "nature": "pronom"
+              }
+            ],
+            "glose": "sur moi ; ici : me",
+            "francais_indices": []
+          }
+        ]
+      },
+      "choix": [],
+      "fin": {
+        "type": "maladroite",
+        "explication": "Sans heure ni lieu, la sortie n’aura pas lieu. Dis par exemple : « m3a sseb3a, 9eddam lmasra7 »."
+      }
+    },
+    {
+      "id": "fin-dormir",
+      "personnage": "Salma",
+      "replique": {
+        "arabe": "سير تنعس! أنا غادي نخرج بوحدي.",
+        "latin": "sir tn3es! ana ghadi n5rej bou7di.",
+        "francais": "Va dormir ! Moi, je vais sortir toute seule.",
+        "audio": null,
+        "segments": [
+          {
+            "arabe": "سير",
+            "latin": "sir",
+            "mot_id": "a1-05-mcha",
+            "nature": "verbe",
+            "parties": [
+              {
+                "latin": "sir",
+                "arabe": "سير",
+                "role": "radical"
+              }
+            ],
+            "glose": "va",
+            "francais_indices": [
+              0
+            ]
+          },
+          {
+            "arabe": "تنعس",
+            "latin": "tn3es",
+            "mot_id": "a1-09-n3es",
+            "nature": "verbe",
+            "parties": [
+              {
+                "latin": "t",
+                "arabe": "ت",
+                "role": "prefixe"
+              },
+              {
+                "latin": "n3es",
+                "arabe": "نعس",
+                "role": "radical"
+              }
+            ],
+            "glose": "dormir, avec « tu »",
+            "francais_indices": [
+              1
+            ]
+          },
+          {
+            "arabe": "أنا",
+            "latin": "ana",
+            "mot_id": "a1-01-ana",
+            "nature": "pronom",
+            "glose": "moi, je",
+            "francais_indices": [
+              2
+            ]
+          },
+          {
+            "arabe": "غادي نخرج",
+            "latin": "ghadi n5rej",
+            "mot_id": "a1-13-5rej",
+            "nature": "verbe",
+            "glose": "je vais sortir",
+            "francais_indices": [
+              3,
+              4,
+              5
+            ]
+          },
+          {
+            "arabe": "بوحدي",
+            "latin": "bou7di",
+            "mot_id": "a2-18-bou7di",
+            "nature": "adverbe",
+            "parties": [
+              {
+                "latin": "bou7d",
+                "arabe": "بوحد",
+                "role": "radical"
+              },
+              {
+                "latin": "i",
+                "arabe": "ي",
+                "role": "pronom",
+                "nature": "pronom"
+              }
+            ],
+            "glose": "tout seul, avec « je »",
+            "francais_indices": [
+              6,
+              7
+            ]
+          }
+        ]
+      },
+      "choix": [],
+      "fin": {
+        "type": "maladroite",
+        "explication": "Pour refuser sans blesser : « fikra zwina, walakin ana 3eyyan. ghedda, nchallah »."
+      }
+    },
+    {
+      "id": "fin-moumil",
+      "personnage": "Salma",
+      "replique": {
+        "arabe": "واخا، أنا نمشي بوحدي!",
+        "latin": "wa5a, ana nmchi bou7di!",
+        "francais": "D’accord, moi, j’y vais toute seule !",
+        "audio": null,
+        "segments": [
+          {
+            "arabe": "واخا",
+            "latin": "wa5a",
+            "mot_id": "a1-03-wa5a",
+            "nature": "expression",
+            "glose": "d’accord",
+            "francais_indices": [
+              0,
+              1
+            ]
+          },
+          {
+            "arabe": "أنا",
+            "latin": "ana",
+            "mot_id": "a1-01-ana",
+            "nature": "pronom",
+            "glose": "moi, je",
+            "francais_indices": [
+              2
+            ]
+          },
+          {
+            "arabe": "نمشي",
+            "latin": "nmchi",
+            "mot_id": "a1-05-mcha",
+            "nature": "verbe",
+            "parties": [
+              {
+                "latin": "n",
+                "arabe": "ن",
+                "role": "prefixe"
+              },
+              {
+                "latin": "mchi",
+                "arabe": "مشي",
+                "role": "radical"
+              }
+            ],
+            "glose": "aller, avec « je »",
+            "francais_indices": [
+              3,
+              4,
+              5
+            ]
+          },
+          {
+            "arabe": "بوحدي",
+            "latin": "bou7di",
+            "mot_id": "a2-18-bou7di",
+            "nature": "adverbe",
+            "parties": [
+              {
+                "latin": "bou7d",
+                "arabe": "بوحد",
+                "role": "radical"
+              },
+              {
+                "latin": "i",
+                "arabe": "ي",
+                "role": "pronom",
+                "nature": "pronom"
+              }
+            ],
+            "glose": "tout seul, avec « je »",
+            "francais_indices": [
+              6,
+              7
+            ]
+          }
+        ]
+      },
+      "choix": [],
+      "fin": {
+        "type": "maladroite",
+        "explication": "Refuser et critiquer d’un coup, c’est sec. Propose autre chose : « chnou ban lik ntsaraw? »"
+      }
+    }
+  ],
+  "source": {
+    "type": "modele",
+    "ref": null
+  },
+  "doute": null,
+  "review_status": "a_relire"
+}

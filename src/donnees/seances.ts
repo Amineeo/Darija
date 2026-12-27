@@ -1,10 +1,9 @@
 import { composerAtelier, MS_DEFI, type ChoixAtelier } from '../domaine/atelier.ts';
-import { clesBilan, composerBilan, detailler } from '../domaine/bilan.ts';
-import { avancement, connus, disponible, elementsDispenses, elementsLecon, etapesRestantes, motsJusqua, prochaineLecon, type Avancement, type Contenu, type LeconSituee } from '../domaine/contenu.ts';
+import { clesBilan, composerBilan, connusApresBilan, detailler, rattrapable } from '../domaine/bilan.ts';
+import { avancement, connus, disponible, elementsDispenses, elementsLecon, etapesRestantes, prochaineLecon, type Avancement, type Contenu, type LeconSituee } from '../domaine/contenu.ts';
 import { secondesParRevision, type FileDuJour } from '../domaine/file.ts';
 import { creerHasard } from '../domaine/hasard.ts';
 import { demandesEnAttente, reponsesActives, type ReponseDonnee } from '../domaine/journal.ts';
-import type { Matiere } from '../domaine/matiere.ts';
 import { joursAvantBilan } from '../domaine/mois.ts';
 import { erreursARevoir, etapeFinale, suivreUnites, uniteCourante, type UniteSuivie } from '../domaine/parcours.ts';
 import { cleElement } from '../domaine/planificateur.ts';
@@ -114,8 +113,7 @@ async function ouvrir(base: BaseDarija, ctx: Contexte, plus: Pick<Seance, 'debut
 }
 
 const lirePassees = async (base: BaseDarija, elements: readonly ElementRef[]) => {
-  const passees = new Map<string, Matiere[]>();
-  for (const e of elements) passees.set(cleElement(e), await matieresPassees(base, e));
+  const passees = await matieresPassees(base, elements);
   return (cle: string) => passees.get(cle) ?? [];
 };
 
@@ -179,9 +177,8 @@ const EXERCICES_RATTRAPAGE = 12;
 export async function commencerRattrapage(base: BaseDarija, ctx: Contexte, contenu: Contenu, unite_id: string): Promise<Seance | null> {
   const debut = ctx.maintenant();
   const journal = await lireJournal(base);
-  const elements = erreursARevoir(journal, unite_id).filter((e) => disponible(contenu, e));
-  // Le bilan a montré toute l'unité, même à qui n'en a pas suivi les leçons.
-  const vus = new Set([...connus(contenu, avancement(journal)), ...motsJusqua(contenu, unite_id)]);
+  const vus = connusApresBilan(contenu, journal, unite_id);
+  const elements = erreursARevoir(journal, unite_id).filter((e) => rattrapable(contenu, vus, e));
   const activites = composerCiblee(contenu, vus, elements, EXERCICES_RATTRAPAGE, await lirePassees(base, elements), creerHasard(Date.parse(debut)));
   return ouvrir(base, ctx, { debut, genre: 'ciblee', unite_id, activites });
 }

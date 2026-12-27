@@ -4,6 +4,7 @@ import { lireSauvegarde, nomFichier } from '../src/domaine/sauvegarde.ts';
 import { rejouer } from '../src/domaine/journal.ts';
 import { BaseDarija } from '../src/donnees/base.ts';
 import { annulerDerniereReponse, enregistrerReponse, lireFile, lireJournal, lireReglages, matieresPassees, modifierReglages } from '../src/donnees/progression.ts';
+import { cleElement } from '../src/domaine/planificateur.ts';
 import { COPIES_MAX, exporter, lireEtatDonnees, noterSauvegarde, previsualiser, restaurer } from '../src/donnees/sauvegardes.ts';
 import type { Sauvegarde } from '../src/schemas/index.ts';
 import { conjugaison, contexteTest, donnee, fabrique, mot, notion } from './fabrique-revision.ts';
@@ -76,7 +77,9 @@ describe('réponses', () => {
   it('retrouve les phrases déjà servies, la plus récente d’abord', async () => {
     const t = contexteTest();
     await etudier(base, t);
-    expect((await matieresPassees(base, notion())).map((m) => m.phrase_id)).toEqual(['a1-01-p2', 'a1-01-p1', 'a1-01-p0']);
+    const passees = await matieresPassees(base, [notion(), mot(9)]);
+    expect(passees.get(cleElement(notion()))?.map((m) => m.phrase_id)).toEqual(['a1-01-p2', 'a1-01-p1', 'a1-01-p0']);
+    expect(passees.get(cleElement(mot(9)))).toEqual([]);
   });
 });
 

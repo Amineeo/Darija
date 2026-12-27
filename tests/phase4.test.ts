@@ -4,7 +4,7 @@ import { readFileSync } from 'node:fs';
 import { afterEach, beforeEach, describe, expect, it } from 'vitest';
 import { contenu } from '../src/contenu.ts';
 import { composerAtelier, etudie, MS_DEFI, typesPossibles, type ChoixAtelier } from '../src/domaine/atelier.ts';
-import { composerBilan, noteSur20, QUESTIONS_BILAN } from '../src/domaine/bilan.ts';
+import { composerBilan, noteSur20, QUESTIONS_BILAN, resteARattraper } from '../src/domaine/bilan.ts';
 import { avancement, connus, elementsDispenses, estOuverte, estReussi, motsJusqua, prochaineLecon } from '../src/domaine/contenu.ts';
 import { creerHasard } from '../src/domaine/hasard.ts';
 import { rejouer } from '../src/domaine/journal.ts';
@@ -110,6 +110,24 @@ describe('bilan et déblocage', () => {
     }
   });
 
+  it('une erreur sans exercice pour la revoir ne bloque pas le bilan', async () => {
+    const LOISIRS = 'a2-30-loisirs';
+    // « kanmchi » à produire : un ancien verbe, présent dans le bilan, sans exercice écrit.
+    const mcha = { sorte: 'mot', id: 'a1-05-mcha', variante: 'fr_dar' } as const;
+    let s = non(await commencerBilan(base, t.ctx, contenu, LOISIRS));
+    for (let i = 0; !estFinie(s); i++) {
+      const d = donnee(s, 'exact');
+      s = (await repondre(base, t.ctx, s, i < 15 ? d : { ...d, elements: [{ element: mcha, resultat: 'faux', nature_erreur: null }] }, contenu)).seance;
+    }
+    await terminerBilan(base, t.ctx, s);
+    const journal = await lireJournal(base);
+    expect(erreursARevoir(journal, LOISIRS)).toEqual([mcha]);
+    expect(await commencerRattrapage(base, t.ctx, contenu, LOISIRS)).toBeNull();
+    // L'écran propose alors « Passer le bilan », et non un bouton sans effet.
+    expect(resteARattraper(contenu, journal, LOISIRS)).toBe(false);
+    expect(await commencerBilan(base, t.ctx, contenu, LOISIRS)).not.toBeNull();
+  });
+
   it('15 sur 20 laisse l’unité 2 fermée, 16 l’ouvre, et un nouvel essai change les questions', async () => {
     const rate = await passerBilan(15);
     expect(rate.test).toMatchObject({ justes: 15, total: 20 });
@@ -117,6 +135,7 @@ describe('bilan et déblocage', () => {
     let a = avancement(await lireJournal(base));
     expect(estOuverte(contenu, a, DEUX)).toBe(false);
 
+    expect(resteARattraper(contenu, await lireJournal(base), UNITE)).toBe(true);
     let cible = non(await commencerRattrapage(base, t.ctx, contenu, UNITE));
     const rates = new Set((await lireJournal(base)).flatMap((e) => (e.type === 'reponse' ? e.effets.filter((x) => x.resultat === 'faux').map((x) => x.element.id) : [])));
     for (const x of cible.activites) if (x.type === 'epreuve') expect(x.epreuve.elements.some((e) => rates.has(e.id))).toBe(true);

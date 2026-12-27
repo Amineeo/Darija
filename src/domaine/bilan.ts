@@ -1,10 +1,11 @@
-import type { Competence, ElementRef } from '../schemas/index.ts';
+import type { Competence, ElementRef, Evenement } from '../schemas/index.ts';
 import { COMPETENCES } from '../schemas/index.ts';
-import { elementsLecon, motsJusqua, type Contenu } from './contenu.ts';
+import { avancement, connus as motsConnus, disponible, elementsLecon, motsJusqua, type Contenu } from './contenu.ts';
 import { depuisExercice, melanger, possibles, type Epreuve, type Possible } from './epreuves.ts';
-import type { Hasard } from './hasard.ts';
+import { creerHasard, type Hasard } from './hasard.ts';
+import { erreursARevoir } from './parcours.ts';
 import { cleElement } from './planificateur.ts';
-import { varier } from './seance.ts';
+import { ciblables, varier } from './seance.ts';
 
 export const QUESTIONS_BILAN = 20;
 const PAR_COMPETENCE = QUESTIONS_BILAN / COMPETENCES.length;
@@ -85,4 +86,19 @@ export function detailler(questions: readonly (Competence | undefined)[], justes
     const rangs = questions.flatMap((c, i) => (c === competence ? [i] : []));
     return rangs.length === 0 ? [] : [{ competence, justes: rangs.filter((i) => justes[i]).length, total: rangs.length }];
   });
+}
+
+/** Le bilan a montré toute l'unité, même à qui n'en a pas suivi les leçons. */
+export const connusApresBilan = (contenu: Contenu, journal: readonly Evenement[], unite_id: string): ReadonlySet<string> =>
+  new Set([...motsConnus(contenu, avancement(journal)), ...motsJusqua(contenu, unite_id)]);
+
+/** Un ancien verbe raté au bilan peut n'avoir aucun exercice à proposer : il attend sa révision ordinaire. */
+export const rattrapable = (contenu: Contenu, connus: ReadonlySet<string>, e: ElementRef): boolean => disponible(contenu, e) && ciblables(contenu, connus, e, creerHasard(1)).length > 0;
+
+/** Reste-t-il une erreur du bilan à revoir ? Sinon, l'heure est à un nouvel essai. */
+export function resteARattraper(contenu: Contenu, journal: readonly Evenement[], unite_id: string): boolean {
+  const erreurs = erreursARevoir(journal, unite_id);
+  if (erreurs.length === 0) return false;
+  const connus = connusApresBilan(contenu, journal, unite_id);
+  return erreurs.some((e) => rattrapable(contenu, connus, e));
 }

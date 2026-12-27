@@ -105,8 +105,13 @@ export async function lireFile(
   });
 }
 
-/** Phrases et exercices déjà servis pour un élément, du plus récent au plus ancien. */
-export async function matieresPassees(base: BaseDarija, element: ElementRef): Promise<Matiere[]> {
-  const lignes = await base.journal.where('cles').equals(cleElement(element)).sortBy('rang');
-  return lignes.reverse().flatMap((l) => (l.type === 'reponse' ? [{ phrase_id: l.phrase_id, exercice: l.exercice }] : []));
+/** Phrases et exercices déjà servis, par clé d’élément, du plus récent au plus ancien. */
+export async function matieresPassees(base: BaseDarija, elements: readonly ElementRef[]): Promise<Map<string, Matiere[]>> {
+  const passees = new Map<string, Matiere[]>(elements.map((e) => [cleElement(e), []]));
+  // Une seule lecture du journal : une requête par élément ralentissait l'ouverture des séances à mesure que le contenu grandit.
+  for (const l of await base.journal.orderBy('rang').reverse().toArray()) {
+    if (l.type !== 'reponse') continue;
+    for (const cle of new Set(l.cles)) passees.get(cle)?.push({ phrase_id: l.phrase_id, exercice: l.exercice });
+  }
+  return passees;
 }
