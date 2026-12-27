@@ -453,3 +453,20 @@ Plan accepté par l'utilisateur le 27 décembre 2026.
 | `mhedden` gardé pour un lieu calme | le mot est attesté pour une personne ; emploi pour un lieu à confirmer |
 | Deux phrases d'écoute retirées (`kter men 9niya`, `l2a3chab wella l3eTriya`) | la première contredit la fiche, la seconde est proche de l'arabe standard |
 | `mkelle5` glosé « bête (insultant) » dans l'écoute | le mot peut blesser |
+
+## Unités A2 35 et 36
+
+Écrites sans plan préalable, à la demande de l'utilisateur.
+
+| Décision | Raison |
+|---|---|
+| Six notions ajoutées à `content/grammaire.json` : la malchance (`chefrou liya`, `mcha 3liya`), sans et pas la peine (`bla ma`), la cause (`7it`, `bsbab`, `dakchi 3lach`), venir de (`yallah wSelt`), environ (`chi`, `ta9riban`), ce qui a changé (`wellit kan-`, `ma b9itch kan-`) | chaque unité enseigne trois notions |
+| 21 mots seulement dans l'unité 36 | unité de bilan, comme l'unité 16 |
+| `wa7ed 3echrin` (« une vingtaine ») accepté et signalé, `chi 3echrin` enseigné | les deux sont attestés dans DODa |
+| `3ad wSelt` accepté et signalé, `yallah wSelt` enseigné | même sens |
+| `tchfer liya` accepté à côté de `chefrou liya` | tournure passive attestée dans DODa |
+| `5asra` pour une roue abîmée ; « à plat » et « crevé » non enseignés | aucun mot attesté dans nos sources |
+| « Au secours » à une femme : `3te9ini` ; « prends soin de toi » : `thellay f rasek` | accord attesté dans DODa |
+| `sbab` enseigné, `sabab` signalé et présent dans une écoute | les deux s'entendent |
+| Une phrase d'écoute retirée (`5aSSni sarout 5ra`) | elle met la clé au féminin, le cours l'emploie au masculin |
+| Deux phrases d'écoute gardées malgré une tournure soignée (`3endi amal annak`, `nej3louhoum`) | elles sont réellement dites, et ne servent qu'à l'écoute |

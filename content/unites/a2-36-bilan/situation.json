@@ -1,0 +1,1057 @@
+{
+  "id": "a2-36-situation",
+  "titre": "Tout un trajet en darija",
+  "mission": "Dans le tramway de Rabat, une dame engage la conversation. Réponds en darija, fais répéter s’il le faut, et ne passe pas au français.",
+  "depart": "debut",
+  "noeuds": [
+    {
+      "id": "debut",
+      "personnage": "La dame",
+      "replique": {
+        "arabe": "سلام، أ ولدي! واش يلاه وصلتي ل الرباط؟",
+        "latin": "salam, a weldi! wach yallah wSelti l rrbaT?",
+        "francais": "Bonjour, mon garçon ! Est-ce que tu viens d’arriver à Rabat ?",
+        "audio": null,
+        "segments": [
+          {
+            "arabe": "سلام",
+            "latin": "salam",
+            "mot_id": "a1-01-salam",
+            "nature": "expression",
+            "glose": "salut",
+            "francais_indices": [
+              0
+            ]
+          },
+          {
+            "arabe": "أ",
+            "latin": "a",
+            "mot_id": null,
+            "nature": "expression",
+            "glose": "ô, pour appeler",
+            "francais_indices": [
+              1,
+              2
+            ]
+          },
+          {
+            "arabe": "ولدي",
+            "latin": "weldi",
+            "mot_id": "a1-02-weld",
+            "nature": "nom",
+            "parties": [
+              {
+                "arabe": "ولد",
+                "latin": "weld",
+                "role": "radical"
+              },
+              {
+                "arabe": "ي",
+                "latin": "i",
+                "nature": "pronom",
+                "role": "pronom"
+              }
+            ],
+            "glose": "mon fils",
+            "francais_indices": [
+              1,
+              2
+            ]
+          },
+          {
+            "arabe": "واش",
+            "latin": "wach",
+            "mot_id": "a1-01-wach",
+            "nature": "interrogatif",
+            "glose": "est-ce que",
+            "francais_indices": [
+              3,
+              4
+            ]
+          },
+          {
+            "arabe": "يلاه",
+            "latin": "yallah",
+            "mot_id": null,
+            "nature": "adverbe",
+            "glose": "à peine, juste",
+            "francais_indices": [
+              5,
+              6,
+              7,
+              8
+            ]
+          },
+          {
+            "arabe": "وصلتي",
+            "latin": "wSelti",
+            "mot_id": "a1-16-wsel",
+            "nature": "verbe",
+            "parties": [
+              {
+                "arabe": "وصل",
+                "latin": "wSel",
+                "role": "radical"
+              },
+              {
+                "arabe": "تي",
+                "latin": "ti",
+                "role": "suffixe"
+              }
+            ],
+            "glose": "tu es arrivé",
+            "francais_indices": [
+              5,
+              6,
+              7,
+              8
+            ]
+          },
+          {
+            "arabe": "ل",
+            "latin": "l",
+            "mot_id": null,
+            "nature": "preposition",
+            "glose": "à",
+            "francais_indices": [
+              9
+            ]
+          },
+          {
+            "arabe": "الرباط",
+            "latin": "rrbaT",
+            "mot_id": null,
+            "nature": "nom",
+            "glose": "Rabat",
+            "francais_indices": [
+              10
+            ]
+          }
+        ]
+      },
+      "choix": [
+        {
+          "phrase": {
+            "arabe": "إيه، يلاه وصلت.",
+            "latin": "iyeh, yallah wSelt.",
+            "francais": "Oui, je viens d’arriver.",
+            "audio": null,
+            "segments": [
+              {
+                "arabe": "إيه",
+                "latin": "iyeh",
+                "mot_id": "a1-01-iyeh",
+                "nature": "expression",
+                "glose": "oui",
+                "francais_indices": [
+                  0
+                ]
+              },
+              {
+                "arabe": "يلاه",
+                "latin": "yallah",
+                "mot_id": null,
+                "nature": "adverbe",
+                "glose": "à peine, juste",
+                "francais_indices": [
+                  1,
+                  2,
+                  3,
+                  4
+                ]
+              },
+              {
+                "arabe": "وصلت",
+                "latin": "wSelt",
+                "mot_id": "a1-16-wsel",
+                "nature": "verbe",
+                "parties": [
+                  {
+                    "arabe": "وصل",
+                    "latin": "wSel",
+                    "role": "radical"
+                  },
+                  {
+                    "arabe": "ت",
+                    "latin": "t",
+                    "role": "suffixe"
+                  }
+                ],
+                "glose": "je suis arrivé",
+                "francais_indices": [
+                  1,
+                  2,
+                  3,
+                  4
+                ]
+              }
+            ]
+          },
+          "suivant": "origine"
+        },
+        {
+          "phrase": {
+            "arabe": "سمح ليا، ما فهمتش.",
+            "latin": "sme7 liya, ma fhemtch.",
+            "francais": "Pardon, je n’ai pas compris.",
+            "audio": null,
+            "segments": [
+              {
+                "arabe": "سمح ليا",
+                "latin": "sme7 liya",
+                "mot_id": null,
+                "nature": "expression",
+                "glose": "pardon, à un homme",
+                "francais_indices": [
+                  0
+                ]
+              },
+              {
+                "arabe": "ما فهمتش",
+                "latin": "ma fhemtch",
+                "mot_id": "a2-29-fhem",
+                "nature": "verbe",
+                "glose": "je n’ai pas compris",
+                "francais_indices": [
+                  1,
+                  2,
+                  3,
+                  4,
+                  5
+                ]
+              }
+            ]
+          },
+          "suivant": "repete"
+        }
+      ],
+      "fin": null
+    },
+    {
+      "id": "repete",
+      "personnage": "La dame",
+      "replique": {
+        "arabe": "ماشي مشكل! واش يلاه جيتي؟",
+        "latin": "machi mouchkil! wach yallah jiti?",
+        "francais": "Pas de problème ! Est-ce que tu viens d’arriver ?",
+        "audio": null,
+        "segments": [
+          {
+            "arabe": "ماشي",
+            "latin": "machi",
+            "mot_id": "a1-01-machi",
+            "nature": "negation",
+            "glose": "ne… pas",
+            "francais_indices": [
+              0,
+              1
+            ]
+          },
+          {
+            "arabe": "مشكل",
+            "latin": "mouchkil",
+            "mot_id": "a1-14-mouchkil",
+            "nature": "nom",
+            "glose": "problème",
+            "francais_indices": [
+              2
+            ]
+          },
+          {
+            "arabe": "واش",
+            "latin": "wach",
+            "mot_id": "a1-01-wach",
+            "nature": "interrogatif",
+            "glose": "est-ce que",
+            "francais_indices": [
+              3,
+              4
+            ]
+          },
+          {
+            "arabe": "يلاه",
+            "latin": "yallah",
+            "mot_id": null,
+            "nature": "adverbe",
+            "glose": "à peine, juste",
+            "francais_indices": [
+              5,
+              6,
+              7,
+              8
+            ]
+          },
+          {
+            "arabe": "جيتي",
+            "latin": "jiti",
+            "mot_id": "a1-05-ja",
+            "nature": "verbe",
+            "glose": "venir, avec « tu », passé",
+            "francais_indices": [
+              5,
+              6,
+              7,
+              8
+            ]
+          }
+        ]
+      },
+      "choix": [
+        {
+          "phrase": {
+            "arabe": "إيه، يلاه جيت!",
+            "latin": "iyeh, yallah jit!",
+            "francais": "Oui, je viens d’arriver !",
+            "audio": null,
+            "segments": [
+              {
+                "arabe": "إيه",
+                "latin": "iyeh",
+                "mot_id": "a1-01-iyeh",
+                "nature": "expression",
+                "glose": "oui",
+                "francais_indices": [
+                  0
+                ]
+              },
+              {
+                "arabe": "يلاه",
+                "latin": "yallah",
+                "mot_id": null,
+                "nature": "adverbe",
+                "glose": "à peine, juste",
+                "francais_indices": [
+                  1,
+                  2,
+                  3,
+                  4
+                ]
+              },
+              {
+                "arabe": "جيت",
+                "latin": "jit",
+                "mot_id": "a1-05-ja",
+                "nature": "verbe",
+                "parties": [
+                  {
+                    "arabe": "جي",
+                    "latin": "ji",
+                    "role": "radical"
+                  },
+                  {
+                    "arabe": "ت",
+                    "latin": "t",
+                    "role": "suffixe"
+                  }
+                ],
+                "glose": "je suis venu",
+                "francais_indices": [
+                  1,
+                  2,
+                  3,
+                  4
+                ]
+              }
+            ]
+          },
+          "suivant": "origine"
+        },
+        {
+          "phrase": {
+            "arabe": "يلاه!",
+            "latin": "yallah!",
+            "francais": "Allons-y !",
+            "audio": null,
+            "segments": [
+              {
+                "arabe": "يلاه",
+                "latin": "yallah",
+                "mot_id": "a1-13-yallah",
+                "nature": "expression",
+                "glose": "allons-y, allez",
+                "francais_indices": [
+                  0
+                ]
+              }
+            ]
+          },
+          "suivant": "fin-froide"
+        }
+      ],
+      "fin": null
+    },
+    {
+      "id": "origine",
+      "personnage": "La dame",
+      "replique": {
+        "arabe": "مرحبا بيك! نتا برّاني، ياك؟ كتهضر الدارجة مزيان!",
+        "latin": "mer7ba bik! nta berrani, yak? kathDer ddarija mezyan!",
+        "francais": "Bienvenue ! Tu n’es pas d’ici, n’est-ce pas ? Tu parles bien la darija !",
+        "audio": null,
+        "segments": [
+          {
+            "arabe": "مرحبا",
+            "latin": "mer7ba",
+            "mot_id": null,
+            "nature": "expression",
+            "glose": "bienvenue",
+            "francais_indices": [
+              0
+            ]
+          },
+          {
+            "arabe": "بيك",
+            "latin": "bik",
+            "mot_id": null,
+            "nature": "preposition",
+            "parties": [
+              {
+                "latin": "b",
+                "arabe": "ب",
+                "role": "preposition",
+                "nature": "preposition"
+              },
+              {
+                "latin": "ik",
+                "arabe": "يك",
+                "role": "pronom",
+                "nature": "pronom"
+              }
+            ],
+            "glose": "de toi, avec toi",
+            "francais_indices": [
+              0
+            ]
+          },
+          {
+            "arabe": "نتا",
+            "latin": "nta",
+            "mot_id": "a1-01-nta",
+            "nature": "pronom",
+            "glose": "toi, à un homme",
+            "francais_indices": [
+              1
+            ]
+          },
+          {
+            "arabe": "برّاني",
+            "latin": "berrani",
+            "mot_id": "a2-36-berrani",
+            "nature": "adjectif",
+            "glose": "étranger, d’ailleurs",
+            "francais_indices": [
+              2,
+              3,
+              4,
+              5,
+              6
+            ]
+          },
+          {
+            "arabe": "ياك",
+            "latin": "yak",
+            "mot_id": "a2-36-yak",
+            "nature": "expression",
+            "glose": "n’est-ce pas",
+            "francais_indices": [
+              7,
+              8,
+              9
+            ]
+          },
+          {
+            "arabe": "كتهضر",
+            "latin": "kathDer",
+            "mot_id": "a1-01-hder",
+            "nature": "verbe",
+            "parties": [
+              {
+                "arabe": "كت",
+                "latin": "kat",
+                "role": "prefixe"
+              },
+              {
+                "arabe": "هضر",
+                "latin": "hDer",
+                "role": "radical"
+              }
+            ],
+            "glose": "tu parles",
+            "francais_indices": [
+              10,
+              11
+            ]
+          },
+          {
+            "arabe": "الدارجة",
+            "latin": "ddarija",
+            "mot_id": "a1-01-darija",
+            "nature": "nom",
+            "parties": [
+              {
+                "arabe": "ال",
+                "latin": "d",
+                "role": "article"
+              },
+              {
+                "arabe": "دارجة",
+                "latin": "darija",
+                "role": "radical"
+              }
+            ],
+            "glose": "la darija",
+            "francais_indices": [
+              13,
+              14
+            ]
+          },
+          {
+            "arabe": "مزيان",
+            "latin": "mezyan",
+            "mot_id": "a1-01-mezyan",
+            "nature": "adverbe",
+            "glose": "bien",
+            "francais_indices": [
+              12
+            ]
+          }
+        ]
+      },
+      "choix": [
+        {
+          "phrase": {
+            "arabe": "إيه، ولّيت كنهضر شوية بشوية.",
+            "latin": "iyeh, wellit kanhDer chwiya bchwiya.",
+            "francais": "Oui, je me suis mis à parler petit à petit.",
+            "audio": null,
+            "segments": [
+              {
+                "arabe": "إيه",
+                "latin": "iyeh",
+                "mot_id": "a1-01-iyeh",
+                "nature": "expression",
+                "glose": "oui",
+                "francais_indices": [
+                  0
+                ]
+              },
+              {
+                "arabe": "ولّيت",
+                "latin": "wellit",
+                "mot_id": "a2-36-wella",
+                "nature": "verbe",
+                "glose": "je suis devenu",
+                "francais_indices": [
+                  1,
+                  2,
+                  3,
+                  4,
+                  5,
+                  6
+                ]
+              },
+              {
+                "arabe": "كنهضر",
+                "latin": "kanhDer",
+                "mot_id": "a1-01-hder",
+                "nature": "verbe",
+                "parties": [
+                  {
+                    "arabe": "كن",
+                    "latin": "kan",
+                    "role": "prefixe"
+                  },
+                  {
+                    "arabe": "هضر",
+                    "latin": "hDer",
+                    "role": "radical"
+                  }
+                ],
+                "glose": "je parle",
+                "francais_indices": [
+                  1,
+                  2,
+                  3,
+                  4,
+                  5,
+                  6
+                ]
+              },
+              {
+                "arabe": "شوية بشوية",
+                "latin": "chwiya bchwiya",
+                "mot_id": "a2-36-chwiya-bchwiya",
+                "nature": "expression",
+                "glose": "petit à petit",
+                "francais_indices": [
+                  7,
+                  8,
+                  9
+                ]
+              }
+            ]
+          },
+          "suivant": "aide"
+        },
+        {
+          "phrase": {
+            "arabe": "شكرا! ما بقيتش كنخاف نهضر.",
+            "latin": "choukran! ma b9itch kan5af nhDer.",
+            "francais": "Merci ! Je n’ai plus peur de parler.",
+            "audio": null,
+            "segments": [
+              {
+                "arabe": "شكرا",
+                "latin": "choukran",
+                "mot_id": "a1-01-choukran",
+                "nature": "expression",
+                "glose": "merci",
+                "francais_indices": [
+                  0
+                ]
+              },
+              {
+                "arabe": "ما بقيتش",
+                "latin": "ma b9itch",
+                "mot_id": "a2-36-ma-b9itch",
+                "nature": "verbe",
+                "glose": "je ne… plus",
+                "francais_indices": [
+                  1,
+                  2,
+                  3,
+                  4,
+                  5
+                ]
+              },
+              {
+                "arabe": "كنخاف",
+                "latin": "kan5af",
+                "mot_id": null,
+                "nature": "verbe",
+                "parties": [
+                  {
+                    "arabe": "كن",
+                    "latin": "kan",
+                    "role": "prefixe"
+                  },
+                  {
+                    "arabe": "خاف",
+                    "latin": "5af",
+                    "role": "radical"
+                  }
+                ],
+                "glose": "j’ai peur",
+                "francais_indices": [
+                  1,
+                  2,
+                  3,
+                  4,
+                  5
+                ]
+              },
+              {
+                "arabe": "نهضر",
+                "latin": "nhDer",
+                "mot_id": "a1-01-hder",
+                "nature": "verbe",
+                "parties": [
+                  {
+                    "latin": "n",
+                    "arabe": "ن",
+                    "role": "prefixe"
+                  },
+                  {
+                    "latin": "hDer",
+                    "arabe": "هضر",
+                    "role": "radical"
+                  }
+                ],
+                "glose": "parler, avec « je »",
+                "francais_indices": [
+                  6,
+                  7
+                ]
+              }
+            ]
+          },
+          "suivant": "aide"
+        },
+        {
+          "phrase": {
+            "arabe": "والو.",
+            "latin": "walou.",
+            "francais": "Rien.",
+            "audio": null,
+            "segments": [
+              {
+                "arabe": "والو",
+                "latin": "walou",
+                "mot_id": "a1-15-walou",
+                "nature": "pronom",
+                "glose": "rien",
+                "francais_indices": [
+                  0
+                ]
+              }
+            ]
+          },
+          "suivant": "fin-froide"
+        }
+      ],
+      "fin": null
+    },
+    {
+      "id": "aide",
+      "personnage": "La dame",
+      "replique": {
+        "arabe": "تبارك الله عليك! فين غادي دابا؟",
+        "latin": "tbarkellah 3lik! fin ghadi daba?",
+        "francais": "Bravo ! Où vas-tu maintenant ?",
+        "audio": null,
+        "segments": [
+          {
+            "arabe": "تبارك الله عليك",
+            "latin": "tbarkellah 3lik",
+            "mot_id": null,
+            "nature": "expression",
+            "glose": "bravo",
+            "francais_indices": [
+              0
+            ]
+          },
+          {
+            "arabe": "فين",
+            "latin": "fin",
+            "mot_id": "a1-02-fin",
+            "nature": "interrogatif",
+            "glose": "où",
+            "francais_indices": [
+              1
+            ]
+          },
+          {
+            "arabe": "غادي",
+            "latin": "ghadi",
+            "mot_id": null,
+            "nature": "verbe",
+            "glose": "marque le futur",
+            "francais_indices": [
+              2
+            ]
+          },
+          {
+            "arabe": "دابا",
+            "latin": "daba",
+            "mot_id": "a1-02-daba",
+            "nature": "adverbe",
+            "glose": "maintenant",
+            "francais_indices": [
+              3
+            ]
+          }
+        ]
+      },
+      "choix": [
+        {
+          "phrase": {
+            "arabe": "غادي ل القصبة، بغيت ندير شي دويرة.",
+            "latin": "ghadi l l9eSba, bghit ndir chi dwira.",
+            "francais": "Je vais à la casbah, je veux faire une balade.",
+            "audio": null,
+            "segments": [
+              {
+                "arabe": "غادي",
+                "latin": "ghadi",
+                "mot_id": null,
+                "nature": "verbe",
+                "glose": "marque le futur",
+                "francais_indices": [
+                  0,
+                  1
+                ]
+              },
+              {
+                "arabe": "ل",
+                "latin": "l",
+                "mot_id": null,
+                "nature": "preposition",
+                "glose": "à",
+                "francais_indices": [
+                  2
+                ]
+              },
+              {
+                "arabe": "القصبة",
+                "latin": "l9eSba",
+                "mot_id": "a2-36-9esba",
+                "nature": "nom",
+                "parties": [
+                  {
+                    "latin": "l",
+                    "arabe": "ال",
+                    "role": "article",
+                    "nature": "article"
+                  },
+                  {
+                    "latin": "9eSba",
+                    "arabe": "قصبة",
+                    "role": "radical"
+                  }
+                ],
+                "glose": "la casbah",
+                "francais_indices": [
+                  3,
+                  4
+                ]
+              },
+              {
+                "arabe": "بغيت",
+                "latin": "bghit",
+                "mot_id": "a1-03-bgha",
+                "nature": "verbe",
+                "parties": [
+                  {
+                    "arabe": "بغي",
+                    "latin": "bghi",
+                    "role": "radical"
+                  },
+                  {
+                    "arabe": "ت",
+                    "latin": "t",
+                    "role": "suffixe"
+                  }
+                ],
+                "glose": "je veux",
+                "francais_indices": [
+                  5,
+                  6
+                ]
+              },
+              {
+                "arabe": "ندير",
+                "latin": "ndir",
+                "mot_id": "a1-01-dar",
+                "nature": "verbe",
+                "glose": "faire, avec « je »",
+                "francais_indices": [
+                  7
+                ]
+              },
+              {
+                "arabe": "شي",
+                "latin": "chi",
+                "mot_id": null,
+                "nature": "article",
+                "glose": "un certain, du",
+                "francais_indices": [
+                  8
+                ]
+              },
+              {
+                "arabe": "دويرة",
+                "latin": "dwira",
+                "mot_id": "a2-36-dwira",
+                "nature": "nom",
+                "glose": "petit tour",
+                "francais_indices": [
+                  9
+                ]
+              }
+            ]
+          },
+          "suivant": "fin-ok"
+        },
+        {
+          "phrase": {
+            "arabe": "غادي نشوف الصومعة.",
+            "latin": "ghadi nchouf SSoum3a.",
+            "francais": "Je vais voir la tour.",
+            "audio": null,
+            "segments": [
+              {
+                "arabe": "غادي",
+                "latin": "ghadi",
+                "mot_id": null,
+                "nature": "verbe",
+                "glose": "marque le futur",
+                "francais_indices": [
+                  0,
+                  1
+                ]
+              },
+              {
+                "arabe": "نشوف",
+                "latin": "nchouf",
+                "mot_id": "a1-02-chaf",
+                "nature": "verbe",
+                "parties": [
+                  {
+                    "arabe": "ن",
+                    "latin": "n",
+                    "role": "prefixe"
+                  },
+                  {
+                    "arabe": "شوف",
+                    "latin": "chouf",
+                    "role": "radical"
+                  }
+                ],
+                "glose": "voir, avec « je »",
+                "francais_indices": [
+                  2
+                ]
+              },
+              {
+                "arabe": "الصومعة",
+                "latin": "SSoum3a",
+                "mot_id": "a2-36-soum3a",
+                "nature": "nom",
+                "parties": [
+                  {
+                    "latin": "S",
+                    "arabe": "ال",
+                    "role": "article",
+                    "nature": "article"
+                  },
+                  {
+                    "latin": "Soum3a",
+                    "arabe": "صومعة",
+                    "role": "radical"
+                  }
+                ],
+                "glose": "le minaret, la tour",
+                "francais_indices": [
+                  3,
+                  4
+                ]
+              }
+            ]
+          },
+          "suivant": "fin-ok"
+        }
+      ],
+      "fin": null
+    },
+    {
+      "id": "fin-ok",
+      "personnage": "La dame",
+      "replique": {
+        "arabe": "مزيان! تهلّا فراسك، أ ولدي!",
+        "latin": "mezyan! thella f rasek, a weldi!",
+        "francais": "Bien ! Prends soin de toi, mon garçon !",
+        "audio": null,
+        "segments": [
+          {
+            "arabe": "مزيان",
+            "latin": "mezyan",
+            "mot_id": "a1-01-mezyan",
+            "nature": "adverbe",
+            "glose": "bien",
+            "francais_indices": [
+              0
+            ]
+          },
+          {
+            "arabe": "تهلّا فراسك",
+            "latin": "thella f rasek",
+            "mot_id": "a2-36-thella-f-rasek",
+            "nature": "expression",
+            "glose": "prends soin de toi",
+            "francais_indices": [
+              1,
+              2,
+              3,
+              4
+            ]
+          },
+          {
+            "arabe": "أ",
+            "latin": "a",
+            "mot_id": null,
+            "nature": "expression",
+            "glose": "ô, pour appeler",
+            "francais_indices": [
+              5,
+              6
+            ]
+          },
+          {
+            "arabe": "ولدي",
+            "latin": "weldi",
+            "mot_id": "a1-02-weld",
+            "nature": "nom",
+            "parties": [
+              {
+                "arabe": "ولد",
+                "latin": "weld",
+                "role": "radical"
+              },
+              {
+                "arabe": "ي",
+                "latin": "i",
+                "nature": "pronom",
+                "role": "pronom"
+              }
+            ],
+            "glose": "mon fils",
+            "francais_indices": [
+              5,
+              6
+            ]
+          }
+        ]
+      },
+      "choix": [],
+      "fin": {
+        "type": "reussie",
+        "explication": "Tu as tenu toute la conversation en darija, sans passer au français."
+      }
+    },
+    {
+      "id": "fin-froide",
+      "personnage": "La dame",
+      "replique": {
+        "arabe": "واخا… بسلامة.",
+        "latin": "wa5a… bslama.",
+        "francais": "D’accord… Au revoir.",
+        "audio": null,
+        "segments": [
+          {
+            "arabe": "واخا",
+            "latin": "wa5a",
+            "mot_id": "a1-03-wa5a",
+            "nature": "expression",
+            "glose": "d’accord",
+            "francais_indices": [
+              0,
+              1
+            ]
+          },
+          {
+            "arabe": "بسلامة",
+            "latin": "bslama",
+            "mot_id": "a1-01-bslama",
+            "nature": "expression",
+            "glose": "au revoir",
+            "francais_indices": [
+              2,
+              3
+            ]
+          }
+        ]
+      },
+      "choix": [],
+      "fin": {
+        "type": "maladroite",
+        "explication": "La dame n’a pas compris ta réponse. Essaie : « iyeh, yallah wSelt » ou « wellit kanhDer chwiya bchwiya »."
+      }
+    }
+  ],
+  "source": {
+    "type": "modele",
+    "ref": null
+  },
+  "doute": null,
+  "review_status": "a_relire"
+}
