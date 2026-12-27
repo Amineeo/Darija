@@ -116,13 +116,13 @@
   - l'ouverture d'une séance relisait l'historique une fois par élément connu ; une seule lecture suffit, avec le même résultat ;
   - la fabrication des exercices refaisait trois calculs à chaque élément ; ils sont gardés en mémoire, 41 423 exercices comparés avant et après, tous identiques. Deux tests dépassaient 30 secondes à cause de cette lenteur : à surveiller quand le contenu grandira ;
   - `scripts/parcours.ts` attend 20 secondes au lieu de 5, car quatre écrans se jouent à la fois ; en échange, il signale tout calcul de l'application qui fige l'écran plus de 2,5 secondes.
-- Unités A2 31 « Le sport » (30 mots, verbes `rbe7`, `5ser`) et 32 « Les fêtes » (30 mots, verbes `3Ta`, `zar`), écrites le 27 décembre 2026 sur la branche `claude/busy-heisenberg-v5bwg7`, **pas encore fusionnées** :
+- Unités A2 31 « Le sport » (30 mots, verbes `rbe7`, `5ser`) et 32 « Les fêtes » (30 mots, verbes `3Ta`, `zar`), écrites, fusionnées et en ligne le 27 décembre 2026, avec l'accord de l'utilisateur :
   - chacune : 3 fiches, 5 leçons, 54 exercices, dialogue, texte, mise en situation ; 41 et 48 enregistrements réels ;
   - contenu et exercices contrôlés par `relecteur-darija` ; corrections faites, non relues une seconde fois ; phrases d'écoute seulement comparées à une transcription automatique ; choix dans `docs/DECISIONS.md` ;
   - `npm run parcours` joué en entier sur chacune, l'une après l'autre, puis `npm run parcours:suivi` avec 32 unités : aucun défaut mesuré.
 
 ## Reste
-- Phase 9 seulement si l'utilisateur la demande. Unités A2 31 et 32 : accord de l'utilisateur attendu avant la fusion. Contenu suivant : les unités A2 33 et 34, pas encore demandées.
+- Phase 9 seulement si l'utilisateur la demande. Contenu suivant : les unités A2 33 et 34, pas encore demandées ; accord avant chaque fusion.
 - Plan accepté le 26 décembre 2026, deux unités à la fois, accord avant chaque fusion : 13 « Le temps qu'il fait » (sortir, tomber), 14 « Le téléphone » (appeler, envoyer), 15 « Goûts et envies » (préférer, jouer), 16 « Bilan A1 » (monter, arriver ; une vingtaine de mots nouveaux, trajet Chefchaouen-Casablanca).
 - Textes sans enregistrement : `docs/AUDIO_MANQUANT.md`. Surtout les dialogues, les textes et les phrases de leçon.
 
