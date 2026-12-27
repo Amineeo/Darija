@@ -1,0 +1,1783 @@
+{
+  "id": "a2-19-situation",
+  "titre": "Le tapis rouge",
+  "mission": "Tu veux un tapis, et tu as 400 dirhams au plus. Compare, propose ton prix, puis achète ou pars poliment.",
+  "depart": "debut",
+  "noeuds": [
+    {
+      "id": "debut",
+      "personnage": "Driss",
+      "replique": {
+        "arabe": "مرحبا! شنو بغيتي؟ عندنا زرابي زوينين.",
+        "latin": "mer7ba! chnou bghiti? 3endna zrabi zwinin.",
+        "francais": "Bienvenue ! Que veux-tu ? Nous avons de beaux tapis.",
+        "audio": null,
+        "segments": [
+          {
+            "arabe": "مرحبا",
+            "latin": "mer7ba",
+            "mot_id": null,
+            "nature": "expression",
+            "glose": "bienvenue",
+            "francais_indices": [
+              0
+            ]
+          },
+          {
+            "arabe": "شنو",
+            "latin": "chnou",
+            "mot_id": "a1-01-chnou",
+            "nature": "interrogatif",
+            "glose": "quoi",
+            "francais_indices": [
+              1
+            ]
+          },
+          {
+            "arabe": "بغيتي",
+            "latin": "bghiti",
+            "mot_id": "a1-03-bgha",
+            "nature": "verbe",
+            "parties": [
+              {
+                "latin": "bghi",
+                "arabe": "بغي",
+                "role": "radical"
+              },
+              {
+                "latin": "ti",
+                "arabe": "تي",
+                "role": "suffixe"
+              }
+            ],
+            "glose": "tu veux",
+            "francais_indices": [
+              2
+            ]
+          },
+          {
+            "arabe": "عندنا",
+            "latin": "3endna",
+            "mot_id": "a1-02-3endi",
+            "nature": "expression",
+            "parties": [
+              {
+                "latin": "3end",
+                "arabe": "عند",
+                "role": "radical"
+              },
+              {
+                "latin": "na",
+                "arabe": "نا",
+                "role": "pronom"
+              }
+            ],
+            "glose": "nous avons",
+            "francais_indices": [
+              3,
+              4
+            ]
+          },
+          {
+            "arabe": "زرابي",
+            "latin": "zrabi",
+            "mot_id": "a2-19-zerbiya",
+            "nature": "nom",
+            "glose": "tapis, au pluriel",
+            "francais_indices": [
+              7
+            ]
+          },
+          {
+            "arabe": "زوينين",
+            "latin": "zwinin",
+            "mot_id": "a1-11-zwin",
+            "nature": "adjectif",
+            "parties": [
+              {
+                "latin": "zwin",
+                "arabe": "زوين",
+                "role": "radical"
+              },
+              {
+                "latin": "in",
+                "arabe": "ين",
+                "role": "suffixe"
+              }
+            ],
+            "glose": "beaux",
+            "francais_indices": [
+              5,
+              6
+            ]
+          }
+        ]
+      },
+      "choix": [
+        {
+          "phrase": {
+            "arabe": "سلام! بغيت زربية صغيرة، عافاك.",
+            "latin": "salam! bghit zerbiya Sghira, 3afak.",
+            "francais": "Bonjour ! Je voudrais un petit tapis, s’il te plaît.",
+            "audio": null,
+            "segments": [
+              {
+                "arabe": "سلام",
+                "latin": "salam",
+                "mot_id": "a1-01-salam",
+                "nature": "expression",
+                "glose": "salut",
+                "francais_indices": [
+                  0
+                ]
+              },
+              {
+                "arabe": "بغيت",
+                "latin": "bghit",
+                "mot_id": "a1-03-bgha",
+                "nature": "verbe",
+                "parties": [
+                  {
+                    "latin": "bghi",
+                    "arabe": "بغي",
+                    "role": "radical"
+                  },
+                  {
+                    "latin": "t",
+                    "arabe": "ت",
+                    "role": "suffixe"
+                  }
+                ],
+                "glose": "je veux",
+                "francais_indices": [
+                  1,
+                  2
+                ]
+              },
+              {
+                "arabe": "زربية",
+                "latin": "zerbiya",
+                "mot_id": "a2-19-zerbiya",
+                "nature": "nom",
+                "glose": "tapis",
+                "francais_indices": [
+                  3,
+                  5
+                ]
+              },
+              {
+                "arabe": "صغيرة",
+                "latin": "Sghira",
+                "mot_id": "a1-02-sghir",
+                "nature": "adjectif",
+                "parties": [
+                  {
+                    "latin": "Sghir",
+                    "arabe": "صغير",
+                    "role": "radical"
+                  },
+                  {
+                    "latin": "a",
+                    "arabe": "ة",
+                    "role": "suffixe"
+                  }
+                ],
+                "glose": "petite, jeune",
+                "francais_indices": [
+                  4
+                ]
+              },
+              {
+                "arabe": "عافاك",
+                "latin": "3afak",
+                "mot_id": "a1-03-3afak",
+                "nature": "expression",
+                "glose": "s’il te plaît",
+                "francais_indices": [
+                  6,
+                  7,
+                  8,
+                  9
+                ]
+              }
+            ]
+          },
+          "suivant": "montre"
+        },
+        {
+          "phrase": {
+            "arabe": "شكرا، غير كنشوف.",
+            "latin": "choukran, ghir kanchouf.",
+            "francais": "Merci, je regarde seulement.",
+            "audio": null,
+            "segments": [
+              {
+                "arabe": "شكرا",
+                "latin": "choukran",
+                "mot_id": "a1-01-choukran",
+                "nature": "expression",
+                "glose": "merci",
+                "francais_indices": [
+                  0
+                ]
+              },
+              {
+                "arabe": "غير كنشوف",
+                "latin": "ghir kanchouf",
+                "mot_id": "a2-19-ghir-kanchouf",
+                "nature": "expression",
+                "glose": "je regarde seulement",
+                "francais_indices": [
+                  1,
+                  2,
+                  3
+                ]
+              }
+            ]
+          },
+          "suivant": "regarde"
+        },
+        {
+          "phrase": {
+            "arabe": "بشحال هادي؟",
+            "latin": "bch7al hadi?",
+            "francais": "Combien coûte celui-ci ?",
+            "audio": null,
+            "segments": [
+              {
+                "arabe": "بشحال",
+                "latin": "bch7al",
+                "mot_id": "a1-04-bch7al",
+                "nature": "interrogatif",
+                "parties": [
+                  {
+                    "latin": "b",
+                    "arabe": "ب",
+                    "role": "preposition"
+                  },
+                  {
+                    "latin": "ch7al",
+                    "arabe": "شحال",
+                    "role": "radical"
+                  }
+                ],
+                "glose": "à combien",
+                "francais_indices": [
+                  0,
+                  1
+                ]
+              },
+              {
+                "arabe": "هادي",
+                "latin": "hadi",
+                "mot_id": "a1-02-hadi",
+                "nature": "pronom",
+                "glose": "celle-ci, c’est",
+                "francais_indices": [
+                  2
+                ]
+              }
+            ]
+          },
+          "suivant": "prix"
+        }
+      ],
+      "fin": null
+    },
+    {
+      "id": "regarde",
+      "personnage": "Driss",
+      "replique": {
+        "arabe": "مرحبا، شوف مزيان! كاينة الحمرا، و كاينة الزرقا. إينا واحدة عجباتك؟",
+        "latin": "mer7ba, chouf mezyan! kayna l7emra, w kayna zzer9a. ina wa7da 3ejbatek?",
+        "francais": "Bienvenue, regarde bien ! Il y a le rouge, et il y a le bleu. Lequel t’a plu ?",
+        "audio": null,
+        "segments": [
+          {
+            "arabe": "مرحبا",
+            "latin": "mer7ba",
+            "mot_id": null,
+            "nature": "expression",
+            "glose": "bienvenue",
+            "francais_indices": [
+              0
+            ]
+          },
+          {
+            "arabe": "شوف",
+            "latin": "chouf",
+            "mot_id": "a1-02-chaf",
+            "nature": "verbe",
+            "parties": [
+              {
+                "latin": "chouf",
+                "arabe": "شوف",
+                "role": "radical"
+              }
+            ],
+            "glose": "regarde",
+            "francais_indices": [
+              1
+            ]
+          },
+          {
+            "arabe": "مزيان",
+            "latin": "mezyan",
+            "mot_id": "a1-01-mezyan",
+            "nature": "adverbe",
+            "glose": "bien",
+            "francais_indices": [
+              2
+            ]
+          },
+          {
+            "arabe": "كاينة",
+            "latin": "kayna",
+            "mot_id": "a1-07-kayn",
+            "nature": "expression",
+            "glose": "il y a, pour un nom féminin",
+            "francais_indices": [
+              3,
+              4,
+              5
+            ]
+          },
+          {
+            "arabe": "الحمرا",
+            "latin": "l7emra",
+            "mot_id": "a1-11-7mer",
+            "nature": "adjectif",
+            "parties": [
+              {
+                "latin": "l",
+                "arabe": "ال",
+                "role": "article"
+              },
+              {
+                "latin": "7emra",
+                "arabe": "حمرا",
+                "role": "radical"
+              }
+            ],
+            "glose": "la rouge",
+            "francais_indices": [
+              6,
+              7
+            ]
+          },
+          {
+            "arabe": "و",
+            "latin": "w",
+            "mot_id": "a1-01-w",
+            "nature": "connecteur",
+            "glose": "et",
+            "francais_indices": [
+              8
+            ]
+          },
+          {
+            "arabe": "كاينة",
+            "latin": "kayna",
+            "mot_id": "a1-07-kayn",
+            "nature": "expression",
+            "glose": "il y a, pour un nom féminin",
+            "francais_indices": [
+              9,
+              10,
+              11
+            ]
+          },
+          {
+            "arabe": "الزرقا",
+            "latin": "zzer9a",
+            "mot_id": "a1-11-zre9",
+            "nature": "adjectif",
+            "parties": [
+              {
+                "latin": "z",
+                "arabe": "ال",
+                "role": "article"
+              },
+              {
+                "latin": "zer9a",
+                "arabe": "زرقا",
+                "role": "radical"
+              }
+            ],
+            "glose": "la bleue",
+            "francais_indices": [
+              12,
+              13
+            ]
+          },
+          {
+            "arabe": "إينا واحدة",
+            "latin": "ina wa7da",
+            "mot_id": "a2-19-ina-wa7ed",
+            "nature": "interrogatif",
+            "glose": "laquelle ?",
+            "francais_indices": [
+              14
+            ]
+          },
+          {
+            "arabe": "عجباتك",
+            "latin": "3ejbatek",
+            "mot_id": null,
+            "nature": "verbe",
+            "parties": [
+              {
+                "latin": "3ejbat",
+                "arabe": "عجبات",
+                "role": "radical"
+              },
+              {
+                "latin": "ek",
+                "arabe": "ك",
+                "role": "pronom",
+                "nature": "pronom"
+              }
+            ],
+            "glose": "elle t’a plu",
+            "francais_indices": [
+              15,
+              16,
+              17
+            ]
+          }
+        ]
+      },
+      "choix": [
+        {
+          "phrase": {
+            "arabe": "الحمرا زوينة. بشحال؟",
+            "latin": "l7emra zwina. bch7al?",
+            "francais": "Le rouge est beau. Combien ?",
+            "audio": null,
+            "segments": [
+              {
+                "arabe": "الحمرا",
+                "latin": "l7emra",
+                "mot_id": "a1-11-7mer",
+                "nature": "adjectif",
+                "parties": [
+                  {
+                    "latin": "l",
+                    "arabe": "ال",
+                    "role": "article"
+                  },
+                  {
+                    "latin": "7emra",
+                    "arabe": "حمرا",
+                    "role": "radical"
+                  }
+                ],
+                "glose": "la rouge",
+                "francais_indices": [
+                  0,
+                  1
+                ]
+              },
+              {
+                "arabe": "زوينة",
+                "latin": "zwina",
+                "mot_id": "a1-11-zwin",
+                "nature": "adjectif",
+                "parties": [
+                  {
+                    "latin": "zwin",
+                    "arabe": "زوين",
+                    "role": "radical"
+                  },
+                  {
+                    "latin": "a",
+                    "arabe": "ة",
+                    "role": "suffixe"
+                  }
+                ],
+                "glose": "belle",
+                "francais_indices": [
+                  2,
+                  3
+                ]
+              },
+              {
+                "arabe": "بشحال",
+                "latin": "bch7al",
+                "mot_id": "a1-04-bch7al",
+                "nature": "interrogatif",
+                "parties": [
+                  {
+                    "latin": "b",
+                    "arabe": "ب",
+                    "role": "preposition"
+                  },
+                  {
+                    "latin": "ch7al",
+                    "arabe": "شحال",
+                    "role": "radical"
+                  }
+                ],
+                "glose": "à combien",
+                "francais_indices": [
+                  4
+                ]
+              }
+            ]
+          },
+          "suivant": "prix"
+        },
+        {
+          "phrase": {
+            "arabe": "شنو الفرق بين هادي و هاديك؟",
+            "latin": "chnou lfer9 bin hadi w hadik?",
+            "francais": "Quelle est la différence entre celui-ci et celui-là ?",
+            "audio": null,
+            "segments": [
+              {
+                "arabe": "شنو",
+                "latin": "chnou",
+                "mot_id": "a1-01-chnou",
+                "nature": "interrogatif",
+                "glose": "quoi",
+                "francais_indices": [
+                  0,
+                  1
+                ]
+              },
+              {
+                "arabe": "الفرق",
+                "latin": "lfer9",
+                "mot_id": "a2-19-fer9",
+                "nature": "nom",
+                "parties": [
+                  {
+                    "latin": "l",
+                    "arabe": "ال",
+                    "role": "article"
+                  },
+                  {
+                    "latin": "fer9",
+                    "arabe": "فرق",
+                    "role": "radical"
+                  }
+                ],
+                "glose": "la différence",
+                "francais_indices": [
+                  2,
+                  3
+                ]
+              },
+              {
+                "arabe": "بين",
+                "latin": "bin",
+                "mot_id": "a1-10-bin",
+                "nature": "preposition",
+                "glose": "entre",
+                "francais_indices": [
+                  4
+                ]
+              },
+              {
+                "arabe": "هادي",
+                "latin": "hadi",
+                "mot_id": "a1-02-hadi",
+                "nature": "pronom",
+                "glose": "celle-ci, c’est",
+                "francais_indices": [
+                  5
+                ]
+              },
+              {
+                "arabe": "و",
+                "latin": "w",
+                "mot_id": "a1-01-w",
+                "nature": "connecteur",
+                "glose": "et",
+                "francais_indices": [
+                  6
+                ]
+              },
+              {
+                "arabe": "هاديك",
+                "latin": "hadik",
+                "mot_id": "a2-19-hadak",
+                "nature": "pronom",
+                "glose": "celle-là",
+                "francais_indices": [
+                  7
+                ]
+              }
+            ]
+          },
+          "suivant": "montre"
+        }
+      ],
+      "fin": null
+    },
+    {
+      "id": "montre",
+      "personnage": "Driss",
+      "replique": {
+        "arabe": "هادي كبر، و هاديك خفيفة و رخص.",
+        "latin": "hadi kber, w hadik 5fifa w r5eS.",
+        "francais": "Celui-ci est plus grand, et celui-là est léger et moins cher.",
+        "audio": null,
+        "segments": [
+          {
+            "arabe": "هادي",
+            "latin": "hadi",
+            "mot_id": "a1-02-hadi",
+            "nature": "pronom",
+            "glose": "celle-ci, c’est",
+            "francais_indices": [
+              0
+            ]
+          },
+          {
+            "arabe": "كبر",
+            "latin": "kber",
+            "mot_id": "a2-19-kber",
+            "nature": "adjectif",
+            "glose": "plus grand",
+            "francais_indices": [
+              1,
+              2,
+              3
+            ]
+          },
+          {
+            "arabe": "و",
+            "latin": "w",
+            "mot_id": "a1-01-w",
+            "nature": "connecteur",
+            "glose": "et",
+            "francais_indices": [
+              4
+            ]
+          },
+          {
+            "arabe": "هاديك",
+            "latin": "hadik",
+            "mot_id": "a2-19-hadak",
+            "nature": "pronom",
+            "glose": "celle-là",
+            "francais_indices": [
+              5
+            ]
+          },
+          {
+            "arabe": "خفيفة",
+            "latin": "5fifa",
+            "mot_id": "a2-17-5fif",
+            "nature": "adjectif",
+            "parties": [
+              {
+                "latin": "5fif",
+                "arabe": "خفيف",
+                "role": "radical"
+              },
+              {
+                "latin": "a",
+                "arabe": "ة",
+                "role": "suffixe"
+              }
+            ],
+            "glose": "légère",
+            "francais_indices": [
+              6,
+              7
+            ]
+          },
+          {
+            "arabe": "و",
+            "latin": "w",
+            "mot_id": "a1-01-w",
+            "nature": "connecteur",
+            "glose": "et",
+            "francais_indices": [
+              8
+            ]
+          },
+          {
+            "arabe": "رخص",
+            "latin": "r5eS",
+            "mot_id": "a2-19-r5es",
+            "nature": "adjectif",
+            "glose": "moins cher",
+            "francais_indices": [
+              9,
+              10
+            ]
+          }
+        ]
+      },
+      "choix": [
+        {
+          "phrase": {
+            "arabe": "بغيت اللي رخص. بشحال؟",
+            "latin": "bghit lli r5eS. bch7al?",
+            "francais": "Je voudrais le moins cher. Combien ?",
+            "audio": null,
+            "segments": [
+              {
+                "arabe": "بغيت",
+                "latin": "bghit",
+                "mot_id": "a1-03-bgha",
+                "nature": "verbe",
+                "parties": [
+                  {
+                    "latin": "bghi",
+                    "arabe": "بغي",
+                    "role": "radical"
+                  },
+                  {
+                    "latin": "t",
+                    "arabe": "ت",
+                    "role": "suffixe"
+                  }
+                ],
+                "glose": "je veux",
+                "francais_indices": [
+                  0,
+                  1
+                ]
+              },
+              {
+                "arabe": "اللي رخص",
+                "latin": "lli r5eS",
+                "mot_id": "a2-19-r5es",
+                "nature": "adjectif",
+                "glose": "le moins cher : mot à mot, celui qui est plus…",
+                "francais_indices": [
+                  2,
+                  3,
+                  4
+                ]
+              },
+              {
+                "arabe": "بشحال",
+                "latin": "bch7al",
+                "mot_id": "a1-04-bch7al",
+                "nature": "interrogatif",
+                "parties": [
+                  {
+                    "latin": "b",
+                    "arabe": "ب",
+                    "role": "preposition"
+                  },
+                  {
+                    "latin": "ch7al",
+                    "arabe": "شحال",
+                    "role": "radical"
+                  }
+                ],
+                "glose": "à combien",
+                "francais_indices": [
+                  5
+                ]
+              }
+            ]
+          },
+          "suivant": "prix"
+        },
+        {
+          "phrase": {
+            "arabe": "هاديك حسن. بشحال؟",
+            "latin": "hadik 7sen. bch7al?",
+            "francais": "Celui-là est mieux. Combien ?",
+            "audio": null,
+            "segments": [
+              {
+                "arabe": "هاديك",
+                "latin": "hadik",
+                "mot_id": "a2-19-hadak",
+                "nature": "pronom",
+                "glose": "celle-là",
+                "francais_indices": [
+                  0
+                ]
+              },
+              {
+                "arabe": "حسن",
+                "latin": "7sen",
+                "mot_id": "a1-09-7sen",
+                "nature": "adverbe",
+                "glose": "mieux",
+                "francais_indices": [
+                  1,
+                  2
+                ]
+              },
+              {
+                "arabe": "بشحال",
+                "latin": "bch7al",
+                "mot_id": "a1-04-bch7al",
+                "nature": "interrogatif",
+                "parties": [
+                  {
+                    "latin": "b",
+                    "arabe": "ب",
+                    "role": "preposition"
+                  },
+                  {
+                    "latin": "ch7al",
+                    "arabe": "شحال",
+                    "role": "radical"
+                  }
+                ],
+                "glose": "à combien",
+                "francais_indices": [
+                  3
+                ]
+              }
+            ]
+          },
+          "suivant": "prix"
+        }
+      ],
+      "fin": null
+    },
+    {
+      "id": "prix",
+      "personnage": "Driss",
+      "replique": {
+        "arabe": "خمس ميّة درهم. الكاليتي مزيانة!",
+        "latin": "5ems mya derhem. lkalite mezyana!",
+        "francais": "Cinq cents dirhams. La qualité est bonne !",
+        "audio": null,
+        "segments": [
+          {
+            "arabe": "خمس ميّة",
+            "latin": "5ems mya",
+            "mot_id": "a2-19-mya",
+            "nature": "nombre",
+            "glose": "cinq cents",
+            "francais_indices": [
+              0,
+              1
+            ]
+          },
+          {
+            "arabe": "درهم",
+            "latin": "derhem",
+            "mot_id": "a1-03-derhem",
+            "nature": "nom",
+            "glose": "dirham",
+            "francais_indices": [
+              2
+            ]
+          },
+          {
+            "arabe": "الكاليتي",
+            "latin": "lkalite",
+            "mot_id": "a2-19-kalite",
+            "nature": "nom",
+            "parties": [
+              {
+                "latin": "l",
+                "arabe": "ال",
+                "role": "article"
+              },
+              {
+                "latin": "kalite",
+                "arabe": "كاليتي",
+                "role": "radical"
+              }
+            ],
+            "glose": "la qualité",
+            "francais_indices": [
+              3,
+              4
+            ]
+          },
+          {
+            "arabe": "مزيانة",
+            "latin": "mezyana",
+            "mot_id": "a1-01-mezyan",
+            "nature": "adjectif",
+            "parties": [
+              {
+                "latin": "mezyan",
+                "arabe": "مزيان",
+                "role": "radical"
+              },
+              {
+                "latin": "a",
+                "arabe": "ة",
+                "role": "suffixe"
+              }
+            ],
+            "glose": "bonne",
+            "francais_indices": [
+              5,
+              6
+            ]
+          }
+        ]
+      },
+      "choix": [
+        {
+          "phrase": {
+            "arabe": "بزّاف عليا. نعطيك تلت ميّة.",
+            "latin": "bezzaf 3liya. n3Tik telt mya.",
+            "francais": "C’est trop pour moi. Je te donne trois cents.",
+            "audio": null,
+            "segments": [
+              {
+                "arabe": "بزّاف عليا",
+                "latin": "bezzaf 3liya",
+                "mot_id": "a2-19-bezzaf-3liya",
+                "nature": "expression",
+                "glose": "c’est trop pour moi",
+                "francais_indices": [
+                  0,
+                  1,
+                  2,
+                  3,
+                  4
+                ]
+              },
+              {
+                "arabe": "نعطيك",
+                "latin": "n3Tik",
+                "mot_id": "a2-19-n3tik",
+                "nature": "verbe",
+                "parties": [
+                  {
+                    "latin": "n",
+                    "arabe": "ن",
+                    "role": "prefixe"
+                  },
+                  {
+                    "latin": "3Ti",
+                    "arabe": "عطي",
+                    "role": "radical"
+                  },
+                  {
+                    "latin": "k",
+                    "arabe": "ك",
+                    "role": "pronom",
+                    "nature": "pronom"
+                  }
+                ],
+                "glose": "je te donne",
+                "francais_indices": [
+                  5,
+                  6,
+                  7
+                ]
+              },
+              {
+                "arabe": "تلت ميّة",
+                "latin": "telt mya",
+                "mot_id": "a2-19-mya",
+                "nature": "nombre",
+                "glose": "trois cents",
+                "francais_indices": [
+                  8,
+                  9
+                ]
+              }
+            ]
+          },
+          "suivant": "offre"
+        },
+        {
+          "phrase": {
+            "arabe": "صراحة، غالية عليا. شنو هو آخر تامان؟",
+            "latin": "Sara7a, ghalya 3liya. chnou houwa a5ir taman?",
+            "francais": "Franchement, il est cher pour moi. Quel est le dernier prix ?",
+            "audio": null,
+            "segments": [
+              {
+                "arabe": "صراحة",
+                "latin": "Sara7a",
+                "mot_id": "a2-19-sara7a",
+                "nature": "adverbe",
+                "glose": "franchement",
+                "francais_indices": [
+                  0
+                ]
+              },
+              {
+                "arabe": "غالية",
+                "latin": "ghalya",
+                "mot_id": "a1-04-ghali",
+                "nature": "adjectif",
+                "parties": [
+                  {
+                    "latin": "ghaly",
+                    "arabe": "غالي",
+                    "role": "radical"
+                  },
+                  {
+                    "latin": "a",
+                    "arabe": "ة",
+                    "role": "suffixe"
+                  }
+                ],
+                "glose": "chère",
+                "francais_indices": [
+                  1,
+                  2,
+                  3
+                ]
+              },
+              {
+                "arabe": "عليا",
+                "latin": "3liya",
+                "mot_id": null,
+                "nature": "preposition",
+                "parties": [
+                  {
+                    "latin": "3l",
+                    "arabe": "عل",
+                    "role": "radical"
+                  },
+                  {
+                    "latin": "iya",
+                    "arabe": "يا",
+                    "role": "pronom",
+                    "nature": "pronom"
+                  }
+                ],
+                "glose": "sur moi ; ici : me",
+                "francais_indices": [
+                  4,
+                  5
+                ]
+              },
+              {
+                "arabe": "شنو",
+                "latin": "chnou",
+                "mot_id": "a1-01-chnou",
+                "nature": "interrogatif",
+                "glose": "quoi",
+                "francais_indices": [
+                  6
+                ]
+              },
+              {
+                "arabe": "هو",
+                "latin": "houwa",
+                "mot_id": "a1-01-houwa",
+                "nature": "pronom",
+                "glose": "lui, il",
+                "francais_indices": [
+                  7
+                ]
+              },
+              {
+                "arabe": "آخر تامان",
+                "latin": "a5ir taman",
+                "mot_id": "a2-19-a5ir-taman",
+                "nature": "expression",
+                "glose": "le dernier prix",
+                "francais_indices": [
+                  8,
+                  9,
+                  10
+                ]
+              }
+            ]
+          },
+          "suivant": "offre"
+        },
+        {
+          "phrase": {
+            "arabe": "صافي، غادي ناخدها.",
+            "latin": "Safi, ghadi na5edha.",
+            "francais": "C’est bon, je vais le prendre.",
+            "audio": null,
+            "segments": [
+              {
+                "arabe": "صافي",
+                "latin": "Safi",
+                "mot_id": "a1-04-safi",
+                "nature": "expression",
+                "glose": "c’est bon, d’accord",
+                "francais_indices": [
+                  0,
+                  1,
+                  2
+                ]
+              },
+              {
+                "arabe": "غادي ناخدها",
+                "latin": "ghadi na5edha",
+                "mot_id": "a2-19-na5dou",
+                "nature": "verbe",
+                "glose": "je vais la prendre",
+                "francais_indices": [
+                  3,
+                  4,
+                  5,
+                  6
+                ]
+              }
+            ]
+          },
+          "suivant": "fin-chere"
+        }
+      ],
+      "fin": null
+    },
+    {
+      "id": "offre",
+      "personnage": "Driss",
+      "replique": {
+        "arabe": "تلت ميّة؟ لا! ربع ميّة و خمسين، حيت نتا كليان مزيان.",
+        "latin": "telt mya? lla! reb3 mya w 5emsin, 7it nta kliyan mezyan.",
+        "francais": "Trois cents ? Non ! Quatre cent cinquante, parce que tu es un bon client.",
+        "audio": null,
+        "segments": [
+          {
+            "arabe": "تلت ميّة",
+            "latin": "telt mya",
+            "mot_id": "a2-19-mya",
+            "nature": "nombre",
+            "glose": "trois cents",
+            "francais_indices": [
+              0,
+              1
+            ]
+          },
+          {
+            "arabe": "لا",
+            "latin": "lla",
+            "mot_id": "a1-01-lla",
+            "nature": "expression",
+            "glose": "non",
+            "francais_indices": [
+              2
+            ]
+          },
+          {
+            "arabe": "ربع ميّة",
+            "latin": "reb3 mya",
+            "mot_id": "a2-19-mya",
+            "nature": "nombre",
+            "glose": "quatre cents",
+            "francais_indices": [
+              3,
+              4
+            ]
+          },
+          {
+            "arabe": "و",
+            "latin": "w",
+            "mot_id": "a1-01-w",
+            "nature": "connecteur",
+            "glose": "et",
+            "francais_indices": []
+          },
+          {
+            "arabe": "خمسين",
+            "latin": "5emsin",
+            "mot_id": null,
+            "nature": "nombre",
+            "glose": "cinquante",
+            "francais_indices": [
+              5
+            ]
+          },
+          {
+            "arabe": "حيت",
+            "latin": "7it",
+            "mot_id": "a1-06-7it",
+            "nature": "connecteur",
+            "glose": "parce que",
+            "francais_indices": [
+              6,
+              7
+            ]
+          },
+          {
+            "arabe": "نتا",
+            "latin": "nta",
+            "mot_id": "a1-01-nta",
+            "nature": "pronom",
+            "glose": "toi, à un homme",
+            "francais_indices": [
+              8,
+              9
+            ]
+          },
+          {
+            "arabe": "كليان",
+            "latin": "kliyan",
+            "mot_id": "a2-19-kliyan",
+            "nature": "nom",
+            "glose": "client",
+            "francais_indices": [
+              12
+            ]
+          },
+          {
+            "arabe": "مزيان",
+            "latin": "mezyan",
+            "mot_id": "a1-01-mezyan",
+            "nature": "adverbe",
+            "glose": "bien",
+            "francais_indices": [
+              10,
+              11
+            ]
+          }
+        ]
+      },
+      "choix": [
+        {
+          "phrase": {
+            "arabe": "ربع ميّة، و غادي ناخدها دابا.",
+            "latin": "reb3 mya, w ghadi na5edha daba.",
+            "francais": "Quatre cents, et je vais le prendre maintenant.",
+            "audio": null,
+            "segments": [
+              {
+                "arabe": "ربع ميّة",
+                "latin": "reb3 mya",
+                "mot_id": "a2-19-mya",
+                "nature": "nombre",
+                "glose": "quatre cents",
+                "francais_indices": [
+                  0,
+                  1
+                ]
+              },
+              {
+                "arabe": "و",
+                "latin": "w",
+                "mot_id": "a1-01-w",
+                "nature": "connecteur",
+                "glose": "et",
+                "francais_indices": [
+                  2
+                ]
+              },
+              {
+                "arabe": "غادي ناخدها",
+                "latin": "ghadi na5edha",
+                "mot_id": "a2-19-na5dou",
+                "nature": "verbe",
+                "glose": "je vais la prendre",
+                "francais_indices": [
+                  3,
+                  4,
+                  5,
+                  6
+                ]
+              },
+              {
+                "arabe": "دابا",
+                "latin": "daba",
+                "mot_id": "a1-02-daba",
+                "nature": "adverbe",
+                "glose": "maintenant",
+                "francais_indices": [
+                  7
+                ]
+              }
+            ]
+          },
+          "suivant": "fin-reussie"
+        },
+        {
+          "phrase": {
+            "arabe": "خلّيني نفكّر شوية.",
+            "latin": "5ellini nfekker chwiya.",
+            "francais": "Laisse-moi réfléchir un peu.",
+            "audio": null,
+            "segments": [
+              {
+                "arabe": "خلّيني",
+                "latin": "5ellini",
+                "mot_id": "a1-14-5elli",
+                "nature": "verbe",
+                "parties": [
+                  {
+                    "latin": "5elli",
+                    "arabe": "خلّي",
+                    "role": "radical"
+                  },
+                  {
+                    "latin": "ni",
+                    "arabe": "ني",
+                    "role": "pronom",
+                    "nature": "pronom"
+                  }
+                ],
+                "glose": "laisse-moi",
+                "francais_indices": [
+                  0
+                ]
+              },
+              {
+                "arabe": "نفكّر",
+                "latin": "nfekker",
+                "mot_id": "a2-19-nfekker",
+                "nature": "verbe",
+                "parties": [
+                  {
+                    "latin": "n",
+                    "arabe": "ن",
+                    "role": "prefixe"
+                  },
+                  {
+                    "latin": "fekker",
+                    "arabe": "فكّر",
+                    "role": "radical"
+                  }
+                ],
+                "glose": "réfléchir, avec « je »",
+                "francais_indices": [
+                  1
+                ]
+              },
+              {
+                "arabe": "شوية",
+                "latin": "chwiya",
+                "mot_id": "a1-01-chwiya",
+                "nature": "adverbe",
+                "glose": "un peu",
+                "francais_indices": [
+                  2,
+                  3
+                ]
+              }
+            ]
+          },
+          "suivant": "reflechir"
+        },
+        {
+          "phrase": {
+            "arabe": "لا، بناقص.",
+            "latin": "lla, bna9eS.",
+            "francais": "Non, tant pis.",
+            "audio": null,
+            "segments": [
+              {
+                "arabe": "لا",
+                "latin": "lla",
+                "mot_id": "a1-01-lla",
+                "nature": "expression",
+                "glose": "non",
+                "francais_indices": [
+                  0
+                ]
+              },
+              {
+                "arabe": "بناقص",
+                "latin": "bna9eS",
+                "mot_id": "a2-19-bna9es",
+                "nature": "expression",
+                "glose": "tant pis, on laisse tomber",
+                "francais_indices": [
+                  1,
+                  2
+                ]
+              }
+            ]
+          },
+          "suivant": "fin-seche"
+        }
+      ],
+      "fin": null
+    },
+    {
+      "id": "reflechir",
+      "personnage": "Driss",
+      "replique": {
+        "arabe": "واخا، فكّر... ربع ميّة، آخر تامان!",
+        "latin": "wa5a, fekker... reb3 mya, a5ir taman!",
+        "francais": "D’accord, réfléchis... Quatre cents, dernier prix !",
+        "audio": null,
+        "segments": [
+          {
+            "arabe": "واخا",
+            "latin": "wa5a",
+            "mot_id": "a1-03-wa5a",
+            "nature": "expression",
+            "glose": "d’accord",
+            "francais_indices": [
+              0,
+              1
+            ]
+          },
+          {
+            "arabe": "فكّر",
+            "latin": "fekker",
+            "mot_id": "a2-19-nfekker",
+            "nature": "verbe",
+            "glose": "réfléchis",
+            "francais_indices": [
+              2
+            ]
+          },
+          {
+            "arabe": "ربع ميّة",
+            "latin": "reb3 mya",
+            "mot_id": "a2-19-mya",
+            "nature": "nombre",
+            "glose": "quatre cents",
+            "francais_indices": [
+              3,
+              4
+            ]
+          },
+          {
+            "arabe": "آخر تامان",
+            "latin": "a5ir taman",
+            "mot_id": "a2-19-a5ir-taman",
+            "nature": "expression",
+            "glose": "le dernier prix",
+            "francais_indices": [
+              5,
+              6
+            ]
+          }
+        ]
+      },
+      "choix": [
+        {
+          "phrase": {
+            "arabe": "صافي، غادي ناخدها. شكرا!",
+            "latin": "Safi, ghadi na5edha. choukran!",
+            "francais": "C’est bon, je vais le prendre. Merci !",
+            "audio": null,
+            "segments": [
+              {
+                "arabe": "صافي",
+                "latin": "Safi",
+                "mot_id": "a1-04-safi",
+                "nature": "expression",
+                "glose": "c’est bon, d’accord",
+                "francais_indices": [
+                  0,
+                  1,
+                  2
+                ]
+              },
+              {
+                "arabe": "غادي ناخدها",
+                "latin": "ghadi na5edha",
+                "mot_id": "a2-19-na5dou",
+                "nature": "verbe",
+                "glose": "je vais la prendre",
+                "francais_indices": [
+                  3,
+                  4,
+                  5,
+                  6
+                ]
+              },
+              {
+                "arabe": "شكرا",
+                "latin": "choukran",
+                "mot_id": "a1-01-choukran",
+                "nature": "expression",
+                "glose": "merci",
+                "francais_indices": [
+                  7
+                ]
+              }
+            ]
+          },
+          "suivant": "fin-reussie"
+        },
+        {
+          "phrase": {
+            "arabe": "شكرا بزاف، نرجع غدا إن شاء الله.",
+            "latin": "choukran bezzaf, nrje3 ghedda nchallah.",
+            "francais": "Merci beaucoup, je reviens demain, si Dieu veut.",
+            "audio": null,
+            "segments": [
+              {
+                "arabe": "شكرا",
+                "latin": "choukran",
+                "mot_id": "a1-01-choukran",
+                "nature": "expression",
+                "glose": "merci",
+                "francais_indices": [
+                  0
+                ]
+              },
+              {
+                "arabe": "بزاف",
+                "latin": "bezzaf",
+                "mot_id": "a1-03-bezzaf",
+                "nature": "adverbe",
+                "glose": "beaucoup, très",
+                "francais_indices": [
+                  1
+                ]
+              },
+              {
+                "arabe": "نرجع",
+                "latin": "nrje3",
+                "mot_id": "a1-12-kanrje3",
+                "nature": "verbe",
+                "parties": [
+                  {
+                    "latin": "n",
+                    "arabe": "ن",
+                    "role": "prefixe"
+                  },
+                  {
+                    "latin": "rje3",
+                    "arabe": "رجع",
+                    "role": "radical"
+                  }
+                ],
+                "glose": "rentrer, avec « je »",
+                "francais_indices": [
+                  2,
+                  3
+                ]
+              },
+              {
+                "arabe": "غدا",
+                "latin": "ghedda",
+                "mot_id": "a1-06-ghedda",
+                "nature": "adverbe",
+                "glose": "demain",
+                "francais_indices": [
+                  4
+                ]
+              },
+              {
+                "arabe": "إن شاء الله",
+                "latin": "nchallah",
+                "mot_id": "a2-20-nchallah",
+                "nature": "expression",
+                "glose": "si Dieu veut, j’espère",
+                "francais_indices": [
+                  5,
+                  6,
+                  7
+                ]
+              }
+            ]
+          },
+          "suivant": "fin-polie"
+        }
+      ],
+      "fin": null
+    },
+    {
+      "id": "fin-reussie",
+      "personnage": "Driss",
+      "replique": {
+        "arabe": "مبروك! هادي زربية دوريجين!",
+        "latin": "mebrouk! hadi zerbiya dourijin!",
+        "francais": "Félicitations ! C’est un tapis authentique !",
+        "audio": null,
+        "segments": [
+          {
+            "arabe": "مبروك",
+            "latin": "mebrouk",
+            "mot_id": "a2-19-mebrouk",
+            "nature": "expression",
+            "glose": "félicitations",
+            "francais_indices": [
+              0
+            ]
+          },
+          {
+            "arabe": "هادي",
+            "latin": "hadi",
+            "mot_id": "a1-02-hadi",
+            "nature": "pronom",
+            "glose": "celle-ci, c’est",
+            "francais_indices": [
+              1,
+              2
+            ]
+          },
+          {
+            "arabe": "زربية",
+            "latin": "zerbiya",
+            "mot_id": "a2-19-zerbiya",
+            "nature": "nom",
+            "glose": "tapis",
+            "francais_indices": [
+              3,
+              4
+            ]
+          },
+          {
+            "arabe": "دوريجين",
+            "latin": "dourijin",
+            "mot_id": "a2-19-dourijin",
+            "nature": "adjectif",
+            "glose": "d’origine, authentique",
+            "francais_indices": [
+              5
+            ]
+          }
+        ]
+      },
+      "choix": [],
+      "fin": {
+        "type": "reussie",
+        "explication": "Tu as comparé, négocié et obtenu ton prix : 400 dirhams."
+      }
+    },
+    {
+      "id": "fin-polie",
+      "personnage": "Driss",
+      "replique": {
+        "arabe": "مرحبا بيك! نهارك مبروك!",
+        "latin": "mer7ba bik! nharek mebrouk!",
+        "francais": "Tu es le bienvenu ! Bonne journée !",
+        "audio": null,
+        "segments": [
+          {
+            "arabe": "مرحبا بيك",
+            "latin": "mer7ba bik",
+            "mot_id": "a1-16-mer7ba-bik",
+            "nature": "expression",
+            "glose": "bienvenue à toi",
+            "francais_indices": [
+              0,
+              1,
+              2,
+              3
+            ]
+          },
+          {
+            "arabe": "نهارك مبروك",
+            "latin": "nharek mebrouk",
+            "mot_id": "a2-19-mebrouk",
+            "nature": "expression",
+            "glose": "bonne journée",
+            "francais_indices": [
+              4,
+              5
+            ]
+          }
+        ]
+      },
+      "choix": [],
+      "fin": {
+        "type": "reussie",
+        "explication": "Tu n’as rien acheté, et tu es parti poliment : Driss t’accueillera demain."
+      }
+    },
+    {
+      "id": "fin-chere",
+      "personnage": "Driss",
+      "replique": {
+        "arabe": "مبروك! نتا كليان واعر!",
+        "latin": "mebrouk! nta kliyan wa3er!",
+        "francais": "Félicitations ! Tu es un super client !",
+        "audio": null,
+        "segments": [
+          {
+            "arabe": "مبروك",
+            "latin": "mebrouk",
+            "mot_id": "a2-19-mebrouk",
+            "nature": "expression",
+            "glose": "félicitations",
+            "francais_indices": [
+              0
+            ]
+          },
+          {
+            "arabe": "نتا",
+            "latin": "nta",
+            "mot_id": "a1-01-nta",
+            "nature": "pronom",
+            "glose": "toi, à un homme",
+            "francais_indices": [
+              1,
+              2
+            ]
+          },
+          {
+            "arabe": "كليان",
+            "latin": "kliyan",
+            "mot_id": "a2-19-kliyan",
+            "nature": "nom",
+            "glose": "client",
+            "francais_indices": [
+              5
+            ]
+          },
+          {
+            "arabe": "واعر",
+            "latin": "wa3er",
+            "mot_id": "a1-15-wa3er",
+            "nature": "adjectif",
+            "glose": "super",
+            "francais_indices": [
+              3,
+              4
+            ]
+          }
+        ]
+      },
+      "choix": [],
+      "fin": {
+        "type": "maladroite",
+        "explication": "Tu avais 400 dirhams au plus, et tu as accepté 500. Propose ton prix : « n3Tik telt mya »."
+      }
+    },
+    {
+      "id": "fin-seche",
+      "personnage": "Driss",
+      "replique": {
+        "arabe": "همم... واخا، بسلامة.",
+        "latin": "hmm... wa5a, bslama.",
+        "francais": "Hmm... d’accord, au revoir.",
+        "audio": null,
+        "segments": [
+          {
+            "arabe": "همم",
+            "latin": "hmm",
+            "mot_id": null,
+            "nature": "expression",
+            "glose": "hmm",
+            "francais_indices": [
+              0
+            ]
+          },
+          {
+            "arabe": "واخا",
+            "latin": "wa5a",
+            "mot_id": "a1-03-wa5a",
+            "nature": "expression",
+            "glose": "d’accord",
+            "francais_indices": [
+              1,
+              2
+            ]
+          },
+          {
+            "arabe": "بسلامة",
+            "latin": "bslama",
+            "mot_id": "a1-01-bslama",
+            "nature": "expression",
+            "glose": "au revoir",
+            "francais_indices": [
+              3,
+              4
+            ]
+          }
+        ]
+      },
+      "choix": [],
+      "fin": {
+        "type": "maladroite",
+        "explication": "Pour partir poliment : « choukran bezzaf, nrje3 ghedda nchallah »."
+      }
+    }
+  ],
+  "source": {
+    "type": "modele",
+    "ref": null
+  },
+  "doute": null,
+  "review_status": "a_relire"
+}

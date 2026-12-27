@@ -85,8 +85,13 @@
   - `npm run parcours` joué en entier sur chacune, `npm run parcours:suivi` joué avec 18 unités ;
   - test de positionnement : ses textes ne parlent plus du seul niveau A1.
 
+- Unités A2 19 « Achats et négociation » (35 mots, verbes `ba3`, `5tar`) et 20 « Voyager » (32 mots, verbes `7jez`, `wejjed`), écrites, validées et fusionnées le 27 décembre 2026 avec l'accord de l'utilisateur :
+  - chacune : 3 fiches, 5 leçons, 54 exercices, dialogue, texte, mise en situation ; 53 et 52 enregistrements réels, dont une partie fait entendre des mots des unités précédentes restés muets ;
+  - contenu, puis exercices, contrôlés par `relecteur-darija` ; corrections faites ; phrases d'écoute seulement comparées à une transcription automatique ; choix dans `docs/DECISIONS.md` ;
+  - `npm run parcours` joué en entier sur chacune, `npm run parcours:suivi` joué avec 20 unités.
+
 ## Reste
-- Phase 9 seulement si l'utilisateur la demande. Contenu suivant : les unités A2 19 à 26, deux à la fois, sur un plan à proposer et à faire accepter.
+- Phase 9 seulement si l'utilisateur la demande. Contenu suivant : les unités A2 21 à 26, deux à la fois, sur un plan à proposer et à faire accepter.
 - Plan accepté le 26 décembre 2026, deux unités à la fois, accord avant chaque fusion : 13 « Le temps qu'il fait » (sortir, tomber), 14 « Le téléphone » (appeler, envoyer), 15 « Goûts et envies » (préférer, jouer), 16 « Bilan A1 » (monter, arriver ; une vingtaine de mots nouveaux, trajet Chefchaouen-Casablanca).
 - Textes sans enregistrement : `docs/AUDIO_MANQUANT.md`. Surtout les dialogues, les textes et les phrases de leçon.
 
