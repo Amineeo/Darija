@@ -1,0 +1,1312 @@
+{
+  "id": "b1-38-situation",
+  "titre": "Une drôle de nuit",
+  "mission": "Au café, une amie te trouve fatigué. Raconte-lui ta nuit, dans l’ordre : le décor, l’événement, la fin.",
+  "depart": "debut",
+  "noeuds": [
+    {
+      "id": "debut",
+      "personnage": "Hajar",
+      "replique": {
+        "arabe": "كتبان عيّان. شنو وقع ليك؟",
+        "latin": "katban 3eyyan. chnou w9e3 lik?",
+        "francais": "Tu as l’air fatigué. Que t’est-il arrivé ?",
+        "audio": null,
+        "segments": [
+          {
+            "arabe": "كتبان",
+            "latin": "katban",
+            "mot_id": null,
+            "nature": "verbe",
+            "parties": [
+              {
+                "arabe": "كت",
+                "latin": "kat",
+                "role": "prefixe"
+              },
+              {
+                "arabe": "بان",
+                "latin": "ban",
+                "role": "radical"
+              }
+            ],
+            "glose": "tu as l’air",
+            "francais_indices": [
+              0,
+              1,
+              2,
+              3
+            ]
+          },
+          {
+            "arabe": "عيّان",
+            "latin": "3eyyan",
+            "mot_id": "a1-09-3eyyan",
+            "nature": "adjectif",
+            "glose": "fatigué",
+            "francais_indices": [
+              4
+            ]
+          },
+          {
+            "arabe": "شنو",
+            "latin": "chnou",
+            "mot_id": "a1-01-chnou",
+            "nature": "interrogatif",
+            "glose": "quoi",
+            "francais_indices": [
+              5
+            ]
+          },
+          {
+            "arabe": "وقع",
+            "latin": "w9e3",
+            "mot_id": "a2-18-w9e3",
+            "nature": "verbe",
+            "glose": "il s’est passé, c’est arrivé",
+            "francais_indices": [
+              6,
+              7,
+              8
+            ]
+          },
+          {
+            "arabe": "ليك",
+            "latin": "lik",
+            "mot_id": "a1-14-liya",
+            "nature": "preposition",
+            "parties": [
+              {
+                "arabe": "ل",
+                "latin": "l",
+                "nature": "preposition",
+                "role": "preposition"
+              },
+              {
+                "arabe": "يك",
+                "latin": "ik",
+                "nature": "pronom",
+                "role": "pronom"
+              }
+            ],
+            "glose": "à toi, te",
+            "francais_indices": [
+              6,
+              7,
+              8
+            ]
+          }
+        ]
+      },
+      "choix": [
+        {
+          "phrase": {
+            "arabe": "البارح، كنت ناعس ملّي سمعت الصداع.",
+            "latin": "lbare7, kount na3es melli sme3t SSda3.",
+            "francais": "Hier, j’étais endormi quand j’ai entendu un bruit.",
+            "audio": null,
+            "segments": [
+              {
+                "arabe": "البارح",
+                "latin": "lbare7",
+                "mot_id": "a1-06-lbare7",
+                "nature": "adverbe",
+                "glose": "hier",
+                "francais_indices": [
+                  0
+                ]
+              },
+              {
+                "arabe": "كنت",
+                "latin": "kount",
+                "mot_id": "a1-02-kan",
+                "nature": "verbe",
+                "parties": [
+                  {
+                    "arabe": "كن",
+                    "latin": "koun",
+                    "role": "radical"
+                  },
+                  {
+                    "arabe": "ت",
+                    "latin": "t",
+                    "role": "suffixe"
+                  }
+                ],
+                "glose": "j’étais",
+                "francais_indices": [
+                  1,
+                  2
+                ]
+              },
+              {
+                "arabe": "ناعس",
+                "latin": "na3es",
+                "mot_id": "a1-12-na3es",
+                "nature": "adjectif",
+                "glose": "en train de dormir",
+                "francais_indices": [
+                  3
+                ]
+              },
+              {
+                "arabe": "ملّي",
+                "latin": "melli",
+                "mot_id": "a2-26-melli",
+                "nature": "connecteur",
+                "glose": "quand, une fois que",
+                "francais_indices": [
+                  4
+                ]
+              },
+              {
+                "arabe": "سمعت",
+                "latin": "sme3t",
+                "mot_id": "a2-21-sme3t",
+                "nature": "verbe",
+                "parties": [
+                  {
+                    "arabe": "سمع",
+                    "latin": "sme3",
+                    "role": "radical"
+                  },
+                  {
+                    "arabe": "ت",
+                    "latin": "t",
+                    "role": "suffixe"
+                  }
+                ],
+                "glose": "j’ai entendu",
+                "francais_indices": [
+                  5,
+                  6,
+                  7
+                ]
+              },
+              {
+                "arabe": "الصداع",
+                "latin": "SSda3",
+                "mot_id": "a2-21-sda3",
+                "nature": "nom",
+                "parties": [
+                  {
+                    "arabe": "ال",
+                    "latin": "S",
+                    "role": "article"
+                  },
+                  {
+                    "arabe": "صداع",
+                    "latin": "Sda3",
+                    "role": "radical"
+                  }
+                ],
+                "glose": "le bruit",
+                "francais_indices": [
+                  8,
+                  9
+                ]
+              }
+            ]
+          },
+          "suivant": "bruit"
+        },
+        {
+          "phrase": {
+            "arabe": "سمعت الصداع.",
+            "latin": "sme3t SSda3.",
+            "francais": "J’ai entendu un bruit.",
+            "audio": null,
+            "segments": [
+              {
+                "arabe": "سمعت",
+                "latin": "sme3t",
+                "mot_id": "a2-21-sme3t",
+                "nature": "verbe",
+                "parties": [
+                  {
+                    "arabe": "سمع",
+                    "latin": "sme3",
+                    "role": "radical"
+                  },
+                  {
+                    "arabe": "ت",
+                    "latin": "t",
+                    "role": "suffixe"
+                  }
+                ],
+                "glose": "j’ai entendu",
+                "francais_indices": [
+                  0,
+                  1,
+                  2
+                ]
+              },
+              {
+                "arabe": "الصداع",
+                "latin": "SSda3",
+                "mot_id": "a2-21-sda3",
+                "nature": "nom",
+                "parties": [
+                  {
+                    "arabe": "ال",
+                    "latin": "S",
+                    "role": "article"
+                  },
+                  {
+                    "arabe": "صداع",
+                    "latin": "Sda3",
+                    "role": "radical"
+                  }
+                ],
+                "glose": "le bruit",
+                "francais_indices": [
+                  3,
+                  4
+                ]
+              }
+            ]
+          },
+          "suivant": "sans-decor"
+        }
+      ],
+      "fin": null
+    },
+    {
+      "id": "sans-decor",
+      "personnage": "Hajar",
+      "replique": {
+        "arabe": "إمتا؟ شنو كنتي كتدير؟",
+        "latin": "imta? chnou kounti katdir?",
+        "francais": "Quand ? Que faisais-tu ?",
+        "audio": null,
+        "segments": [
+          {
+            "arabe": "إمتا",
+            "latin": "imta",
+            "mot_id": "a1-06-imta",
+            "nature": "interrogatif",
+            "glose": "quand",
+            "francais_indices": [
+              0
+            ]
+          },
+          {
+            "arabe": "شنو",
+            "latin": "chnou",
+            "mot_id": "a1-01-chnou",
+            "nature": "interrogatif",
+            "glose": "quoi",
+            "francais_indices": [
+              1
+            ]
+          },
+          {
+            "arabe": "كنتي",
+            "latin": "kounti",
+            "mot_id": "a1-02-kan",
+            "nature": "verbe",
+            "glose": "tu étais",
+            "francais_indices": [
+              2
+            ]
+          },
+          {
+            "arabe": "كتدير",
+            "latin": "katdir",
+            "mot_id": "a1-01-dar",
+            "nature": "verbe",
+            "parties": [
+              {
+                "arabe": "كت",
+                "latin": "kat",
+                "role": "prefixe"
+              },
+              {
+                "arabe": "دير",
+                "latin": "dir",
+                "role": "radical"
+              }
+            ],
+            "glose": "elle fait",
+            "francais_indices": [
+              2
+            ]
+          }
+        ]
+      },
+      "choix": [
+        {
+          "phrase": {
+            "arabe": "ف ليلة. كنت ناعس.",
+            "latin": "f lila. kount na3es.",
+            "francais": "La nuit. J’étais endormi.",
+            "audio": null,
+            "segments": [
+              {
+                "arabe": "ف",
+                "latin": "f",
+                "mot_id": "a1-01-f",
+                "nature": "preposition",
+                "glose": "dans",
+                "francais_indices": [
+                  0,
+                  1
+                ]
+              },
+              {
+                "arabe": "ليلة",
+                "latin": "lila",
+                "mot_id": "a2-21-lila",
+                "nature": "nom",
+                "glose": "nuit",
+                "francais_indices": [
+                  0,
+                  1
+                ]
+              },
+              {
+                "arabe": "كنت",
+                "latin": "kount",
+                "mot_id": "a1-02-kan",
+                "nature": "verbe",
+                "parties": [
+                  {
+                    "arabe": "كن",
+                    "latin": "koun",
+                    "role": "radical"
+                  },
+                  {
+                    "arabe": "ت",
+                    "latin": "t",
+                    "role": "suffixe"
+                  }
+                ],
+                "glose": "j’étais",
+                "francais_indices": [
+                  2,
+                  3
+                ]
+              },
+              {
+                "arabe": "ناعس",
+                "latin": "na3es",
+                "mot_id": "a1-12-na3es",
+                "nature": "adjectif",
+                "glose": "en train de dormir",
+                "francais_indices": [
+                  4
+                ]
+              }
+            ]
+          },
+          "suivant": "bruit"
+        },
+        {
+          "phrase": {
+            "arabe": "ما عقلتش.",
+            "latin": "ma 39eltch.",
+            "francais": "Je ne me souviens pas.",
+            "audio": "b1-37/ecoute-22.mp3",
+            "segments": [
+              {
+                "arabe": "ما عقلتش",
+                "latin": "ma 39eltch",
+                "mot_id": "b1-37-39el",
+                "nature": "verbe",
+                "glose": "je ne me suis pas souvenu",
+                "francais_indices": [
+                  0,
+                  1,
+                  2,
+                  3,
+                  4
+                ]
+              }
+            ]
+          },
+          "suivant": "fin-courte"
+        }
+      ],
+      "fin": null
+    },
+    {
+      "id": "bruit",
+      "personnage": "Hajar",
+      "replique": {
+        "arabe": "ناري! و شنو درتي؟",
+        "latin": "nari! w chnou derti?",
+        "francais": "Aïe ! Et qu’as-tu fait ?",
+        "audio": null,
+        "segments": [
+          {
+            "arabe": "ناري",
+            "latin": "nari",
+            "mot_id": "a2-35-nari",
+            "nature": "expression",
+            "glose": "oh non !",
+            "francais_indices": [
+              0
+            ]
+          },
+          {
+            "arabe": "و",
+            "latin": "w",
+            "mot_id": "a1-01-w",
+            "nature": "connecteur",
+            "glose": "et",
+            "francais_indices": [
+              1
+            ]
+          },
+          {
+            "arabe": "شنو",
+            "latin": "chnou",
+            "mot_id": "a1-01-chnou",
+            "nature": "interrogatif",
+            "glose": "quoi",
+            "francais_indices": [
+              2
+            ]
+          },
+          {
+            "arabe": "درتي",
+            "latin": "derti",
+            "mot_id": "a1-01-dar",
+            "nature": "verbe",
+            "parties": [
+              {
+                "arabe": "در",
+                "latin": "der",
+                "role": "radical"
+              },
+              {
+                "arabe": "تي",
+                "latin": "ti",
+                "role": "suffixe"
+              }
+            ],
+            "glose": "tu as fait",
+            "francais_indices": [
+              3,
+              4
+            ]
+          }
+        ]
+      },
+      "choix": [
+        {
+          "phrase": {
+            "arabe": "بديت كنخاف، و من بعد حلّيت الباب.",
+            "latin": "bdit kan5af, w men be3d 7ellit lbab.",
+            "francais": "J’ai commencé à avoir peur, et ensuite j’ai ouvert la porte.",
+            "audio": null,
+            "segments": [
+              {
+                "arabe": "بديت",
+                "latin": "bdit",
+                "mot_id": "a1-12-kanbda",
+                "nature": "verbe",
+                "parties": [
+                  {
+                    "latin": "bdi",
+                    "arabe": "بدي",
+                    "role": "radical"
+                  },
+                  {
+                    "latin": "t",
+                    "arabe": "ت",
+                    "role": "suffixe"
+                  }
+                ],
+                "glose": "j’ai commencé",
+                "francais_indices": [
+                  0,
+                  1,
+                  2
+                ]
+              },
+              {
+                "arabe": "كنخاف",
+                "latin": "kan5af",
+                "mot_id": null,
+                "nature": "verbe",
+                "parties": [
+                  {
+                    "arabe": "كن",
+                    "latin": "kan",
+                    "role": "prefixe"
+                  },
+                  {
+                    "arabe": "خاف",
+                    "latin": "5af",
+                    "role": "radical"
+                  }
+                ],
+                "glose": "j’ai peur",
+                "francais_indices": [
+                  3,
+                  4,
+                  5
+                ]
+              },
+              {
+                "arabe": "و",
+                "latin": "w",
+                "mot_id": "a1-01-w",
+                "nature": "connecteur",
+                "glose": "et",
+                "francais_indices": [
+                  6
+                ]
+              },
+              {
+                "arabe": "من بعد",
+                "latin": "men be3d",
+                "mot_id": "a1-05-men-be3d",
+                "nature": "adverbe",
+                "glose": "après, ensuite",
+                "francais_indices": [
+                  7
+                ]
+              },
+              {
+                "arabe": "حلّيت",
+                "latin": "7ellit",
+                "mot_id": "a1-07-7ell",
+                "nature": "verbe",
+                "parties": [
+                  {
+                    "arabe": "حلّي",
+                    "latin": "7elli",
+                    "role": "radical"
+                  },
+                  {
+                    "arabe": "ت",
+                    "latin": "t",
+                    "role": "suffixe"
+                  }
+                ],
+                "glose": "j’ai ouvert",
+                "francais_indices": [
+                  8,
+                  9,
+                  10
+                ]
+              },
+              {
+                "arabe": "الباب",
+                "latin": "lbab",
+                "mot_id": "a1-07-bab",
+                "nature": "nom",
+                "parties": [
+                  {
+                    "arabe": "ال",
+                    "latin": "l",
+                    "role": "article"
+                  },
+                  {
+                    "arabe": "باب",
+                    "latin": "bab",
+                    "role": "radical"
+                  }
+                ],
+                "glose": "la porte",
+                "francais_indices": [
+                  11,
+                  12
+                ]
+              }
+            ]
+          },
+          "suivant": "porte"
+        },
+        {
+          "phrase": {
+            "arabe": "رجعت نعست.",
+            "latin": "rje3t n3est.",
+            "francais": "Je me suis rendormi.",
+            "audio": null,
+            "segments": [
+              {
+                "arabe": "رجعت",
+                "latin": "rje3t",
+                "mot_id": "a2-18-rje3",
+                "nature": "verbe",
+                "parties": [
+                  {
+                    "arabe": "رجع",
+                    "latin": "rje3",
+                    "role": "radical"
+                  },
+                  {
+                    "arabe": "ت",
+                    "latin": "t",
+                    "role": "suffixe"
+                  }
+                ],
+                "glose": "je suis rentré",
+                "francais_indices": [
+                  0,
+                  1,
+                  2,
+                  3
+                ]
+              },
+              {
+                "arabe": "نعست",
+                "latin": "n3est",
+                "mot_id": "a1-09-n3es",
+                "nature": "verbe",
+                "parties": [
+                  {
+                    "arabe": "نعس",
+                    "latin": "n3es",
+                    "role": "radical"
+                  },
+                  {
+                    "arabe": "ت",
+                    "latin": "t",
+                    "role": "suffixe"
+                  }
+                ],
+                "glose": "j’ai dormi",
+                "francais_indices": [
+                  0,
+                  1,
+                  2,
+                  3
+                ]
+              }
+            ]
+          },
+          "suivant": "fin-courte"
+        }
+      ],
+      "fin": null
+    },
+    {
+      "id": "porte",
+      "personnage": "Hajar",
+      "replique": {
+        "arabe": "و شكون كان؟",
+        "latin": "w chkoun kan?",
+        "francais": "Et qui était-ce ?",
+        "audio": null,
+        "segments": [
+          {
+            "arabe": "و",
+            "latin": "w",
+            "mot_id": "a1-01-w",
+            "nature": "connecteur",
+            "glose": "et",
+            "francais_indices": [
+              0
+            ]
+          },
+          {
+            "arabe": "شكون",
+            "latin": "chkoun",
+            "mot_id": "a1-01-chkoun",
+            "nature": "interrogatif",
+            "glose": "qui",
+            "francais_indices": [
+              1
+            ]
+          },
+          {
+            "arabe": "كان",
+            "latin": "kan",
+            "mot_id": "a1-02-kan",
+            "nature": "verbe",
+            "parties": [
+              {
+                "arabe": "كان",
+                "latin": "kan",
+                "role": "radical"
+              }
+            ],
+            "glose": "il était",
+            "francais_indices": [
+              2
+            ]
+          }
+        ]
+      },
+      "choix": [
+        {
+          "phrase": {
+            "arabe": "حتى واحد! و ديك الساعة، شفت المشّ ديال الجيران.",
+            "latin": "7tta wa7ed! w dik ssa3a, cheft lmech dyal jjiran.",
+            "francais": "Personne ! Et à ce moment-là, j’ai vu le chat des voisins.",
+            "audio": null,
+            "segments": [
+              {
+                "arabe": "حتى واحد",
+                "latin": "7tta wa7ed",
+                "mot_id": "b1-38-7tta-wa7ed",
+                "nature": "pronom",
+                "glose": "personne",
+                "francais_indices": [
+                  0
+                ]
+              },
+              {
+                "arabe": "و",
+                "latin": "w",
+                "mot_id": "a1-01-w",
+                "nature": "connecteur",
+                "glose": "et",
+                "francais_indices": [
+                  1
+                ]
+              },
+              {
+                "arabe": "ديك الساعة",
+                "latin": "dik ssa3a",
+                "mot_id": "b1-38-dik-ssa3a",
+                "nature": "expression",
+                "glose": "à ce moment-là",
+                "francais_indices": [
+                  2,
+                  3,
+                  4
+                ]
+              },
+              {
+                "arabe": "شفت",
+                "latin": "cheft",
+                "mot_id": "a1-02-chaf",
+                "nature": "verbe",
+                "parties": [
+                  {
+                    "arabe": "شف",
+                    "latin": "chef",
+                    "role": "radical"
+                  },
+                  {
+                    "arabe": "ت",
+                    "latin": "t",
+                    "role": "suffixe"
+                  }
+                ],
+                "glose": "j’ai vu",
+                "francais_indices": [
+                  5,
+                  6,
+                  7
+                ]
+              },
+              {
+                "arabe": "المشّ",
+                "latin": "lmech",
+                "mot_id": "a2-34-mech",
+                "nature": "nom",
+                "parties": [
+                  {
+                    "arabe": "ال",
+                    "latin": "l",
+                    "nature": "article",
+                    "role": "article"
+                  },
+                  {
+                    "arabe": "مشّ",
+                    "latin": "mech",
+                    "role": "radical"
+                  }
+                ],
+                "glose": "le chat",
+                "francais_indices": [
+                  8,
+                  9
+                ]
+              },
+              {
+                "arabe": "ديال",
+                "latin": "dyal",
+                "mot_id": "a1-02-dyal",
+                "nature": "preposition",
+                "glose": "de",
+                "francais_indices": [
+                  10
+                ]
+              },
+              {
+                "arabe": "الجيران",
+                "latin": "jjiran",
+                "mot_id": "a1-07-jar",
+                "nature": "nom",
+                "parties": [
+                  {
+                    "arabe": "ال",
+                    "latin": "j",
+                    "role": "article"
+                  },
+                  {
+                    "arabe": "جيران",
+                    "latin": "jiran",
+                    "role": "radical"
+                  }
+                ],
+                "glose": "les voisins",
+                "francais_indices": [
+                  11
+                ]
+              }
+            ]
+          },
+          "suivant": "fin-ok"
+        },
+        {
+          "phrase": {
+            "arabe": "واحد الجنّ!",
+            "latin": "wa7ed jjenn!",
+            "francais": "Un djinn !",
+            "audio": null,
+            "segments": [
+              {
+                "arabe": "واحد",
+                "latin": "wa7ed",
+                "mot_id": "a1-14-wa7ed",
+                "nature": "nombre",
+                "glose": "un",
+                "francais_indices": [
+                  0
+                ]
+              },
+              {
+                "arabe": "الجنّ",
+                "latin": "jjenn",
+                "mot_id": "b1-38-jenn",
+                "nature": "nom",
+                "parties": [
+                  {
+                    "latin": "j",
+                    "arabe": "ال",
+                    "role": "article",
+                    "nature": "article"
+                  },
+                  {
+                    "latin": "jenn",
+                    "arabe": "جنّ",
+                    "role": "radical"
+                  }
+                ],
+                "glose": "le djinn",
+                "francais_indices": [
+                  1
+                ]
+              }
+            ]
+          },
+          "suivant": "pas-cru"
+        }
+      ],
+      "fin": null
+    },
+    {
+      "id": "pas-cru",
+      "personnage": "Hajar",
+      "replique": {
+        "arabe": "ما كنتيقش بيك! ڭول ليا بصّح.",
+        "latin": "ma kanti9ch bik! goul liya bSSe7.",
+        "francais": "Je ne te crois pas ! Dis-moi la vérité.",
+        "audio": null,
+        "segments": [
+          {
+            "arabe": "ما كنتيقش",
+            "latin": "ma kanti9ch",
+            "mot_id": "b1-38-kanti9",
+            "nature": "verbe",
+            "glose": "je ne crois pas",
+            "francais_indices": [
+              0,
+              1,
+              2,
+              3,
+              4
+            ]
+          },
+          {
+            "arabe": "بيك",
+            "latin": "bik",
+            "mot_id": null,
+            "nature": "preposition",
+            "parties": [
+              {
+                "arabe": "ب",
+                "latin": "b",
+                "nature": "preposition",
+                "role": "preposition"
+              },
+              {
+                "arabe": "يك",
+                "latin": "ik",
+                "nature": "pronom",
+                "role": "pronom"
+              }
+            ],
+            "glose": "de toi, avec toi",
+            "francais_indices": [
+              0,
+              1,
+              2,
+              3,
+              4
+            ]
+          },
+          {
+            "arabe": "ڭول",
+            "latin": "goul",
+            "mot_id": "b1-38-gal",
+            "nature": "verbe",
+            "glose": "dire, ordre, avec « tu »",
+            "francais_indices": [
+              5
+            ]
+          },
+          {
+            "arabe": "ليا",
+            "latin": "liya",
+            "mot_id": "a1-14-liya",
+            "nature": "preposition",
+            "parties": [
+              {
+                "arabe": "ل",
+                "latin": "l",
+                "nature": "preposition",
+                "role": "preposition"
+              },
+              {
+                "arabe": "يا",
+                "latin": "iya",
+                "nature": "pronom",
+                "role": "pronom"
+              }
+            ],
+            "glose": "à moi, me",
+            "francais_indices": [
+              5
+            ]
+          },
+          {
+            "arabe": "بصّح",
+            "latin": "bSSe7",
+            "mot_id": "a1-15-bsse7",
+            "nature": "adverbe",
+            "glose": "vraiment, c’est vrai",
+            "francais_indices": [
+              6,
+              7
+            ]
+          }
+        ]
+      },
+      "choix": [
+        {
+          "phrase": {
+            "arabe": "واخا، كنت كنضحك! كان غير المشّ.",
+            "latin": "wa5a, kount kanD7ek! kan ghir lmech.",
+            "francais": "D’accord, je plaisantais ! C’était juste le chat.",
+            "audio": null,
+            "segments": [
+              {
+                "arabe": "واخا",
+                "latin": "wa5a",
+                "mot_id": "a1-03-wa5a",
+                "nature": "expression",
+                "glose": "d’accord",
+                "francais_indices": [
+                  0,
+                  1
+                ]
+              },
+              {
+                "arabe": "كنت",
+                "latin": "kount",
+                "mot_id": "a1-02-kan",
+                "nature": "verbe",
+                "parties": [
+                  {
+                    "arabe": "كن",
+                    "latin": "koun",
+                    "role": "radical"
+                  },
+                  {
+                    "arabe": "ت",
+                    "latin": "t",
+                    "role": "suffixe"
+                  }
+                ],
+                "glose": "j’étais",
+                "francais_indices": [
+                  2,
+                  3
+                ]
+              },
+              {
+                "arabe": "كنضحك",
+                "latin": "kanD7ek",
+                "mot_id": "a2-18-d7ekt",
+                "nature": "verbe",
+                "parties": [
+                  {
+                    "latin": "kan",
+                    "arabe": "كن",
+                    "role": "prefixe"
+                  },
+                  {
+                    "latin": "D7ek",
+                    "arabe": "ضحك",
+                    "role": "radical"
+                  }
+                ],
+                "glose": "je ris",
+                "francais_indices": [
+                  2,
+                  3
+                ]
+              },
+              {
+                "arabe": "كان",
+                "latin": "kan",
+                "mot_id": "a1-02-kan",
+                "nature": "verbe",
+                "parties": [
+                  {
+                    "arabe": "كان",
+                    "latin": "kan",
+                    "role": "radical"
+                  }
+                ],
+                "glose": "il était",
+                "francais_indices": [
+                  4,
+                  5
+                ]
+              },
+              {
+                "arabe": "غير",
+                "latin": "ghir",
+                "mot_id": "a1-04-ghir",
+                "nature": "adverbe",
+                "glose": "seulement",
+                "francais_indices": [
+                  6
+                ]
+              },
+              {
+                "arabe": "المشّ",
+                "latin": "lmech",
+                "mot_id": "a2-34-mech",
+                "nature": "nom",
+                "parties": [
+                  {
+                    "arabe": "ال",
+                    "latin": "l",
+                    "nature": "article",
+                    "role": "article"
+                  },
+                  {
+                    "arabe": "مشّ",
+                    "latin": "mech",
+                    "role": "radical"
+                  }
+                ],
+                "glose": "le chat",
+                "francais_indices": [
+                  7,
+                  8
+                ]
+              }
+            ]
+          },
+          "suivant": "fin-ok"
+        },
+        {
+          "phrase": {
+            "arabe": "ما كنكدبش!",
+            "latin": "ma kankdebch!",
+            "francais": "Je ne mens pas !",
+            "audio": null,
+            "segments": [
+              {
+                "arabe": "ما كنكدبش",
+                "latin": "ma kankdebch",
+                "mot_id": "b1-38-kankdeb",
+                "nature": "verbe",
+                "glose": "je ne mens pas",
+                "francais_indices": [
+                  0,
+                  1,
+                  2,
+                  3
+                ]
+              }
+            ]
+          },
+          "suivant": "fin-courte"
+        }
+      ],
+      "fin": null
+    },
+    {
+      "id": "fin-ok",
+      "personnage": "Hajar",
+      "replique": {
+        "arabe": "واعر! هاد القصّة زوينة!",
+        "latin": "wa3er! had l9iSSa zwina!",
+        "francais": "Super ! Cette histoire est belle !",
+        "audio": null,
+        "segments": [
+          {
+            "arabe": "واعر",
+            "latin": "wa3er",
+            "mot_id": "a1-15-wa3er",
+            "nature": "adjectif",
+            "glose": "super",
+            "francais_indices": [
+              0
+            ]
+          },
+          {
+            "arabe": "هاد",
+            "latin": "had",
+            "mot_id": null,
+            "nature": "pronom",
+            "glose": "ce, cette",
+            "francais_indices": [
+              1
+            ]
+          },
+          {
+            "arabe": "القصّة",
+            "latin": "l9iSSa",
+            "mot_id": "a2-18-9issa",
+            "nature": "nom",
+            "parties": [
+              {
+                "arabe": "ال",
+                "latin": "l",
+                "role": "article"
+              },
+              {
+                "arabe": "قصّة",
+                "latin": "9iSSa",
+                "role": "radical"
+              }
+            ],
+            "glose": "l’histoire",
+            "francais_indices": [
+              2
+            ]
+          },
+          {
+            "arabe": "زوينة",
+            "latin": "zwina",
+            "mot_id": "a1-11-zwin",
+            "nature": "adjectif",
+            "parties": [
+              {
+                "arabe": "زوين",
+                "latin": "zwin",
+                "role": "radical"
+              },
+              {
+                "arabe": "ة",
+                "latin": "a",
+                "role": "suffixe"
+              }
+            ],
+            "glose": "belle",
+            "francais_indices": [
+              3,
+              4
+            ]
+          }
+        ]
+      },
+      "choix": [],
+      "fin": {
+        "type": "reussie",
+        "explication": "Tu as posé le décor avec kount, raconté l’événement au passé, puis donné la fin."
+      }
+    },
+    {
+      "id": "fin-courte",
+      "personnage": "Hajar",
+      "replique": {
+        "arabe": "واخا… يلاه نشربو القهوة.",
+        "latin": "wa5a… yallah nchrebou l9ahwa.",
+        "francais": "D’accord… Allons boire un café.",
+        "audio": null,
+        "segments": [
+          {
+            "arabe": "واخا",
+            "latin": "wa5a",
+            "mot_id": "a1-03-wa5a",
+            "nature": "expression",
+            "glose": "d’accord",
+            "francais_indices": [
+              0,
+              1
+            ]
+          },
+          {
+            "arabe": "يلاه",
+            "latin": "yallah",
+            "mot_id": "a1-13-yallah",
+            "nature": "expression",
+            "glose": "allons-y, allez",
+            "francais_indices": [
+              2
+            ]
+          },
+          {
+            "arabe": "نشربو",
+            "latin": "nchrebou",
+            "mot_id": "a1-03-chreb",
+            "nature": "verbe",
+            "glose": "boire, avec « nous »",
+            "francais_indices": [
+              3
+            ]
+          },
+          {
+            "arabe": "القهوة",
+            "latin": "l9ahwa",
+            "mot_id": "a1-03-9ahwa",
+            "nature": "nom",
+            "parties": [
+              {
+                "arabe": "ال",
+                "latin": "l",
+                "role": "article"
+              },
+              {
+                "arabe": "قهوة",
+                "latin": "9ahwa",
+                "role": "radical"
+              }
+            ],
+            "glose": "le café",
+            "francais_indices": [
+              4,
+              5
+            ]
+          }
+        ]
+      },
+      "choix": [],
+      "fin": {
+        "type": "maladroite",
+        "explication": "L’histoire s’arrête trop tôt. Ajoute la suite avec men be3d, puis la fin avec flle5er."
+      }
+    }
+  ],
+  "source": {
+    "type": "modele",
+    "ref": null
+  },
+  "doute": null,
+  "review_status": "a_relire"
+}

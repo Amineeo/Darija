@@ -243,7 +243,8 @@ describe('carte des notions', () => {
     expect(c.find((n) => n.notion.id === 'notion-futur')).toMatchObject({ etat: 'bloquee', unite_id: 'a2-20-voyage' });
     expect(c.find((n) => n.notion.id === 'notion-demonstratifs')).toMatchObject({ etat: 'bloquee', unite_id: 'a2-21-hotel' });
     expect(c.find((n) => n.notion.id === 'notion-accord-adjectif')).toMatchObject({ etat: 'bloquee', unite_id: 'a2-27-logement' });
-    expect(c.find((n) => n.notion.id === 'notion-kan-imparfait')).toMatchObject({ etat: 'avenir' });
+    expect(c.find((n) => n.notion.id === 'notion-kan-imparfait')).toMatchObject({ etat: 'bloquee', unite_id: 'b1-37-souvenir' });
+    expect(c.find((n) => n.notion.id === 'notion-connecteurs')).toMatchObject({ etat: 'avenir' });
     expect(c.some((n) => n.etat === 'etudiee')).toBe(false);
   });
   it('le bilan de l’unité 1 remplit ses prérequis et ouvre ceux de l’unité 2', async () => {

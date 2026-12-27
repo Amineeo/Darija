@@ -1,0 +1,1355 @@
+{
+  "id": "b1-37-situation",
+  "titre": "Le voisin de train",
+  "mission": "Dans le train de Casablanca, un vieux monsieur te parle de son enfance et te demande la tienne. Raconte un souvenir.",
+  "depart": "debut",
+  "noeuds": [
+    {
+      "id": "debut",
+      "personnage": "Le monsieur",
+      "replique": {
+        "arabe": "شحال هادي، كان هنا غير البحر. و نتا، فين كبرتي؟",
+        "latin": "ch7al hadi, kan hna ghir lb7er. w nta, fin kberti?",
+        "francais": "Autrefois, ici, il y avait seulement la mer. Et toi, où as-tu grandi ?",
+        "audio": null,
+        "segments": [
+          {
+            "arabe": "شحال هادي",
+            "latin": "ch7al hadi",
+            "mot_id": "a2-18-ch7al-hadi",
+            "nature": "adverbe",
+            "glose": "il y a longtemps",
+            "francais_indices": [
+              0
+            ]
+          },
+          {
+            "arabe": "كان",
+            "latin": "kan",
+            "mot_id": "a1-02-kan",
+            "nature": "verbe",
+            "parties": [
+              {
+                "arabe": "كان",
+                "latin": "kan",
+                "role": "radical"
+              }
+            ],
+            "glose": "il était",
+            "francais_indices": [
+              2,
+              3,
+              4
+            ]
+          },
+          {
+            "arabe": "هنا",
+            "latin": "hna",
+            "mot_id": "a1-01-hna",
+            "nature": "adverbe",
+            "glose": "ici",
+            "francais_indices": [
+              1
+            ]
+          },
+          {
+            "arabe": "غير",
+            "latin": "ghir",
+            "mot_id": "a1-04-ghir",
+            "nature": "adverbe",
+            "glose": "seulement",
+            "francais_indices": [
+              5
+            ]
+          },
+          {
+            "arabe": "البحر",
+            "latin": "lb7er",
+            "mot_id": "a1-05-b7er",
+            "nature": "nom",
+            "parties": [
+              {
+                "arabe": "ال",
+                "latin": "l",
+                "role": "article"
+              },
+              {
+                "arabe": "بحر",
+                "latin": "b7er",
+                "role": "radical"
+              }
+            ],
+            "glose": "la mer, la plage",
+            "francais_indices": [
+              6,
+              7
+            ]
+          },
+          {
+            "arabe": "و",
+            "latin": "w",
+            "mot_id": "a1-01-w",
+            "nature": "connecteur",
+            "glose": "et",
+            "francais_indices": [
+              8
+            ]
+          },
+          {
+            "arabe": "نتا",
+            "latin": "nta",
+            "mot_id": "a1-01-nta",
+            "nature": "pronom",
+            "glose": "toi, à un homme",
+            "francais_indices": [
+              9
+            ]
+          },
+          {
+            "arabe": "فين",
+            "latin": "fin",
+            "mot_id": "a1-02-fin",
+            "nature": "interrogatif",
+            "glose": "où",
+            "francais_indices": [
+              10
+            ]
+          },
+          {
+            "arabe": "كبرتي",
+            "latin": "kberti",
+            "mot_id": "b1-37-kber",
+            "nature": "verbe",
+            "glose": "tu as grandi",
+            "francais_indices": [
+              11,
+              12
+            ]
+          }
+        ]
+      },
+      "choix": [
+        {
+          "phrase": {
+            "arabe": "كبرت ف واحد المدينة صغيرة.",
+            "latin": "kbert f wa7ed lmdina Sghira.",
+            "francais": "J’ai grandi dans une petite ville.",
+            "audio": null,
+            "segments": [
+              {
+                "arabe": "كبرت",
+                "latin": "kbert",
+                "mot_id": "b1-37-kber",
+                "nature": "verbe",
+                "glose": "j’ai grandi",
+                "francais_indices": [
+                  0,
+                  1,
+                  2
+                ]
+              },
+              {
+                "arabe": "ف",
+                "latin": "f",
+                "mot_id": "a1-01-f",
+                "nature": "preposition",
+                "glose": "dans",
+                "francais_indices": [
+                  3
+                ]
+              },
+              {
+                "arabe": "واحد",
+                "latin": "wa7ed",
+                "mot_id": "a1-14-wa7ed",
+                "nature": "nombre",
+                "glose": "un",
+                "francais_indices": [
+                  4
+                ]
+              },
+              {
+                "arabe": "المدينة",
+                "latin": "lmdina",
+                "mot_id": "a1-05-mdina",
+                "nature": "nom",
+                "parties": [
+                  {
+                    "arabe": "ال",
+                    "latin": "l",
+                    "role": "article"
+                  },
+                  {
+                    "arabe": "مدينة",
+                    "latin": "mdina",
+                    "role": "radical"
+                  }
+                ],
+                "glose": "la médina, la ville",
+                "francais_indices": [
+                  6
+                ]
+              },
+              {
+                "arabe": "صغيرة",
+                "latin": "Sghira",
+                "mot_id": "a1-02-sghir",
+                "nature": "adjectif",
+                "parties": [
+                  {
+                    "arabe": "صغير",
+                    "latin": "Sghir",
+                    "role": "radical"
+                  },
+                  {
+                    "arabe": "ة",
+                    "latin": "a",
+                    "role": "suffixe"
+                  }
+                ],
+                "glose": "petite, jeune",
+                "francais_indices": [
+                  5
+                ]
+              }
+            ]
+          },
+          "suivant": "enfance"
+        },
+        {
+          "phrase": {
+            "arabe": "غادي نمشي ل كازا.",
+            "latin": "ghadi nmchi l kaza.",
+            "francais": "Je vais aller à Casablanca.",
+            "audio": null,
+            "segments": [
+              {
+                "arabe": "غادي",
+                "latin": "ghadi",
+                "mot_id": null,
+                "nature": "verbe",
+                "glose": "marque le futur",
+                "francais_indices": [
+                  0,
+                  1,
+                  2
+                ]
+              },
+              {
+                "arabe": "نمشي",
+                "latin": "nmchi",
+                "mot_id": "a1-05-mcha",
+                "nature": "verbe",
+                "parties": [
+                  {
+                    "arabe": "ن",
+                    "latin": "n",
+                    "role": "prefixe"
+                  },
+                  {
+                    "arabe": "مشي",
+                    "latin": "mchi",
+                    "role": "radical"
+                  }
+                ],
+                "glose": "aller, avec « je »",
+                "francais_indices": [
+                  0,
+                  1,
+                  2
+                ]
+              },
+              {
+                "arabe": "ل",
+                "latin": "l",
+                "mot_id": null,
+                "nature": "preposition",
+                "glose": "à",
+                "francais_indices": [
+                  3
+                ]
+              },
+              {
+                "arabe": "كازا",
+                "latin": "kaza",
+                "mot_id": "a1-16-kaza",
+                "nature": "nom",
+                "glose": "Casablanca",
+                "francais_indices": [
+                  4
+                ]
+              }
+            ]
+          },
+          "suivant": "hors-sujet"
+        }
+      ],
+      "fin": null
+    },
+    {
+      "id": "hors-sujet",
+      "personnage": "Le monsieur",
+      "replique": {
+        "arabe": "مزيان، ولكن سوّلتك على صغرك: فين كبرتي؟",
+        "latin": "mezyan, walakin sewweltek 3la Sghourek: fin kberti?",
+        "francais": "Bien, mais je t’interroge sur ton enfance : où as-tu grandi ?",
+        "audio": null,
+        "segments": [
+          {
+            "arabe": "مزيان",
+            "latin": "mezyan",
+            "mot_id": "a1-01-mezyan",
+            "nature": "adverbe",
+            "glose": "bien",
+            "francais_indices": [
+              0
+            ]
+          },
+          {
+            "arabe": "ولكن",
+            "latin": "walakin",
+            "mot_id": "a1-02-walakin",
+            "nature": "connecteur",
+            "glose": "mais",
+            "francais_indices": [
+              1
+            ]
+          },
+          {
+            "arabe": "سوّلتك",
+            "latin": "sewweltek",
+            "mot_id": "a1-10-sewwel",
+            "nature": "verbe",
+            "parties": [
+              {
+                "latin": "sewwelt",
+                "arabe": "سوّلت",
+                "role": "radical"
+              },
+              {
+                "latin": "ek",
+                "arabe": "ك",
+                "role": "pronom",
+                "nature": "pronom"
+              }
+            ],
+            "glose": "je t’ai demandé",
+            "francais_indices": [
+              2,
+              3,
+              4
+            ]
+          },
+          {
+            "arabe": "على",
+            "latin": "3la",
+            "mot_id": "a1-05-3la",
+            "nature": "preposition",
+            "glose": "sur, à",
+            "francais_indices": [
+              5
+            ]
+          },
+          {
+            "arabe": "صغرك",
+            "latin": "Sghourek",
+            "mot_id": "b1-37-sghouri",
+            "nature": "nom",
+            "parties": [
+              {
+                "latin": "Sghour",
+                "arabe": "صغر",
+                "role": "radical"
+              },
+              {
+                "latin": "ek",
+                "arabe": "ك",
+                "role": "pronom",
+                "nature": "pronom"
+              }
+            ],
+            "glose": "ton enfance",
+            "francais_indices": [
+              6,
+              7
+            ]
+          },
+          {
+            "arabe": "فين",
+            "latin": "fin",
+            "mot_id": "a1-02-fin",
+            "nature": "interrogatif",
+            "glose": "où",
+            "francais_indices": [
+              8
+            ]
+          },
+          {
+            "arabe": "كبرتي",
+            "latin": "kberti",
+            "mot_id": "b1-37-kber",
+            "nature": "verbe",
+            "glose": "tu as grandi",
+            "francais_indices": [
+              9,
+              10
+            ]
+          }
+        ]
+      },
+      "choix": [
+        {
+          "phrase": {
+            "arabe": "أه، سمح ليا! كبرت ف فرنسا.",
+            "latin": "ah, sme7 liya! kbert f fransa.",
+            "francais": "Ah, pardon ! J’ai grandi en France.",
+            "audio": null,
+            "segments": [
+              {
+                "arabe": "أه",
+                "latin": "ah",
+                "mot_id": null,
+                "nature": "expression",
+                "glose": "ah",
+                "francais_indices": [
+                  0
+                ]
+              },
+              {
+                "arabe": "سمح ليا",
+                "latin": "sme7 liya",
+                "mot_id": null,
+                "nature": "expression",
+                "glose": "pardon, à un homme",
+                "francais_indices": [
+                  1
+                ]
+              },
+              {
+                "arabe": "كبرت",
+                "latin": "kbert",
+                "mot_id": "b1-37-kber",
+                "nature": "verbe",
+                "glose": "j’ai grandi",
+                "francais_indices": [
+                  2,
+                  3,
+                  4
+                ]
+              },
+              {
+                "arabe": "ف",
+                "latin": "f",
+                "mot_id": "a1-01-f",
+                "nature": "preposition",
+                "glose": "dans",
+                "francais_indices": [
+                  5
+                ]
+              },
+              {
+                "arabe": "فرنسا",
+                "latin": "fransa",
+                "mot_id": null,
+                "nature": "nom",
+                "glose": "la France",
+                "francais_indices": [
+                  6
+                ]
+              }
+            ]
+          },
+          "suivant": "enfance"
+        },
+        {
+          "phrase": {
+            "arabe": "ما عقلتش.",
+            "latin": "ma 39eltch.",
+            "francais": "Je ne me souviens pas.",
+            "audio": "b1-37/ecoute-22.mp3",
+            "segments": [
+              {
+                "arabe": "ما عقلتش",
+                "latin": "ma 39eltch",
+                "mot_id": "b1-37-39el",
+                "nature": "verbe",
+                "glose": "je ne me suis pas souvenu",
+                "francais_indices": [
+                  0,
+                  1,
+                  2,
+                  3,
+                  4
+                ]
+              }
+            ]
+          },
+          "suivant": "fin-courte"
+        }
+      ],
+      "fin": null
+    },
+    {
+      "id": "enfance",
+      "personnage": "Le monsieur",
+      "replique": {
+        "arabe": "و شنو كنتي كتدير ملّي كنتي صغير؟",
+        "latin": "w chnou kounti katdir melli kounti Sghir?",
+        "francais": "Et que faisais-tu quand tu étais petit ?",
+        "audio": null,
+        "segments": [
+          {
+            "arabe": "و",
+            "latin": "w",
+            "mot_id": "a1-01-w",
+            "nature": "connecteur",
+            "glose": "et",
+            "francais_indices": [
+              0
+            ]
+          },
+          {
+            "arabe": "شنو",
+            "latin": "chnou",
+            "mot_id": "a1-01-chnou",
+            "nature": "interrogatif",
+            "glose": "quoi",
+            "francais_indices": [
+              1
+            ]
+          },
+          {
+            "arabe": "كنتي",
+            "latin": "kounti",
+            "mot_id": "a1-02-kan",
+            "nature": "verbe",
+            "glose": "tu étais",
+            "francais_indices": [
+              2
+            ]
+          },
+          {
+            "arabe": "كتدير",
+            "latin": "katdir",
+            "mot_id": "a1-01-dar",
+            "nature": "verbe",
+            "parties": [
+              {
+                "arabe": "كت",
+                "latin": "kat",
+                "role": "prefixe"
+              },
+              {
+                "arabe": "دير",
+                "latin": "dir",
+                "role": "radical"
+              }
+            ],
+            "glose": "elle fait",
+            "francais_indices": [
+              2
+            ]
+          },
+          {
+            "arabe": "ملّي",
+            "latin": "melli",
+            "mot_id": "a2-26-melli",
+            "nature": "connecteur",
+            "glose": "quand, une fois que",
+            "francais_indices": [
+              3
+            ]
+          },
+          {
+            "arabe": "كنتي",
+            "latin": "kounti",
+            "mot_id": "a1-02-kan",
+            "nature": "verbe",
+            "glose": "tu étais",
+            "francais_indices": [
+              4,
+              5
+            ]
+          },
+          {
+            "arabe": "صغير",
+            "latin": "Sghir",
+            "mot_id": "a1-02-sghir",
+            "nature": "adjectif",
+            "glose": "petit",
+            "francais_indices": [
+              6
+            ]
+          }
+        ]
+      },
+      "choix": [
+        {
+          "phrase": {
+            "arabe": "كنت كنلعب مع ولاد عمّي ف الزنقة.",
+            "latin": "kount kanl3eb m3a wlad 3emmi f zzen9a.",
+            "francais": "Je jouais avec mes cousins dans la rue.",
+            "audio": null,
+            "segments": [
+              {
+                "arabe": "كنت",
+                "latin": "kount",
+                "mot_id": "a1-02-kan",
+                "nature": "verbe",
+                "parties": [
+                  {
+                    "arabe": "كن",
+                    "latin": "koun",
+                    "role": "radical"
+                  },
+                  {
+                    "arabe": "ت",
+                    "latin": "t",
+                    "role": "suffixe"
+                  }
+                ],
+                "glose": "j’étais",
+                "francais_indices": [
+                  0,
+                  1
+                ]
+              },
+              {
+                "arabe": "كنلعب",
+                "latin": "kanl3eb",
+                "mot_id": "a1-15-l3eb",
+                "nature": "verbe",
+                "parties": [
+                  {
+                    "arabe": "كن",
+                    "latin": "kan",
+                    "role": "prefixe"
+                  },
+                  {
+                    "arabe": "لعب",
+                    "latin": "l3eb",
+                    "role": "radical"
+                  }
+                ],
+                "glose": "je joue",
+                "francais_indices": [
+                  0,
+                  1
+                ]
+              },
+              {
+                "arabe": "مع",
+                "latin": "m3a",
+                "mot_id": "a1-02-m3a",
+                "nature": "preposition",
+                "glose": "avec",
+                "francais_indices": [
+                  2
+                ]
+              },
+              {
+                "arabe": "ولاد عمّي",
+                "latin": "wlad 3emmi",
+                "mot_id": "b1-37-weld-3emmi",
+                "nature": "expression",
+                "glose": "mes cousins",
+                "francais_indices": [
+                  3,
+                  4
+                ]
+              },
+              {
+                "arabe": "ف",
+                "latin": "f",
+                "mot_id": "a1-01-f",
+                "nature": "preposition",
+                "glose": "dans",
+                "francais_indices": [
+                  5
+                ]
+              },
+              {
+                "arabe": "الزنقة",
+                "latin": "zzen9a",
+                "mot_id": "a1-05-zen9a",
+                "nature": "nom",
+                "parties": [
+                  {
+                    "arabe": "ال",
+                    "latin": "z",
+                    "role": "article"
+                  },
+                  {
+                    "arabe": "زنقة",
+                    "latin": "zen9a",
+                    "role": "radical"
+                  }
+                ],
+                "glose": "la rue",
+                "francais_indices": [
+                  6,
+                  7
+                ]
+              }
+            ]
+          },
+          "suivant": "souvenir"
+        },
+        {
+          "phrase": {
+            "arabe": "لعبت ف الزنقة.",
+            "latin": "l3ebt f zzen9a.",
+            "francais": "J’ai joué dans la rue.",
+            "audio": null,
+            "segments": [
+              {
+                "arabe": "لعبت",
+                "latin": "l3ebt",
+                "mot_id": "a1-15-l3eb",
+                "nature": "verbe",
+                "parties": [
+                  {
+                    "arabe": "لعب",
+                    "latin": "l3eb",
+                    "role": "radical"
+                  },
+                  {
+                    "arabe": "ت",
+                    "latin": "t",
+                    "role": "suffixe"
+                  }
+                ],
+                "glose": "j’ai joué",
+                "francais_indices": [
+                  0,
+                  1,
+                  2
+                ]
+              },
+              {
+                "arabe": "ف",
+                "latin": "f",
+                "mot_id": "a1-01-f",
+                "nature": "preposition",
+                "glose": "dans",
+                "francais_indices": [
+                  3
+                ]
+              },
+              {
+                "arabe": "الزنقة",
+                "latin": "zzen9a",
+                "mot_id": "a1-05-zen9a",
+                "nature": "nom",
+                "parties": [
+                  {
+                    "arabe": "ال",
+                    "latin": "z",
+                    "role": "article"
+                  },
+                  {
+                    "arabe": "زنقة",
+                    "latin": "zen9a",
+                    "role": "radical"
+                  }
+                ],
+                "glose": "la rue",
+                "francais_indices": [
+                  4,
+                  5
+                ]
+              }
+            ]
+          },
+          "suivant": "une-fois"
+        }
+      ],
+      "fin": null
+    },
+    {
+      "id": "une-fois",
+      "personnage": "Le monsieur",
+      "replique": {
+        "arabe": "غير مرّة وحدة؟",
+        "latin": "ghir merra we7da?",
+        "francais": "Une fois seulement ?",
+        "audio": null,
+        "segments": [
+          {
+            "arabe": "غير",
+            "latin": "ghir",
+            "mot_id": "a1-04-ghir",
+            "nature": "adverbe",
+            "glose": "seulement",
+            "francais_indices": [
+              2
+            ]
+          },
+          {
+            "arabe": "مرّة",
+            "latin": "merra",
+            "mot_id": "a1-09-merra",
+            "nature": "nom",
+            "glose": "une fois",
+            "francais_indices": [
+              0,
+              1
+            ]
+          },
+          {
+            "arabe": "وحدة",
+            "latin": "we7da",
+            "mot_id": null,
+            "nature": "pronom",
+            "glose": "une, l’une",
+            "francais_indices": [
+              0,
+              1
+            ]
+          }
+        ]
+      },
+      "choix": [
+        {
+          "phrase": {
+            "arabe": "لا، كل نهار! كنت كنلعب ديما.",
+            "latin": "lla, koul nhar! kount kanl3eb dima.",
+            "francais": "Non, tous les jours ! Je jouais tout le temps.",
+            "audio": null,
+            "segments": [
+              {
+                "arabe": "لا",
+                "latin": "lla",
+                "mot_id": "a1-01-lla",
+                "nature": "expression",
+                "glose": "non",
+                "francais_indices": [
+                  0
+                ]
+              },
+              {
+                "arabe": "كل نهار",
+                "latin": "koul nhar",
+                "mot_id": "a1-12-koul-nhar",
+                "nature": "adverbe",
+                "glose": "tous les jours",
+                "francais_indices": [
+                  1,
+                  2,
+                  3
+                ]
+              },
+              {
+                "arabe": "كنت",
+                "latin": "kount",
+                "mot_id": "a1-02-kan",
+                "nature": "verbe",
+                "parties": [
+                  {
+                    "arabe": "كن",
+                    "latin": "koun",
+                    "role": "radical"
+                  },
+                  {
+                    "arabe": "ت",
+                    "latin": "t",
+                    "role": "suffixe"
+                  }
+                ],
+                "glose": "j’étais",
+                "francais_indices": [
+                  4,
+                  5
+                ]
+              },
+              {
+                "arabe": "كنلعب",
+                "latin": "kanl3eb",
+                "mot_id": "a1-15-l3eb",
+                "nature": "verbe",
+                "parties": [
+                  {
+                    "arabe": "كن",
+                    "latin": "kan",
+                    "role": "prefixe"
+                  },
+                  {
+                    "arabe": "لعب",
+                    "latin": "l3eb",
+                    "role": "radical"
+                  }
+                ],
+                "glose": "je joue",
+                "francais_indices": [
+                  4,
+                  5
+                ]
+              },
+              {
+                "arabe": "ديما",
+                "latin": "dima",
+                "mot_id": "a1-02-dima",
+                "nature": "adverbe",
+                "glose": "tout le temps",
+                "francais_indices": [
+                  6,
+                  7,
+                  8
+                ]
+              }
+            ]
+          },
+          "suivant": "souvenir"
+        },
+        {
+          "phrase": {
+            "arabe": "إيه.",
+            "latin": "iyeh.",
+            "francais": "Oui.",
+            "audio": null,
+            "segments": [
+              {
+                "arabe": "إيه",
+                "latin": "iyeh",
+                "mot_id": "a1-01-iyeh",
+                "nature": "expression",
+                "glose": "oui",
+                "francais_indices": [
+                  0
+                ]
+              }
+            ]
+          },
+          "suivant": "fin-courte"
+        }
+      ],
+      "fin": null
+    },
+    {
+      "id": "souvenir",
+      "personnage": "Le monsieur",
+      "replique": {
+        "arabe": "زوين! و على شنو باقي عاقل؟",
+        "latin": "zwin! w 3la chnou ba9i 3a9el?",
+        "francais": "C’est beau ! Et de quoi te souviens-tu encore ?",
+        "audio": null,
+        "segments": [
+          {
+            "arabe": "زوين",
+            "latin": "zwin",
+            "mot_id": "a1-11-zwin",
+            "nature": "adjectif",
+            "glose": "beau",
+            "francais_indices": [
+              0,
+              1,
+              2
+            ]
+          },
+          {
+            "arabe": "و",
+            "latin": "w",
+            "mot_id": "a1-01-w",
+            "nature": "connecteur",
+            "glose": "et",
+            "francais_indices": [
+              3
+            ]
+          },
+          {
+            "arabe": "على",
+            "latin": "3la",
+            "mot_id": "a1-05-3la",
+            "nature": "preposition",
+            "glose": "sur, à",
+            "francais_indices": [
+              4
+            ]
+          },
+          {
+            "arabe": "شنو",
+            "latin": "chnou",
+            "mot_id": "a1-01-chnou",
+            "nature": "interrogatif",
+            "glose": "quoi",
+            "francais_indices": [
+              5
+            ]
+          },
+          {
+            "arabe": "باقي",
+            "latin": "ba9i",
+            "mot_id": "b1-37-ba9i",
+            "nature": "adverbe",
+            "glose": "encore",
+            "francais_indices": [
+              6,
+              7,
+              8
+            ]
+          },
+          {
+            "arabe": "عاقل",
+            "latin": "3a9el",
+            "mot_id": "b1-37-3a9el",
+            "nature": "adjectif",
+            "glose": "qui se souvient",
+            "francais_indices": [
+              6,
+              7,
+              8
+            ]
+          }
+        ]
+      },
+      "choix": [
+        {
+          "phrase": {
+            "arabe": "باقي عاقل على جدّة و الحجايات ديالها.",
+            "latin": "ba9i 3a9el 3la jedda w l7jayat dyalha.",
+            "francais": "Je me souviens encore de ma grand-mère et de ses contes.",
+            "audio": null,
+            "segments": [
+              {
+                "arabe": "باقي",
+                "latin": "ba9i",
+                "mot_id": "b1-37-ba9i",
+                "nature": "adverbe",
+                "glose": "encore",
+                "francais_indices": [
+                  0,
+                  1,
+                  2,
+                  3
+                ]
+              },
+              {
+                "arabe": "عاقل",
+                "latin": "3a9el",
+                "mot_id": "b1-37-3a9el",
+                "nature": "adjectif",
+                "glose": "qui se souvient",
+                "francais_indices": [
+                  0,
+                  1,
+                  2,
+                  3
+                ]
+              },
+              {
+                "arabe": "على",
+                "latin": "3la",
+                "mot_id": "a1-05-3la",
+                "nature": "preposition",
+                "glose": "sur, à",
+                "francais_indices": [
+                  4
+                ]
+              },
+              {
+                "arabe": "جدّة",
+                "latin": "jedda",
+                "mot_id": "b1-37-jedda",
+                "nature": "nom",
+                "glose": "grand-mère",
+                "francais_indices": [
+                  5,
+                  6
+                ]
+              },
+              {
+                "arabe": "و",
+                "latin": "w",
+                "mot_id": "a1-01-w",
+                "nature": "connecteur",
+                "glose": "et",
+                "francais_indices": [
+                  7
+                ]
+              },
+              {
+                "arabe": "الحجايات",
+                "latin": "l7jayat",
+                "mot_id": "b1-37-7jaya",
+                "nature": "nom",
+                "parties": [
+                  {
+                    "latin": "l",
+                    "arabe": "ال",
+                    "role": "article",
+                    "nature": "article"
+                  },
+                  {
+                    "latin": "7jayat",
+                    "arabe": "حجايات",
+                    "role": "radical"
+                  }
+                ],
+                "glose": "les contes",
+                "francais_indices": [
+                  10
+                ]
+              },
+              {
+                "arabe": "ديالها",
+                "latin": "dyalha",
+                "mot_id": "a1-02-dyal",
+                "nature": "pronom",
+                "parties": [
+                  {
+                    "arabe": "ديال",
+                    "latin": "dyal",
+                    "role": "radical"
+                  },
+                  {
+                    "arabe": "ها",
+                    "latin": "ha",
+                    "role": "pronom"
+                  }
+                ],
+                "glose": "à elle : son, sa",
+                "francais_indices": [
+                  8,
+                  9
+                ]
+              }
+            ]
+          },
+          "suivant": "fin-ok"
+        },
+        {
+          "phrase": {
+            "arabe": "نسيت كولشي.",
+            "latin": "nsit koulchi.",
+            "francais": "J’ai tout oublié.",
+            "audio": null,
+            "segments": [
+              {
+                "arabe": "نسيت",
+                "latin": "nsit",
+                "mot_id": "a2-35-nsa",
+                "nature": "verbe",
+                "glose": "j’ai oublié",
+                "francais_indices": [
+                  0,
+                  1,
+                  3
+                ]
+              },
+              {
+                "arabe": "كولشي",
+                "latin": "koulchi",
+                "mot_id": "a1-07-koulchi",
+                "nature": "pronom",
+                "glose": "tout",
+                "francais_indices": [
+                  2
+                ]
+              }
+            ]
+          },
+          "suivant": "fin-courte"
+        }
+      ],
+      "fin": null
+    },
+    {
+      "id": "fin-ok",
+      "personnage": "Le monsieur",
+      "replique": {
+        "arabe": "ذكرى زوينة! هادشي فكّرني ف جدّة حتى أنا، الله يرحمها.",
+        "latin": "dikra zwina! hadchi fekkerni f jedda 7tta ana, llah yre7mha.",
+        "francais": "Un beau souvenir ! Cela m’a rappelé ma grand-mère, moi aussi, paix à son âme.",
+        "audio": null,
+        "segments": [
+          {
+            "arabe": "ذكرى",
+            "latin": "dikra",
+            "mot_id": "a2-36-dikra",
+            "nature": "nom",
+            "glose": "souvenir",
+            "francais_indices": [
+              0,
+              2
+            ]
+          },
+          {
+            "arabe": "زوينة",
+            "latin": "zwina",
+            "mot_id": "a1-11-zwin",
+            "nature": "adjectif",
+            "parties": [
+              {
+                "arabe": "زوين",
+                "latin": "zwin",
+                "role": "radical"
+              },
+              {
+                "arabe": "ة",
+                "latin": "a",
+                "role": "suffixe"
+              }
+            ],
+            "glose": "belle",
+            "francais_indices": [
+              1
+            ]
+          },
+          {
+            "arabe": "هادشي",
+            "latin": "hadchi",
+            "mot_id": "a1-04-hadchi",
+            "nature": "pronom",
+            "glose": "ça, tout ça",
+            "francais_indices": [
+              3
+            ]
+          },
+          {
+            "arabe": "فكّرني",
+            "latin": "fekkerni",
+            "mot_id": "b1-37-kayfekkerni",
+            "nature": "verbe",
+            "parties": [
+              {
+                "latin": "fekker",
+                "arabe": "فكّر",
+                "role": "radical"
+              },
+              {
+                "latin": "ni",
+                "arabe": "ني",
+                "role": "pronom",
+                "nature": "pronom"
+              }
+            ],
+            "glose": "il m’a rappelé",
+            "francais_indices": [
+              4,
+              5,
+              6
+            ]
+          },
+          {
+            "arabe": "ف",
+            "latin": "f",
+            "mot_id": "a1-01-f",
+            "nature": "preposition",
+            "glose": "dans",
+            "francais_indices": [
+              4,
+              5,
+              6
+            ]
+          },
+          {
+            "arabe": "جدّة",
+            "latin": "jedda",
+            "mot_id": "b1-37-jedda",
+            "nature": "nom",
+            "glose": "grand-mère",
+            "francais_indices": [
+              7,
+              8
+            ]
+          },
+          {
+            "arabe": "حتى",
+            "latin": "7tta",
+            "mot_id": "a1-03-7tta",
+            "nature": "adverbe",
+            "glose": "aussi",
+            "francais_indices": [
+              9,
+              10
+            ]
+          },
+          {
+            "arabe": "أنا",
+            "latin": "ana",
+            "mot_id": "a1-01-ana",
+            "nature": "pronom",
+            "glose": "moi, je",
+            "francais_indices": [
+              9,
+              10
+            ]
+          },
+          {
+            "arabe": "الله يرحمها",
+            "latin": "llah yre7mha",
+            "mot_id": "b1-37-llah-yre7mou",
+            "nature": "expression",
+            "glose": "paix à son âme, à elle",
+            "francais_indices": [
+              11,
+              12,
+              13,
+              14
+            ]
+          }
+        ]
+      },
+      "choix": [],
+      "fin": {
+        "type": "reussie",
+        "explication": "Tu as raconté une habitude avec kount kan-, puis un souvenir précis."
+      }
+    },
+    {
+      "id": "fin-courte",
+      "personnage": "Le monsieur",
+      "replique": {
+        "arabe": "ماشي مشكل. طريق السلامة!",
+        "latin": "machi mouchkil. Tri9 ssalama!",
+        "francais": "Pas de problème. Bon voyage !",
+        "audio": null,
+        "segments": [
+          {
+            "arabe": "ماشي",
+            "latin": "machi",
+            "mot_id": "a1-01-machi",
+            "nature": "negation",
+            "glose": "ne… pas",
+            "francais_indices": [
+              0,
+              1
+            ]
+          },
+          {
+            "arabe": "مشكل",
+            "latin": "mouchkil",
+            "mot_id": "a1-14-mouchkil",
+            "nature": "nom",
+            "glose": "problème",
+            "francais_indices": [
+              2
+            ]
+          },
+          {
+            "arabe": "طريق السلامة",
+            "latin": "Tri9 ssalama",
+            "mot_id": "a1-16-tri9-ssalama",
+            "nature": "expression",
+            "glose": "bon voyage, bonne route",
+            "francais_indices": [
+              3,
+              4
+            ]
+          }
+        ]
+      },
+      "choix": [],
+      "fin": {
+        "type": "maladroite",
+        "explication": "La conversation s’arrête. Avec « kount kanl3eb… » ou « ba9i 3a9el 3la… », tu la prolonges."
+      }
+    }
+  ],
+  "source": {
+    "type": "modele",
+    "ref": null
+  },
+  "doute": null,
+  "review_status": "a_relire"
+}
