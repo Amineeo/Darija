@@ -315,3 +315,19 @@ Plan accepté par l'utilisateur le 26 décembre 2026.
 | « jamais » laissé de côté dans la fiche du passé négatif | une notion à part |
 | Phrases d'écoute écartées au moindre écart avec la transcription, ou en contradiction avec le contenu | par exemple `5bar 5ayba`, alors que l'unité enseigne `5bar` au masculin |
 | Deux tests mis à jour, sans baisser d'exigence : exercice d'association joué avec le contenu, `notion-passe` désormais rédigée | premiers exercices d'association écrits, première notion du passé |
+
+## Unités A2 19 et 20
+
+Plan accepté par l'utilisateur le 27 décembre 2026.
+
+| Décision | Raison |
+|---|---|
+| Quatre notions ajoutées à `content/grammaire.json` : choisir, négocier, « je ne vais pas », situer un projet | chaque unité enseigne trois notions |
+| « Plus cher que » : `ghla men`, avec une note visible, au lieu du `ghali 3la` prévu au plan | aucune des deux tournures n'est attestée dans DODa ; `ghla men` suit `kber men` et `r5eS men`, et `ghali 3la` se confond avec `ghali 3liya`, « cher pour moi » |
+| « Aller-retour » écarté | forme non trouvée dans les sources |
+| `reb3 mya` gardé, doute noté | formé comme `telt mya` et `5ems mya`, attestés |
+| « Prendre des photos » : `na5oud ttSawer`, et non `ndir` | `ndir ttSawer` introuvable ; la source a `na5oud`, `nsewwer` et `Dreb tSawer` |
+| Futur court (`ghanmchi`) accepté à chaque saisie, enseigné en exception | courant à l'oral ; les phrases d'écoute l'emploient |
+| Phrases d'écoute écartées quand la transcription s'éloigne du texte | même règle que pour les unités 17 et 18 |
+| Phrases d'écoute ajoutées pour des mots anciens | sans elles, moins de 85 % des mots s'entendraient, seuil fixé par un test |
+| Un test mis à jour, sans baisser d'exigence : `notion-futur` est rédigée, `notion-demonstratifs` sert d'exemple de notion à venir | première notion du futur écrite |
