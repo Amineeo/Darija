@@ -107,7 +107,7 @@
   - chacune : 3 fiches, 5 leçons, 54 exercices, dialogue, texte, mise en situation ; 50 et 57 enregistrements réels ;
   - contenu, exercices et écoute contrôlés par `relecteur-darija` ; corrections faites, non relues une seconde fois ; phrases d'écoute seulement comparées à une transcription automatique ; choix dans `docs/DECISIONS.md` ;
   - `npm run parcours` joué en entier sur chacune, `npm run parcours:suivi` joué avec 28 unités, aucun défaut mesuré ; premier essai de l'unité 28 arrêté sur un délai de 5 secondes, avec un autre parcours lancé en même temps, rejoué seul et en entier ensuite.
-- Unités A2 29 « Les études » (30 mots, verbes `fhem`, `nje7`) et 30 « Les loisirs » (30 mots, verbes `sme3`, `tferrej`), écrites le 27 décembre 2026, en attente de l'accord de l'utilisateur pour la fusion :
+- Unités A2 29 « Les études » (30 mots, verbes `fhem`, `nje7`) et 30 « Les loisirs » (30 mots, verbes `sme3`, `tferrej`), écrites, fusionnées et en ligne le 27 décembre 2026, avec l'accord de l'utilisateur :
   - chacune : 3 fiches, 5 leçons, 54 exercices, dialogue, texte, mise en situation ; 52 et 49 enregistrements réels ;
   - contenu, exercices et écoute contrôlés par `relecteur-darija` ; corrections faites, non relues une seconde fois ; phrases d'écoute seulement comparées à une transcription automatique ; choix dans `docs/DECISIONS.md` ;
   - `npm run parcours` joué en entier sur chacune, `npm run parcours:suivi` joué avec 30 unités : aucun défaut mesuré au dernier essai, après plusieurs essais arrêtés qui ont révélé les deux défauts ci-dessous. Un autre essai de l'unité 29 s'est arrêté parce que le tirage n'avait donné aucune dictée dans une des parties ; rejoué ensuite.
