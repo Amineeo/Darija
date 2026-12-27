@@ -331,3 +331,20 @@ Plan accepté par l'utilisateur le 27 décembre 2026.
 | Phrases d'écoute écartées quand la transcription s'éloigne du texte | même règle que pour les unités 17 et 18 |
 | Phrases d'écoute ajoutées pour des mots anciens | sans elles, moins de 85 % des mots s'entendraient, seuil fixé par un test |
 | Un test mis à jour, sans baisser d'exigence : `notion-futur` est rédigée, `notion-demonstratifs` sert d'exemple de notion à venir | première notion du futur écrite |
+
+## Unités A2 21 et 22
+
+Plan accepté par l'utilisateur le 27 décembre 2026.
+
+| Décision | Raison |
+|---|---|
+| Quatre notions ajoutées à `content/grammaire.json` : signaler une panne, demander un service, « il y a dedans », guider avec des repères | chaque unité enseigne trois notions |
+| « Chambre double » (`doubl`) écarté | seul le verbe « doubler » est attesté dans DODa |
+| « Vite » et « fatigué » ne sont pas des mots nouveaux | déjà enseignés en A1 : `dghya`, `3eyyan` |
+| « Voisins » et « dehors » ne sont pas des cartes nouvelles | pluriel de `jar` et variante de `3la berra`, déjà enseignés |
+| `sadd` pour un commerce, `mesdoud` pour une porte ou une rue | c'est l'usage relevé dans DODa ; une note visible le dit |
+| « Le patron de l'hôtel » : `moul louTil`, doute noté | formé comme `moul ddar` et `moul l7anout` ; « réception » introuvable |
+| Aucun accord avec `farmasyan` | son genre n'est pas fixé depuis l'unité 9 |
+| Notes visibles pour `siktour`, `merkez` et `jami3a` | attestés, mais un autre mot est courant à l'oral |
+| Phrases d'écoute écartées quand la transcription s'éloigne du texte ; d'autres ajoutées pour des mots anciens | même règle que pour les unités 19 et 20, et seuil de 85 % de mots entendus fixé par un test |
+| Un test mis à jour, sans baisser d'exigence : `notion-demonstratifs` est rédigée, `notion-obligation` sert d'exemple de notion à venir | première notion de l'unité 21 écrite |

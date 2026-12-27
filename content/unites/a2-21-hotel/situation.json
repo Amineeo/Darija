@@ -1,0 +1,2146 @@
+{
+  "id": "a2-21-situation",
+  "titre": "La climatisation en panne",
+  "mission": "Il fait chaud, la climatisation est en panne et la rue est bruyante. Explique le problème et obtiens une autre chambre, sans te fâcher.",
+  "depart": "debut",
+  "noeuds": [
+    {
+      "id": "debut",
+      "personnage": "Hicham",
+      "replique": {
+        "arabe": "سلام! لاباس عليك؟ كولشي مزيان فالبيت؟",
+        "latin": "salam! labas 3lik? koulchi mezyan flbit?",
+        "francais": "Bonjour ! Tu vas bien ? Tout va bien dans la chambre ?",
+        "audio": null,
+        "segments": [
+          {
+            "arabe": "سلام",
+            "latin": "salam",
+            "mot_id": "a1-01-salam",
+            "nature": "expression",
+            "glose": "salut",
+            "francais_indices": [
+              0
+            ]
+          },
+          {
+            "arabe": "لاباس",
+            "latin": "labas",
+            "mot_id": "a1-01-labas",
+            "nature": "expression",
+            "glose": "ça va",
+            "francais_indices": [
+              2,
+              3
+            ]
+          },
+          {
+            "arabe": "عليك",
+            "latin": "3lik",
+            "mot_id": "a1-05-3la",
+            "nature": "preposition",
+            "parties": [
+              {
+                "latin": "3l",
+                "arabe": "عل",
+                "role": "radical",
+                "nature": "preposition"
+              },
+              {
+                "latin": "ik",
+                "arabe": "يك",
+                "role": "pronom",
+                "nature": "pronom"
+              }
+            ],
+            "glose": "sur toi ; ici : toi",
+            "francais_indices": [
+              1
+            ]
+          },
+          {
+            "arabe": "كولشي",
+            "latin": "koulchi",
+            "mot_id": "a1-07-koulchi",
+            "nature": "pronom",
+            "glose": "tout",
+            "francais_indices": [
+              4
+            ]
+          },
+          {
+            "arabe": "مزيان",
+            "latin": "mezyan",
+            "mot_id": "a1-01-mezyan",
+            "nature": "adverbe",
+            "glose": "bien",
+            "francais_indices": [
+              5,
+              6
+            ]
+          },
+          {
+            "arabe": "فالبيت",
+            "latin": "flbit",
+            "mot_id": "a1-07-bit",
+            "nature": "nom",
+            "parties": [
+              {
+                "latin": "f",
+                "arabe": "ف",
+                "role": "preposition",
+                "nature": "preposition",
+                "francais_indices": [
+                  7
+                ]
+              },
+              {
+                "latin": "l",
+                "arabe": "ال",
+                "role": "article"
+              },
+              {
+                "latin": "bit",
+                "arabe": "بيت",
+                "role": "radical"
+              }
+            ],
+            "glose": "dans la chambre",
+            "francais_indices": [
+              7,
+              8,
+              9
+            ]
+          }
+        ]
+      },
+      "choix": [
+        {
+          "phrase": {
+            "arabe": "لا، كاين شي مشكل. الكليما ما خدّاماش.",
+            "latin": "lla, kayn chi mouchkil. lklima ma 5eddamach.",
+            "francais": "Non, il y a un problème. La climatisation ne marche pas.",
+            "audio": null,
+            "segments": [
+              {
+                "arabe": "لا",
+                "latin": "lla",
+                "mot_id": "a1-01-lla",
+                "nature": "expression",
+                "glose": "non",
+                "francais_indices": [
+                  0
+                ]
+              },
+              {
+                "arabe": "كاين",
+                "latin": "kayn",
+                "mot_id": "a1-07-kayn",
+                "nature": "expression",
+                "glose": "il y a",
+                "francais_indices": [
+                  1,
+                  2,
+                  3
+                ]
+              },
+              {
+                "arabe": "شي",
+                "latin": "chi",
+                "mot_id": null,
+                "nature": "article",
+                "glose": "un certain, du",
+                "francais_indices": [
+                  4
+                ]
+              },
+              {
+                "arabe": "مشكل",
+                "latin": "mouchkil",
+                "mot_id": "a1-14-mouchkil",
+                "nature": "nom",
+                "glose": "problème",
+                "francais_indices": [
+                  5
+                ]
+              },
+              {
+                "arabe": "الكليما",
+                "latin": "lklima",
+                "mot_id": "a2-21-klima",
+                "nature": "nom",
+                "parties": [
+                  {
+                    "latin": "l",
+                    "arabe": "ال",
+                    "role": "article"
+                  },
+                  {
+                    "latin": "klima",
+                    "arabe": "كليما",
+                    "role": "radical"
+                  }
+                ],
+                "glose": "la climatisation",
+                "francais_indices": [
+                  6,
+                  7
+                ]
+              },
+              {
+                "arabe": "ما خدّاماش",
+                "latin": "ma 5eddamach",
+                "mot_id": "a2-21-ma5eddamch",
+                "nature": "negation",
+                "glose": "ne marche pas, au féminin",
+                "francais_indices": [
+                  8,
+                  9,
+                  10
+                ]
+              }
+            ]
+          },
+          "suivant": "clim"
+        },
+        {
+          "phrase": {
+            "arabe": "سمح ليا، كاين بزاف ديال الصداع.",
+            "latin": "sme7 liya, kayn bezzaf dyal SSda3.",
+            "francais": "Pardon, il y a beaucoup de bruit.",
+            "audio": null,
+            "segments": [
+              {
+                "arabe": "سمح ليا",
+                "latin": "sme7 liya",
+                "mot_id": null,
+                "nature": "expression",
+                "glose": "pardon, à un homme",
+                "francais_indices": [
+                  0
+                ]
+              },
+              {
+                "arabe": "كاين",
+                "latin": "kayn",
+                "mot_id": "a1-07-kayn",
+                "nature": "expression",
+                "glose": "il y a",
+                "francais_indices": [
+                  1,
+                  2,
+                  3
+                ]
+              },
+              {
+                "arabe": "بزاف",
+                "latin": "bezzaf",
+                "mot_id": "a1-03-bezzaf",
+                "nature": "adverbe",
+                "glose": "beaucoup, très",
+                "francais_indices": [
+                  4
+                ]
+              },
+              {
+                "arabe": "ديال",
+                "latin": "dyal",
+                "mot_id": "a1-02-dyal",
+                "nature": "preposition",
+                "glose": "de",
+                "francais_indices": [
+                  5
+                ]
+              },
+              {
+                "arabe": "الصداع",
+                "latin": "SSda3",
+                "mot_id": "a2-21-sda3",
+                "nature": "nom",
+                "parties": [
+                  {
+                    "latin": "S",
+                    "arabe": "ال",
+                    "role": "article"
+                  },
+                  {
+                    "latin": "Sda3",
+                    "arabe": "صداع",
+                    "role": "radical"
+                  }
+                ],
+                "glose": "le bruit",
+                "francais_indices": [
+                  6
+                ]
+              }
+            ]
+          },
+          "suivant": "bruit"
+        },
+        {
+          "phrase": {
+            "arabe": "هاد لوطيل خايب!",
+            "latin": "had louTil 5ayb!",
+            "francais": "Cet hôtel est nul !",
+            "audio": null,
+            "segments": [
+              {
+                "arabe": "هاد",
+                "latin": "had",
+                "mot_id": null,
+                "nature": "pronom",
+                "glose": "ce, cette",
+                "francais_indices": [
+                  0
+                ]
+              },
+              {
+                "arabe": "لوطيل",
+                "latin": "louTil",
+                "mot_id": "a1-10-outil",
+                "nature": "nom",
+                "parties": [
+                  {
+                    "latin": "l",
+                    "arabe": "ل",
+                    "role": "article"
+                  },
+                  {
+                    "latin": "ouTil",
+                    "arabe": "وطيل",
+                    "role": "radical"
+                  }
+                ],
+                "glose": "l’hôtel",
+                "francais_indices": [
+                  1
+                ]
+              },
+              {
+                "arabe": "خايب",
+                "latin": "5ayb",
+                "mot_id": null,
+                "nature": "adjectif",
+                "glose": "mauvais, nul",
+                "francais_indices": [
+                  2,
+                  3
+                ]
+              }
+            ]
+          },
+          "suivant": "fache"
+        }
+      ],
+      "fin": null
+    },
+    {
+      "id": "fache",
+      "personnage": "Hicham",
+      "replique": {
+        "arabe": "علاش نتا مقلّق؟ شنو المشكل؟",
+        "latin": "3lach nta m9elle9? chnou lmouchkil?",
+        "francais": "Pourquoi es-tu contrarié ? Quel est le problème ?",
+        "audio": null,
+        "segments": [
+          {
+            "arabe": "علاش",
+            "latin": "3lach",
+            "mot_id": "a1-06-3lach",
+            "nature": "interrogatif",
+            "glose": "pourquoi",
+            "francais_indices": [
+              0
+            ]
+          },
+          {
+            "arabe": "نتا",
+            "latin": "nta",
+            "mot_id": "a1-01-nta",
+            "nature": "pronom",
+            "glose": "toi, à un homme",
+            "francais_indices": [
+              1
+            ]
+          },
+          {
+            "arabe": "مقلّق",
+            "latin": "m9elle9",
+            "mot_id": "a2-21-m9elle9",
+            "nature": "adjectif",
+            "glose": "contrarié",
+            "francais_indices": [
+              2
+            ]
+          },
+          {
+            "arabe": "شنو",
+            "latin": "chnou",
+            "mot_id": "a1-01-chnou",
+            "nature": "interrogatif",
+            "glose": "quoi",
+            "francais_indices": [
+              3,
+              4
+            ]
+          },
+          {
+            "arabe": "المشكل",
+            "latin": "lmouchkil",
+            "mot_id": "a1-14-mouchkil",
+            "nature": "nom",
+            "parties": [
+              {
+                "latin": "l",
+                "arabe": "ال",
+                "role": "article"
+              },
+              {
+                "latin": "mouchkil",
+                "arabe": "مشكل",
+                "role": "radical"
+              }
+            ],
+            "glose": "le problème",
+            "francais_indices": [
+              5,
+              6
+            ]
+          }
+        ]
+      },
+      "choix": [
+        {
+          "phrase": {
+            "arabe": "سمح ليا، أنا عيّان. الكليما خاسرة.",
+            "latin": "sme7 liya, ana 3eyyan. lklima 5asra.",
+            "francais": "Pardon, je suis fatigué. La climatisation est en panne.",
+            "audio": null,
+            "segments": [
+              {
+                "arabe": "سمح ليا",
+                "latin": "sme7 liya",
+                "mot_id": null,
+                "nature": "expression",
+                "glose": "pardon, à un homme",
+                "francais_indices": [
+                  0
+                ]
+              },
+              {
+                "arabe": "أنا",
+                "latin": "ana",
+                "mot_id": "a1-01-ana",
+                "nature": "pronom",
+                "glose": "moi, je",
+                "francais_indices": [
+                  1,
+                  2
+                ]
+              },
+              {
+                "arabe": "عيّان",
+                "latin": "3eyyan",
+                "mot_id": "a1-09-3eyyan",
+                "nature": "adjectif",
+                "glose": "fatigué",
+                "francais_indices": [
+                  3
+                ]
+              },
+              {
+                "arabe": "الكليما",
+                "latin": "lklima",
+                "mot_id": "a2-21-klima",
+                "nature": "nom",
+                "parties": [
+                  {
+                    "latin": "l",
+                    "arabe": "ال",
+                    "role": "article"
+                  },
+                  {
+                    "latin": "klima",
+                    "arabe": "كليما",
+                    "role": "radical"
+                  }
+                ],
+                "glose": "la climatisation",
+                "francais_indices": [
+                  4,
+                  5
+                ]
+              },
+              {
+                "arabe": "خاسرة",
+                "latin": "5asra",
+                "mot_id": "a2-21-5aser",
+                "nature": "adjectif",
+                "parties": [
+                  {
+                    "latin": "5asr",
+                    "arabe": "خاسر",
+                    "role": "radical"
+                  },
+                  {
+                    "latin": "a",
+                    "arabe": "ة",
+                    "role": "suffixe"
+                  }
+                ],
+                "glose": "en panne, abîmée",
+                "francais_indices": [
+                  6,
+                  7,
+                  8
+                ]
+              }
+            ]
+          },
+          "suivant": "clim"
+        },
+        {
+          "phrase": {
+            "arabe": "كولشي خاسر هنا!",
+            "latin": "koulchi 5aser hna!",
+            "francais": "Tout est en panne ici !",
+            "audio": null,
+            "segments": [
+              {
+                "arabe": "كولشي",
+                "latin": "koulchi",
+                "mot_id": "a1-07-koulchi",
+                "nature": "pronom",
+                "glose": "tout",
+                "francais_indices": [
+                  1,
+                  2,
+                  3
+                ]
+              },
+              {
+                "arabe": "خاسر",
+                "latin": "5aser",
+                "mot_id": "a2-21-5aser",
+                "nature": "adjectif",
+                "glose": "en panne, abîmé",
+                "francais_indices": [
+                  0
+                ]
+              },
+              {
+                "arabe": "هنا",
+                "latin": "hna",
+                "mot_id": "a1-01-hna",
+                "nature": "adverbe",
+                "glose": "ici",
+                "francais_indices": [
+                  4
+                ]
+              }
+            ]
+          },
+          "suivant": "fin-fache"
+        }
+      ],
+      "fin": null
+    },
+    {
+      "id": "clim",
+      "personnage": "Hicham",
+      "replique": {
+        "arabe": "أه، سمح ليا. خويا غادي يصلحها غدا.",
+        "latin": "ah, sme7 liya. 5ouya ghadi ySle7ha ghedda.",
+        "francais": "Ah, pardon. Mon frère va la réparer demain.",
+        "audio": null,
+        "segments": [
+          {
+            "arabe": "أه",
+            "latin": "ah",
+            "mot_id": null,
+            "nature": "expression",
+            "glose": "ah",
+            "francais_indices": [
+              0
+            ]
+          },
+          {
+            "arabe": "سمح ليا",
+            "latin": "sme7 liya",
+            "mot_id": null,
+            "nature": "expression",
+            "glose": "pardon, à un homme",
+            "francais_indices": [
+              1
+            ]
+          },
+          {
+            "arabe": "خويا",
+            "latin": "5ouya",
+            "mot_id": "a1-02-5ouya",
+            "nature": "nom",
+            "parties": [
+              {
+                "latin": "5ou",
+                "arabe": "خو",
+                "role": "radical"
+              },
+              {
+                "latin": "ya",
+                "arabe": "يا",
+                "role": "pronom",
+                "nature": "pronom"
+              }
+            ],
+            "glose": "mon frère",
+            "francais_indices": [
+              2,
+              3
+            ]
+          },
+          {
+            "arabe": "غادي يصلحها",
+            "latin": "ghadi ySle7ha",
+            "mot_id": "a2-21-sle7",
+            "nature": "verbe",
+            "glose": "il va la réparer",
+            "francais_indices": [
+              4,
+              5,
+              6
+            ]
+          },
+          {
+            "arabe": "غدا",
+            "latin": "ghedda",
+            "mot_id": "a1-06-ghedda",
+            "nature": "adverbe",
+            "glose": "demain",
+            "francais_indices": [
+              7
+            ]
+          }
+        ]
+      },
+      "choix": [
+        {
+          "phrase": {
+            "arabe": "غدا؟ ولكن ما نقدرش ننعس اليوم.",
+            "latin": "ghedda? walakin ma n9derch nn3es lyoum.",
+            "francais": "Demain ? Mais je ne peux pas dormir aujourd’hui.",
+            "audio": null,
+            "segments": [
+              {
+                "arabe": "غدا",
+                "latin": "ghedda",
+                "mot_id": "a1-06-ghedda",
+                "nature": "adverbe",
+                "glose": "demain",
+                "francais_indices": [
+                  0
+                ]
+              },
+              {
+                "arabe": "ولكن",
+                "latin": "walakin",
+                "mot_id": "a1-02-walakin",
+                "nature": "connecteur",
+                "glose": "mais",
+                "francais_indices": [
+                  1
+                ]
+              },
+              {
+                "arabe": "ما نقدرش",
+                "latin": "ma n9derch",
+                "mot_id": "a1-14-n9der",
+                "nature": "verbe",
+                "glose": "je ne peux pas",
+                "francais_indices": [
+                  2,
+                  3,
+                  4,
+                  5
+                ]
+              },
+              {
+                "arabe": "ننعس",
+                "latin": "nn3es",
+                "mot_id": "a1-09-n3es",
+                "nature": "verbe",
+                "parties": [
+                  {
+                    "latin": "n",
+                    "arabe": "ن",
+                    "role": "prefixe"
+                  },
+                  {
+                    "latin": "n3es",
+                    "arabe": "نعس",
+                    "role": "radical"
+                  }
+                ],
+                "glose": "dormir, avec « je »",
+                "francais_indices": [
+                  6
+                ]
+              },
+              {
+                "arabe": "اليوم",
+                "latin": "lyoum",
+                "mot_id": "a1-06-lyoum",
+                "nature": "adverbe",
+                "glose": "aujourd’hui",
+                "francais_indices": [
+                  7
+                ]
+              }
+            ]
+          },
+          "suivant": "bruit"
+        },
+        {
+          "phrase": {
+            "arabe": "واش تقدر تبدّل ليا البيت، عافاك؟",
+            "latin": "wach t9der tbeddel liya lbit, 3afak?",
+            "francais": "Est-ce que tu peux changer ma chambre, s’il te plaît ?",
+            "audio": null,
+            "segments": [
+              {
+                "arabe": "واش",
+                "latin": "wach",
+                "mot_id": "a1-01-wach",
+                "nature": "interrogatif",
+                "glose": "est-ce que",
+                "francais_indices": [
+                  0,
+                  1
+                ]
+              },
+              {
+                "arabe": "تقدر",
+                "latin": "t9der",
+                "mot_id": "a1-14-n9der",
+                "nature": "verbe",
+                "parties": [
+                  {
+                    "latin": "t",
+                    "arabe": "ت",
+                    "role": "prefixe"
+                  },
+                  {
+                    "latin": "9der",
+                    "arabe": "قدر",
+                    "role": "radical"
+                  }
+                ],
+                "glose": "tu peux",
+                "francais_indices": [
+                  2,
+                  3
+                ]
+              },
+              {
+                "arabe": "تبدّل",
+                "latin": "tbeddel",
+                "mot_id": "a2-21-beddel",
+                "nature": "verbe",
+                "parties": [
+                  {
+                    "latin": "t",
+                    "arabe": "ت",
+                    "role": "prefixe"
+                  },
+                  {
+                    "latin": "beddel",
+                    "arabe": "بدّل",
+                    "role": "radical"
+                  }
+                ],
+                "glose": "changer, avec « tu »",
+                "francais_indices": [
+                  4
+                ]
+              },
+              {
+                "arabe": "ليا",
+                "latin": "liya",
+                "mot_id": "a1-14-liya",
+                "nature": "preposition",
+                "parties": [
+                  {
+                    "latin": "l",
+                    "arabe": "ل",
+                    "role": "preposition",
+                    "nature": "preposition"
+                  },
+                  {
+                    "latin": "iya",
+                    "arabe": "يا",
+                    "role": "pronom",
+                    "nature": "pronom"
+                  }
+                ],
+                "glose": "à moi, me",
+                "francais_indices": [
+                  5
+                ]
+              },
+              {
+                "arabe": "البيت",
+                "latin": "lbit",
+                "mot_id": "a1-07-bit",
+                "nature": "nom",
+                "parties": [
+                  {
+                    "latin": "l",
+                    "arabe": "ال",
+                    "role": "article"
+                  },
+                  {
+                    "latin": "bit",
+                    "arabe": "بيت",
+                    "role": "radical"
+                  }
+                ],
+                "glose": "la chambre, la pièce",
+                "francais_indices": [
+                  6
+                ]
+              },
+              {
+                "arabe": "عافاك",
+                "latin": "3afak",
+                "mot_id": "a1-03-3afak",
+                "nature": "expression",
+                "glose": "s’il te plaît",
+                "francais_indices": [
+                  7,
+                  8,
+                  9,
+                  10
+                ]
+              }
+            ]
+          },
+          "suivant": "autre"
+        },
+        {
+          "phrase": {
+            "arabe": "واخا، هانية.",
+            "latin": "wa5a, hania.",
+            "francais": "D’accord, pas de souci.",
+            "audio": null,
+            "segments": [
+              {
+                "arabe": "واخا",
+                "latin": "wa5a",
+                "mot_id": "a1-03-wa5a",
+                "nature": "expression",
+                "glose": "d’accord",
+                "francais_indices": [
+                  0,
+                  1
+                ]
+              },
+              {
+                "arabe": "هانية",
+                "latin": "hania",
+                "mot_id": "a2-21-hania",
+                "nature": "expression",
+                "glose": "pas de souci",
+                "francais_indices": [
+                  2,
+                  3,
+                  4
+                ]
+              }
+            ]
+          },
+          "suivant": "fin-chaud"
+        }
+      ],
+      "fin": null
+    },
+    {
+      "id": "bruit",
+      "personnage": "Hicham",
+      "replique": {
+        "arabe": "سدّ الشرجم، الصداع غادي ينقص.",
+        "latin": "sedd chcherjem, SSda3 ghadi yn9eS.",
+        "francais": "Ferme la fenêtre, le bruit va diminuer.",
+        "audio": null,
+        "segments": [
+          {
+            "arabe": "سدّ",
+            "latin": "sedd",
+            "mot_id": "a2-21-sedd",
+            "nature": "verbe",
+            "parties": [
+              {
+                "latin": "sedd",
+                "arabe": "سدّ",
+                "role": "radical"
+              }
+            ],
+            "glose": "fermer, ordre",
+            "francais_indices": [
+              0
+            ]
+          },
+          {
+            "arabe": "الشرجم",
+            "latin": "chcherjem",
+            "mot_id": "a1-07-cherjem",
+            "nature": "nom",
+            "parties": [
+              {
+                "latin": "ch",
+                "arabe": "ال",
+                "role": "article"
+              },
+              {
+                "latin": "cherjem",
+                "arabe": "شرجم",
+                "role": "radical"
+              }
+            ],
+            "glose": "la fenêtre",
+            "francais_indices": [
+              1,
+              2
+            ]
+          },
+          {
+            "arabe": "الصداع",
+            "latin": "SSda3",
+            "mot_id": "a2-21-sda3",
+            "nature": "nom",
+            "parties": [
+              {
+                "latin": "S",
+                "arabe": "ال",
+                "role": "article"
+              },
+              {
+                "latin": "Sda3",
+                "arabe": "صداع",
+                "role": "radical"
+              }
+            ],
+            "glose": "le bruit",
+            "francais_indices": [
+              3,
+              4
+            ]
+          },
+          {
+            "arabe": "غادي ينقص",
+            "latin": "ghadi yn9eS",
+            "mot_id": "a1-04-n9es",
+            "nature": "verbe",
+            "glose": "il va diminuer",
+            "francais_indices": [
+              5,
+              6
+            ]
+          }
+        ]
+      },
+      "choix": [
+        {
+          "phrase": {
+            "arabe": "سدّيت الشرجم، ولكن سخون الحال. بغيت بيت آخور، عافاك.",
+            "latin": "seddit chcherjem, walakin s5oun l7al. bghit bit a5our, 3afak.",
+            "francais": "J’ai fermé la fenêtre, mais il fait chaud. Je voudrais une autre chambre, s’il te plaît.",
+            "audio": null,
+            "segments": [
+              {
+                "arabe": "سدّيت",
+                "latin": "seddit",
+                "mot_id": "a2-21-sedd",
+                "nature": "verbe",
+                "parties": [
+                  {
+                    "latin": "seddi",
+                    "arabe": "سدّي",
+                    "role": "radical"
+                  },
+                  {
+                    "latin": "t",
+                    "arabe": "ت",
+                    "role": "suffixe"
+                  }
+                ],
+                "glose": "j’ai fermé",
+                "francais_indices": [
+                  0,
+                  1,
+                  2
+                ]
+              },
+              {
+                "arabe": "الشرجم",
+                "latin": "chcherjem",
+                "mot_id": "a1-07-cherjem",
+                "nature": "nom",
+                "parties": [
+                  {
+                    "latin": "ch",
+                    "arabe": "ال",
+                    "role": "article"
+                  },
+                  {
+                    "latin": "cherjem",
+                    "arabe": "شرجم",
+                    "role": "radical"
+                  }
+                ],
+                "glose": "la fenêtre",
+                "francais_indices": [
+                  3,
+                  4
+                ]
+              },
+              {
+                "arabe": "ولكن",
+                "latin": "walakin",
+                "mot_id": "a1-02-walakin",
+                "nature": "connecteur",
+                "glose": "mais",
+                "francais_indices": [
+                  5
+                ]
+              },
+              {
+                "arabe": "سخون",
+                "latin": "s5oun",
+                "mot_id": "a1-03-s5oun",
+                "nature": "adjectif",
+                "glose": "chaud",
+                "francais_indices": [
+                  8
+                ]
+              },
+              {
+                "arabe": "الحال",
+                "latin": "l7al",
+                "mot_id": "a1-13-7al",
+                "nature": "nom",
+                "parties": [
+                  {
+                    "latin": "l",
+                    "arabe": "ال",
+                    "role": "article"
+                  },
+                  {
+                    "latin": "7al",
+                    "arabe": "حال",
+                    "role": "radical"
+                  }
+                ],
+                "glose": "le temps qu’il fait",
+                "francais_indices": [
+                  6,
+                  7
+                ]
+              },
+              {
+                "arabe": "بغيت",
+                "latin": "bghit",
+                "mot_id": "a1-03-bgha",
+                "nature": "verbe",
+                "parties": [
+                  {
+                    "latin": "bghi",
+                    "arabe": "بغي",
+                    "role": "radical"
+                  },
+                  {
+                    "latin": "t",
+                    "arabe": "ت",
+                    "role": "suffixe"
+                  }
+                ],
+                "glose": "je veux",
+                "francais_indices": [
+                  9,
+                  10
+                ]
+              },
+              {
+                "arabe": "بيت",
+                "latin": "bit",
+                "mot_id": "a1-07-bit",
+                "nature": "nom",
+                "glose": "chambre, pièce",
+                "francais_indices": [
+                  13
+                ]
+              },
+              {
+                "arabe": "آخور",
+                "latin": "a5our",
+                "mot_id": "a2-17-a5our",
+                "nature": "adjectif",
+                "glose": "autre, pour un nom masculin",
+                "francais_indices": [
+                  11,
+                  12
+                ]
+              },
+              {
+                "arabe": "عافاك",
+                "latin": "3afak",
+                "mot_id": "a1-03-3afak",
+                "nature": "expression",
+                "glose": "s’il te plaît",
+                "francais_indices": [
+                  14,
+                  15,
+                  16,
+                  17
+                ]
+              }
+            ]
+          },
+          "suivant": "autre"
+        },
+        {
+          "phrase": {
+            "arabe": "واخا، غادي نسدّ الشرجم.",
+            "latin": "wa5a, ghadi nsedd chcherjem.",
+            "francais": "D’accord, je vais fermer la fenêtre.",
+            "audio": null,
+            "segments": [
+              {
+                "arabe": "واخا",
+                "latin": "wa5a",
+                "mot_id": "a1-03-wa5a",
+                "nature": "expression",
+                "glose": "d’accord",
+                "francais_indices": [
+                  0,
+                  1
+                ]
+              },
+              {
+                "arabe": "غادي نسدّ",
+                "latin": "ghadi nsedd",
+                "mot_id": "a2-21-sedd",
+                "nature": "verbe",
+                "glose": "je vais fermer",
+                "francais_indices": [
+                  2,
+                  3,
+                  4
+                ]
+              },
+              {
+                "arabe": "الشرجم",
+                "latin": "chcherjem",
+                "mot_id": "a1-07-cherjem",
+                "nature": "nom",
+                "parties": [
+                  {
+                    "latin": "ch",
+                    "arabe": "ال",
+                    "role": "article"
+                  },
+                  {
+                    "latin": "cherjem",
+                    "arabe": "شرجم",
+                    "role": "radical"
+                  }
+                ],
+                "glose": "la fenêtre",
+                "francais_indices": [
+                  5,
+                  6
+                ]
+              }
+            ]
+          },
+          "suivant": "fin-chaud"
+        }
+      ],
+      "fin": null
+    },
+    {
+      "id": "autre",
+      "personnage": "Hicham",
+      "replique": {
+        "arabe": "واخا. كاينين جوج بيوت: هادا فيه بالكون، و هاداك لهيه، لداخل.",
+        "latin": "wa5a. kaynin jouj byout: hada fih balkoun, w hadak lhih, lda5el.",
+        "francais": "D’accord. Il y a deux chambres : celle-ci a un balcon, et celle-là est là-bas, à l’intérieur.",
+        "audio": null,
+        "segments": [
+          {
+            "arabe": "واخا",
+            "latin": "wa5a",
+            "mot_id": "a1-03-wa5a",
+            "nature": "expression",
+            "glose": "d’accord",
+            "francais_indices": [
+              0,
+              1
+            ]
+          },
+          {
+            "arabe": "كاينين",
+            "latin": "kaynin",
+            "mot_id": "a1-07-kayn",
+            "nature": "expression",
+            "glose": "il y a, au pluriel ; ici : sont",
+            "francais_indices": [
+              2,
+              3,
+              4
+            ]
+          },
+          {
+            "arabe": "جوج",
+            "latin": "jouj",
+            "mot_id": "a1-04-jouj",
+            "nature": "nombre",
+            "glose": "deux",
+            "francais_indices": [
+              5
+            ]
+          },
+          {
+            "arabe": "بيوت",
+            "latin": "byout",
+            "mot_id": "a1-07-bit",
+            "nature": "nom",
+            "glose": "chambres, au pluriel",
+            "francais_indices": [
+              6
+            ]
+          },
+          {
+            "arabe": "هادا",
+            "latin": "hada",
+            "mot_id": "a1-02-hada",
+            "nature": "pronom",
+            "glose": "celui-ci, c’est",
+            "francais_indices": [
+              7
+            ]
+          },
+          {
+            "arabe": "فيه",
+            "latin": "fih",
+            "mot_id": "a1-01-f",
+            "nature": "preposition",
+            "parties": [
+              {
+                "latin": "fi",
+                "arabe": "في",
+                "role": "radical",
+                "nature": "preposition"
+              },
+              {
+                "latin": "h",
+                "arabe": "ه",
+                "role": "pronom",
+                "nature": "pronom"
+              }
+            ],
+            "glose": "dedans ; dans lui",
+            "francais_indices": [
+              8
+            ]
+          },
+          {
+            "arabe": "بالكون",
+            "latin": "balkoun",
+            "mot_id": "a2-21-balkoun",
+            "nature": "nom",
+            "glose": "balcon",
+            "francais_indices": [
+              9,
+              10
+            ]
+          },
+          {
+            "arabe": "و",
+            "latin": "w",
+            "mot_id": "a1-01-w",
+            "nature": "connecteur",
+            "glose": "et",
+            "francais_indices": [
+              11
+            ]
+          },
+          {
+            "arabe": "هاداك",
+            "latin": "hadak",
+            "mot_id": "a2-19-hadak",
+            "nature": "pronom",
+            "glose": "celui-là",
+            "francais_indices": [
+              12,
+              13
+            ]
+          },
+          {
+            "arabe": "لهيه",
+            "latin": "lhih",
+            "mot_id": "a2-21-lhih",
+            "nature": "adverbe",
+            "glose": "là-bas",
+            "francais_indices": [
+              14
+            ]
+          },
+          {
+            "arabe": "لداخل",
+            "latin": "lda5el",
+            "mot_id": "a2-21-lda5el",
+            "nature": "adverbe",
+            "glose": "à l’intérieur, dedans",
+            "francais_indices": [
+              15,
+              16,
+              17
+            ]
+          }
+        ]
+      },
+      "choix": [
+        {
+          "phrase": {
+            "arabe": "إينا بيت ما فيهش الصداع؟",
+            "latin": "ina bit ma fihch SSda3?",
+            "francais": "Quelle chambre n’a pas de bruit ?",
+            "audio": null,
+            "segments": [
+              {
+                "arabe": "إينا",
+                "latin": "ina",
+                "mot_id": "a1-15-ina",
+                "nature": "interrogatif",
+                "glose": "quel, quelle",
+                "francais_indices": [
+                  0
+                ]
+              },
+              {
+                "arabe": "بيت",
+                "latin": "bit",
+                "mot_id": "a1-07-bit",
+                "nature": "nom",
+                "glose": "chambre, pièce",
+                "francais_indices": [
+                  1
+                ]
+              },
+              {
+                "arabe": "ما فيهش",
+                "latin": "ma fihch",
+                "mot_id": "a1-01-f",
+                "nature": "negation",
+                "glose": "il n’y a pas dedans",
+                "francais_indices": [
+                  2,
+                  3,
+                  4,
+                  5
+                ]
+              },
+              {
+                "arabe": "الصداع",
+                "latin": "SSda3",
+                "mot_id": "a2-21-sda3",
+                "nature": "nom",
+                "parties": [
+                  {
+                    "latin": "S",
+                    "arabe": "ال",
+                    "role": "article"
+                  },
+                  {
+                    "latin": "Sda3",
+                    "arabe": "صداع",
+                    "role": "radical"
+                  }
+                ],
+                "glose": "le bruit",
+                "francais_indices": [
+                  6
+                ]
+              }
+            ]
+          },
+          "suivant": "calme"
+        },
+        {
+          "phrase": {
+            "arabe": "بغيت داك البيت اللي لهيه.",
+            "latin": "bghit dak lbit lli lhih.",
+            "francais": "Je voudrais cette chambre là-bas.",
+            "audio": null,
+            "segments": [
+              {
+                "arabe": "بغيت",
+                "latin": "bghit",
+                "mot_id": "a1-03-bgha",
+                "nature": "verbe",
+                "parties": [
+                  {
+                    "latin": "bghi",
+                    "arabe": "بغي",
+                    "role": "radical"
+                  },
+                  {
+                    "latin": "t",
+                    "arabe": "ت",
+                    "role": "suffixe"
+                  }
+                ],
+                "glose": "je veux",
+                "francais_indices": [
+                  0,
+                  1
+                ]
+              },
+              {
+                "arabe": "داك",
+                "latin": "dak",
+                "mot_id": "a2-21-dak",
+                "nature": "pronom",
+                "glose": "ce …-là",
+                "francais_indices": [
+                  2
+                ]
+              },
+              {
+                "arabe": "البيت",
+                "latin": "lbit",
+                "mot_id": "a1-07-bit",
+                "nature": "nom",
+                "parties": [
+                  {
+                    "latin": "l",
+                    "arabe": "ال",
+                    "role": "article"
+                  },
+                  {
+                    "latin": "bit",
+                    "arabe": "بيت",
+                    "role": "radical"
+                  }
+                ],
+                "glose": "la chambre, la pièce",
+                "francais_indices": [
+                  3
+                ]
+              },
+              {
+                "arabe": "اللي لهيه",
+                "latin": "lli lhih",
+                "mot_id": "a2-21-lhih",
+                "nature": "adverbe",
+                "glose": "là-bas ; mot à mot, qui est là-bas",
+                "francais_indices": [
+                  4
+                ]
+              }
+            ]
+          },
+          "suivant": "fin-reussie"
+        },
+        {
+          "phrase": {
+            "arabe": "بغيت هاد البيت، فيه بالكون.",
+            "latin": "bghit had lbit, fih balkoun.",
+            "francais": "Je voudrais cette chambre, elle a un balcon.",
+            "audio": null,
+            "segments": [
+              {
+                "arabe": "بغيت",
+                "latin": "bghit",
+                "mot_id": "a1-03-bgha",
+                "nature": "verbe",
+                "parties": [
+                  {
+                    "latin": "bghi",
+                    "arabe": "بغي",
+                    "role": "radical"
+                  },
+                  {
+                    "latin": "t",
+                    "arabe": "ت",
+                    "role": "suffixe"
+                  }
+                ],
+                "glose": "je veux",
+                "francais_indices": [
+                  0,
+                  1
+                ]
+              },
+              {
+                "arabe": "هاد",
+                "latin": "had",
+                "mot_id": null,
+                "nature": "pronom",
+                "glose": "ce, cette",
+                "francais_indices": [
+                  2
+                ]
+              },
+              {
+                "arabe": "البيت",
+                "latin": "lbit",
+                "mot_id": "a1-07-bit",
+                "nature": "nom",
+                "parties": [
+                  {
+                    "latin": "l",
+                    "arabe": "ال",
+                    "role": "article"
+                  },
+                  {
+                    "latin": "bit",
+                    "arabe": "بيت",
+                    "role": "radical"
+                  }
+                ],
+                "glose": "la chambre, la pièce",
+                "francais_indices": [
+                  3
+                ]
+              },
+              {
+                "arabe": "فيه",
+                "latin": "fih",
+                "mot_id": "a1-01-f",
+                "nature": "preposition",
+                "parties": [
+                  {
+                    "latin": "fi",
+                    "arabe": "في",
+                    "role": "radical",
+                    "nature": "preposition"
+                  },
+                  {
+                    "latin": "h",
+                    "arabe": "ه",
+                    "role": "pronom",
+                    "nature": "pronom"
+                  }
+                ],
+                "glose": "dedans ; dans lui",
+                "francais_indices": [
+                  4,
+                  5
+                ]
+              },
+              {
+                "arabe": "بالكون",
+                "latin": "balkoun",
+                "mot_id": "a2-21-balkoun",
+                "nature": "nom",
+                "glose": "balcon",
+                "francais_indices": [
+                  6,
+                  7
+                ]
+              }
+            ]
+          },
+          "suivant": "fin-balcon"
+        }
+      ],
+      "fin": null
+    },
+    {
+      "id": "calme",
+      "personnage": "Hicham",
+      "replique": {
+        "arabe": "داك البيت اللي لهيه: ماشي حدا الزنقة، و فيه الكليما خدّامة.",
+        "latin": "dak lbit lli lhih: machi 7da zzen9a, w fih lklima 5eddama.",
+        "francais": "Cette chambre là-bas : elle n’est pas à côté de la rue, et elle a la climatisation qui marche.",
+        "audio": null,
+        "segments": [
+          {
+            "arabe": "داك",
+            "latin": "dak",
+            "mot_id": "a2-21-dak",
+            "nature": "pronom",
+            "glose": "ce …-là",
+            "francais_indices": [
+              0
+            ]
+          },
+          {
+            "arabe": "البيت",
+            "latin": "lbit",
+            "mot_id": "a1-07-bit",
+            "nature": "nom",
+            "parties": [
+              {
+                "latin": "l",
+                "arabe": "ال",
+                "role": "article"
+              },
+              {
+                "latin": "bit",
+                "arabe": "بيت",
+                "role": "radical"
+              }
+            ],
+            "glose": "la chambre, la pièce",
+            "francais_indices": [
+              1
+            ]
+          },
+          {
+            "arabe": "اللي لهيه",
+            "latin": "lli lhih",
+            "mot_id": "a2-21-lhih",
+            "nature": "adverbe",
+            "glose": "là-bas ; mot à mot, qui est là-bas",
+            "francais_indices": [
+              2
+            ]
+          },
+          {
+            "arabe": "ماشي",
+            "latin": "machi",
+            "mot_id": "a1-01-machi",
+            "nature": "negation",
+            "glose": "ne… pas",
+            "francais_indices": [
+              3,
+              4,
+              5,
+              6
+            ]
+          },
+          {
+            "arabe": "حدا",
+            "latin": "7da",
+            "mot_id": "a1-05-7da",
+            "nature": "preposition",
+            "glose": "à côté de",
+            "francais_indices": [
+              7,
+              8,
+              9
+            ]
+          },
+          {
+            "arabe": "الزنقة",
+            "latin": "zzen9a",
+            "mot_id": "a1-05-zen9a",
+            "nature": "nom",
+            "parties": [
+              {
+                "latin": "z",
+                "arabe": "ال",
+                "role": "article"
+              },
+              {
+                "latin": "zen9a",
+                "arabe": "زنقة",
+                "role": "radical"
+              }
+            ],
+            "glose": "la rue",
+            "francais_indices": [
+              10,
+              11
+            ]
+          },
+          {
+            "arabe": "و",
+            "latin": "w",
+            "mot_id": "a1-01-w",
+            "nature": "connecteur",
+            "glose": "et",
+            "francais_indices": [
+              12
+            ]
+          },
+          {
+            "arabe": "فيه",
+            "latin": "fih",
+            "mot_id": "a1-01-f",
+            "nature": "preposition",
+            "parties": [
+              {
+                "latin": "fi",
+                "arabe": "في",
+                "role": "radical",
+                "nature": "preposition"
+              },
+              {
+                "latin": "h",
+                "arabe": "ه",
+                "role": "pronom",
+                "nature": "pronom"
+              }
+            ],
+            "glose": "dedans ; dans lui",
+            "francais_indices": [
+              13,
+              14
+            ]
+          },
+          {
+            "arabe": "الكليما",
+            "latin": "lklima",
+            "mot_id": "a2-21-klima",
+            "nature": "nom",
+            "parties": [
+              {
+                "latin": "l",
+                "arabe": "ال",
+                "role": "article"
+              },
+              {
+                "latin": "klima",
+                "arabe": "كليما",
+                "role": "radical"
+              }
+            ],
+            "glose": "la climatisation",
+            "francais_indices": [
+              15,
+              16
+            ]
+          },
+          {
+            "arabe": "خدّامة",
+            "latin": "5eddama",
+            "mot_id": "a2-21-ma5eddamch",
+            "nature": "adjectif",
+            "parties": [
+              {
+                "latin": "5eddam",
+                "arabe": "خدّام",
+                "role": "radical"
+              },
+              {
+                "latin": "a",
+                "arabe": "ة",
+                "role": "suffixe"
+              }
+            ],
+            "glose": "qui marche, au féminin",
+            "francais_indices": [
+              17,
+              18
+            ]
+          }
+        ]
+      },
+      "choix": [
+        {
+          "phrase": {
+            "arabe": "مزيان بزاف! بغيت داك البيت.",
+            "latin": "mezyan bezzaf! bghit dak lbit.",
+            "francais": "Très bien ! Je voudrais cette chambre-là.",
+            "audio": null,
+            "segments": [
+              {
+                "arabe": "مزيان",
+                "latin": "mezyan",
+                "mot_id": "a1-01-mezyan",
+                "nature": "adverbe",
+                "glose": "bien",
+                "francais_indices": [
+                  1
+                ]
+              },
+              {
+                "arabe": "بزاف",
+                "latin": "bezzaf",
+                "mot_id": "a1-03-bezzaf",
+                "nature": "adverbe",
+                "glose": "beaucoup, très",
+                "francais_indices": [
+                  0
+                ]
+              },
+              {
+                "arabe": "بغيت",
+                "latin": "bghit",
+                "mot_id": "a1-03-bgha",
+                "nature": "verbe",
+                "parties": [
+                  {
+                    "latin": "bghi",
+                    "arabe": "بغي",
+                    "role": "radical"
+                  },
+                  {
+                    "latin": "t",
+                    "arabe": "ت",
+                    "role": "suffixe"
+                  }
+                ],
+                "glose": "je veux",
+                "francais_indices": [
+                  2,
+                  3
+                ]
+              },
+              {
+                "arabe": "داك",
+                "latin": "dak",
+                "mot_id": "a2-21-dak",
+                "nature": "pronom",
+                "glose": "ce …-là",
+                "francais_indices": [
+                  4
+                ]
+              },
+              {
+                "arabe": "البيت",
+                "latin": "lbit",
+                "mot_id": "a1-07-bit",
+                "nature": "nom",
+                "parties": [
+                  {
+                    "latin": "l",
+                    "arabe": "ال",
+                    "role": "article"
+                  },
+                  {
+                    "latin": "bit",
+                    "arabe": "بيت",
+                    "role": "radical"
+                  }
+                ],
+                "glose": "la chambre, la pièce",
+                "francais_indices": [
+                  5
+                ]
+              }
+            ]
+          },
+          "suivant": "fin-reussie"
+        }
+      ],
+      "fin": null
+    },
+    {
+      "id": "fin-reussie",
+      "personnage": "Hicham",
+      "replique": {
+        "arabe": "هانية! هادا الساروت. تصبح على خير!",
+        "latin": "hania! hada ssarout. tSbe7 3la 5ir!",
+        "francais": "Pas de souci ! C’est la clé. Bonne nuit !",
+        "audio": null,
+        "segments": [
+          {
+            "arabe": "هانية",
+            "latin": "hania",
+            "mot_id": "a2-21-hania",
+            "nature": "expression",
+            "glose": "pas de souci",
+            "francais_indices": [
+              0,
+              1,
+              2
+            ]
+          },
+          {
+            "arabe": "هادا",
+            "latin": "hada",
+            "mot_id": "a1-02-hada",
+            "nature": "pronom",
+            "glose": "celui-ci, c’est",
+            "francais_indices": [
+              3,
+              4
+            ]
+          },
+          {
+            "arabe": "الساروت",
+            "latin": "ssarout",
+            "mot_id": "a1-07-sarout",
+            "nature": "nom",
+            "parties": [
+              {
+                "latin": "s",
+                "arabe": "ال",
+                "role": "article"
+              },
+              {
+                "latin": "sarout",
+                "arabe": "ساروت",
+                "role": "radical"
+              }
+            ],
+            "glose": "la clé",
+            "francais_indices": [
+              5,
+              6
+            ]
+          },
+          {
+            "arabe": "تصبح على خير",
+            "latin": "tSbe7 3la 5ir",
+            "mot_id": "a2-21-tsbe7",
+            "nature": "expression",
+            "glose": "bonne nuit, à un homme",
+            "francais_indices": [
+              7,
+              8
+            ]
+          }
+        ]
+      },
+      "choix": [],
+      "fin": {
+        "type": "reussie",
+        "explication": "Tu as expliqué le problème calmement, et tu as une chambre calme, loin de la rue."
+      }
+    },
+    {
+      "id": "fin-balcon",
+      "personnage": "Hicham",
+      "replique": {
+        "arabe": "واخا، ولكن البالكون فوق الزنقة. تصبح على خير!",
+        "latin": "wa5a, walakin lbalkoun fou9 zzen9a. tSbe7 3la 5ir!",
+        "francais": "D’accord, mais le balcon est au-dessus de la rue. Bonne nuit !",
+        "audio": null,
+        "segments": [
+          {
+            "arabe": "واخا",
+            "latin": "wa5a",
+            "mot_id": "a1-03-wa5a",
+            "nature": "expression",
+            "glose": "d’accord",
+            "francais_indices": [
+              0,
+              1
+            ]
+          },
+          {
+            "arabe": "ولكن",
+            "latin": "walakin",
+            "mot_id": "a1-02-walakin",
+            "nature": "connecteur",
+            "glose": "mais",
+            "francais_indices": [
+              2
+            ]
+          },
+          {
+            "arabe": "البالكون",
+            "latin": "lbalkoun",
+            "mot_id": "a2-21-balkoun",
+            "nature": "nom",
+            "parties": [
+              {
+                "latin": "l",
+                "arabe": "ال",
+                "role": "article"
+              },
+              {
+                "latin": "balkoun",
+                "arabe": "بالكون",
+                "role": "radical"
+              }
+            ],
+            "glose": "le balcon",
+            "francais_indices": [
+              3,
+              4,
+              5
+            ]
+          },
+          {
+            "arabe": "فوق",
+            "latin": "fou9",
+            "mot_id": "a1-07-fou9",
+            "nature": "preposition",
+            "glose": "sur, au-dessus de",
+            "francais_indices": [
+              6,
+              7
+            ]
+          },
+          {
+            "arabe": "الزنقة",
+            "latin": "zzen9a",
+            "mot_id": "a1-05-zen9a",
+            "nature": "nom",
+            "parties": [
+              {
+                "latin": "z",
+                "arabe": "ال",
+                "role": "article"
+              },
+              {
+                "latin": "zen9a",
+                "arabe": "زنقة",
+                "role": "radical"
+              }
+            ],
+            "glose": "la rue",
+            "francais_indices": [
+              8,
+              9
+            ]
+          },
+          {
+            "arabe": "تصبح على خير",
+            "latin": "tSbe7 3la 5ir",
+            "mot_id": "a2-21-tsbe7",
+            "nature": "expression",
+            "glose": "bonne nuit, à un homme",
+            "francais_indices": [
+              10,
+              11
+            ]
+          }
+        ]
+      },
+      "choix": [],
+      "fin": {
+        "type": "maladroite",
+        "explication": "Le balcon donne sur la rue : tu entendras encore le bruit. Demande d’abord : « ina bit ma fihch SSda3? »"
+      }
+    },
+    {
+      "id": "fin-chaud",
+      "personnage": "Hicham",
+      "replique": {
+        "arabe": "شكرا! تصبح على خير!",
+        "latin": "choukran! tSbe7 3la 5ir!",
+        "francais": "Merci ! Bonne nuit !",
+        "audio": null,
+        "segments": [
+          {
+            "arabe": "شكرا",
+            "latin": "choukran",
+            "mot_id": "a1-01-choukran",
+            "nature": "expression",
+            "glose": "merci",
+            "francais_indices": [
+              0
+            ]
+          },
+          {
+            "arabe": "تصبح على خير",
+            "latin": "tSbe7 3la 5ir",
+            "mot_id": "a2-21-tsbe7",
+            "nature": "expression",
+            "glose": "bonne nuit, à un homme",
+            "francais_indices": [
+              1,
+              2
+            ]
+          }
+        ]
+      },
+      "choix": [],
+      "fin": {
+        "type": "maladroite",
+        "explication": "Tu vas passer la nuit au chaud. Demande une autre chambre : « wach t9der tbeddel liya lbit? »"
+      }
+    },
+    {
+      "id": "fin-fache",
+      "personnage": "Hicham",
+      "replique": {
+        "arabe": "همم... واخا، شوف لوطيل آخور.",
+        "latin": "hmm... wa5a, chouf louTil a5our.",
+        "francais": "Hmm... d’accord, cherche un autre hôtel.",
+        "audio": null,
+        "segments": [
+          {
+            "arabe": "همم",
+            "latin": "hmm",
+            "mot_id": null,
+            "nature": "expression",
+            "glose": "hmm",
+            "francais_indices": [
+              0
+            ]
+          },
+          {
+            "arabe": "واخا",
+            "latin": "wa5a",
+            "mot_id": "a1-03-wa5a",
+            "nature": "expression",
+            "glose": "d’accord",
+            "francais_indices": [
+              1,
+              2
+            ]
+          },
+          {
+            "arabe": "شوف",
+            "latin": "chouf",
+            "mot_id": "a1-02-chaf",
+            "nature": "verbe",
+            "parties": [
+              {
+                "latin": "chouf",
+                "arabe": "شوف",
+                "role": "radical"
+              }
+            ],
+            "glose": "regarde",
+            "francais_indices": [
+              3
+            ]
+          },
+          {
+            "arabe": "لوطيل",
+            "latin": "louTil",
+            "mot_id": "a1-10-outil",
+            "nature": "nom",
+            "parties": [
+              {
+                "latin": "l",
+                "arabe": "ل",
+                "role": "article"
+              },
+              {
+                "latin": "ouTil",
+                "arabe": "وطيل",
+                "role": "radical"
+              }
+            ],
+            "glose": "l’hôtel",
+            "francais_indices": [
+              6
+            ]
+          },
+          {
+            "arabe": "آخور",
+            "latin": "a5our",
+            "mot_id": "a2-17-a5our",
+            "nature": "adjectif",
+            "glose": "autre, pour un nom masculin",
+            "francais_indices": [
+              4,
+              5
+            ]
+          }
+        ]
+      },
+      "choix": [],
+      "fin": {
+        "type": "maladroite",
+        "explication": "Tout n’est pas en panne, et Hicham s’est vexé. Dis seulement ce qui ne marche pas : « lklima ma 5eddamach »."
+      }
+    }
+  ],
+  "source": {
+    "type": "modele",
+    "ref": null
+  },
+  "doute": null,
+  "review_status": "a_relire"
+}

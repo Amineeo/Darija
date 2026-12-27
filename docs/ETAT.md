@@ -90,8 +90,12 @@
   - contenu, puis exercices, contrôlés par `relecteur-darija` ; corrections faites ; phrases d'écoute seulement comparées à une transcription automatique ; choix dans `docs/DECISIONS.md` ;
   - `npm run parcours` joué en entier sur chacune, `npm run parcours:suivi` joué avec 20 unités.
 
+- Unités A2 21 « À l'hôtel » (31 mots, verbes `sedd`, `beddel`) et 22 « Le quartier » (30 mots, verbes `daz`, `l9a`), écrites, validées et fusionnées le 27 décembre 2026 avec l’accord de l’utilisateur :
+  - chacune : 3 fiches, 5 leçons, 54 exercices, dialogue, texte, mise en situation ; 52 et 41 enregistrements réels ;
+  - contenu, puis exercices, contrôlés par `relecteur-darija` ; corrections faites ; phrases d'écoute seulement comparées à une transcription automatique ; choix dans `docs/DECISIONS.md`.
+
 ## Reste
-- Phase 9 seulement si l'utilisateur la demande. Contenu suivant : les unités A2 21 à 26, deux à la fois, sur un plan à proposer et à faire accepter.
+- Phase 9 seulement si l'utilisateur la demande. Contenu suivant : les unités A2 23 à 26, deux à la fois, sur un plan à proposer et à faire accepter.
 - Plan accepté le 26 décembre 2026, deux unités à la fois, accord avant chaque fusion : 13 « Le temps qu'il fait » (sortir, tomber), 14 « Le téléphone » (appeler, envoyer), 15 « Goûts et envies » (préférer, jouer), 16 « Bilan A1 » (monter, arriver ; une vingtaine de mots nouveaux, trajet Chefchaouen-Casablanca).
 - Textes sans enregistrement : `docs/AUDIO_MANQUANT.md`. Surtout les dialogues, les textes et les phrases de leçon.
 
