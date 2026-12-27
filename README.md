@@ -4,7 +4,7 @@ Application personnelle d'apprentissage du darija marocain pour francophone : mo
 
 **En ligne : https://amineeo.github.io/Darija/** · [Installer sur l'iPhone](docs/INSTALLATION.md) · [Avancement](docs/ETAT.md) · [Recette](docs/RECETTE.md)
 
-- 24 unités jouables, le niveau A1 et le début de l'A2 : 721 mots, 48 verbes, leçons guidées, dialogues, textes, mises en situation, écoute et voix haute.
+- 26 unités jouables, le niveau A1 et le début de l'A2 : 781 mots, 52 verbes, leçons guidées, dialogues, textes, mises en situation, écoute et voix haute.
 - Révisions espacées, statistiques, bilan du mois, sauvegarde dans un fichier. Rien n'est envoyé sur Internet.
 
 Documentation : [Spécification](docs/SPEC.md) · [Décisions](docs/DECISIONS.md) · [Architecture](docs/ARCHITECTURE.md) · [Design](docs/DESIGN.md) · [Sources et licences](docs/SOURCES.md) · [Translittération](docs/TRANSLITTERATION.md) · [Textes à enregistrer](docs/AUDIO_MANQUANT.md)

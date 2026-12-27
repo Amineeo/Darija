@@ -365,3 +365,20 @@ Plan accepté par l'utilisateur le 27 décembre 2026.
 | Phrase d'écoute « hadchi machi dorigin » écartée | emprunt peu clair pour un débutant |
 | Phrases d'écoute ajoutées pour des mots anciens | seuil de 85 % de mots entendus fixé par un test |
 | Un test mis à jour, sans baisser d'exigence : `notion-obligation` est rédigée, `notion-pronoms-complements` sert d'exemple de notion à venir | première notion de l'unité 23 écrite |
+
+## Unités A2 25 et 26
+
+Écrites sans plan préalable, comme les unités 23 et 24.
+
+| Décision | Raison |
+|---|---|
+| Quatre notions ajoutées à `content/grammaire.json` : refuser poliment, féliciter et répondre, dire un projet et un espoir, `melli` et `9bel ma` | chaque unité enseigne trois notions |
+| `7oulm` pour un rêve d'avenir, `7elma` signalé dans une note pour la nuit | DODa emploie `7oulm` pour l'ambition et `7elma` pour un mauvais rêve |
+| `na5oud lpermi` traduit « avoir le permis » | DODa réserve d'autres verbes à l'examen lui-même |
+| `l5arij` gardé, avec une note qui signale `berra` | les deux sont attestés, `berra` est très courant |
+| « Ma moumkinch » n'est pas présenté comme faux | forme attestée dans DODa |
+| `3wacher mebrouka` employé seul, sans `3likoum` | aucun exemple de cette suite dans DODa |
+| `chhiwat` au féminin | le singulier `chhiwa` est accordé au féminin dans DODa |
+| Dans l'unité 19, `lmama` analysé « à ma mère » et non « la ma mère » | erreur d'écriture arabe trouvée à la relecture |
+| Phrases d'écoute ajoutées pour des mots anciens | seuil de 85 % de mots entendus fixé par un test |
+| Un test mis à jour, sans baisser d'exigence : `notion-pronoms-complements` est rédigée, `notion-accord-adjectif` sert d'exemple de notion à venir | première notion de l'unité 25 écrite |

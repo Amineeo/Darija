@@ -1,0 +1,1614 @@
+{
+  "id": "a2-25-situation",
+  "titre": "Rachid t’invite",
+  "mission": "Rachid, ton voisin, t’invite vendredi à la fête de naissance de son fils. Tu travailles ce jour-là. Refuse poliment, donne ta raison, et trouve un autre jour pour le voir.",
+  "depart": "debut",
+  "noeuds": [
+    {
+      "id": "debut",
+      "personnage": "Rachid",
+      "replique": {
+        "arabe": "سلام، أ جاري! عندنا السبوع نهار الجمعة. نتا معروض!",
+        "latin": "salam, a jari! 3endna ssbou3 nhar jjem3a. nta me3rouD!",
+        "francais": "Bonjour, voisin ! Nous avons la fête du bébé vendredi. Tu es invité !",
+        "audio": null,
+        "segments": [
+          {
+            "arabe": "سلام",
+            "latin": "salam",
+            "mot_id": "a1-01-salam",
+            "nature": "expression",
+            "glose": "salut",
+            "francais_indices": [
+              0
+            ]
+          },
+          {
+            "arabe": "أ",
+            "latin": "a",
+            "mot_id": null,
+            "nature": "expression",
+            "glose": "ô, pour appeler",
+            "francais_indices": []
+          },
+          {
+            "arabe": "جاري",
+            "latin": "jari",
+            "mot_id": "a1-07-jar",
+            "nature": "nom",
+            "parties": [
+              {
+                "latin": "jar",
+                "arabe": "جار",
+                "role": "radical"
+              },
+              {
+                "latin": "i",
+                "arabe": "ي",
+                "role": "pronom",
+                "nature": "pronom"
+              }
+            ],
+            "glose": "mon voisin",
+            "francais_indices": [
+              1
+            ]
+          },
+          {
+            "arabe": "عندنا",
+            "latin": "3endna",
+            "mot_id": "a2-25-3endna",
+            "nature": "preposition",
+            "parties": [
+              {
+                "latin": "3end",
+                "arabe": "عند",
+                "role": "preposition",
+                "nature": "preposition"
+              },
+              {
+                "latin": "na",
+                "arabe": "نا",
+                "role": "pronom",
+                "nature": "pronom"
+              }
+            ],
+            "glose": "chez nous ; nous avons",
+            "francais_indices": [
+              2,
+              3
+            ]
+          },
+          {
+            "arabe": "السبوع",
+            "latin": "ssbou3",
+            "mot_id": "a2-25-sbou3",
+            "nature": "nom",
+            "parties": [
+              {
+                "latin": "s",
+                "arabe": "ال",
+                "role": "article"
+              },
+              {
+                "latin": "sbou3",
+                "arabe": "سبوع",
+                "role": "radical"
+              }
+            ],
+            "glose": "la fête du septième jour",
+            "francais_indices": [
+              4,
+              5,
+              6,
+              7
+            ]
+          },
+          {
+            "arabe": "نهار",
+            "latin": "nhar",
+            "mot_id": "a1-06-nhar",
+            "nature": "nom",
+            "glose": "jour",
+            "francais_indices": []
+          },
+          {
+            "arabe": "الجمعة",
+            "latin": "jjem3a",
+            "mot_id": "a1-06-jem3a",
+            "nature": "nom",
+            "parties": [
+              {
+                "latin": "j",
+                "arabe": "ال",
+                "role": "article"
+              },
+              {
+                "latin": "jem3a",
+                "arabe": "جمعة",
+                "role": "radical"
+              }
+            ],
+            "glose": "vendredi",
+            "francais_indices": [
+              8
+            ]
+          },
+          {
+            "arabe": "نتا",
+            "latin": "nta",
+            "mot_id": "a1-01-nta",
+            "nature": "pronom",
+            "glose": "toi, à un homme",
+            "francais_indices": [
+              9,
+              10
+            ]
+          },
+          {
+            "arabe": "معروض",
+            "latin": "me3rouD",
+            "mot_id": "a2-25-me3roud",
+            "nature": "adjectif",
+            "glose": "invité",
+            "francais_indices": [
+              11
+            ]
+          }
+        ]
+      },
+      "choix": [
+        {
+          "phrase": {
+            "arabe": "مبروك عليكم! شكرا على العراضة.",
+            "latin": "mebrouk 3likoum! choukran 3la l3raDa.",
+            "francais": "Félicitations à vous ! Merci pour l’invitation.",
+            "audio": null,
+            "segments": [
+              {
+                "arabe": "مبروك",
+                "latin": "mebrouk",
+                "mot_id": "a2-19-mebrouk",
+                "nature": "expression",
+                "glose": "félicitations",
+                "francais_indices": [
+                  0
+                ]
+              },
+              {
+                "arabe": "عليكم",
+                "latin": "3likoum",
+                "mot_id": null,
+                "nature": "preposition",
+                "parties": [
+                  {
+                    "latin": "3li",
+                    "arabe": "علي",
+                    "role": "preposition",
+                    "nature": "preposition",
+                    "francais_indices": [
+                      1
+                    ]
+                  },
+                  {
+                    "latin": "koum",
+                    "arabe": "كم",
+                    "role": "pronom",
+                    "nature": "pronom"
+                  }
+                ],
+                "glose": "sur vous ; avec mebrouk : à vous",
+                "francais_indices": [
+                  1,
+                  2
+                ]
+              },
+              {
+                "arabe": "شكرا",
+                "latin": "choukran",
+                "mot_id": "a1-01-choukran",
+                "nature": "expression",
+                "glose": "merci",
+                "francais_indices": [
+                  3
+                ]
+              },
+              {
+                "arabe": "على",
+                "latin": "3la",
+                "mot_id": "a1-05-3la",
+                "nature": "preposition",
+                "glose": "sur, à",
+                "francais_indices": [
+                  4
+                ]
+              },
+              {
+                "arabe": "العراضة",
+                "latin": "l3raDa",
+                "mot_id": "a2-25-3rada",
+                "nature": "nom",
+                "parties": [
+                  {
+                    "latin": "l",
+                    "arabe": "ال",
+                    "role": "article",
+                    "nature": "article"
+                  },
+                  {
+                    "latin": "3raDa",
+                    "arabe": "عراضة",
+                    "role": "radical"
+                  }
+                ],
+                "glose": "l’invitation",
+                "francais_indices": [
+                  5,
+                  6
+                ]
+              }
+            ]
+          },
+          "suivant": "venir"
+        },
+        {
+          "phrase": {
+            "arabe": "لا، ما بغيتش.",
+            "latin": "lla, ma bghitch.",
+            "francais": "Non, je ne veux pas.",
+            "audio": null,
+            "segments": [
+              {
+                "arabe": "لا",
+                "latin": "lla",
+                "mot_id": "a1-01-lla",
+                "nature": "expression",
+                "glose": "non",
+                "francais_indices": [
+                  0
+                ]
+              },
+              {
+                "arabe": "ما بغيتش",
+                "latin": "ma bghitch",
+                "mot_id": "a1-03-bgha",
+                "nature": "verbe",
+                "glose": "je ne veux pas",
+                "francais_indices": [
+                  1,
+                  2,
+                  3,
+                  4
+                ]
+              }
+            ]
+          },
+          "suivant": "fin-sec"
+        }
+      ],
+      "fin": null
+    },
+    {
+      "id": "venir",
+      "personnage": "Rachid",
+      "replique": {
+        "arabe": "الله يبارك فيك! غادي تجي، ياك؟",
+        "latin": "llah ybarek fik! ghadi tji, yak?",
+        "francais": "Merci ! Tu vas venir, n’est-ce pas ?",
+        "audio": null,
+        "segments": [
+          {
+            "arabe": "الله يبارك فيك",
+            "latin": "llah ybarek fik",
+            "mot_id": "a2-25-llah-ybarek",
+            "nature": "expression",
+            "glose": "merci, en réponse à des félicitations",
+            "francais_indices": [
+              0
+            ]
+          },
+          {
+            "arabe": "غادي تجي",
+            "latin": "ghadi tji",
+            "mot_id": "a1-05-ja",
+            "nature": "verbe",
+            "glose": "venir, futur, avec « tu »",
+            "francais_indices": [
+              1,
+              2,
+              3
+            ]
+          },
+          {
+            "arabe": "ياك",
+            "latin": "yak",
+            "mot_id": null,
+            "nature": "expression",
+            "glose": "n’est-ce pas",
+            "francais_indices": [
+              4,
+              5,
+              6
+            ]
+          }
+        ]
+      },
+      "choix": [
+        {
+          "phrase": {
+            "arabe": "كنعتادر، ما نقدرش نجي: عندي الخدمة.",
+            "latin": "kan3tader, ma n9derch nji: 3endi l5edma.",
+            "francais": "Je suis désolé, je ne peux pas venir : j’ai du travail.",
+            "audio": null,
+            "segments": [
+              {
+                "arabe": "كنعتادر",
+                "latin": "kan3tader",
+                "mot_id": "a2-25-kan3tader",
+                "nature": "verbe",
+                "parties": [
+                  {
+                    "latin": "kan",
+                    "arabe": "كن",
+                    "role": "prefixe"
+                  },
+                  {
+                    "latin": "3tader",
+                    "arabe": "عتادر",
+                    "role": "radical"
+                  }
+                ],
+                "glose": "je suis désolé, je m’excuse",
+                "francais_indices": [
+                  0,
+                  1,
+                  2
+                ]
+              },
+              {
+                "arabe": "ما نقدرش",
+                "latin": "ma n9derch",
+                "mot_id": "a1-14-n9der",
+                "nature": "verbe",
+                "glose": "je ne peux pas",
+                "francais_indices": [
+                  3,
+                  4,
+                  5,
+                  6
+                ]
+              },
+              {
+                "arabe": "نجي",
+                "latin": "nji",
+                "mot_id": "a1-05-ja",
+                "nature": "verbe",
+                "parties": [
+                  {
+                    "latin": "n",
+                    "arabe": "ن",
+                    "role": "prefixe"
+                  },
+                  {
+                    "latin": "ji",
+                    "arabe": "جي",
+                    "role": "radical"
+                  }
+                ],
+                "glose": "venir, avec « je »",
+                "francais_indices": [
+                  7
+                ]
+              },
+              {
+                "arabe": "عندي",
+                "latin": "3endi",
+                "mot_id": "a1-02-3endi",
+                "nature": "expression",
+                "parties": [
+                  {
+                    "latin": "3end",
+                    "arabe": "عند",
+                    "role": "radical"
+                  },
+                  {
+                    "latin": "i",
+                    "arabe": "ي",
+                    "role": "pronom"
+                  }
+                ],
+                "glose": "j’ai",
+                "francais_indices": [
+                  8,
+                  9
+                ]
+              },
+              {
+                "arabe": "الخدمة",
+                "latin": "l5edma",
+                "mot_id": null,
+                "nature": "nom",
+                "parties": [
+                  {
+                    "latin": "l",
+                    "arabe": "ال",
+                    "role": "article"
+                  },
+                  {
+                    "latin": "5edma",
+                    "arabe": "خدمة",
+                    "role": "radical"
+                  }
+                ],
+                "glose": "le travail",
+                "francais_indices": [
+                  10,
+                  11
+                ]
+              }
+            ]
+          },
+          "suivant": "insiste"
+        },
+        {
+          "phrase": {
+            "arabe": "إن شاء الله.",
+            "latin": "nchallah.",
+            "francais": "Si Dieu veut.",
+            "audio": "a2-20/ecoute-45.mp3",
+            "segments": [
+              {
+                "arabe": "إن شاء الله",
+                "latin": "nchallah",
+                "mot_id": "a2-20-nchallah",
+                "nature": "expression",
+                "glose": "si Dieu veut, j’espère",
+                "francais_indices": [
+                  0,
+                  1,
+                  2
+                ]
+              }
+            ]
+          },
+          "suivant": "flou"
+        }
+      ],
+      "fin": null
+    },
+    {
+      "id": "flou",
+      "personnage": "Rachid",
+      "replique": {
+        "arabe": "إن شاء الله؟ واش غادي تجي ولا لا؟",
+        "latin": "nchallah? wach ghadi tji wella lla?",
+        "francais": "Si Dieu veut ? Est-ce que tu vas venir ou non ?",
+        "audio": null,
+        "segments": [
+          {
+            "arabe": "إن شاء الله",
+            "latin": "nchallah",
+            "mot_id": "a2-20-nchallah",
+            "nature": "expression",
+            "glose": "si Dieu veut, j’espère",
+            "francais_indices": [
+              0,
+              1,
+              2
+            ]
+          },
+          {
+            "arabe": "واش",
+            "latin": "wach",
+            "mot_id": "a1-01-wach",
+            "nature": "interrogatif",
+            "glose": "est-ce que",
+            "francais_indices": [
+              3,
+              4
+            ]
+          },
+          {
+            "arabe": "غادي تجي",
+            "latin": "ghadi tji",
+            "mot_id": "a1-05-ja",
+            "nature": "verbe",
+            "glose": "venir, futur, avec « tu »",
+            "francais_indices": [
+              5,
+              6,
+              7
+            ]
+          },
+          {
+            "arabe": "ولا",
+            "latin": "wella",
+            "mot_id": "a1-03-wella",
+            "nature": "connecteur",
+            "glose": "ou",
+            "francais_indices": [
+              8
+            ]
+          },
+          {
+            "arabe": "لا",
+            "latin": "lla",
+            "mot_id": "a1-01-lla",
+            "nature": "expression",
+            "glose": "non",
+            "francais_indices": [
+              9
+            ]
+          }
+        ]
+      },
+      "choix": [
+        {
+          "phrase": {
+            "arabe": "سمح ليا، ما نقدرش على قبل الخدمة.",
+            "latin": "sme7 liya, ma n9derch 3la 9bel l5edma.",
+            "francais": "Pardon, je ne peux pas à cause du travail.",
+            "audio": null,
+            "segments": [
+              {
+                "arabe": "سمح ليا",
+                "latin": "sme7 liya",
+                "mot_id": null,
+                "nature": "expression",
+                "glose": "pardon, à un homme",
+                "francais_indices": [
+                  0
+                ]
+              },
+              {
+                "arabe": "ما نقدرش",
+                "latin": "ma n9derch",
+                "mot_id": "a1-14-n9der",
+                "nature": "verbe",
+                "glose": "je ne peux pas",
+                "francais_indices": [
+                  1,
+                  2,
+                  3,
+                  4
+                ]
+              },
+              {
+                "arabe": "على قبل",
+                "latin": "3la 9bel",
+                "mot_id": "a2-25-3la-9bel",
+                "nature": "preposition",
+                "glose": "pour, à cause de",
+                "francais_indices": [
+                  5,
+                  6,
+                  7
+                ]
+              },
+              {
+                "arabe": "الخدمة",
+                "latin": "l5edma",
+                "mot_id": null,
+                "nature": "nom",
+                "parties": [
+                  {
+                    "latin": "l",
+                    "arabe": "ال",
+                    "role": "article"
+                  },
+                  {
+                    "latin": "5edma",
+                    "arabe": "خدمة",
+                    "role": "radical"
+                  }
+                ],
+                "glose": "le travail",
+                "francais_indices": [
+                  8
+                ]
+              }
+            ]
+          },
+          "suivant": "insiste"
+        },
+        {
+          "phrase": {
+            "arabe": "ما عرفتش.",
+            "latin": "ma 3reftch.",
+            "francais": "Je ne sais pas.",
+            "audio": "a1-10/ecoute-3.mp3",
+            "segments": [
+              {
+                "arabe": "ما عرفتش",
+                "latin": "ma 3reftch",
+                "mot_id": "a1-10-3ref",
+                "nature": "verbe",
+                "glose": "je ne sais pas, je ne connais pas",
+                "francais_indices": [
+                  0,
+                  1,
+                  2,
+                  3
+                ]
+              }
+            ]
+          },
+          "suivant": "fin-flou"
+        }
+      ],
+      "fin": null
+    },
+    {
+      "id": "insiste",
+      "personnage": "Rachid",
+      "replique": {
+        "arabe": "خسارة! و العشية، واش ممكن؟",
+        "latin": "5sara! w l3chiya, wach moumkin?",
+        "francais": "Dommage ! Et en fin d’après-midi, est-ce que c’est possible ?",
+        "audio": null,
+        "segments": [
+          {
+            "arabe": "خسارة",
+            "latin": "5sara",
+            "mot_id": "a2-25-5sara",
+            "nature": "expression",
+            "glose": "dommage",
+            "francais_indices": [
+              0
+            ]
+          },
+          {
+            "arabe": "و",
+            "latin": "w",
+            "mot_id": "a1-01-w",
+            "nature": "connecteur",
+            "glose": "et",
+            "francais_indices": [
+              1
+            ]
+          },
+          {
+            "arabe": "العشية",
+            "latin": "l3chiya",
+            "mot_id": "a1-06-3chiya",
+            "nature": "nom",
+            "parties": [
+              {
+                "latin": "l",
+                "arabe": "ال",
+                "role": "article"
+              },
+              {
+                "latin": "3chiya",
+                "arabe": "عشية",
+                "role": "radical"
+              }
+            ],
+            "glose": "la fin d’après-midi",
+            "francais_indices": [
+              2,
+              3,
+              4,
+              5
+            ]
+          },
+          {
+            "arabe": "واش",
+            "latin": "wach",
+            "mot_id": "a1-01-wach",
+            "nature": "interrogatif",
+            "glose": "est-ce que",
+            "francais_indices": [
+              6,
+              7
+            ]
+          },
+          {
+            "arabe": "ممكن",
+            "latin": "moumkin",
+            "mot_id": "a1-14-momkin",
+            "nature": "expression",
+            "glose": "possible : est-ce que je peux ?",
+            "francais_indices": [
+              8,
+              9,
+              10
+            ]
+          }
+        ]
+      },
+      "choix": [
+        {
+          "phrase": {
+            "arabe": "ما نقدرش، ولكن بغيت نشوفك. الحد؟",
+            "latin": "ma n9derch, walakin bghit nchoufek. l7edd?",
+            "francais": "Je ne peux pas, mais je voudrais te voir. Dimanche ?",
+            "audio": null,
+            "segments": [
+              {
+                "arabe": "ما نقدرش",
+                "latin": "ma n9derch",
+                "mot_id": "a1-14-n9der",
+                "nature": "verbe",
+                "glose": "je ne peux pas",
+                "francais_indices": [
+                  0,
+                  1,
+                  2,
+                  3
+                ]
+              },
+              {
+                "arabe": "ولكن",
+                "latin": "walakin",
+                "mot_id": "a1-02-walakin",
+                "nature": "connecteur",
+                "glose": "mais",
+                "francais_indices": [
+                  4
+                ]
+              },
+              {
+                "arabe": "بغيت",
+                "latin": "bghit",
+                "mot_id": "a1-03-bgha",
+                "nature": "verbe",
+                "parties": [
+                  {
+                    "latin": "bghi",
+                    "arabe": "بغي",
+                    "role": "radical"
+                  },
+                  {
+                    "latin": "t",
+                    "arabe": "ت",
+                    "role": "suffixe"
+                  }
+                ],
+                "glose": "je veux",
+                "francais_indices": [
+                  5,
+                  6
+                ]
+              },
+              {
+                "arabe": "نشوفك",
+                "latin": "nchoufek",
+                "mot_id": "a1-02-chaf",
+                "nature": "verbe",
+                "parties": [
+                  {
+                    "latin": "n",
+                    "arabe": "ن",
+                    "role": "prefixe"
+                  },
+                  {
+                    "latin": "chouf",
+                    "arabe": "شوف",
+                    "role": "radical"
+                  },
+                  {
+                    "latin": "ek",
+                    "arabe": "ك",
+                    "role": "pronom",
+                    "nature": "pronom"
+                  }
+                ],
+                "glose": "te voir, avec « je »",
+                "francais_indices": [
+                  7,
+                  8
+                ]
+              },
+              {
+                "arabe": "الحد",
+                "latin": "l7edd",
+                "mot_id": "a1-06-7edd",
+                "nature": "nom",
+                "parties": [
+                  {
+                    "latin": "l",
+                    "arabe": "ال",
+                    "role": "article"
+                  },
+                  {
+                    "latin": "7edd",
+                    "arabe": "حد",
+                    "role": "radical"
+                  }
+                ],
+                "glose": "dimanche",
+                "francais_indices": [
+                  9
+                ]
+              }
+            ]
+          },
+          "suivant": "dimanche"
+        },
+        {
+          "phrase": {
+            "arabe": "الجمعة لا، ولكن الحد مرحبا!",
+            "latin": "jjem3a lla, walakin l7edd mer7ba!",
+            "francais": "Vendredi non, mais dimanche volontiers !",
+            "audio": null,
+            "segments": [
+              {
+                "arabe": "الجمعة",
+                "latin": "jjem3a",
+                "mot_id": "a1-06-jem3a",
+                "nature": "nom",
+                "parties": [
+                  {
+                    "latin": "j",
+                    "arabe": "ال",
+                    "role": "article"
+                  },
+                  {
+                    "latin": "jem3a",
+                    "arabe": "جمعة",
+                    "role": "radical"
+                  }
+                ],
+                "glose": "vendredi",
+                "francais_indices": [
+                  0
+                ]
+              },
+              {
+                "arabe": "لا",
+                "latin": "lla",
+                "mot_id": "a1-01-lla",
+                "nature": "expression",
+                "glose": "non",
+                "francais_indices": [
+                  1
+                ]
+              },
+              {
+                "arabe": "ولكن",
+                "latin": "walakin",
+                "mot_id": "a1-02-walakin",
+                "nature": "connecteur",
+                "glose": "mais",
+                "francais_indices": [
+                  2
+                ]
+              },
+              {
+                "arabe": "الحد",
+                "latin": "l7edd",
+                "mot_id": "a1-06-7edd",
+                "nature": "nom",
+                "parties": [
+                  {
+                    "latin": "l",
+                    "arabe": "ال",
+                    "role": "article"
+                  },
+                  {
+                    "latin": "7edd",
+                    "arabe": "حد",
+                    "role": "radical"
+                  }
+                ],
+                "glose": "dimanche",
+                "francais_indices": [
+                  3
+                ]
+              },
+              {
+                "arabe": "مرحبا",
+                "latin": "mer7ba",
+                "mot_id": "a2-25-mer7ba",
+                "nature": "expression",
+                "glose": "volontiers ; bienvenue",
+                "francais_indices": [
+                  4
+                ]
+              }
+            ]
+          },
+          "suivant": "dimanche"
+        }
+      ],
+      "fin": null
+    },
+    {
+      "id": "dimanche",
+      "personnage": "Rachid",
+      "replique": {
+        "arabe": "الحد؟ مرحبا! أجي تغدّا عندنا.",
+        "latin": "l7edd? mer7ba! aji tghedda 3endna.",
+        "francais": "Dimanche ? Avec plaisir ! Viens déjeuner chez nous.",
+        "audio": null,
+        "segments": [
+          {
+            "arabe": "الحد",
+            "latin": "l7edd",
+            "mot_id": "a1-06-7edd",
+            "nature": "nom",
+            "parties": [
+              {
+                "latin": "l",
+                "arabe": "ال",
+                "role": "article"
+              },
+              {
+                "latin": "7edd",
+                "arabe": "حد",
+                "role": "radical"
+              }
+            ],
+            "glose": "dimanche",
+            "francais_indices": [
+              0
+            ]
+          },
+          {
+            "arabe": "مرحبا",
+            "latin": "mer7ba",
+            "mot_id": "a2-25-mer7ba",
+            "nature": "expression",
+            "glose": "volontiers ; bienvenue",
+            "francais_indices": [
+              1,
+              2
+            ]
+          },
+          {
+            "arabe": "أجي",
+            "latin": "aji",
+            "mot_id": "a1-05-ja",
+            "nature": "verbe",
+            "parties": [
+              {
+                "latin": "aji",
+                "arabe": "أجي",
+                "role": "radical"
+              }
+            ],
+            "glose": "viens",
+            "francais_indices": [
+              3
+            ]
+          },
+          {
+            "arabe": "تغدّا",
+            "latin": "tghedda",
+            "mot_id": null,
+            "nature": "verbe",
+            "glose": "déjeune, déjeuner, avec « tu »",
+            "francais_indices": [
+              4
+            ]
+          },
+          {
+            "arabe": "عندنا",
+            "latin": "3endna",
+            "mot_id": "a2-25-3endna",
+            "nature": "preposition",
+            "parties": [
+              {
+                "latin": "3end",
+                "arabe": "عند",
+                "role": "preposition",
+                "nature": "preposition",
+                "francais_indices": [
+                  5
+                ]
+              },
+              {
+                "latin": "na",
+                "arabe": "نا",
+                "role": "pronom",
+                "nature": "pronom"
+              }
+            ],
+            "glose": "chez nous ; nous avons",
+            "francais_indices": [
+              5,
+              6
+            ]
+          }
+        ]
+      },
+      "choix": [
+        {
+          "phrase": {
+            "arabe": "واخا! شنو نجيب معايا؟",
+            "latin": "wa5a! chnou njib m3aya?",
+            "francais": "D’accord ! Qu’est-ce que j’apporte ?",
+            "audio": null,
+            "segments": [
+              {
+                "arabe": "واخا",
+                "latin": "wa5a",
+                "mot_id": "a1-03-wa5a",
+                "nature": "expression",
+                "glose": "d’accord",
+                "francais_indices": [
+                  0,
+                  1
+                ]
+              },
+              {
+                "arabe": "شنو",
+                "latin": "chnou",
+                "mot_id": "a1-01-chnou",
+                "nature": "interrogatif",
+                "glose": "quoi",
+                "francais_indices": [
+                  2,
+                  3,
+                  4
+                ]
+              },
+              {
+                "arabe": "نجيب معايا",
+                "latin": "njib m3aya",
+                "mot_id": "a2-25-jib-m3ak",
+                "nature": "expression",
+                "glose": "apporter (avec moi)",
+                "francais_indices": [
+                  5,
+                  6
+                ]
+              }
+            ]
+          },
+          "suivant": "apporter"
+        },
+        {
+          "phrase": {
+            "arabe": "شكرا! غادي نجيب الحلوة للدراري.",
+            "latin": "choukran! ghadi njib l7elwa lddrari.",
+            "francais": "Merci ! Je vais apporter des gâteaux pour les enfants.",
+            "audio": null,
+            "segments": [
+              {
+                "arabe": "شكرا",
+                "latin": "choukran",
+                "mot_id": "a1-01-choukran",
+                "nature": "expression",
+                "glose": "merci",
+                "francais_indices": [
+                  0
+                ]
+              },
+              {
+                "arabe": "غادي نجيب",
+                "latin": "ghadi njib",
+                "mot_id": "a2-17-jab",
+                "nature": "verbe",
+                "glose": "je vais apporter",
+                "francais_indices": [
+                  1,
+                  2,
+                  3
+                ]
+              },
+              {
+                "arabe": "الحلوة",
+                "latin": "l7elwa",
+                "mot_id": "a1-03-7elwa",
+                "nature": "nom",
+                "parties": [
+                  {
+                    "latin": "l",
+                    "arabe": "ال",
+                    "role": "article"
+                  },
+                  {
+                    "latin": "7elwa",
+                    "arabe": "حلوة",
+                    "role": "radical"
+                  }
+                ],
+                "glose": "le gâteau",
+                "francais_indices": [
+                  4,
+                  5
+                ]
+              },
+              {
+                "arabe": "للدراري",
+                "latin": "lddrari",
+                "mot_id": "a2-22-drari",
+                "nature": "nom",
+                "parties": [
+                  {
+                    "latin": "l",
+                    "arabe": "ل",
+                    "role": "preposition",
+                    "nature": "preposition",
+                    "francais_indices": [
+                      6
+                    ]
+                  },
+                  {
+                    "latin": "ddrari",
+                    "arabe": "لدراري",
+                    "role": "radical"
+                  }
+                ],
+                "glose": "aux enfants, les garçons",
+                "francais_indices": [
+                  6,
+                  7,
+                  8
+                ]
+              }
+            ]
+          },
+          "suivant": "fin-reussie"
+        }
+      ],
+      "fin": null
+    },
+    {
+      "id": "apporter",
+      "personnage": "Rachid",
+      "replique": {
+        "arabe": "والو! أجي غير نتا.",
+        "latin": "walou! aji ghir nta.",
+        "francais": "Rien ! Viens, juste toi.",
+        "audio": null,
+        "segments": [
+          {
+            "arabe": "والو",
+            "latin": "walou",
+            "mot_id": "a1-15-walou",
+            "nature": "pronom",
+            "glose": "rien",
+            "francais_indices": [
+              0
+            ]
+          },
+          {
+            "arabe": "أجي",
+            "latin": "aji",
+            "mot_id": "a1-05-ja",
+            "nature": "verbe",
+            "parties": [
+              {
+                "latin": "aji",
+                "arabe": "أجي",
+                "role": "radical"
+              }
+            ],
+            "glose": "viens",
+            "francais_indices": [
+              1
+            ]
+          },
+          {
+            "arabe": "غير",
+            "latin": "ghir",
+            "mot_id": "a1-04-ghir",
+            "nature": "adverbe",
+            "glose": "seulement",
+            "francais_indices": [
+              2
+            ]
+          },
+          {
+            "arabe": "نتا",
+            "latin": "nta",
+            "mot_id": "a1-01-nta",
+            "nature": "pronom",
+            "glose": "toi, à un homme",
+            "francais_indices": [
+              3
+            ]
+          }
+        ]
+      },
+      "choix": [
+        {
+          "phrase": {
+            "arabe": "لا، حشومة! غادي نجيب الحلوة.",
+            "latin": "lla, 7chouma! ghadi njib l7elwa.",
+            "francais": "Non, ça ne se fait pas ! Je vais apporter des gâteaux.",
+            "audio": null,
+            "segments": [
+              {
+                "arabe": "لا",
+                "latin": "lla",
+                "mot_id": "a1-01-lla",
+                "nature": "expression",
+                "glose": "non",
+                "francais_indices": [
+                  0
+                ]
+              },
+              {
+                "arabe": "حشومة",
+                "latin": "7chouma",
+                "mot_id": "a2-25-7chouma",
+                "nature": "expression",
+                "glose": "ça ne se fait pas, c’est la honte",
+                "francais_indices": [
+                  1,
+                  2,
+                  3,
+                  4,
+                  5
+                ]
+              },
+              {
+                "arabe": "غادي نجيب",
+                "latin": "ghadi njib",
+                "mot_id": "a2-17-jab",
+                "nature": "verbe",
+                "glose": "je vais apporter",
+                "francais_indices": [
+                  6,
+                  7,
+                  8
+                ]
+              },
+              {
+                "arabe": "الحلوة",
+                "latin": "l7elwa",
+                "mot_id": "a1-03-7elwa",
+                "nature": "nom",
+                "parties": [
+                  {
+                    "latin": "l",
+                    "arabe": "ال",
+                    "role": "article"
+                  },
+                  {
+                    "latin": "7elwa",
+                    "arabe": "حلوة",
+                    "role": "radical"
+                  }
+                ],
+                "glose": "le gâteau",
+                "francais_indices": [
+                  9,
+                  10
+                ]
+              }
+            ]
+          },
+          "suivant": "fin-reussie"
+        },
+        {
+          "phrase": {
+            "arabe": "واخا، على خاطرك. كنتسنّا الحد!",
+            "latin": "wa5a, 3la 5aTrek. kantsenna l7edd!",
+            "francais": "D’accord, comme tu veux. J’attends dimanche !",
+            "audio": null,
+            "segments": [
+              {
+                "arabe": "واخا",
+                "latin": "wa5a",
+                "mot_id": "a1-03-wa5a",
+                "nature": "expression",
+                "glose": "d’accord",
+                "francais_indices": [
+                  0,
+                  1
+                ]
+              },
+              {
+                "arabe": "على خاطرك",
+                "latin": "3la 5aTrek",
+                "mot_id": "a2-25-3la-5atrek",
+                "nature": "expression",
+                "glose": "comme tu veux",
+                "francais_indices": [
+                  2,
+                  3,
+                  4
+                ]
+              },
+              {
+                "arabe": "كنتسنّا",
+                "latin": "kantsenna",
+                "mot_id": "a1-14-tsenna",
+                "nature": "verbe",
+                "glose": "j’attends",
+                "francais_indices": [
+                  5,
+                  6
+                ]
+              },
+              {
+                "arabe": "الحد",
+                "latin": "l7edd",
+                "mot_id": "a1-06-7edd",
+                "nature": "nom",
+                "parties": [
+                  {
+                    "latin": "l",
+                    "arabe": "ال",
+                    "role": "article"
+                  },
+                  {
+                    "latin": "7edd",
+                    "arabe": "حد",
+                    "role": "radical"
+                  }
+                ],
+                "glose": "dimanche",
+                "francais_indices": [
+                  7
+                ]
+              }
+            ]
+          },
+          "suivant": "fin-reussie2"
+        }
+      ],
+      "fin": null
+    },
+    {
+      "id": "fin-reussie",
+      "personnage": "Rachid",
+      "replique": {
+        "arabe": "علاش كلّفتي راسك؟ كنتسنّاك نهار الحد!",
+        "latin": "3lach kellefti rasek? kantsennak nhar l7edd!",
+        "francais": "Il ne fallait pas ! Je t’attends dimanche !",
+        "audio": null,
+        "segments": [
+          {
+            "arabe": "علاش كلّفتي راسك",
+            "latin": "3lach kellefti rasek",
+            "mot_id": "a2-25-kellefti-rasek",
+            "nature": "expression",
+            "glose": "il ne fallait pas",
+            "francais_indices": [
+              0,
+              1,
+              2,
+              3
+            ]
+          },
+          {
+            "arabe": "كنتسنّاك",
+            "latin": "kantsennak",
+            "mot_id": "a1-14-tsenna",
+            "nature": "verbe",
+            "parties": [
+              {
+                "latin": "kan",
+                "arabe": "كن",
+                "role": "prefixe"
+              },
+              {
+                "latin": "tsenna",
+                "arabe": "تسنّا",
+                "role": "radical"
+              },
+              {
+                "latin": "k",
+                "arabe": "ك",
+                "role": "pronom",
+                "nature": "pronom"
+              }
+            ],
+            "glose": "je t’attends",
+            "francais_indices": [
+              4,
+              5,
+              6
+            ]
+          },
+          {
+            "arabe": "نهار",
+            "latin": "nhar",
+            "mot_id": "a1-06-nhar",
+            "nature": "nom",
+            "glose": "jour",
+            "francais_indices": []
+          },
+          {
+            "arabe": "الحد",
+            "latin": "l7edd",
+            "mot_id": "a1-06-7edd",
+            "nature": "nom",
+            "parties": [
+              {
+                "latin": "l",
+                "arabe": "ال",
+                "role": "article"
+              },
+              {
+                "latin": "7edd",
+                "arabe": "حد",
+                "role": "radical"
+              }
+            ],
+            "glose": "dimanche",
+            "francais_indices": [
+              7
+            ]
+          }
+        ]
+      },
+      "choix": [],
+      "fin": {
+        "type": "reussie",
+        "explication": "Tu as félicité, donné ta raison et proposé un autre jour. Rachid est content : il t’attend dimanche."
+      }
+    },
+    {
+      "id": "fin-reussie2",
+      "personnage": "Rachid",
+      "replique": {
+        "arabe": "مرحبا بيك! نتلاقاو الحد.",
+        "latin": "mer7ba bik! ntla9aw l7edd.",
+        "francais": "Bienvenue à toi ! On se retrouve dimanche.",
+        "audio": null,
+        "segments": [
+          {
+            "arabe": "مرحبا بيك",
+            "latin": "mer7ba bik",
+            "mot_id": "a1-16-mer7ba-bik",
+            "nature": "expression",
+            "glose": "bienvenue à toi",
+            "francais_indices": [
+              0,
+              1,
+              2
+            ]
+          },
+          {
+            "arabe": "نتلاقاو",
+            "latin": "ntla9aw",
+            "mot_id": "a1-06-tla9a",
+            "nature": "verbe",
+            "parties": [
+              {
+                "latin": "n",
+                "arabe": "ن",
+                "role": "prefixe"
+              },
+              {
+                "latin": "tla9a",
+                "arabe": "تلاقا",
+                "role": "radical"
+              },
+              {
+                "latin": "w",
+                "arabe": "و",
+                "role": "suffixe"
+              }
+            ],
+            "glose": "se retrouver, avec « nous »",
+            "francais_indices": [
+              3,
+              4,
+              5
+            ]
+          },
+          {
+            "arabe": "الحد",
+            "latin": "l7edd",
+            "mot_id": "a1-06-7edd",
+            "nature": "nom",
+            "parties": [
+              {
+                "latin": "l",
+                "arabe": "ال",
+                "role": "article"
+              },
+              {
+                "latin": "7edd",
+                "arabe": "حد",
+                "role": "radical"
+              }
+            ],
+            "glose": "dimanche",
+            "francais_indices": [
+              6
+            ]
+          }
+        ]
+      },
+      "choix": [],
+      "fin": {
+        "type": "reussie",
+        "explication": "Ton refus était poli, et vous vous voyez dimanche. Pense quand même à un petit quelque chose pour les enfants."
+      }
+    },
+    {
+      "id": "fin-sec",
+      "personnage": "Rachid",
+      "replique": {
+        "arabe": "أه… واخا. بسلامة.",
+        "latin": "ah… wa5a. bslama.",
+        "francais": "Ah… D’accord. Au revoir.",
+        "audio": null,
+        "segments": [
+          {
+            "arabe": "أه",
+            "latin": "ah",
+            "mot_id": null,
+            "nature": "expression",
+            "glose": "ah",
+            "francais_indices": [
+              0
+            ]
+          },
+          {
+            "arabe": "واخا",
+            "latin": "wa5a",
+            "mot_id": "a1-03-wa5a",
+            "nature": "expression",
+            "glose": "d’accord",
+            "francais_indices": [
+              1,
+              2
+            ]
+          },
+          {
+            "arabe": "بسلامة",
+            "latin": "bslama",
+            "mot_id": "a1-01-bslama",
+            "nature": "expression",
+            "glose": "au revoir",
+            "francais_indices": [
+              3,
+              4
+            ]
+          }
+        ]
+      },
+      "choix": [],
+      "fin": {
+        "type": "maladroite",
+        "explication": "« ma bghitch » est blessant. Dis plutôt : « choukran, walakin ma n9derch nji, 3endi l5edma »."
+      }
+    },
+    {
+      "id": "fin-flou",
+      "personnage": "Rachid",
+      "replique": {
+        "arabe": "واخا… على خاطرك.",
+        "latin": "wa5a… 3la 5aTrek.",
+        "francais": "D’accord… Comme tu veux.",
+        "audio": null,
+        "segments": [
+          {
+            "arabe": "واخا",
+            "latin": "wa5a",
+            "mot_id": "a1-03-wa5a",
+            "nature": "expression",
+            "glose": "d’accord",
+            "francais_indices": [
+              0,
+              1
+            ]
+          },
+          {
+            "arabe": "على خاطرك",
+            "latin": "3la 5aTrek",
+            "mot_id": "a2-25-3la-5atrek",
+            "nature": "expression",
+            "glose": "comme tu veux",
+            "francais_indices": [
+              2,
+              3,
+              4
+            ]
+          }
+        ]
+      },
+      "choix": [],
+      "fin": {
+        "type": "maladroite",
+        "explication": "Rachid ne sait pas s’il doit t’attendre. Donne ta raison : « ma n9derch, 3endi l5edma », puis propose un autre jour."
+      }
+    }
+  ],
+  "source": {
+    "type": "modele",
+    "ref": null
+  },
+  "doute": null,
+  "review_status": "a_relire"
+}
