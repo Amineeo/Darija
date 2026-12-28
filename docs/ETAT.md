@@ -155,13 +155,18 @@
   - `koul` (« chaque ») était coloré comme le verbe « mange » dans l'unité 48 et dans une phrase de l'unité 45 : corrigé dans les deux ;
   - le test « questions sans double réponse » dépassait 30 secondes, même seul, parce que le contenu a grandi : `src/domaine/epreuves.ts` fait moins de passages sur les listes ; 28 518 exercices comparés avant et après, tous identiques ; le test passe de 31 à 15 secondes. Ne pas lancer les tests pendant un parcours.
   - après la fusion, « Vérifier » a échoué sur GitHub : le test des exercices sonores y dépassait 30 secondes. Les phrases enregistrées de chaque mot sont maintenant rangées une fois ; mêmes 28 517 exercices avant et après ; ce test prend 6 secondes ici. Correction fusionnée le 28 décembre 2026, avec l'accord de l'utilisateur.
+- Unités B1 49 « Le mariage » (30 mots, verbes `tzewwej`, `7Der`) et 50 « Le ramadan » (30 mots, verbes `Sam`, `Sber`), écrites le 28 décembre 2026, **pas encore fusionnées** :
+  - chacune : 3 fiches, 5 leçons, 56 exercices, dialogue, texte, mise en situation ; 48 et 55 enregistrements réels ;
+  - contenu et exercices contrôlés par `relecteur-darija` ; corrections faites, non relues une seconde fois ; phrases d'écoute seulement comparées à une transcription automatique ; choix dans `docs/DECISIONS.md` ;
+  - `npm run parcours` joué en entier sur chacune, l'une après l'autre, puis `npm run parcours:suivi` avec 50 unités : aucun défaut mesuré, sauf que le tirage n'a donné aucune dictée (même hasard que pour les unités précédentes) ;
+  - les consignes « J'observe » des unités 9 à 48 n'ont pas été revérifiées : dans 47 et 48 au moins, certaines portent sur le dialogue, qui n'est pas à l'écran.
 - Composition des séances, corrigée le 28 décembre 2026 : la même question pouvait être posée deux fois de suite pour deux mots différents (test ajouté).
 - Bilan de fin d'unité, corrigé le 27 décembre 2026 : il pouvait reposer la phrase vue la veille pour un verbe ou une notion ; il l'évite tant qu'il en reste d'autres (test ajouté).
 - Calcul des exercices allégé le 27 décembre 2026, avec les unités 33 et 34 : un test dépassait 30 secondes parce que le contenu a grandi. `src/domaine/epreuves.ts` range les phrases par mot ; 18 935 exercices comparés avant et après, tous identiques ; le test passe de 25 à 9 secondes.
 - Outils de rédaction des unités rangés dans `scripts/redaction/` le 28 décembre 2026 : lire son `README.md` avant d'écrire une unité. Rejoués sur 37 et 38, ils redonnent exactement le même contenu.
 
 ## Reste
-- Phase 9 seulement si l'utilisateur la demande. Contenu suivant : le niveau B1, la suite à partir de `b1-49-mariage`, pas encore demandée ; accord avant chaque fusion.
+- Phase 9 seulement si l'utilisateur la demande. Contenu suivant : le niveau B1, la suite à partir de `b1-51-humour`, pas encore demandée ; accord avant chaque fusion.
 - Plan accepté le 26 décembre 2026, deux unités à la fois, accord avant chaque fusion : 13 « Le temps qu'il fait » (sortir, tomber), 14 « Le téléphone » (appeler, envoyer), 15 « Goûts et envies » (préférer, jouer), 16 « Bilan A1 » (monter, arriver ; une vingtaine de mots nouveaux, trajet Chefchaouen-Casablanca).
 - Textes sans enregistrement : `docs/AUDIO_MANQUANT.md`. Surtout les dialogues, les textes et les phrases de leçon.
 
@@ -170,7 +175,7 @@
 
 ## Points connus
 - Le parcours de l'unité 12 s'est arrêté deux fois sur un délai de 5 secondes (une photo d'écran, puis le retour à l'unité après « Terminer »), avec d'autres contrôles en parallèle ; joué seul, il passe en entier. La photo a de nouveau dépassé 5 secondes sur l'unité 14, deux parcours à la fois : `scripts/parcours.ts` lui laisse maintenant 20 secondes. Cause du second arrêt non établie : si « Terminer » reste sans effet, chercher dans `src/ecrans/Seance.tsx`.
-- Les enregistrements des unités 9 à 48 ont été comparés à leur texte par transcription automatique ; personne ne les a écoutés.
+- Les enregistrements des unités 9 à 50 ont été comparés à leur texte par transcription automatique ; personne ne les a écoutés.
 - `/bilan-progression` enregistre ses bilans dans `docs/bilans/`, donc dans un dépôt public : demander à l'utilisateur avant le premier vrai bilan.
 - Le test de positionnement grandira avec les unités : `src/domaine/positionnement.ts` garde 15 à 25 questions jusqu'à 16 unités, vérifié par un test.
 - Source de Pages remise sur « GitHub Actions » le 26 décembre 2026. Si une exécution « pages build and deployment » réapparaît après une fusion, le réglage est à refaire : elle peut écraser l'application.

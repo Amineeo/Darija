@@ -583,3 +583,22 @@ Plan accepté par l'utilisateur le 27 décembre 2026.
 | Pas de phrase « tous les Marocains… » ; note sur l'origine des Gnawa réécrite | éviter les généralisations et l'imprécision historique |
 | `d3i` : note sur `d3a 3la`, « maudire » | risque de malentendu |
 | `fe55ar` et `b liddin` sans référence, source « modele » | aucun exemple sûr dans DODa avec ce sens |
+
+## Unités B1 49 et 50
+
+Écrites sans plan préalable, à la demande de l'utilisateur.
+
+| Décision | Raison |
+|---|---|
+| Six notions ajoutées à `content/grammaire.json` : l'un l'autre, pendant que, dès que, avoir faim et soif, avant et après, bientôt | chaque unité enseigne trois notions |
+| `l3doul`, et non `l3adoul` ; l'identifiant reste `3adoul` | forme de DODa ; `l3adoul` accepté en variante |
+| `7Der` : « souvent avec l », `7Dert l3ers` accepté | DODa atteste les deux |
+| `9rib` + forme courte enseigné ; `9rib ghadi yedden` et `9erreb yedden` acceptés | DODa atteste les trois |
+| `ghir` coloré comme connecteur quand il veut dire « dès que », comme adverbe quand il veut dire « seulement » | deux emplois, deux couleurs |
+| `3ers sa3id` gardé avec une note : aux mariés, on dit plutôt `mbarek mes3oud` | tournure soignée |
+| `lfTour` : note sur ses deux sens, petit-déjeuner et repas du coucher du soleil | risque de confusion |
+| Pluriel `mselmin`, et non `mouslimin` | `mouslimin` est la forme standard |
+| `zemmita` retiré comme autre nom du sellou | préparation voisine, pas la même |
+| `neffar`, `hilal`, `tarawi7`, `lilt l9der` sans référence, source « modele » | aucun exemple dans DODa |
+| Consignes « J'observe » réécrites d'après les phrases affichées | elles posaient une question sur le dialogue, absent de l'écran |
+| Huit enregistrements : texte rapproché du son (`fin`, `5ellak`, `kana5oud`, `ma charekti`…) | la transcription automatique contredisait le texte latin de la source |

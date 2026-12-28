@@ -3,7 +3,7 @@
 Ils transforment des fichiers courts en JSON complet (arabe, mot à mot, parties, natures) dans `content/`. L'application ne les utilise pas. Ils demandent Python avec `pyarrow` et les sources (`npm run sources:telecharger`).
 
 ## Étapes
-1. Prendre `unites/u47[a-d].py` et `unites/u48[a-d].py` comme modèle, et créer `u49a.py` à `u49d.py`. Chaque fichier importe le précédent :
+1. Prendre `unites/u49[a-d].py` et `unites/u50[a-d].py` comme modèle, et créer `u51a.py` à `u51d.py`. Chaque fichier importe le précédent :
    - `a` : noms (`N`), autres formes (`u.defs`), conjugaisons (`u.verbe`) ;
    - `b` : mots de l'unité (`M`) ;
    - `c` : fiches, dialogue, texte, mise en situation, note culturelle ;
@@ -28,3 +28,5 @@ Ils transforment des fichiers courts en JSON complet (arabe, mot à mot, parties
 - Si un connecteur et un verbe ont une seule traduction (« en courant »), ne relier que le verbe, sinon la couleur est fausse.
 - Lettres permises : voir la translittération dans `docs/SPEC.md` ; ni `o`, ni `u` seul, ni گ (écrire ڭ).
 - Pas de `{…}` dans les textes libres (explications, choix) : il resterait visible.
+- « J'observe » n'affiche que sa consigne et les phrases citées, pas le dialogue : la consigne doit porter sur ces phrases.
+- Un parcours dure environ 13 minutes : le lancer en arrière-plan, sans limite de 10 minutes.
