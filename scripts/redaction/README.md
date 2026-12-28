@@ -11,7 +11,7 @@ Ils transforment des fichiers courts en JSON complet (arabe, mot à mot, parties
 2. Passer l'unité à `redigee` dans `content/curriculum.json`, ajouter ses notions à `content/grammaire.json`.
 3. Chercher avant d'écrire : `python3 scripts/redaction/chercher.py mots` (doublons), `mot <clé>` (forme déjà employée), `doda '<regex>:::20'` (enregistrements libres).
 4. `python3 scripts/redaction/ecrire.py --essai 43` : formes inconnues, sans rien écrire.
-5. `bash scripts/redaction/generer.sh 43 44` : écrit, importe les sons, valide. Dans cet ordre si la seconde unité réutilise les mots de la première.
+5. `bash scripts/redaction/generer.sh 43 44` : écrit, importe les sons, valide. Dans cet ordre si la seconde unité réutilise les mots de la première. Ne pas régénérer une unité ancienne : elle se relierait à des mots enseignés plus tard ; corriger son JSON.
 6. `python3 scripts/redaction/controler.py b1-43-emotions` : mot à mot. `∅` : mot darija sans français ; `!!` : mot français sans darija. Tout relire, pas seulement ces signes.
 7. `bash scripts/redaction/muets.sh` : moins de 15 % de mots sans enregistrement.
 8. `python3 scripts/redaction/vider.py b1-43-emotions > fichier` : texte à donner à `relecteur-darija`.

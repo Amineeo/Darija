@@ -143,7 +143,7 @@
 - Unités B1 43 « Les émotions » (30 mots, verbes `5af`, `fre7`) et 44 « L'entretien d'embauche » (30 mots, verbes `jaweb`, `t5errej`), écrites le 28 décembre 2026, sur la branche de travail, **pas encore fusionnées** :
   - chacune : 3 fiches, 5 leçons, 55 exercices, dialogue, texte, mise en situation ; 61 et 55 enregistrements réels ;
   - contenu et exercices contrôlés par `relecteur-darija` ; corrections faites, non relues une seconde fois ; phrases d'écoute seulement comparées à une transcription automatique ; choix dans `docs/DECISIONS.md` ;
-  - parcours pas encore joués.
+  - `npm run parcours` joué en entier sur chacune, l'une après l'autre, puis `npm run parcours:suivi` avec 44 unités : aucun défaut mesuré, sauf que le tirage n'a donné aucune dictée dans l'unité 43, et dans un seul des deux formats de l'unité 44 (même hasard que pour 37 et 39 à 42). Seuls des espaces en trop après une apostrophe (« J’ ai »), dans quelques traductions, ont été retirés ensuite, sans rejouer.
 - Composition des séances, corrigée le 28 décembre 2026 : la même question pouvait être posée deux fois de suite pour deux mots différents (test ajouté).
 - Bilan de fin d'unité, corrigé le 27 décembre 2026 : il pouvait reposer la phrase vue la veille pour un verbe ou une notion ; il l'évite tant qu'il en reste d'autres (test ajouté).
 - Calcul des exercices allégé le 27 décembre 2026, avec les unités 33 et 34 : un test dépassait 30 secondes parce que le contenu a grandi. `src/domaine/epreuves.ts` range les phrases par mot ; 18 935 exercices comparés avant et après, tous identiques ; le test passe de 25 à 9 secondes.

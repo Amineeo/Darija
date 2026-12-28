@@ -64,7 +64,7 @@ u.dialogue("Karim est bizarre","Au café, à Casablanca. Karim est assis tout se
  "Adam : chouf karim, gales bou7dou. || Regarde| Karim,| il est assis| tout seul.",
  "Salma : malou? kayban mtwetter. || Qu’est-ce qu’il a ?| Il a l’air| tendu.",
  "Adam : a karim, 3lach nta 7zin? || 0,1Karim,| pourquoi| es-tu| triste ?",
- "Karim : ana machi 7zin. ana… 5ayef. || Je| ne suis pas| triste.| J’| ai peur.",
+ "Karim : ana machi 7zin. ana… 5ayef. || Je| ne suis pas| triste.| J’|ai peur.",
  "Salma : 5ayef? menach? || Tu as peur ?| De quoi ?",
  "Karim : bghit{je_voulais} ngoul wa7ed l7aja l wa7ed lbent, w ma_9dertch. || Je voulais| dire|2,3 quelque chose| à|5,6 une fille,| et| je n’ai pas pu.",
  "Adam : ah, hada houwa l7oubb! || Ah,|1,2 c’est ça,|3 l’amour !",
