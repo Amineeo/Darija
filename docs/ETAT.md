@@ -134,6 +134,7 @@
   - `npm run parcours` joué en entier sur chacune, l'une après l'autre, puis `npm run parcours:suivi` avec 38 unités : aucun défaut mesuré, sauf que l'unité 37, jouée deux fois, n'a tiré aucune dictée. Elle en contient bien 27, autant que les autres unités (18 à 44) ; la dictée a été jouée sur l'unité 38. Seule la couleur de six verbes français a été corrigée ensuite, sans rejouer.
 - Bilan de fin d'unité, corrigé le 27 décembre 2026 : il pouvait reposer la phrase vue la veille pour un verbe ou une notion ; il l'évite tant qu'il en reste d'autres (test ajouté).
 - Calcul des exercices allégé le 27 décembre 2026, avec les unités 33 et 34 : un test dépassait 30 secondes parce que le contenu a grandi. `src/domaine/epreuves.ts` range les phrases par mot ; 18 935 exercices comparés avant et après, tous identiques ; le test passe de 25 à 9 secondes.
+- Outils de rédaction des unités rangés dans `scripts/redaction/` le 28 décembre 2026 : lire son `README.md` avant d'écrire une unité. Rejoués sur 37 et 38, ils redonnent exactement le même contenu.
 
 ## Reste
 - Phase 9 seulement si l'utilisateur la demande. Contenu suivant : le niveau B1, la suite à partir de `b1-39-avis`, pas encore demandée ; accord avant chaque fusion.
