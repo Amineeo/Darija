@@ -1,0 +1,107 @@
+from u52b import *
+F=u.fiche
+F('demander-tact',["Pour demander sans vexer : wach yemken lik, puis la forme courte. wach yemken lik tne99eS men SSout?, « pourrais-tu baisser le son ? ».","À une femme, le verbe prend -i : wach yemken lik tseddi lbab? À plusieurs : wach yemken likoum tseddou lbab?","On adoucit avec chwiya, « un peu », 3afak, « s’il te plaît », ou ila ma kanch mouchkil, « si cela ne pose pas de problème »."],
+ "wach yemken_lik tsedd lbab, 3afak? || Est-ce que| tu pourrais| fermer| la porte,| s’il te plaît ?",
+ "Le français dit « tu pourrais ? », au conditionnel. Le darija garde le présent : yemken lik, « il t’est possible ». C’est la tournure qui est polie.",[
+ "wach yemken_lik tne99eS_men_SSout? || Est-ce que| tu pourrais| baisser le son ?",
+ "sme7_liya, ma_n9derch nn3es m3a had SSda3. || Pardon,| je ne peux pas| dormir| avec| ce| bruit.",
+ "wach yemken_lik t7eyyed Toumoubiltek, ila ma_kanch mouchkil? || Est-ce que| tu pourrais| enlever| ta voiture,| si| cela ne pose pas| de problème ?",
+ "wach yemken_lik tseddi lbab, a salma? || Est-ce que| tu pourrais| fermer| la porte,|4,5 Salma ?",
+ "ma_bghitch nSedde3ek, walakin kayn wa7ed lmouchkil. || Je ne veux pas| te déranger,| mais| il y a|4,5 un problème.",
+ "wach yemken_likoum thDrou bchwiya? || Est-ce que| vous pourriez| parler| doucement ?",
+ "smou7at 3la SSda3. || Pardon| pour| le dérangement.",
+ "3afak, 5errej zzbel lyoum. || S’il te plaît,| sors| la poubelle| aujourd’hui.",
+ "wach masmou7 nblaSi hna? || Est-ce qu’|1 il est permis| de me garer| ici ?",
+ "yemken_lik t3eyyeT liya f ay we9t. || Tu peux|2 m’|1 appeler|3 à| n’importe quelle| heure.",
+ "wach yemken_liya nhDer m3ak d9i9a? || Est-ce que| je pourrais|2,3 te parler| une minute ?",
+ "wach yemken_lik tjib sTel, dghya? || Est-ce que| tu pourrais| apporter| un seau,| vite ?"],
+ "wach yemken_lik katsedd lbab? || Est-ce que| tu pourrais| fermer| la porte ?","Après yemken lik, la forme courte, sans kat- : tsedd.",
+ "Avec un ami, wach t9der suffit : wach t9der tsedd lbab? Et l’impératif avec 3afak n’est pas impoli : sedd lbab, 3afak.",[
+ ('temps',"wach yemken lik katsedd","Forme courte : tsedd."),
+ ('personne',"wach yemken lik tsedd, a salma","À une femme : tseddi."),
+ ('vocabulaire',"wach yemken t3eyyeT, pour « tu pourrais appeler »","yemken seul veut souvent dire « peut-être ». Tu pourrais : yemken lik.")])
+F('ne-plus-faire',["Demander d’arrêter : ma tb9ach, puis la forme courte. ma tb9ach tdir SSda3, « arrête de faire du bruit ». À une femme : ma tb9aych ; à plusieurs : ma tb9awch.","Demander de ne pas recommencer : ma t3awedch, « ne recommence pas ».","Promettre : ma ghadich n3awedha, « je ne le referai pas » ; ma ghadich yt3awed, « cela ne se reproduira pas »."],
+ "ma_tb9ach tdir SSda3 f llil. || Arrête| de faire| du bruit| la|4 nuit.",
+ "Mot à mot : « ne reste pas (à) faire du bruit ». Le français dit « arrête de » ou « ne fais plus ».",[
+ "ma_tb9ach t5eddem chnyour f llil, 3afak. || Arrête| d’utiliser| la perceuse| la|4 nuit,| s’il te plaît.",
+ "ma_tb9ach tblaSi hna. || Arrête| de te garer| ici.",
+ "Safi, ma_ghadich n3awedha. || D’accord,|1,2 je ne le referai pas.",
+ "kanwa3dek, ma_ghadich yt3awed. || Je te promets,|1,2 cela ne se reproduira pas.",
+ "ma_tb9awch tl3bou f lkoulwar, a ddrari! || Arrêtez| de jouer| dans| le couloir,|4,5 les enfants !",
+ "nadia, ma_tb9aych tghewwti! || Nadia,| arrête| de crier !",
+ "ghleTti, ma_t3awedch. || Tu t’es trompé,| ne recommence pas.",
+ "ma_tb9ach tSedde3ni! || Arrête| de me casser les oreilles !",
+ "ma_b9ach kayde99 f llil. ||1 Il ne tape |0plus| la|3 nuit.",
+ "bghina had lmouchkil ma_yt3awedch. || Nous voulons| que ce| problème| ne se reproduise pas.",
+ "baraka men lghwat! || Assez| de| cris !",
+ "daba lkelb ma_b9ach kaynbe7. || Maintenant,| le chien|3 n’aboie |2plus."],
+ "ma_tb9ach katdir SSda3. || Arrête| de faire| du bruit.","Après ma tb9ach, la forme courte, sans kat- : ma tb9ach tdir.",
+ "Pour quelqu’un qui a déjà arrêté : ma b9ach et le verbe avec kay-. ma b9ach kaynbe7, « il n’aboie plus ».",[
+ ('temps',"ma tb9ach katghewwet","Pour demander d’arrêter : forme courte, ma tb9ach tghewwet."),
+ ('vocabulaire',"ma ghadich nt3awed","C’est moi qui recommence : ma ghadich n3awed. yt3awed se dit d’un problème."),
+ ('personne',"a drari, ma tb9ach tghewwtou","À plusieurs : ma tb9awch tghewwtou.")])
+F('soit-soit',["Pour proposer un choix : imma…, wella… : imma lyoum, wella ghedda, « soit aujourd’hui, soit demain ».","Avec deux actions, chaque verbe reste à la forme courte : imma tne99eS men SSout, wella tsedd lbab.","Pour conclure : Safi, tfahemna, « voilà, nous sommes d’accord ». On répond : mttafe9. Une femme dit mttaf9a ; à plusieurs, mttaf9in."],
+ "imma tne99eS_men_SSout, wella tsedd lbab. || Soit| tu baisses le son,| soit| tu fermes| la porte.",
+ "Le français répète souvent le même mot : « soit… soit ». Le darija dit plutôt imma… wella…, et parfois imma… imma….",[
+ "imma lyoum, wella ghedda. || Soit| aujourd’hui,| soit| demain.",
+ "nle3bou imma hna, wella f lkoulwar. || Jouons| soit| ici,| soit| dans| le couloir.",
+ "imma nta, imma ana! || Soit| toi,| soit| moi !",
+ "blaSi imma f lgaraj, wella moura l3imara. || Gare-toi| soit| dans| le garage,| soit| derrière| l’immeuble.",
+ "nta tSle7 l9adous, w ana nchri sTel. || Toi,| tu répares| le tuyau,| et| moi,| j’achète| un seau.",
+ "imma ntfahmou, wella nhDrou m3a ssandik. || Soit| nous nous mettons d’accord,| soit| nous parlons| au| syndic.",
+ "hada ttifa9 mezyan{bon#adjectif} l koulchi. || C’est|1 un |2bon |1accord| pour| tout le monde.",
+ "Safi, tfahemna! || Voilà,| nous sommes d’accord !",
+ "tfahemna 3la lwe9t. || Nous nous sommes mis d’accord| sur| l’heure.",
+ "mttafe9. 7ettal l3echra, machi kter. || D’accord.| Jusqu’à| dix heures,| pas| plus.",
+ "lghwat ma_kay7ell walou. || Les cris|1 ne règlent |2rien.",
+ "imma tsedd lbab, imma ma_tb9ach tSedde3ni! || Soit| tu fermes| la porte,| soit| tu arrêtes| de me casser les oreilles !"],
+ "imma lyoum, walakin ghedda. || Soit| aujourd’hui,| mais| demain.","imma annonce un choix ; le second morceau commence par wella (ou imma), pas par walakin.",
+ "Dans une question, wella suffit, sans imma : lyoum wella ghedda?, « aujourd’hui ou demain ? ».",[
+ ('vocabulaire',"imma lyoum, w ghedda","w veut dire « et ». Pour un choix : wella."),
+ ('temps',"imma katne99eS, wella katsedd","Pour une proposition : forme courte, tne99eS, tsedd."),
+ ('vocabulaire',"tfahemt, pour « nous sommes d’accord »","À deux ou plus : tfahemna.")])
+u.dialogue("Le voisin du dessus","À Marrakech, un soir. Adam monte frapper chez son nouveau voisin, Mourad.",[
+ "Adam : salam, a jari! smou7at 3la SSda3. || Bonsoir,|1,2 voisin !| Pardon| pour| le dérangement.",
+ "Mourad : la, la, mer7ba! wach kayn chi mouchkil? || Non,| non,| bienvenue !| Est-ce qu’|4 il y a|5,6 un problème ?",
+ "Adam : ana adam, jarek tte7tani. koul_lila{chaque_nuit} kansme3 chi Sout{un_son} mjehhed! || Je| suis Adam,| ton voisin| du dessous.| Chaque nuit,| j’entends|6 un |7son |8fort !",
+ "Mourad : ah! hada chnyour. ana jdid hna, w kan3elle9 tSawer f l7iT. || Ah !| C’est| la perceuse.| Je| suis nouveau| ici| et| j’accroche| des photos| au| mur.",
+ "Adam : fhemtek. walakin wach yemken_lik tdir hadchi f nnhar, 3afak? || Je te comprends.| Mais| est-ce que| tu pourrais| faire| ça| dans| la journée,| s’il te plaît ?",
+ "Mourad : f nnhar kankoun f l5edma! imta katn3es? || Dans| la journée,| je suis| au| travail !| Quand| dors-tu ?",
+ "Adam : imma 9bel l3echra, wella nhar ssebt. m3a l7Dach kankoun na3es. || Soit| avant| dix heures,| soit|4 le| samedi.| À| onze heures,| je| dors.",
+ "Mourad : m39oul. 9bel l3echra, w ma_ghadich n3awedha f llil. || C’est raisonnable.| Avant| dix heures,| et|4,5 je ne le referai plus| la|7 nuit.",
+ "Adam : choukran! kayn 7aja ou5ra: lma kay9eTTer men s9ef lkouzina dyali. || Merci !| Il y a| une chose| de plus :| l’eau| goutte| du| plafond|9 de ma |8cuisine.",
+ "Mourad : nari! ma_kountch 3aref. wa9ila l9adous 5aser. || Oh non !|1,2 Je ne savais pas.| Je crois que| le tuyau| est abîmé.",
+ "Adam : ma_kayn mouchkil, 7eTTit sTel. ||0,1 Pas de problème,| j’ai mis| un seau.",
+ "Mourad : ghedda f SSba7 nSle7ou, w ana lli n5elleS. || Demain|1,2 matin,| je le répare,| et| c’est moi| qui| paie.",
+ "Adam : tbarkellah 3lik, jar mrebbi! || Bravo| à toi,| un voisin| bien élevé !",
+ "Mourad : walakin… 7tta ana bghit ngoul lik chi_7aja. ma_t3eSSebch! || Mais…|2 moi |1aussi,| je veux|5 te |4dire| quelque chose.| Ne te fâche pas !",
+ "Adam : tfeDDel, goul. || Je t’en prie,| dis-moi.",
+ "Mourad : koul_Sba7, m3a ssetta, katghenni f ddouch. w Soutek… mjehhed bezzaf! || Chaque matin,| vers| six heures,| tu chantes| sous| la douche.| Et| ta voix…| est|9 très |8forte !",
+ "Adam : hhhh! ana? smou7at! ma_ghadich yt3awed! || Ha ha ha !| Moi ?| Désolé !|3,4 Cela ne se reproduira pas !",
+ "Mourad : la, ghenni! walakin imma men_be3d sseb3a, wella bchwiya. || Mais non,| chante !| Mais| soit| après| sept heures,| soit| doucement.",
+ "Adam : Safi, tfahemna. ljar_9bel_ddar, yak? || Voilà,| nous sommes d’accord.| « Choisis ton voisin avant ta maison »,| n’est-ce pas ?",
+ "Mourad : iyeh! d5el tchreb{boire,_avec_«_tu_»} atay. w ghenni lina chi_7aja… bchwiya! || Oui !| Entre| boire| un thé.| Et|5 chante|6 -nous|7 quelque chose…| doucement !"],[
+ ("D’où vient le bruit ?",["Mourad met de la musique","Mourad utilise une perceuse","Les enfants jouent dans le couloir"],1,"hada chnyour. kan3elle9 tSawer f l7iT."),
+ ("Que propose Adam ?",["De travailler avant dix heures ou le samedi","D’appeler le syndic","De changer d’appartement"],0,"imma 9bel l3echra, wella nhar ssebt."),
+ ("Que reproche Mourad à Adam ?",["De ne pas sortir sa poubelle","D’avoir cassé le tuyau","De chanter trop fort sous la douche"],2,"katghenni f ddouch. w Soutek… mjehhed bezzaf!")])
+u.texte("Le coq de Hajj Driss",[
+ "f 3imartna, l7ajj driss 3endou ferrouj fou9 sTe7. || Dans| notre immeuble,| Hajj| Driss| a| un coq| sur| le toit.",
+ "koul_Sba7, m3a tlata, lferrouj kayghewwet b jjehd! || Chaque matin,| vers| trois heures,| le coq| crie|5,6 très fort !",
+ "ssoukkan ma_b9awch kayne3sou, w ljara lfou9aniya bdat katbki. || Les habitants|2 ne dorment |1plus,| et| la voisine| du dessus| s’est mise| à pleurer.",
+ "ssandik jme3 ljiran: « imma lferrouj, imma 7na! » || Le syndic| a réuni| les voisins :| « Soit| le coq,| soit| nous ! »",
+ "de99ou 3end l7ajj, w galou lih b l7tiram: « a l7ajj, wach yemken_lik tl9a chi 7ell? » || Ils ont frappé| chez| Hajj| et|4,5 lui ont dit| avec| respect :|8,9 « Hajj,| est-ce que| tu pourrais| trouver|13,14 une solution ? »",
+ "gal lihoum: « 3endkoum l7e99. ma_ghadich yt3awed. » ||0,1 Il leur a dit :|2,3 « Vous avez raison.|4,5 Cela ne se reproduira pas. »",
+ "nhar jjem3a, 3reD 3la koulchi l l3cha. ||0 Le| vendredi,| il a invité|3,4 tout le monde| à| dîner.",
+ "l3cha kan bnin bezzaf. w lferrouj? ma_b9ach kayghewwet… || Le dîner| était|3 très |2bon.| Et| le coq ?|7 Il ne crie |6plus…"],[
+ ("Quel est le problème dans l’immeuble ?",["Le coq crie à trois heures du matin","Le chien aboie toute la nuit","Hajj Driss met la musique trop fort"],0,"lferrouj kayghewwet b jjehd!"),
+ ("Comment les voisins parlent-ils à Hajj Driss ?",["En criant","Par une lettre du syndic","Avec respect"],2,"galou lih b l7tiram."),
+ ("Où est probablement le coq, à la fin ?",["Dans la rue","Dans les assiettes","Chez la voisine"],1,"l3cha kan bnin bezzaf. w lferrouj?")])
+u.situation("Une voiture devant ton garage","Une voiture bloque la porte de ton garage, et tu dois partir travailler. Le propriétaire, un voisin, arrive. Règle le problème sans dispute.","Ton voisin",[
+ ('debut',"salam! malek? || Bonjour !| Qu’est-ce que tu as ?",[("salam! wach yemken_lik t7eyyed Toumoubiltek, 3afak? || Bonjour !| Est-ce que| tu pourrais| enlever| ta voiture,| s’il te plaît ?",'raison'),("3lach blaSiti hna? wach nta 7me9? || Pourquoi| t’es-tu garé| ici ?| Est-ce que| tu| es fou ?",'fache')],None),
+ ('fache',"hDer m3aya b l7tiram! ||0 Parle|1 -moi| avec| respect !",[("3endek l7e99, smou7at. walakin 3endi l5edma daba. ||0,1 Tu as raison,| pardon.| Mais| j’ai| du travail| maintenant.",'raison'),("la! ghadi_n3eyyeT l lboulis! || Non !| J’appelle|2,3 la police !",'fin-courte')],None),
+ ('raison',"smou7at! ma_l9itch blaSa. ghir 5ems d9aye9. || Désolé !| Je n’ai pas trouvé| de place.| Seulement| cinq| minutes.",[("fhemtek, walakin mezroub. ma_tb9ach tblaSi hna, 3afak. || Je te comprends,| mais| je suis pressé.| Arrête| de te garer| ici,| s’il te plaît.",'arrangement'),("wa5a, 5ems d9aye9. || D’accord,| cinq| minutes.",'arrangement')],None),
+ ('arrangement',"Safi, daba n7eyyedha. walakin fin nblaSi ghedda? || Bon,|2 je l’enlève |1tout de suite.| Mais| où| me garer| demain ?",[("imma f lparking, wella moura l3imara. || Soit| au| parking,| soit| derrière| l’immeuble.",'fin-ok'),("ma_3reftch! machi mouchkil dyali! || Je ne sais pas !|1 Ce n’est pas |3mon |2problème !",'fin-courte')],None),
+ ('fin-ok',"fikra mezyana! ma_ghadich yt3awed, kanwa3dek. ||1 Bonne |0idée !|2,3 Cela ne se reproduira pas,| je te le promets.",[],('reussie',"Tu as proposé un choix clair, et ton voisin est d’accord.")),
+ ('fin-courte',"iwa, hakka? Safi… bslama. || Eh bien,| c’est comme ça ?| Bon…| au revoir.",[],('maladroite',"La discussion s’arrête là, et ton voisin est vexé. Essaie : wach yemken lik…, puis imma… wella…"))])
+u.unite([('Adam',"l’apprenant, qui dort mal depuis une semaine"),('Mourad',"son nouveau voisin du dessus, bricoleur"),('L7ajj Driss',"un voisin âgé, qui aime les animaux")],"Vivre avec ses voisins",
+ "Un proverbe dit : ljar 9bel ddar, « le voisin avant la maison ». Au Maroc, le voisin compte : on s’échange une assiette de couscous ou des gâteaux, on se prête un outil, on vient aux fêtes comme aux enterrements. Quand quelque chose ne va pas, on évite d’appeler tout de suite la police ou d’écrire une lettre : on frappe à la porte, on prend des nouvelles, puis on parle du problème, souvent autour d’un thé. Dans un immeuble, le syndic, ssandik, peut aider : c’est souvent un habitant. Une phrase à garder : smou7at 3la SSda3, « pardon pour le dérangement ».")

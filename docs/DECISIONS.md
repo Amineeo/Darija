@@ -602,3 +602,13 @@ Plan accepté par l'utilisateur le 27 décembre 2026.
 | `neffar`, `hilal`, `tarawi7`, `lilt l9der` sans référence, source « modele » | aucun exemple dans DODa |
 | Consignes « J'observe » réécrites d'après les phrases affichées | elles posaient une question sur le dialogue, absent de l'écran |
 | Huit enregistrements : texte rapproché du son (`fin`, `5ellak`, `kana5oud`, `ma charekti`…) | la transcription automatique contredisait le texte latin de la source |
+| Six notions ajoutées à `content/grammaire.json` : raconter une blague, rire avec ou de, mourir de rire, demander avec tact, « arrête de », soit… soit… | chaque unité enseigne trois notions |
+| Passé « nous » de `mat` : `metna`, et non `moutna` | même série que `mett` et `metti` ; DODa ne donne pas cette forme |
+| `kay9eTTer` pour l'eau qui goutte ; `kay9Ter` accepté en variante | seule forme de DODa pour l'eau |
+| `9echchabtou was3a` ; l'identifiant reste `9echchabtou-wes3a` | toutes les graphies de DODa ont `was3a` |
+| `l3iba` enseigné au sens de « tour », avec une note sur le sens courant, « truc » | DODa emploie surtout le second |
+| `imma… wella…` enseigné ; `ya imma` accepté et signalé | DODa atteste les deux |
+| `soukkan` et `masmou7` gardés, avec une note sur la forme de tous les jours | mots plutôt soignés |
+| `wa7ed ss9ram`, `had SSout`… : article gardé après `wa7ed`, y compris pour un adjectif pris comme nom | règle enseignée dans l'unité |
+| Trois écoutes retirées (12381, 5272, 5323) | arabe standard, hors sujet, ou mot ambigu (`limoun`) |
+| Le parcours fait une séance par jour, son activé, jusqu'à entendre écoute, dictée et voix haute | des semaines sautées laissaient les révisions en retard repousser les dictées |

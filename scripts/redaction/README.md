@@ -3,7 +3,7 @@
 Ils transforment des fichiers courts en JSON complet (arabe, mot à mot, parties, natures) dans `content/`. L'application ne les utilise pas. Ils demandent Python avec `pyarrow` et les sources (`npm run sources:telecharger`).
 
 ## Étapes
-1. Prendre `unites/u49[a-d].py` et `unites/u50[a-d].py` comme modèle, et créer `u51a.py` à `u51d.py`. Chaque fichier importe le précédent :
+1. Prendre `unites/u51[a-d].py` et `unites/u52[a-d].py` comme modèle, et créer `u53a.py` à `u53d.py`. Chaque fichier importe le précédent :
    - `a` : noms (`N`), autres formes (`u.defs`), conjugaisons (`u.verbe`) ;
    - `b` : mots de l'unité (`M`) ;
    - `c` : fiches, dialogue, texte, mise en situation, note culturelle ;

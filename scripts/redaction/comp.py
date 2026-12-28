@@ -112,6 +112,9 @@ class Unite:
             if m and not idx and not m.group(3).strip(): nx+=1
             if idx: nx=max([nx]+[i+1 for i in idx]) if len(own)>0 else max(idx)+1
             if (not full or full.endswith(' ')) and ch.startswith(' '): ch=ch.lstrip()
+            if full.endswith('’') or re.match(r'\s+(,|-\w)',ch): ch=ch.lstrip()
+            if own and re.match(r'-\w',ch):  # « Dis|1 -moi » : un seul mot, « Dis-moi », pour les deux
+                a,b,i,t=own[-1]; own[-1]=(a,b+len(ch),i+idx,t+ch); full+=ch; continue
             own.append((len(full),len(full)+len(ch),idx,ch)); full+=ch
         for x in own:
             for k in x[2]:

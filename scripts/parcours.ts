@@ -445,8 +445,9 @@ async function jouer(largeur: number, hauteur: number, theme: 'light' | 'dark', 
   await page.getByRole('switch', { name: /Mode silencieux/ }).click();
   // Le réglage s'affiche une fois enregistré.
   await page.getByText('Écoute, dictée et voix haute au programme').waitFor();
-  for (let tour = 0; tour < 4 && ['ecoute', 'dictee', 'oral'].some((t) => !sonores.has(t)); tour++) {
-    await page.clock.setFixedTime(new Date(Date.now() + (40 + tour * 9) * 86_400_000));
+  // Une séance par jour : la dictée porte sur les mots à produire, introduits une fois le retard absorbé.
+  for (let tour = 0; tour < 14 && ['ecoute', 'dictee', 'oral'].some((t) => !sonores.has(t)); tour++) {
+    await page.clock.setFixedTime(new Date(Date.now() + (26 + tour) * 86_400_000));
     await page.goto(`${url}#/`);
     await page.reload();
     await bouton(/^(Commencer ma séance|Réviser librement)$/).click();
