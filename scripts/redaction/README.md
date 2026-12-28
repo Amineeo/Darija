@@ -3,18 +3,18 @@
 Ils transforment des fichiers courts en JSON complet (arabe, mot à mot, parties, natures) dans `content/`. L'application ne les utilise pas. Ils demandent Python avec `pyarrow` et les sources (`npm run sources:telecharger`).
 
 ## Étapes
-1. Prendre `unites/u45[a-d].py` et `unites/u46[a-d].py` comme modèle, et créer `u47a.py` à `u47d.py`. Chaque fichier importe le précédent :
+1. Prendre `unites/u47[a-d].py` et `unites/u48[a-d].py` comme modèle, et créer `u49a.py` à `u49d.py`. Chaque fichier importe le précédent :
    - `a` : noms (`N`), autres formes (`u.defs`), conjugaisons (`u.verbe`) ;
    - `b` : mots de l'unité (`M`) ;
    - `c` : fiches, dialogue, texte, mise en situation, note culturelle ;
    - `d` : exercices, leçons, formes propres aux écoutes, enregistrements (`ec`).
 2. Passer l'unité à `redigee` dans `content/curriculum.json`, ajouter ses notions à `content/grammaire.json`.
 3. Chercher avant d'écrire : `python3 scripts/redaction/chercher.py mots` (doublons), `mot <clé>` (forme déjà employée), `doda '<regex>:::20'` (enregistrements libres).
-4. `python3 scripts/redaction/ecrire.py --essai 45` : formes inconnues, sans rien écrire.
-5. `bash scripts/redaction/generer.sh 45 46` : écrit, importe les sons, valide. Dans cet ordre si la seconde unité réutilise les mots de la première. Ne pas régénérer une unité ancienne : elle se relierait à des mots enseignés plus tard ; corriger son JSON.
-6. `python3 scripts/redaction/controler.py b1-45-argent` : mot à mot. `∅` : mot darija sans français ; `!!` : mot français sans darija. Tout relire, pas seulement ces signes.
+4. `python3 scripts/redaction/ecrire.py --essai 47` : formes inconnues, sans rien écrire.
+5. `bash scripts/redaction/generer.sh 47 48` : écrit, importe les sons, valide. Dans cet ordre si la seconde unité réutilise les mots de la première. Ne pas régénérer une unité ancienne : elle se relierait à des mots enseignés plus tard ; corriger son JSON.
+6. `python3 scripts/redaction/controler.py b1-47-medias` : mot à mot. `∅` : mot darija sans français ; `!!` : mot français sans darija. Tout relire, pas seulement ces signes.
 7. `bash scripts/redaction/muets.sh` : moins de 15 % de mots sans enregistrement.
-8. `python3 scripts/redaction/vider.py b1-45-argent > fichier` : texte à donner à `relecteur-darija`.
+8. `python3 scripts/redaction/vider.py b1-47-medias > fichier` : texte à donner à `relecteur-darija`.
 9. `npm run verifier`, puis les parcours, une unité à la fois, sans toucher au contenu pendant ce temps. `planche.py` assemble les captures.
 
 `transcrire.py` compare un enregistrement à son texte ; il demande `torch` et `transformers`. Si l'hôte Xet de Hugging Face est bloqué, lancer avec `HF_HUB_DISABLE_XET=1`.

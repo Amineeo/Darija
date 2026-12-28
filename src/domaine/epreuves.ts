@@ -204,7 +204,13 @@ const phrasesDe = (e: Exercice): Phrase[] => {
   return 'phrase' in e && e.phrase ? [e.phrase] : [];
 };
 
-const memeTexte = (p: Phrase) => p.segments.map((s) => s.latin).join(' ');
+/** Le texte et le sens d'une phrase ne changent pas : les comparer des milliers de fois ne demande de les écrire qu'une. */
+const textes = new WeakMap<Phrase, string>();
+const memeTexte = (p: Phrase): string => {
+  let t = textes.get(p);
+  if (t === undefined) textes.set(p, (t = p.segments.map((s) => s.latin).join(' ')));
+  return t;
+};
 
 /** Tous les sens connus de chaque phrase, calculés une fois par contenu. */
 const sensParContenu = new WeakMap<Contenu, Map<string, Set<string>>>();
@@ -355,8 +361,14 @@ export function possibles(element: ElementRef, contenu: Contenu, connus: Readonl
   const sens = new Set(contenu.mots.get(element.id)?.francais);
   const differentes = formes.filter((f) => f.mot_id !== element.id && !contenu.mots.get(f.mot_id ?? '')?.francais.some((x) => sens.has(x)));
   const voisins = (s: Segment, nature: Nature, memeMot: boolean) => {
-    const autres = melanger((memeMot ? memes : differentes).filter((f) => f.latin !== s.latin && f.glose !== s.glose), hasard);
-    return [...autres.filter((f) => f.nature === nature), ...autres.filter((f) => f.nature !== nature)].slice(0, 2);
+    // Un seul passage, arrêté dès que deux formes de même nature sont trouvées : la liste compte des milliers de formes.
+    const pareilles: Segment[] = [];
+    const reste: Segment[] = [];
+    for (const f of melanger((memeMot ? memes : differentes).filter((f) => f.latin !== s.latin && f.glose !== s.glose), hasard)) {
+      if (f.nature !== nature) { if (reste.length < 2) reste.push(f); }
+      else if (pareilles.push(f) === 2) break;
+    }
+    return [...pareilles, ...reste].slice(0, 2);
   };
   const veutDire = (s: Segment): OptionChoix => ({ arabe: s.arabe, latin: s.latin, explication: `« ${s.latin} » veut dire « ${s.glose} ».` });
 
@@ -410,10 +422,16 @@ export function possibles(element: ElementRef, contenu: Contenu, connus: Readonl
     for (const [id, phrase] of siennes) if (phrase.segments.length > 1) traduction(id, phrase, null);
     const mot = contenu.mots.get(element.id);
     const sens = new Set([mot?.francais[0]]);
-    const compagnons = melanger([...contenu.mots.values()].filter((m) => !m.retire && connus.has(m.id)), hasard).filter((m) => !m.francais.some((f) => mot?.francais.includes(f)) && !sens.has(m.francais[0]) && sens.add(m.francais[0]));
-    if (mot && connus.has(mot.id) && compagnons.length >= 4) {
+    const compagnons: Mot[] = [];
+    for (const m of melanger([...contenu.mots.values()].filter((m) => !m.retire && connus.has(m.id)), hasard)) {
+      if (compagnons.length === 4) break;
+      if (m.francais.some((f) => mot?.francais.includes(f)) || sens.has(m.francais[0])) continue;
+      sens.add(m.francais[0]);
+      compagnons.push(m);
+    }
+    if (mot && connus.has(mot.id) && compagnons.length === 4) {
       // Seul le mot à réviser est noté : les quatre autres l'accompagnent.
-      sortie.push({ phrase_id: mot.id, exercice: 'association', creer: () => ({ ...associer([mot, ...compagnons.slice(0, 4)], hasard), elements: [element] }) });
+      sortie.push({ phrase_id: mot.id, exercice: 'association', creer: () => ({ ...associer([mot, ...compagnons], hasard), elements: [element] }) });
     }
   }
   return sortie;

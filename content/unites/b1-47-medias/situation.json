@@ -1,0 +1,1346 @@
+{
+  "id": "b1-47-situation",
+  "titre": "Vrai ou faux ?",
+  "mission": "À Marrakech, une voisine te montre un message inquiétant sur son téléphone. Demande d’où il vient, et dis-lui ce que tu en penses.",
+  "depart": "debut",
+  "noeuds": [
+    {
+      "id": "debut",
+      "personnage": "La voisine",
+      "replique": {
+        "arabe": "واش شفتي هاد الميساج؟ ما غاديش يكون الما سيمانة كاملة!",
+        "latin": "wach chefti had lmisaj? ma ghadich ykoun lma simana kamla!",
+        "francais": "Est-ce que tu as vu ce message ? Il n’y aura pas d’eau toute une semaine !",
+        "audio": null,
+        "segments": [
+          {
+            "arabe": "واش",
+            "latin": "wach",
+            "mot_id": "a1-01-wach",
+            "nature": "interrogatif",
+            "glose": "est-ce que",
+            "francais_indices": [
+              0,
+              1
+            ]
+          },
+          {
+            "arabe": "شفتي",
+            "latin": "chefti",
+            "mot_id": "a1-02-chaf",
+            "nature": "verbe",
+            "parties": [
+              {
+                "arabe": "شف",
+                "latin": "chef",
+                "role": "radical"
+              },
+              {
+                "arabe": "تي",
+                "latin": "ti",
+                "role": "suffixe"
+              }
+            ],
+            "glose": "tu as vu",
+            "francais_indices": [
+              2,
+              3,
+              4
+            ]
+          },
+          {
+            "arabe": "هاد",
+            "latin": "had",
+            "mot_id": null,
+            "nature": "pronom",
+            "glose": "ce, cette",
+            "francais_indices": [
+              5
+            ]
+          },
+          {
+            "arabe": "الميساج",
+            "latin": "lmisaj",
+            "mot_id": "a1-14-misaj",
+            "nature": "nom",
+            "parties": [
+              {
+                "arabe": "ال",
+                "latin": "l",
+                "role": "article"
+              },
+              {
+                "arabe": "ميساج",
+                "latin": "misaj",
+                "role": "radical"
+              }
+            ],
+            "glose": "le message",
+            "francais_indices": [
+              6
+            ]
+          },
+          {
+            "arabe": "ما غاديش يكون",
+            "latin": "ma ghadich ykoun",
+            "mot_id": "a1-02-kan",
+            "nature": "verbe",
+            "glose": "il n’y aura pas",
+            "francais_indices": [
+              7,
+              8,
+              9,
+              10,
+              11
+            ]
+          },
+          {
+            "arabe": "الما",
+            "latin": "lma",
+            "mot_id": "a1-03-lma",
+            "nature": "nom",
+            "parties": [
+              {
+                "arabe": "ال",
+                "latin": "l",
+                "role": "article"
+              },
+              {
+                "arabe": "ما",
+                "latin": "ma",
+                "role": "radical"
+              }
+            ],
+            "glose": "l’eau, de l’eau",
+            "francais_indices": [
+              12,
+              13
+            ]
+          },
+          {
+            "arabe": "سيمانة",
+            "latin": "simana",
+            "mot_id": "a1-06-simana",
+            "nature": "nom",
+            "glose": "semaine",
+            "francais_indices": [
+              14,
+              15,
+              16
+            ]
+          },
+          {
+            "arabe": "كاملة",
+            "latin": "kamla",
+            "mot_id": "a2-21-kamel",
+            "nature": "adjectif",
+            "parties": [
+              {
+                "arabe": "كامل",
+                "latin": "kaml",
+                "role": "radical"
+              },
+              {
+                "arabe": "ة",
+                "latin": "a",
+                "role": "suffixe"
+              }
+            ],
+            "glose": "entière, toute",
+            "francais_indices": [
+              14,
+              15,
+              16
+            ]
+          }
+        ]
+      },
+      "choix": [
+        {
+          "phrase": {
+            "arabe": "بصّح؟ منين جا هاد الخبر؟",
+            "latin": "bSSe7? mnin ja had l5bar?",
+            "francais": "Ah bon ? D’où vient cette nouvelle ?",
+            "audio": null,
+            "segments": [
+              {
+                "arabe": "بصّح",
+                "latin": "bSSe7",
+                "mot_id": "a1-15-bsse7",
+                "nature": "adverbe",
+                "glose": "vraiment, c’est vrai",
+                "francais_indices": [
+                  0,
+                  1
+                ]
+              },
+              {
+                "arabe": "منين",
+                "latin": "mnin",
+                "mot_id": "a1-01-mnin",
+                "nature": "interrogatif",
+                "glose": "d’où",
+                "francais_indices": [
+                  2,
+                  3
+                ]
+              },
+              {
+                "arabe": "جا",
+                "latin": "ja",
+                "mot_id": "a1-05-ja",
+                "nature": "verbe",
+                "glose": "il est venu, il vient",
+                "francais_indices": [
+                  4
+                ]
+              },
+              {
+                "arabe": "هاد",
+                "latin": "had",
+                "mot_id": null,
+                "nature": "pronom",
+                "glose": "ce, cette",
+                "francais_indices": [
+                  5
+                ]
+              },
+              {
+                "arabe": "الخبر",
+                "latin": "l5bar",
+                "mot_id": "a2-18-5bar",
+                "nature": "nom",
+                "parties": [
+                  {
+                    "arabe": "ال",
+                    "latin": "l",
+                    "role": "article"
+                  },
+                  {
+                    "arabe": "خبر",
+                    "latin": "5bar",
+                    "role": "radical"
+                  }
+                ],
+                "glose": "la nouvelle",
+                "francais_indices": [
+                  6
+                ]
+              }
+            ]
+          },
+          "suivant": "source"
+        },
+        {
+          "phrase": {
+            "arabe": "ما نقدرش نصدّق!",
+            "latin": "ma n9derch nSedde9!",
+            "francais": "Je ne peux pas le croire !",
+            "audio": null,
+            "segments": [
+              {
+                "arabe": "ما نقدرش",
+                "latin": "ma n9derch",
+                "mot_id": "a1-14-n9der",
+                "nature": "verbe",
+                "glose": "je ne peux pas",
+                "francais_indices": [
+                  0,
+                  1,
+                  2,
+                  3
+                ]
+              },
+              {
+                "arabe": "نصدّق",
+                "latin": "nSedde9",
+                "mot_id": "b1-47-nsedde9",
+                "nature": "verbe",
+                "parties": [
+                  {
+                    "latin": "n",
+                    "arabe": "ن",
+                    "role": "prefixe"
+                  },
+                  {
+                    "latin": "Sedde9",
+                    "arabe": "صدّق",
+                    "role": "radical"
+                  }
+                ],
+                "glose": "croire, avec « je »",
+                "francais_indices": [
+                  4,
+                  5
+                ]
+              }
+            ]
+          },
+          "suivant": "source2"
+        }
+      ],
+      "fin": null
+    },
+    {
+      "id": "source",
+      "personnage": "La voisine",
+      "replique": {
+        "arabe": "ختي صيفطاتو ليا. ما عرفتش منين جا.",
+        "latin": "5ti SifTatou liya. ma 3reftch mnin ja.",
+        "francais": "Ma sœur me l’a envoyé. Je ne sais pas d’où il vient.",
+        "audio": null,
+        "segments": [
+          {
+            "arabe": "ختي",
+            "latin": "5ti",
+            "mot_id": "a1-02-5ti",
+            "nature": "nom",
+            "parties": [
+              {
+                "arabe": "خت",
+                "latin": "5t",
+                "role": "radical"
+              },
+              {
+                "arabe": "ي",
+                "latin": "i",
+                "nature": "pronom",
+                "role": "pronom"
+              }
+            ],
+            "glose": "ma sœur",
+            "francais_indices": [
+              0,
+              1
+            ]
+          },
+          {
+            "arabe": "صيفطاتو",
+            "latin": "SifTatou",
+            "mot_id": "a1-14-sifet",
+            "nature": "verbe",
+            "parties": [
+              {
+                "latin": "SifT",
+                "arabe": "صيفط",
+                "role": "radical"
+              },
+              {
+                "latin": "at",
+                "arabe": "ات",
+                "role": "suffixe"
+              },
+              {
+                "latin": "ou",
+                "arabe": "و",
+                "role": "pronom",
+                "nature": "pronom"
+              }
+            ],
+            "glose": "elle l’a envoyé",
+            "francais_indices": [
+              3,
+              4,
+              5
+            ]
+          },
+          {
+            "arabe": "ليا",
+            "latin": "liya",
+            "mot_id": "a1-14-liya",
+            "nature": "preposition",
+            "parties": [
+              {
+                "arabe": "ل",
+                "latin": "l",
+                "nature": "preposition",
+                "role": "preposition"
+              },
+              {
+                "arabe": "يا",
+                "latin": "iya",
+                "nature": "pronom",
+                "role": "pronom"
+              }
+            ],
+            "glose": "à moi, me",
+            "francais_indices": [
+              2
+            ]
+          },
+          {
+            "arabe": "ما عرفتش",
+            "latin": "ma 3reftch",
+            "mot_id": "a1-10-3ref",
+            "nature": "verbe",
+            "glose": "je ne sais pas, je ne connais pas",
+            "francais_indices": [
+              6,
+              7,
+              8,
+              9
+            ]
+          },
+          {
+            "arabe": "منين",
+            "latin": "mnin",
+            "mot_id": "a1-01-mnin",
+            "nature": "interrogatif",
+            "glose": "d’où",
+            "francais_indices": [
+              10,
+              11
+            ]
+          },
+          {
+            "arabe": "جا",
+            "latin": "ja",
+            "mot_id": "a1-05-ja",
+            "nature": "verbe",
+            "glose": "il est venu, il vient",
+            "francais_indices": [
+              12,
+              13
+            ]
+          }
+        ]
+      },
+      "choix": [
+        {
+          "phrase": {
+            "arabe": "ما شفتوش ف الأخبار. يمكن غير إشاعة.",
+            "latin": "ma cheftouch f l2a5bar. yemken ghir 2icha3a.",
+            "francais": "Je ne l’ai pas vu aux infos. C’est peut-être seulement une rumeur.",
+            "audio": null,
+            "segments": [
+              {
+                "arabe": "ما شفتوش",
+                "latin": "ma cheftouch",
+                "mot_id": "a1-02-chaf",
+                "nature": "verbe",
+                "glose": "je ne l’ai pas vu",
+                "francais_indices": [
+                  0,
+                  1,
+                  2,
+                  3,
+                  4,
+                  5
+                ]
+              },
+              {
+                "arabe": "ف",
+                "latin": "f",
+                "mot_id": "a1-01-f",
+                "nature": "preposition",
+                "glose": "dans",
+                "francais_indices": [
+                  6
+                ]
+              },
+              {
+                "arabe": "الأخبار",
+                "latin": "l2a5bar",
+                "mot_id": "b1-47-2a5bar",
+                "nature": "nom",
+                "parties": [
+                  {
+                    "latin": "l",
+                    "arabe": "ال",
+                    "role": "article",
+                    "nature": "article"
+                  },
+                  {
+                    "latin": "2a5bar",
+                    "arabe": "أخبار",
+                    "role": "radical"
+                  }
+                ],
+                "glose": "les infos, les nouvelles",
+                "francais_indices": [
+                  7
+                ]
+              },
+              {
+                "arabe": "يمكن",
+                "latin": "yemken",
+                "mot_id": "a1-13-yemken",
+                "nature": "adverbe",
+                "glose": "peut-être",
+                "francais_indices": [
+                  8,
+                  9,
+                  10
+                ]
+              },
+              {
+                "arabe": "غير",
+                "latin": "ghir",
+                "mot_id": "a1-04-ghir",
+                "nature": "adverbe",
+                "glose": "seulement",
+                "francais_indices": [
+                  11
+                ]
+              },
+              {
+                "arabe": "إشاعة",
+                "latin": "2icha3a",
+                "mot_id": "b1-47-2icha3a",
+                "nature": "nom",
+                "glose": "rumeur",
+                "francais_indices": [
+                  12,
+                  13
+                ]
+              }
+            ]
+          },
+          "suivant": "conseil"
+        },
+        {
+          "phrase": {
+            "arabe": "ويلي! غادي نشارك هادشي مع كولشي!",
+            "latin": "wili! ghadi ncharek hadchi m3a koulchi!",
+            "francais": "Oh là là ! Je vais partager ça avec tout le monde !",
+            "audio": null,
+            "segments": [
+              {
+                "arabe": "ويلي",
+                "latin": "wili",
+                "mot_id": null,
+                "nature": "expression",
+                "glose": "oh là là",
+                "francais_indices": [
+                  0,
+                  1,
+                  2
+                ]
+              },
+              {
+                "arabe": "غادي",
+                "latin": "ghadi",
+                "mot_id": null,
+                "nature": "verbe",
+                "glose": "marque le futur",
+                "francais_indices": [
+                  3,
+                  4
+                ]
+              },
+              {
+                "arabe": "نشارك",
+                "latin": "ncharek",
+                "mot_id": "b1-47-charek",
+                "nature": "verbe",
+                "glose": "partager, avec « je »",
+                "francais_indices": [
+                  5
+                ]
+              },
+              {
+                "arabe": "هادشي",
+                "latin": "hadchi",
+                "mot_id": "a1-04-hadchi",
+                "nature": "pronom",
+                "glose": "ça, tout ça",
+                "francais_indices": [
+                  6
+                ]
+              },
+              {
+                "arabe": "مع",
+                "latin": "m3a",
+                "mot_id": "a1-02-m3a",
+                "nature": "preposition",
+                "glose": "avec",
+                "francais_indices": [
+                  7
+                ]
+              },
+              {
+                "arabe": "كولشي",
+                "latin": "koulchi",
+                "mot_id": "a1-07-koulchi",
+                "nature": "pronom",
+                "glose": "tout",
+                "francais_indices": [
+                  8,
+                  9,
+                  10
+                ]
+              }
+            ]
+          },
+          "suivant": "fin-partage"
+        }
+      ],
+      "fin": null
+    },
+    {
+      "id": "source2",
+      "personnage": "La voisine",
+      "replique": {
+        "arabe": "حتى أنا! ولكن ختي صيفطاتو ليا.",
+        "latin": "7tta ana! walakin 5ti SifTatou liya.",
+        "francais": "Moi aussi ! Mais ma sœur me l’a envoyé.",
+        "audio": null,
+        "segments": [
+          {
+            "arabe": "حتى",
+            "latin": "7tta",
+            "mot_id": "a1-03-7tta",
+            "nature": "adverbe",
+            "glose": "aussi",
+            "francais_indices": [
+              1
+            ]
+          },
+          {
+            "arabe": "أنا",
+            "latin": "ana",
+            "mot_id": "a1-01-ana",
+            "nature": "pronom",
+            "glose": "moi, je",
+            "francais_indices": [
+              0
+            ]
+          },
+          {
+            "arabe": "ولكن",
+            "latin": "walakin",
+            "mot_id": "a1-02-walakin",
+            "nature": "connecteur",
+            "glose": "mais",
+            "francais_indices": [
+              2
+            ]
+          },
+          {
+            "arabe": "ختي",
+            "latin": "5ti",
+            "mot_id": "a1-02-5ti",
+            "nature": "nom",
+            "parties": [
+              {
+                "arabe": "خت",
+                "latin": "5t",
+                "role": "radical"
+              },
+              {
+                "arabe": "ي",
+                "latin": "i",
+                "nature": "pronom",
+                "role": "pronom"
+              }
+            ],
+            "glose": "ma sœur",
+            "francais_indices": [
+              3,
+              4
+            ]
+          },
+          {
+            "arabe": "صيفطاتو",
+            "latin": "SifTatou",
+            "mot_id": "a1-14-sifet",
+            "nature": "verbe",
+            "parties": [
+              {
+                "latin": "SifT",
+                "arabe": "صيفط",
+                "role": "radical"
+              },
+              {
+                "latin": "at",
+                "arabe": "ات",
+                "role": "suffixe"
+              },
+              {
+                "latin": "ou",
+                "arabe": "و",
+                "role": "pronom",
+                "nature": "pronom"
+              }
+            ],
+            "glose": "elle l’a envoyé",
+            "francais_indices": [
+              6,
+              7,
+              8
+            ]
+          },
+          {
+            "arabe": "ليا",
+            "latin": "liya",
+            "mot_id": "a1-14-liya",
+            "nature": "preposition",
+            "parties": [
+              {
+                "arabe": "ل",
+                "latin": "l",
+                "nature": "preposition",
+                "role": "preposition"
+              },
+              {
+                "arabe": "يا",
+                "latin": "iya",
+                "nature": "pronom",
+                "role": "pronom"
+              }
+            ],
+            "glose": "à moi, me",
+            "francais_indices": [
+              5
+            ]
+          }
+        ]
+      },
+      "choix": [
+        {
+          "phrase": {
+            "arabe": "و ختك، منين جابتو؟",
+            "latin": "w 5tek, mnin jabetou?",
+            "francais": "Et ta sœur, d’où le sort-elle ?",
+            "audio": null,
+            "segments": [
+              {
+                "arabe": "و",
+                "latin": "w",
+                "mot_id": "a1-01-w",
+                "nature": "connecteur",
+                "glose": "et",
+                "francais_indices": [
+                  0
+                ]
+              },
+              {
+                "arabe": "ختك",
+                "latin": "5tek",
+                "mot_id": "a1-02-5ti",
+                "nature": "nom",
+                "parties": [
+                  {
+                    "arabe": "خت",
+                    "latin": "5t",
+                    "role": "radical"
+                  },
+                  {
+                    "arabe": "ك",
+                    "latin": "ek",
+                    "nature": "pronom",
+                    "role": "pronom"
+                  }
+                ],
+                "glose": "ta sœur",
+                "francais_indices": [
+                  1,
+                  2
+                ]
+              },
+              {
+                "arabe": "منين",
+                "latin": "mnin",
+                "mot_id": "a1-01-mnin",
+                "nature": "interrogatif",
+                "glose": "d’où",
+                "francais_indices": [
+                  3,
+                  4
+                ]
+              },
+              {
+                "arabe": "جابتو",
+                "latin": "jabetou",
+                "mot_id": "a2-17-jab",
+                "nature": "verbe",
+                "parties": [
+                  {
+                    "latin": "jab",
+                    "arabe": "جاب",
+                    "role": "radical"
+                  },
+                  {
+                    "latin": "et",
+                    "arabe": "ت",
+                    "role": "suffixe"
+                  },
+                  {
+                    "latin": "ou",
+                    "arabe": "و",
+                    "role": "pronom",
+                    "nature": "pronom"
+                  }
+                ],
+                "glose": "elle l’a apporté",
+                "francais_indices": [
+                  5,
+                  6
+                ]
+              }
+            ]
+          },
+          "suivant": "source3"
+        },
+        {
+          "phrase": {
+            "arabe": "شاركيه مع الجيران!",
+            "latin": "charkih m3a jjiran!",
+            "francais": "Partage-le avec les voisins !",
+            "audio": null,
+            "segments": [
+              {
+                "arabe": "شاركيه",
+                "latin": "charkih",
+                "mot_id": "b1-47-charek",
+                "nature": "verbe",
+                "parties": [
+                  {
+                    "latin": "chark",
+                    "arabe": "شارك",
+                    "role": "radical"
+                  },
+                  {
+                    "latin": "i",
+                    "arabe": "ي",
+                    "role": "suffixe"
+                  },
+                  {
+                    "latin": "h",
+                    "arabe": "ه",
+                    "role": "pronom",
+                    "nature": "pronom"
+                  }
+                ],
+                "glose": "partage-le, à une femme",
+                "francais_indices": [
+                  0
+                ]
+              },
+              {
+                "arabe": "مع",
+                "latin": "m3a",
+                "mot_id": "a1-02-m3a",
+                "nature": "preposition",
+                "glose": "avec",
+                "francais_indices": [
+                  1
+                ]
+              },
+              {
+                "arabe": "الجيران",
+                "latin": "jjiran",
+                "mot_id": "a1-07-jar",
+                "nature": "nom",
+                "parties": [
+                  {
+                    "arabe": "ال",
+                    "latin": "j",
+                    "role": "article"
+                  },
+                  {
+                    "arabe": "جيران",
+                    "latin": "jiran",
+                    "role": "radical"
+                  }
+                ],
+                "glose": "les voisins",
+                "francais_indices": [
+                  2,
+                  3
+                ]
+              }
+            ]
+          },
+          "suivant": "fin-partage"
+        }
+      ],
+      "fin": null
+    },
+    {
+      "id": "source3",
+      "personnage": "La voisine",
+      "replique": {
+        "arabe": "ما عرفتش…",
+        "latin": "ma 3reftch…",
+        "francais": "Je ne sais pas…",
+        "audio": "a1-10/ecoute-3.mp3",
+        "segments": [
+          {
+            "arabe": "ما عرفتش",
+            "latin": "ma 3reftch",
+            "mot_id": "a1-10-3ref",
+            "nature": "verbe",
+            "glose": "je ne sais pas, je ne connais pas",
+            "francais_indices": [
+              0,
+              1,
+              2,
+              3
+            ]
+          }
+        ]
+      },
+      "choix": [
+        {
+          "phrase": {
+            "arabe": "يمكن غير إشاعة. ما شفتوش ف الأخبار.",
+            "latin": "yemken ghir 2icha3a. ma cheftouch f l2a5bar.",
+            "francais": "C’est peut-être seulement une rumeur. Je ne l’ai pas vu aux infos.",
+            "audio": null,
+            "segments": [
+              {
+                "arabe": "يمكن",
+                "latin": "yemken",
+                "mot_id": "a1-13-yemken",
+                "nature": "adverbe",
+                "glose": "peut-être",
+                "francais_indices": [
+                  0,
+                  1,
+                  2
+                ]
+              },
+              {
+                "arabe": "غير",
+                "latin": "ghir",
+                "mot_id": "a1-04-ghir",
+                "nature": "adverbe",
+                "glose": "seulement",
+                "francais_indices": [
+                  3
+                ]
+              },
+              {
+                "arabe": "إشاعة",
+                "latin": "2icha3a",
+                "mot_id": "b1-47-2icha3a",
+                "nature": "nom",
+                "glose": "rumeur",
+                "francais_indices": [
+                  4,
+                  5
+                ]
+              },
+              {
+                "arabe": "ما شفتوش",
+                "latin": "ma cheftouch",
+                "mot_id": "a1-02-chaf",
+                "nature": "verbe",
+                "glose": "je ne l’ai pas vu",
+                "francais_indices": [
+                  6,
+                  7,
+                  8,
+                  9,
+                  10,
+                  11
+                ]
+              },
+              {
+                "arabe": "ف",
+                "latin": "f",
+                "mot_id": "a1-01-f",
+                "nature": "preposition",
+                "glose": "dans",
+                "francais_indices": [
+                  12
+                ]
+              },
+              {
+                "arabe": "الأخبار",
+                "latin": "l2a5bar",
+                "mot_id": "b1-47-2a5bar",
+                "nature": "nom",
+                "parties": [
+                  {
+                    "latin": "l",
+                    "arabe": "ال",
+                    "role": "article",
+                    "nature": "article"
+                  },
+                  {
+                    "latin": "2a5bar",
+                    "arabe": "أخبار",
+                    "role": "radical"
+                  }
+                ],
+                "glose": "les infos, les nouvelles",
+                "francais_indices": [
+                  13
+                ]
+              }
+            ]
+          },
+          "suivant": "conseil"
+        }
+      ],
+      "fin": null
+    },
+    {
+      "id": "conseil",
+      "personnage": "La voisine",
+      "replique": {
+        "arabe": "و شنو ندير دابا؟",
+        "latin": "w chnou ndir daba?",
+        "francais": "Et que faire maintenant ?",
+        "audio": null,
+        "segments": [
+          {
+            "arabe": "و",
+            "latin": "w",
+            "mot_id": "a1-01-w",
+            "nature": "connecteur",
+            "glose": "et",
+            "francais_indices": [
+              0
+            ]
+          },
+          {
+            "arabe": "شنو",
+            "latin": "chnou",
+            "mot_id": "a1-01-chnou",
+            "nature": "interrogatif",
+            "glose": "quoi",
+            "francais_indices": [
+              1
+            ]
+          },
+          {
+            "arabe": "ندير",
+            "latin": "ndir",
+            "mot_id": "a1-01-dar",
+            "nature": "verbe",
+            "glose": "faire, avec « je »",
+            "francais_indices": [
+              2
+            ]
+          },
+          {
+            "arabe": "دابا",
+            "latin": "daba",
+            "mot_id": "a1-02-daba",
+            "nature": "adverbe",
+            "glose": "maintenant",
+            "francais_indices": [
+              3
+            ]
+          }
+        ]
+      },
+      "choix": [
+        {
+          "phrase": {
+            "arabe": "ما تشاركيهش قبل ما تتأكدي.",
+            "latin": "ma tcharkihch 9bel ma tt2ekdi.",
+            "francais": "Ne le partage pas avant de vérifier.",
+            "audio": null,
+            "segments": [
+              {
+                "arabe": "ما تشاركيهش",
+                "latin": "ma tcharkihch",
+                "mot_id": "b1-47-charek",
+                "nature": "verbe",
+                "glose": "ne le partage pas, à une femme",
+                "francais_indices": [
+                  0,
+                  1,
+                  2,
+                  3
+                ]
+              },
+              {
+                "arabe": "قبل ما",
+                "latin": "9bel ma",
+                "mot_id": "a1-12-9bel",
+                "nature": "connecteur",
+                "glose": "avant de",
+                "francais_indices": [
+                  4,
+                  5
+                ]
+              },
+              {
+                "arabe": "تتأكدي",
+                "latin": "tt2ekdi",
+                "mot_id": "b1-46-nt2ekked",
+                "nature": "verbe",
+                "parties": [
+                  {
+                    "latin": "t",
+                    "arabe": "ت",
+                    "role": "prefixe"
+                  },
+                  {
+                    "latin": "t2ekd",
+                    "arabe": "تأكد",
+                    "role": "radical"
+                  },
+                  {
+                    "latin": "i",
+                    "arabe": "ي",
+                    "role": "suffixe"
+                  }
+                ],
+                "glose": "vérifier, à une femme",
+                "francais_indices": [
+                  6
+                ]
+              }
+            ]
+          },
+          "suivant": "fin-ok"
+        },
+        {
+          "phrase": {
+            "arabe": "مسحي الميساج.",
+            "latin": "mse7i lmisaj.",
+            "francais": "Efface le message.",
+            "audio": null,
+            "segments": [
+              {
+                "arabe": "مسحي",
+                "latin": "mse7i",
+                "mot_id": "b1-47-nmse7",
+                "nature": "verbe",
+                "parties": [
+                  {
+                    "latin": "mse7",
+                    "arabe": "مسح",
+                    "role": "radical"
+                  },
+                  {
+                    "latin": "i",
+                    "arabe": "ي",
+                    "role": "suffixe"
+                  }
+                ],
+                "glose": "efface, à une femme",
+                "francais_indices": [
+                  0
+                ]
+              },
+              {
+                "arabe": "الميساج",
+                "latin": "lmisaj",
+                "mot_id": "a1-14-misaj",
+                "nature": "nom",
+                "parties": [
+                  {
+                    "arabe": "ال",
+                    "latin": "l",
+                    "role": "article"
+                  },
+                  {
+                    "arabe": "ميساج",
+                    "latin": "misaj",
+                    "role": "radical"
+                  }
+                ],
+                "glose": "le message",
+                "francais_indices": [
+                  1,
+                  2
+                ]
+              }
+            ]
+          },
+          "suivant": "fin-ok"
+        }
+      ],
+      "fin": null
+    },
+    {
+      "id": "fin-ok",
+      "personnage": "La voisine",
+      "replique": {
+        "arabe": "عندك الحقّ. غادي نعيّط ل ختي دابا!",
+        "latin": "3endek l7e99. ghadi n3eyyeT l 5ti daba!",
+        "francais": "Tu as raison. Je vais appeler ma sœur maintenant !",
+        "audio": null,
+        "segments": [
+          {
+            "arabe": "عندك الحقّ",
+            "latin": "3endek l7e99",
+            "mot_id": "a2-35-3endek-l7e99",
+            "nature": "expression",
+            "glose": "tu as raison",
+            "francais_indices": [
+              0,
+              1,
+              2
+            ]
+          },
+          {
+            "arabe": "غادي",
+            "latin": "ghadi",
+            "mot_id": null,
+            "nature": "verbe",
+            "glose": "marque le futur",
+            "francais_indices": [
+              3,
+              4,
+              5
+            ]
+          },
+          {
+            "arabe": "نعيّط",
+            "latin": "n3eyyeT",
+            "mot_id": "a1-14-3eyyet",
+            "nature": "verbe",
+            "parties": [
+              {
+                "arabe": "ن",
+                "latin": "n",
+                "role": "prefixe"
+              },
+              {
+                "arabe": "عيّط",
+                "latin": "3eyyeT",
+                "role": "radical"
+              }
+            ],
+            "glose": "appeler, avec « je »",
+            "francais_indices": [
+              3,
+              4,
+              5
+            ]
+          },
+          {
+            "arabe": "ل",
+            "latin": "l",
+            "mot_id": null,
+            "nature": "preposition",
+            "glose": "à",
+            "francais_indices": [
+              6,
+              7
+            ]
+          },
+          {
+            "arabe": "ختي",
+            "latin": "5ti",
+            "mot_id": "a1-02-5ti",
+            "nature": "nom",
+            "parties": [
+              {
+                "arabe": "خت",
+                "latin": "5t",
+                "role": "radical"
+              },
+              {
+                "arabe": "ي",
+                "latin": "i",
+                "nature": "pronom",
+                "role": "pronom"
+              }
+            ],
+            "glose": "ma sœur",
+            "francais_indices": [
+              6,
+              7
+            ]
+          },
+          {
+            "arabe": "دابا",
+            "latin": "daba",
+            "mot_id": "a1-02-daba",
+            "nature": "adverbe",
+            "glose": "maintenant",
+            "francais_indices": [
+              8
+            ]
+          }
+        ]
+      },
+      "choix": [],
+      "fin": {
+        "type": "reussie",
+        "explication": "Tu as demandé la source, dit ton doute et donné un bon conseil."
+      }
+    },
+    {
+      "id": "fin-partage",
+      "personnage": "La voisine",
+      "replique": {
+        "arabe": "واخا… ولكن يمكن ماشي بصّح!",
+        "latin": "wa5a… walakin yemken machi bSSe7!",
+        "francais": "D’accord… Mais ce n’est peut-être pas vrai !",
+        "audio": null,
+        "segments": [
+          {
+            "arabe": "واخا",
+            "latin": "wa5a",
+            "mot_id": "a1-03-wa5a",
+            "nature": "expression",
+            "glose": "d’accord",
+            "francais_indices": [
+              0,
+              1
+            ]
+          },
+          {
+            "arabe": "ولكن",
+            "latin": "walakin",
+            "mot_id": "a1-02-walakin",
+            "nature": "connecteur",
+            "glose": "mais",
+            "francais_indices": [
+              2
+            ]
+          },
+          {
+            "arabe": "يمكن",
+            "latin": "yemken",
+            "mot_id": "a1-13-yemken",
+            "nature": "adverbe",
+            "glose": "peut-être",
+            "francais_indices": [
+              3,
+              4,
+              5,
+              6,
+              7
+            ]
+          },
+          {
+            "arabe": "ماشي",
+            "latin": "machi",
+            "mot_id": "a1-01-machi",
+            "nature": "negation",
+            "glose": "ne… pas",
+            "francais_indices": [
+              3,
+              4,
+              5,
+              6,
+              7
+            ]
+          },
+          {
+            "arabe": "بصّح",
+            "latin": "bSSe7",
+            "mot_id": "a1-15-bsse7",
+            "nature": "adverbe",
+            "glose": "vraiment, c’est vrai",
+            "francais_indices": [
+              8
+            ]
+          }
+        ]
+      },
+      "choix": [],
+      "fin": {
+        "type": "maladroite",
+        "explication": "La nouvelle n’est pas vérifiée. Demande d’abord : mnin ja had l5bar?"
+      }
+    }
+  ],
+  "source": {
+    "type": "modele",
+    "ref": null
+  },
+  "doute": null,
+  "review_status": "a_relire"
+}

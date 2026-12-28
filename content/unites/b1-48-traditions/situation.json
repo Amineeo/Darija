@@ -1,0 +1,1303 @@
+{
+  "id": "b1-48-situation",
+  "titre": "Une tradition de chez toi",
+  "mission": "À Marrakech, une amie te demande de lui expliquer une tradition française. Parle-lui de la galette des rois.",
+  "depart": "debut",
+  "noeuds": [
+    {
+      "id": "debut",
+      "personnage": "Ton amie",
+      "replique": {
+        "arabe": "و ف فرنسا، شنو هوما التقاليد ديالكم؟",
+        "latin": "w f fransa, chnou houma tt9alid dyalkoum?",
+        "francais": "Et en France, quelles sont vos traditions ?",
+        "audio": null,
+        "segments": [
+          {
+            "arabe": "و",
+            "latin": "w",
+            "mot_id": "a1-01-w",
+            "nature": "connecteur",
+            "glose": "et",
+            "francais_indices": [
+              0
+            ]
+          },
+          {
+            "arabe": "ف",
+            "latin": "f",
+            "mot_id": "a1-01-f",
+            "nature": "preposition",
+            "glose": "dans",
+            "francais_indices": [
+              1
+            ]
+          },
+          {
+            "arabe": "فرنسا",
+            "latin": "fransa",
+            "mot_id": null,
+            "nature": "nom",
+            "glose": "la France",
+            "francais_indices": [
+              2
+            ]
+          },
+          {
+            "arabe": "شنو",
+            "latin": "chnou",
+            "mot_id": "a1-01-chnou",
+            "nature": "interrogatif",
+            "glose": "quoi",
+            "francais_indices": [
+              3,
+              4
+            ]
+          },
+          {
+            "arabe": "هوما",
+            "latin": "houma",
+            "mot_id": null,
+            "nature": "pronom",
+            "glose": "ils, elles",
+            "francais_indices": [
+              3,
+              4
+            ]
+          },
+          {
+            "arabe": "التقاليد",
+            "latin": "tt9alid",
+            "mot_id": "b1-48-t9lid",
+            "nature": "nom",
+            "parties": [
+              {
+                "latin": "t",
+                "arabe": "ال",
+                "role": "article",
+                "nature": "article"
+              },
+              {
+                "latin": "t9alid",
+                "arabe": "تقاليد",
+                "role": "radical"
+              }
+            ],
+            "glose": "les traditions",
+            "francais_indices": [
+              6
+            ]
+          },
+          {
+            "arabe": "ديالكم",
+            "latin": "dyalkoum",
+            "mot_id": null,
+            "nature": "pronom",
+            "glose": "votre",
+            "francais_indices": [
+              5
+            ]
+          }
+        ]
+      },
+      "choix": [
+        {
+          "phrase": {
+            "arabe": "عندنا واحد الحلوة كناكلوها مورا راس العام.",
+            "latin": "3endna wa7ed l7elwa kanaklouha moura ras l3am.",
+            "francais": "Nous avons un gâteau que nous mangeons après le nouvel an.",
+            "audio": null,
+            "segments": [
+              {
+                "arabe": "عندنا",
+                "latin": "3endna",
+                "mot_id": "a1-02-3endi",
+                "nature": "expression",
+                "parties": [
+                  {
+                    "arabe": "عند",
+                    "latin": "3end",
+                    "role": "radical"
+                  },
+                  {
+                    "arabe": "نا",
+                    "latin": "na",
+                    "role": "pronom"
+                  }
+                ],
+                "glose": "nous avons",
+                "francais_indices": [
+                  0,
+                  1
+                ]
+              },
+              {
+                "arabe": "واحد",
+                "latin": "wa7ed",
+                "mot_id": "a1-14-wa7ed",
+                "nature": "nombre",
+                "glose": "un",
+                "francais_indices": [
+                  2,
+                  3
+                ]
+              },
+              {
+                "arabe": "الحلوة",
+                "latin": "l7elwa",
+                "mot_id": "a1-03-7elwa",
+                "nature": "nom",
+                "parties": [
+                  {
+                    "arabe": "ال",
+                    "latin": "l",
+                    "role": "article"
+                  },
+                  {
+                    "arabe": "حلوة",
+                    "latin": "7elwa",
+                    "role": "radical"
+                  }
+                ],
+                "glose": "le gâteau",
+                "francais_indices": [
+                  2,
+                  3
+                ]
+              },
+              {
+                "arabe": "كناكلوها",
+                "latin": "kanaklouha",
+                "mot_id": "a1-04-kla",
+                "nature": "verbe",
+                "parties": [
+                  {
+                    "latin": "kan",
+                    "arabe": "كن",
+                    "role": "prefixe"
+                  },
+                  {
+                    "latin": "akl",
+                    "arabe": "اكل",
+                    "role": "radical"
+                  },
+                  {
+                    "latin": "ou",
+                    "arabe": "و",
+                    "role": "suffixe"
+                  },
+                  {
+                    "latin": "ha",
+                    "arabe": "ها",
+                    "role": "pronom",
+                    "nature": "pronom"
+                  }
+                ],
+                "glose": "nous la mangeons",
+                "francais_indices": [
+                  4,
+                  5,
+                  6
+                ]
+              },
+              {
+                "arabe": "مورا",
+                "latin": "moura",
+                "mot_id": "a1-10-moura",
+                "nature": "preposition",
+                "glose": "derrière",
+                "francais_indices": [
+                  7
+                ]
+              },
+              {
+                "arabe": "راس العام",
+                "latin": "ras l3am",
+                "mot_id": "a2-32-ras-l3am",
+                "nature": "expression",
+                "glose": "le nouvel an",
+                "francais_indices": [
+                  8,
+                  9,
+                  10
+                ]
+              }
+            ]
+          },
+          "suivant": "quoi"
+        },
+        {
+          "phrase": {
+            "arabe": "ما عرفتش.",
+            "latin": "ma 3reftch.",
+            "francais": "Je ne sais pas.",
+            "audio": "a1-10/ecoute-3.mp3",
+            "segments": [
+              {
+                "arabe": "ما عرفتش",
+                "latin": "ma 3reftch",
+                "mot_id": "a1-10-3ref",
+                "nature": "verbe",
+                "glose": "je ne sais pas, je ne connais pas",
+                "francais_indices": [
+                  0,
+                  1,
+                  2,
+                  3
+                ]
+              }
+            ]
+          },
+          "suivant": "aide"
+        }
+      ],
+      "fin": null
+    },
+    {
+      "id": "aide",
+      "personnage": "Ton amie",
+      "replique": {
+        "arabe": "فكّر شوية! شنو كتديرو ف راس العام؟",
+        "latin": "fekker chwiya! chnou katdirou f ras l3am?",
+        "francais": "Réfléchis un peu ! Que faites-vous au nouvel an ?",
+        "audio": null,
+        "segments": [
+          {
+            "arabe": "فكّر",
+            "latin": "fekker",
+            "mot_id": "a2-19-nfekker",
+            "nature": "verbe",
+            "glose": "réfléchis",
+            "francais_indices": [
+              0
+            ]
+          },
+          {
+            "arabe": "شوية",
+            "latin": "chwiya",
+            "mot_id": "a1-01-chwiya",
+            "nature": "adverbe",
+            "glose": "un peu",
+            "francais_indices": [
+              1,
+              2
+            ]
+          },
+          {
+            "arabe": "شنو",
+            "latin": "chnou",
+            "mot_id": "a1-01-chnou",
+            "nature": "interrogatif",
+            "glose": "quoi",
+            "francais_indices": [
+              3
+            ]
+          },
+          {
+            "arabe": "كتديرو",
+            "latin": "katdirou",
+            "mot_id": "a1-01-dar",
+            "nature": "verbe",
+            "parties": [
+              {
+                "arabe": "كت",
+                "latin": "kat",
+                "role": "prefixe"
+              },
+              {
+                "arabe": "دير",
+                "latin": "dir",
+                "role": "radical"
+              },
+              {
+                "arabe": "و",
+                "latin": "ou",
+                "role": "suffixe"
+              }
+            ],
+            "glose": "vous faites",
+            "francais_indices": [
+              4
+            ]
+          },
+          {
+            "arabe": "ف",
+            "latin": "f",
+            "mot_id": "a1-01-f",
+            "nature": "preposition",
+            "glose": "dans",
+            "francais_indices": [
+              5
+            ]
+          },
+          {
+            "arabe": "راس العام",
+            "latin": "ras l3am",
+            "mot_id": "a2-32-ras-l3am",
+            "nature": "expression",
+            "glose": "le nouvel an",
+            "francais_indices": [
+              6,
+              7
+            ]
+          }
+        ]
+      },
+      "choix": [
+        {
+          "phrase": {
+            "arabe": "كناكلو واحد الحلوة مع العائلة.",
+            "latin": "kanaklou wa7ed l7elwa m3a l3a2ila.",
+            "francais": "Nous mangeons un gâteau avec la famille.",
+            "audio": null,
+            "segments": [
+              {
+                "arabe": "كناكلو",
+                "latin": "kanaklou",
+                "mot_id": "a1-04-kla",
+                "nature": "verbe",
+                "parties": [
+                  {
+                    "arabe": "كن",
+                    "latin": "kan",
+                    "role": "prefixe"
+                  },
+                  {
+                    "arabe": "اكل",
+                    "latin": "akl",
+                    "role": "radical"
+                  },
+                  {
+                    "arabe": "و",
+                    "latin": "ou",
+                    "role": "suffixe"
+                  }
+                ],
+                "glose": "nous mangeons",
+                "francais_indices": [
+                  0,
+                  1
+                ]
+              },
+              {
+                "arabe": "واحد",
+                "latin": "wa7ed",
+                "mot_id": "a1-14-wa7ed",
+                "nature": "nombre",
+                "glose": "un",
+                "francais_indices": [
+                  2,
+                  3
+                ]
+              },
+              {
+                "arabe": "الحلوة",
+                "latin": "l7elwa",
+                "mot_id": "a1-03-7elwa",
+                "nature": "nom",
+                "parties": [
+                  {
+                    "arabe": "ال",
+                    "latin": "l",
+                    "role": "article"
+                  },
+                  {
+                    "arabe": "حلوة",
+                    "latin": "7elwa",
+                    "role": "radical"
+                  }
+                ],
+                "glose": "le gâteau",
+                "francais_indices": [
+                  2,
+                  3
+                ]
+              },
+              {
+                "arabe": "مع",
+                "latin": "m3a",
+                "mot_id": "a1-02-m3a",
+                "nature": "preposition",
+                "glose": "avec",
+                "francais_indices": [
+                  4
+                ]
+              },
+              {
+                "arabe": "العائلة",
+                "latin": "l3a2ila",
+                "mot_id": "a1-02-3a2ila",
+                "nature": "nom",
+                "parties": [
+                  {
+                    "arabe": "ال",
+                    "latin": "l",
+                    "role": "article"
+                  },
+                  {
+                    "arabe": "عائلة",
+                    "latin": "3a2ila",
+                    "role": "radical"
+                  }
+                ],
+                "glose": "la famille",
+                "francais_indices": [
+                  5,
+                  6
+                ]
+              }
+            ]
+          },
+          "suivant": "quoi"
+        },
+        {
+          "phrase": {
+            "arabe": "والو.",
+            "latin": "walou.",
+            "francais": "Rien.",
+            "audio": null,
+            "segments": [
+              {
+                "arabe": "والو",
+                "latin": "walou",
+                "mot_id": "a1-15-walou",
+                "nature": "pronom",
+                "glose": "rien",
+                "francais_indices": [
+                  0
+                ]
+              }
+            ]
+          },
+          "suivant": "fin-courte"
+        }
+      ],
+      "fin": null
+    },
+    {
+      "id": "quoi",
+      "personnage": "Ton amie",
+      "replique": {
+        "arabe": "زوين! و شنو فيها، هاد الحلوة؟",
+        "latin": "zwin! w chnou fiha, had l7elwa?",
+        "francais": "C’est beau ! Et qu’y a-t-il dedans, dans ce gâteau ?",
+        "audio": null,
+        "segments": [
+          {
+            "arabe": "زوين",
+            "latin": "zwin",
+            "mot_id": "a1-11-zwin",
+            "nature": "adjectif",
+            "glose": "beau",
+            "francais_indices": [
+              0,
+              1,
+              2
+            ]
+          },
+          {
+            "arabe": "و",
+            "latin": "w",
+            "mot_id": "a1-01-w",
+            "nature": "connecteur",
+            "glose": "et",
+            "francais_indices": [
+              3
+            ]
+          },
+          {
+            "arabe": "شنو",
+            "latin": "chnou",
+            "mot_id": "a1-01-chnou",
+            "nature": "interrogatif",
+            "glose": "quoi",
+            "francais_indices": [
+              4
+            ]
+          },
+          {
+            "arabe": "فيها",
+            "latin": "fiha",
+            "mot_id": "a2-22-fih",
+            "nature": "preposition",
+            "parties": [
+              {
+                "arabe": "في",
+                "latin": "fi",
+                "nature": "preposition",
+                "role": "radical"
+              },
+              {
+                "arabe": "ها",
+                "latin": "ha",
+                "nature": "pronom",
+                "role": "pronom"
+              }
+            ],
+            "glose": "dedans ; dans elle",
+            "francais_indices": [
+              5,
+              6,
+              7
+            ]
+          },
+          {
+            "arabe": "هاد",
+            "latin": "had",
+            "mot_id": null,
+            "nature": "pronom",
+            "glose": "ce, cette",
+            "francais_indices": [
+              8,
+              9
+            ]
+          },
+          {
+            "arabe": "الحلوة",
+            "latin": "l7elwa",
+            "mot_id": "a1-03-7elwa",
+            "nature": "nom",
+            "parties": [
+              {
+                "arabe": "ال",
+                "latin": "l",
+                "role": "article"
+              },
+              {
+                "arabe": "حلوة",
+                "latin": "7elwa",
+                "role": "radical"
+              }
+            ],
+            "glose": "le gâteau",
+            "francais_indices": [
+              10
+            ]
+          }
+        ]
+      },
+      "choix": [
+        {
+          "phrase": {
+            "arabe": "فيها واحد الحاجة صغيرة. اللي لقاها، هو الملك!",
+            "latin": "fiha wa7ed l7aja Sghira. lli l9aha, houwa lmalik!",
+            "francais": "Il y a dedans une petite chose. Celui qui la trouve, c’est le roi !",
+            "audio": null,
+            "segments": [
+              {
+                "arabe": "فيها",
+                "latin": "fiha",
+                "mot_id": "a2-22-fih",
+                "nature": "preposition",
+                "parties": [
+                  {
+                    "arabe": "في",
+                    "latin": "fi",
+                    "nature": "preposition",
+                    "role": "radical"
+                  },
+                  {
+                    "arabe": "ها",
+                    "latin": "ha",
+                    "nature": "pronom",
+                    "role": "pronom"
+                  }
+                ],
+                "glose": "dedans ; dans elle",
+                "francais_indices": [
+                  0,
+                  1,
+                  2,
+                  3
+                ]
+              },
+              {
+                "arabe": "واحد",
+                "latin": "wa7ed",
+                "mot_id": "a1-14-wa7ed",
+                "nature": "nombre",
+                "glose": "un",
+                "francais_indices": [
+                  4
+                ]
+              },
+              {
+                "arabe": "الحاجة",
+                "latin": "l7aja",
+                "mot_id": null,
+                "nature": "nom",
+                "parties": [
+                  {
+                    "arabe": "ال",
+                    "latin": "l",
+                    "nature": "article",
+                    "role": "article"
+                  },
+                  {
+                    "arabe": "حاجة",
+                    "latin": "7aja",
+                    "role": "radical"
+                  }
+                ],
+                "glose": "la chose",
+                "francais_indices": [
+                  4,
+                  6
+                ]
+              },
+              {
+                "arabe": "صغيرة",
+                "latin": "Sghira",
+                "mot_id": "a1-02-sghir",
+                "nature": "adjectif",
+                "parties": [
+                  {
+                    "arabe": "صغير",
+                    "latin": "Sghir",
+                    "role": "radical"
+                  },
+                  {
+                    "arabe": "ة",
+                    "latin": "a",
+                    "role": "suffixe"
+                  }
+                ],
+                "glose": "petite, jeune",
+                "francais_indices": [
+                  5
+                ]
+              },
+              {
+                "arabe": "اللي",
+                "latin": "lli",
+                "mot_id": null,
+                "nature": "connecteur",
+                "glose": "qui, que",
+                "francais_indices": [
+                  7,
+                  8
+                ]
+              },
+              {
+                "arabe": "لقاها",
+                "latin": "l9aha",
+                "mot_id": "a2-22-l9a",
+                "nature": "verbe",
+                "parties": [
+                  {
+                    "latin": "l9a",
+                    "arabe": "لقا",
+                    "role": "radical"
+                  },
+                  {
+                    "latin": "ha",
+                    "arabe": "ها",
+                    "role": "pronom",
+                    "nature": "pronom"
+                  }
+                ],
+                "glose": "il l’a trouvée",
+                "francais_indices": [
+                  9,
+                  10
+                ]
+              },
+              {
+                "arabe": "هو",
+                "latin": "houwa",
+                "mot_id": "a1-01-houwa",
+                "nature": "pronom",
+                "glose": "lui, il",
+                "francais_indices": [
+                  11,
+                  12,
+                  13,
+                  14
+                ]
+              },
+              {
+                "arabe": "الملك",
+                "latin": "lmalik",
+                "mot_id": "b1-48-lmalik",
+                "nature": "nom",
+                "parties": [
+                  {
+                    "latin": "l",
+                    "arabe": "ال",
+                    "role": "article",
+                    "nature": "article"
+                  },
+                  {
+                    "latin": "malik",
+                    "arabe": "ملك",
+                    "role": "radical"
+                  }
+                ],
+                "glose": "le roi",
+                "francais_indices": [
+                  11,
+                  12,
+                  13,
+                  14
+                ]
+              }
+            ]
+          },
+          "suivant": "origine"
+        },
+        {
+          "phrase": {
+            "arabe": "فيها السكر.",
+            "latin": "fiha ssekkar.",
+            "francais": "Il y a dedans du sucre.",
+            "audio": null,
+            "segments": [
+              {
+                "arabe": "فيها",
+                "latin": "fiha",
+                "mot_id": "a2-22-fih",
+                "nature": "preposition",
+                "parties": [
+                  {
+                    "arabe": "في",
+                    "latin": "fi",
+                    "nature": "preposition",
+                    "role": "radical"
+                  },
+                  {
+                    "arabe": "ها",
+                    "latin": "ha",
+                    "nature": "pronom",
+                    "role": "pronom"
+                  }
+                ],
+                "glose": "dedans ; dans elle",
+                "francais_indices": [
+                  0,
+                  1,
+                  2,
+                  3
+                ]
+              },
+              {
+                "arabe": "السكر",
+                "latin": "ssekkar",
+                "mot_id": "a1-03-sekkar",
+                "nature": "nom",
+                "parties": [
+                  {
+                    "arabe": "ال",
+                    "latin": "s",
+                    "role": "article"
+                  },
+                  {
+                    "arabe": "سكر",
+                    "latin": "sekkar",
+                    "role": "radical"
+                  }
+                ],
+                "glose": "le sucre",
+                "francais_indices": [
+                  4,
+                  5
+                ]
+              }
+            ]
+          },
+          "suivant": "fin-courte"
+        }
+      ],
+      "fin": null
+    },
+    {
+      "id": "origine",
+      "personnage": "Ton amie",
+      "replique": {
+        "arabe": "ههه! و منين جات هاد العادة؟",
+        "latin": "hhh! w mnin jat had l3ada?",
+        "francais": "Ha ha ! Et d’où vient cette coutume ?",
+        "audio": null,
+        "segments": [
+          {
+            "arabe": "ههه",
+            "latin": "hhh",
+            "mot_id": null,
+            "nature": "expression",
+            "glose": "ha ha",
+            "francais_indices": [
+              0,
+              1
+            ]
+          },
+          {
+            "arabe": "و",
+            "latin": "w",
+            "mot_id": "a1-01-w",
+            "nature": "connecteur",
+            "glose": "et",
+            "francais_indices": [
+              2
+            ]
+          },
+          {
+            "arabe": "منين",
+            "latin": "mnin",
+            "mot_id": "a1-01-mnin",
+            "nature": "interrogatif",
+            "glose": "d’où",
+            "francais_indices": [
+              3,
+              4
+            ]
+          },
+          {
+            "arabe": "جات",
+            "latin": "jat",
+            "mot_id": "a1-05-ja",
+            "nature": "verbe",
+            "parties": [
+              {
+                "latin": "ja",
+                "arabe": "جا",
+                "role": "radical"
+              },
+              {
+                "latin": "t",
+                "arabe": "ت",
+                "role": "suffixe"
+              }
+            ],
+            "glose": "elle est venue, elle vient",
+            "francais_indices": [
+              5
+            ]
+          },
+          {
+            "arabe": "هاد",
+            "latin": "had",
+            "mot_id": null,
+            "nature": "pronom",
+            "glose": "ce, cette",
+            "francais_indices": [
+              6
+            ]
+          },
+          {
+            "arabe": "العادة",
+            "latin": "l3ada",
+            "mot_id": "a2-32-3ada",
+            "nature": "nom",
+            "parties": [
+              {
+                "arabe": "ال",
+                "latin": "l",
+                "nature": "article",
+                "role": "article"
+              },
+              {
+                "arabe": "عادة",
+                "latin": "3ada",
+                "role": "radical"
+              }
+            ],
+            "glose": "l’habitude",
+            "francais_indices": [
+              7
+            ]
+          }
+        ]
+      },
+      "choix": [
+        {
+          "phrase": {
+            "arabe": "هادي عادة قديمة، ورتناها من جدودنا.",
+            "latin": "hadi 3ada 9dima, wretnaha men jdoudna.",
+            "francais": "C’est une coutume ancienne, nous l’avons héritée de nos ancêtres.",
+            "audio": null,
+            "segments": [
+              {
+                "arabe": "هادي",
+                "latin": "hadi",
+                "mot_id": "a1-02-hadi",
+                "nature": "pronom",
+                "glose": "celle-ci, c’est",
+                "francais_indices": [
+                  0,
+                  1
+                ]
+              },
+              {
+                "arabe": "عادة",
+                "latin": "3ada",
+                "mot_id": "a2-32-3ada",
+                "nature": "nom",
+                "glose": "coutume",
+                "francais_indices": [
+                  2,
+                  3
+                ]
+              },
+              {
+                "arabe": "قديمة",
+                "latin": "9dima",
+                "mot_id": "a1-07-9dim",
+                "nature": "adjectif",
+                "glose": "vieille, ancienne",
+                "francais_indices": [
+                  4
+                ]
+              },
+              {
+                "arabe": "ورتناها",
+                "latin": "wretnaha",
+                "mot_id": "b1-48-wret",
+                "nature": "verbe",
+                "parties": [
+                  {
+                    "latin": "wret",
+                    "arabe": "ورت",
+                    "role": "radical"
+                  },
+                  {
+                    "latin": "na",
+                    "arabe": "نا",
+                    "role": "suffixe"
+                  },
+                  {
+                    "latin": "ha",
+                    "arabe": "ها",
+                    "role": "pronom",
+                    "nature": "pronom"
+                  }
+                ],
+                "glose": "nous l’avons héritée",
+                "francais_indices": [
+                  5,
+                  6,
+                  7,
+                  8
+                ]
+              },
+              {
+                "arabe": "من",
+                "latin": "men",
+                "mot_id": "a1-01-men",
+                "nature": "preposition",
+                "glose": "de",
+                "francais_indices": [
+                  9
+                ]
+              },
+              {
+                "arabe": "جدودنا",
+                "latin": "jdoudna",
+                "mot_id": "b1-48-jdoud",
+                "nature": "nom",
+                "parties": [
+                  {
+                    "latin": "jdoud",
+                    "arabe": "جدود",
+                    "role": "radical"
+                  },
+                  {
+                    "latin": "na",
+                    "arabe": "نا",
+                    "role": "pronom",
+                    "nature": "pronom"
+                  }
+                ],
+                "glose": "nos ancêtres",
+                "francais_indices": [
+                  10,
+                  11
+                ]
+              }
+            ]
+          },
+          "suivant": "fin-ok"
+        },
+        {
+          "phrase": {
+            "arabe": "ما عرفتش، ولكن كنحتافلو بيها كل عام.",
+            "latin": "ma 3reftch, walakin kan7taflou biha koul 3am.",
+            "francais": "Je ne sais pas, mais nous la fêtons chaque année.",
+            "audio": null,
+            "segments": [
+              {
+                "arabe": "ما عرفتش",
+                "latin": "ma 3reftch",
+                "mot_id": "a1-10-3ref",
+                "nature": "verbe",
+                "glose": "je ne sais pas, je ne connais pas",
+                "francais_indices": [
+                  0,
+                  1,
+                  2,
+                  3
+                ]
+              },
+              {
+                "arabe": "ولكن",
+                "latin": "walakin",
+                "mot_id": "a1-02-walakin",
+                "nature": "connecteur",
+                "glose": "mais",
+                "francais_indices": [
+                  4
+                ]
+              },
+              {
+                "arabe": "كنحتافلو",
+                "latin": "kan7taflou",
+                "mot_id": "b1-48-7tafel",
+                "nature": "verbe",
+                "glose": "nous fêtons",
+                "francais_indices": [
+                  5,
+                  6,
+                  7
+                ]
+              },
+              {
+                "arabe": "بيها",
+                "latin": "biha",
+                "mot_id": null,
+                "nature": "preposition",
+                "glose": "avec elle",
+                "francais_indices": [
+                  5,
+                  6,
+                  7
+                ]
+              },
+              {
+                "arabe": "كل عام",
+                "latin": "koul 3am",
+                "mot_id": null,
+                "nature": "expression",
+                "glose": "chaque année",
+                "francais_indices": [
+                  8,
+                  9
+                ]
+              }
+            ]
+          },
+          "suivant": "fin-ok"
+        }
+      ],
+      "fin": null
+    },
+    {
+      "id": "fin-ok",
+      "personnage": "Ton amie",
+      "replique": {
+        "arabe": "عجباتني! العام الجاي، بغيت نكون أنا الملكة!",
+        "latin": "3ejbatni! l3am jjay, bghit nkoun ana lmalika!",
+        "francais": "Elle m’a plu ! L’an prochain, je veux être, moi, la reine !",
+        "audio": null,
+        "segments": [
+          {
+            "arabe": "عجباتني",
+            "latin": "3ejbatni",
+            "mot_id": null,
+            "nature": "verbe",
+            "parties": [
+              {
+                "arabe": "عجبات",
+                "latin": "3ejbat",
+                "role": "radical"
+              },
+              {
+                "arabe": "ني",
+                "latin": "ni",
+                "nature": "pronom",
+                "role": "pronom"
+              }
+            ],
+            "glose": "elle m’a plu : j’ai aimé",
+            "francais_indices": [
+              0,
+              1,
+              2,
+              3
+            ]
+          },
+          {
+            "arabe": "العام الجاي",
+            "latin": "l3am jjay",
+            "mot_id": "a2-20-3am-jay",
+            "nature": "expression",
+            "glose": "l’année prochaine",
+            "francais_indices": [
+              4,
+              5,
+              6
+            ]
+          },
+          {
+            "arabe": "بغيت",
+            "latin": "bghit",
+            "mot_id": "a1-03-bgha",
+            "nature": "verbe",
+            "parties": [
+              {
+                "arabe": "بغي",
+                "latin": "bghi",
+                "role": "radical"
+              },
+              {
+                "arabe": "ت",
+                "latin": "t",
+                "role": "suffixe"
+              }
+            ],
+            "glose": "je veux",
+            "francais_indices": [
+              7,
+              8
+            ]
+          },
+          {
+            "arabe": "نكون",
+            "latin": "nkoun",
+            "mot_id": "a1-02-kan",
+            "nature": "verbe",
+            "glose": "être, forme courte, avec « je »",
+            "francais_indices": [
+              9
+            ]
+          },
+          {
+            "arabe": "أنا",
+            "latin": "ana",
+            "mot_id": "a1-01-ana",
+            "nature": "pronom",
+            "glose": "moi, je",
+            "francais_indices": [
+              10
+            ]
+          },
+          {
+            "arabe": "الملكة",
+            "latin": "lmalika",
+            "mot_id": "b1-48-lmalik",
+            "nature": "nom",
+            "parties": [
+              {
+                "latin": "l",
+                "arabe": "ال",
+                "role": "article",
+                "nature": "article"
+              },
+              {
+                "latin": "malika",
+                "arabe": "ملكة",
+                "role": "radical"
+              }
+            ],
+            "glose": "la reine",
+            "francais_indices": [
+              11,
+              12
+            ]
+          }
+        ]
+      },
+      "choix": [],
+      "fin": {
+        "type": "reussie",
+        "explication": "Tu as nommé la tradition, dit ce qu’elle contient et d’où elle vient."
+      }
+    },
+    {
+      "id": "fin-courte",
+      "personnage": "Ton amie",
+      "replique": {
+        "arabe": "صافي؟ عاود ليا شي حاجة أخرى!",
+        "latin": "Safi? 3awed liya chi 7aja 5ra!",
+        "francais": "C’est tout ? Raconte-moi autre chose !",
+        "audio": null,
+        "segments": [
+          {
+            "arabe": "صافي",
+            "latin": "Safi",
+            "mot_id": "a1-04-safi",
+            "nature": "expression",
+            "glose": "c’est bon, d’accord",
+            "francais_indices": [
+              0,
+              1,
+              2
+            ]
+          },
+          {
+            "arabe": "عاود",
+            "latin": "3awed",
+            "mot_id": "a1-14-3awed",
+            "nature": "verbe",
+            "glose": "recommence, répète",
+            "francais_indices": [
+              3
+            ]
+          },
+          {
+            "arabe": "ليا",
+            "latin": "liya",
+            "mot_id": "a1-14-liya",
+            "nature": "preposition",
+            "parties": [
+              {
+                "arabe": "ل",
+                "latin": "l",
+                "nature": "preposition",
+                "role": "preposition"
+              },
+              {
+                "arabe": "يا",
+                "latin": "iya",
+                "nature": "pronom",
+                "role": "pronom"
+              }
+            ],
+            "glose": "à moi, me",
+            "francais_indices": [
+              3
+            ]
+          },
+          {
+            "arabe": "شي حاجة",
+            "latin": "chi 7aja",
+            "mot_id": "a1-03-chi-7aja",
+            "nature": "expression",
+            "glose": "quelque chose",
+            "francais_indices": [
+              5
+            ]
+          },
+          {
+            "arabe": "أخرى",
+            "latin": "5ra",
+            "mot_id": "a2-17-ou5ra",
+            "nature": "adjectif",
+            "glose": "autre, forme courte",
+            "francais_indices": [
+              4
+            ]
+          }
+        ]
+      },
+      "choix": [],
+      "fin": {
+        "type": "maladroite",
+        "explication": "Donne plus de détails : ce qu’on fait, quand, et pourquoi. Commence par 3endna…"
+      }
+    }
+  ],
+  "source": {
+    "type": "modele",
+    "ref": null
+  },
+  "doute": null,
+  "review_status": "a_relire"
+}

@@ -1,0 +1,108 @@
+from u48b import *
+F=u.fiche
+F('expliquer-tradition',["Nommer la tradition : hada t9lid 9dim, « c’est une tradition ancienne » ; hadi 3ada d lmeghrib, « c’est une coutume du Maroc ».","Dire ce qu’elle veut dire : kay3ni…, « cela veut dire… » ; hada ramz d…, « c’est un symbole de… ».","Dire à quoi elle sert : bach…, « pour… ». Le verbe qui suit prend la forme courte : bach n7afDou 3la tt9alid."],
+ "hada t9lid 9dim. || C’est| une tradition| ancienne.",
+ "En français, « c’est » ne change pas. En darija, il s’accorde : hada t9lid (masculin), hadi 3ada (féminin), hadou t9alid (pluriel).",[
+ "hadi 3ada d lmeghrib. || C’est| une coutume| du| Maroc.",
+ "ttmer w l7lib ramz d mer7ba. || Les dattes| et| le lait| sont un symbole| de| bienvenue.",
+ "chnou kat3ni had l3ada? || Que| veut dire| cette| coutume ?",
+ "hadou t9alid 9dam. || Ce sont| des traditions| anciennes.",
+ "kan7taflou b l3id m3a l3a2ila. || Nous fêtons|1,2 l’Aïd| avec| la famille.",
+ "kanSoumou f remDan, w kan7taflou men_be3d. || Nous jeûnons| pendant| le ramadan,| et| nous faisons la fête| après.",
+ "kankebbou atay men_l_fou9 bach tkoun rreghwa. || Nous versons| le thé| d’en haut| pour| qu’il y ait| de la mousse.",
+ "hadi hiya l9a3ida d ddar. || 0,1C’est| la règle| de| la maison.",
+ "rfissa kattakel melli kaytzad chi_derri. || La rfissa| se mange| quand| naît| un enfant.",
+ "f 3achoura, drari kayle3bou b lma. || Pour| l’Achoura,| les enfants| jouent| avec| l’eau.",
+ "tt9alid machi b7al_b7al f koul mdina. || Les traditions| ne sont pas| les mêmes| dans| chaque| ville.",
+ "chre7 liya had tt9lid, 3afak. || 0,1Explique-moi| cette| tradition,| s’il te plaît."],
+ "hada 3ada 9dima. || C’est| une coutume| ancienne.","3ada est féminin : hadi 3ada 9dima.",
+ "Pour une fête, le nom vient avec b : kan7taflou b l3id. Pour « garder » une tradition, avec 3la : kan7afDou 3la tt9alid.",[
+ ('accord',"hada 3ada","3ada est féminin : hadi 3ada. t9lid est masculin : hada t9lid."),
+ ('vocabulaire',"kan7taflou l3id","On fête « avec » b : kan7taflou b l3id."),
+ ('ordre',"9dim t9lid","L’adjectif suit le nom : t9lid 9dim.")])
+F('on-general',["Dire ce que « les gens » font : nnas, puis le verbe au pluriel. nnas kaytjem3ou nhar jjem3a, « les gens se réunissent le vendredi ».","Dire ce que « nous » faisons, chez nous : kan-…-ou. 3endna, kanaklou seksou nhar jjem3a.","Dire que c’est régulier : koul 3am, « chaque année » ; koul jjem3a, « chaque vendredi » ; 3adatan, « d’habitude » ; dima, « toujours »."],
+ "nnas kaytjem3ou nhar jjem3a. || Les gens| se réunissent|2,3 le vendredi.",
+ "Le français dit « on » pour les gens en général et pour nous. Le darija choisit : nnas kay…-ou pour les autres, kan…-ou pour nous.",[
+ "3endna, kanaklou seksou nhar jjem3a. || Chez nous,| on mange| du couscous|3,4 le vendredi.",
+ "koul_3am, kan7taflou b had nnhar. || Chaque année,| on fête|2,3,4 ce jour-là.",
+ "3adatan, l3a2ila kattjme3 f ddar_lkbira. || D’habitude,| la famille| se réunit| dans| la grande maison.",
+ "nnas kaylebsou jjellaba f l3id. || Les gens| portent| la djellaba| pour| l’Aïd.",
+ "chnou kataklou f l3id? || Que| mangez-vous| pour| l’Aïd ?",
+ "w 3endkoum, kifach kat7taflou? || Et| chez vous,| comment| faites-vous la fête ?",
+ "koul_jjem3a, l7ajj kaymchi l jjame3. || Chaque vendredi,| Hajj| va| à| la mosquée.",
+ "nnas kay7tarmou nnas_lkbar. || Les gens| respectent| les personnes âgées.",
+ "f remDan, bezzaf d nnas kaysehrou. || Pendant| le ramadan,| beaucoup| de| gens| veillent tard.",
+ "f chi mdoun, nnas kaydirou l7el9a f ssa7a. || Dans| certaines| villes,| les gens| font| un cercle| sur| la place.",
+ "machi koulchi kaydir had l3ada. || 1Tout le monde |0ne |2suit |0pas |3cette |4coutume.",
+ "f fransa, nnas kay7taflou b ras_l3am. || En| France,| les gens| fêtent|4,5 le nouvel an."],
+ "wa7ed kayakoul seksou nhar jjem3a. || On| mange| du couscous|3,4 le vendredi.","wa7ed ne traduit pas « on ». Dis : nnas kayaklou…, ou : kanaklou….",
+ "Quand tu parles d’une coutume, évite de dire que « tous les Marocains » la suivent : chi nnas, « certaines personnes », ou bezzaf d nnas, « beaucoup de gens ».",[
+ ('personne',"nnas kayakoul seksou","nnas est un pluriel : kayaklou."),
+ ('temps',"koul 3am 7taflna b l3id","Pour une habitude, le présent : koul 3am kan7taflou b l3id."),
+ ('vocabulaire',"wa7ed kay7tafel, pour « on fête »","« On » : nnas kay7taflou, ou kan7taflou.")])
+F('origine-tradition',["Dire d’où vient une coutume : wretnaha men jdoudna, « nous l’avons héritée de nos ancêtres ». La question : mnin jat had l3ada?","Dire qu’elle est ancienne : men zman, « depuis longtemps » ; 9dima bezzaf.","Dire si elle continue : mazal, « encore » ; ma b9ach, « ne… plus ». Comparer avec le passé : bekri kanou…, w daba…, « autrefois on…, et maintenant… »."],
+ "wretnaha men jdoudna. || Nous l’avons héritée| de| nos ancêtres.",
+ "En français, « encore » et « plus » vont avec le verbe. mazal se place avant le verbe : mazal kay7afDou. « Ne… plus » s’accorde : ma b9ach (lui), ma b9atch (elle), ma b9awch (eux).",[
+ "mnin jat had l3ada? || D’où| vient| cette| coutume ?",
+ "had l3ada kayna men_zman. || Cette| coutume| existe| depuis longtemps.",
+ "wret SSen3a men bbah. || Il a hérité| le métier| de| son père.",
+ "nnas mazal kay7afDou 3la tt9alid. || Les gens|2,3 préservent |1encore |4les traditions.",
+ "had tt9lid ma_b9ach. || Cette| tradition| n’existe plus.",
+ "bekri kanou nnas kay7kiw l9iSaS b llil. || Autrefois,|2 les gens |1,3racontaient |4des histoires |5,6la nuit.",
+ "daba, chchebab ghir f ttilifoun. || Maintenant,| les jeunes| sont toujours| sur| le téléphone.",
+ "koul jil kaybeddel chi_7aja. || Chaque| génération| change| quelque chose.",
+ "jeddati 3ellmatni had SSen3a. || Ma grand-mère|1 m’a appris |2ce |3savoir-faire.",
+ "had l3ada jat men lblad. || Cette| coutume| vient| de| la campagne.",
+ "5aSSna n7afDou 3la llougha dyalna. || Nous devons| préserver|2,4 notre |3langue.",
+ "wach ba9i katdirou had l3ada? || Est-ce que|2 vous suivez |1encore |3cette |4coutume ?"],
+ "wretna had l3ada l jdoudna. || Nous avons hérité| cette| coutume| à| nos ancêtres.","On hérite « de » quelqu’un : men. wretnaha men jdoudna.",
+ "ba9i et mazal veulent dire « encore ». ba9i s’accorde souvent : ba9ya (elle), ba9in (pluriel). Avec une négation, mazal veut dire « pas encore » : mazal ma jach, « il n’est pas encore venu ».",[
+ ('affixe',"wretna men jdoudna, pour « nous l’avons héritée »","Il manque « la » : wretnaha."),
+ ('negation',"had tt9lid mazal ma kayn, pour « n’existe plus »","« Ne… plus » : ma b9ach. mazal ma… veut dire « pas encore »."),
+ ('accord',"had l3ada ma b9ach","l3ada est féminin : ma b9atch.")])
+u.dialogue("Le couscous du vendredi","À Marrakech, un vendredi midi. L7ajj a invité Adam chez lui. Le plateau de thé est prêt, le couscous arrive.",[
+ "L7ajj : mer7ba bik a adam! d5el, lyoum jjem3a, kayn seksou! || 0,1Bienvenue|2,3 Adam !| Entre,| aujourd’hui| c’est vendredi,| il y a| du couscous !",
+ "Adam : llah_ybarek_fik a l7ajj. 3lach dima seksou nhar jjem3a? || Merci|1,2 Hajj.| Pourquoi| toujours| du couscous|6,7 le vendredi ?",
+ "L7ajj : hadi 3ada 9dima. nnas kaySelliw, w men_be3d kaytjem3ou 3la seksou. || C’est| une coutume| ancienne.| Les gens| prient,| et| ensuite| ils se réunissent| autour| du couscous.",
+ "Adam : w mnin jat had l3ada? || Et| d’où| vient| cette| coutume ?",
+ "L7ajj : wretnaha men jdoudna. koul jil kay3ellemha l jjil_lli_be3dou. || Nous l’avons héritée| de| nos ancêtres.| Chaque| génération| l’apprend| à| la suivante.",
+ "Adam : zwin! w had SSiniya, chkoun Sna3ha? || C’est beau !| Et| ce| plateau,| qui| l’a fabriqué ?",
+ "L7ajj : wa7ed lm3ellem f lmdina. koulchi b_liddin. || 0,1Un maître artisan| de| la médina.| Tout| à la main.",
+ "Adam : w 3lach katkebb atay men_l_fou9? || Et| pourquoi| verses-tu| le thé| d’en haut ?",
+ "L7ajj : bach tkoun rreghwa. atay bla reghwa machi atay! || Pour| qu’il y ait| de la mousse.| Un thé| sans| mousse| n’est pas| un thé !",
+ "Adam : w had ttmer w l7lib? || Et| ces| dattes| et| ce lait ?",
+ "L7ajj : hada ramz d mer7ba. bihoum kanre77bou b DDyaf. || C’est| un symbole| de| bienvenue.| Avec cela,| nous accueillons|6,7 les invités.",
+ "Adam : fhemt. w rfissa, imta kataklouha? || J’ai compris.| Et| la rfissa,| quand| la mangez-vous ?",
+ "L7ajj : melli kaytzad chi_derri. lyoum ghir seksou! || Quand| naît| un enfant.| Aujourd’hui,| seulement| du couscous !",
+ "Adam : w wach chchebab mazal kay7afDou 3la tt9alid? || Et| est-ce que| les jeunes|4,5 préservent |3encore |6les traditions ?",
+ "L7ajj : chi iyeh, chi la. weldi, lbare7, Tleb pitza! || Certains| oui,| d’autres| non.| Mon fils,| hier,| a commandé| une pizza !",
+ "Adam : pitza? w nta, kliti m3ah? || Une pizza ?| Et| toi,| en as-tu mangé| avec lui ?",
+ "L7ajj : klit chwiya… walakin jjem3a, ghir seksou. hadi hiya l9a3ida! || J’en ai mangé| un peu…| Mais| le vendredi,| seulement| du couscous.|6,7 C’est| la règle !",
+ "Adam : tbarkellah, bnin bezzaf! chbe3t. || Bravo,|2 c’est très |1bon !| Je n’ai plus faim.",
+ "L7ajj : bSSe77a! w kayn wa7ed tt9lid a5our: lli sala lle5er, kayghsel lmma3en! || À ta santé !| Et| il y a|3,5 une autre |4tradition :| celui qui| finit| en dernier| lave| la vaisselle !",
+ "Adam : hhh! w hada, 7tta houwa jakoum men jdoudkoum? || Ha ha !| Et| ça,|3,4 lui aussi,| vous vient| de| vos ancêtres ?"],[
+ ("Pourquoi mange-t-on ce plat ce jour-là, selon L7ajj ?",["C’est la fête d’Adam","Après la prière, les gens se réunissent","Le marché est fermé"],1,"nnas kaySelliw, w men be3d kaytjem3ou 3la seksou."),
+ ("Que veulent dire les dattes et le lait ?",["Au revoir","Bon appétit","Bienvenue"],2,"hada ramz d mer7ba."),
+ ("Qui lave la vaisselle chez L7ajj ?",["Celui qui finit le dernier","Le plus jeune","L’invité, toujours"],0,"lli sala lle5er, kayghsel lmma3en!")])
+u.texte("Le dernier conteur",[
+ "f wa7ed ssa7a f merrakech, kan wa7ed rrajel kbir kay7ki l9iSaS. || Sur|1,2 une place| de| Marrakech,|6,8 un vieil |7homme|5,9 racontait| des histoires.",
+ "had l9iSaS wrethoum men bbah, w bbah men jeddou. || Ces| histoires,| il les avait héritées| de| son père,| et| son père| de| son grand-père.",
+ "koul_lila, nnas kanou kaytjem3ou f l7el9a dyalou. || Chaque soir,| les gens|2,3 se réunissaient| dans|6 son |5cercle.",
+ "walakin nhar 3la nhar, ma_b9a 7tta_wa7ed kayji. || Mais|1,2,3 jour après jour,|4,5 plus personne| ne venait.",
+ "wa7ed_llila, jat ghir wa7ed lbent Sghira. || Un soir,|2 seule|3 une |5petite |4fille |1est venue.",
+ "rrajel 7ka liha l9iSSa kamla, b7al_ila l7el9a 3amra. || L’homme|2 lui |1a raconté| l’histoire| entière,| comme si| le cercle| était plein.",
+ "lbent Sewwratou, w nchrat lvidyou. || La fille| l’a filmé,| et| a publié| la vidéo.",
+ "llila lli men_be3d, ssa7a kanet 3amra b nnas! || Le soir|1,2 suivant,| la place| était| pleine| de| monde !",
+ "rrajel D7ek w gal: « 7tta ttilifoun y9der y7afeD 3la tt9alid. » || L’homme| a ri| et| a dit :| « Même| le téléphone| peut| préserver|8,9 les traditions. »"],[
+ ("De qui le conteur tient-il ses histoires ?",["D’un livre","D’un ami","De son père"],2,"had l9iSaS wrethoum men bbah."),
+ ("Que fait la petite fille ?",["Elle filme le conteur","Elle appelle ses amis","Elle part avant la fin"],0,"lbent Sewwratou, w nchrat lvidyou."),
+ ("Que dit le conteur à la fin ?",["Le téléphone tue les traditions","Le téléphone peut aider les traditions","Il va arrêter"],1,"7tta ttilifoun y9der y7afeD 3la tt9alid.")])
+u.situation("Une tradition de chez toi","À Marrakech, une amie te demande de lui expliquer une tradition française. Parle-lui de la galette des rois.","Ton amie",[
+ ('debut',"w f fransa, chnou houma tt9alid dyalkoum? || Et| en| France,|3,4 quelles sont|6 vos |5traditions ?",[("3endna wa7ed l7elwa kanaklouha moura ras_l3am. || Nous avons|1,2 un gâteau| que nous mangeons| après| le nouvel an.",'quoi'),("ma_3reftch. || Je ne sais pas.",'aide')],None),
+ ('aide',"fekker chwiya! chnou katdirou f ras_l3am? || Réfléchis| un peu !| Que| faites-vous| au| nouvel an ?",[("kanaklou wa7ed l7elwa m3a l3a2ila. || Nous mangeons|1,2 un gâteau| avec| la famille.",'quoi'),("walou. || Rien.",'fin-courte')],None),
+ ('quoi',"zwin! w chnou fiha, had l7elwa? || C’est beau !| Et| qu’|y a-t-il dedans,| dans ce| gâteau ?",[("fiha wa7ed l7aja Sghira. lli l9aha, houwa lmalik! || Il y a dedans|1,2 une |3petite |2chose.| Celui qui| la trouve,|6,7 c’est le roi !",'origine'),("fiha ssekkar. || Il y a dedans| du sucre.",'fin-courte')],None),
+ ('origine',"hhh! w mnin jat had l3ada? || Ha ha !| Et| d’où| vient| cette| coutume ?",[("hadi 3ada 9dima, wretnaha men jdoudna. || C’est| une coutume| ancienne,| nous l’avons héritée| de| nos ancêtres.",'fin-ok'),("ma_3reftch, walakin kan7taflou biha koul_3am. || Je ne sais pas,| mais|2,3 nous la fêtons| chaque année.",'fin-ok')],None),
+ ('fin-ok',"3ejbatni! l3am_jjay, bghit nkoun ana lmalika! || Elle m’a plu !| L’an prochain,| je veux| être,| moi,| la reine !",[],('reussie',"Tu as nommé la tradition, dit ce qu’elle contient et d’où elle vient.")),
+ ('fin-courte',"Safi? 3awed liya chi_7aja 5ra! || C’est tout ?|1,2 Raconte-moi|4 autre |3chose !",[],('maladroite',"Donne plus de détails : ce qu’on fait, quand, et pourquoi. Commence par 3endna…"))])
+u.unite([('Adam',"l’apprenant, invité pour le couscous"),('L7ajj',"son hôte, gardien des règles de la table"),('Le conteur',"le vieil homme de la place")],"Vivre les traditions",
+ "Au Maroc, beaucoup de familles mangent le couscous le vendredi, mais pas toutes. Chaque région a ses coutumes : le plat, la musique, les vêtements changent d’une ville à l’autre. À Marrakech, la place Jemaa el-Fna est connue pour ses conteurs et ses musiciens ; l’Unesco l’a reconnue comme patrimoine oral. Si tu es invité, tu peux apporter des gâteaux ou un pain de sucre. Et pour demander sans gêner : chnou kat3ni had l3ada?")

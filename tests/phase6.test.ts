@@ -247,7 +247,8 @@ describe('carte des notions', () => {
     expect(c.find((n) => n.notion.id === 'notion-connecteurs')).toMatchObject({ etat: 'bloquee', unite_id: 'b1-39-avis' });
     expect(c.find((n) => n.notion.id === 'notion-lli')).toMatchObject({ etat: 'bloquee', unite_id: 'b1-44-entretien' });
     expect(c.find((n) => n.notion.id === 'notion-passif')).toMatchObject({ etat: 'bloquee', unite_id: 'b1-46-demarches' });
-    expect(c.find((n) => n.notion.id === 'notion-verbes-derives')).toMatchObject({ etat: 'avenir' });
+    expect(c.find((n) => n.notion.id === 'notion-verbes-derives')).toMatchObject({ etat: 'bloquee', unite_id: 'b1-47-medias' });
+    expect(c.find((n) => n.notion.id === 'notion-mise-en-relief')).toMatchObject({ etat: 'avenir' });
     expect(c.some((n) => n.etat === 'etudiee')).toBe(false);
   });
   it('le bilan de l’unité 1 remplit ses prérequis et ouvre ceux de l’unité 2', async () => {

@@ -566,3 +566,20 @@ Plan accepté par l'utilisateur le 27 décembre 2026.
 | Enregistrement 9219 retiré | l'arabe et l'anglais de la source se contredisent, et le chiffre est faux |
 | Enregistrement 11281 gardé avec `tser9ou` | texte de la source ; la transcription automatique entend `ser9ou`, le `t` s'entend à peine |
 | Enregistrement 8124 gardé avec `mektab` | texte de la source ; la transcription automatique entend le pluriel |
+
+## Unités B1 47 et 48
+
+Écrites sans plan préalable, à la demande de l'utilisateur.
+
+| Décision | Raison |
+|---|---|
+| Cinq notions ajoutées à `content/grammaire.json` : réagir à une information, rapporter une information, expliquer une tradition, dire « on », dire d'où vient une coutume | chaque unité enseigne trois notions ; `notion-verbes-derives` existait déjà |
+| Test de la carte des notions : `notion-verbes-derives` devient « bloquée », `notion-mise-en-relief` sert d'exemple « à venir » | l'unité 47 est rédigée ; l'exigence du test ne change pas |
+| `5bar` masculin partout ; `sme3tha` et `mnin jat had l5bar?` acceptés à la saisie | le féminin s'entend aussi |
+| `jay` sans article pour « il vient » ; `jjay` réservé à « prochain » | signalé par le relecteur, conforme à DODa |
+| `kanti9 fik` : « j'ai confiance en toi », pas « je te crois » | conforme à l'unité 38 |
+| « On » : `nnas kay…-ou` ou `kan…-ou`, jamais `wa7ed` | `wa7ed` ne traduit pas le « on » général |
+| « Vous l'avez hérité » (`wrettouh`) évité dans le dialogue, remplacé par `jakoum men` | forme absente de DODa |
+| Pas de phrase « tous les Marocains… » ; note sur l'origine des Gnawa réécrite | éviter les généralisations et l'imprécision historique |
+| `d3i` : note sur `d3a 3la`, « maudire » | risque de malentendu |
+| `fe55ar` et `b liddin` sans référence, source « modele » | aucun exemple sûr dans DODa avec ce sens |
