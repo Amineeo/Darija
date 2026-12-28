@@ -177,6 +177,7 @@
 ## Points connus
 - Le parcours de l'unité 12 s'est arrêté deux fois sur un délai de 5 secondes (une photo d'écran, puis le retour à l'unité après « Terminer »), avec d'autres contrôles en parallèle ; joué seul, il passe en entier. La photo a de nouveau dépassé 5 secondes sur l'unité 14, deux parcours à la fois : `scripts/parcours.ts` lui laisse maintenant 20 secondes. Cause du second arrêt non établie : si « Terminer » reste sans effet, chercher dans `src/ecrans/Seance.tsx`.
 - Les enregistrements des unités 9 à 50 ont été comparés à leur texte par transcription automatique ; personne ne les a écoutés.
+- « aucun exercice de type dictee » en fin de parcours : pas un défaut de l'application, qui pose 145 dictées sur 30 jours simulés (`npm run simuler`). Le scénario du parcours saute des semaines ; les révisions en retard passent avant la production, donc avant les dictées. Les notes plus haut parlent à tort de hasard. À régler dans `scripts/parcours.ts` : l'écran de la dictée n'y est plus contrôlé.
 - `/bilan-progression` enregistre ses bilans dans `docs/bilans/`, donc dans un dépôt public : demander à l'utilisateur avant le premier vrai bilan.
 - Le test de positionnement grandira avec les unités : `src/domaine/positionnement.ts` garde 15 à 25 questions jusqu'à 16 unités, vérifié par un test.
 - Source de Pages remise sur « GitHub Actions » le 26 décembre 2026. Si une exécution « pages build and deployment » réapparaît après une fusion, le réglage est à refaire : elle peut écraser l'application.
