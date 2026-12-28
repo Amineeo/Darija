@@ -155,7 +155,7 @@
   - `koul` (« chaque ») était coloré comme le verbe « mange » dans l'unité 48 et dans une phrase de l'unité 45 : corrigé dans les deux ;
   - le test « questions sans double réponse » dépassait 30 secondes, même seul, parce que le contenu a grandi : `src/domaine/epreuves.ts` fait moins de passages sur les listes ; 28 518 exercices comparés avant et après, tous identiques ; le test passe de 31 à 15 secondes. Ne pas lancer les tests pendant un parcours.
   - après la fusion, « Vérifier » a échoué sur GitHub : le test des exercices sonores y dépassait 30 secondes. Les phrases enregistrées de chaque mot sont maintenant rangées une fois ; mêmes 28 517 exercices avant et après ; ce test prend 6 secondes ici. Correction fusionnée le 28 décembre 2026, avec l'accord de l'utilisateur.
-- Unités B1 49 « Le mariage » (30 mots, verbes `tzewwej`, `7Der`) et 50 « Le ramadan » (30 mots, verbes `Sam`, `Sber`), écrites le 28 décembre 2026, **pas encore fusionnées** :
+- Unités B1 49 « Le mariage » (30 mots, verbes `tzewwej`, `7Der`) et 50 « Le ramadan » (30 mots, verbes `Sam`, `Sber`), écrites, fusionnées et mises en ligne le 28 décembre 2026, avec l'accord de l'utilisateur :
   - chacune : 3 fiches, 5 leçons, 56 exercices, dialogue, texte, mise en situation ; 48 et 55 enregistrements réels ;
   - contenu et exercices contrôlés par `relecteur-darija` ; corrections faites, non relues une seconde fois ; phrases d'écoute seulement comparées à une transcription automatique ; choix dans `docs/DECISIONS.md` ;
   - `npm run parcours` joué en entier sur chacune, l'une après l'autre, puis `npm run parcours:suivi` avec 50 unités : aucun défaut mesuré, sauf que le tirage n'a donné aucune dictée (même hasard que pour les unités précédentes) ;
