@@ -55,6 +55,18 @@ export function melanger<T>(liste: readonly T[], hasard: Hasard): T[] {
   return t;
 }
 
+/** Comme `melanger`, un élément à la fois : s'arrêter après deux ne coûte que deux tirages, même sur des milliers de phrases. */
+export function* tirer<T>(liste: readonly T[], hasard: Hasard): Generator<T> {
+  /** Rangs échangés, sans recopier la liste. */
+  const places = new Map<number, number>();
+  for (let i = 0; i < liste.length; i++) {
+    const j = i + Math.floor(hasard() * (liste.length - i));
+    const choisi = places.get(j) ?? j;
+    places.set(j, places.get(i) ?? i);
+    yield liste[choisi] as T;
+  }
+}
+
 /** Types où l'on comprend ; tous les autres font produire. */
 const COMPRENDRE: readonly TypeExercice[] = ['carte', 'qcm', 'association', 'analyse', 'ecoute'];
 export const SONORES: readonly TypeExercice[] = ['ecoute', 'dictee', 'oral'];
@@ -320,7 +332,7 @@ export function possibles(element: ElementRef, contenu: Contenu, connus: Readonl
     const vus = sensDe(contenu, phrase);
     const lui = memeTexte(phrase);
     const autres: string[] = [];
-    for (const [, p] of melanger(phrases, hasard)) {
+    for (const [, p] of tirer(phrases, hasard)) {
       if (autres.length === 2) break;
       const cle = sansPrecision(p.francais);
       // Une même phrase peut avoir deux sens (« kat- » : tu ou elle) : les deux seraient justes.
@@ -377,15 +389,25 @@ export function possibles(element: ElementRef, contenu: Contenu, connus: Readonl
   // Deux mots de même sens (« mon père ») ne s'opposent jamais dans une question.
   const sens = new Set(contenu.mots.get(element.id)?.francais);
   const differentes = formes.filter((f) => f.mot_id !== element.id && !contenu.mots.get(f.mot_id ?? '')?.francais.some((x) => sens.has(x)));
+  /** Formes rangées par nature : un mot peut avoir des dizaines de phrases. */
+  const parNature = new Map<readonly Segment[], Map<Nature, Segment[]>>();
   const voisins = (s: Segment, nature: Nature, memeMot: boolean) => {
-    // Un seul passage, arrêté dès que deux formes de même nature sont trouvées : la liste compte des milliers de formes.
-    const pareilles: Segment[] = [];
-    const reste: Segment[] = [];
-    for (const f of melanger((memeMot ? memes : differentes).filter((f) => f.latin !== s.latin && f.glose !== s.glose), hasard)) {
-      if (f.nature !== nature) { if (reste.length < 2) reste.push(f); }
-      else if (pareilles.push(f) === 2) break;
+    const liste = memeMot ? memes : differentes;
+    const deux = (dans: readonly Segment[]) => {
+      const trouvees: Segment[] = [];
+      for (const f of tirer(dans, hasard)) {
+        if (f.latin !== s.latin && f.glose !== s.glose && trouvees.push(f) === 2) break;
+      }
+      return trouvees;
+    };
+    let pareilles = parNature.get(liste)?.get(nature);
+    if (!pareilles) {
+      pareilles = liste.filter((f) => f.nature === nature);
+      parNature.set(liste, (parNature.get(liste) ?? new Map<Nature, Segment[]>()).set(nature, pareilles));
     }
-    return [...pareilles, ...reste].slice(0, 2);
+    const proches = deux(pareilles);
+    // Faute de mieux, une forme d'une autre nature.
+    return proches.length === 2 ? proches : [...proches, ...deux(liste.filter((f) => f.nature !== nature))].slice(0, 2);
   };
   const veutDire = (s: Segment): OptionChoix => ({ arabe: s.arabe, latin: s.latin, explication: `« ${s.latin} » veut dire « ${s.glose} ».` });
 
@@ -440,8 +462,9 @@ export function possibles(element: ElementRef, contenu: Contenu, connus: Readonl
     const mot = contenu.mots.get(element.id);
     const sens = new Set([mot?.francais[0]]);
     const compagnons: Mot[] = [];
-    for (const m of melanger([...contenu.mots.values()].filter((m) => !m.retire && connus.has(m.id)), hasard)) {
+    for (const m of tirer([...contenu.mots.values()], hasard)) {
       if (compagnons.length === 4) break;
+      if (m.retire || !connus.has(m.id)) continue;
       if (m.francais.some((f) => mot?.francais.includes(f)) || sens.has(m.francais[0])) continue;
       sens.add(m.francais[0]);
       compagnons.push(m);

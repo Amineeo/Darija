@@ -6,7 +6,7 @@ import { etudie } from '../src/domaine/atelier.ts';
 import { composerBilan } from '../src/domaine/bilan.ts';
 import { motsJusqua, phrasesAccessibles, presente } from '../src/domaine/contenu.ts';
 import { diagnostiquerForme, diagnostiquer } from '../src/domaine/diagnostic.ts';
-import { possibles } from '../src/domaine/epreuves.ts';
+import { possibles, tirer } from '../src/domaine/epreuves.ts';
 import { formesPresentees, nomPersonne } from '../src/domaine/grammaire.ts';
 import { creerHasard } from '../src/domaine/hasard.ts';
 
@@ -104,5 +104,20 @@ describe.each(redigees.filter((u) => u.numero > 1).map((u) => u.id))('bilan de %
     const b = composerBilan(contenu, unite, creerHasard(graine));
     expect(b).toHaveLength(20);
     for (const c of ['comprendre', 'vocabulaire', 'grammaire', 'conjugaison', 'exprimer']) expect(b.filter((q) => q.competence === c)).toHaveLength(4);
+  });
+});
+
+describe('tirer une phrase à la fois', () => {
+  it('donne chaque élément une seule fois', () => {
+    const liste = Array.from({ length: 50 }, (_, i) => i);
+    const sortie = [...tirer(liste, creerHasard(4))];
+    expect(sortie).not.toEqual(liste);
+    expect([...sortie].sort((a, b) => a - b)).toEqual(liste);
+  });
+  it('donne à chaque élément la même chance de sortir en premier', () => {
+    const hasard = creerHasard(5);
+    const fois = [0, 0, 0, 0, 0];
+    for (let i = 0; i < 5000; i++) for (const x of tirer([0, 1, 2, 3, 4], hasard)) { fois[x] = (fois[x] ?? 0) + 1; break; }
+    for (const n of fois) expect(Math.abs(n - 1000)).toBeLessThan(120);
   });
 });
