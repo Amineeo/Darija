@@ -159,7 +159,7 @@
   - chacune : 3 fiches, 5 leçons, 56 exercices, dialogue, texte, mise en situation ; 48 et 55 enregistrements réels ;
   - contenu et exercices contrôlés par `relecteur-darija` ; corrections faites, non relues une seconde fois ; phrases d'écoute seulement comparées à une transcription automatique ; choix dans `docs/DECISIONS.md` ;
   - `npm run parcours` joué en entier sur chacune, l'une après l'autre, puis `npm run parcours:suivi` avec 50 unités : aucun défaut mesuré, sauf que le tirage n'a donné aucune dictée (même hasard que pour les unités précédentes) ;
-- Unités B1 51 « L'humour » (29 mots, verbes `bka`, `D7ek`) et 52 « Le voisinage » (29 mots, verbes `tfahem`, `de99`), écrites le 28 décembre 2026, **pas encore fusionnées** :
+- Unités B1 51 « L'humour » (29 mots, verbes `bka`, `D7ek`) et 52 « Le voisinage » (29 mots, verbes `tfahem`, `de99`), écrites, fusionnées et mises en ligne le 28 décembre 2026, avec l'accord de l'utilisateur :
   - chacune : 3 fiches, 5 leçons, 55 exercices, dialogue, texte, mise en situation ; 52 et 48 enregistrements réels, comparés à leur texte par transcription automatique (4 retirés : le son en disait plus que le texte), dont une vingtaine choisis pour faire entendre des mots d'unités plus anciennes, sans rapport avec le thème ;
   - contenu et exercices contrôlés par `relecteur-darija` ; corrections faites, non relues une seconde fois ; choix dans `docs/DECISIONS.md` ;
   - `npm run parcours` joué en entier sur chacune, l'une après l'autre, puis `npm run parcours:suivi` avec 52 unités : aucun défaut mesuré, dictée comprise. Seuls la couleur de `7ell` (« solution ») et l'article de `ssTe7` ont été corrigés ensuite, sans rejouer.
