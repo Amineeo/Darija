@@ -90,7 +90,7 @@
   - contenu, puis exercices, contrôlés par `relecteur-darija` ; corrections faites ; phrases d'écoute seulement comparées à une transcription automatique ; choix dans `docs/DECISIONS.md` ;
   - `npm run parcours` joué en entier sur chacune, `npm run parcours:suivi` joué avec 20 unités.
 
-- Unités A2 21 « À l'hôtel » (31 mots, verbes `sedd`, `beddel`) et 22 « Le quartier » (30 mots, verbes `daz`, `l9a`), écrites, validées et fusionnées le 27 décembre 2026 avec l’accord de l’utilisateur :
+- Unités A2 21 « À l'hôtel » (31 mots, verbes `sedd`, `beddel`) et 22 « Le quartier » (30 mots, verbes `daz`, `l9a`), écrites, validées et fusionnées le 27 décembre 2026 avec l'accord de l'utilisateur :
   - chacune : 3 fiches, 5 leçons, 54 exercices, dialogue, texte, mise en situation ; 52 et 41 enregistrements réels ;
   - contenu, puis exercices, contrôlés par `relecteur-darija` ; corrections faites ; phrases d'écoute seulement comparées à une transcription automatique ; choix dans `docs/DECISIONS.md`.
 
@@ -144,7 +144,7 @@
   - chacune : 3 fiches, 5 leçons, 55 exercices, dialogue, texte, mise en situation ; 61 et 55 enregistrements réels ;
   - contenu et exercices contrôlés par `relecteur-darija` ; corrections faites, non relues une seconde fois ; phrases d'écoute seulement comparées à une transcription automatique ; choix dans `docs/DECISIONS.md` ;
   - `npm run parcours` joué en entier sur chacune, l'une après l'autre, puis `npm run parcours:suivi` avec 44 unités : aucun défaut mesuré, sauf que le tirage n'a donné aucune dictée dans l'unité 43, et dans un seul des deux formats de l'unité 44 (même hasard que pour 37 et 39 à 42). Seuls des espaces en trop après une apostrophe (« J’ ai »), dans quelques traductions, ont été retirés ensuite, sans rejouer.
-- Unités B1 45 « L'argent » (30 mots, verbes `redd`, `chedd`) et 46 « Démarches complexes » (30 mots, verbes `t9bel`, `tebbe3`), écrites le 28 décembre 2026, pas encore fusionnées :
+- Unités B1 45 « L'argent » (30 mots, verbes `redd`, `chedd`) et 46 « Démarches complexes » (30 mots, verbes `t9bel`, `tebbe3`), écrites, fusionnées et mises en ligne le 28 décembre 2026, avec l'accord de l'utilisateur :
   - chacune : 3 fiches, 5 leçons, 55 exercices, dialogue, texte, mise en situation ; 67 et 43 enregistrements réels ;
   - contenu et exercices contrôlés par `relecteur-darija` ; corrections faites, non relues une seconde fois ; phrases d'écoute seulement comparées à une transcription automatique ; choix dans `docs/DECISIONS.md` ;
   - `npm run parcours` joué en entier sur chacune, l'une après l'autre, puis `npm run parcours:suivi` avec 46 unités : aucun défaut mesuré, sauf que le tirage n'a donné aucune dictée dans l'unité 45, et dans un seul des deux formats de l'unité 46 (même hasard que pour 37 et 39 à 44). La photo du cahier des verbes est blanche en bas, au même endroit que pour l'unité 44 : la page est trop longue pour une seule photo, la fin de liste n'a donc pas été regardée.
