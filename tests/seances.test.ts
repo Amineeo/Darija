@@ -209,3 +209,14 @@ it('une révision ne ressert pas à ses autres cibles la phrase qu’elles vienn
   expect(phrases(null)).toContain('a1-02-l3-ex10');
   expect(phrases('a1-02-l3-ex10')).not.toContain('a1-02-l3-ex10');
 });
+
+it('une séance ne pose pas deux fois la même question pour deux mots différents', () => {
+  const connus = motsJusqua(contenu, 'a1-03-cafe');
+  const mots = ['a1-02-mra', 'a1-02-rajel', 'a1-02-hada', 'a1-02-hadi', 'a1-02-5ouya', 'a1-02-bent'];
+  const file = { apprentissage: [], revisions: mots.map((id) => ({ element: { sorte: 'mot', id, variante: 'dar_fr' } })), nouveaux: [] } as unknown as Parameters<typeof composerActivites>[0]['file'];
+  for (let graine = 0; graine < 150; graine++) {
+    const questions = composerActivites({ contenu, connus, file, suivis: [], lecon: null, minutes: 10, secondes: 15, silencieux: false, jouable: () => true, passees: () => [], hasard: creerHasard(graine) })
+      .flatMap((a) => (a.type === 'epreuve' ? [`${a.epreuve.phrase_id}|${a.epreuve.exercice}`] : []));
+    expect(new Set(questions).size, `tirage ${graine}`).toBe(questions.length);
+  }
+});

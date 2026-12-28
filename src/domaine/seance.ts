@@ -143,14 +143,16 @@ export function composerActivites(d: DemandeSeance): Activite[] {
   const places = Math.max(lecon.length > 0 ? 0 : 1, Math.floor((budget - temps) / d.secondes) - (oral ? 2 : 0));
   const revisions: Epreuve[] = [];
   const couverts = new Set<string>();
-  const epreuvesLecon = lecon.filter((a) => a.type === 'epreuve').length;
+  // Une même question posée deux fois ne compte qu'une fois dans la part des cartes.
+  const question = (e: Pick<Epreuve, 'phrase_id' | 'exercice'>) => `${e.phrase_id}|${e.exercice}`;
+  const posees = new Set(lecon.flatMap((a) => (a.type === 'epreuve' ? [question(a.epreuve)] : [])));
   let cartes = 0;
   for (const element of reserve) {
     if (revisions.length >= places) break;
     const cle = cleElement(element);
     if (couverts.has(cle)) continue;
     const recents = revisions.slice(-2).map((e) => e.exercice);
-    const carteAdmise = cartes + 1 <= PART_CARTES * (revisions.length + 1 + epreuvesLecon);
+    const carteAdmise = cartes + 1 <= PART_CARTES * (posees.size + 1);
     const admis = (type: TypeExercice) => !(d.silencieux && SONORES.includes(type)) && (type !== 'carte' || carteAdmise);
     const admises = possibles(element, d.contenu, d.connus, d.hasard, d.silencieux ? undefined : d.jouable).filter((p) => admis(p.exercice));
     const sonores = revisions.length % RYTHME_SONORE === 1 ? admises.filter((p) => SONORES.includes(p.exercice)) : [];
@@ -158,11 +160,13 @@ export function composerActivites(d: DemandeSeance): Activite[] {
     const varies = tous.filter((p) => !(recents.length === 2 && recents.every((r) => r === p.exercice)));
     // Un exercice écrit révise aussi ses autres cibles : ne pas leur resservir leur dernière phrase.
     const neuves = varies.filter((p) => !resservie(d.contenu, p.phrase_id, (x) => d.passees(x)[0]?.phrase_id));
-    const choix = choisirMatiere([neuves, varies, tous].find((l) => l.length > 0) ?? [], d.passees(cle), d.hasard);
+    const inedites = neuves.filter((p) => !posees.has(question(p)));
+    const choix = choisirMatiere([inedites, neuves, varies, tous].find((l) => l.length > 0) ?? [], d.passees(cle), d.hasard);
     if (!choix) continue;
     const epreuve = choix.creer();
     if (epreuve.exercice === 'carte') cartes++;
     for (const e of epreuve.elements) couverts.add(cleElement(e));
+    posees.add(question(epreuve));
     revisions.push(epreuve);
   }
   const activite = (epreuve: Epreuve): Activite => ({ type: 'epreuve', epreuve, repere: null, reprise: 0 });

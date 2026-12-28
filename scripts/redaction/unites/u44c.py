@@ -1,0 +1,108 @@
+from u44b import *
+F=u.fiche
+F('lli',["lli relie deux idées : « qui », « que », « dont », « où ». Il ne change jamais, ni au féminin, ni au pluriel : rrajel lli ja, lbent lli jat, nnas lli jaw.","Avec une préposition, on garde un petit pronom après : chcharika lli 5demt fiha, mot à mot « l’entreprise que j’ai travaillé dedans » ; nnas lli 5demt m3ahoum, « les gens avec qui j’ai travaillé ».","dakchi lli veut dire « ce que » : dakchi lli bghit, « ce que je veux »."],
+ "hadi hiya chcharika lli 5demt fiha. || 0,1Voilà|2 l’entreprise|3,5 où|4 j’ai travaillé.",
+ "Le français choisit entre « qui », « que », « dont » et « où ». Le darija dit le plus souvent lli, et le petit pronom précise le lien : fiha, m3ah, 3liha. Pour un lieu, on entend aussi fin ou fach : lblaSa fin 5demt.",[
+ "lmoudira lli hDert m3aha Drifa. || La directrice|1,3 avec qui|2 j’ai parlé| est gentille.",
+ "l5edma lli bghit b3ida. || Le travail| que| je veux| est loin.",
+ "had l5edma, ana lli l9itha. || Ce| travail,| c’est moi| qui| l’ai trouvé.",
+ "nnas lli 5demt m3ahoum mazal S7abi. || Les gens|1,3 avec qui|2 j’ai travaillé| sont encore| mes amis.",
+ "chkoun lli jaweb{il_a_répondu}? || Qui| est-ce qui| a répondu ?",
+ "ssou2al lli sewweltini S3ib. || La question| que| tu m’as posée| est difficile.",
+ "chnou smiyt chcharika lli 5eddam fiha? || Quel est| le nom| de l’entreprise|3,5 où|4 tu travailles ?",
+ "hada houwa lpatroun lli 5eddemni. || 0,1C’est lui,|2 le patron| qui| m’a embauché.",
+ "goul liya dakchi lli kat3ref. || 0,1Dis-moi|2 ce| que| tu sais.",
+ "lbent lli jawbat hiya nadia. || La fille| qui| a répondu,| c’est| Nadia.",
+ "hada houwa l7oulm lli bghit n7e99e9. || 0,1C’est|2 le rêve| que| je veux| réaliser.",
+ "kan3ref wa7ed lmoudir lli kay9elleb 3la mouhandis. || Je connais|1,2 un directeur| qui| cherche|5,6 un ingénieur."],
+ "hadi hiya chcharika lli 5demt. || 0,1Voilà|2 l’entreprise| que| j’ai travaillé.","On travaille « dans » une entreprise : il faut garder f, avec le pronom : lli 5demt fiha.",
+ "Quand la personne ou la chose est complément direct, le pronom est facultatif : lktab lli chrit ou lktab lli chritou.",[
+ ('ordre',"chcharika f lli 5demt","La préposition ne passe pas devant lli. Elle vient après le verbe, avec un pronom : lli 5demt fiha."),
+ ('accord',"chcharika lli 5demt fih","chcharika est féminin : fiha."),
+ ('vocabulaire',"lmoudira chkoun hDert m3aha","chkoun sert à poser une question. Pour relier deux idées : lli.")])
+F('parcours',["Une période terminée : le passé, puis la durée. 5demt 3amayn f wa7ed chcharika, « j’ai travaillé deux ans dans une entreprise ». Le passé + hadi + la durée : « il y a ». t5errejt hadi 3amayn.","Une période qui continue : hadi + durée + w ana… hadi 3amayn w ana 5eddam hna, « cela fait deux ans que je travaille ici ».","Pour ordonner : f lewwel, « au début » ; men be3d, « ensuite » ; 9bel ma + verbe court, « avant de » ; daba, « maintenant »."],
+ "hadi 3amayn w ana 5eddam hna. || 0,1Cela fait deux ans|2,3 que je| travaille| ici.",
+ "En français, « depuis deux ans » s’ajoute à la fin. En darija, on commence souvent par la durée : hadi 3amayn w ana…",[
+ "5demt 3amayn f wa7ed chcharika. || J’ai travaillé| deux ans| dans|3,4 une entreprise.",
+ "t5errejt hadi telt_snin. || J’ai terminé mes études| il y a| trois ans.",
+ "f_lewwel, kount serbay. || Au début,| j’étais| serveur.",
+ "men_be3d, l9it 5edma f lbanka. || Ensuite,| j’ai trouvé| un travail|3,4 à la banque.",
+ "9bel_ma nji l hna, kount f merrakch. || Avant de| venir|2,3 ici,| j’étais| à| Marrakech.",
+ "daba kan9elleb 3la 5edma jdida. || Maintenant,|1,2 je cherche|4 un nouveau |3travail.",
+ "ch7al_hadi{depuis_combien_de_temps} w nta 5eddam hna? || Depuis combien de temps|1,2 est-ce que tu| travailles| ici ?",
+ "dert staj 9bel_ma nt5errej. || J’ai fait| un stage| avant de| terminer mes études.",
+ "9rit loungli hadi 3amayn. || J’ai étudié| l’anglais| il y a| deux ans.",
+ "bdit l5edma ssimana lli fatet. || J’ai commencé| le travail| la semaine|3,4 dernière.",
+ "3lach mchiti men tmma? || Pourquoi| es-tu parti| de| là-bas ?",
+ "5eddmouni f nefs nnhar. || Ils m’ont embauché| le| même| jour."],
+ "5demt hna men 3amayn. || J’ai travaillé| ici| depuis| deux ans.","Si tu y travailles encore, ne mets pas le passé : hadi 3amayn w ana 5eddam hna.",
+ "On entend aussi hadi 3amayn bach ana 5eddam hna, ou 3endi 3amayn hna. L’idée est la même.",[
+ ('temps',"5demt hna, pour « je travaille ici »","5demt dit que c’est fini. En cours : ana 5eddam hna."),
+ ('vocabulaire',"9bel nji","Devant un verbe, il faut ma : 9bel ma nji."),
+ ('negation',"9bel ma njich","Ce ma n’est pas une négation : pas de -ch. 9bel ma nji.")])
+F('se-presenter-travail',["Ce que tu sais faire : kan3ref + verbe court. kan3ref nneDDem we9ti, « je sais organiser mon temps ».","Tes qualités : ana + adjectif. ana mneDDem, ana moutivi. Une femme : ana mneDDma.","Tes projets : bghit ou kan5eTTeT + verbe court. bghit nTewwer rasi, « je voudrais progresser »."],
+ "kan3ref nneDDem we9ti. || Je sais| organiser| mon temps.",
+ "En français, « je sais organiser » : le second verbe est à l’infinitif. En darija, il prend la personne : kan3ref nneDDem, mot à mot « je sais j’organise ».",[
+ "ana moutivi, w kan7awel nTewwer_rasi. || Je| suis motivé,| et| j’essaie| de progresser.",
+ "nou9Tat_l9ouwwa dyali hiya SSber. || 1Mon |0point fort,| c’est| la patience.",
+ "bghit nTewwer_rasi f loungli. || Je voudrais| progresser| en| anglais.",
+ "kan3ref nhDer loungli. || Je sais| parler| anglais.",
+ "kount mkellfa b lkliyan. || J’étais| chargée|2,3 des clients.",
+ "n9der nt7emmel{assumer,_avec_je} lmes2ouliya. || Je peux| assumer| la responsabilité.",
+ "ana mneDDma, w kanji dima f_lwe9t. || Je| suis organisée,| et| je viens| toujours| à l’heure.",
+ "kay3jebni l3amal_jjama3i. || 0J’aime |1le travail d’équipe.",
+ "chnou kat5eTTeT ddir men_be3d? || Que| prévois-tu| de faire| ensuite ?",
+ "ma_kan3refch nsoug, walakin bghit nt3ellem. || Je ne sais pas| conduire,| mais| je veux| apprendre.",
+ "3endi 5ibra f had lmajal. || J’ai| de l’expérience| dans| ce| domaine.",
+ "7e99e9t bezzaf d l7wayej{les_choses}. || J’ai réalisé| beaucoup| de| choses."],
+ "kan3ref neDDem we9ti. || Je sais| organise| mon temps.","Après kan3ref, le verbe porte la personne : nneDDem, avec le n- de « je ».",
+ "Pour paraître modeste, on dit souvent : kan7awel, « j’essaie de ».",[
+ ('personne',"kan3ref tneDDem","Le second verbe suit la personne : kan3ref nneDDem, « je » et « je »."),
+ ('vocabulaire',"ana mkellef d lkliyan","« Chargé de » se dit avec b : mkellef b lkliyan."),
+ ('accord',"ana mneDDem, dit par une femme","L’adjectif s’accorde : ana mneDDma.")])
+u.dialogue("Dix heures, c’est dix heures","Dans une entreprise de Casablanca. Adam a un entretien avec Nadia, la directrice du service. Il est arrivé un peu essoufflé.",[
+ "Nadia : tfeDDel, gles. mer7ba bik. || Je t’en prie,| assieds-toi.| Bienvenue| à toi.",
+ "Adam : choukran. metcherrfin. || Merci.| Enchanté.",
+ "Nadia : 3awed_liya 3la rasek. chnou 9riti? || Parle-moi| de| toi.| Qu’est-ce que| tu as étudié ?",
+ "Adam : smiyti adam. t5errejt hadi 3amayn, f lanfourmatik. || Je m’appelle| Adam.| J’ai terminé mes études| il y a| deux ans,| en| informatique.",
+ "Nadia : w fin 5demti 9bel_ma tji l hna? || Et| où| as-tu travaillé| avant de| venir|5,6 ici ?",
+ "Adam : 5demt 3am f wa7ed chcharika Sghira. kount mkellef b lkliyan. || J’ai travaillé| un an| dans|3 une |5petite |4entreprise.| J’étais| chargé|8,9 des clients.",
+ "Nadia : w 3lach mchiti? || Et| pourquoi| es-tu parti ?",
+ "Adam : 7it lpatroun Sedd chcharika. || Parce que| le patron| a fermé| l’entreprise.",
+ "Nadia : fhemt. chnou hiya nou9Tat_l9ouwwa dyalek? || Je comprends.|1,2 Quel est|4 ton |3point fort ?",
+ "Adam : ana mneDDem, w kanji dima f_lwe9t. || Je| suis organisé,| et| je viens| toujours| à l’heure.",
+ "Nadia : f_lwe9t? lantretyan kan m3a l3echra, w daba l3echra w neSS! || À l’heure ?| L’entretien| était| à| dix heures,| et| maintenant,| il est dix heures| et| demie !",
+ "Adam : smou7at! kan zz7am… w ssansour 5aser! || Désolé !| Il y avait| des embouteillages…| Et| l’ascenseur| est en panne !",
+ "Nadia : ma3lich. kat3ref te5dem m3a nnas? || Ce n’est pas grave.| Tu sais| travailler| avec| les gens ?",
+ "Adam : iyeh, kay3jebni l3amal_jjama3i. nnas lli 5demt m3ahoum mazal S7abi. || Oui,|1 j’aime |2le travail d’équipe.| Les gens|4,6 avec qui|5 j’ai travaillé| sont encore| mes amis.",
+ "Nadia : w ila jak chi sou2al S3ib? || Et| si| tu reçois|3,4 une question| difficile ?",
+ "Adam : kansewwel lli_5eddamin_m3aya. || Je demande à| mes collègues.",
+ "Nadia : jawab mezyan. w nta, 3endek chi sou2al? || 1Bonne |0réponse.| Et| toi,| as-tu|5,6 une question ?",
+ "Adam : iyeh. imta n9der nbda? || Oui.| Quand| est-ce que je peux| commencer ?",
+ "Nadia : ghedda, m3a ttes3oud. walakin f_lwe9t! || Demain,| à| neuf heures.| Mais| à l’heure !",
+ "Adam : kanwa3dek! ghadi_nkoun hna m3a ttmenya! || Je te le promets !| Je serai| ici| à| huit heures !"],[
+ ("Pourquoi Adam a-t-il quitté son ancien travail ?",["Le patron a fermé l’entreprise","Le salaire était faible","Il voulait voyager"],0,"7it lpatroun Sedd chcharika."),
+ ("Pourquoi Nadia répète-t-elle « f lwe9t » ?",["Elle n’a pas entendu","Adam est arrivé en retard","Elle est pressée"],1,"lantretyan kan m3a l3echra, w daba l3echra w neSS!"),
+ ("Quand Adam commence-t-il ?",["La semaine prochaine","Le mois prochain","Demain matin"],2,"ghedda, m3a ttes3oud.")])
+u.texte("La cliente du matin",[
+ "nadia t5errjat hadi 3echr_snin. || Nadia| a terminé ses études| il y a| dix ans.",
+ "f_lewwel, ma_l9at 7tta 5edma. 5edmat serbaya f wa7ed l9ahwa. || Au début,| elle n’a trouvé|2 aucun| travail.| Elle a travaillé| comme serveuse| dans|7,8 un café.",
+ "kant kat5dem nnhar_kamel, w f llil kat9ra loungli. || 0,1Elle travaillait| toute la journée,| et|4,5 le soir,| elle étudiait| l’anglais.",
+ "wa7ed_nnhar, wa7ed lmra lli katchreb l9ahwa tmma sewwlatha: « chnou 9riti? » || Un jour,|1,2 une femme| qui| buvait| le café| là-bas| lui a demandé :| « Qu’est-ce que| tu as étudié ? »",
+ "nadia jawbatha b loungli. || Nadia| lui a répondu|2,3 en anglais.",
+ "lmra D7ekat: « ana moudira, w kan9elleb 3la chi_7edd b7alek. » || La femme| a ri :| « Je| suis directrice,| et|5,6 je cherche| quelqu’un| comme toi. »",
+ "f nefs ssimana, nadia dewwzat lantretyan w 5eddmouha. || 0,1La même |2semaine,| Nadia| a passé| l’entretien| et| ils l’ont embauchée.",
+ "daba hiya mas2oula 3la lmeSla7a kamla. || Maintenant,| elle| est responsable|3,4 du service| tout entier.",
+ "w koul_Sba7, katchreb l9ahwa f lblaSa lli kant kat5dem fiha. || Et| chaque matin,| elle boit| le café| à| l’endroit|6,9 où|7,8 elle travaillait."],[
+ ("Quel a été le premier travail de Nadia ?",["Directrice","Serveuse","Professeure d’anglais"],1,"5edmat serbaya f wa7ed l9ahwa."),
+ ("Qui est la femme qui l’interroge ?",["Une directrice","Une professeure","Une voisine"],0,"ana moudira, w kan9elleb 3la chi 7edd b7alek."),
+ ("Où Nadia boit-elle son café aujourd’hui ?",["Chez elle","Au bureau","Dans son ancien café"],2,"f lblaSa lli kant kat5dem fiha.")])
+u.situation("Ton premier entretien","Tu cherches un travail dans un hôtel de Casablanca. Driss, le directeur, te reçoit. Présente ton parcours, puis pose une question.","Driss",[
+ ('debut',"mer7ba bik. 3awed_liya 3la rasek. || Bienvenue| à toi.| Parle-moi| de| toi.",[("t5errejt had l3am, w dert staj f wa7ed louTil. || J’ai terminé mes études| cette| année,| et| j’ai fait| un stage| dans|7,8 un hôtel.",'qualites'),("ch7al SSalir? || De combien| est le salaire ?",'argent')],None),
+ ('argent',"SSalir men_be3d. goul liya 3lach bghiti had l5edma. || Le salaire,| plus tard.|2,3 Dis-moi| pourquoi| tu veux| ce| travail.",[("7it kay3jebni nhDer m3a nnas. || Parce que| j’aime| parler| avec| les gens.",'qualites'),("7it ddar 9riba. || Parce que| la maison| est proche.",'fin-courte')],None),
+ ('qualites',"mezyan. chnou hiya nou9Tat_l9ouwwa dyalek? || Bien.|1,2 Quel est|4 ton |3point fort ?",[("kan3ref nhDer loungli, w kanji dima f_lwe9t. || Je sais| parler| anglais,| et| je viens| toujours| à l’heure.",'question'),("ma_3reftch. || Je ne sais pas.",'fin-courte')],None),
+ ('question',"mezyan bezzaf. 3endek chi sou2al? || 1Très |0bien.|2 As-tu|3,4 une question ?",[("wach l5edma nnhar_kamel? || Est-ce que| le travail| est à plein temps ?",'fin-ok'),("imta n9der nbda? || Quand| est-ce que je peux| commencer ?",'fin-ok')],None),
+ ('fin-ok',"sou2al mezyan! t9der tebda ghedda, nchallah. || 1Bonne |0question !| Tu peux| commencer| demain,| si Dieu veut.",[],('reussie',"Tu as présenté ton parcours, tes qualités, et tu as posé une question.")),
+ ('fin-courte',"wa5a, ghadi_n3eyyTou lik. bslama. || D’accord,|1,2 nous t’appellerons.| Au revoir.",[],('maladroite',"Driss n’a pas appris grand-chose sur toi. Parle de tes études, de ton expérience et de ce que tu sais faire."))])
+u.unite([('Nadia',"la directrice du service, qui regarde l’heure"),('Adam',"l’apprenant, motivé mais un peu en retard"),('Driss',"le directeur d’un hôtel, qui te fait passer un entretien")],"Un entretien en plusieurs langues",
+ "Au Maroc, un entretien d’embauche mélange souvent les langues. On se salue en darija, puis on passe au français pour parler du poste, et parfois à l’anglais. Beaucoup de CV sont écrits en français. C’est pour cela que tu entendras lisans, master ou sivi au milieu d’une phrase en darija. Cela dépend du métier, de la ville et de l’entreprise. Suis la langue de la personne qui t’interroge.")

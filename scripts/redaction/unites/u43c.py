@@ -1,0 +1,108 @@
+from u43b import *
+F=u.fiche
+F('participe-actif',["gales, « assis », na3es, « endormi », labes, « habillé » : ces mots viennent d’un verbe et disent un état en ce moment. Ce sont des participes actifs.","Pour un verbe court, on met un a après la première consonne : gles → gales, n3es → na3es, ndem → nadem. Pour 5af : 5ayef.","Ils s’accordent comme un adjectif : gales, galsa, galsin. Au négatif : ana machi na3es, ou ma 5ayefch."],
+ "karim gales 7da chcherjem. || Karim| est assis| à côté de| la fenêtre.",
+ "En français, il faut « être » : « je suis assis ». En darija, le participe suffit : ana gales.",[
+ "hajar galsa f l9ahwa. || Hajar| est assise| au| café.",
+ "7na galsin hna. || Nous| sommes assis| ici.",
+ "salma wa9fa 9eddam lbab. || Salma| est debout| devant| la porte.",
+ "ana machi na3es. || Moi,| je ne| dors pas.",
+ "chkoun lli 5ayef? || Qui| est-ce qui| a peur ?",
+ "ana 5ayfa chwiya. || Moi,| j’ai |2un peu |1peur.",
+ "salma nadma 3la dakchi. || Salma| regrette|2,3 cela.",
+ "houwa ma_5ayefch{il_n’a_pas_peur}. || Lui,| il n’a pas peur.",
+ "ddrari na3sin, ma_tghewwetch! || Les enfants| dorment,| ne crie pas !",
+ "ana 3aref chnou bghiti. || Je| sais| ce que| tu veux.",
+ "kount na3sa melli 3eyyeTti. || J’étais| endormie| quand| tu as appelé.",
+ "lbare7, kount gales bou7di. || Hier,| j’étais| assis| tout seul."],
+ "karim kaygles daba. || Karim| s’assoit, d’habitude,| maintenant.","kaygles dit le geste ou l’habitude : « il s’assoit ». Pour « il est assis maintenant » : karim gales daba.",
+ "Certains verbes n’ont pas ce participe : pour « content », on dit fer7an ; pour « en colère », ghDban.",[
+ ('accord',"hajar gales","Hajar est une femme : hajar galsa."),
+ ('temps',"kangles, pour « je suis assis »","kangles dit le geste ou l’habitude. Pour la position : ana gales."),
+ ('vocabulaire',"ana koun gales","« Être » ne se dit pas au présent : ana gales. Au passé : kount gales.")])
+F('exprimer-emotion',["Avec un nom : kan7ess b l5ouf, « je ressens de la peur ».","Avec un adjectif, on ajoute rasi, « ma tête, moi-même » : kan7ess b rasi 7zin, « je me sens triste ». rasi change avec la personne : b rasek, b rasou, b rasha.","Le plus simple reste ana + adjectif : ana 7zin, ana mtwetter."],
+ "kan7ess_b_rasi 7zin lyouma. || Je me sens| triste| aujourd’hui.",
+ "En français, « je me sens » suffit. En darija, on dit « je sens avec ma tête » : kan7ess b rasi.",[
+ "kan7ess b l5ouf. || Je ressens|1,2 de la peur.",
+ "kan7ess_b_rasi m5nou9. || Je me sens| oppressé.",
+ "wach kat7ess_b_rasek 7sen? || Est-ce que| tu te sens| mieux ?",
+ "salma kat7ess_b_rasha 3eyyana. || Salma| se sent| fatiguée.",
+ "7essit b fer7a kbira. || J’ai ressenti|1,2 une |3grande |2joie.",
+ "ana mtwetter 9bel lmti7an. || Je| suis tendu| avant| l’examen.",
+ "ma_kan7ess_b_walou. || Je ne ressens rien.",
+ "karim kay7ess_b_rasou bou7dou. || Karim| se sent| seul.",
+ "kount 7zin, daba ana nacheT. || J’étais| triste,| maintenant,| je| suis de bonne humeur.",
+ "7chemt bezzaf. || 0J’ai été |1très |0gêné.",
+ "chnou kat7ess? || Que| ressens-tu ?",
+ "karim f mzaj mezyan{bon#adjectif} lyouma. || Karim| est de|3 bonne |2humeur|4 aujourd’hui."],
+ "kan7ess ana 7zin. || Je sens| moi| triste.","« Je me sens triste » : kan7ess b rasi 7zin.",
+ "Devant une phrase entière, on emploie b7al ila : kan7ess b7al ila… , « j’ai l’impression que… ».",[
+ ('personne',"salma kat7ess b rasi 3eyyana","rasi est « moi-même ». Pour elle : b rasha."),
+ ('vocabulaire',"kan7ess l5ouf","Il manque b : kan7ess b l5ouf."),
+ ('accord',"kan7ess b rasi 7zin, dit par une femme","L’adjectif s’accorde avec la personne : kan7ess b rasi 7zina.")])
+F('cause-emotion',["Chaque émotion a sa préposition. Avec men : 5ayef men, « qui a peur de » ; 3yit men, « j’en ai assez de ».","Avec 3la : ghDban 3la, « fâché contre » ; nadem 3la, « qui regrette » ; mchToun 3la, « inquiet pour ». Avec b : fer7an b, « content de ».","twe77echt et kankreh n’en ont pas : twe77echt 5ti, « ma sœur me manque ». Pour une phrase : 7it, « parce que », ou melli, « quand »."],
+ "ana 5ayef men lmti7an. || J’|ai peur| de| l’examen.",
+ "Le français dit presque toujours « de » : peur de, content de, jaloux de. En darija, il faut apprendre l’émotion avec sa préposition.",[
+ "ana fer7ana b had l5bar. || Je| suis contente|2,3 de cette| nouvelle.",
+ "karim nadem 3la dakchi lli gal. || Karim| regrette|2,3 ce| qu’|il a dit.",
+ "3lach nti ghDbana 3liya? || Pourquoi| es-tu| fâchée| contre moi ?",
+ "mama mchTouna 3la 5ouya. || Maman| est inquiète| pour| mon frère.",
+ "twe77echt 5ti bezzaf. || 1Ma sœur |0me manque |2beaucoup.",
+ "fre7t 7it nje7ti. || Je suis content| parce que| tu as réussi.",
+ "3yit_men had l5edma. || J’en ai assez de| ce| travail.",
+ "kan5af melli kankoun bou7di. || J’ai peur| quand| je suis| tout seul.",
+ "jedda raDya 3lina. || Grand-mère| est satisfaite| de nous.",
+ "b9a_fiya_l7al 7it mchiti{tu_es_parti}. || Ça m’a fait de la peine| que| tu sois parti.",
+ "chnou lli kay9ell9ek? || Qu’est-ce| qui| t’inquiète ?",
+ "karim raDi 3la l5edma dyalou. || Karim| est satisfait| de|4 son |3travail."],
+ "ana 5ayef 3la lklab. || J’ai peur| moi| pour| les chiens.","5ayef 3la veut dire « inquiet pour ». « Peur de » : 5ayef men.",
+ "5ayef men et 5ayef 3la existent tous les deux : 5ayef men 5ouya, « j’ai peur de mon frère » ; 5ayef 3la 5ouya, « j’ai peur pour mon frère ».",[
+ ('vocabulaire',"ghDban men, pour « fâché contre »","ghDban est suivi de 3la : ghDban 3liya."),
+ ('vocabulaire',"twe77echt men 5ti","La personne vient directement : twe77echt 5ti."),
+ ('ordre',"kan5af lklab men","La préposition vient avant le nom : kan5af men lklab.")])
+u.dialogue("Karim est bizarre","Au café, à Casablanca. Karim est assis tout seul et ne parle à personne. Adam et Salma se demandent ce qu’il a.",[
+ "Adam : chouf karim, gales bou7dou. || Regarde| Karim,| il est assis| tout seul.",
+ "Salma : malou? kayban mtwetter. || Qu’est-ce qu’il a ?| Il a l’air| tendu.",
+ "Adam : a karim, 3lach nta 7zin? || 0,1Karim,| pourquoi| es-tu| triste ?",
+ "Karim : ana machi 7zin. ana… 5ayef. || Je| ne suis pas| triste.| J’| ai peur.",
+ "Salma : 5ayef? menach? || Tu as peur ?| De quoi ?",
+ "Karim : bghit{je_voulais} ngoul wa7ed l7aja l wa7ed lbent, w ma_9dertch. || Je voulais| dire|2,3 quelque chose| à|5,6 une fille,| et| je n’ai pas pu.",
+ "Adam : ah, hada houwa l7oubb! || Ah,|1,2 c’est ça,|3 l’amour !",
+ "Karim : ma_tghewwetch! hadchi mou7rij. || Ne crie pas !| C’est| gênant.",
+ "Salma : w chnou kat7ess melli katchoufha? || Et| que| ressens-tu| quand| tu la vois ?",
+ "Karim : kan7ess b fer7a kbira, w kan7chem. || Je ressens|1,2 une |3grande |2joie,| et| je deviens timide.",
+ "Karim : w melli kathDer m3a chi_7edd, kanghir! || Et| quand| elle parle| avec| quelqu’un,| je suis jaloux !",
+ "Adam : iwa, goulha liha! koun{sois#verbe@a1-02-kan} chouja3. || Alors,|1,2 dis-le-lui !| Sois| courageux.",
+ "Karim : w ila galt lla? ghadi_nb9a mfe99eS chher! || Et| si| elle dit| non ?| Je vais rester| dépité| un mois !",
+ "Salma : ila ma_goultich, ghadi_tkoun nadem 3am! || Si| tu ne le dis pas,| tu vas| le regretter| un an !",
+ "Adam : chkoun hiya? wach kan3erfouha? || Qui| est-ce ?| Est-ce que| nous la connaissons ?",
+ "Karim : iyeh. hiya… hajar. || Oui.| C’est…| Hajar.",
+ "Hajar : ana? || Moi ?",
+ "Karim : hajar! men_imta w nti wa9fa hna? || Hajar !| Depuis quand|2,3 es-tu| debout| ici ?",
+ "Hajar : men lewwel. w kount kantsenna had lkelma! || Depuis| le début.| Et|3,4 j’attendais| cette| parole !",
+ "Adam : chouf karim! daba kaybtasem! || Regarde| Karim !| Maintenant,| il sourit !"],[
+ ("Pourquoi Karim est-il tendu ?",["Il a un examen","Il a peur de parler à une fille","Il s’est disputé avec Adam"],1,"bghit ngoul wa7ed l7aja l wa7ed lbent, w ma 9dertch."),
+ ("Que conseille Salma ?",["De parler, pour ne pas regretter","D’attendre un mois","D’oublier cette fille"],0,"ila ma goultich, ghadi tkoun nadem 3am!"),
+ ("Où est Hajar pendant la conversation ?",["Chez elle","Au travail","Debout, tout près"],2,"men imta w nti wa9fa hna?")])
+u.texte("Le jour du résultat",[
+ "had SSba7, amina mtwettra bezzaf. || Ce| matin,| Amina| est |4très |3tendue.",
+ "hiya galsa 9eddam lpisi, w katsenna{elle_attend} nnatija d lmti7an. || Elle| est assise| devant| l’ordinateur,| et| elle attend| le résultat| de| l’examen.",
+ "jedda gelsat 7daha w galt liha: « malek, a benti? » || Grand-mère| s’est assise| à côté d’elle| et|4,5 lui a dit :| « Qu’est-ce que tu as,|-|8 ma fille ? »",
+ "amina galt liha: « kan7ess_b_rasi m5nou9a. 5ayfa men nnatija. » || Amina|1,2 lui a dit :| « Je me sens| oppressée.| J’ai peur| du| résultat. »",
+ "jedda D7ekat: « ma_t5afich, a benti. ana dima raDya 3lik. » || Grand-mère| a ri :| « N’aie pas peur,|-|4 ma fille.| Je| suis toujours| satisfaite| de toi. »",
+ "men_be3d, nnatija banet. amina b9at wa9fa, w ma_galt walou. || Ensuite,| le résultat| est apparu.| Amina| est restée| debout,| et| n’a |8rien |7dit.",
+ "jedda 5afet: « chnou? s9eTti? » || Grand-mère| a eu peur :| « Quoi ?| Tu as échoué ? »",
+ "amina btasmat: « lla, a jedda. nje7t! » || Amina| a souri :| « Non,|-|4 grand-mère.| J’ai réussi ! »",
+ "ddar wellat 3amra b lfer7a, w jedda katbki{elle_pleure} w katDe7ek{elle_rit}! || La maison| est devenue| pleine|3,4 de joie,| et| grand-mère| pleure| et| rit !"],[
+ ("Pourquoi Amina est-elle tendue ?",["Elle attend le résultat d’un examen","Elle s’est disputée avec sa grand-mère","Elle est en retard"],0,"katsenna nnatija d lmti7an."),
+ ("Que lui dit sa grand-mère ?",["Qu’elle doit réviser","Qu’elle est toujours satisfaite d’elle","Qu’elle doit dormir"],1,"ana dima raDya 3lik."),
+ ("Pourquoi la grand-mère pleure-t-elle à la fin ?",["De tristesse","De peur","De joie"],2,"ddar wellat 3amra b lfer7a.")])
+u.situation("Karim ne sourit plus","Tu retrouves Karim au café. D’habitude, il plaisante. Aujourd’hui, il est assis tout seul et ne dit rien. Aide-le à parler.","Karim",[
+ ('debut',"salam. gles, ila bghiti. || Salut.| Assieds-toi,| si| tu veux.",[("malek? katban{tu_as_l’air} 7zin. || Qu’est-ce que tu as ?| Tu as l’air| triste.",'raconte'),("ana nacheT lyouma! yallah nle3bou lkarTa! || Moi,| je suis de bonne humeur| aujourd’hui !| Allez,| on joue| aux cartes !",'ferme')],None),
+ ('ferme',"ma_bghitch nl3eb. kan7ess_b_rasi 7zin. || Je ne veux pas| jouer.| Je me sens| triste.",[("sme7{pardonne} liya. malek? || 0,1Pardonne-moi.| Qu’est-ce que tu as ?",'raconte'),("iwa, bslama! || Bon,| au revoir !",'fin-courte')],None),
+ ('raconte',"5ouya mcha l fransa. twe77echtou bezzaf. || Mon frère| est parti| en|- |2France.| Il me manque| beaucoup.",[("fhemtek. b9a_fiya_l7al. || Je te comprends.| Ça me fait de la peine.",'soutien'),("machi mouchkil. ma_tkounch 7zin! || Ce n’est pas| un problème.| Ne sois pas| triste !",'fin-courte')],None),
+ ('soutien',"kan7ess_b_rasi bou7di f ddar. || Je me sens| tout seul|2,3 à la maison.",[("3eyyeT lih llila! w ana m3ak. || 0,1Appelle-le| ce soir !| Et| moi,| je suis avec toi.",'fin-ok'),("ma_tb9ach bou7dek. aji 3endna llila! || Ne reste pas| tout seul.| Viens| chez nous| ce soir !",'fin-ok')],None),
+ ('fin-ok',"choukran, a Sa7bi. daba kan7ess_b_rasi 7sen. || Merci,|-|2 mon ami.| Maintenant,| je me sens| mieux.",[],('reussie',"Tu as remarqué son émotion, tu l’as écouté, puis tu lui as proposé quelque chose de simple.")),
+ ('fin-courte',"wa5a. bslama. || D’accord.| Au revoir.",[],('maladroite',"Karim est toujours triste. Demande-lui d’abord ce qu’il a, puis montre que tu le comprends : malek? fhemtek."))])
+u.unite([('Karim',"un ami amoureux, assis tout seul au café"),('Salma',"une amie qui le pousse à parler"),('Adam',"l’apprenant, qui remarque que son ami n’est pas comme d’habitude"),('Hajar',"une amie qui a tout entendu")],"La tendresse se dit aussi avec le foie",
+ "En français, on parle du cœur. Au Maroc aussi : 9elbi, « mon cœur ». Mais la tendresse passe souvent par un autre mot, lkebda, « le foie ». Un parent peut appeler son enfant kebdi ou lkbida dyali, mot à mot « mon foie, mon petit foie ». C’est très affectueux. On l’entend surtout en famille, d’un adulte à un enfant.")

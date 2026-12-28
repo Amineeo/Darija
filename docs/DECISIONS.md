@@ -527,3 +527,22 @@ Plan accepté par l'utilisateur le 27 décembre 2026.
 | `goulha liya` pour « dis-le-moi » | DODa met ce pronom au féminin |
 | `llah ysame7` seulement « peut répondre » dans la note de culture | non attesté dans nos sources, et le ton peut être froid |
 | Glose « le nuit, soir » corrigée en « la nuit, le soir » dans cinq unités déjà en ligne | faute de français |
+
+## Unités B1 43 et 44
+
+Écrites sans plan préalable, à la demande de l'utilisateur.
+
+| Décision | Raison |
+|---|---|
+| Quatre notions ajoutées à `content/grammaire.json` : dire une émotion, dire sa cause, raconter son parcours, se présenter au travail | chaque unité enseigne trois notions |
+| Test de la carte des notions : `notion-lli` devient « bloquée », `notion-passif` sert d'exemple « à venir » | l'unité 44 est rédigée ; l'exigence du test ne change pas |
+| Une séance ne pose plus deux fois la même question pour deux mots différents, et une répétition ne compte pas dans la part des cartes (`src/domaine/seance.ts`, test ajouté) | le nouveau contenu a changé les tirages : une séance montait à 20,5 % de cartes, 20 % au plus sont permis |
+| « Avoir peur » et « être content » : les traductions suivent la personne, pas le mot à mot | `5af` et `fre7` sont des verbes en darija |
+| `ghDban 3la` enseigné ; `ghDban men` signalé comme erreur dans la fiche, mais jamais proposé en mauvaise réponse | DODa donne `men` avec un verbe voisin |
+| `ma kan7melch` accepté à côté de `ma kant7emmelch` | courant dans DODa |
+| `kaybtasem`, `mzaj` et `mtfa2el` notés « un peu soigné » | attestés dans DODa, proches de l'arabe standard |
+| `lli` enseigné comme relatif principal ; `fin` et `fach` signalés pour un lieu | les trois s'entendent |
+| `sivi` sans référence DODa, source « modele » | mot courant, absent de nos sources |
+| `antretyan` enseigné, `mou9abala` signalé comme plus soigné | emprunt courant à l'entretien d'embauche |
+| `mneDDem` et `waDifa` écrits avec ظ | comme `neDDem` dans l'unité 41 |
+| Enregistrements 995 et 8269 retirés | texte incertain ; aucun mot enseigné |

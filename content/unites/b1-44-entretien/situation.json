@@ -1,0 +1,1204 @@
+{
+  "id": "b1-44-situation",
+  "titre": "Ton premier entretien",
+  "mission": "Tu cherches un travail dans un hôtel de Casablanca. Driss, le directeur, te reçoit. Présente ton parcours, puis pose une question.",
+  "depart": "debut",
+  "noeuds": [
+    {
+      "id": "debut",
+      "personnage": "Driss",
+      "replique": {
+        "arabe": "مرحبا بيك. عاود ليا على راسك.",
+        "latin": "mer7ba bik. 3awed liya 3la rasek.",
+        "francais": "Bienvenue à toi. Parle-moi de toi.",
+        "audio": null,
+        "segments": [
+          {
+            "arabe": "مرحبا",
+            "latin": "mer7ba",
+            "mot_id": null,
+            "nature": "expression",
+            "glose": "bienvenue",
+            "francais_indices": [
+              0
+            ]
+          },
+          {
+            "arabe": "بيك",
+            "latin": "bik",
+            "mot_id": null,
+            "nature": "preposition",
+            "parties": [
+              {
+                "arabe": "ب",
+                "latin": "b",
+                "nature": "preposition",
+                "role": "preposition"
+              },
+              {
+                "arabe": "يك",
+                "latin": "ik",
+                "nature": "pronom",
+                "role": "pronom"
+              }
+            ],
+            "glose": "de toi, avec toi",
+            "francais_indices": [
+              1,
+              2
+            ]
+          },
+          {
+            "arabe": "عاود ليا",
+            "latin": "3awed liya",
+            "mot_id": "a2-18-3awed-liya",
+            "nature": "verbe",
+            "glose": "raconte-moi",
+            "francais_indices": [
+              3
+            ]
+          },
+          {
+            "arabe": "على",
+            "latin": "3la",
+            "mot_id": "a1-05-3la",
+            "nature": "preposition",
+            "glose": "sur, à",
+            "francais_indices": [
+              4
+            ]
+          },
+          {
+            "arabe": "راسك",
+            "latin": "rasek",
+            "mot_id": "a1-09-ras",
+            "nature": "nom",
+            "parties": [
+              {
+                "arabe": "راس",
+                "latin": "ras",
+                "role": "radical"
+              },
+              {
+                "arabe": "ك",
+                "latin": "ek",
+                "nature": "pronom",
+                "role": "pronom"
+              }
+            ],
+            "glose": "ta tête",
+            "francais_indices": [
+              5
+            ]
+          }
+        ]
+      },
+      "choix": [
+        {
+          "phrase": {
+            "arabe": "تخرّجت هاد العام، و درت ستاج ف واحد لوطيل.",
+            "latin": "t5errejt had l3am, w dert staj f wa7ed louTil.",
+            "francais": "J’ai terminé mes études cette année, et j’ai fait un stage dans un hôtel.",
+            "audio": null,
+            "segments": [
+              {
+                "arabe": "تخرّجت",
+                "latin": "t5errejt",
+                "mot_id": "b1-44-t5errej",
+                "nature": "verbe",
+                "glose": "j’ai terminé mes études",
+                "francais_indices": [
+                  0,
+                  1,
+                  2,
+                  3,
+                  4
+                ]
+              },
+              {
+                "arabe": "هاد",
+                "latin": "had",
+                "mot_id": null,
+                "nature": "pronom",
+                "glose": "ce, cette",
+                "francais_indices": [
+                  5
+                ]
+              },
+              {
+                "arabe": "العام",
+                "latin": "l3am",
+                "mot_id": "a2-20-3am-jay",
+                "nature": "nom",
+                "parties": [
+                  {
+                    "arabe": "ال",
+                    "latin": "l",
+                    "nature": "article",
+                    "role": "article"
+                  },
+                  {
+                    "arabe": "عام",
+                    "latin": "3am",
+                    "role": "radical"
+                  }
+                ],
+                "glose": "l’année",
+                "francais_indices": [
+                  6
+                ]
+              },
+              {
+                "arabe": "و",
+                "latin": "w",
+                "mot_id": "a1-01-w",
+                "nature": "connecteur",
+                "glose": "et",
+                "francais_indices": [
+                  7
+                ]
+              },
+              {
+                "arabe": "درت",
+                "latin": "dert",
+                "mot_id": "a1-01-dar",
+                "nature": "verbe",
+                "parties": [
+                  {
+                    "arabe": "در",
+                    "latin": "der",
+                    "role": "radical"
+                  },
+                  {
+                    "arabe": "ت",
+                    "latin": "t",
+                    "role": "suffixe"
+                  }
+                ],
+                "glose": "j’ai fait",
+                "francais_indices": [
+                  8,
+                  9,
+                  10
+                ]
+              },
+              {
+                "arabe": "ستاج",
+                "latin": "staj",
+                "mot_id": "a2-26-staj",
+                "nature": "nom",
+                "glose": "stage",
+                "francais_indices": [
+                  11,
+                  12
+                ]
+              },
+              {
+                "arabe": "ف",
+                "latin": "f",
+                "mot_id": "a1-01-f",
+                "nature": "preposition",
+                "glose": "dans",
+                "francais_indices": [
+                  13
+                ]
+              },
+              {
+                "arabe": "واحد",
+                "latin": "wa7ed",
+                "mot_id": "a1-14-wa7ed",
+                "nature": "nombre",
+                "glose": "un",
+                "francais_indices": [
+                  14,
+                  15
+                ]
+              },
+              {
+                "arabe": "لوطيل",
+                "latin": "louTil",
+                "mot_id": "a1-10-outil",
+                "nature": "nom",
+                "glose": "l’hôtel, hôtel",
+                "francais_indices": [
+                  14,
+                  15
+                ]
+              }
+            ]
+          },
+          "suivant": "qualites"
+        },
+        {
+          "phrase": {
+            "arabe": "شحال الصالير؟",
+            "latin": "ch7al SSalir?",
+            "francais": "De combien est le salaire ?",
+            "audio": null,
+            "segments": [
+              {
+                "arabe": "شحال",
+                "latin": "ch7al",
+                "mot_id": "a1-03-ch7al",
+                "nature": "interrogatif",
+                "glose": "combien",
+                "francais_indices": [
+                  0,
+                  1
+                ]
+              },
+              {
+                "arabe": "الصالير",
+                "latin": "SSalir",
+                "mot_id": "a2-28-salir",
+                "nature": "nom",
+                "parties": [
+                  {
+                    "arabe": "ال",
+                    "latin": "S",
+                    "role": "article"
+                  },
+                  {
+                    "arabe": "صالير",
+                    "latin": "Salir",
+                    "role": "radical"
+                  }
+                ],
+                "glose": "le salaire",
+                "francais_indices": [
+                  2,
+                  3,
+                  4
+                ]
+              }
+            ]
+          },
+          "suivant": "argent"
+        }
+      ],
+      "fin": null
+    },
+    {
+      "id": "argent",
+      "personnage": "Driss",
+      "replique": {
+        "arabe": "الصالير من بعد. ڭول ليا علاش بغيتي هاد الخدمة.",
+        "latin": "SSalir men be3d. goul liya 3lach bghiti had l5edma.",
+        "francais": "Le salaire, plus tard. Dis-moi pourquoi tu veux ce travail.",
+        "audio": null,
+        "segments": [
+          {
+            "arabe": "الصالير",
+            "latin": "SSalir",
+            "mot_id": "a2-28-salir",
+            "nature": "nom",
+            "parties": [
+              {
+                "arabe": "ال",
+                "latin": "S",
+                "role": "article"
+              },
+              {
+                "arabe": "صالير",
+                "latin": "Salir",
+                "role": "radical"
+              }
+            ],
+            "glose": "le salaire",
+            "francais_indices": [
+              0,
+              1
+            ]
+          },
+          {
+            "arabe": "من بعد",
+            "latin": "men be3d",
+            "mot_id": "a1-05-men-be3d",
+            "nature": "adverbe",
+            "glose": "après, ensuite",
+            "francais_indices": [
+              2,
+              3
+            ]
+          },
+          {
+            "arabe": "ڭول",
+            "latin": "goul",
+            "mot_id": "a1-14-goul",
+            "nature": "verbe",
+            "glose": "dis",
+            "francais_indices": [
+              4
+            ]
+          },
+          {
+            "arabe": "ليا",
+            "latin": "liya",
+            "mot_id": "a1-14-liya",
+            "nature": "preposition",
+            "parties": [
+              {
+                "arabe": "ل",
+                "latin": "l",
+                "nature": "preposition",
+                "role": "preposition"
+              },
+              {
+                "arabe": "يا",
+                "latin": "iya",
+                "nature": "pronom",
+                "role": "pronom"
+              }
+            ],
+            "glose": "à moi, me",
+            "francais_indices": [
+              4
+            ]
+          },
+          {
+            "arabe": "علاش",
+            "latin": "3lach",
+            "mot_id": "a1-06-3lach",
+            "nature": "interrogatif",
+            "glose": "pourquoi",
+            "francais_indices": [
+              5
+            ]
+          },
+          {
+            "arabe": "بغيتي",
+            "latin": "bghiti",
+            "mot_id": "a1-03-bgha",
+            "nature": "verbe",
+            "parties": [
+              {
+                "arabe": "بغي",
+                "latin": "bghi",
+                "role": "radical"
+              },
+              {
+                "arabe": "تي",
+                "latin": "ti",
+                "role": "suffixe"
+              }
+            ],
+            "glose": "tu veux",
+            "francais_indices": [
+              6,
+              7
+            ]
+          },
+          {
+            "arabe": "هاد",
+            "latin": "had",
+            "mot_id": null,
+            "nature": "pronom",
+            "glose": "ce, cette",
+            "francais_indices": [
+              8
+            ]
+          },
+          {
+            "arabe": "الخدمة",
+            "latin": "l5edma",
+            "mot_id": null,
+            "nature": "nom",
+            "parties": [
+              {
+                "arabe": "ال",
+                "latin": "l",
+                "role": "article"
+              },
+              {
+                "arabe": "خدمة",
+                "latin": "5edma",
+                "role": "radical"
+              }
+            ],
+            "glose": "le travail",
+            "francais_indices": [
+              9
+            ]
+          }
+        ]
+      },
+      "choix": [
+        {
+          "phrase": {
+            "arabe": "حيت كيعجبني نهضر مع الناس.",
+            "latin": "7it kay3jebni nhDer m3a nnas.",
+            "francais": "Parce que j’aime parler avec les gens.",
+            "audio": null,
+            "segments": [
+              {
+                "arabe": "حيت",
+                "latin": "7it",
+                "mot_id": "a1-06-7it",
+                "nature": "connecteur",
+                "glose": "parce que",
+                "francais_indices": [
+                  0,
+                  1
+                ]
+              },
+              {
+                "arabe": "كيعجبني",
+                "latin": "kay3jebni",
+                "mot_id": null,
+                "nature": "verbe",
+                "parties": [
+                  {
+                    "arabe": "كيعجب",
+                    "latin": "kay3jeb",
+                    "role": "radical"
+                  },
+                  {
+                    "arabe": "ني",
+                    "latin": "ni",
+                    "nature": "pronom",
+                    "role": "pronom"
+                  }
+                ],
+                "glose": "il me plaît : j’aime",
+                "francais_indices": [
+                  2,
+                  3
+                ]
+              },
+              {
+                "arabe": "نهضر",
+                "latin": "nhDer",
+                "mot_id": "a1-01-hder",
+                "nature": "verbe",
+                "parties": [
+                  {
+                    "arabe": "ن",
+                    "latin": "n",
+                    "role": "prefixe"
+                  },
+                  {
+                    "arabe": "هضر",
+                    "latin": "hDer",
+                    "role": "radical"
+                  }
+                ],
+                "glose": "parler, avec « je »",
+                "francais_indices": [
+                  4
+                ]
+              },
+              {
+                "arabe": "مع",
+                "latin": "m3a",
+                "mot_id": "a1-02-m3a",
+                "nature": "preposition",
+                "glose": "avec",
+                "francais_indices": [
+                  5
+                ]
+              },
+              {
+                "arabe": "الناس",
+                "latin": "nnas",
+                "mot_id": "a1-16-nas",
+                "nature": "nom",
+                "parties": [
+                  {
+                    "arabe": "ال",
+                    "latin": "n",
+                    "role": "article"
+                  },
+                  {
+                    "arabe": "ناس",
+                    "latin": "nas",
+                    "role": "radical"
+                  }
+                ],
+                "glose": "les gens",
+                "francais_indices": [
+                  6,
+                  7
+                ]
+              }
+            ]
+          },
+          "suivant": "qualites"
+        },
+        {
+          "phrase": {
+            "arabe": "حيت الدار قريبة.",
+            "latin": "7it ddar 9riba.",
+            "francais": "Parce que la maison est proche.",
+            "audio": null,
+            "segments": [
+              {
+                "arabe": "حيت",
+                "latin": "7it",
+                "mot_id": "a1-06-7it",
+                "nature": "connecteur",
+                "glose": "parce que",
+                "francais_indices": [
+                  0,
+                  1
+                ]
+              },
+              {
+                "arabe": "الدار",
+                "latin": "ddar",
+                "mot_id": "a1-02-ddar",
+                "nature": "nom",
+                "parties": [
+                  {
+                    "arabe": "ال",
+                    "latin": "d",
+                    "role": "article"
+                  },
+                  {
+                    "arabe": "دار",
+                    "latin": "dar",
+                    "role": "radical"
+                  }
+                ],
+                "glose": "la maison",
+                "francais_indices": [
+                  2,
+                  3
+                ]
+              },
+              {
+                "arabe": "قريبة",
+                "latin": "9riba",
+                "mot_id": "a1-05-9rib",
+                "nature": "adjectif",
+                "parties": [
+                  {
+                    "arabe": "قريب",
+                    "latin": "9rib",
+                    "role": "radical"
+                  },
+                  {
+                    "arabe": "ة",
+                    "latin": "a",
+                    "role": "suffixe"
+                  }
+                ],
+                "glose": "près, proche, au féminin",
+                "francais_indices": [
+                  4,
+                  5
+                ]
+              }
+            ]
+          },
+          "suivant": "fin-courte"
+        }
+      ],
+      "fin": null
+    },
+    {
+      "id": "qualites",
+      "personnage": "Driss",
+      "replique": {
+        "arabe": "مزيان. شنو هي نقطة القوّة ديالك؟",
+        "latin": "mezyan. chnou hiya nou9Tat l9ouwwa dyalek?",
+        "francais": "Bien. Quel est ton point fort ?",
+        "audio": null,
+        "segments": [
+          {
+            "arabe": "مزيان",
+            "latin": "mezyan",
+            "mot_id": "a1-01-mezyan",
+            "nature": "adverbe",
+            "glose": "bien",
+            "francais_indices": [
+              0
+            ]
+          },
+          {
+            "arabe": "شنو",
+            "latin": "chnou",
+            "mot_id": "a1-01-chnou",
+            "nature": "interrogatif",
+            "glose": "quoi",
+            "francais_indices": [
+              1,
+              2
+            ]
+          },
+          {
+            "arabe": "هي",
+            "latin": "hiya",
+            "mot_id": "a1-01-hiya",
+            "nature": "pronom",
+            "glose": "elle",
+            "francais_indices": [
+              1,
+              2
+            ]
+          },
+          {
+            "arabe": "نقطة القوّة",
+            "latin": "nou9Tat l9ouwwa",
+            "mot_id": "b1-44-nou9tat-l9ouwwa",
+            "nature": "expression",
+            "glose": "le point fort",
+            "francais_indices": [
+              4,
+              5
+            ]
+          },
+          {
+            "arabe": "ديالك",
+            "latin": "dyalek",
+            "mot_id": "a1-02-dyal",
+            "nature": "pronom",
+            "parties": [
+              {
+                "arabe": "ديال",
+                "latin": "dyal",
+                "role": "radical"
+              },
+              {
+                "arabe": "ك",
+                "latin": "ek",
+                "role": "pronom"
+              }
+            ],
+            "glose": "à toi : ton, ta",
+            "francais_indices": [
+              3
+            ]
+          }
+        ]
+      },
+      "choix": [
+        {
+          "phrase": {
+            "arabe": "كنعرف نهضر لونڭلي، و كنجي ديما ف الوقت.",
+            "latin": "kan3ref nhDer loungli, w kanji dima f lwe9t.",
+            "francais": "Je sais parler anglais, et je viens toujours à l’heure.",
+            "audio": null,
+            "segments": [
+              {
+                "arabe": "كنعرف",
+                "latin": "kan3ref",
+                "mot_id": "a1-10-3ref",
+                "nature": "verbe",
+                "parties": [
+                  {
+                    "latin": "kan",
+                    "arabe": "كن",
+                    "role": "prefixe"
+                  },
+                  {
+                    "latin": "3ref",
+                    "arabe": "عرف",
+                    "role": "radical"
+                  }
+                ],
+                "glose": "je sais, je connais",
+                "francais_indices": [
+                  0,
+                  1
+                ]
+              },
+              {
+                "arabe": "نهضر",
+                "latin": "nhDer",
+                "mot_id": "a1-01-hder",
+                "nature": "verbe",
+                "parties": [
+                  {
+                    "arabe": "ن",
+                    "latin": "n",
+                    "role": "prefixe"
+                  },
+                  {
+                    "arabe": "هضر",
+                    "latin": "hDer",
+                    "role": "radical"
+                  }
+                ],
+                "glose": "parler, avec « je »",
+                "francais_indices": [
+                  2
+                ]
+              },
+              {
+                "arabe": "لونڭلي",
+                "latin": "loungli",
+                "mot_id": "a2-29-loungli",
+                "nature": "nom",
+                "glose": "l’anglais",
+                "francais_indices": [
+                  3
+                ]
+              },
+              {
+                "arabe": "و",
+                "latin": "w",
+                "mot_id": "a1-01-w",
+                "nature": "connecteur",
+                "glose": "et",
+                "francais_indices": [
+                  4
+                ]
+              },
+              {
+                "arabe": "كنجي",
+                "latin": "kanji",
+                "mot_id": "a1-05-ja",
+                "nature": "verbe",
+                "parties": [
+                  {
+                    "arabe": "كن",
+                    "latin": "kan",
+                    "role": "prefixe"
+                  },
+                  {
+                    "arabe": "جي",
+                    "latin": "ji",
+                    "role": "radical"
+                  }
+                ],
+                "glose": "je viens",
+                "francais_indices": [
+                  5,
+                  6
+                ]
+              },
+              {
+                "arabe": "ديما",
+                "latin": "dima",
+                "mot_id": "a1-02-dima",
+                "nature": "adverbe",
+                "glose": "tout le temps",
+                "francais_indices": [
+                  7
+                ]
+              },
+              {
+                "arabe": "ف الوقت",
+                "latin": "f lwe9t",
+                "mot_id": "b1-44-f-lwe9t",
+                "nature": "expression",
+                "glose": "à l’heure",
+                "francais_indices": [
+                  8,
+                  9,
+                  10
+                ]
+              }
+            ]
+          },
+          "suivant": "question"
+        },
+        {
+          "phrase": {
+            "arabe": "ما عرفتش.",
+            "latin": "ma 3reftch.",
+            "francais": "Je ne sais pas.",
+            "audio": "a1-10/ecoute-3.mp3",
+            "segments": [
+              {
+                "arabe": "ما عرفتش",
+                "latin": "ma 3reftch",
+                "mot_id": "a1-10-3ref",
+                "nature": "verbe",
+                "glose": "je ne sais pas, je ne connais pas",
+                "francais_indices": [
+                  0,
+                  1,
+                  2,
+                  3
+                ]
+              }
+            ]
+          },
+          "suivant": "fin-courte"
+        }
+      ],
+      "fin": null
+    },
+    {
+      "id": "question",
+      "personnage": "Driss",
+      "replique": {
+        "arabe": "مزيان بزاف. عندك شي سؤال؟",
+        "latin": "mezyan bezzaf. 3endek chi sou2al?",
+        "francais": "Très bien. As-tu une question ?",
+        "audio": null,
+        "segments": [
+          {
+            "arabe": "مزيان",
+            "latin": "mezyan",
+            "mot_id": "a1-01-mezyan",
+            "nature": "adverbe",
+            "glose": "bien",
+            "francais_indices": [
+              1
+            ]
+          },
+          {
+            "arabe": "بزاف",
+            "latin": "bezzaf",
+            "mot_id": "a1-03-bezzaf",
+            "nature": "adverbe",
+            "glose": "beaucoup, très",
+            "francais_indices": [
+              0
+            ]
+          },
+          {
+            "arabe": "عندك",
+            "latin": "3endek",
+            "mot_id": "a1-02-3endi",
+            "nature": "expression",
+            "parties": [
+              {
+                "arabe": "عند",
+                "latin": "3end",
+                "role": "radical"
+              },
+              {
+                "arabe": "ك",
+                "latin": "ek",
+                "role": "pronom"
+              }
+            ],
+            "glose": "tu as",
+            "francais_indices": [
+              2
+            ]
+          },
+          {
+            "arabe": "شي",
+            "latin": "chi",
+            "mot_id": null,
+            "nature": "article",
+            "glose": "un certain, du",
+            "francais_indices": [
+              3,
+              4
+            ]
+          },
+          {
+            "arabe": "سؤال",
+            "latin": "sou2al",
+            "mot_id": "a2-29-sou2al",
+            "nature": "nom",
+            "glose": "question",
+            "francais_indices": [
+              3,
+              4
+            ]
+          }
+        ]
+      },
+      "choix": [
+        {
+          "phrase": {
+            "arabe": "واش الخدمة النهار كامل؟",
+            "latin": "wach l5edma nnhar kamel?",
+            "francais": "Est-ce que le travail est à plein temps ?",
+            "audio": null,
+            "segments": [
+              {
+                "arabe": "واش",
+                "latin": "wach",
+                "mot_id": "a1-01-wach",
+                "nature": "interrogatif",
+                "glose": "est-ce que",
+                "francais_indices": [
+                  0,
+                  1
+                ]
+              },
+              {
+                "arabe": "الخدمة",
+                "latin": "l5edma",
+                "mot_id": null,
+                "nature": "nom",
+                "parties": [
+                  {
+                    "arabe": "ال",
+                    "latin": "l",
+                    "role": "article"
+                  },
+                  {
+                    "arabe": "خدمة",
+                    "latin": "5edma",
+                    "role": "radical"
+                  }
+                ],
+                "glose": "le travail",
+                "francais_indices": [
+                  2,
+                  3
+                ]
+              },
+              {
+                "arabe": "النهار كامل",
+                "latin": "nnhar kamel",
+                "mot_id": "b1-44-nnhar-kamel",
+                "nature": "expression",
+                "glose": "toute la journée, à plein temps",
+                "francais_indices": [
+                  4,
+                  5,
+                  6,
+                  7
+                ]
+              }
+            ]
+          },
+          "suivant": "fin-ok"
+        },
+        {
+          "phrase": {
+            "arabe": "إمتا نقدر نبدا؟",
+            "latin": "imta n9der nbda?",
+            "francais": "Quand est-ce que je peux commencer ?",
+            "audio": null,
+            "segments": [
+              {
+                "arabe": "إمتا",
+                "latin": "imta",
+                "mot_id": "a1-06-imta",
+                "nature": "interrogatif",
+                "glose": "quand",
+                "francais_indices": [
+                  0
+                ]
+              },
+              {
+                "arabe": "نقدر",
+                "latin": "n9der",
+                "mot_id": "a1-14-n9der",
+                "nature": "verbe",
+                "glose": "je peux",
+                "francais_indices": [
+                  1,
+                  2,
+                  3,
+                  4
+                ]
+              },
+              {
+                "arabe": "نبدا",
+                "latin": "nbda",
+                "mot_id": "a1-12-kanbda",
+                "nature": "verbe",
+                "parties": [
+                  {
+                    "arabe": "ن",
+                    "latin": "n",
+                    "role": "prefixe"
+                  },
+                  {
+                    "arabe": "بدا",
+                    "latin": "bda",
+                    "role": "radical"
+                  }
+                ],
+                "glose": "commencer, avec « je »",
+                "francais_indices": [
+                  5
+                ]
+              }
+            ]
+          },
+          "suivant": "fin-ok"
+        }
+      ],
+      "fin": null
+    },
+    {
+      "id": "fin-ok",
+      "personnage": "Driss",
+      "replique": {
+        "arabe": "سؤال مزيان! تقدر تبدا غدا، إن شاء الله.",
+        "latin": "sou2al mezyan! t9der tebda ghedda, nchallah.",
+        "francais": "Bonne question ! Tu peux commencer demain, si Dieu veut.",
+        "audio": null,
+        "segments": [
+          {
+            "arabe": "سؤال",
+            "latin": "sou2al",
+            "mot_id": "a2-29-sou2al",
+            "nature": "nom",
+            "glose": "question",
+            "francais_indices": [
+              1
+            ]
+          },
+          {
+            "arabe": "مزيان",
+            "latin": "mezyan",
+            "mot_id": "a1-01-mezyan",
+            "nature": "adverbe",
+            "glose": "bien",
+            "francais_indices": [
+              0
+            ]
+          },
+          {
+            "arabe": "تقدر",
+            "latin": "t9der",
+            "mot_id": "a1-14-n9der",
+            "nature": "verbe",
+            "parties": [
+              {
+                "arabe": "ت",
+                "latin": "t",
+                "role": "prefixe"
+              },
+              {
+                "arabe": "قدر",
+                "latin": "9der",
+                "role": "radical"
+              }
+            ],
+            "glose": "tu peux",
+            "francais_indices": [
+              2,
+              3
+            ]
+          },
+          {
+            "arabe": "تبدا",
+            "latin": "tebda",
+            "mot_id": "a1-12-kanbda",
+            "nature": "verbe",
+            "parties": [
+              {
+                "arabe": "ت",
+                "latin": "te",
+                "role": "prefixe"
+              },
+              {
+                "arabe": "بدا",
+                "latin": "bda",
+                "role": "radical"
+              }
+            ],
+            "glose": "commencer, avec « tu »",
+            "francais_indices": [
+              4
+            ]
+          },
+          {
+            "arabe": "غدا",
+            "latin": "ghedda",
+            "mot_id": "a1-06-ghedda",
+            "nature": "adverbe",
+            "glose": "demain",
+            "francais_indices": [
+              5
+            ]
+          },
+          {
+            "arabe": "إن شاء الله",
+            "latin": "nchallah",
+            "mot_id": "a2-20-nchallah",
+            "nature": "expression",
+            "glose": "si Dieu veut, j’espère",
+            "francais_indices": [
+              6,
+              7,
+              8
+            ]
+          }
+        ]
+      },
+      "choix": [],
+      "fin": {
+        "type": "reussie",
+        "explication": "Tu as présenté ton parcours, tes qualités, et tu as posé une question."
+      }
+    },
+    {
+      "id": "fin-courte",
+      "personnage": "Driss",
+      "replique": {
+        "arabe": "واخا، غادي نعيّطو ليك. بسلامة.",
+        "latin": "wa5a, ghadi n3eyyTou lik. bslama.",
+        "francais": "D’accord, nous t’appellerons. Au revoir.",
+        "audio": null,
+        "segments": [
+          {
+            "arabe": "واخا",
+            "latin": "wa5a",
+            "mot_id": "a1-03-wa5a",
+            "nature": "expression",
+            "glose": "d’accord",
+            "francais_indices": [
+              0,
+              1
+            ]
+          },
+          {
+            "arabe": "غادي نعيّطو",
+            "latin": "ghadi n3eyyTou",
+            "mot_id": "a1-14-3eyyet",
+            "nature": "verbe",
+            "glose": "nous appellerons",
+            "francais_indices": [
+              2,
+              3,
+              4
+            ]
+          },
+          {
+            "arabe": "ليك",
+            "latin": "lik",
+            "mot_id": "a1-14-liya",
+            "nature": "preposition",
+            "parties": [
+              {
+                "arabe": "ل",
+                "latin": "l",
+                "nature": "preposition",
+                "role": "preposition"
+              },
+              {
+                "arabe": "يك",
+                "latin": "ik",
+                "nature": "pronom",
+                "role": "pronom"
+              }
+            ],
+            "glose": "à toi, te",
+            "francais_indices": [
+              2,
+              3,
+              4
+            ]
+          },
+          {
+            "arabe": "بسلامة",
+            "latin": "bslama",
+            "mot_id": "a1-01-bslama",
+            "nature": "expression",
+            "glose": "au revoir",
+            "francais_indices": [
+              5,
+              6
+            ]
+          }
+        ]
+      },
+      "choix": [],
+      "fin": {
+        "type": "maladroite",
+        "explication": "Driss n’a pas appris grand-chose sur toi. Parle de tes études, de ton expérience et de ce que tu sais faire."
+      }
+    }
+  ],
+  "source": {
+    "type": "modele",
+    "ref": null
+  },
+  "doute": null,
+  "review_status": "a_relire"
+}
