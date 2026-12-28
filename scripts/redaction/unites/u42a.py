@@ -166,7 +166,7 @@ tsewwelni ; تسوّلني ; verbe ; a1-10-sewwel ; t.ت.p+sewwel.سوّل.r+ni.
 tt9ebbel ; تتقبّل ; verbe ; kant9ebbel ; t.ت.p+t9ebbel.تقبّل.r ; accepter, avec « tu »
 werri ; ورّي ; verbe ; a1-10-werrini ; - ; montre
 ''')
-u.verbe('sme7','sme7','سمح',['pardonner (avec l)'],('a2-30-loisirs',0,0),([('sme3','sme7'),('sem3','sem7'),('sm3','sm7')],[('سمع','سمح')]),conj(['pardonne','pardonnes','pardonne','pardonnons','pardonnez','pardonnent'],'pardonné','pardonner'),'regulier','sentences.csv:9720',None,[
+u.verbe('sme7','sme7','سمح',['pardonner'],('a2-30-loisirs',0,0),([('sme3','sme7'),('sem3','sem7'),('sm3','sm7')],[('سمع','سمح')]),conj(['pardonne','pardonnes','pardonne','pardonnons','pardonnez','pardonnent'],'pardonné','pardonner'),'regulier','sentences.csv:9720',None,[
  "sme7{pardonne} liya, ghleTt. || 0,1Pardonne-moi,| je me suis trompé.",
  "sme7t lik. || 0,1Je te pardonne.",
  "salma sem7at lih. || Salma|1,2 lui a pardonné.",
