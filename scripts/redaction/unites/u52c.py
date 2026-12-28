@@ -85,11 +85,11 @@ u.dialogue("Le voisin du dessus","À Marrakech, un soir. Adam monte frapper chez
  ("Que propose Adam ?",["De travailler avant dix heures ou le samedi","D’appeler le syndic","De changer d’appartement"],0,"imma 9bel l3echra, wella nhar ssebt."),
  ("Que reproche Mourad à Adam ?",["De ne pas sortir sa poubelle","D’avoir cassé le tuyau","De chanter trop fort sous la douche"],2,"katghenni f ddouch. w Soutek… mjehhed bezzaf!")])
 u.texte("Le coq de Hajj Driss",[
- "f 3imartna, l7ajj driss 3endou ferrouj fou9 sTe7. || Dans| notre immeuble,| Hajj| Driss| a| un coq| sur| le toit.",
+ "f 3imartna, l7ajj driss 3endou ferrouj fou9 ssTe7. || Dans| notre immeuble,| Hajj| Driss| a| un coq| sur| le toit.",
  "koul_Sba7, m3a tlata, lferrouj kayghewwet b jjehd! || Chaque matin,| vers| trois heures,| le coq| crie|5,6 très fort !",
  "ssoukkan ma_b9awch kayne3sou, w ljara lfou9aniya bdat katbki. || Les habitants|2 ne dorment |1plus,| et| la voisine| du dessus| s’est mise| à pleurer.",
  "ssandik jme3 ljiran: « imma lferrouj, imma 7na! » || Le syndic| a réuni| les voisins :| « Soit| le coq,| soit| nous ! »",
- "de99ou 3end l7ajj, w galou lih b l7tiram: « a l7ajj, wach yemken_lik tl9a chi 7ell? » || Ils ont frappé| chez| Hajj| et|4,5 lui ont dit| avec| respect :|8,9 « Hajj,| est-ce que| tu pourrais| trouver|13,14 une solution ? »",
+ "de99ou 3end l7ajj, w galou lih b l7tiram: « a l7ajj, wach yemken_lik tl9a chi 7ell{une_solution#nom-}? » || Ils ont frappé| chez| Hajj| et|4,5 lui ont dit| avec| respect :|8,9 « Hajj,| est-ce que| tu pourrais| trouver|13,14 une solution ? »",
  "gal lihoum: « 3endkoum l7e99. ma_ghadich yt3awed. » ||0,1 Il leur a dit :|2,3 « Vous avez raison.|4,5 Cela ne se reproduira pas. »",
  "nhar jjem3a, 3reD 3la koulchi l l3cha. ||0 Le| vendredi,| il a invité|3,4 tout le monde| à| dîner.",
  "l3cha kan bnin bezzaf. w lferrouj? ma_b9ach kayghewwet… || Le dîner| était|3 très |2bon.| Et| le coq ?|7 Il ne crie |6plus…"],[

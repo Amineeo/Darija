@@ -7195,7 +7195,7 @@ Liste produite par `npm run audio:import` : ne pas la modifier à la main. Chaqu
 - `b1-52-ttifa9-exemple` : hada ttifa9 mezyan. (C’est un bon accord.)
 - `b1-52-ljar-9bel-ddar` : ljar 9bel ddar (choisis ton voisin avant ta maison (proverbe))
 - `b1-52-ljar-9bel-ddar-exemple` : kaygoulou: « ljar 9bel ddar. » (On dit : « Choisis ton voisin avant ta maison. »)
-- `b1-52-texte-p-1` : f 3imartna, l7ajj driss 3endou ferrouj fou9 sTe7. (Dans notre immeuble, Hajj Driss a un coq sur le toit.)
+- `b1-52-texte-p-1` : f 3imartna, l7ajj driss 3endou ferrouj fou9 ssTe7. (Dans notre immeuble, Hajj Driss a un coq sur le toit.)
 - `b1-52-texte-p-2` : koul Sba7, m3a tlata, lferrouj kayghewwet b jjehd! (Chaque matin, vers trois heures, le coq crie très fort !)
 - `b1-52-texte-p-3` : ssoukkan ma b9awch kayne3sou, w ljara lfou9aniya bdat katbki. (Les habitants ne dorment plus, et la voisine du dessus s’est mise à pleurer.)
 - `b1-52-texte-p-4` : ssandik jme3 ljiran: « imma lferrouj, imma 7na! » (Le syndic a réuni les voisins : « Soit le coq, soit nous ! »)

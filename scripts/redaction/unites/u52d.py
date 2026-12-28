@@ -147,7 +147,7 @@ for r,t in [
 (9768,"ma_t3awedhach. || Ne recommence pas."),
 (1100,"ma_ghan5ellich hadchi yt3awed 3awtani. || Je ne laisserai pas| cela| se reproduire| encore."),
 (9262,"5aSSna ma_nb9awch ntla9aw. || Nous devons| arrêter| de nous voir."),
-(3096,"5ellina nl9aw 7ell. || Laisse-nous| trouver| une solution."),
+(3096,"5ellina nl9aw 7ell{une_solution#nom-}. || Laisse-nous| trouver| une solution."),
 (317,"kifach kayban lik yemken n7ellou hadchi? || Comment|1,2 penses-tu| qu’on pourrait| régler| cela ?"),
 (4082,"w zid_3liha jirani jjdad fchkel. || Et| en plus,| mes |3nouveaux |2voisins| sont bizarres."),
 (348,"wa5a, 3afak tlou7 dik lmeska f zzbel. || D’accord,| s’il te plaît,| jette| ce| chewing-gum| à| la poubelle."),

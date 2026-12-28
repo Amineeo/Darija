@@ -18,6 +18,8 @@ const PORT = Number(process.env.PORT ?? 4181);
 const serveur = await preview({ base, preview: { port: PORT, strictPort: true } });
 const url = serveur.resolvedUrls?.local[0] ?? `http://localhost:${PORT}${base}`;
 const navigateur = await chromium.launch({ args: ['--use-fake-ui-for-media-stream', '--use-fake-device-for-media-stream', '--autoplay-policy=no-user-gesture-required'] });
+/** Hauteur d'une photo, en pixels de page. */
+const PHOTO_MAX = 6000;
 const TAILLE = process.env.TAILLE;
 const defauts = new Set<string>();
 const signaler = (d: string) => defauts.add(d);
@@ -86,7 +88,14 @@ async function jouer(largeur: number, hauteur: number, theme: 'light' | 'dark', 
     if (vus.has(nom)) return;
     vus.add(nom);
     await page.evaluate(() => document.fonts.ready.then(() => undefined));
-    await page.screenshot({ path: path.join(dossier, `${nom}-${largeur}-${theme === 'dark' ? 'sombre' : 'clair'}.png`), fullPage: true, timeout: 20_000 });
+    const chemin = (suite = '') => path.join(dossier, `${nom}${suite}-${largeur}-${theme === 'dark' ? 'sombre' : 'clair'}.png`);
+    const hauteur = await page.evaluate(() => document.documentElement.scrollHeight);
+    if (hauteur <= PHOTO_MAX) await page.screenshot({ path: chemin(), fullPage: true, timeout: 20_000 });
+    else {
+      // Le cahier entier dépasse ce que le navigateur sait photographier : le début et la fin ; les mesures ci-dessous portent sur tout.
+      for (const [suite, y] of [['', 0], ['-fin', hauteur - PHOTO_MAX]] as const)
+        await page.screenshot({ path: chemin(suite), fullPage: true, clip: { x: 0, y, width: largeur, height: PHOTO_MAX }, timeout: 20_000 });
+    }
     for (const d of await controler(page)) signaler(`${nom} ${largeur} › ${d}`);
   };
   const bouton = (nom: string | RegExp) => page.getByRole('button', { name: nom, exact: typeof nom === 'string' });
