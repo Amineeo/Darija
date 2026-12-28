@@ -37,6 +37,8 @@
 @media print {
   :root, :root[data-theme] { color-scheme: light; }
   html, body { background: none; }
+  /* Une section repliée s'imprime en entier. */
+  [hidden='until-found'] { display: block !important; content-visibility: visible !important; }
   .fiche, main section > * { break-inside: avoid; }
   main section > :first-child { break-after: avoid; }
 }

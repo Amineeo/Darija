@@ -1,4 +1,4 @@
-import type { ReactNode } from 'react';
+import { useEffect, useId, useLayoutEffect, useRef, type ReactNode } from 'react';
 import type { EtatUnite } from '../../domaine/parcours.ts';
 import { Bouton } from './Bouton.tsx';
 import { Icone, type NomIcone } from './Icone.tsx';
@@ -56,6 +56,44 @@ export function Encadre({ titre, children }: { titre: keyof typeof COULEURS_ENCA
       </h3>
       {children}
     </section>
+  );
+}
+
+/**
+ * Section repliable d'une longue page. Fermée, elle reste dans la page : l'impression la montre en entier,
+ * et la recherche du navigateur l'ouvre quand elle y trouve le texte.
+ */
+export function Depliant({ titre, note, ouvert, onChange, children }: { titre: string; note: string; ouvert: boolean; onChange: (ouvert: boolean) => void; children: ReactNode }) {
+  const id = useId();
+  const zone = useRef<HTMLDivElement>(null);
+  const changer = useRef(onChange);
+  useEffect(() => { changer.current = onChange; });
+  // Avant l'affichage : un cahier entier, même un instant déplié, fige un téléphone.
+  useLayoutEffect(() => {
+    const z = zone.current;
+    // React ne connaît que « hidden » vrai ou faux.
+    if (ouvert) z?.removeAttribute('hidden');
+    else z?.setAttribute('hidden', 'until-found');
+  }, [ouvert]);
+  useEffect(() => {
+    const z = zone.current;
+    const trouve = () => changer.current(true);
+    z?.addEventListener('beforematch', trouve);
+    return () => z?.removeEventListener('beforematch', trouve);
+  }, []);
+  return (
+    <div>
+      <h2 className="break-after-avoid">
+        <button type="button" aria-expanded={ouvert} aria-controls={id} onClick={() => onChange(!ouvert)} className="flex min-h-16 w-full items-center justify-between gap-3 rounded-carte bg-surface px-5 py-3 text-left active:bg-trait">
+          <span className="min-w-0">
+            <span className="block text-titre3 font-bold">{titre}</span>
+            <span className="block text-petit text-doux">{note}</span>
+          </span>
+          <span className={`shrink-0 transition-transform duration-150 print:hidden ${ouvert ? '-rotate-90' : 'rotate-90'}`}><Icone nom="suivant" /></span>
+        </button>
+      </h2>
+      <div ref={zone} id={id}><div className="space-y-5 pt-4 pb-3">{children}</div></div>
+    </div>
   );
 }
 

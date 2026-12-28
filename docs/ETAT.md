@@ -170,6 +170,8 @@
 - Calcul des exercices allégé le 27 décembre 2026, avec les unités 33 et 34 : un test dépassait 30 secondes parce que le contenu a grandi. `src/domaine/epreuves.ts` range les phrases par mot ; 18 935 exercices comparés avant et après, tous identiques ; le test passe de 25 à 9 secondes.
 - Outils de rédaction des unités rangés dans `scripts/redaction/` le 28 décembre 2026 : lire son `README.md` avant d'écrire une unité. Rejoués sur 37 et 38, ils redonnent exactement le même contenu.
 
+- « Mon cahier » découpé par unité le 28 décembre 2026, pas encore fusionné : une section repliable par unité dans Règles, Verbes et Mots, toutes fermées à l'ouverture sauf s'il n'y en a qu'une ; environ 4 500 pixels de haut au lieu de 108 000 à 340 000. Fermée, une section s'imprime en entier (texte des PDF comparé avant et après, rien de perdu) et la recherche du navigateur l'ouvre (essayé dans Chromium seulement). L'écran « Chercher » n'a pas changé. Rangement dans `src/domaine/cahier.ts`, composant `Depliant`, tests dans `tests/cahier.test.tsx`.
+
 ## Reste
 - Phase 9 seulement si l'utilisateur la demande. Contenu suivant : le niveau B1, la suite à partir de `b1-53`, pas encore demandée ; accord avant chaque fusion.
 - Plan accepté le 26 décembre 2026, deux unités à la fois, accord avant chaque fusion : 13 « Le temps qu'il fait » (sortir, tomber), 14 « Le téléphone » (appeler, envoyer), 15 « Goûts et envies » (préférer, jouer), 16 « Bilan A1 » (monter, arriver ; une vingtaine de mots nouveaux, trajet Chefchaouen-Casablanca).
@@ -181,7 +183,7 @@
 ## Points connus
 - Le parcours de l'unité 12 s'est arrêté deux fois sur un délai de 5 secondes (une photo d'écran, puis le retour à l'unité après « Terminer »), avec d'autres contrôles en parallèle ; joué seul, il passe en entier. La photo a de nouveau dépassé 5 secondes sur l'unité 14, deux parcours à la fois : `scripts/parcours.ts` lui laisse maintenant 20 secondes. Cause du second arrêt non établie : si « Terminer » reste sans effet, chercher dans `src/ecrans/Seance.tsx`.
 - Les enregistrements des unités 9 à 52 ont été comparés à leur texte par transcription automatique ; personne ne les a écoutés.
-- Dictée dans `npm run parcours`, corrigée le 28 décembre 2026 : le scénario sautait des semaines, et les révisions en retard passaient avant les dictées ; il fait maintenant une séance par jour, son activé. Il photographie le début et la fin des pages de plus de 6 000 pixels : le cahier entier fait maintenant plus de 200 000 pixels de haut et bloquait la photo. Un cahier aussi long serait à découper dans l'application.
+- Dictée dans `npm run parcours`, corrigée le 28 décembre 2026 : le scénario sautait des semaines, et les révisions en retard passaient avant les dictées ; il fait maintenant une séance par jour, son activé. Il photographie le début et la fin des pages de plus de 6 000 pixels : le cahier entier bloquait la photo avant d'être découpé par unité.
 - `/bilan-progression` enregistre ses bilans dans `docs/bilans/`, donc dans un dépôt public : demander à l'utilisateur avant le premier vrai bilan.
 - Le test de positionnement grandira avec les unités : `src/domaine/positionnement.ts` garde 15 à 25 questions jusqu'à 16 unités, vérifié par un test.
 - Source de Pages remise sur « GitHub Actions » le 26 décembre 2026. Si une exécution « pages build and deployment » réapparaît après une fusion, le réglage est à refaire : elle peut écraser l'application.

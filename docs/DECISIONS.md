@@ -612,3 +612,11 @@ Plan accepté par l'utilisateur le 27 décembre 2026.
 | `wa7ed ss9ram`, `had SSout`… : article gardé après `wa7ed`, y compris pour un adjectif pris comme nom | règle enseignée dans l'unité |
 | Sept écoutes retirées (12381, 5272, 5323, 4076, 4624, 12320, 453) | arabe standard, hors sujet, mot ambigu (`limoun`), ou texte différent du son |
 | Le parcours fait une séance par jour, son activé, jusqu'à entendre écoute, dictée et voix haute | des semaines sautées laissaient les révisions en retard repousser les dictées |
+
+## « Mon cahier » par unité
+
+| Décision | Raison |
+|---|---|
+| Une section repliable par unité ; le vocabulaire garde ses thèmes à l'intérieur | demande de l'utilisateur ; une unité récente n'a qu'un thème |
+| Sections fermées à l'ouverture ; les unités ouvertes le restent en changeant de page | la page tient en quelques écrans |
+| Contenu fermé gardé dans la page (`hidden="until-found"`), et non retiré | l'impression reste complète et la recherche du navigateur fonctionne |

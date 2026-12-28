@@ -92,7 +92,7 @@ async function jouer(largeur: number, hauteur: number, theme: 'light' | 'dark', 
     const hauteur = await page.evaluate(() => document.documentElement.scrollHeight);
     if (hauteur <= PHOTO_MAX) await page.screenshot({ path: chemin(), fullPage: true, timeout: 20_000 });
     else {
-      // Le cahier entier dépasse ce que le navigateur sait photographier : le début et la fin ; les mesures ci-dessous portent sur tout.
+      // Une page trop longue dépasse ce que le navigateur sait photographier : le début et la fin ; les mesures ci-dessous portent sur tout.
       for (const [suite, y] of [['', 0], ['-fin', hauteur - PHOTO_MAX]] as const)
         await page.screenshot({ path: chemin(suite), fullPage: true, clip: { x: 0, y, width: largeur, height: PHOTO_MAX }, timeout: 20_000 });
     }
@@ -422,6 +422,10 @@ async function jouer(largeur: number, hauteur: number, theme: 'light' | 'dark', 
   if (suivante) await ecran(`#/unite/${suivante}`, 'unite-suivante');
   await lireEtChercher();
   await ecran('#/cahier', 'cahier-regles');
+  // Le cahier est replié par unité : la dernière est ouverte pour les photos suivantes.
+  const depliant = page.locator('main h2 button[aria-expanded]').last();
+  if (await depliant.getAttribute('aria-expanded') === 'false') await depliant.click();
+  await photo('cahier-regles-ouvert');
   for (const page_ of ['Verbes', 'Mots']) {
     await page.getByText(page_, { exact: true }).click();
     await photo(`cahier-${page_.toLowerCase()}`);

@@ -62,6 +62,7 @@ Catalogue vivant : route `#/composants`. Valeurs : `src/styles/variables.css`, s
 ## Choix
 - `Segments` : une valeur parmi quelques-unes. `Pastilles` : plusieurs valeurs, chacune cochée d'un signe, jamais par la couleur seule.
 - États d'une unité sur le chemin : terminée, en cours, ouverte, verrouillée, à venir.
+- `Depliant` : section repliable d'une longue page. Le titre dit ce qu'elle contient ; fermée, elle s'imprime en entier et la recherche du navigateur l'ouvre.
 
 ## Suivi
 - `Colonnes` : une série dans le temps ; glisser le doigt lit un jour, « Voir les chiffres » donne le tableau. `Barres` : un taux par ligne, toujours écrit. Une seule couleur : la valeur ne dépend jamais d'une teinte.
