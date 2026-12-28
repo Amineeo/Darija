@@ -259,6 +259,8 @@ interface Acquis {
   formes: Segment[];
   /** Rang, dans `phrases`, de celles qui emploient chaque mot. */
   rangs: Map<string, number[]>;
+  /** Phrases enregistrées qui emploient chaque mot, dans l'ordre du contenu ; préparées à la première question sonore. */
+  audibles?: Map<string, ReturnType<typeof phrasesAudibles>>;
 }
 /** Ce que les mots connus rendent lisible. Une séance interroge des centaines d'éléments avec le même ensemble de mots. */
 const acquisParConnus = new WeakMap<ReadonlySet<string>, Acquis>();
@@ -281,13 +283,28 @@ function acquisDe(contenu: Contenu, connus: ReadonlySet<string>): Acquis {
   return acquis;
 }
 
+function audiblesDe(acquis: Acquis, connus: ReadonlySet<string>, mot_id: string): ReturnType<typeof phrasesAudibles> {
+  if (!acquis.audibles) {
+    acquis.audibles = new Map();
+    for (const paire of phrasesAudibles(acquis.contenu, connus)) {
+      for (const mot of new Set(paire[1].segments.flatMap((s) => s.mot_id ?? []))) {
+        const liste = acquis.audibles.get(mot);
+        if (liste) liste.push(paire);
+        else acquis.audibles.set(mot, [paire]);
+      }
+    }
+  }
+  return acquis.audibles.get(mot_id) ?? [];
+}
+
 /**
  * Tous les exercices possibles pour un élément, avec les seuls mots déjà présentés.
  * Les exercices sonores n'y figurent que si `jouable` est donné : il dit quel son peut être lu maintenant.
  */
 export function possibles(element: ElementRef, contenu: Contenu, connus: ReadonlySet<string>, hasard: Hasard, jouable?: (audio: string) => boolean): Possible[] {
   const sortie: Possible[] = [];
-  const { phrases, formes, rangs } = acquisDe(contenu, connus);
+  const acquis = acquisDe(contenu, connus);
+  const { phrases, formes, rangs } = acquis;
   /** Phrases qui emploient le mot demandé, dans l'ordre du contenu. */
   const siennes = (rangs.get(element.id) ?? []).flatMap((i) => { const p = phrases[i]; return p ? [p] : []; });
 
@@ -406,9 +423,9 @@ export function possibles(element: ElementRef, contenu: Contenu, connus: Readonl
     }
   }
   if (element.sorte === 'mot' && jouable) {
-    for (const [id, phrase] of phrasesAudibles(contenu, connus, jouable)) {
+    for (const [id, phrase] of audiblesDe(acquis, connus, element.id)) {
+      if (!jouable(phrase.audio)) continue;
       const cible = phrase.segments.findIndex((s) => s.mot_id === element.id);
-      if (cible < 0) continue;
       if (element.variante === 'dar_fr') traduction(id, phrase, null, phrase.audio);
       else if (phrase.segments.length <= DICTEE_MAX) {
         sortie.push({
