@@ -1,0 +1,108 @@
+from u49b import *
+F=u.fiche
+F('reciproque',["Beaucoup de verbes qui commencent par t- disent « l’un l’autre » : tla9aw, « ils se sont rencontrés » ; tzewwjou, « ils se sont mariés » ; tSal7ou, « ils se sont réconciliés ».","Deux façons de le dire. Au pluriel : karim w hajar tla9aw. Avec une seule personne, puis m3a : karim tla9a m3a hajar.","Avec un verbe sans t-, ajoute b3Diyat- et la personne : kay3awnou b3Diyathoum, « ils s’aident l’un l’autre »."],
+ "tla9aw f l5edma. || Ils se sont rencontrés| au|2 travail.",
+ "Le français ajoute « se », qui veut dire « soi-même » ou « l’un l’autre ». En darija, c’est le début du verbe, t-, qui porte ce sens.",[
+ "karim w hajar tzewwjou. || Karim| et| Hajar| se sont mariés.",
+ "karim tla9a m3a hajar f l9ahwa. || Karim| a rencontré|2,3 Hajar| au|5 café.",
+ "kaytchawfou koul_nhar. || Ils se voient| tous les jours.",
+ "7na kantchawfou merra f simana. || Nous,| nous nous voyons| une fois| par| semaine.",
+ "tSal7ou men_be3d l3ers. || Ils se sont réconciliés| après| le mariage.",
+ "nsabna kay3awnou b3Diyathoum. || Notre belle-famille| s’aide|2 les uns les autres.",
+ "wach tla9itou 9bel? || Est-ce que| vous vous êtes rencontrés| avant ?",
+ "tferr9ou, w men_be3d tSal7ou. || Ils se sont séparés,| et| ensuite| ils se sont réconciliés.",
+ "ma_kayhDrouch bezzaf, walakin kaybghiw b3Diyathoum. || Ils ne parlent pas| beaucoup,| mais| ils s’aiment|4 l’un l’autre.",
+ "tla9ina f wa7ed l3ers. || Nous nous sommes rencontrés| à|2 un |3mariage.",
+ "bghaw ytzewwjou f SSif. || Ils veulent| se marier| en| été.",
+ "fin tla9iti m3aha? || Où|1,2 l’as-tu rencontrée ?"],
+ "karim tla9aw hajar. || Karim| a rencontré| Hajar.","Une seule personne agit : tla9a, au singulier, puis m3a : karim tla9a m3a hajar.",
+ "« Se marier avec » : tzewwej b, ou tzewwej m3a. mzewwej b wa7ed lmou7amiya : « marié à une avocate ».",[
+ ('accord',"karim tla9aw m3a hajar","Le verbe suit « Karim », au singulier : tla9a."),
+ ('vocabulaire',"karim tla9a hajar","Il manque m3a : karim tla9a m3a hajar."),
+ ('affixe',"karim w hajar zewwjou, pour « se sont mariés »","Sans t-, zewwej veut dire « marier quelqu’un ». « Se marier » : tzewwjou.")])
+F('pendant-que',["Pour décrire deux actions en même temps : w, puis la personne, puis le présent. d5lat l3rousa w nnas kayghenniw, « la mariée est entrée pendant que les gens chantaient ».","Le deuxième verbe reste au présent, même dans une histoire au passé.","Si c’est la même personne, garde le petit mot : jat w hiya katD7ek, « elle est venue en riant »."],
+ "d5lat l3rousa w nnas kayghenniw. || 1La mariée |0est entrée| pendant que| les gens| chantaient.",
+ "Le français change de temps : « est entrée… chantaient ». Le darija garde le présent après w : kayghenniw.",[
+ "hezzou l3ris w jjew9 kayl3eb. || Ils ont soulevé| le marié| pendant que| l’orchestre| jouait.",
+ "jat w hiya katD7ek. || Elle est venue|1,2,3 en riant.",
+ "wSelna w nnas kaychT7ou. || Nous sommes arrivés| pendant que| les gens| dansaient.",
+ "klit w ana wa9ef. || J’ai mangé|1,2,3 debout.",
+ "3eyyeT liya w ana na3es. ||0,1 Il m’a appelé| pendant que| je| dormais.",
+ "d5el karim w houwa mtwetter. ||1 Karim |0est entré|2,3,4 tout tendu.",
+ "bdaw kayaklou w 7na mazal ma_wSelna. || Ils ont commencé| à manger| alors que| nous,|5 nous n’étions pas |4encore |5arrivés.",
+ "katghenni w hiya katTiyyeb. || Elle chante|1,2,3 en cuisinant.",
+ "ja l3cha w 7na chb3anin! || 1Le dîner |0est arrivé| alors que| nous| n’avions plus faim !",
+ "nneggafa katbeddel l l3rousa w nnas kayaklou. || La neggafa| change la tenue| de| la mariée| pendant que| les gens| mangent.",
+ "chafha w hiya katchTe7. || Il l’a vue| pendant| qu’elle| dansait.",
+ "ma_thDerch w nta katakoul! || Ne parle pas| pendant| que tu| manges !"],
+ "d5lat l3rousa w nnas ghennaw. || 1La mariée |0est entrée| et| les gens| ont chanté.","Avec le passé, les deux actions se suivent : elle entre, puis ils chantent. Pour « pendant que », garde le présent : w nnas kayghenniw.",
+ "Avec un adjectif, même construction, sans verbe : ja w houwa 3eyyan, « il est venu fatigué ».",[
+ ('temps',"d5lat w nnas ghennaw, pour « pendant qu’ils chantaient »","Garde le présent après w : w nnas kayghenniw."),
+ ('ordre',"jat w katD7ek hiya","La personne vient juste après w : w hiya katD7ek."),
+ ('personne',"klit w houwa wa9ef, pour « j’ai mangé debout »","« Moi » : w ana wa9ef.")])
+F('des-que',["Pour une histoire : ghir, puis le passé. ghir d5lat l3rousa, nnas w9fou, « dès que la mariée est entrée, les gens se sont levés ».","Pour ce qui va arriver : ghir, puis la forme courte. ghir nsali, n3eyyeT lik, « dès que je finis, je t’appelle ».","Devant un nom, ghir garde son sens de « seulement » : ghir{seulement#adverbe} l3a2ila, « seulement la famille »."],
+ "ghir wSelna, bda l3ers. || À peine| sommes-nous arrivés|3 que le mariage |2a commencé.",
+ "« Dès que je finirai » : le français met le futur. Le darija met la forme courte, sans ghadi : ghir nsali.",[
+ "ghir d5lat l3rousa, nnas w9fou. || Dès que|2 la mariée |1est entrée,| les gens| se sont levés.",
+ "ghir chafha, 3ejbatou. || Dès qu’|il l’a vue,| elle lui a plu.",
+ "ghir nsali, n3eyyeT lik. || Dès que| je finis,|2,3 je t’appelle.",
+ "ghir ysaliw, naklou. || Dès qu’|ils finissent,| nous mangeons.",
+ "ghir sme3na jjew9, chTe7na. || Dès que| nous avons entendu| l’orchestre,| nous avons dansé.",
+ "ghir gelsou, bdaw kayaklou. || À peine| assis,| ils ont commencé| à manger.",
+ "ghir twSel, 3eyyeT liya. || Dès que| tu arrives,|2,3 appelle-moi.",
+ "ghir tla9aw, tzewwjou! || À peine| se sont-ils rencontrés| qu’ils se sont mariés !",
+ "ghir yji l3ris, nebdaw. || Dès que|2 le marié |1arrive,| nous commençons.",
+ "ghir d5elt, 3Tawni l7elwa. || À peine| suis-je entré| qu’ils m’ont donné| des gâteaux.",
+ "lyoum ghir{seulement#adverbe} l3a2ila. || Aujourd’hui,| seulement| la famille.",
+ "ghir nl9a l5atem, ngoul lik. || Dès que| je trouve| la bague,|3,4 je te le dis."],
+ "ghir ghadi_nsali, n3eyyeT lik. || Dès que| je vais finir,|2,3 je t’appelle.","Après ghir, pas de ghadi : ghir nsali.",
+ "melli convient aussi, mais il dit simplement « quand ». ghir insiste : juste après, tout de suite.",[
+ ('temps',"ghir ghadi nsali, n3eyyeT lik","Forme courte après ghir : ghir nsali."),
+ ('vocabulaire',"ghir l3rousa d5lat, pour « dès que la mariée est entrée »","ghir devant un nom veut dire « seulement ». Mets le verbe d’abord : ghir d5lat l3rousa."),
+ ('personne',"ghir nsali, pour « dès qu’il finit »","« Il » : ghir ysali.")])
+u.dialogue("Le mariage de Karim et Hajar","À Marrakech, un samedi soir. Adam arrive à la salle des fêtes. Salma est déjà là. Karim épouse Hajar.",[
+ "Salma : mer7ba bik a adam! jiti bekri! || 0,1Bienvenue|2,3 Adam !| Tu es venu| tôt !",
+ "Adam : galou liya l3ers f ttmenya. fin houma nnas? ||0,1 On m’a dit|2 que le mariage| est à| huit heures.| Où| sont| les gens ?",
+ "Salma : hhh! ttmenya hiya l3echra! daba, ghir{seulement#adverbe} l3a2ila. || Ha ha !| Huit heures,| c’est| dix heures !| Pour l’instant,| seulement| la famille.",
+ "Adam : w karim w hajar, wach Safi tzewwjou? || Et| Karim| et| Hajar,| est-ce qu’|5,6ils sont déjà mariés ?",
+ "Salma : iyeh, mchaw 3end l3doul ssimana_lli_fatet. lyoum ghir{seulement#adverbe} lfer7a! || Oui,| ils sont allés| chez| les adouls| la semaine dernière.| Aujourd’hui,| c’est seulement| la joie !",
+ "Adam : w chkoun hadik lli m3a hajar? || Et| qui est|2 cette femme| qui est| avec| Hajar ?",
+ "Salma : hadik nneggafa. hiya lli katlebbesha. || C’est| la neggafa.| C’est elle| qui| l’habille.",
+ "Adam : w ch7al men tekchiTa 3endha? || Et| combien|2 de| takchitas| a-t-elle ?",
+ "Salma : 5emsa! daba labsa l7emra, w men_be3d lbiDa. || Cinq !| Maintenant,| elle porte| la rouge,| et| ensuite| la blanche.",
+ "Adam : choufi! hezzou karim f l3emmariya w houwa kayD7ek! || Regarde !| Ils ont soulevé| Karim| dans| l’amariya|5,6,7 et il rit !",
+ "Salma : sme3 zzgharit! w jjew9 kayl3eb! || Écoute| les youyous !| Et| l’orchestre| qui joue !",
+ "Adam : w ila Ta7? || Et| s’|il tombe ?",
+ "Salma : ma_t5afch! ghir ysaliw, kayn l3cha. || N’aie pas peur !| Dès qu’|ils finissent,| il y a| le dîner.",
+ "Adam : l3cha? f lwe7da d llil? ana klit 3echra d l7elwat! || Le dîner ?|1,2 À une heure| du| matin ?| Moi,| j’ai mangé| dix|8,9 gâteaux !",
+ "Salma : hhh! ttriTour mazal ma_bda! kayn ddjaj w l7em. || Ha ha !| Le traiteur|3 n’a pas |2encore |3commencé !| Il y a| du poulet| et| de la viande.",
+ "Adam : nari, kerchi! a salma, kifach tla9aw, houma bjouj? || Oh là là,| mon ventre !|2,3 Salma,| comment| se sont-ils rencontrés,|6,7 tous les deux ?",
+ "Salma : tla9aw f l9ahwa. ghir chafha, 3ejbatou! || Ils se sont rencontrés| au|2 café.| Dès qu’|il l’a vue,| elle lui a plu !",
+ "Adam : 3a9el! w fin ghadi_ydewzou chher_l3sel? || Je m’en souviens !| Et| où| vont-ils passer| leur lune de miel ?",
+ "Salma : f chefchawen. w nta a adam, imta nfer7ou bik? || À| Chefchaouen.| Et| toi,|4,5 Adam,| quand|7,8 fêterons-nous ton mariage ?",
+ "Adam : ana? ghir nsali ddjaj, nfekker! || Moi ?| Dès que| je finis| le poulet,| j’y réfléchis !"],[
+ ("Pourquoi Adam est-il seul en arrivant ?",["Il s’est trompé de salle","Les invités arrivent bien plus tard que l’heure annoncée","Le mariage est annulé"],1,"ttmenya hiya l3echra! daba, ghir{seulement#adverbe} l3a2ila."),
+ ("Qui habille Hajar ?",["La neggafa","Salma","Sa mère"],0,"hadik nneggafa. hiya lli katlebbesha."),
+ ("Quand vient le dîner ?",["À huit heures","Avant l’arrivée d’Adam","Dès que les porteurs ont fini, vers une heure du matin"],2,"ghir ysaliw, kayn l3cha.")])
+u.texte("Le mariage sans lumière",[
+ "l3am_lli_fat, 7Dert l l3ers d 5ti f l3roubiya. || L’an dernier,| j’ai assisté| au| mariage| de| ma sœur| à| la campagne.",
+ "l9a3a kanet 3amra, w jjew9 kan kayl3eb mezyan. || La salle| était| pleine,| et| l’orchestre|5,6 jouait| bien.",
+ "ghir d5lat l3rousa, mcha_DDou! || Dès que|2 la mariée |1est entrée,| il y a eu une panne de courant !",
+ "jjew9 sket, w nnas bdaw kayghewwtou. || L’orchestre| s’est tu,| et| les gens| se sont mis| à crier.",
+ "mama galt w hiya katbki: « 5ser l3ers! » || Ma mère| a dit|2,3,4 en pleurant :|6 « Le mariage |5est gâché ! »",
+ "walakin jeddati hezzat TTbel, w bdat katghenni. || Mais| ma grand-mère| a pris| le tambour| et| s’est mise| à chanter.",
+ "nnas ch3lou chchem3, w chT7ou 7ettal SSba7. || Les gens| ont allumé| des bougies| et| ont dansé| jusqu’au| matin.",
+ "daba, koulchi{tout_le_monde} 3a9el 3la had l3ers. || Aujourd’hui,| tout le monde| se souvient| de| ce| mariage.",
+ "5ti dima katgoul: « kan 3ers malaki: bla Dou, w bla jew9! » || Ma sœur|2 dit |1toujours :| « C’était| un mariage| royal :| sans| lumière| et| sans| orchestre ! »"],[
+ ("Que se passe-t-il quand la mariée entre ?",["La grand-mère tombe","L’électricité se coupe","L’orchestre arrive"],1,"ghir d5lat l3rousa, mcha DDou!"),
+ ("Que fait la grand-mère ?",["Elle prend le tambour et chante","Elle rentre chez elle","Elle pleure"],0,"jeddati hezzat TTbel, w bdat katghenni."),
+ ("Que pense la sœur de son mariage ?",["Elle veut le refaire","Il était gâché","Il était royal"],2,"kan 3ers malaki: bla Dou, w bla jew9!")])
+u.situation("Raconte la fête","Hier, tu étais au mariage d’un ami. Ce matin, ta voisine veut tout savoir. Raconte-lui.","Ta voisine",[
+ ('debut',"mbarek_mes3oud l Sa7bek! kidaz l3ers? || Félicitations| à| ton ami !|3 Comment s’est passé| le mariage ?",[("daz mezyan bezzaf! chTe7na 7ettal SSba7. || 0Ça s’est |2très |1bien |0passé !| Nous avons dansé| jusqu’au| matin.",'quoi'),("mezyan. || Bien.",'aide')],None),
+ ('aide',"ghir{seulement#adverbe} mezyan? goul liya chi_7aja 5ra! || Seulement| bien ?|2,3 Dis-moi|5 autre |4chose !",[("kan wa7ed jjew9 mezyan, w nnas chT7ou bezzaf. || Il y avait|1,2 un orchestre| excellent,| et| les gens|6 ont |7beaucoup |6dansé.",'quoi'),("walou. ana 3eyyan. || Rien.| Je| suis fatigué.",'fin-courte')],None),
+ ('quoi',"zwin! w l3rousa, chnou kanet labsa? || C’est beau !| Et| la mariée,| que|4,5 portait-elle ?",[("kanet labsa tekchiTa biDa, w ghir d5lat, nnas w9fou. ||0,1 Elle portait| une takchita| blanche,| et| dès qu’|elle est entrée,| les gens| se sont levés.",'suite'),("keswa. || Une robe.",'fin-courte')],None),
+ ('suite',"tbarkellah! w kifach tla9aw, houma bjouj? || Quelle merveille !| Et| comment| se sont-ils rencontrés,|4,5 tous les deux ?",[("tla9aw f l5edma. ghir chafha, 3ejbatou! || Ils se sont rencontrés| au|2 travail.| Dès qu’|il l’a vue,| elle lui a plu !",'fin-ok'),("ma_3reftch, walakin kaybghiw b3Diyathoum bezzaf. || Je ne sais pas,| mais|2,3 ils s’aiment| beaucoup.",'fin-ok')],None),
+ ('fin-ok',"llah ykemmel b_l5ir! w nta, imta nfer7ou bik? || Que Dieu| mène cela| à bien !| Et| toi,| quand|6,7 fêterons-nous ton mariage ?",[],('reussie',"Tu as raconté la fête, décrit la mariée et dit comment ils se sont rencontrés.")),
+ ('fin-courte',"iwa, sir n3es! w 3awed liya men_be3d. || Eh bien,| va| dormir !| Et| tu me raconteras|5 tout| plus tard.",[],('maladroite',"Donne des détails : la musique, les tenues, les invités. Commence par ghir d5lat l3rousa…"))])
+u.unite([('Adam',"l’apprenant, qui arrive à l’heure et mange trop de gâteaux"),('Salma',"une amie qui connaît tous les usages de la fête"),('Karim',"le marié, porté dans l’amariya"),('Hajar',"la mariée aux cinq tenues")],"Suivre un mariage",
+ "Un mariage marocain dure souvent toute la nuit. L’heure de l’invitation est rarement l’heure du début : renseigne-toi auprès d’un proche. Les invités s’habillent bien ; les femmes portent souvent un caftan ou une takchita. On offre un cadeau ou de l’argent, dans une enveloppe. Les usages varient selon les régions et les familles : à la campagne, sous une tente ou à la maison, la fête peut être toute simple. Aux mariés et à leurs parents, dis : mbarek mes3oud, ou llah ykemmel b l5ir.")

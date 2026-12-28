@@ -1,0 +1,1184 @@
+{
+  "id": "b1-50-situation",
+  "titre": "Invité à rompre le jeûne",
+  "mission": "Pendant le ramadan, ta collègue marocaine t’invite chez elle ce soir. Accepte, demande l’heure et propose d’apporter quelque chose.",
+  "depart": "debut",
+  "noeuds": [
+    {
+      "id": "debut",
+      "personnage": "Ta collègue",
+      "replique": {
+        "arabe": "اليوم أجي تفطر معانا!",
+        "latin": "lyoum aji tfTer m3ana!",
+        "francais": "Aujourd’hui, viens rompre le jeûne avec nous !",
+        "audio": null,
+        "segments": [
+          {
+            "arabe": "اليوم",
+            "latin": "lyoum",
+            "mot_id": "a1-06-lyoum",
+            "nature": "adverbe",
+            "glose": "aujourd’hui",
+            "francais_indices": [
+              0
+            ]
+          },
+          {
+            "arabe": "أجي",
+            "latin": "aji",
+            "mot_id": "a1-05-ja",
+            "nature": "verbe",
+            "parties": [
+              {
+                "arabe": "أجي",
+                "latin": "aji",
+                "role": "radical"
+              }
+            ],
+            "glose": "viens",
+            "francais_indices": [
+              1
+            ]
+          },
+          {
+            "arabe": "تفطر",
+            "latin": "tfTer",
+            "mot_id": "a1-08-fter",
+            "nature": "verbe",
+            "parties": [
+              {
+                "arabe": "ت",
+                "latin": "t",
+                "role": "prefixe"
+              },
+              {
+                "arabe": "فطر",
+                "latin": "fTer",
+                "role": "radical"
+              }
+            ],
+            "glose": "prendre le petit-déjeuner, avec « tu »",
+            "francais_indices": [
+              2,
+              3,
+              4
+            ]
+          },
+          {
+            "arabe": "معانا",
+            "latin": "m3ana",
+            "mot_id": "a1-02-m3a",
+            "nature": "preposition",
+            "parties": [
+              {
+                "arabe": "معا",
+                "latin": "m3a",
+                "nature": "preposition",
+                "role": "radical"
+              },
+              {
+                "arabe": "نا",
+                "latin": "na",
+                "nature": "pronom",
+                "role": "pronom"
+              }
+            ],
+            "glose": "avec nous",
+            "francais_indices": [
+              5,
+              6
+            ]
+          }
+        ]
+      },
+      "choix": [
+        {
+          "phrase": {
+            "arabe": "شكرا بزاف! معاياش نجي؟",
+            "latin": "choukran bezzaf! m3ayach nji?",
+            "francais": "Merci beaucoup ! À quelle heure je viens ?",
+            "audio": null,
+            "segments": [
+              {
+                "arabe": "شكرا",
+                "latin": "choukran",
+                "mot_id": "a1-01-choukran",
+                "nature": "expression",
+                "glose": "merci",
+                "francais_indices": [
+                  0
+                ]
+              },
+              {
+                "arabe": "بزاف",
+                "latin": "bezzaf",
+                "mot_id": "a1-03-bezzaf",
+                "nature": "adverbe",
+                "glose": "beaucoup, très",
+                "francais_indices": [
+                  1
+                ]
+              },
+              {
+                "arabe": "معاياش",
+                "latin": "m3ayach",
+                "mot_id": "b1-46-m3ayach",
+                "nature": "interrogatif",
+                "glose": "à quelle heure",
+                "francais_indices": [
+                  2,
+                  3,
+                  4
+                ]
+              },
+              {
+                "arabe": "نجي",
+                "latin": "nji",
+                "mot_id": "a1-05-ja",
+                "nature": "verbe",
+                "parties": [
+                  {
+                    "arabe": "ن",
+                    "latin": "n",
+                    "role": "prefixe"
+                  },
+                  {
+                    "arabe": "جي",
+                    "latin": "ji",
+                    "role": "radical"
+                  }
+                ],
+                "glose": "venir, avec « je »",
+                "francais_indices": [
+                  5,
+                  6
+                ]
+              }
+            ]
+          },
+          "suivant": "heure"
+        },
+        {
+          "phrase": {
+            "arabe": "أنا ماشي صايم.",
+            "latin": "ana machi Sayem.",
+            "francais": "Je ne jeûne pas.",
+            "audio": null,
+            "segments": [
+              {
+                "arabe": "أنا",
+                "latin": "ana",
+                "mot_id": "a1-01-ana",
+                "nature": "pronom",
+                "glose": "moi, je",
+                "francais_indices": [
+                  0
+                ]
+              },
+              {
+                "arabe": "ماشي",
+                "latin": "machi",
+                "mot_id": "a1-01-machi",
+                "nature": "negation",
+                "glose": "ne… pas",
+                "francais_indices": [
+                  1,
+                  2,
+                  3
+                ]
+              },
+              {
+                "arabe": "صايم",
+                "latin": "Sayem",
+                "mot_id": "b1-50-sam",
+                "nature": "adjectif",
+                "glose": "qui jeûne",
+                "francais_indices": [
+                  1,
+                  2,
+                  3
+                ]
+              }
+            ]
+          },
+          "suivant": "aide"
+        }
+      ],
+      "fin": null
+    },
+    {
+      "id": "aide",
+      "personnage": "Ta collègue",
+      "replique": {
+        "arabe": "ماشي مشكل! الفطور ل كولشي.",
+        "latin": "machi mouchkil! lfTour l koulchi.",
+        "francais": "Ce n’est pas grave ! Le repas du soir est pour tout le monde.",
+        "audio": null,
+        "segments": [
+          {
+            "arabe": "ماشي",
+            "latin": "machi",
+            "mot_id": "a1-01-machi",
+            "nature": "negation",
+            "glose": "ne… pas",
+            "francais_indices": [
+              0,
+              1,
+              2
+            ]
+          },
+          {
+            "arabe": "مشكل",
+            "latin": "mouchkil",
+            "mot_id": "a1-14-mouchkil",
+            "nature": "nom",
+            "glose": "problème",
+            "francais_indices": [
+              3,
+              4
+            ]
+          },
+          {
+            "arabe": "الفطور",
+            "latin": "lfTour",
+            "mot_id": "a1-08-ftour",
+            "nature": "nom",
+            "parties": [
+              {
+                "arabe": "ال",
+                "latin": "l",
+                "role": "article"
+              },
+              {
+                "arabe": "فطور",
+                "latin": "fTour",
+                "role": "radical"
+              }
+            ],
+            "glose": "le petit-déjeuner",
+            "francais_indices": [
+              5,
+              6,
+              7,
+              8
+            ]
+          },
+          {
+            "arabe": "ل",
+            "latin": "l",
+            "mot_id": null,
+            "nature": "preposition",
+            "glose": "à",
+            "francais_indices": [
+              9,
+              10
+            ]
+          },
+          {
+            "arabe": "كولشي",
+            "latin": "koulchi",
+            "mot_id": "a1-07-koulchi",
+            "nature": "pronom",
+            "glose": "tout le monde",
+            "francais_indices": [
+              11,
+              12,
+              13
+            ]
+          }
+        ]
+      },
+      "choix": [
+        {
+          "phrase": {
+            "arabe": "واخا، شكرا! معاياش نجي؟",
+            "latin": "wa5a, choukran! m3ayach nji?",
+            "francais": "D’accord, merci ! À quelle heure je viens ?",
+            "audio": null,
+            "segments": [
+              {
+                "arabe": "واخا",
+                "latin": "wa5a",
+                "mot_id": "a1-03-wa5a",
+                "nature": "expression",
+                "glose": "d’accord",
+                "francais_indices": [
+                  0,
+                  1
+                ]
+              },
+              {
+                "arabe": "شكرا",
+                "latin": "choukran",
+                "mot_id": "a1-01-choukran",
+                "nature": "expression",
+                "glose": "merci",
+                "francais_indices": [
+                  2
+                ]
+              },
+              {
+                "arabe": "معاياش",
+                "latin": "m3ayach",
+                "mot_id": "b1-46-m3ayach",
+                "nature": "interrogatif",
+                "glose": "à quelle heure",
+                "francais_indices": [
+                  3,
+                  4,
+                  5
+                ]
+              },
+              {
+                "arabe": "نجي",
+                "latin": "nji",
+                "mot_id": "a1-05-ja",
+                "nature": "verbe",
+                "parties": [
+                  {
+                    "arabe": "ن",
+                    "latin": "n",
+                    "role": "prefixe"
+                  },
+                  {
+                    "arabe": "جي",
+                    "latin": "ji",
+                    "role": "radical"
+                  }
+                ],
+                "glose": "venir, avec « je »",
+                "francais_indices": [
+                  6,
+                  7
+                ]
+              }
+            ]
+          },
+          "suivant": "heure"
+        },
+        {
+          "phrase": {
+            "arabe": "لا، شكرا.",
+            "latin": "la, choukran.",
+            "francais": "Non, merci.",
+            "audio": null,
+            "segments": [
+              {
+                "arabe": "لا",
+                "latin": "la",
+                "mot_id": null,
+                "nature": "adverbe",
+                "glose": "non",
+                "francais_indices": [
+                  0
+                ]
+              },
+              {
+                "arabe": "شكرا",
+                "latin": "choukran",
+                "mot_id": "a1-01-choukran",
+                "nature": "expression",
+                "glose": "merci",
+                "francais_indices": [
+                  1
+                ]
+              }
+            ]
+          },
+          "suivant": "fin-courte"
+        }
+      ],
+      "fin": null
+    },
+    {
+      "id": "heure",
+      "personnage": "Ta collègue",
+      "replique": {
+        "arabe": "أجي قبل ما يدّن، مع الستة.",
+        "latin": "aji 9bel ma yedden, m3a ssetta.",
+        "francais": "Viens avant l’appel à la prière, vers six heures.",
+        "audio": null,
+        "segments": [
+          {
+            "arabe": "أجي",
+            "latin": "aji",
+            "mot_id": "a1-05-ja",
+            "nature": "verbe",
+            "parties": [
+              {
+                "arabe": "أجي",
+                "latin": "aji",
+                "role": "radical"
+              }
+            ],
+            "glose": "viens",
+            "francais_indices": [
+              0
+            ]
+          },
+          {
+            "arabe": "قبل ما",
+            "latin": "9bel ma",
+            "mot_id": "a1-12-9bel",
+            "nature": "connecteur",
+            "glose": "avant de",
+            "francais_indices": [
+              1
+            ]
+          },
+          {
+            "arabe": "يدّن",
+            "latin": "yedden",
+            "mot_id": null,
+            "nature": "verbe",
+            "parties": [
+              {
+                "latin": "y",
+                "arabe": "ي",
+                "role": "prefixe"
+              },
+              {
+                "latin": "edden",
+                "arabe": "دّن",
+                "role": "radical"
+              }
+            ],
+            "glose": "qu’il appelle à la prière",
+            "francais_indices": [
+              2,
+              3,
+              4,
+              5,
+              6
+            ]
+          },
+          {
+            "arabe": "مع",
+            "latin": "m3a",
+            "mot_id": "a1-02-m3a",
+            "nature": "preposition",
+            "glose": "avec",
+            "francais_indices": [
+              7
+            ]
+          },
+          {
+            "arabe": "الستة",
+            "latin": "ssetta",
+            "mot_id": "a1-04-setta",
+            "nature": "nombre",
+            "parties": [
+              {
+                "latin": "s",
+                "arabe": "ال",
+                "role": "article",
+                "nature": "article"
+              },
+              {
+                "latin": "setta",
+                "arabe": "ستة",
+                "role": "radical"
+              }
+            ],
+            "glose": "six heures",
+            "francais_indices": [
+              8,
+              9
+            ]
+          }
+        ]
+      },
+      "choix": [
+        {
+          "phrase": {
+            "arabe": "واخا! واش نجيب معايا شي حاجة؟",
+            "latin": "wa5a! wach njib m3aya chi 7aja?",
+            "francais": "D’accord ! Est-ce que j’apporte avec moi quelque chose ?",
+            "audio": null,
+            "segments": [
+              {
+                "arabe": "واخا",
+                "latin": "wa5a",
+                "mot_id": "a1-03-wa5a",
+                "nature": "expression",
+                "glose": "d’accord",
+                "francais_indices": [
+                  0,
+                  1
+                ]
+              },
+              {
+                "arabe": "واش",
+                "latin": "wach",
+                "mot_id": "a1-01-wach",
+                "nature": "interrogatif",
+                "glose": "est-ce que",
+                "francais_indices": [
+                  2,
+                  3
+                ]
+              },
+              {
+                "arabe": "نجيب",
+                "latin": "njib",
+                "mot_id": "a2-17-jab",
+                "nature": "verbe",
+                "parties": [
+                  {
+                    "arabe": "ن",
+                    "latin": "n",
+                    "role": "prefixe"
+                  },
+                  {
+                    "arabe": "جيب",
+                    "latin": "jib",
+                    "role": "radical"
+                  }
+                ],
+                "glose": "apporter, avec « je »",
+                "francais_indices": [
+                  4,
+                  5
+                ]
+              },
+              {
+                "arabe": "معايا",
+                "latin": "m3aya",
+                "mot_id": "a1-02-m3a",
+                "nature": "preposition",
+                "parties": [
+                  {
+                    "arabe": "معا",
+                    "latin": "m3a",
+                    "nature": "preposition",
+                    "role": "radical"
+                  },
+                  {
+                    "arabe": "يا",
+                    "latin": "ya",
+                    "nature": "pronom",
+                    "role": "pronom"
+                  }
+                ],
+                "glose": "avec moi",
+                "francais_indices": [
+                  6,
+                  7
+                ]
+              },
+              {
+                "arabe": "شي حاجة",
+                "latin": "chi 7aja",
+                "mot_id": "a1-03-chi-7aja",
+                "nature": "expression",
+                "glose": "quelque chose",
+                "francais_indices": [
+                  8,
+                  9
+                ]
+              }
+            ]
+          },
+          "suivant": "apporter"
+        },
+        {
+          "phrase": {
+            "arabe": "مع الستة؟ فيا الجوع من دابا!",
+            "latin": "m3a ssetta? fiya jjou3 men daba!",
+            "francais": "Vers six heures ? J’ai faim dès maintenant !",
+            "audio": null,
+            "segments": [
+              {
+                "arabe": "مع",
+                "latin": "m3a",
+                "mot_id": "a1-02-m3a",
+                "nature": "preposition",
+                "glose": "avec",
+                "francais_indices": [
+                  0
+                ]
+              },
+              {
+                "arabe": "الستة",
+                "latin": "ssetta",
+                "mot_id": "a1-04-setta",
+                "nature": "nombre",
+                "parties": [
+                  {
+                    "latin": "s",
+                    "arabe": "ال",
+                    "role": "article",
+                    "nature": "article"
+                  },
+                  {
+                    "latin": "setta",
+                    "arabe": "ستة",
+                    "role": "radical"
+                  }
+                ],
+                "glose": "six heures",
+                "francais_indices": [
+                  1,
+                  2
+                ]
+              },
+              {
+                "arabe": "فيا",
+                "latin": "fiya",
+                "mot_id": "a1-01-f",
+                "nature": "preposition",
+                "parties": [
+                  {
+                    "arabe": "ف",
+                    "latin": "f",
+                    "nature": "preposition",
+                    "role": "preposition"
+                  },
+                  {
+                    "arabe": "يا",
+                    "latin": "iya",
+                    "nature": "pronom",
+                    "role": "pronom"
+                  }
+                ],
+                "glose": "en moi : j’ai",
+                "francais_indices": [
+                  3,
+                  4,
+                  5
+                ]
+              },
+              {
+                "arabe": "الجوع",
+                "latin": "jjou3",
+                "mot_id": "b1-50-jou3",
+                "nature": "nom",
+                "parties": [
+                  {
+                    "latin": "j",
+                    "arabe": "ال",
+                    "role": "article",
+                    "nature": "article"
+                  },
+                  {
+                    "latin": "jou3",
+                    "arabe": "جوع",
+                    "role": "radical"
+                  }
+                ],
+                "glose": "la faim",
+                "francais_indices": [
+                  3,
+                  4,
+                  5
+                ]
+              },
+              {
+                "arabe": "من",
+                "latin": "men",
+                "mot_id": "a1-01-men",
+                "nature": "preposition",
+                "glose": "de",
+                "francais_indices": [
+                  6
+                ]
+              },
+              {
+                "arabe": "دابا",
+                "latin": "daba",
+                "mot_id": "a1-02-daba",
+                "nature": "adverbe",
+                "glose": "maintenant",
+                "francais_indices": [
+                  7
+                ]
+              }
+            ]
+          },
+          "suivant": "apporter"
+        }
+      ],
+      "fin": null
+    },
+    {
+      "id": "apporter",
+      "personnage": "Ta collègue",
+      "replique": {
+        "arabe": "جيب غير راسك! و إلا بغيتي، شي حلوة.",
+        "latin": "jib ghir rasek! w ila bghiti, chi 7elwa.",
+        "francais": "Ta présence suffit ! Et si tu veux, un gâteau.",
+        "audio": null,
+        "segments": [
+          {
+            "arabe": "جيب",
+            "latin": "jib",
+            "mot_id": "a2-17-jab",
+            "nature": "verbe",
+            "parties": [
+              {
+                "arabe": "جيب",
+                "latin": "jib",
+                "role": "radical"
+              }
+            ],
+            "glose": "apporter, ordre",
+            "francais_indices": [
+              0,
+              1,
+              2
+            ]
+          },
+          {
+            "arabe": "غير",
+            "latin": "ghir",
+            "mot_id": "a1-04-ghir",
+            "nature": "adverbe",
+            "glose": "seulement",
+            "francais_indices": [
+              0,
+              1,
+              2
+            ]
+          },
+          {
+            "arabe": "راسك",
+            "latin": "rasek",
+            "mot_id": "a1-09-ras",
+            "nature": "nom",
+            "parties": [
+              {
+                "arabe": "راس",
+                "latin": "ras",
+                "role": "radical"
+              },
+              {
+                "arabe": "ك",
+                "latin": "ek",
+                "nature": "pronom",
+                "role": "pronom"
+              }
+            ],
+            "glose": "ta tête",
+            "francais_indices": [
+              0,
+              1,
+              2
+            ]
+          },
+          {
+            "arabe": "و",
+            "latin": "w",
+            "mot_id": "a1-01-w",
+            "nature": "connecteur",
+            "glose": "et",
+            "francais_indices": [
+              3
+            ]
+          },
+          {
+            "arabe": "إلا",
+            "latin": "ila",
+            "mot_id": "a1-13-ila",
+            "nature": "connecteur",
+            "glose": "si",
+            "francais_indices": [
+              4
+            ]
+          },
+          {
+            "arabe": "بغيتي",
+            "latin": "bghiti",
+            "mot_id": "a1-03-bgha",
+            "nature": "verbe",
+            "parties": [
+              {
+                "arabe": "بغي",
+                "latin": "bghi",
+                "role": "radical"
+              },
+              {
+                "arabe": "تي",
+                "latin": "ti",
+                "role": "suffixe"
+              }
+            ],
+            "glose": "tu veux",
+            "francais_indices": [
+              5,
+              6
+            ]
+          },
+          {
+            "arabe": "شي",
+            "latin": "chi",
+            "mot_id": null,
+            "nature": "article",
+            "glose": "un certain, du",
+            "francais_indices": [
+              7
+            ]
+          },
+          {
+            "arabe": "حلوة",
+            "latin": "7elwa",
+            "mot_id": "a1-03-7elwa",
+            "nature": "nom",
+            "glose": "gâteau",
+            "francais_indices": [
+              8
+            ]
+          }
+        ]
+      },
+      "choix": [
+        {
+          "phrase": {
+            "arabe": "غادي نجيب شبّاكية. شكرا على العراضة!",
+            "latin": "ghadi njib chebbakiya. choukran 3la l3raDa!",
+            "francais": "Je vais apporter de la chebakia. Merci pour l’invitation !",
+            "audio": null,
+            "segments": [
+              {
+                "arabe": "غادي نجيب",
+                "latin": "ghadi njib",
+                "mot_id": "a2-17-jab",
+                "nature": "verbe",
+                "glose": "je vais apporter",
+                "francais_indices": [
+                  0,
+                  1,
+                  2
+                ]
+              },
+              {
+                "arabe": "شبّاكية",
+                "latin": "chebbakiya",
+                "mot_id": "a2-32-chebbakiya",
+                "nature": "nom",
+                "glose": "chebbakia",
+                "francais_indices": [
+                  3,
+                  4,
+                  5
+                ]
+              },
+              {
+                "arabe": "شكرا",
+                "latin": "choukran",
+                "mot_id": "a1-01-choukran",
+                "nature": "expression",
+                "glose": "merci",
+                "francais_indices": [
+                  6
+                ]
+              },
+              {
+                "arabe": "على",
+                "latin": "3la",
+                "mot_id": "a1-05-3la",
+                "nature": "preposition",
+                "glose": "sur, à",
+                "francais_indices": [
+                  7
+                ]
+              },
+              {
+                "arabe": "العراضة",
+                "latin": "l3raDa",
+                "mot_id": "a2-25-3rada",
+                "nature": "nom",
+                "parties": [
+                  {
+                    "arabe": "ال",
+                    "latin": "l",
+                    "nature": "article",
+                    "role": "article"
+                  },
+                  {
+                    "arabe": "عراضة",
+                    "latin": "3raDa",
+                    "role": "radical"
+                  }
+                ],
+                "glose": "l’invitation",
+                "francais_indices": [
+                  8,
+                  9
+                ]
+              }
+            ]
+          },
+          "suivant": "fin-ok"
+        },
+        {
+          "phrase": {
+            "arabe": "واخا. غادي نكون عندكم قبل ما يدّن.",
+            "latin": "wa5a. ghadi nkoun 3endkoum 9bel ma yedden.",
+            "francais": "D’accord. Je serai chez vous avant l’appel à la prière.",
+            "audio": null,
+            "segments": [
+              {
+                "arabe": "واخا",
+                "latin": "wa5a",
+                "mot_id": "a1-03-wa5a",
+                "nature": "expression",
+                "glose": "d’accord",
+                "francais_indices": [
+                  0,
+                  1
+                ]
+              },
+              {
+                "arabe": "غادي نكون",
+                "latin": "ghadi nkoun",
+                "mot_id": "a1-02-kan",
+                "nature": "verbe",
+                "glose": "je serai",
+                "francais_indices": [
+                  2,
+                  3
+                ]
+              },
+              {
+                "arabe": "عندكم",
+                "latin": "3endkoum",
+                "mot_id": "a1-02-3endi",
+                "nature": "expression",
+                "parties": [
+                  {
+                    "arabe": "عند",
+                    "latin": "3end",
+                    "role": "radical"
+                  },
+                  {
+                    "arabe": "كم",
+                    "latin": "koum",
+                    "role": "pronom"
+                  }
+                ],
+                "glose": "vous avez",
+                "francais_indices": [
+                  4,
+                  5
+                ]
+              },
+              {
+                "arabe": "قبل ما",
+                "latin": "9bel ma",
+                "mot_id": "a1-12-9bel",
+                "nature": "connecteur",
+                "glose": "avant de",
+                "francais_indices": [
+                  6
+                ]
+              },
+              {
+                "arabe": "يدّن",
+                "latin": "yedden",
+                "mot_id": null,
+                "nature": "verbe",
+                "parties": [
+                  {
+                    "latin": "y",
+                    "arabe": "ي",
+                    "role": "prefixe"
+                  },
+                  {
+                    "latin": "edden",
+                    "arabe": "دّن",
+                    "role": "radical"
+                  }
+                ],
+                "glose": "qu’il appelle à la prière",
+                "francais_indices": [
+                  7,
+                  8,
+                  9,
+                  10,
+                  11
+                ]
+              }
+            ]
+          },
+          "suivant": "fin-ok"
+        }
+      ],
+      "fin": null
+    },
+    {
+      "id": "fin-ok",
+      "personnage": "Ta collègue",
+      "replique": {
+        "arabe": "مرحبا بيك! و ما تشري والو، وجّدت بزاف!",
+        "latin": "mer7ba bik! w ma tchri walou, wejjedt bezzaf!",
+        "francais": "Bienvenue ! Et n’achète rien, j’ai préparé beaucoup de choses !",
+        "audio": null,
+        "segments": [
+          {
+            "arabe": "مرحبا",
+            "latin": "mer7ba",
+            "mot_id": null,
+            "nature": "expression",
+            "glose": "bienvenue",
+            "francais_indices": [
+              0
+            ]
+          },
+          {
+            "arabe": "بيك",
+            "latin": "bik",
+            "mot_id": null,
+            "nature": "preposition",
+            "parties": [
+              {
+                "arabe": "ب",
+                "latin": "b",
+                "nature": "preposition",
+                "role": "preposition"
+              },
+              {
+                "arabe": "يك",
+                "latin": "ik",
+                "nature": "pronom",
+                "role": "pronom"
+              }
+            ],
+            "glose": "de toi, avec toi",
+            "francais_indices": [
+              0
+            ]
+          },
+          {
+            "arabe": "و",
+            "latin": "w",
+            "mot_id": "a1-01-w",
+            "nature": "connecteur",
+            "glose": "et",
+            "francais_indices": [
+              1
+            ]
+          },
+          {
+            "arabe": "ما تشري",
+            "latin": "ma tchri",
+            "mot_id": "a1-04-chra",
+            "nature": "verbe",
+            "glose": "n’achète (rien)",
+            "francais_indices": [
+              2,
+              3
+            ]
+          },
+          {
+            "arabe": "والو",
+            "latin": "walou",
+            "mot_id": "a1-15-walou",
+            "nature": "pronom",
+            "glose": "rien",
+            "francais_indices": [
+              4
+            ]
+          },
+          {
+            "arabe": "وجّدت",
+            "latin": "wejjedt",
+            "mot_id": "a2-20-wejjed",
+            "nature": "verbe",
+            "parties": [
+              {
+                "latin": "wejjed",
+                "arabe": "وجّد",
+                "role": "radical"
+              },
+              {
+                "latin": "t",
+                "arabe": "ت",
+                "role": "suffixe"
+              }
+            ],
+            "glose": "j’ai préparé",
+            "francais_indices": [
+              5,
+              6,
+              7
+            ]
+          },
+          {
+            "arabe": "بزاف",
+            "latin": "bezzaf",
+            "mot_id": "a1-03-bezzaf",
+            "nature": "adverbe",
+            "glose": "beaucoup, très",
+            "francais_indices": [
+              8,
+              9,
+              10
+            ]
+          }
+        ]
+      },
+      "choix": [],
+      "fin": {
+        "type": "reussie",
+        "explication": "Tu as accepté, demandé l’heure et proposé d’apporter quelque chose."
+      }
+    },
+    {
+      "id": "fin-courte",
+      "personnage": "Ta collègue",
+      "replique": {
+        "arabe": "خسارة! مرة خرا، إن شاء الله.",
+        "latin": "5sara! merra 5ra, nchallah.",
+        "francais": "Dommage ! Une autre fois, si Dieu veut.",
+        "audio": null,
+        "segments": [
+          {
+            "arabe": "خسارة",
+            "latin": "5sara",
+            "mot_id": "a2-25-5sara",
+            "nature": "expression",
+            "glose": "dommage",
+            "francais_indices": [
+              0
+            ]
+          },
+          {
+            "arabe": "مرة خرا",
+            "latin": "merra 5ra",
+            "mot_id": "a2-25-merra-5ra",
+            "nature": "expression",
+            "glose": "une autre fois ; encore une fois",
+            "francais_indices": [
+              1,
+              2,
+              3
+            ]
+          },
+          {
+            "arabe": "إن شاء الله",
+            "latin": "nchallah",
+            "mot_id": "a2-20-nchallah",
+            "nature": "expression",
+            "glose": "si Dieu veut, j’espère",
+            "francais_indices": [
+              4,
+              5,
+              6
+            ]
+          }
+        ]
+      },
+      "choix": [],
+      "fin": {
+        "type": "maladroite",
+        "explication": "L’invitation est pour tous, même si tu ne jeûnes pas. Tu peux accepter : wa5a, choukran bezzaf!"
+      }
+    }
+  ],
+  "source": {
+    "type": "modele",
+    "ref": null
+  },
+  "doute": null,
+  "review_status": "a_relire"
+}

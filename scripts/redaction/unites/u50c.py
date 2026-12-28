@@ -1,0 +1,108 @@
+from u50b import *
+F=u.fiche
+F('avoir-faim',["Ce que je ressens maintenant : fiya jjou3, « j’ai faim » ; fiya l3Tech, « j’ai soif » ; fiya nn3as, « j’ai sommeil ». La fin change : fik, fih, fiha, fina.","Ce qui arrive : jani jjou3, « la faim m’est venue ». jani, moi ; jak, toi ; jah, lui.","Ce qui donne faim ou soif : kayjib liya jjou3, « ça me donne faim »."],
+ "fiya jjou3. ||0,1 J’ai faim.",
+ "Le français dit « avoir ». Le darija met la faim « dans » la personne : fiya. N’emploie pas 3endi.",[
+ "fiya l3Tech bezzaf. ||0,1 J’ai| très |0soif.",
+ "wach fik jjou3? || Est-ce que|1,2 tu as faim ?",
+ "jani nn3as. ||0,1 J’ai sommeil.",
+ "lmakla lmal7a katjib l3Tech. || La nourriture| salée| donne| soif.",
+ "had rri7a katjib_liya jjou3! || Cette| odeur| me donne| faim !",
+ "mazal ma_fiyach jjou3. || 1,2Je n’ai pas |0encore |2faim.",
+ "weldi fih nn3as. || Mon fils|1,2 a sommeil.",
+ "melli kayjini jjou3, kanchreb lma. || Quand|1,2 j’ai faim,| je bois| de l’eau.",
+ "f l3chiya, ma_katb9ach fina TTa9a. || Dans|1 l’après-midi,|2,3 nous n’avons plus|4 d’énergie.",
+ "wach jak l3Tech? || Est-ce que|1,2 tu as soif ?",
+ "had lfilm kayjib_liya nn3as. || Ce| film| me donne| sommeil.",
+ "ana ji3an, w nta? || Moi,| j’ai faim,| et| toi ?"],
+ "3endi jjou3. || J’ai| faim.","La faim, la soif, le sommeil se disent avec f : fiya jjou3. Ou avec un adjectif : ana ji3an.",
+ "Pour insister : ghadi nmout b jjou3, « je vais mourir de faim ». On le dit en riant.",[
+ ('vocabulaire',"3endi l3Tech","Dis fiya l3Tech, « la soif est en moi »."),
+ ('personne',"karim fiya jjou3","« Lui » : fih jjou3."),
+ ('vocabulaire',"ana na3es, pour « j’ai sommeil »","na3es veut dire « endormi ». « J’ai sommeil » : fiya nn3as.")])
+F('avant-apres',["Avant une action : 9bel ma, puis la forme courte. 9bel ma yedden, « avant l’appel à la prière ».","Après une action : men be3d ma, puis le passé si c’est fait. men be3d ma fTerna, 5rejna, « après avoir rompu le jeûne, nous sommes sortis ».","Pour une habitude ou l’avenir, men be3d ma prend aussi la forme courte : men be3d ma nfeTrou, kan5erjou."],
+ "men_be3d_ma fTerna, 5rejna. || Après| avoir rompu le jeûne,| nous sommes sortis.",
+ "Le français dit « avant de partir », sans dire qui. Le darija le dit toujours : 9bel ma n5rej (moi), 9bel ma t5rej (toi).",[
+ "9bel_ma yedden, kanwejjdou TTabla. || Avant| l’appel à la prière,| nous préparons| la table.",
+ "men_be3d_ma nfeTrou, kan5erjou. || Après| avoir rompu le jeûne,| nous sortons.",
+ "chreb lma 9bel_ma tn3es. || Bois| de l’eau| avant| de dormir.",
+ "men_be3d_ma Sellina, chrebna atay. || Après| avoir prié,| nous avons bu| du thé.",
+ "9bel lfTour, koulchi mezroub. || Avant| la rupture du jeûne,| tout le monde| est pressé.",
+ "men_be3d{après#preposition} lfTour, zzen9a kat3mer. || Après| la rupture du jeûne,| la rue| se remplit.",
+ "9bel_ma t5rej, 3eyyeT liya. || Avant| de sortir,|2,3 appelle-moi.",
+ "men_be3d_ma kla, jah nn3as. || Après| avoir mangé,|2,3 il a eu sommeil.",
+ "fi9 9bel_ma ywSel lfjer. || Réveille-toi| avant|2 l’arrivée|3 de l’aube.",
+ "men_be3d_ma ysali remDan, kayn l3id. || Après|1 la fin|2 du ramadan,| il y a| l’Aïd.",
+ "nchriw l5oubz 9bel_ma nmchiw. || Achetons| le pain| avant| de partir.",
+ "chnou katdir men_be3d{après#preposition} lfTour? || Que| fais-tu| après| la rupture du jeûne ?"],
+ "9bel_ma fTerna, wejjedna TTabla. || Avant| de rompre le jeûne,| nous avons préparé| la table.","Après 9bel ma, toujours la forme courte, même au passé : 9bel ma nfeTrou.",
+ "Devant un nom, pas de ma : 9bel lfTour, men be3d lfTour. Devant un verbe, ma est obligatoire.",[
+ ('temps',"9bel ma kla, pour « avant de manger »","Forme courte : 9bel ma yakoul."),
+ ('vocabulaire',"men be3d kla","Devant un verbe, il faut ma : men be3d ma kla."),
+ ('vocabulaire',"9bel ma lfTour","Devant un nom, pas de ma : 9bel lfTour.")])
+F('sur-le-point',["Ce qui va arriver tout de suite : 9rib, puis la forme courte. 9rib yedden, « l’appel à la prière est tout proche ».","Pour exagérer : 9rib nmout b jjou3, « je suis presque mort de faim ».","Dans une histoire : kount 9rib nn3es, « j’étais sur le point de dormir »."],
+ "9rib yedden. || C’est presque| l’heure de l’appel à la prière.",
+ "9rib dit ici « bientôt, presque », et non « près ». Il ne change pas, et le verbe qui suit prend la forme courte.",[
+ "9rib nmout b jjou3! || Je suis presque| mort| de| faim !",
+ "9rib yji l3id. ||0 Bientôt,|1,2 c’est l’Aïd.",
+ "Sber chwiya, 9rib nsaliw. || Patiente| un peu,| nous avons presque| fini.",
+ "kount 9rib nn3es, w 3eyyeT liya. || J’étais| sur le point| de dormir,| et|4,5 il m’a appelé.",
+ "9rib nweSlou l merrakech. || Nous sommes bientôt| arrivés| à| Marrakech.",
+ "lamboutiyaj! 9rib yedden w 7na mazal hna. || Quel embouteillage !| C’est presque| l’heure de l’appel à la prière,| et| nous sommes|6 ici|5 encore.",
+ "ddjaj 9rib yTib. || Le poulet| est presque| cuit.",
+ "7rira 9rib twjed. || 0La harira |1est presque |2prête.",
+ "remDan 9rib ysali. || Le ramadan| est presque| fini.",
+ "l2imam 9rib ysali. || L’imam| a presque| fini.",
+ "yallah fTerna. || Nous venons juste| de rompre le jeûne.",
+ "wach 9rib twSel? || Est-ce que| tu es bientôt| arrivé ?"],
+ "9rib kanmout b jjou3. || Je suis presque| mort| de| faim.","Après 9rib, la forme courte, sans kan- : 9rib nmout. On entend aussi ghadi : 9rib ghadi yedden.",
+ "Le contraire, ce qui vient juste de finir : yallah, puis le passé. yallah fTerna, « nous venons de rompre le jeûne ».",[
+ ('temps',"9rib kanweSlou, pour « nous sommes bientôt arrivés »","Forme courte : 9rib nweSlou."),
+ ('vocabulaire',"yallah nweSlou, pour « nous sommes bientôt arrivés »","yallah + forme courte veut dire « allons ! ». Dis 9rib nweSlou."),
+ ('ordre',"nmout 9rib b jjou3","9rib vient avant le verbe : 9rib nmout.")])
+u.dialogue("Le jeûne d’Adam","À Marrakech, pendant le ramadan, à la fin de l’après-midi. Brahim, un voisin d’Adam, le trouve assis devant l’immeuble.",[
+ "Brahim : a adam! malek? wejhek Sfer! || 0,1Adam !| Qu’as-tu ?| Ton visage| est tout pâle !",
+ "Adam : ana Sayem lyoum. fiya jjou3, w fiya l3Tech! || Je| jeûne| aujourd’hui.|3,4 J’ai faim,| et|6,7 j’ai soif !",
+ "Brahim : nta Sayem? tbarkellah 3lik! 3lach? || Toi,| tu jeûnes ?| Bravo| à toi !| Pourquoi ?",
+ "Adam : bghit nSoum nhar wa7ed m3akoum. ch7al ba9i l lfTour? || Je veux| jeûner|3 un |2jour| avec vous.| Combien de temps| reste-t-il| avant| la rupture du jeûne ?",
+ "Brahim : sa3a. Sber! walakin 9bel_ma yedden, 5aSSna nchriw l5oubz. || Une heure.| Patience !| Mais| avant| l’appel à la prière,| nous devons| acheter| le pain.",
+ "Adam : nari! chouf ch7al d nnas! || Oh là là !| Regarde| combien| de| gens !",
+ "Brahim : 3adi. 9bel lfTour, koulchi mezroub, w lamboutiyaj f koul blaSa. || C’est normal.| Avant| la rupture du jeûne,| tout le monde| est pressé,| et| il y a des embouteillages| à| chaque| endroit.",
+ "Adam : ah, had rri7a! tchehhit chebbakiya, w briwat, w besTila… || Ah,| cette| odeur !| J’ai envie| de chebakia,| et| de briouates,| et| de pastilla…",
+ "Brahim : 3endek! lli kaychri w houwa ji3an, kaychri ssou9 kamel! || Attention !| Celui qui| achète|3,4,5 en ayant faim| achète| le souk| entier !",
+ "Adam : sme3! 2edden? wach nfeTrou? || Écoute !| C’est l’appel ?| Est-ce qu’|on peut rompre le jeûne ?",
+ "Brahim : iyeh! bismillah. hak ttmer w l7lib. || Oui !| Au nom de Dieu.| Tiens,| des dattes| et| du lait.",
+ "Adam : llah! 3emmri ma_klit tmer bnin b7al hada! || Oh !|1,2 Je n’ai jamais mangé| de dattes| aussi |4bonnes |5que| celles-ci !",
+ "Brahim : hhh! jjou3 7sen Tebba5! hak 7rira, w biD mslou9. || Ha ha !| La faim| est le meilleur| cuisinier !| Tiens,| de la harira| et| des œufs| durs.",
+ "Adam : l7emdoullah, chbe3t. daba… fiya nn3as. || Dieu merci,| je n’ai plus faim.| Maintenant…|3,4 j’ai sommeil.",
+ "Brahim : nn3as? mazal bekri! men_be3d_ma nfeTrou, kaynin ttarawi7, w men_be3d kan5erjou. || Sommeil ?|1,2 Il est encore tôt !| Après| la rupture du jeûne,| il y a| les tarawih,| et| ensuite| nous sortons.",
+ "Adam : 7ettal imta katb9aw sehranin? || Jusqu’à| quand| restez-vous| éveillés ?",
+ "Brahim : 7ettal ss7our. kan5erjou, w kanne3sou chwiya, w kanfi9ou 9bel lfjer. || Jusqu’au| repas d’avant l’aube.| Nous sortons,| et| nous dormons| un peu,| et| nous nous réveillons| avant| l’aube.",
+ "Adam : meskin nta! w l5edma f SSba7? || 0,1 Mon pauvre ami !| Et| le travail| le|5 matin ?",
+ "Brahim : l9ayloula ni3ma! w nta, wach ghadi_tSoum ghedda? || La sieste| est un bienfait !| Et| toi,| est-ce que| tu vas jeûner| demain ?",
+ "Adam : ghedda? la, ghedda ana… msafer! || Demain ?| Non,| demain| je| suis… en voyage !"],[
+ ("Pourquoi Adam est-il pâle ?",["Il est malade","Il jeûne aujourd’hui","Il a couru jusqu’au souk"],1,"ana Sayem lyoum. fiya jjou3, w fiya l3Tech!"),
+ ("Quel conseil donne Brahim devant les gâteaux ?",["Ne pas faire ses courses en ayant faim","Tout acheter avant la fermeture","Ne jamais manger de gâteaux"],0,"lli kaychri w houwa ji3an, kaychri ssou9 kamel!"),
+ ("Que répond Adam à la dernière question ?",["Qu’il jeûnera tout le mois","Qu’il veut dormir","Qu’il ne jeûnera pas : il se dit en voyage"],2,"ghedda? la, ghedda ana… msafer!")])
+u.texte("Le neffar est malade",[
+ "f 7oumtna kayn wa7ed nneffar, smitou l7ajj driss. || Dans| notre quartier,| il y a|3,4 un neffar| qui s’appelle| Hajj| Driss.",
+ "f remDan, kayfiyye9 nnas 9bel lfjer bach ytse77rou. || Pendant| le ramadan,| il réveille| les gens| avant| l’aube| pour| le repas de la nuit.",
+ "walakin wa7ed_llila, ma_jach. || Mais| une nuit,| il n’est pas venu.",
+ "7tta_wa7ed ma_fa9, w 7tta_wa7ed ma_tse77er. || Personne| ne s’est réveillé,| et| personne| n’a mangé avant l’aube.",
+ "f SSba7, koulchi fih jjou3, w koulchi m3eSSeb! || Le|1 matin,| tout le monde|3,4 a faim,| et| tout le monde| est énervé !",
+ "ddrari mchaw 3endou, w l9awh mriD. || Les enfants| sont allés| chez lui| et| l’ont trouvé| malade.",
+ "llila lli men_be3d, ddrari 5erjou b TTnajer w lm3al9. || La nuit|1,2 suivante,| les enfants| sont sortis| avec| des marmites| et| des cuillères.",
+ "l7ouma kamla fa9et! || Le quartier| entier| s’est réveillé !",
+ "l7ajj driss D7ek w gal: « daba n9der nerta7: kayn neffar jdid! » || Hajj| Driss| a ri| et| a dit :| « Maintenant| je peux| me reposer :| il y a|10 un nouveau |9neffar ! »"],[
+ ("Que fait Hajj Driss pendant le ramadan ?",["Il vend des gâteaux","Il réveille les gens avant l’aube","Il dirige la prière"],1,"kayfiyye9 nnas 9bel lfjer."),
+ ("Pourquoi n’est-il pas venu une nuit ?",["Il était malade","Il dormait chez son fils","Il était fâché"],0,"l9awh mriD."),
+ ("Avec quoi les enfants réveillent-ils le quartier ?",["Des tambours","Leurs téléphones","Des marmites et des cuillères"],2,"5erjou b TTnajer w lm3al9.")])
+u.situation("Invité à rompre le jeûne","Pendant le ramadan, ta collègue marocaine t’invite chez elle ce soir. Accepte, demande l’heure et propose d’apporter quelque chose.","Ta collègue",[
+ ('debut',"lyoum aji tfTer m3ana! || Aujourd’hui,| viens| rompre le jeûne| avec nous !",[("choukran bezzaf! m3ayach nji? || Merci| beaucoup !| À quelle heure| je viens ?",'heure'),("ana machi Sayem. || Je|1,2 ne jeûne pas.",'aide')],None),
+ ('aide',"machi mouchkil! lfTour l koulchi. || Ce n’est| pas grave !| Le repas du soir| est pour| tout le monde.",[("wa5a, choukran! m3ayach nji? || D’accord,| merci !| À quelle heure| je viens ?",'heure'),("la, choukran. || Non,| merci.",'fin-courte')],None),
+ ('heure',"aji 9bel_ma yedden, m3a ssetta. || Viens| avant| l’appel à la prière,| vers|4 six heures.",[("wa5a! wach njib m3aya chi_7aja? || D’accord !| Est-ce que| j’apporte| avec moi| quelque chose ?",'apporter'),("m3a ssetta? fiya jjou3 men daba! || Vers|1 six heures ?|2,3 J’ai faim| dès| maintenant !",'apporter')],None),
+ ('apporter',"jib ghir rasek! w ila bghiti, chi 7elwa. ||0,1,2 Ta présence suffit !| Et| si| tu veux,| un| gâteau.",[("ghadi_njib chebbakiya. choukran 3la l3raDa! || Je vais apporter| de la chebakia.| Merci| pour| l’invitation !",'fin-ok'),("wa5a. ghadi_nkoun 3endkoum 9bel_ma yedden. || D’accord.| Je serai| chez vous| avant| l’appel à la prière.",'fin-ok')],None),
+ ('fin-ok',"mer7ba bik! w ma_tchri walou, wejjedt bezzaf! || 0,1Bienvenue !| Et| n’achète| rien,| j’ai préparé| beaucoup de choses !",[],('reussie',"Tu as accepté, demandé l’heure et proposé d’apporter quelque chose.")),
+ ('fin-courte',"5sara! merra_5ra, nchallah. || Dommage !| Une autre fois,| si Dieu veut.",[],('maladroite',"L’invitation est pour tous, même si tu ne jeûnes pas. Tu peux accepter : wa5a, choukran bezzaf!"))])
+u.unite([('Adam',"l’apprenant, qui essaie de jeûner un jour"),('Brahim',"son voisin, qui connaît les pièges du souk avant le repas"),('L7ajj Driss',"le neffar du quartier")],"Vivre le ramadan",
+ "Pendant le ramadan, les musulmans qui jeûnent ne mangent pas et ne boivent pas de l’aube au coucher du soleil. Les enfants, les malades, les voyageurs ou les femmes enceintes, par exemple, en sont dispensés ; les voyageurs rattrapent ces jours plus tard. C’est l’excuse d’Adam. Les horaires changent, les rues se vident juste avant le repas, puis s’animent tard dans la nuit. Si tu ne jeûnes pas, évite de manger, de boire ou de fumer dans la rue en journée. Et si l’on t’invite, accepte : on n’attend pas de toi que tu jeûnes. Au début du mois, on se dit : 3wacher mebrouka, ou remDan mebrouk.")
