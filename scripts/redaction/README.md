@@ -3,7 +3,7 @@
 Ils transforment des fichiers courts en JSON complet (arabe, mot à mot, parties, natures) dans `content/`. L'application ne les utilise pas. Ils demandent Python avec `pyarrow` et les sources (`npm run sources:telecharger`).
 
 ## Étapes
-1. Prendre `unites/u37[a-d].py` et `unites/u38[a-d].py` comme modèle, et créer `u39a.py` à `u39d.py`. Chaque fichier importe le précédent :
+1. Prendre `unites/u39[a-d].py` et `unites/u40[a-d].py` comme modèle, et créer `u41a.py` à `u41d.py`. Chaque fichier importe le précédent :
    - `a` : noms (`N`), autres formes (`u.defs`), conjugaisons (`u.verbe`) ;
    - `b` : mots de l'unité (`M`) ;
    - `c` : fiches, dialogue, texte, mise en situation, note culturelle ;
@@ -17,7 +17,7 @@ Ils transforment des fichiers courts en JSON complet (arabe, mot à mot, parties
 8. `python3 scripts/redaction/vider.py b1-39-avis > fichier` : texte à donner à `relecteur-darija`.
 9. `npm run verifier`, puis les parcours, une unité à la fois, sans toucher au contenu pendant ce temps. `planche.py` assemble les captures.
 
-`transcrire.py` compare un enregistrement à son texte ; il demande `torch` et `transformers`.
+`transcrire.py` compare un enregistrement à son texte ; il demande `torch` et `transformers`. Si l'hôte Xet de Hugging Face est bloqué, lancer avec `HF_HUB_DISABLE_XET=1`.
 
 ## Écrire une phrase
 `"latin || français"`. Le français est coupé par `|`, dans l'ordre des mots darija. Un numéro (à partir de 0) relie un morceau à d'autres mots : `|2,3 me rappelle`, `|-` pour aucun.

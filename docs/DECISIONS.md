@@ -489,3 +489,23 @@ Plan accepté par l'utilisateur le 27 décembre 2026.
 | `ma kayn chi 7edd` et `ghadi nebda kanhDer` jamais présentés comme faux | ils s'entendent peut-être |
 | Le mot « djinn » expliqué dans la note culturelle : beaucoup évitent de le prononcer | rester exact et respectueux |
 | Le bilan évite la dernière phrase vue pour chaque notion ou verbe | un bilan pouvait reposer la phrase de la veille ; trouvé par le test de recette |
+
+## Unités B1 39 et 40
+
+Écrites sans plan préalable, à la demande de l'utilisateur.
+
+| Décision | Raison |
+|---|---|
+| Quatre notions ajoutées à `content/grammaire.json` : donner son avis, être d'accord ou non, supposer, « même si / au cas où / sinon » | chaque unité enseigne trois notions |
+| Test de la carte des notions : `notion-connecteurs` devient « bloquée », `notion-lli` sert d'exemple « à venir » | l'unité 39 est rédigée ; l'exigence du test ne change pas |
+| Impératif absent pour `Denn`, `ban` et `9der` | il ne s'emploie presque pas |
+| `katDennou belli…`, jamais `katDennou f…` | la seconde tournure ressemble à un calque du français |
+| `men jiha ou5ra` enseigné, `men jiha 5ra` signalé avec un avertissement | `5ra` seul peut s'entendre comme un mot grossier |
+| « Si tu viens demain » : `ila jiti ghedda` ; `ila ghadi…` et `yemken ghadi…` signalés, jamais présentés comme faux | ils s'entendent |
+| La condition irréelle (`koun`) seulement annoncée | elle est prévue plus tard |
+| `mou7al yji` enseigné, `mou7al wach yji` et `mou7al wach ghadi yji` signalés et acceptés | DODa atteste les trois |
+| `l7ousn l7eDD` avec D | `l7edd` est déjà « dimanche » |
+| `5tiyar` écrit ختيار, sans alif, comme متحان | l'arabe suit la prononciation |
+| `wa5a` en connecteur quand il veut dire « même si », en expression pour « d'accord » | la couleur suit le sens dans la phrase |
+| Le jeu du dialogue est un jeu de radio, pas une loterie | éviter les jeux d'argent |
+| Quatre enregistrements retirés après relecture : 777, 3691, 4825, 9590 | texte incertain, trop soutenu, ou sans mot enseigné |
