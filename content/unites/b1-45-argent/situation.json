@@ -1,0 +1,1171 @@
+{
+  "id": "b1-45-situation",
+  "titre": "À la caisse",
+  "mission": "Tu fais tes courses à Casablanca. La machine à carte pose un problème. Paie, et règle la situation avec la caissière.",
+  "depart": "debut",
+  "noeuds": [
+    {
+      "id": "debut",
+      "personnage": "La caissière",
+      "replique": {
+        "arabe": "ميتين و خمسين درهم، عافاك. كاش ولا لاكارت؟",
+        "latin": "mitayn w 5emsin derhem, 3afak. kach wella lakart?",
+        "francais": "Deux cent cinquante dirhams, s’il vous plaît. Espèces ou carte ?",
+        "audio": null,
+        "segments": [
+          {
+            "arabe": "ميتين",
+            "latin": "mitayn",
+            "mot_id": "b1-45-mitayn",
+            "nature": "nombre",
+            "glose": "deux cents",
+            "francais_indices": [
+              0,
+              1
+            ]
+          },
+          {
+            "arabe": "و",
+            "latin": "w",
+            "mot_id": "a1-01-w",
+            "nature": "connecteur",
+            "glose": "et",
+            "francais_indices": [
+              2
+            ]
+          },
+          {
+            "arabe": "خمسين",
+            "latin": "5emsin",
+            "mot_id": null,
+            "nature": "nombre",
+            "glose": "cinquante",
+            "francais_indices": [
+              2
+            ]
+          },
+          {
+            "arabe": "درهم",
+            "latin": "derhem",
+            "mot_id": "a1-03-derhem",
+            "nature": "nom",
+            "glose": "dirham",
+            "francais_indices": [
+              3
+            ]
+          },
+          {
+            "arabe": "عافاك",
+            "latin": "3afak",
+            "mot_id": "a1-03-3afak",
+            "nature": "expression",
+            "glose": "s’il te plaît",
+            "francais_indices": [
+              4,
+              5,
+              6,
+              7
+            ]
+          },
+          {
+            "arabe": "كاش",
+            "latin": "kach",
+            "mot_id": "b1-45-kach",
+            "nature": "nom",
+            "glose": "espèces",
+            "francais_indices": [
+              8
+            ]
+          },
+          {
+            "arabe": "ولا",
+            "latin": "wella",
+            "mot_id": "a1-03-wella",
+            "nature": "connecteur",
+            "glose": "ou",
+            "francais_indices": [
+              9
+            ]
+          },
+          {
+            "arabe": "لاكارت",
+            "latin": "lakart",
+            "mot_id": "a2-33-lakart",
+            "nature": "nom",
+            "glose": "la carte d’identité",
+            "francais_indices": [
+              10
+            ]
+          }
+        ]
+      },
+      "choix": [
+        {
+          "phrase": {
+            "arabe": "لاكارت، عافاك.",
+            "latin": "lakart, 3afak.",
+            "francais": "La carte, s’il vous plaît.",
+            "audio": null,
+            "segments": [
+              {
+                "arabe": "لاكارت",
+                "latin": "lakart",
+                "mot_id": "a2-33-lakart",
+                "nature": "nom",
+                "glose": "la carte d’identité",
+                "francais_indices": [
+                  0,
+                  1
+                ]
+              },
+              {
+                "arabe": "عافاك",
+                "latin": "3afak",
+                "mot_id": "a1-03-3afak",
+                "nature": "expression",
+                "glose": "s’il te plaît",
+                "francais_indices": [
+                  2,
+                  3,
+                  4,
+                  5
+                ]
+              }
+            ]
+          },
+          "suivant": "panne"
+        },
+        {
+          "phrase": {
+            "arabe": "ب الكاش.",
+            "latin": "b lkach.",
+            "francais": "En espèces.",
+            "audio": null,
+            "segments": [
+              {
+                "arabe": "ب",
+                "latin": "b",
+                "mot_id": null,
+                "nature": "preposition",
+                "glose": "avec, de",
+                "francais_indices": [
+                  0
+                ]
+              },
+              {
+                "arabe": "الكاش",
+                "latin": "lkach",
+                "mot_id": "b1-45-kach",
+                "nature": "nom",
+                "parties": [
+                  {
+                    "latin": "l",
+                    "arabe": "ال",
+                    "role": "article",
+                    "nature": "article"
+                  },
+                  {
+                    "latin": "kach",
+                    "arabe": "كاش",
+                    "role": "radical"
+                  }
+                ],
+                "glose": "les espèces",
+                "francais_indices": [
+                  1
+                ]
+              }
+            ]
+          },
+          "suivant": "serf"
+        }
+      ],
+      "fin": null
+    },
+    {
+      "id": "panne",
+      "personnage": "La caissière",
+      "replique": {
+        "arabe": "سموحات، الماكينة ما خدّاماش. عندك الكاش؟",
+        "latin": "smou7at, lmakina ma 5eddamach. 3endek lkach?",
+        "francais": "Désolée, la machine ne marche pas. Avez-vous des espèces ?",
+        "audio": null,
+        "segments": [
+          {
+            "arabe": "سموحات",
+            "latin": "smou7at",
+            "mot_id": "b1-42-smou7at",
+            "nature": "expression",
+            "glose": "désolé",
+            "francais_indices": [
+              0
+            ]
+          },
+          {
+            "arabe": "الماكينة",
+            "latin": "lmakina",
+            "mot_id": null,
+            "nature": "nom",
+            "parties": [
+              {
+                "latin": "l",
+                "arabe": "ال",
+                "role": "article",
+                "nature": "article"
+              },
+              {
+                "latin": "makina",
+                "arabe": "ماكينة",
+                "role": "radical"
+              }
+            ],
+            "glose": "la machine",
+            "francais_indices": [
+              1,
+              2
+            ]
+          },
+          {
+            "arabe": "ما خدّاماش",
+            "latin": "ma 5eddamach",
+            "mot_id": "a2-21-ma5eddamch",
+            "nature": "negation",
+            "glose": "ne marche pas, au féminin",
+            "francais_indices": [
+              3,
+              4,
+              5
+            ]
+          },
+          {
+            "arabe": "عندك",
+            "latin": "3endek",
+            "mot_id": "a1-02-3endi",
+            "nature": "expression",
+            "parties": [
+              {
+                "arabe": "عند",
+                "latin": "3end",
+                "role": "radical"
+              },
+              {
+                "arabe": "ك",
+                "latin": "ek",
+                "role": "pronom"
+              }
+            ],
+            "glose": "tu as",
+            "francais_indices": [
+              6
+            ]
+          },
+          {
+            "arabe": "الكاش",
+            "latin": "lkach",
+            "mot_id": "b1-45-kach",
+            "nature": "nom",
+            "parties": [
+              {
+                "latin": "l",
+                "arabe": "ال",
+                "role": "article",
+                "nature": "article"
+              },
+              {
+                "latin": "kach",
+                "arabe": "كاش",
+                "role": "radical"
+              }
+            ],
+            "glose": "les espèces",
+            "francais_indices": [
+              7,
+              8
+            ]
+          }
+        ]
+      },
+      "choix": [
+        {
+          "phrase": {
+            "arabe": "إيه، باقي عندي الكاش.",
+            "latin": "iyeh, ba9i 3endi lkach.",
+            "francais": "Oui, il me reste des espèces.",
+            "audio": null,
+            "segments": [
+              {
+                "arabe": "إيه",
+                "latin": "iyeh",
+                "mot_id": "a1-01-iyeh",
+                "nature": "expression",
+                "glose": "oui",
+                "francais_indices": [
+                  0
+                ]
+              },
+              {
+                "arabe": "باقي عندي",
+                "latin": "ba9i 3endi",
+                "mot_id": "b1-37-ba9i",
+                "nature": "expression",
+                "glose": "il me reste",
+                "francais_indices": [
+                  1,
+                  2,
+                  3
+                ]
+              },
+              {
+                "arabe": "الكاش",
+                "latin": "lkach",
+                "mot_id": "b1-45-kach",
+                "nature": "nom",
+                "parties": [
+                  {
+                    "latin": "l",
+                    "arabe": "ال",
+                    "role": "article",
+                    "nature": "article"
+                  },
+                  {
+                    "latin": "kach",
+                    "arabe": "كاش",
+                    "role": "radical"
+                  }
+                ],
+                "glose": "les espèces",
+                "francais_indices": [
+                  4,
+                  5
+                ]
+              }
+            ]
+          },
+          "suivant": "serf"
+        },
+        {
+          "phrase": {
+            "arabe": "لا، ما بقاش عندي الكاش. فين كاينة شي بنكة؟",
+            "latin": "la, ma b9ach 3endi lkach. fin kayna chi banka?",
+            "francais": "Non, je n’ai plus d’espèces. Où y a-t-il une banque ?",
+            "audio": null,
+            "segments": [
+              {
+                "arabe": "لا",
+                "latin": "la",
+                "mot_id": null,
+                "nature": "adverbe",
+                "glose": "non",
+                "francais_indices": [
+                  0
+                ]
+              },
+              {
+                "arabe": "ما بقاش",
+                "latin": "ma b9ach",
+                "mot_id": "b1-40-b9a",
+                "nature": "verbe",
+                "glose": "il ne reste plus",
+                "francais_indices": [
+                  1,
+                  2,
+                  3,
+                  4
+                ]
+              },
+              {
+                "arabe": "عندي",
+                "latin": "3endi",
+                "mot_id": "a1-02-3endi",
+                "nature": "expression",
+                "parties": [
+                  {
+                    "arabe": "عند",
+                    "latin": "3end",
+                    "role": "radical"
+                  },
+                  {
+                    "arabe": "ي",
+                    "latin": "i",
+                    "role": "pronom"
+                  }
+                ],
+                "glose": "j’ai",
+                "francais_indices": [
+                  1,
+                  2,
+                  3,
+                  4
+                ]
+              },
+              {
+                "arabe": "الكاش",
+                "latin": "lkach",
+                "mot_id": "b1-45-kach",
+                "nature": "nom",
+                "parties": [
+                  {
+                    "latin": "l",
+                    "arabe": "ال",
+                    "role": "article",
+                    "nature": "article"
+                  },
+                  {
+                    "latin": "kach",
+                    "arabe": "كاش",
+                    "role": "radical"
+                  }
+                ],
+                "glose": "les espèces",
+                "francais_indices": [
+                  5,
+                  6
+                ]
+              },
+              {
+                "arabe": "فين",
+                "latin": "fin",
+                "mot_id": "a1-02-fin",
+                "nature": "interrogatif",
+                "glose": "où",
+                "francais_indices": [
+                  7
+                ]
+              },
+              {
+                "arabe": "كاينة",
+                "latin": "kayna",
+                "mot_id": "a1-07-kayn",
+                "nature": "expression",
+                "glose": "il y a, pour un nom féminin",
+                "francais_indices": [
+                  8,
+                  9
+                ]
+              },
+              {
+                "arabe": "شي",
+                "latin": "chi",
+                "mot_id": null,
+                "nature": "article",
+                "glose": "un certain, du",
+                "francais_indices": [
+                  10,
+                  11
+                ]
+              },
+              {
+                "arabe": "بنكة",
+                "latin": "banka",
+                "mot_id": "a1-10-banka",
+                "nature": "nom",
+                "glose": "banque",
+                "francais_indices": [
+                  10,
+                  11
+                ]
+              }
+            ]
+          },
+          "suivant": "banque"
+        }
+      ],
+      "fin": null
+    },
+    {
+      "id": "serf",
+      "personnage": "La caissière",
+      "replique": {
+        "arabe": "شكرا. عطيتيني تلت ميّة. عندك خمسين؟",
+        "latin": "choukran. 3Titini teltmya. 3endek 5emsin?",
+        "francais": "Merci. Vous m’avez donné trois cents. Avez-vous cinquante ?",
+        "audio": null,
+        "segments": [
+          {
+            "arabe": "شكرا",
+            "latin": "choukran",
+            "mot_id": "a1-01-choukran",
+            "nature": "expression",
+            "glose": "merci",
+            "francais_indices": [
+              0
+            ]
+          },
+          {
+            "arabe": "عطيتيني",
+            "latin": "3Titini",
+            "mot_id": "a2-32-3ta",
+            "nature": "verbe",
+            "parties": [
+              {
+                "latin": "3Ti",
+                "arabe": "عطي",
+                "role": "radical"
+              },
+              {
+                "latin": "ti",
+                "arabe": "تي",
+                "role": "suffixe"
+              },
+              {
+                "latin": "ni",
+                "arabe": "ني",
+                "role": "pronom",
+                "nature": "pronom"
+              }
+            ],
+            "glose": "tu m’as donné, vous m’avez donné",
+            "francais_indices": [
+              1,
+              2,
+              3,
+              4
+            ]
+          },
+          {
+            "arabe": "تلت ميّة",
+            "latin": "teltmya",
+            "mot_id": "a2-19-mya",
+            "nature": "nombre",
+            "glose": "trois cents",
+            "francais_indices": [
+              5,
+              6
+            ]
+          },
+          {
+            "arabe": "عندك",
+            "latin": "3endek",
+            "mot_id": "a1-02-3endi",
+            "nature": "expression",
+            "parties": [
+              {
+                "arabe": "عند",
+                "latin": "3end",
+                "role": "radical"
+              },
+              {
+                "arabe": "ك",
+                "latin": "ek",
+                "role": "pronom"
+              }
+            ],
+            "glose": "tu as",
+            "francais_indices": [
+              7
+            ]
+          },
+          {
+            "arabe": "خمسين",
+            "latin": "5emsin",
+            "mot_id": null,
+            "nature": "nombre",
+            "glose": "cinquante",
+            "francais_indices": [
+              8
+            ]
+          }
+        ]
+      },
+      "choix": [
+        {
+          "phrase": {
+            "arabe": "لا، ما عنديش الصرف.",
+            "latin": "la, ma 3endich SSerf.",
+            "francais": "Non, je n’ai pas de monnaie.",
+            "audio": null,
+            "segments": [
+              {
+                "arabe": "لا",
+                "latin": "la",
+                "mot_id": null,
+                "nature": "adverbe",
+                "glose": "non",
+                "francais_indices": [
+                  0
+                ]
+              },
+              {
+                "arabe": "ما عنديش",
+                "latin": "ma 3endich",
+                "mot_id": "a1-02-3endi",
+                "nature": "negation",
+                "glose": "je n’ai pas",
+                "francais_indices": [
+                  1,
+                  2,
+                  3,
+                  4
+                ]
+              },
+              {
+                "arabe": "الصرف",
+                "latin": "SSerf",
+                "mot_id": "a2-17-serf",
+                "nature": "nom",
+                "parties": [
+                  {
+                    "arabe": "ال",
+                    "latin": "S",
+                    "role": "article"
+                  },
+                  {
+                    "arabe": "صرف",
+                    "latin": "Serf",
+                    "role": "radical"
+                  }
+                ],
+                "glose": "la monnaie",
+                "francais_indices": [
+                  5,
+                  6
+                ]
+              }
+            ]
+          },
+          "suivant": "fin-serf"
+        },
+        {
+          "phrase": {
+            "arabe": "إيه، تفضّلي.",
+            "latin": "iyeh, tfeDDli.",
+            "francais": "Oui, tenez.",
+            "audio": null,
+            "segments": [
+              {
+                "arabe": "إيه",
+                "latin": "iyeh",
+                "mot_id": "a1-01-iyeh",
+                "nature": "expression",
+                "glose": "oui",
+                "francais_indices": [
+                  0
+                ]
+              },
+              {
+                "arabe": "تفضّلي",
+                "latin": "tfeDDli",
+                "mot_id": "a1-03-tfeddel",
+                "nature": "verbe",
+                "parties": [
+                  {
+                    "latin": "tfeDDl",
+                    "arabe": "تفضّل",
+                    "role": "radical"
+                  },
+                  {
+                    "latin": "i",
+                    "arabe": "ي",
+                    "role": "suffixe"
+                  }
+                ],
+                "glose": "tenez, à une femme",
+                "francais_indices": [
+                  1
+                ]
+              }
+            ]
+          },
+          "suivant": "fin-ok"
+        }
+      ],
+      "fin": null
+    },
+    {
+      "id": "banque",
+      "personnage": "La caissière",
+      "replique": {
+        "arabe": "كاينة وحدة حدا الحانوت. غادي نخلّي التقدية ديالك هنا.",
+        "latin": "kayna we7da 7da l7anout. ghadi n5elli tt9edya dyalek hna.",
+        "francais": "Il y en a une à côté du magasin. Je vais laisser vos courses ici.",
+        "audio": null,
+        "segments": [
+          {
+            "arabe": "كاينة",
+            "latin": "kayna",
+            "mot_id": "a1-07-kayn",
+            "nature": "expression",
+            "glose": "il y a, pour un nom féminin",
+            "francais_indices": [
+              0,
+              1,
+              2,
+              3
+            ]
+          },
+          {
+            "arabe": "وحدة",
+            "latin": "we7da",
+            "mot_id": null,
+            "nature": "pronom",
+            "glose": "une, l’une",
+            "francais_indices": [
+              4
+            ]
+          },
+          {
+            "arabe": "حدا",
+            "latin": "7da",
+            "mot_id": "a1-05-7da",
+            "nature": "preposition",
+            "glose": "à côté de",
+            "francais_indices": [
+              5,
+              6,
+              7
+            ]
+          },
+          {
+            "arabe": "الحانوت",
+            "latin": "l7anout",
+            "mot_id": "a1-05-7anout",
+            "nature": "nom",
+            "parties": [
+              {
+                "arabe": "ال",
+                "latin": "l",
+                "role": "article"
+              },
+              {
+                "arabe": "حانوت",
+                "latin": "7anout",
+                "role": "radical"
+              }
+            ],
+            "glose": "la boutique",
+            "francais_indices": [
+              8
+            ]
+          },
+          {
+            "arabe": "غادي نخلّي",
+            "latin": "ghadi n5elli",
+            "mot_id": "a1-14-5elli",
+            "nature": "verbe",
+            "glose": "je vais laisser",
+            "francais_indices": [
+              9,
+              10,
+              11
+            ]
+          },
+          {
+            "arabe": "التقدية",
+            "latin": "tt9edya",
+            "mot_id": "b1-45-t9edya",
+            "nature": "nom",
+            "parties": [
+              {
+                "latin": "t",
+                "arabe": "ال",
+                "role": "article",
+                "nature": "article"
+              },
+              {
+                "latin": "t9edya",
+                "arabe": "تقدية",
+                "role": "radical"
+              }
+            ],
+            "glose": "les courses",
+            "francais_indices": [
+              13
+            ]
+          },
+          {
+            "arabe": "ديالك",
+            "latin": "dyalek",
+            "mot_id": "a1-02-dyal",
+            "nature": "pronom",
+            "parties": [
+              {
+                "arabe": "ديال",
+                "latin": "dyal",
+                "role": "radical"
+              },
+              {
+                "arabe": "ك",
+                "latin": "ek",
+                "role": "pronom"
+              }
+            ],
+            "glose": "à toi : ton, ta",
+            "francais_indices": [
+              12
+            ]
+          },
+          {
+            "arabe": "هنا",
+            "latin": "hna",
+            "mot_id": "a1-01-hna",
+            "nature": "adverbe",
+            "glose": "ici",
+            "francais_indices": [
+              14
+            ]
+          }
+        ]
+      },
+      "choix": [
+        {
+          "phrase": {
+            "arabe": "شكرا بزاف، هاني جاي.",
+            "latin": "choukran bezzaf, hani jay.",
+            "francais": "Merci beaucoup, j’arrive.",
+            "audio": null,
+            "segments": [
+              {
+                "arabe": "شكرا",
+                "latin": "choukran",
+                "mot_id": "a1-01-choukran",
+                "nature": "expression",
+                "glose": "merci",
+                "francais_indices": [
+                  0
+                ]
+              },
+              {
+                "arabe": "بزاف",
+                "latin": "bezzaf",
+                "mot_id": "a1-03-bezzaf",
+                "nature": "adverbe",
+                "glose": "beaucoup, très",
+                "francais_indices": [
+                  1
+                ]
+              },
+              {
+                "arabe": "هاني",
+                "latin": "hani",
+                "mot_id": null,
+                "nature": "expression",
+                "glose": "me voici",
+                "francais_indices": [
+                  2,
+                  3
+                ]
+              },
+              {
+                "arabe": "جاي",
+                "latin": "jay",
+                "mot_id": "a1-05-ja",
+                "nature": "verbe",
+                "glose": "j’arrive",
+                "francais_indices": [
+                  2,
+                  3
+                ]
+              }
+            ]
+          },
+          "suivant": "fin-banque"
+        },
+        {
+          "phrase": {
+            "arabe": "لا، بناقص.",
+            "latin": "la, bna9eS.",
+            "francais": "Non, tant pis.",
+            "audio": null,
+            "segments": [
+              {
+                "arabe": "لا",
+                "latin": "la",
+                "mot_id": null,
+                "nature": "adverbe",
+                "glose": "non",
+                "francais_indices": [
+                  0
+                ]
+              },
+              {
+                "arabe": "بناقص",
+                "latin": "bna9eS",
+                "mot_id": "a2-19-bna9es",
+                "nature": "expression",
+                "glose": "tant pis, on laisse tomber",
+                "francais_indices": [
+                  1,
+                  2
+                ]
+              }
+            ]
+          },
+          "suivant": "fin-courte"
+        }
+      ],
+      "fin": null
+    },
+    {
+      "id": "fin-serf",
+      "personnage": "La caissière",
+      "replique": {
+        "arabe": "ماعليش. شدّ صرفك، خمسين درهم.",
+        "latin": "ma3lich. chedd Serfek, 5emsin derhem.",
+        "francais": "Ce n’est pas grave. Tenez votre monnaie, cinquante dirhams.",
+        "audio": null,
+        "segments": [
+          {
+            "arabe": "ماعليش",
+            "latin": "ma3lich",
+            "mot_id": "a2-25-ma3lich",
+            "nature": "expression",
+            "glose": "ce n’est pas grave",
+            "francais_indices": [
+              0,
+              1,
+              2,
+              3,
+              4
+            ]
+          },
+          {
+            "arabe": "شدّ",
+            "latin": "chedd",
+            "mot_id": "b1-45-chedd",
+            "nature": "verbe",
+            "glose": "il a touché",
+            "francais_indices": [
+              5
+            ]
+          },
+          {
+            "arabe": "صرفك",
+            "latin": "Serfek",
+            "mot_id": "a2-17-serf",
+            "nature": "nom",
+            "parties": [
+              {
+                "latin": "Serf",
+                "arabe": "صرف",
+                "role": "radical"
+              },
+              {
+                "latin": "ek",
+                "arabe": "ك",
+                "role": "pronom",
+                "nature": "pronom"
+              }
+            ],
+            "glose": "ta monnaie",
+            "francais_indices": [
+              6,
+              7
+            ]
+          },
+          {
+            "arabe": "خمسين",
+            "latin": "5emsin",
+            "mot_id": null,
+            "nature": "nombre",
+            "glose": "cinquante",
+            "francais_indices": [
+              8
+            ]
+          },
+          {
+            "arabe": "درهم",
+            "latin": "derhem",
+            "mot_id": "a1-03-derhem",
+            "nature": "nom",
+            "glose": "dirham",
+            "francais_indices": [
+              9
+            ]
+          }
+        ]
+      },
+      "choix": [],
+      "fin": {
+        "type": "reussie",
+        "explication": "Tu as payé en espèces et récupéré ta monnaie."
+      }
+    },
+    {
+      "id": "fin-ok",
+      "personnage": "La caissière",
+      "replique": {
+        "arabe": "مزيان. دابا نردّ ليك ميّة. شكرا!",
+        "latin": "mezyan. daba nredd lik mya. choukran!",
+        "francais": "Bien. Maintenant, je vous rends cent. Merci !",
+        "audio": null,
+        "segments": [
+          {
+            "arabe": "مزيان",
+            "latin": "mezyan",
+            "mot_id": "a1-01-mezyan",
+            "nature": "adverbe",
+            "glose": "bien",
+            "francais_indices": [
+              0
+            ]
+          },
+          {
+            "arabe": "دابا",
+            "latin": "daba",
+            "mot_id": "a1-02-daba",
+            "nature": "adverbe",
+            "glose": "maintenant",
+            "francais_indices": [
+              1
+            ]
+          },
+          {
+            "arabe": "نردّ",
+            "latin": "nredd",
+            "mot_id": "b1-45-redd",
+            "nature": "verbe",
+            "glose": "rendre, avec « je »",
+            "francais_indices": [
+              2,
+              4
+            ]
+          },
+          {
+            "arabe": "ليك",
+            "latin": "lik",
+            "mot_id": "a1-14-liya",
+            "nature": "preposition",
+            "parties": [
+              {
+                "arabe": "ل",
+                "latin": "l",
+                "nature": "preposition",
+                "role": "preposition"
+              },
+              {
+                "arabe": "يك",
+                "latin": "ik",
+                "nature": "pronom",
+                "role": "pronom"
+              }
+            ],
+            "glose": "à toi, te",
+            "francais_indices": [
+              3
+            ]
+          },
+          {
+            "arabe": "ميّة",
+            "latin": "mya",
+            "mot_id": "a2-19-mya",
+            "nature": "nombre",
+            "glose": "cent",
+            "francais_indices": [
+              5
+            ]
+          },
+          {
+            "arabe": "شكرا",
+            "latin": "choukran",
+            "mot_id": "a1-01-choukran",
+            "nature": "expression",
+            "glose": "merci",
+            "francais_indices": [
+              6
+            ]
+          }
+        ]
+      },
+      "choix": [],
+      "fin": {
+        "type": "reussie",
+        "explication": "Tu as donné cinquante dirhams de plus : la caissière te rend un billet de cent."
+      }
+    },
+    {
+      "id": "fin-banque",
+      "personnage": "La caissière",
+      "replique": {
+        "arabe": "ماشي مشكل، خود راحتك.",
+        "latin": "machi mouchkil, 5oud ra7tek.",
+        "francais": "Pas de problème, prenez votre temps.",
+        "audio": null,
+        "segments": [
+          {
+            "arabe": "ماشي",
+            "latin": "machi",
+            "mot_id": "a1-01-machi",
+            "nature": "negation",
+            "glose": "ne… pas",
+            "francais_indices": [
+              0,
+              1
+            ]
+          },
+          {
+            "arabe": "مشكل",
+            "latin": "mouchkil",
+            "mot_id": "a1-14-mouchkil",
+            "nature": "nom",
+            "glose": "problème",
+            "francais_indices": [
+              2
+            ]
+          },
+          {
+            "arabe": "خود راحتك",
+            "latin": "5oud ra7tek",
+            "mot_id": "a2-25-5oud-ra7tek",
+            "nature": "expression",
+            "glose": "prends ton temps",
+            "francais_indices": [
+              3,
+              4,
+              5
+            ]
+          }
+        ]
+      },
+      "choix": [],
+      "fin": {
+        "type": "reussie",
+        "explication": "La carte ne marchait pas, et tu as trouvé une solution."
+      }
+    },
+    {
+      "id": "fin-courte",
+      "personnage": "La caissière",
+      "replique": {
+        "arabe": "واخا، بسلامة.",
+        "latin": "wa5a, bslama.",
+        "francais": "D’accord, au revoir.",
+        "audio": null,
+        "segments": [
+          {
+            "arabe": "واخا",
+            "latin": "wa5a",
+            "mot_id": "a1-03-wa5a",
+            "nature": "expression",
+            "glose": "d’accord",
+            "francais_indices": [
+              0,
+              1
+            ]
+          },
+          {
+            "arabe": "بسلامة",
+            "latin": "bslama",
+            "mot_id": "a1-01-bslama",
+            "nature": "expression",
+            "glose": "au revoir",
+            "francais_indices": [
+              2,
+              3
+            ]
+          }
+        ]
+      },
+      "choix": [],
+      "fin": {
+        "type": "maladroite",
+        "explication": "Tu repars sans tes courses. Tu pouvais demander où retirer de l’argent, puis revenir."
+      }
+    }
+  ],
+  "source": {
+    "type": "modele",
+    "ref": null
+  },
+  "doute": null,
+  "review_status": "a_relire"
+}

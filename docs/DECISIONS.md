@@ -546,3 +546,23 @@ Plan accepté par l'utilisateur le 27 décembre 2026.
 | `antretyan` enseigné, `mou9abala` signalé comme plus soigné | emprunt courant à l'entretien d'embauche |
 | `mneDDem` et `waDifa` écrits avec ظ | comme `neDDem` dans l'unité 41 |
 | Enregistrements 995 et 8269 retirés | texte incertain ; aucun mot enseigné |
+
+## Unités B1 45 et 46
+
+Écrites sans plan préalable, à la demande de l'utilisateur.
+
+| Décision | Raison |
+|---|---|
+| Quatre notions ajoutées à `content/grammaire.json` : parler d'un prix, dire ce qui reste, suivre un dossier, demander une heure et un délai | chaque unité enseigne trois notions |
+| Test de la carte des notions : `notion-passif` devient « bloquée », `notion-verbes-derives` sert d'exemple « à venir » | l'unité 46 est rédigée ; l'exigence du test ne change pas |
+| « Devoir de l'argent » (`kantsalek`) n'est pas enseigné | DODa lui donne deux sens contraires |
+| `ba9i` enseigné comme fixe devant `3endi` ; `ba9ya` et `ma b9atch` signalés | l'accord avec la chose s'entend aussi |
+| `t9bel` sans impératif | on ne l'emploie presque pas |
+| `t-` et `tt-` présentés comme deux prononciations du même préfixe | l'usage varie selon les verbes et les personnes |
+| Le passif `tsre9` accepté à côté de `chefrou liya`, `ser9ou liya` et `tchefrou` | tous courants pour « on m'a volé » |
+| `merfouD` et `Dara2ib` notés « un peu soigné » ; `merfouD` sans référence, source « modele » | aucun exemple sûr dans DODa avec ce sens |
+| `kount`, `msouldi`, `lakart bounkir`, `foutoukoupi` | la translittération canonique n'a pas de `o` |
+| `kaytsemma` pour une chose ; `chnou smiyt…` signalé comme très courant | les deux s'emploient |
+| Enregistrement 9219 retiré | l'arabe et l'anglais de la source se contredisent, et le chiffre est faux |
+| Enregistrement 11281 gardé avec `tser9ou` | texte de la source ; la transcription automatique entend `ser9ou`, le `t` s'entend à peine |
+| Enregistrement 8124 gardé avec `mektab` | texte de la source ; la transcription automatique entend le pluriel |

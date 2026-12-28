@@ -1,0 +1,1230 @@
+{
+  "id": "b1-46-situation",
+  "titre": "On m’a volé mes papiers",
+  "mission": "À Marrakech, ton sac a disparu dans le bus, avec tes papiers. Va au commissariat et explique ce qui s’est passé.",
+  "depart": "debut",
+  "noeuds": [
+    {
+      "id": "debut",
+      "personnage": "Le policier",
+      "replique": {
+        "arabe": "تفضل. شنو وقع؟",
+        "latin": "tfeDDel. chnou w9e3?",
+        "francais": "Je vous en prie. Que s’est-il passé ?",
+        "audio": null,
+        "segments": [
+          {
+            "arabe": "تفضل",
+            "latin": "tfeDDel",
+            "mot_id": "a1-03-tfeddel",
+            "nature": "expression",
+            "glose": "je t’en prie, voilà",
+            "francais_indices": [
+              0,
+              1,
+              2,
+              3
+            ]
+          },
+          {
+            "arabe": "شنو",
+            "latin": "chnou",
+            "mot_id": "a1-01-chnou",
+            "nature": "interrogatif",
+            "glose": "quoi",
+            "francais_indices": [
+              4
+            ]
+          },
+          {
+            "arabe": "وقع",
+            "latin": "w9e3",
+            "mot_id": "a2-18-w9e3",
+            "nature": "verbe",
+            "glose": "il s’est passé, c’est arrivé",
+            "francais_indices": [
+              5,
+              6,
+              7
+            ]
+          }
+        ]
+      },
+      "choix": [
+        {
+          "phrase": {
+            "arabe": "تسرقو ليا الوراق.",
+            "latin": "tser9ou liya lwra9.",
+            "francais": "On m’a volé les papiers.",
+            "audio": "b1-46/ecoute-4.mp3",
+            "segments": [
+              {
+                "arabe": "تسرقو",
+                "latin": "tser9ou",
+                "mot_id": "b1-46-tsre9",
+                "nature": "verbe",
+                "parties": [
+                  {
+                    "latin": "t",
+                    "arabe": "ت",
+                    "role": "prefixe"
+                  },
+                  {
+                    "latin": "ser9",
+                    "arabe": "سرق",
+                    "role": "radical"
+                  },
+                  {
+                    "latin": "ou",
+                    "arabe": "و",
+                    "role": "suffixe"
+                  }
+                ],
+                "glose": "ils ont été volés",
+                "francais_indices": [
+                  2,
+                  3
+                ]
+              },
+              {
+                "arabe": "ليا",
+                "latin": "liya",
+                "mot_id": "a1-14-liya",
+                "nature": "preposition",
+                "parties": [
+                  {
+                    "arabe": "ل",
+                    "latin": "l",
+                    "nature": "preposition",
+                    "role": "preposition"
+                  },
+                  {
+                    "arabe": "يا",
+                    "latin": "iya",
+                    "nature": "pronom",
+                    "role": "pronom"
+                  }
+                ],
+                "glose": "à moi, me",
+                "francais_indices": [
+                  0,
+                  1
+                ]
+              },
+              {
+                "arabe": "الوراق",
+                "latin": "lwra9",
+                "mot_id": "a1-16-wer9a",
+                "nature": "nom",
+                "parties": [
+                  {
+                    "arabe": "ال",
+                    "latin": "l",
+                    "nature": "article",
+                    "role": "article"
+                  },
+                  {
+                    "arabe": "وراق",
+                    "latin": "wra9",
+                    "role": "radical"
+                  }
+                ],
+                "glose": "les papiers",
+                "francais_indices": [
+                  4,
+                  5
+                ]
+              }
+            ]
+          },
+          "suivant": "lieu"
+        },
+        {
+          "phrase": {
+            "arabe": "بغيت واحد المعلومة.",
+            "latin": "bghit wa7ed lma3louma.",
+            "francais": "Je voudrais un renseignement.",
+            "audio": null,
+            "segments": [
+              {
+                "arabe": "بغيت",
+                "latin": "bghit",
+                "mot_id": "a1-03-bgha",
+                "nature": "verbe",
+                "parties": [
+                  {
+                    "arabe": "بغي",
+                    "latin": "bghi",
+                    "role": "radical"
+                  },
+                  {
+                    "arabe": "ت",
+                    "latin": "t",
+                    "role": "suffixe"
+                  }
+                ],
+                "glose": "je veux",
+                "francais_indices": [
+                  0,
+                  1
+                ]
+              },
+              {
+                "arabe": "واحد",
+                "latin": "wa7ed",
+                "mot_id": "a1-14-wa7ed",
+                "nature": "nombre",
+                "glose": "un",
+                "francais_indices": [
+                  2,
+                  3
+                ]
+              },
+              {
+                "arabe": "المعلومة",
+                "latin": "lma3louma",
+                "mot_id": "b1-46-ma3louma",
+                "nature": "nom",
+                "parties": [
+                  {
+                    "latin": "l",
+                    "arabe": "ال",
+                    "role": "article",
+                    "nature": "article"
+                  },
+                  {
+                    "latin": "ma3louma",
+                    "arabe": "معلومة",
+                    "role": "radical"
+                  }
+                ],
+                "glose": "l’information",
+                "francais_indices": [
+                  2,
+                  3
+                ]
+              }
+            ]
+          },
+          "suivant": "precise"
+        }
+      ],
+      "fin": null
+    },
+    {
+      "id": "precise",
+      "personnage": "Le policier",
+      "replique": {
+        "arabe": "واخا. شنو بغيتي تعرف؟",
+        "latin": "wa5a. chnou bghiti t3ref?",
+        "francais": "D’accord. Que voulez-vous savoir ?",
+        "audio": null,
+        "segments": [
+          {
+            "arabe": "واخا",
+            "latin": "wa5a",
+            "mot_id": "a1-03-wa5a",
+            "nature": "expression",
+            "glose": "d’accord",
+            "francais_indices": [
+              0,
+              1
+            ]
+          },
+          {
+            "arabe": "شنو",
+            "latin": "chnou",
+            "mot_id": "a1-01-chnou",
+            "nature": "interrogatif",
+            "glose": "quoi",
+            "francais_indices": [
+              2
+            ]
+          },
+          {
+            "arabe": "بغيتي",
+            "latin": "bghiti",
+            "mot_id": "a1-03-bgha",
+            "nature": "verbe",
+            "parties": [
+              {
+                "arabe": "بغي",
+                "latin": "bghi",
+                "role": "radical"
+              },
+              {
+                "arabe": "تي",
+                "latin": "ti",
+                "role": "suffixe"
+              }
+            ],
+            "glose": "tu veux",
+            "francais_indices": [
+              3
+            ]
+          },
+          {
+            "arabe": "تعرف",
+            "latin": "t3ref",
+            "mot_id": "a1-10-3ref",
+            "nature": "verbe",
+            "parties": [
+              {
+                "latin": "t",
+                "arabe": "ت",
+                "role": "prefixe"
+              },
+              {
+                "latin": "3ref",
+                "arabe": "عرف",
+                "role": "radical"
+              }
+            ],
+            "glose": "savoir, avec « tu »",
+            "francais_indices": [
+              4
+            ]
+          }
+        ]
+      },
+      "choix": [
+        {
+          "phrase": {
+            "arabe": "تسرقو ليا الوراق. شنو خاصّني ندير؟",
+            "latin": "tser9ou liya lwra9. chnou 5aSSni ndir?",
+            "francais": "On m’a volé les papiers. Que dois-je faire ?",
+            "audio": null,
+            "segments": [
+              {
+                "arabe": "تسرقو",
+                "latin": "tser9ou",
+                "mot_id": "b1-46-tsre9",
+                "nature": "verbe",
+                "parties": [
+                  {
+                    "latin": "t",
+                    "arabe": "ت",
+                    "role": "prefixe"
+                  },
+                  {
+                    "latin": "ser9",
+                    "arabe": "سرق",
+                    "role": "radical"
+                  },
+                  {
+                    "latin": "ou",
+                    "arabe": "و",
+                    "role": "suffixe"
+                  }
+                ],
+                "glose": "ils ont été volés",
+                "francais_indices": [
+                  2,
+                  3
+                ]
+              },
+              {
+                "arabe": "ليا",
+                "latin": "liya",
+                "mot_id": "a1-14-liya",
+                "nature": "preposition",
+                "parties": [
+                  {
+                    "arabe": "ل",
+                    "latin": "l",
+                    "nature": "preposition",
+                    "role": "preposition"
+                  },
+                  {
+                    "arabe": "يا",
+                    "latin": "iya",
+                    "nature": "pronom",
+                    "role": "pronom"
+                  }
+                ],
+                "glose": "à moi, me",
+                "francais_indices": [
+                  0,
+                  1
+                ]
+              },
+              {
+                "arabe": "الوراق",
+                "latin": "lwra9",
+                "mot_id": "a1-16-wer9a",
+                "nature": "nom",
+                "parties": [
+                  {
+                    "arabe": "ال",
+                    "latin": "l",
+                    "nature": "article",
+                    "role": "article"
+                  },
+                  {
+                    "arabe": "وراق",
+                    "latin": "wra9",
+                    "role": "radical"
+                  }
+                ],
+                "glose": "les papiers",
+                "francais_indices": [
+                  4,
+                  5
+                ]
+              },
+              {
+                "arabe": "شنو",
+                "latin": "chnou",
+                "mot_id": "a1-01-chnou",
+                "nature": "interrogatif",
+                "glose": "quoi",
+                "francais_indices": [
+                  6
+                ]
+              },
+              {
+                "arabe": "خاصّني",
+                "latin": "5aSSni",
+                "mot_id": "a1-16-5assni",
+                "nature": "verbe",
+                "parties": [
+                  {
+                    "arabe": "خاصّ",
+                    "latin": "5aSS",
+                    "role": "radical"
+                  },
+                  {
+                    "arabe": "ني",
+                    "latin": "ni",
+                    "nature": "pronom",
+                    "role": "pronom"
+                  }
+                ],
+                "glose": "il me faut : je dois",
+                "francais_indices": [
+                  7
+                ]
+              },
+              {
+                "arabe": "ندير",
+                "latin": "ndir",
+                "mot_id": "a1-01-dar",
+                "nature": "verbe",
+                "glose": "faire, avec « je »",
+                "francais_indices": [
+                  8
+                ]
+              }
+            ]
+          },
+          "suivant": "lieu"
+        },
+        {
+          "phrase": {
+            "arabe": "والو، شكرا.",
+            "latin": "walou, choukran.",
+            "francais": "Rien, merci.",
+            "audio": "a1-03/ecoute-15.mp3",
+            "segments": [
+              {
+                "arabe": "والو",
+                "latin": "walou",
+                "mot_id": "a1-15-walou",
+                "nature": "pronom",
+                "glose": "rien",
+                "francais_indices": [
+                  0
+                ]
+              },
+              {
+                "arabe": "شكرا",
+                "latin": "choukran",
+                "mot_id": "a1-01-choukran",
+                "nature": "expression",
+                "glose": "merci",
+                "francais_indices": [
+                  1
+                ]
+              }
+            ]
+          },
+          "suivant": "fin-courte"
+        }
+      ],
+      "fin": null
+    },
+    {
+      "id": "lieu",
+      "personnage": "Le policier",
+      "replique": {
+        "arabe": "فين؟ و فوقاش؟",
+        "latin": "fin? w fou9ach?",
+        "francais": "Où ? Et quand ?",
+        "audio": null,
+        "segments": [
+          {
+            "arabe": "فين",
+            "latin": "fin",
+            "mot_id": "a1-02-fin",
+            "nature": "interrogatif",
+            "glose": "où",
+            "francais_indices": [
+              0
+            ]
+          },
+          {
+            "arabe": "و",
+            "latin": "w",
+            "mot_id": "a1-01-w",
+            "nature": "connecteur",
+            "glose": "et",
+            "francais_indices": [
+              1
+            ]
+          },
+          {
+            "arabe": "فوقاش",
+            "latin": "fou9ach",
+            "mot_id": "b1-46-fou9ach",
+            "nature": "interrogatif",
+            "glose": "quand",
+            "francais_indices": [
+              2
+            ]
+          }
+        ]
+      },
+      "choix": [
+        {
+          "phrase": {
+            "arabe": "ف الطوبيس، البارح ف العشية.",
+            "latin": "f TToubis, lbare7 f l3chiya.",
+            "francais": "Dans le bus, hier en fin d’après-midi.",
+            "audio": null,
+            "segments": [
+              {
+                "arabe": "ف",
+                "latin": "f",
+                "mot_id": "a1-01-f",
+                "nature": "preposition",
+                "glose": "dans",
+                "francais_indices": [
+                  0
+                ]
+              },
+              {
+                "arabe": "الطوبيس",
+                "latin": "TToubis",
+                "mot_id": "a1-12-toubis",
+                "nature": "nom",
+                "parties": [
+                  {
+                    "latin": "T",
+                    "arabe": "ال",
+                    "role": "article",
+                    "nature": "article"
+                  },
+                  {
+                    "latin": "Toubis",
+                    "arabe": "طوبيس",
+                    "role": "radical"
+                  }
+                ],
+                "glose": "le bus",
+                "francais_indices": [
+                  1,
+                  2
+                ]
+              },
+              {
+                "arabe": "البارح",
+                "latin": "lbare7",
+                "mot_id": "a1-06-lbare7",
+                "nature": "adverbe",
+                "glose": "hier",
+                "francais_indices": [
+                  3
+                ]
+              },
+              {
+                "arabe": "ف",
+                "latin": "f",
+                "mot_id": "a1-01-f",
+                "nature": "preposition",
+                "glose": "dans",
+                "francais_indices": [
+                  4,
+                  5,
+                  6,
+                  7
+                ]
+              },
+              {
+                "arabe": "العشية",
+                "latin": "l3chiya",
+                "mot_id": "a1-06-3chiya",
+                "nature": "nom",
+                "parties": [
+                  {
+                    "arabe": "ال",
+                    "latin": "l",
+                    "role": "article"
+                  },
+                  {
+                    "arabe": "عشية",
+                    "latin": "3chiya",
+                    "role": "radical"
+                  }
+                ],
+                "glose": "la fin d’après-midi",
+                "francais_indices": [
+                  4,
+                  5,
+                  6,
+                  7
+                ]
+              }
+            ]
+          },
+          "suivant": "numero"
+        },
+        {
+          "phrase": {
+            "arabe": "ما عرفتش.",
+            "latin": "ma 3reftch.",
+            "francais": "Je ne sais pas.",
+            "audio": "a1-10/ecoute-3.mp3",
+            "segments": [
+              {
+                "arabe": "ما عرفتش",
+                "latin": "ma 3reftch",
+                "mot_id": "a1-10-3ref",
+                "nature": "verbe",
+                "glose": "je ne sais pas, je ne connais pas",
+                "francais_indices": [
+                  0,
+                  1,
+                  2,
+                  3
+                ]
+              }
+            ]
+          },
+          "suivant": "fin-courte"
+        }
+      ],
+      "fin": null
+    },
+    {
+      "id": "numero",
+      "personnage": "Le policier",
+      "replique": {
+        "arabe": "غادي نسجّل الشكاية. شنو هي لادريسا ديالك؟",
+        "latin": "ghadi nsejjel chchikaya. chnou hiya ladrisa dyalek?",
+        "francais": "Je vais enregistrer la plainte. Quelle est votre adresse ?",
+        "audio": null,
+        "segments": [
+          {
+            "arabe": "غادي",
+            "latin": "ghadi",
+            "mot_id": null,
+            "nature": "verbe",
+            "glose": "marque le futur",
+            "francais_indices": [
+              0,
+              1
+            ]
+          },
+          {
+            "arabe": "نسجّل",
+            "latin": "nsejjel",
+            "mot_id": "b1-46-sejjel",
+            "nature": "verbe",
+            "parties": [
+              {
+                "latin": "n",
+                "arabe": "ن",
+                "role": "prefixe"
+              },
+              {
+                "latin": "sejjel",
+                "arabe": "سجّل",
+                "role": "radical"
+              }
+            ],
+            "glose": "enregistrer, avec « je »",
+            "francais_indices": [
+              2
+            ]
+          },
+          {
+            "arabe": "الشكاية",
+            "latin": "chchikaya",
+            "mot_id": "a2-35-chikaya",
+            "nature": "nom",
+            "parties": [
+              {
+                "latin": "ch",
+                "arabe": "ال",
+                "role": "article",
+                "nature": "article"
+              },
+              {
+                "latin": "chikaya",
+                "arabe": "شكاية",
+                "role": "radical"
+              }
+            ],
+            "glose": "la plainte",
+            "francais_indices": [
+              3,
+              4
+            ]
+          },
+          {
+            "arabe": "شنو",
+            "latin": "chnou",
+            "mot_id": "a1-01-chnou",
+            "nature": "interrogatif",
+            "glose": "quoi",
+            "francais_indices": [
+              5,
+              6
+            ]
+          },
+          {
+            "arabe": "هي",
+            "latin": "hiya",
+            "mot_id": "a1-01-hiya",
+            "nature": "pronom",
+            "glose": "elle",
+            "francais_indices": [
+              5,
+              6
+            ]
+          },
+          {
+            "arabe": "لادريسا",
+            "latin": "ladrisa",
+            "mot_id": "b1-46-ladrisa",
+            "nature": "nom",
+            "glose": "l’adresse",
+            "francais_indices": [
+              8
+            ]
+          },
+          {
+            "arabe": "ديالك",
+            "latin": "dyalek",
+            "mot_id": "a1-02-dyal",
+            "nature": "pronom",
+            "parties": [
+              {
+                "arabe": "ديال",
+                "latin": "dyal",
+                "role": "radical"
+              },
+              {
+                "arabe": "ك",
+                "latin": "ek",
+                "role": "pronom"
+              }
+            ],
+            "glose": "à toi : ton, ta",
+            "francais_indices": [
+              7
+            ]
+          }
+        ]
+      },
+      "choix": [
+        {
+          "phrase": {
+            "arabe": "لادريسا مكتوبة هنا، و ها هو الرقم د التيليفون.",
+            "latin": "ladrisa mektouba hna, w ha houwa rra9m d ttilifoun.",
+            "francais": "L’adresse est écrite ici, et voici le numéro de téléphone.",
+            "audio": null,
+            "segments": [
+              {
+                "arabe": "لادريسا",
+                "latin": "ladrisa",
+                "mot_id": "b1-46-ladrisa",
+                "nature": "nom",
+                "glose": "l’adresse",
+                "francais_indices": [
+                  0,
+                  1
+                ]
+              },
+              {
+                "arabe": "مكتوبة",
+                "latin": "mektouba",
+                "mot_id": "a2-28-kteb",
+                "nature": "adjectif",
+                "parties": [
+                  {
+                    "latin": "mektoub",
+                    "arabe": "مكتوب",
+                    "role": "radical"
+                  },
+                  {
+                    "latin": "a",
+                    "arabe": "ة",
+                    "role": "suffixe"
+                  }
+                ],
+                "glose": "écrite",
+                "francais_indices": [
+                  2,
+                  3
+                ]
+              },
+              {
+                "arabe": "هنا",
+                "latin": "hna",
+                "mot_id": "a1-01-hna",
+                "nature": "adverbe",
+                "glose": "ici",
+                "francais_indices": [
+                  4
+                ]
+              },
+              {
+                "arabe": "و",
+                "latin": "w",
+                "mot_id": "a1-01-w",
+                "nature": "connecteur",
+                "glose": "et",
+                "francais_indices": [
+                  5
+                ]
+              },
+              {
+                "arabe": "ها هو",
+                "latin": "ha houwa",
+                "mot_id": "a1-02-hada",
+                "nature": "expression",
+                "glose": "le voici",
+                "francais_indices": [
+                  6
+                ]
+              },
+              {
+                "arabe": "الرقم",
+                "latin": "rra9m",
+                "mot_id": "b1-46-ra9m",
+                "nature": "nom",
+                "parties": [
+                  {
+                    "latin": "r",
+                    "arabe": "ال",
+                    "role": "article",
+                    "nature": "article"
+                  },
+                  {
+                    "latin": "ra9m",
+                    "arabe": "رقم",
+                    "role": "radical"
+                  }
+                ],
+                "glose": "le numéro",
+                "francais_indices": [
+                  7,
+                  8
+                ]
+              },
+              {
+                "arabe": "د",
+                "latin": "d",
+                "mot_id": "a1-02-dyal",
+                "nature": "preposition",
+                "glose": "de : forme courte de dyal",
+                "francais_indices": [
+                  9
+                ]
+              },
+              {
+                "arabe": "التيليفون",
+                "latin": "ttilifoun",
+                "mot_id": "a1-14-tilifoun",
+                "nature": "nom",
+                "parties": [
+                  {
+                    "arabe": "ال",
+                    "latin": "t",
+                    "role": "article"
+                  },
+                  {
+                    "arabe": "تيليفون",
+                    "latin": "tilifoun",
+                    "role": "radical"
+                  }
+                ],
+                "glose": "le téléphone",
+                "francais_indices": [
+                  10
+                ]
+              }
+            ]
+          },
+          "suivant": "fin-ok"
+        },
+        {
+          "phrase": {
+            "arabe": "فوقاش ناخود الورقة؟",
+            "latin": "fou9ach n5oud lwer9a?",
+            "francais": "Quand est-ce que je prends le papier ?",
+            "audio": null,
+            "segments": [
+              {
+                "arabe": "فوقاش",
+                "latin": "fou9ach",
+                "mot_id": "b1-46-fou9ach",
+                "nature": "interrogatif",
+                "glose": "quand",
+                "francais_indices": [
+                  0
+                ]
+              },
+              {
+                "arabe": "ناخود",
+                "latin": "n5oud",
+                "mot_id": "a1-09-5da",
+                "nature": "verbe",
+                "parties": [
+                  {
+                    "latin": "n",
+                    "arabe": "ن",
+                    "role": "prefixe"
+                  },
+                  {
+                    "latin": "5oud",
+                    "arabe": "اخود",
+                    "role": "radical"
+                  }
+                ],
+                "glose": "prendre, avec « je »",
+                "francais_indices": [
+                  1,
+                  2,
+                  3,
+                  4
+                ]
+              },
+              {
+                "arabe": "الورقة",
+                "latin": "lwer9a",
+                "mot_id": "a1-16-wer9a",
+                "nature": "nom",
+                "glose": "la feuille, le papier",
+                "francais_indices": [
+                  5,
+                  6
+                ]
+              }
+            ]
+          },
+          "suivant": "fin-delai"
+        }
+      ],
+      "fin": null
+    },
+    {
+      "id": "fin-ok",
+      "personnage": "Le policier",
+      "replique": {
+        "arabe": "مزيان. إلا لقينا شي حاجة، نعيّطو ليك.",
+        "latin": "mezyan. ila l9ina chi 7aja, n3eyyTou lik.",
+        "francais": "Bien. Si nous trouvons quelque chose, nous vous appelons.",
+        "audio": null,
+        "segments": [
+          {
+            "arabe": "مزيان",
+            "latin": "mezyan",
+            "mot_id": "a1-01-mezyan",
+            "nature": "adverbe",
+            "glose": "bien",
+            "francais_indices": [
+              0
+            ]
+          },
+          {
+            "arabe": "إلا",
+            "latin": "ila",
+            "mot_id": "a1-13-ila",
+            "nature": "connecteur",
+            "glose": "si",
+            "francais_indices": [
+              1
+            ]
+          },
+          {
+            "arabe": "لقينا",
+            "latin": "l9ina",
+            "mot_id": "a2-18-l9it",
+            "nature": "verbe",
+            "parties": [
+              {
+                "arabe": "لقي",
+                "latin": "l9i",
+                "role": "radical"
+              },
+              {
+                "arabe": "نا",
+                "latin": "na",
+                "role": "suffixe"
+              }
+            ],
+            "glose": "nous avons trouvé",
+            "francais_indices": [
+              2,
+              3
+            ]
+          },
+          {
+            "arabe": "شي حاجة",
+            "latin": "chi 7aja",
+            "mot_id": "a1-03-chi-7aja",
+            "nature": "expression",
+            "glose": "quelque chose",
+            "francais_indices": [
+              4,
+              5
+            ]
+          },
+          {
+            "arabe": "نعيّطو",
+            "latin": "n3eyyTou",
+            "mot_id": "a1-14-3eyyet",
+            "nature": "verbe",
+            "glose": "appeler, avec « nous »",
+            "francais_indices": [
+              6,
+              8
+            ]
+          },
+          {
+            "arabe": "ليك",
+            "latin": "lik",
+            "mot_id": "a1-14-liya",
+            "nature": "preposition",
+            "parties": [
+              {
+                "arabe": "ل",
+                "latin": "l",
+                "nature": "preposition",
+                "role": "preposition"
+              },
+              {
+                "arabe": "يك",
+                "latin": "ik",
+                "nature": "pronom",
+                "role": "pronom"
+              }
+            ],
+            "glose": "à toi, te",
+            "francais_indices": [
+              7
+            ]
+          }
+        ]
+      },
+      "choix": [],
+      "fin": {
+        "type": "reussie",
+        "explication": "Tu as expliqué le vol, le lieu, le moment, et tu as laissé tes coordonnées."
+      }
+    },
+    {
+      "id": "fin-delai",
+      "personnage": "Le policier",
+      "replique": {
+        "arabe": "غدا، مع التسعود. ولكن عطيني لادريسا!",
+        "latin": "ghedda, m3a ttes3oud. walakin 3Tini ladrisa!",
+        "francais": "Demain, à neuf heures. Mais donnez-moi l’adresse !",
+        "audio": null,
+        "segments": [
+          {
+            "arabe": "غدا",
+            "latin": "ghedda",
+            "mot_id": "a1-06-ghedda",
+            "nature": "adverbe",
+            "glose": "demain",
+            "francais_indices": [
+              0
+            ]
+          },
+          {
+            "arabe": "مع",
+            "latin": "m3a",
+            "mot_id": "a1-02-m3a",
+            "nature": "preposition",
+            "glose": "avec",
+            "francais_indices": [
+              1
+            ]
+          },
+          {
+            "arabe": "التسعود",
+            "latin": "ttes3oud",
+            "mot_id": "a1-04-tes3oud",
+            "nature": "nombre",
+            "parties": [
+              {
+                "arabe": "ال",
+                "latin": "t",
+                "role": "article"
+              },
+              {
+                "arabe": "تسعود",
+                "latin": "tes3oud",
+                "role": "radical"
+              }
+            ],
+            "glose": "neuf heures",
+            "francais_indices": [
+              2,
+              3
+            ]
+          },
+          {
+            "arabe": "ولكن",
+            "latin": "walakin",
+            "mot_id": "a1-02-walakin",
+            "nature": "connecteur",
+            "glose": "mais",
+            "francais_indices": [
+              4
+            ]
+          },
+          {
+            "arabe": "عطيني",
+            "latin": "3Tini",
+            "mot_id": "a1-04-3tini",
+            "nature": "verbe",
+            "parties": [
+              {
+                "arabe": "عطي",
+                "latin": "3Ti",
+                "role": "radical"
+              },
+              {
+                "arabe": "ني",
+                "latin": "ni",
+                "role": "suffixe"
+              }
+            ],
+            "glose": "donne-moi",
+            "francais_indices": [
+              5
+            ]
+          },
+          {
+            "arabe": "لادريسا",
+            "latin": "ladrisa",
+            "mot_id": "b1-46-ladrisa",
+            "nature": "nom",
+            "glose": "l’adresse",
+            "francais_indices": [
+              6,
+              7
+            ]
+          }
+        ]
+      },
+      "choix": [],
+      "fin": {
+        "type": "reussie",
+        "explication": "La plainte est enregistrée. Pense à répondre d’abord à la question posée : l’adresse."
+      }
+    },
+    {
+      "id": "fin-courte",
+      "personnage": "Le policier",
+      "replique": {
+        "arabe": "واخا. إلا بغيتي شي حاجة، رجع.",
+        "latin": "wa5a. ila bghiti chi 7aja, rje3.",
+        "francais": "D’accord. Si vous voulez quelque chose, revenez.",
+        "audio": null,
+        "segments": [
+          {
+            "arabe": "واخا",
+            "latin": "wa5a",
+            "mot_id": "a1-03-wa5a",
+            "nature": "expression",
+            "glose": "d’accord",
+            "francais_indices": [
+              0,
+              1
+            ]
+          },
+          {
+            "arabe": "إلا",
+            "latin": "ila",
+            "mot_id": "a1-13-ila",
+            "nature": "connecteur",
+            "glose": "si",
+            "francais_indices": [
+              2
+            ]
+          },
+          {
+            "arabe": "بغيتي",
+            "latin": "bghiti",
+            "mot_id": "a1-03-bgha",
+            "nature": "verbe",
+            "parties": [
+              {
+                "arabe": "بغي",
+                "latin": "bghi",
+                "role": "radical"
+              },
+              {
+                "arabe": "تي",
+                "latin": "ti",
+                "role": "suffixe"
+              }
+            ],
+            "glose": "tu veux",
+            "francais_indices": [
+              3,
+              4
+            ]
+          },
+          {
+            "arabe": "شي حاجة",
+            "latin": "chi 7aja",
+            "mot_id": "a1-03-chi-7aja",
+            "nature": "expression",
+            "glose": "quelque chose",
+            "francais_indices": [
+              5,
+              6
+            ]
+          },
+          {
+            "arabe": "رجع",
+            "latin": "rje3",
+            "mot_id": null,
+            "nature": "verbe",
+            "glose": "reviens",
+            "francais_indices": [
+              7
+            ]
+          }
+        ]
+      },
+      "choix": [],
+      "fin": {
+        "type": "maladroite",
+        "explication": "Le policier n’a pas assez d’informations. Dis ce qui a été volé, où et quand."
+      }
+    }
+  ],
+  "source": {
+    "type": "modele",
+    "ref": null
+  },
+  "doute": null,
+  "review_status": "a_relire"
+}
