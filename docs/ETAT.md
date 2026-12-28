@@ -160,7 +160,7 @@
   - contenu et exercices contrôlés par `relecteur-darija` ; corrections faites, non relues une seconde fois ; phrases d'écoute seulement comparées à une transcription automatique ; choix dans `docs/DECISIONS.md` ;
   - `npm run parcours` joué en entier sur chacune, l'une après l'autre, puis `npm run parcours:suivi` avec 50 unités : aucun défaut mesuré, sauf que le tirage n'a donné aucune dictée (même hasard que pour les unités précédentes) ;
 - Unités B1 51 « L'humour » (29 mots, verbes `bka`, `D7ek`) et 52 « Le voisinage » (29 mots, verbes `tfahem`, `de99`), écrites le 28 décembre 2026, **pas encore fusionnées** :
-  - chacune : 3 fiches, 5 leçons, 55 exercices, dialogue, texte, mise en situation ; 52 enregistrements réels chacune, dont une vingtaine choisis pour faire entendre des mots d'unités plus anciennes, sans rapport avec le thème ;
+  - chacune : 3 fiches, 5 leçons, 55 exercices, dialogue, texte, mise en situation ; 52 et 48 enregistrements réels, comparés à leur texte par transcription automatique (4 retirés : le son en disait plus que le texte), dont une vingtaine choisis pour faire entendre des mots d'unités plus anciennes, sans rapport avec le thème ;
   - contenu et exercices contrôlés par `relecteur-darija` ; corrections faites, non relues une seconde fois ; choix dans `docs/DECISIONS.md` ;
   - parcours complets : en cours.
 - Consignes « J'observe » des unités 1 à 48 comparées une à une aux phrases affichées, le 28 décembre 2026 : 23 réécrites, dans les unités 20, 23, 26, 28, 29, 30, 33, 34, 42 et 48 ; elles demandaient une chose absente de l'écran, souvent tirée du dialogue. Fusionné le 28 décembre 2026, avec l'accord de l'utilisateur.
@@ -180,7 +180,7 @@
 
 ## Points connus
 - Le parcours de l'unité 12 s'est arrêté deux fois sur un délai de 5 secondes (une photo d'écran, puis le retour à l'unité après « Terminer »), avec d'autres contrôles en parallèle ; joué seul, il passe en entier. La photo a de nouveau dépassé 5 secondes sur l'unité 14, deux parcours à la fois : `scripts/parcours.ts` lui laisse maintenant 20 secondes. Cause du second arrêt non établie : si « Terminer » reste sans effet, chercher dans `src/ecrans/Seance.tsx`.
-- Les enregistrements des unités 9 à 50 ont été comparés à leur texte par transcription automatique ; personne ne les a écoutés.
+- Les enregistrements des unités 9 à 52 ont été comparés à leur texte par transcription automatique ; personne ne les a écoutés.
 - Dictée dans `npm run parcours`, à l'essai depuis le 28 décembre 2026 : le scénario sautait des semaines, et les révisions en retard passaient avant les dictées ; il fait maintenant une séance par jour, son activé.
 - `/bilan-progression` enregistre ses bilans dans `docs/bilans/`, donc dans un dépôt public : demander à l'utilisateur avant le premier vrai bilan.
 - Le test de positionnement grandira avec les unités : `src/domaine/positionnement.ts` garde 15 à 25 questions jusqu'à 16 unités, vérifié par un test.

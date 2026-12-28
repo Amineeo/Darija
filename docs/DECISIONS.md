@@ -610,5 +610,5 @@ Plan accepté par l'utilisateur le 27 décembre 2026.
 | `imma… wella…` enseigné ; `ya imma` accepté et signalé | DODa atteste les deux |
 | `soukkan` et `masmou7` gardés, avec une note sur la forme de tous les jours | mots plutôt soignés |
 | `wa7ed ss9ram`, `had SSout`… : article gardé après `wa7ed`, y compris pour un adjectif pris comme nom | règle enseignée dans l'unité |
-| Trois écoutes retirées (12381, 5272, 5323) | arabe standard, hors sujet, ou mot ambigu (`limoun`) |
+| Sept écoutes retirées (12381, 5272, 5323, 4076, 4624, 12320, 453) | arabe standard, hors sujet, mot ambigu (`limoun`), ou texte différent du son |
 | Le parcours fait une séance par jour, son activé, jusqu'à entendre écoute, dictée et voix haute | des semaines sautées laissaient les révisions en retard repousser les dictées |
