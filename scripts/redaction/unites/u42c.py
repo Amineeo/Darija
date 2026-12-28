@@ -1,0 +1,108 @@
+from u42b import *
+F=u.fiche
+F('s-excuser',["Pour demander pardon : sme7 liya, mot à mot « pardonne à moi ». À une femme : sem7i liya. À plusieurs : sem7ou liya. smou7at, « désolé », ne change jamais.","Ensuite, dis ce qui s’est passé : ghleTt, « je me suis trompé » ; nsit, « j’ai oublié » ; ma dertouch bel3ani, « je ne l’ai pas fait exprès ».","Pour répondre : Safi, ma3lich, ou ana msam7ek, « je te pardonne »."],
+ "sme7{pardonne} liya, ma_dertouch bel3ani. || 0,1Pardonne-moi,|2 je ne l’ai pas fait| exprès.",
+ "En français, on pardonne quelqu’un ou à quelqu’un. En darija, sme7 est toujours suivi de l : sme7 liya, sme7t lik.",[
+ "smou7at, nsit. || Désolé,| j’ai oublié.",
+ "sem7i liya, a salma. || 0,1Pardonne-moi,|-|3 Salma.",
+ "ghleTt, w kan3taref. || Je me suis trompé,| et| je le reconnais.",
+ "smou7at, ma_kountch_9aSed. || Désolé,| je ne l’ai pas fait exprès.",
+ "sme7{pardonne} liya, t3eSSebt 3lik. || 0,1Pardonne-moi,| je me suis énervé| contre toi.",
+ "sme7{pardonne} liya, berzeTtek. || 0,1Pardon,| je t’ai dérangé.",
+ "Safi, sme7t lik. || C’est bon,|1,2 je te pardonne.",
+ "ma_ghadich_n3awedha. || Je ne recommencerai pas.",
+ "ma_tloumnich, ma_kountch 3aref. || Ne m’en veux pas,| je ne| savais pas.",
+ "sem7ou lina, t3eTTelna. || 0,1Pardonnez-nous,| nous sommes en retard.",
+ "ana lli ghleTt, machi nta. || C’est moi| qui| me suis trompé,| pas| toi.",
+ "smou7at, t3eTTelt chwiya. || Désolé,| je suis |2un peu |1en retard."],
+ "sme7ni, ghleTt. || Pardonne-moi,| je me suis trompé.","Avec sme7, la personne est introduite par l : sme7 liya.",
+ "On entend aussi sam7ni, formé sur un autre verbe, sam7 : celui-là prend directement -ni.",[
+ ('accord',"sme7 liya, à une femme","À une femme : sem7i liya. À l’oral, sme7 liya s’entend parfois pour tout le monde."),
+ ('vocabulaire',"ghalaT, pour « je me suis trompé »","ghalaT est l’erreur. « Je me suis trompé » : ghleTt."),
+ ('negation',"dertou ma bel3ani","La négation entoure le verbe : ma dertouch bel3ani.")])
+F('double-complement',["« Donne-le-moi » a deux compléments : la chose et la personne. En darija, la chose se colle au verbe : -ou ou -h pour « le », -ha pour « la », -houm pour « les ».","La personne vient après, avec l : liya, lik, lih, liha, lina. reddou liya, « rends-le-moi » ; goulha liya, « dis-la-moi ».","Après une consonne : -ou (jibou). Après une voyelle : -h (3Tih). Seul, 3Tih veut dire « donne-lui » ; devant liya, -h devient la chose : 3Tih liya, « donne-le-moi »."],
+ "reddou liya. || 0,1Rends-le-moi.",
+ "Le français change l’ordre : « donne-le-moi », mais « tu me le donnes ». Le darija garde toujours le même : verbe + chose + personne.",[
+ "3Tih liya, 3afak. || 0,1Donne-le-moi,| s’il te plaît.",
+ "jibha lina. || 0,1Apporte-la-nous.",
+ "goulha lih daba. || 0,1Dis-le-lui| maintenant.",
+ "3Titou lik lbare7. || 0,1Je te l’ai donné| hier.",
+ "karim 3Taha liya. || Karim|1,2 me l’a donnée.",
+ "werrih liha. || 0,1Montre-le-lui.",
+ "ghadi_njibou lik ghedda. || 0,1Je te l’apporterai| demain.",
+ "ma_3Titouch lih. || 0,1Je ne le lui ai pas donné.",
+ "chre7ha liya, 3afak. || 0,1Explique-la-moi,| s’il te plaît.",
+ "daba nSifeTha lik. || Maintenant,|1,2 je te l’envoie.",
+ "5aSSek tgoulha liha. || Tu dois|1,2 le lui dire.",
+ "werriha liya, 3afak. || 0,1Montre-la-moi,| s’il te plaît."],
+ "goul liya ha. || 0,1Dis-moi| le.","La chose reste collée au verbe, avant la personne : goulha liya.",
+ "« Le dire » se met souvent au féminin : goulha liya, « dis-le-moi ». Au négatif, on entend aussi le -ch tout à la fin, après la personne.",[
+ ('ordre',"3Tini ou, pour « donne-le-moi »","Avec deux compléments, la personne passe après : 3Tih liya."),
+ ('accord',"reddou liya, pour une voiture","Le pronom suit le genre du mot darija. TToumoubil est féminin : reddha liya."),
+ ('personne',"goulha lih, pour « dis-le-lui » à propos d’une femme","À elle : goulha liha.")])
+F('reprocher',["« Tu aurais dû » : kan 5aSSek, puis le verbe court. kan 5aSSek tgoulha liya, « tu aurais dû me le dire ».","« Tu n’aurais pas dû » : ma kanch 5aSSek, puis le verbe court.","On peut aussi demander : 3lach ma goultihach liya?, « pourquoi ne me l’as-tu pas dit ? »."],
+ "kan_5aSSek tgoulha liya. || Tu aurais dû|1,2 me le dire.",
+ "Le français change toute la forme : « tu dois », « tu aurais dû ». Le darija ajoute seulement kan devant 5aSSek.",[
+ "kan_5aSSek t3eyyeT liya. || Tu aurais dû|1,2 m’appeler.",
+ "ma_kanch_5aSSek tgoul hadchi. || Tu n’aurais pas dû| dire| ça.",
+ "kan_5aSSni nchre7 lik. || J’aurais dû|1,2 t’expliquer.",
+ "ma_kanch_5aSSni nt3eSSeb. || Je n’aurais pas dû| m’énerver.",
+ "3lach ma_goultihach liya? || Pourquoi|1,2 ne me l’as-tu pas dit ?",
+ "kan_5aSSkoum tjiw bekri. || Vous auriez dû| venir| tôt.",
+ "3lach katghewwet 3liya? || Pourquoi| cries-tu| sur moi ?",
+ "kan_5aSSek tsewwelni 9bel. || Tu aurais dû| me demander| avant.",
+ "ma_kanch_5aSSek tkdeb 3liya. || Tu n’aurais pas dû|1,2 me mentir.",
+ "ma_kanch_5aSSni n7ki lih hadchi. || Je n’aurais pas dû|1,2 lui raconter| ça.",
+ "had lheDra ma_3ejbatnich. || Ces| paroles| ne m’ont pas plu.",
+ "kan_5aSSni nsewwlek 9bel. || J’aurais dû| te demander| avant."],
+ "kan_5aSSek goulti liya. || Tu aurais dû|1,2 me dire.","Après kan 5aSSek, le verbe prend la forme courte : tgoul, et non goulti.",
+ "Un reproche passe mieux avec « je » : ma 3ejbatnich, « cela ne m’a pas plu », est plus doux que ma kanch 5aSSek.",[
+ ('temps',"5aSSek tgoulha liya, pour « tu aurais dû »","Sans kan, c’est « tu dois ». Au passé : kan 5aSSek."),
+ ('negation',"kan ma 5aSSekch","La négation entoure kan : ma kanch 5aSSek. L’autre ordre s’entend aussi."),
+ ('personne',"kan 5aSSni tgoulha liya","5aSSni est « je dois » : kan 5aSSek tgoulha liya.")])
+u.dialogue("Le livre de Salma","Salma a prêté un livre à Karim. Elle voudrait le récupérer, mais Karim a une mauvaise nouvelle. Adam essaie de calmer tout le monde.",[
+ "Salma : karim, fin lktab dyali? 3afak, reddou liya. || Karim,| où est|3 mon |2livre ?| S’il te plaît,|5,6 rends-le-moi.",
+ "Karim : lktab? ah… 3Titou l hajar. || Le livre ?| Ah…| Je l’ai donné| à| Hajar.",
+ "Salma : 3Titih liha? w ma_goultihach liya? || 0,1Tu le lui as donné ?| Et|3,4 tu ne me l’as pas dit ?",
+ "Karim : smou7at, nsit. || Désolé,| j’ai oublié.",
+ "Salma : dima katnsa! hadchi machi 7tiram. || 1Tu oublies |0toujours !|2 Ça,| ce n’est pas| du respect.",
+ "Karim : 3lach katghewwti? ma_dertouch bel3ani! || Pourquoi| cries-tu ?| Je ne l’ai pas fait| exprès !",
+ "Salma : ma_kanghewwetch! ana ghir m3eSSba. || Je ne crie pas !| Je suis| juste| énervée.",
+ "Adam : Safi, theddnou! koulchi kaychouf fina! || Ça suffit,| calmez-vous !| Tout le monde|3,4 nous regarde !",
+ "Adam : karim, chre7 liha chnou w9e3. || Karim,|1,2 explique-lui|3 ce qui| s’est passé.",
+ "Karim : hajar Telbatou menni, w ana 3Titou liha. || Hajar|1,2 me l’a demandé,| et| moi,|5,6 je le lui ai donné.",
+ "Salma : kan_5aSSek tsewwelni 9bel. || Tu aurais dû| me demander| avant.",
+ "Karim : 3endek l7e99, ghleTt. sem7i liya. || Tu as| raison,| je me suis trompé.|3,4 Pardonne-moi.",
+ "Salma : ma_sme3tch mezyan. goulha merra_ou5ra! || Je n’ai pas |1bien |0entendu.|2 Dis-le| encore une fois !",
+ "Karim : sem7i liya, a salma! ma_ghadich_n3awedha. || 0,1Pardonne-moi,|-|3 Salma !| Je ne recommencerai pas.",
+ "Adam : iwa, salma, wach ghadi_tsem7i lih? || Alors,| Salma,| est-ce que|3,4 tu vas lui pardonner ?",
+ "Salma : wa5a, ana msam7ah. walakin reddou liya ghedda! || D’accord,|1,2 je lui pardonne.| Mais|4,5 rends-le-moi| demain !",
+ "Karim : ghadi_njibou lik, kanwa3dek. || 0,1Je te l’apporterai,| je te le promets.",
+ "Adam : mezyan, tSale7tou! daba, l9ahwa 3la karim. || Bien,| vous êtes réconciliés !| Maintenant,|5 c’est Karim |4qui paie |3le café.",
+ "Karim : wa5a… salma, wach t9edri tsellfini 5emsin derhem? || D’accord…| Salma,| est-ce que| tu peux| me prêter| cinquante| dirhams ?",
+ "Salma : smou7at, 3Tithoum l hajar! || Désolée,| je les ai donnés| à| Hajar !"],[
+ ("Où est le livre de Salma ?",["Chez Hajar","Chez Karim","Au café"],0,"3Titou l hajar."),
+ ("Que reproche Salma à Karim ?",["D’avoir perdu le livre","De ne pas l’avoir prévenue","De crier"],1,"ma goultihach liya."),
+ ("Que demande Karim à la fin ?",["Un autre livre","Un café","De l’argent"],2,"wach t9edri tsellfini 5emsin derhem?")])
+u.texte("Deux amis fâchés",[
+ "youssef w brahim S7ab men SSghour. || Youssef| et| Brahim| sont amis| depuis| l’enfance.",
+ "wa7ed_nnhar, brahim gal kelma 5ayba, w youssef t3eSSeb. || Un jour,| Brahim| a dit|4 une mauvaise |3parole,|5 et| Youssef| s’est énervé.",
+ "b9aw m5aSmin chher. || Ils sont restés| fâchés| un mois.",
+ "youssef rasou_9aSe7, w brahim 7essas. || Youssef| est têtu,| et| Brahim| est susceptible.",
+ "jedda galt l youssef: « SSe7ba kber men kelma. sir 3endou! » || Grand-mère| a dit| à| Youssef :| « L’amitié| est plus grande| qu’|un mot.| Va| le voir ! »",
+ "youssef mcha 3endou w gal lih: « ma_kanch_5aSSni nt3eSSeb. sme7{pardonne} liya. » || Youssef| est allé| le voir| et|4,5 lui a dit :| « Je n’aurais pas dû| m’énerver.|8,9 Pardonne-moi. »",
+ "brahim gal lih: « ana lli ghleTt. » || Brahim|1,2 lui a dit :| « C’est moi| qui| me suis trompé. »",
+ "3enn9ou, w 3Tah wa7ed_lktab: « hada dyalek! » || Il l’a serré dans ses bras| et| lui a donné| un livre :| « Il est| à toi ! »",
+ "youssef D7ek: « lktab dyali! kan_5aSSek treddou liya ch7al_hadi! » || Youssef| a ri :|3 « Mon |2livre !|4 Tu aurais dû|5,6 me le rendre| depuis longtemps ! »"],[
+ ("Pourquoi Youssef s’est-il énervé ?",["Brahim a dit une mauvaise parole","Brahim a perdu son livre","Brahim est parti"],0,"brahim gal kelma 5ayba."),
+ ("Combien de temps sont-ils restés fâchés ?",["Une semaine","Un mois","Un an"],1,"b9aw m5aSmin chher."),
+ ("À qui est le livre ?",["À Brahim","À la grand-mère","À Youssef"],2,"lktab dyali!")])
+u.situation("Tu as oublié Hajar","Hajar t’a attendu une heure au café, hier. Tu avais oublié. Excuse-toi et explique-toi.","Hajar",[
+ ('debut',"tsennitek sa3a lbare7! fin kounti? || Je t’ai attendu| une heure| hier !| Où| étais-tu ?",[("sem7i liya, nsit. || 0,1Pardonne-moi,| j’ai oublié.",'explique'),("3lach katghewwti? || Pourquoi| cries-tu ?",'fache')],None),
+ ('fache',"ana ma_kanghewwetch, ana ghDbana! || Moi,| je ne crie pas,| je| suis fâchée !",[("3endek l7e99, ana lli ghleTt. sem7i liya. || Tu as| raison,| c’est moi| qui| me suis trompé.|5,6 Pardonne-moi.",'explique'),("nti 7essasa bezzaf. || Toi,|2 tu es trop |1susceptible.",'fin-courte')],None),
+ ('explique',"kan_5aSSek t3eyyeT liya! || Tu aurais dû|1,2 m’appeler !",[("3endek l7e99. ma_dertouch bel3ani. || Tu as| raison.| Je ne l’ai pas fait| exprès.",'promesse'),("w nti, 3lach ma_3eyyeTtich? || Et| toi,| pourquoi| n’as-tu pas appelé ?",'fin-courte')],None),
+ ('promesse',"wa5a… walakin ma_t3awedhach! || D’accord…| Mais| ne recommence pas !",[("kanwa3dek. daba, l9ahwa 3la_7sabi! || Je te le promets.| Maintenant,| le café,| c’est moi qui paie !",'fin-ok'),("ma_ghadich_n3awedha. || Je ne recommencerai pas.",'fin-ok')],None),
+ ('fin-ok',"Safi, ana msam7ak. yallah, nmchiw! || C’est bon,|1,2 je te pardonne.| Allez,| on y va !",[],('reussie',"Tu t’es excusé, tu as reconnu ton erreur et tu as promis de ne pas recommencer.")),
+ ('fin-courte',"wa5a, nhDrou men_be3d. bslama. || D’accord,| parlons-en| plus tard.| Au revoir.",[],('maladroite',"Hajar est encore fâchée. Commence par reconnaître ton erreur : 3endek l7e99, sem7i liya."))])
+u.unite([('Karim',"un ami tête en l’air, qui prête ce qui n’est pas à lui"),('Salma',"une amie qui attend des excuses"),('Adam',"l’apprenant, qui aide ses amis à se réconcilier"),('Hajar',"une amie que tu as fait attendre")],"Se réconcilier avec un coup de main",
+ "Quand deux personnes sont fâchées, il arrive qu’un proche joue les intermédiaires : un parent, un voisin, un ami commun. Il écoute chacun, puis les invite à se parler. Les grandes fêtes, comme l’Aïd, sont pour beaucoup de familles une occasion de se rendre visite et de se demander pardon. On dit simplement sme7 liya, et l’autre peut répondre llah ysame7, « que Dieu pardonne ». Chaque famille a ses habitudes, et certaines disputes demandent plus de temps.")

@@ -64,7 +64,7 @@ class Unite:
             g=gloses(f['temps'],f['personne'],f['polarite'])
             par=None
             s.add(f['latin'].replace(' ','_'),arabe=f['arabe'],nature='verbe',mot_id=vid,parties=par if par else None,glose=g)
-        o={'id':vid,'francais':fr,'arabe':arabe,'latin':latin,'modele':modele,'temps_absents':[],'formes':formes,'phrases':[s.pid(f'{i}-p-{n+1}',x) for n,x in enumerate(phrases)],'source':{'type':'doda','ref':ref},'doute':doute,'review_status':'a_relire'}
+        o={'id':vid,'francais':fr,'arabe':arabe,'latin':latin,'modele':modele,'temps_absents':[],'formes':formes,'phrases':[s.pid(f'{i}-p-{n+1}',x) for n,x in enumerate(phrases)],'source':{'type':'doda' if ref else 'modele','ref':ref},'doute':doute,'review_status':'a_relire'}
         s.verbes.append(o)
     def resoudre(s,key,chunk,ctx):
         m=re.match(r'^(.*?)\{(.*)\}$',key); ov=None

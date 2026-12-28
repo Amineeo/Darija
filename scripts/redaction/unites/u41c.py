@@ -1,0 +1,108 @@
+from u41b import *
+F=u.fiche
+F('conseiller',["Pour conseiller un ami : 7sen lik, « tu ferais mieux de », puis le verbe court : 7sen lik tn3es bekri.","Au négatif, ma…ch entoure le verbe : 7sen lik ma tmchich.","5aSSek est plus direct : « tu dois ». kannSe7ek, « je te conseille », est suivi du verbe court : kannSe7ek terta7."],
+ "7sen_lik tn3es bekri. || Tu ferais mieux de| dormir| tôt.",
+ "Le français a « tu devrais ». Le darija dit 7sen lik, mot à mot « c’est mieux pour toi », sans changer le verbe de temps.",[
+ "7sen_lik thDer m3ah. || Tu ferais mieux de| parler| avec lui.",
+ "5aSSek terta7 chwiya. || Tu dois| te reposer| un peu.",
+ "ma_5aSSekch tfekker bezzaf. || Tu ne dois pas|2 trop |1réfléchir.",
+ "kannSe7ek tmchi 3end TTbib. || Je te conseille d’|aller| chez| le médecin.",
+ "7sen_lik ma_tmchich daba. || Tu ferais mieux de| ne pas y aller| maintenant.",
+ "7sen_lina nmchiw f ttran. || Nous ferions mieux d’|y aller| en| train.",
+ "7sen_likoum tweSlou bekri. || Vous feriez mieux d’|arriver| tôt.",
+ "7awel t9ellel men l9ahwa. || Essaie de|1,2 réduire|3 le café.",
+ "kannSe7ek t7bes lgarrou. || Je te conseille d’|arrêter| la cigarette.",
+ "5aSSek tkoun Sari7 m3aha. || Tu dois| être| franc| avec elle.",
+ "7sen_lik tgoul liha l7a9i9a. || Tu ferais mieux de|1,2 lui dire| la vérité.",
+ "chnou katnSe7ni ndir? || Que| me conseilles-tu de| faire ?"],
+ "7sen_lik katn3es bekri. || Tu ferais mieux de| dormir| tôt.","Après 7sen lik, le verbe prend la forme courte, sans kat- : 7sen lik tn3es bekri.",
+ "On entend aussi a7sen lik, et kannSe7ek bach t7bes. bach ne change pas le verbe.",[
+ ('temps',"5aSSek katmchi","5aSSek est suivi du verbe court : 5aSSek tmchi."),
+ ('personne',"7sen lik ymchi, pour « tu ferais mieux d’y aller »","lik et le verbe parlent de la même personne : 7sen lik tmchi."),
+ ('negation',"ma 7sen lik tmchich","La négation entoure le second verbe : 7sen lik ma tmchich.")])
+F('verbes-defectueux',["Certains verbes finissent par une voyelle : bda, « il a commencé », 7ka, « il a raconté ». Au passé, le -a devient -i avec « je », « tu », « nous » et « vous » : bdit, bditi, bdina, bditou.","Au présent, il y a deux familles. En -a : bda, kaybda ; nsa, kaynsa. En -i : 7ka, kay7ki ; chra, kaychri.","Au pluriel, on ajoute -w : bdaw, kaybdaw ; 7kaw, kay7kiw."],
+ "bdit l5edma, w salma bdat men_be3d. || J’ai commencé| le travail,| et| Salma| a commencé| après.",
+ "Le français aussi a des groupes de verbes : « finir », « partir ». Ici, regarde la dernière voyelle : c’est elle qui change.",[
+ "bdit l5edma bekri. || J’ai commencé| le travail| tôt.",
+ "karim bda l5edma lbare7. || Karim| a commencé| le travail| hier.",
+ "kanbda f ttmenya. || Je commence| à| huit heures.",
+ "7kit lih koulchi. || 0,1Je lui ai |2tout |0raconté.",
+ "salma kat7ki bezzaf. || Salma| raconte| beaucoup de choses.",
+ "nsit ssarout f ddar. || J’ai oublié| la clé| à| la maison.",
+ "nsaw lktab f lmdrasa. || Ils ont oublié| le livre| à| l’école.",
+ "chrina 7out f ssou9. || Nous avons acheté| du poisson| au| marché.",
+ "ma_bdinach l5edma. || Nous n’avons pas commencé| le travail.",
+ "7kaw lina 9iSSa Twila. || 0,1Ils nous ont raconté|3 une longue |2histoire.",
+ "mchit l SSbiTar. || Je suis allé| à| l’hôpital.",
+ "ghadi_n7ki lik men_be3d. || 0,1Je te raconterai| plus tard."],
+ "bdat{j'ai_commencé} l5edma bekri. || J’ai commencé| le travail| tôt.","« J’ai commencé » se dit bdit, avec -i-. bdat veut dire « elle a commencé ».",
+ "mcha a perdu son -a au passé : mchit. Au présent, il suit la famille en -i : kanmchi. ja fait jit et kanji.",[
+ ('radical',"kan7ka, pour « je raconte »","7ka est de la famille en -i : kan7ki."),
+ ('radical',"kanbdi, pour « je commence »","bda garde son -a au présent : kanbda."),
+ ('personne',"bdaou, pour « ils ont commencé »","Après une voyelle, le pluriel est -w : bdaw.")])
+F('rassurer',["Pour rassurer, un ordre au négatif : ma + t- + verbe + ch. ma t5afch, « n’aie pas peur » ; ma t9elle9ch, « ne t’inquiète pas ».","À une femme, ajoute -i : ma t5afich, ma t9ell9ich. À plusieurs, -ou : ma t5afouch.","ma kayn lach + verbe court : « il n’y a pas de raison de… »."],
+ "ma_t9elle9ch, koulchi ghadi_ykoun mezyan. || Ne t’inquiète pas,| tout| ira| bien.",
+ "« Ne t’en fais pas » a plusieurs traductions : ma t9elle9ch, ma thezzch lhemm, koun hani. Elles se valent.",[
+ "ma_t5afch, ana m3ak. || N’aie pas peur,| je suis| avec toi.",
+ "ma_t5afich, a salma. || N’aie pas peur,|-|2 Salma.",
+ "ma_thezzch_lhemm, kayn 7ell. || Ne te fais pas de souci,| il y a| une solution.",
+ "koun_hani, l5edma salat. || Sois tranquille,| le travail| est fini.",
+ "ma_kayn_lach t5af. || Il n’y a pas de raison d’|avoir peur.",
+ "koulchi ghadi_ykoun houwa_hadak. || Tout| sera| parfait.",
+ "thedden chwiya, 3endna lwe9t. || Calme-toi| un peu,| nous avons| le temps.",
+ "ma_t9ell9ich, ghadi_nl9aw 7ell. || Ne t’inquiète pas,| nous allons trouver| une solution.",
+ "ghir_bchwiya_3lik, ttran mazal ma_ja. || Doucement,| le train| n’est pas encore| arrivé.",
+ "ma_kayn_lach thezz_lhemm. || Il n’y a pas de raison de| te faire du souci.",
+ "ma_t5afouch, lkelb Sghir. || N’ayez pas peur,| le chien| est petit.",
+ "Safi, ma_t9elle9ch, 7na m3ak. || C’est bon,| ne t’inquiète pas,| nous sommes| avec toi."],
+ "ma t5af! || N’aie| pas peur !","La négation a deux morceaux. À l’ordre aussi, il faut le -ch : ma t5afch !",
+ "bla ma + verbe adoucit le conseil : bla ma t9elle9 rasek, « ce n’est pas la peine de t’inquiéter ».",[
+ ('accord',"ma t9elle9ch, à une femme","À une femme : ma t9ell9ich."),
+ ('temps',"ma kat5afch, pour « n’aie pas peur »","Un ordre au négatif n’a pas de ka- : ma t5afch."),
+ ('vocabulaire',"ma kaynch t5af","« Il n’y a pas de raison de » : ma kayn lach.")])
+u.dialogue("Karim ne dort plus","Karim arrive au café, fatigué. Salma et Adam l’écoutent, et chacun a un conseil à donner.",[
+ "Salma : karim, malek? katban{tu_as_l'air#verbe@b1-39-ban=كتبان} 3eyyan. || Karim,| qu’est-ce que tu as ?| Tu as l’air| fatigué.",
+ "Karim : walou, ana ghir mchToun chwiya. || Rien,| je suis| juste|4 un peu |3préoccupé.",
+ "Adam : 7ki{raconte} liya, chnou w9e3? || 0,1Raconte-moi,| que| s’est-il passé ?",
+ "Karim : 3endi bezzaf d l5edma, w lmoudir ma_3endouch SSber. || J’ai| beaucoup| de| travail,| et| le directeur| n’a pas| de patience.",
+ "Salma : wach katn3es mezyan? || Est-ce que| tu dors| bien ?",
+ "Karim : lla. kanb9a nfekker f l5edma 7tta l llil. || Non.| Je n’arrête pas| de penser| au| travail| jusqu’|à| la nuit.",
+ "Adam : thedden, koulchi ghadi_ykoun houwa_hadak. || Calme-toi,| tout| ira| très bien.",
+ "Karim : goulha l lmoudir! || Dis-le| au| directeur !",
+ "Salma : 7sen_lik thDer m3ah. goul lih l7a9i9a. || Tu ferais mieux de| parler| avec lui.|3,4 Dis-lui| la vérité.",
+ "Karim : ana 7ayer. kan5af yt9elle9 menni. || Moi,| j’hésite.| J’ai peur| qu’il se fâche| contre moi.",
+ "Adam : ma_t9elle9ch. bda{commence} b l5eTwa llewla. || Ne t’inquiète pas.| Commence| par|4 le premier |3pas.",
+ "Salma : iyeh! dir lista, w neDDem we9tek. || Oui !| Fais| une liste| et| organise| ton temps.",
+ "Karim : lista? 3endi telt_listat! || Une liste ?| J’ai| trois listes !",
+ "Adam : 9ellel men l9ahwa, w 7bes ttilifoun f llil. || 0,1Réduis|2 le café,| et| arrête| le téléphone|6,7 la nuit.",
+ "Karim : l9ahwa? mousta7il! || Le café ?| Impossible !",
+ "Salma : iwa, kas wa7ed fSSba7, w Safi. || Alors,|2 un seul |1verre| le matin,| et| c’est tout.",
+ "Karim : wa5a, ghadi_n7awel. || D’accord,| je vais essayer.",
+ "Adam : w ila ma_9dertich tn3es, 3eyyeT liya. || Et| si| tu n’arrives pas à| dormir,|4,5 appelle-moi.",
+ "Karim : choukran 3la nnaSi7a. iwa, daba ghadi_nn3es. || Merci| pour| le conseil.| Bon,| maintenant,| je vais dormir.",
+ "Salma : hna? f l9ahwa? karim! || Ici ?| Au| café ?| Karim !"],[
+ ("Pourquoi Karim dort-il mal ?",["Il boit trop de thé","Il pense au travail","Son voisin fait du bruit"],1,"kanb9a nfekker f l5edma 7tta l llil."),
+ ("Que conseille Salma pour le directeur ?",["Lui dire la vérité","Lui envoyer une liste","Ne plus lui parler"],0,"goul lih l7a9i9a."),
+ ("Que fait Karim à la fin ?",["Il appelle le directeur","Il commande un café","Il veut dormir au café"],2,"daba ghadi nn3es.")])
+u.texte("Les conseils de la grand-mère",[
+ "had ssimana, youssef mchToun: 3endou mti7an mouhimm. || Cette| semaine,| Youssef| est préoccupé :| il a| un examen| important.",
+ "ma_kayn3esch mezyan w ma_kayakoulch. || Il ne dort pas| bien| et| il ne mange pas.",
+ "jeddtou galt lih: « 7ki{raconte} liya, a weldi. » || Sa grand-mère|1,2 lui a dit :|3,4 « Raconte-moi,|-|6 mon garçon. »",
+ "youssef 7ka liha koulchi. || Youssef|1,2 lui a |3tout |1raconté.",
+ "galt lih: « ma_t9elle9ch. bda{commence} b dders ssahel. » || 0,1Elle lui a dit :|2 « Ne t’inquiète pas.| Commence| par| la leçon| facile. »",
+ "« 7sen_lik tn3es bekri, w tfada l9ahwa f llil. » || « Tu ferais mieux de| dormir| tôt,| et| évite| le café|6,7 le soir. »",
+ "youssef neDDem{a_organisé} we9tou, w 9ellel{a_réduit} men ttilifoun. || Youssef| a organisé| son temps,| et|4,5 il a réduit|6 le téléphone.",
+ "nhar lmti7an, kan mhedden, w nje7! || Le jour| de l’examen,| il était| calme,| et| il a réussi !",
+ "jeddtou fer7ana: « daba, nSe7ni{conseille-moi} nta! kifach nSifeT misaj? » || Sa grand-mère| est contente :| « Maintenant,|4 à toi |3de me conseiller !| Comment| envoyer| un message ? »"],[
+ ("Pourquoi Youssef est-il préoccupé ?",["Il a un examen","Il est malade","Il a perdu son téléphone"],0,"3endou mti7an mouhimm."),
+ ("Par quoi doit-il commencer ?",["La leçon difficile","La leçon facile","Un message"],1,"bda b dders ssahel."),
+ ("Que veut apprendre la grand-mère ?",["À organiser son temps","À dormir tôt","À envoyer un message"],2,"kifach nSifeT misaj?")])
+u.situation("Hajar n’arrive plus à suivre","Une amie est débordée. Écoute-la, rassure-la et donne-lui un conseil utile.","Hajar",[
+ ('debut',"ana 3eyyana bezzaf. 3endi l5edma w l9raya, w ma_kann3esch. || Moi,|2 je suis très |1fatiguée.|3 J’ai| le travail| et| les études,| et| je ne dors pas.",[("ma_t9ell9ich. 7ki{raconte} liya koulchi. || Ne t’inquiète pas.|1,2 Raconte-moi| tout.",'suite'),("machi mouchkil. || Ce n’est pas| un problème.",'insiste')],None),
+ ('insiste',"mouchkil kbir! wach ma_fhemtinich? ana mchTouna. || C’est|1 un grand |0problème !| Est-ce que| tu ne me comprends pas ?| Moi,| je suis préoccupée.",[("3endek l7e99. 7ki{raconte} liya. || Tu as| raison.|2,3 Raconte-moi.",'suite'),("ma_kayn_lach. || Ce n’est pas la peine.",'fin-courte')],None),
+ ('suite',"ana 7ayra: wach n7bes l9raya, wella n7bes l5edma? || Moi,| j’hésite :| est-ce que| j’arrête| les études| ou| j’arrête| le travail ?",[("7sen_lik tneDDmi we9tek. || Tu ferais mieux d’|organiser| ton temps.",'temps'),("7ebsi l9raya! || Arrête| les études !",'fin-courte')],None),
+ ('temps',"kifach nneDDem we9ti? || Comment| organiser| mon temps ?",[("diri lista, w bday b lmouhimm. || Fais| une liste| et| commence| par| l’essentiel.",'fin-ok'),("diri lista koul_nhar, w 7ebsi ttilifoun f llil. || Fais| une liste| chaque jour| et| arrête| le téléphone|6,7 la nuit.",'fin-ok')],None),
+ ('fin-ok',"3endek l7e99. choukran 3la nnaSi7a! || Tu as| raison.| Merci| pour| le conseil !",[],('reussie',"Tu as écouté, rassuré, puis donné un conseil précis avec 7sen lik ou un ordre.")),
+ ('fin-courte',"wa5a… ghadi_nfekker bou7di. || D’accord…| Je vais réfléchir| seule.",[],('maladroite',"Hajar ne se sent pas écoutée. Demande-lui de raconter, puis propose : 7sen lik…"))])
+u.unite([('Karim',"un ami débordé par son travail"),('Salma',"une amie qui donne des conseils pratiques"),('Adam',"l’apprenant, qui rassure et encourage"),('Hajar',"une amie qui hésite entre ses études et son travail")],"Entre amis, le conseil vient vite",
+ "Au café ou en famille, il n’est pas rare qu’on te donne un conseil avant même que tu le demandes. C’est souvent une façon de montrer qu’on s’intéresse à toi. Tu peux remercier avec choukran 3la nnaSi7a, puis décider seul. Pour conseiller à ton tour, commence par écouter : 7ki liya. Un 7sen lik passe mieux qu’un 5aSSek, surtout avec quelqu’un de plus âgé. Bien sûr, chaque personne a ses habitudes : le ton et la confiance comptent plus que les mots.")

@@ -509,3 +509,21 @@ Plan accepté par l'utilisateur le 27 décembre 2026.
 | `wa5a` en connecteur quand il veut dire « même si », en expression pour « d'accord » | la couleur suit le sens dans la phrase |
 | Le jeu du dialogue est un jeu de radio, pas une loterie | éviter les jeux d'argent |
 | Quatre enregistrements retirés après relecture : 777, 3691, 4825, 9590 | texte incertain, trop soutenu, ou sans mot enseigné |
+
+## Unités B1 41 et 42
+
+Écrites sans plan préalable, à la demande de l'utilisateur.
+
+| Décision | Raison |
+|---|---|
+| Quatre notions ajoutées à `content/grammaire.json` : conseiller, rassurer, s'excuser, reprocher | chaque unité enseigne trois notions |
+| `7sen lik` enseigné, `a7sen lik` signalé et accepté | les deux s'entendent |
+| `7ka` (« raconter ») gardé, avec `3awed liya` signalé | verbe courant, presque absent de DODa : ses formes suivent le modèle de `kra` |
+| `mekta2eb` noté « un peu soigné » | attesté dans DODa, proche de l'arabe standard |
+| « Si j'étais toi » non enseigné | l'irréel (`koun`) est prévu plus tard |
+| « Tu peux me prêter » : `tsellfini`, jamais `tsellfi liya` | le pronom se colle au verbe dans DODa et dans l'unité 38 |
+| `sme7 liya` enseigné ; `sam7ni` signalé comme venant d'un autre verbe | les deux s'entendent |
+| `3Tih liya` : note visible, `3Tih` seul veut dire « donne-lui » | risque de contresens |
+| `goulha liya` pour « dis-le-moi » | DODa met ce pronom au féminin |
+| `llah ysame7` seulement « peut répondre » dans la note de culture | non attesté dans nos sources, et le ton peut être froid |
+| Glose « le nuit, soir » corrigée en « la nuit, le soir » dans cinq unités déjà en ligne | faute de français |
