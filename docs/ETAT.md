@@ -135,7 +135,7 @@
 - Unités B1 39 « Donner son avis » (30 mots, verbes `Denn`, `ban`) et 40 « Faire des hypothèses » (30 mots, verbes `9der`, `b9a`), écrites le 28 décembre 2026 sur la branche `claude/relaxed-brown-tkds3l`, **pas encore fusionnées** :
   - chacune : 3 fiches, 5 leçons, 55 exercices, dialogue, texte, mise en situation ; 58 et 59 enregistrements réels ;
   - contenu et exercices contrôlés par `relecteur-darija` ; corrections faites, non relues une seconde fois ; phrases d'écoute seulement comparées à une transcription automatique ; choix dans `docs/DECISIONS.md` ;
-  - PARCOURS
+  - `npm run parcours` joué en entier sur chacune, l'une après l'autre, puis `npm run parcours:suivi` avec 40 unités : aucun défaut mesuré, sauf que le tirage n'a donné aucune dictée dans l'unité 39, et dans un seul des deux formats de l'unité 40. Même hasard que pour l'unité 37 ; le parcours se termine alors en échec, sans autre signalement.
 - Bilan de fin d'unité, corrigé le 27 décembre 2026 : il pouvait reposer la phrase vue la veille pour un verbe ou une notion ; il l'évite tant qu'il en reste d'autres (test ajouté).
 - Calcul des exercices allégé le 27 décembre 2026, avec les unités 33 et 34 : un test dépassait 30 secondes parce que le contenu a grandi. `src/domaine/epreuves.ts` range les phrases par mot ; 18 935 exercices comparés avant et après, tous identiques ; le test passe de 25 à 9 secondes.
 - Outils de rédaction des unités rangés dans `scripts/redaction/` le 28 décembre 2026 : lire son `README.md` avant d'écrire une unité. Rejoués sur 37 et 38, ils redonnent exactement le même contenu.
