@@ -105,13 +105,20 @@ export async function lireFile(
   });
 }
 
-/** Phrases et exercices déjà servis, par clé d’élément, du plus récent au plus ancien. */
-export async function matieresPassees(base: BaseDarija, elements: readonly ElementRef[]): Promise<Map<string, Matiere[]>> {
-  const passees = new Map<string, Matiere[]>(elements.map((e) => [cleElement(e), []]));
+/**
+ * Phrases et exercices déjà servis, par clé d’élément, du plus récent au plus ancien.
+ * Tous les éléments vus y sont : un exercice en révise plusieurs, dont certains ne sont pas à revoir ce jour-là.
+ */
+export async function matieresPassees(base: BaseDarija): Promise<Map<string, Matiere[]>> {
+  const passees = new Map<string, Matiere[]>();
   // Une seule lecture du journal : une requête par élément ralentissait l'ouverture des séances à mesure que le contenu grandit.
   for (const l of await base.journal.orderBy('rang').reverse().toArray()) {
     if (l.type !== 'reponse') continue;
-    for (const cle of new Set(l.cles)) passees.get(cle)?.push({ phrase_id: l.phrase_id, exercice: l.exercice });
+    for (const cle of new Set(l.cles)) {
+      const liste = passees.get(cle) ?? [];
+      liste.push({ phrase_id: l.phrase_id, exercice: l.exercice });
+      passees.set(cle, liste);
+    }
   }
   return passees;
 }

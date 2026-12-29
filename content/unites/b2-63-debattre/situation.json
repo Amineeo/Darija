@@ -754,7 +754,7 @@
           "phrase": {
             "arabe": "كاين پاركينڭ كبير حدا السوق. خاصّنا خطّة واضحة.",
             "latin": "kayn parking kbir 7da ssou9. 5aSSna 5ouTTa waD7a.",
-            "francais": "Il y a un parking grand près du marché. Il nous faut un plan clair.",
+            "francais": "Il y a un grand parking près du marché. Il nous faut un plan clair.",
             "audio": null,
             "segments": [
               {
@@ -776,8 +776,7 @@
                 "nature": "nom",
                 "glose": "un parking",
                 "francais_indices": [
-                  3,
-                  4
+                  5
                 ]
               },
               {
@@ -787,7 +786,8 @@
                 "nature": "adjectif",
                 "glose": "grand, âgé",
                 "francais_indices": [
-                  5
+                  3,
+                  4
                 ]
               },
               {
@@ -1389,9 +1389,9 @@
       "id": "accord",
       "personnage": "Khadija",
       "replique": {
-        "arabe": "فكرة ناضية! يلاه نصوّتو: شكون مع؟",
-        "latin": "fikra naDya! yallah nSewwtou: chkoun m3a?",
-        "francais": "Une idée excellente ! Allez, votons : qui est pour ?",
+        "arabe": "فكرة ناضية! يلاه نصوّتو: شكون موافق؟",
+        "latin": "fikra naDya! yallah nSewwtou: chkoun mwafe9?",
+        "francais": "Une idée excellente ! Allez, votons : qui est d’accord ?",
         "audio": null,
         "segments": [
           {
@@ -1463,14 +1463,15 @@
             ]
           },
           {
-            "arabe": "مع",
-            "latin": "m3a",
-            "mot_id": "a1-02-m3a",
-            "nature": "preposition",
-            "glose": "avec",
+            "arabe": "موافق",
+            "latin": "mwafe9",
+            "mot_id": "b2-63-mwafe9",
+            "nature": "adjectif",
+            "glose": "d’accord, qui accepte",
             "francais_indices": [
               6,
-              7
+              7,
+              8
             ]
           }
         ]
@@ -1564,9 +1565,9 @@
         },
         {
           "phrase": {
-            "arabe": "بطبيعة الحال، أنا مع!",
-            "latin": "b Tabi3t l7al, ana m3a!",
-            "francais": "Bien entendu, moi, je suis pour !",
+            "arabe": "بطبيعة الحال، أنا مع الفكرة!",
+            "latin": "b Tabi3t l7al, ana m3a lfikra!",
+            "francais": "Bien entendu, moi, je suis pour l’idée !",
             "audio": null,
             "segments": [
               {
@@ -1601,6 +1602,30 @@
                   4,
                   5
                 ]
+              },
+              {
+                "arabe": "الفكرة",
+                "latin": "lfikra",
+                "mot_id": "a1-15-fikra",
+                "nature": "nom",
+                "parties": [
+                  {
+                    "arabe": "ال",
+                    "latin": "l",
+                    "nature": "article",
+                    "role": "article"
+                  },
+                  {
+                    "arabe": "فكرة",
+                    "latin": "fikra",
+                    "role": "radical"
+                  }
+                ],
+                "glose": "l’idée",
+                "francais_indices": [
+                  6,
+                  7
+                ]
               }
             ]
           },
@@ -1613,9 +1638,9 @@
       "id": "fin-ok",
       "personnage": "Khadija",
       "replique": {
-        "arabe": "الأغلبية مع! شكرا على الدعم.",
-        "latin": "l2aghlabiya m3a! choukran 3la dda3m.",
-        "francais": "La majorité est pour ! Merci pour le soutien.",
+        "arabe": "الأغلبية موافقة! شكرا على الدعم.",
+        "latin": "l2aghlabiya mwaf9a! choukran 3la dda3m.",
+        "francais": "La majorité est d’accord ! Merci pour le soutien.",
         "audio": null,
         "segments": [
           {
@@ -1643,14 +1668,15 @@
             ]
           },
           {
-            "arabe": "مع",
-            "latin": "m3a",
-            "mot_id": "a1-02-m3a",
-            "nature": "preposition",
-            "glose": "avec",
+            "arabe": "موافقة",
+            "latin": "mwaf9a",
+            "mot_id": "b2-63-mwafe9",
+            "nature": "adjectif",
+            "glose": "d’accord (elle)",
             "francais_indices": [
               2,
-              3
+              3,
+              4
             ]
           },
           {
@@ -1660,7 +1686,7 @@
             "nature": "expression",
             "glose": "merci",
             "francais_indices": [
-              4
+              5
             ]
           },
           {
@@ -1670,7 +1696,7 @@
             "nature": "preposition",
             "glose": "sur, à",
             "francais_indices": [
-              5
+              6
             ]
           },
           {
@@ -1693,8 +1719,8 @@
             ],
             "glose": "le soutien",
             "francais_indices": [
-              6,
-              7
+              7,
+              8
             ]
           }
         ]

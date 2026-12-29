@@ -1,6 +1,6 @@
 from u64b import *
 F=u.fiche
-F('nuances-aspect',["Trois façons de dire le présent. kanlbes : l’habitude, « je mets d’habitude ». labes : l’état, « je porte en ce moment ».","gales kan- : l’action en cours, « je suis en train de ». gales veut dire « assis », mais on l’emploie même debout.","Au passé, ajoute kan : kount labes, « je portais » ; kount gales kanakoul, « j’étais en train de manger »."],
+F('nuances-aspect',["Trois façons de dire le présent. kanlbes : l’habitude, « je mets d’habitude ». labes : l’état, « je porte en ce moment ».","gales kan- : l’action en cours, « je suis en train de ». gales veut dire « assis », mais on l’emploie même si la personne n’est pas vraiment assise.","Au passé, ajoute kan : kount labes, « je portais » ; kount gales kanakoul, « j’étais en train de manger »."],
  "lyoum, ana labes kebbouT. || Aujourd’hui,| moi,| je porte| un manteau.",
  "Le français dit « je vais à la plage » pour l’habitude et pour maintenant. La darija choisit : kanmchi, d’habitude ; ghadi, en ce moment.",[
  "f chchtwa, kanlbes kebbouT. || En| hiver,| je mets| un manteau.",
@@ -16,9 +16,9 @@ F('nuances-aspect',["Trois façons de dire le présent. kanlbes : l’habitude, 
  "adam saken f agadir daba. || Adam| habite| à| Agadir| en ce moment.",
  "kan labes kaskiTa 7emra. ||0,1 Il portait| une casquette| rouge."],
  "daba ana kanmchi l lb7er. || Maintenant,| moi,| je vais| à| la mer.","Si tu es en route, dis ghadi. kanmchi décrit une habitude.",
- "Avec les verbes sans forme d’état courante, kan- suffit aussi pour l’instant présent : kanhDer m3ak, « je te parle ».",[
+ "Pour une action, kan- seul suffit souvent : kanakoul daba, « je mange en ce moment ». gales insiste sur l’action en cours.",[
  ('temps',"daba kanlbes kebbouT, pour « je porte un manteau »","kanlbes : j’enfile, ou je mets d’habitude. L’état se dit labes."),
- ('accord',"salma labes, galsin pour une seule personne","La forme d’état s’accorde : salma labsa, houma galsin."),
+ ('accord',"salma labes, galsin pour une seule personne","La forme d’état s’accorde : salma labsa, salma galsa kathDer, houma galsin."),
  ('temps',"gales nhDer","Après gales, garde kan- : gales kanhDer.")])
 F('faillir',["kan, puis ghadi et le verbe court : une action qui allait arriver, mais qui n’est pas arrivée. kount ghadi nTi7, « j’ai failli tomber ».","Le même tour dit une intention : kount ghadi n3eyyeT lik, « j’allais t’appeler ». Le contexte choisit.","kan change avec la personne, ghadi ne change pas : kanet ghadi tbki, « elle a failli pleurer »."],
  "kount_ghadi nTi7! || J’ai failli| tomber !",
@@ -36,7 +36,7 @@ F('faillir',["kan, puis ghadi et le verbe court : une action qui allait arriver,
  "wach kounti_ghadi t5rej? || Est-ce que| tu allais| sortir ?",
  "kount_ghadi nghleT! || J’ai failli| me tromper !"],
  "ana Te7t, kount_ghadi nTi7. || Moi,| je suis tombé,| j’ai failli| tomber.","Si tu es vraiment tombé, dis seulement Te7t. kount ghadi, c’est quand tu l’as évité.",
- "Avec 9erreb au passé, l’action va se faire : 9errebt nsali, « j’ai presque fini ».",[
+ "Avec 9erreb au passé, l’action est toute proche : 9errebt nsali, « j’ai presque fini ». Selon le contexte, 9errebt nTi7 peut aussi vouloir dire « j’ai failli tomber ».",[
  ('temps',"kount ghadi Te7t","Après ghadi, le verbe est court : kount ghadi nTi7."),
  ('personne',"kan ghadi nTi7, pour « j’ai failli »","kan se conjugue aussi : kount ghadi nTi7."),
  ('vocabulaire',"9rib nTi7, pour hier","9rib nTi7 : je vais bientôt tomber. Pour hier : kount ghadi nTi7.")])
@@ -54,7 +54,7 @@ F('generaliser',["« Toujours », « tous », « personne » sont rarement vrais
  "3la_ma_kanDenn, lmt7ef sadd. || À ce que je crois,| le musée| est fermé.",
  "hada ghir jouz2 men lmouchkil. || Ce n’est| qu’| une partie| du| problème.",
  "zedti_fih! machi koul_nhar. || Tu exagères !| Pas| tous les jours.",
- "chi_nas m3a, w chi_nas Dedd. || Certains| sont pour,| et| certains| sont contre."],
+ "chi_nas m3a lfikra, w chi_nas Deddha. || Certains| sont pour| l’idée,| et| certains| sont contre."],
  "koulchi machi ghali hna. || Tout| n’est pas| cher| ici.","Cet ordre se comprend « rien n’est cher ici ». Pour nuancer, machi vient devant : machi koulchi ghali.",
  "machi koulchi vaut pour les choses et pour les gens : « pas tout » ou « pas tout le monde ».",[
  ('ordre',"koulchi machi ghali, pour « tout n’est pas cher »","machi porte sur koulchi : mets-le devant."),
@@ -66,12 +66,12 @@ u.dialogue("Un avis sur Agadir","Dimanche, à la terrasse de Lahcen. Salma a dem
  "Khadija : zedti_fih, a yassin! machi koulchi r5iS. ttaman dyal louTil fayt_l9yas! || Tu exagères,|1,2 Yassine !|4 Tout |3n’est pas| bon marché.| Le prix| de| l’hôtel| dépasse la mesure !",
  "Lahcen : w machi ga3 nnas Drifin. jari, matalan! || Et|2 tous |3les gens |1ne sont pas| gentils.| Mon voisin,| par exemple !",
  "Adam : 5elliwni nkoun wa9i3i: « chi_7wayej zwinin, w chi_7wayej la. » || Laissez-moi| être| réaliste :| « Certaines choses| sont belles,| et| d’autres,| non. »",
- "Yassine : chnou had joumla? agadir katsta7e99 kter! || C’est quoi,| cette| phrase ?| Agadir| mérite| mieux !",
+ "Yassine : chnou had jjoumla? agadir katsta7e99{elle_mérite#verbe@b2-64-sta7e99} kter! || C’est quoi,| cette| phrase ?| Agadir| mérite| mieux !",
  "Khadija : kteb 3la zzelzal. lmdina Ta7et, w bnawha men_jdid. || Écris| sur| le tremblement de terre.| La ville| s’est effondrée,| et| ils l’ont construite| de nouveau.",
  "Lahcen : jeddi 7ka liya. ma_b9a ghir jouz2 Sghir… w chouf daba! || Mon grand-père|1,2 m’a raconté.| Il n’est resté| qu’|6 une petite |5partie…| Et| regarde| maintenant !",
  "Adam : ma_kanet_3endi_7tta_fikra! hadchi lli ghadi_nkteb. || Je n’en avais aucune idée !| C’est ça| que| je vais écrire.",
  "Yassine : w kteb 3la lb7er! lbare7, kount_ghadi nmout fih! || Et| écris| sur| la mer !| Hier,| j’ai failli| mourir| dedans !",
- "Khadija : tmout? lma kan 7ta l rrekba! || Mourir ?| L’eau| arrivait|3,4 jusqu’au| genou !",
+ "Khadija : tmout{tu_meurs#verbe}? lma kan 7ta_l rrekba! || Mourir ?| L’eau| arrivait| jusqu’au| genou !",
  "Yassine : la, lmouja kanet kbira bezzaf! 3la_ma_kanDenn… || Non,| la vague| était|4 très |3grande !| À ce que je crois…",
  "Adam : ana kount gales kanchouf. Te7ti bou7dek! || Moi,|1,2,3 j’étais en train de regarder.| Tu es tombé| tout seul !",
  "Lahcen : f_jami3_l7alat, lb7er moumtaz, ma3ada melli kaykoun rri7. || Dans tous les cas,| la mer| est excellente,| sauf| quand| il y a| du vent.",

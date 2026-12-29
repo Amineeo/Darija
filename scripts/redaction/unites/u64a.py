@@ -77,6 +77,11 @@ chapou ; شاپو ; nom ; - ; - ; un chapeau
 lbrim ; البرام ; nom ; - ; - ; la brème
 l9arouS ; القاروص ; nom ; - ; - ; le bar (poisson)
 tta9a3oud ; التقاعد ; nom ; - ; t.ال.a+ta9a3oud.تقاعد.r ; la retraite
+7ta_l ; حتّى ل ; preposition ; - ; - ; jusqu’à
+Deddha ; ضدّها ; preposition ; b1-39-dedd ; Dedd.ضدّ.r+ha.ها.o ; contre elle
+9rebt ; قربت ; verbe ; 9erreb ; 9reb.قرب.r+t.ت.s ; j’ai presque
+jjoumla ; الجملة ; nom ; - ; j.ال.a+joumla.جملة.r ; la phrase
+zin ; زين ; adjectif ; - ; - ; beau
 yassin ; ياسين ; nom ; - ; - ; Yassine
 5adija ; خديجة ; nom ; - ; - ; Khadija
 l7sen ; الحسن ; nom ; - ; - ; Lahcen

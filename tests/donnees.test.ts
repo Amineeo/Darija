@@ -77,9 +77,15 @@ describe('réponses', () => {
   it('retrouve les phrases déjà servies, la plus récente d’abord', async () => {
     const t = contexteTest();
     await etudier(base, t);
-    const passees = await matieresPassees(base, [notion(), mot(9)]);
+    const passees = await matieresPassees(base);
     expect(passees.get(cleElement(notion()))?.map((m) => m.phrase_id)).toEqual(['a1-01-p2', 'a1-01-p1', 'a1-01-p0']);
-    expect(passees.get(cleElement(mot(9)))).toEqual([]);
+    expect(passees.get(cleElement(mot(9)))).toBeUndefined();
+  });
+  it('garde la dernière phrase de chaque élément visé, même s’il n’est pas à revoir', async () => {
+    const t = contexteTest();
+    await etudier(base, t);
+    const passees = await matieresPassees(base);
+    for (const e of [mot(1), mot(2), notion(), conjugaison(), mot(1, 'fr_dar')]) expect(passees.get(cleElement(e))?.[0]?.phrase_id, cleElement(e)).toBe('a1-01-p2');
   });
 });
 

@@ -1,6 +1,6 @@
 from u63b import *
 F=u.fiche
-F('mise-en-relief',["Pour insister sur une personne, mets-la devant et ajoute lli : ana lli ghadi n5elleS, « c’est moi qui vais payer ».","Avec une chose, houwa ou hiya se glisse souvent avant lli : lb7er houwa lli kayjib nnas, « c’est la mer qui attire les gens ».","Pour opposer, ajoute machi : machi ana lli nsit, « ce n’est pas moi qui ai oublié »."],
+F('mise-en-relief',["Pour insister sur une personne, mets-la devant et ajoute lli : ana lli ghadi n5elleS, « c’est moi qui vais payer ».","Avec une chose, houwa ou hiya se glisse souvent avant lli : lb7er houwa lli kayjib nnas, « c’est la mer qui amène les gens ».","Pour opposer, ajoute machi : machi ana lli nsit, « ce n’est pas moi qui ai oublié ». Avec un moment aussi : lbare7 lli jina, « c’est hier que nous sommes venus »."],
  "ana lli ghadi_n5elleS. || C’est moi| qui| vais payer.",
  "« C’est… qui » et « c’est… que » se disent tous les deux lli. Le mot mis en relief suffit : il n’y a pas de « c’est » à traduire.",[
  "ana lli ghadi_n5elleS. || C’est moi| qui| vais payer.",
@@ -20,7 +20,7 @@ F('mise-en-relief',["Pour insister sur une personne, mets-la devant et ajoute ll
  ('vocabulaire',"kayn ana lli…","« C’est » ne se traduit pas : commence par ana lli."),
  ('ordre',"lli ana ghadi n5elleS","Le mot mis en relief d’abord, puis lli."),
  ('personne',"ana lli ghadi t5elleS","Le verbe suit la personne : ana, donc n5elleS.")])
-F('detacher',["À l’oral, on annonce d’abord le sujet, puis on en parle : had TTri9, kan3refha mezyan, « cette route, je la connais bien ».","Le mot annoncé revient dans la phrase, sous forme de pronom : -ou pour un masculin, -ha pour un féminin.","Avec une petite préposition, c’est pareil : lmoudir, hDert m3ah, « le directeur, j’ai parlé avec lui »."],
+F('detacher',["À l’oral, on annonce d’abord le sujet, puis on en parle : had TTri9, kan3refha mezyan, « cette route, je la connais bien ».","Le mot annoncé revient dans la phrase, sous forme de pronom : -ou pour un masculin, -ha pour un féminin, -houm pour un pluriel. Après une voyelle, -ou devient -h.","Avec une petite préposition, c’est pareil : lmoudir, hDert m3ah, « le directeur, j’ai parlé avec lui »."],
  "had TTri9, kan3refha mezyan. || Cette| route,| je la connais| bien.",
  "Le français parlé fait la même chose : « cette route, je la connais ». La darija le fait encore plus souvent.",[
  "had TTri9, kan3refha mezyan. || Cette| route,| je la connais| bien.",
@@ -40,16 +40,16 @@ F('detacher',["À l’oral, on annonce d’abord le sujet, puis on en parle : ha
  ('accord',"had TTri9, kan3refou mezyan","TTri9 est féminin : -ha, et non -ou."),
  ('vocabulaire',"lmoudir, hDert m3a","La préposition garde son pronom : m3ah."),
  ('ordre',"kan3refha had TTri9, pour annoncer le sujet","C’est possible, mais le sujet arrive alors comme une précision. Pour l’annoncer, mets-le devant.")])
-F('non-seulement',["Pour ajouter un argument : machi ghir…, « pas seulement… », puis 7tta…, « aussi, même… ».","Avec des personnes ou des choses : machi ghir ana, 7tta jjiran, « pas seulement moi, les voisins aussi ».","Avec deux qualités, relance par men fou9 hadchi : machi ghir ghali, men fou9 hadchi b3id, « non seulement c’est cher, mais en plus c’est loin »."],
+F('non-seulement',["Pour ajouter un argument : machi ghir…, « pas seulement… », puis 7tta…, « aussi, même… ».","Avec des personnes ou des choses : machi ghir ana, 7tta jjiran, « pas seulement moi, les voisins aussi ».","Avec deux qualités, relance par men fou9 hadchi : machi ghir ghali, w men fou9 hadchi b3id, « non seulement c’est cher, mais en plus c’est loin »."],
  "machi ghir ana, 7tta jjiran! ||0,1 Pas seulement| moi,|4 les voisins |3aussi !",
  "En français, « aussi » vient après le nom ; en darija, 7tta vient devant.",[
  "machi ghir ana, 7tta jjiran! ||0,1 Pas seulement| moi,|4 les voisins |3aussi !",
- "machi ghir ghali, men_fou9_hadchi b3id. ||0,1 Non seulement| c’est cher,| mais en plus| c’est loin.",
+ "machi ghir ghali, w men_fou9_hadchi b3id. ||0,1 Non seulement| c’est cher,| mais| en plus| c’est loin.",
  "machi ghir ssouyya7, 7tta 7na kanjiw hna. ||0,1 Pas seulement| les touristes :|4 nous |3aussi,| nous venons| ici.",
  "SSda3 machi ghir f nnhar, 7tta f llil! || Le bruit,|1,2 ce n’est pas seulement|3,4 le jour :|6,7 la nuit |5aussi !",
  "ssiya7a machi ghir louTilat, 7tta nnas. || Le tourisme,|1,2 ce n’est pas seulement| les hôtels :|5 les gens |4aussi.",
- "machi ghir drari, 7tta lkbar kayle3bou. ||0,1 Pas seulement| les enfants :|4 les grands |3aussi| jouent.",
- "machi ghir zwina, men_fou9_hadchi r5iSa! ||0,1 Non seulement| elle est belle,| mais en plus| elle n’est pas chère !",
+ "machi ghir ddrari, 7tta lkbar kayle3bou. ||0,1 Pas seulement| les enfants :|4 les grands |3aussi| jouent.",
+ "machi ghir zwina, w men_fou9_hadchi r5iSa! ||0,1 Non seulement| elle est belle,| mais| en plus| elle n’est pas chère !",
  "machi ghir nta lli 3yiti. ||0,1 Il n’y a pas que| toi| qui| es fatigué.",
  "machi ghir l7edd, koul_nhar! ||0,1 Pas seulement| le dimanche :| tous les jours !",
  "machi ghir kayhDer, kaydir! ||0,1 Non seulement| il parle,| mais il agit !",
@@ -61,7 +61,7 @@ F('non-seulement',["Pour ajouter un argument : machi ghir…, « pas seulement�
  ('vocabulaire',"machi bou7di, pour « pas seulement moi »","bou7di veut dire « tout seul ». Dis : machi ghir ana."),
  ('negation',"ma ghirch ana","ghir se nie avec machi : machi ghir ana.")])
 u.dialogue("La corniche sans voitures","À Agadir, l’association du quartier se réunit. Khadija propose de fermer la corniche aux voitures le dimanche. Yassine est chauffeur de taxi, Lahcen tient un café face à la mer.",[
- "Khadija : mer7ba bikoum! 3endna 5ouTTa jdida: l7edd, lkournich bla Toumoubilat! ||0,1 Bienvenue !|2 Nous avons| un plan| nouveau :| le dimanche,| la corniche| sans| voitures !",
+ "Khadija : mer7ba bikoum! 3endna 5ouTTa jdida: l7edd, lkournich bla Toumoubilat! ||0,1 Bienvenue !|2 Nous avons|4 un nouveau |3plan :| le dimanche,| la corniche| sans| voitures !",
  "Yassine : chnou? ana ma_mwafe9ch! lkournich, kanmchi lih koul_nhar b TTaksi! || Quoi ?| Moi,| je ne suis pas d’accord !| La corniche,|4,5 j’y vais| tous les jours| en| taxi !",
  "Khadija : bla ghwat, 3afak! yallah ntna9chou bchwiya. adam, chnou ra2yek? || Sans| crier,| s’il te plaît !| Allez,| débattons| calmement.| Adam,|7,8 quel est ton avis ?",
  "Adam : ana m3a lfikra. SSda3 houwa lli kayberzeTni, machi TTaksi! || Moi,| je suis pour| l’idée.| C’est le bruit|4,5 qui| me dérange,| pas| le taxi !",
@@ -76,18 +76,18 @@ u.dialogue("La corniche sans voitures","À Agadir, l’association du quartier s
  "Yassine : SSba7… f SSba7, ana na3es! || Le matin…|1,2 Le matin,| moi,| je dors !",
  "Lahcen : hada_houwa l7ell! ana ghadi_ndir l9ahwa b neSS ttaman, w nta tji m3a weldek! || Voilà| la solution !| Moi,| je vais faire| le café| à| moitié| prix,| et| toi,| tu viendras| avec| ton fils !",
  "Yassine : 9ahwa b neSS ttaman? daba ana mwafe9! || Un café| à| moitié| prix ?| Maintenant,| je suis| d’accord !",
- "Khadija : yallah nSewwtou! chkoun m3a? || Allez,| votons !| Qui| est pour ?",
- "Adam : l2aghlabiya m3a! chouf, a 3emmi l7sen: 7tta sserbay hezz yeddou! || La majorité| est pour !| Regarde,|3,4 monsieur| Lahcen :|7 le serveur |6aussi| a levé| la main !",
+ "Khadija : yallah nSewwtou! chkoun mwafe9? || Allez,| votons !| Qui| est d’accord ?",
+ "Adam : l2aghlabiya mwaf9a! chouf, a 3emmi l7sen: 7tta sserbay hezz yeddou! || La majorité| est d’accord !| Regarde,|3,4 monsieur| Lahcen :|7 le serveur |6aussi| a levé| la main !",
  "Lahcen : houwa? houwa lli ghadi_y5dem l7edd! || Lui ?| C’est lui| qui| va travailler| le dimanche !"],[
  ("Que propose Khadija ?",["Ouvrir un nouveau café","Fermer la corniche aux voitures le dimanche","Construire un hôtel"],1,"l7edd, lkournich bla Toumoubilat!"),
  ("Quel exemple Adam donne-t-il comme preuve ?",["Essaouira, où la médina n’a pas de voitures","Tanger, où il y a un tram","Fès, où tout est cher"],0,"lmdina ma fihach Toumoubilat, w l9hawi dima 3amrin!"),
  ("Qu’est-ce qui fait changer Yassine d’avis ?",["Un nouveau taxi","Le vent","Le matin, il dort, et le café sera à moitié prix"],2,"9ahwa b neSS ttaman? daba ana mwafe9!")])
 u.texte("Le premier dimanche",[
- "lyoum l7edd, w lkournich bla Toumoubilat. drari kayle3bou, w nnas kaytsaraw 7da lmou7iT. || Aujourd’hui,| c’est dimanche,| et| la corniche| est sans| voitures.| Les enfants| jouent,| et| les gens| se promènent| au bord de| l’océan.",
+ "lyoum l7edd, w lkournich bla Toumoubilat. ddrari kayle3bou, w nnas kaytsaraw 7da lmou7iT. || Aujourd’hui,| c’est dimanche,| et| la corniche| est sans| voitures.| Les enfants| jouent,| et| les gens| se promènent| au bord de| l’océan.",
  "yassin ja 7tta houwa, machi b TTaksi: ja b lpikala! || Yassine| est venu|3 lui |2aussi,| pas| en| taxi :| il est venu| à| vélo !",
- "gal l adam: « had lkournich, kan3refha mezyan. walakin lyoum lli cheft lb7er! » || Il a dit| à| Adam :| « Cette| corniche,| je la connais| bien.| Mais| c’est aujourd’hui| que| j’ai vu| la mer ! »",
+ "gal l adam: « had lkournich, kan3refou mezyan. walakin lyoum lli cheft lb7er! » || Il a dit| à| Adam :| « Cette| corniche,| je la connais| bien.| Mais| c’est aujourd’hui| que| j’ai vu| la mer ! »",
  "3emmi l7sen fer7an: l9ahwa 3amra. walakin yassin chreb tlata dyal l9hawi! || Monsieur| Lahcen| est content :| le café| est plein.| Mais| Yassine| a bu| trois| |cafés !",
- "« ma_3endou_me3na! ana lli gelt neSS ttaman, w houwa lli rbe7! » || « Ça n’a pas de sens !| C’est moi| qui| ai dit :| moitié| prix,| et| c’est lui| qui| a gagné ! »",
+ "« ma_3endou_me3na! ana lli goult neSS ttaman, w houwa lli rbe7! » || « Ça n’a pas de sens !| C’est moi| qui| ai dit :| moitié| prix,| et| c’est lui| qui| a gagné ! »",
  "5adija D7ekat: « 3endek_SSe77. l7edd jjay, nSewwtou 3la l9ahwa! » || Khadija| a ri :| « Tu as raison.| Dimanche| prochain,| nous voterons| sur| le café ! »"],[
  ("Comment Yassine est-il venu ?",["À vélo","En taxi","En bus"],0,"ja b lpikala!"),
  ("Qu’a vu Yassine ce jour-là, pour la première fois vraiment ?",["Un touriste","La mer","Le café de Lahcen"],1,"lyoum lli cheft lb7er!"),
@@ -95,11 +95,11 @@ u.texte("Le premier dimanche",[
 u.situation("La réunion du quartier","À Agadir, l’association veut fermer la corniche aux voitures le dimanche. Khadija te demande ton avis devant tout le monde. Choisis ton camp et défends-le, avec calme. Une femme dit mwaf9a.","Khadija",[
  ('debut',"mer7ba! lkournich bla Toumoubilat, l7edd. nta, m3a wella Dedd? || Bienvenue !| La corniche| sans| voitures,| le dimanche.| Toi,| tu es pour| ou| contre ?",[("ana m3a lfikra. SSda3 houwa lli kayberzeTni. || Moi,| je suis pour| l’idée.| C’est le bruit|4,5 qui| me dérange.",'pour'),("ana ma_mwafe9ch. nnas, fin ghadi_y7eTTou Toumoubilat? || Moi,| je ne suis pas d’accord.| Les gens,| où| vont-ils mettre| les voitures ?",'contre')],None),
  ('pour',"mezyan! walakin moul_TTaksi 5ayef 3la 5edmtou. chnou lfikra dyalek? || Bien !| Mais| le chauffeur de taxi| a peur| pour| son travail.| Quelle est|8 ton |7idée ?",[("3endou l7e99. nbdaw ghir b SSba7. ||0,1 Il a raison.| Commençons| seulement| par| le matin.",'accord'),("hadchi ma_3endou_me3na! || Ça| n’a pas de sens !",'fache')],None),
- ('contre',"hadi_kayna. fin ghadi_y7eTTou Toumoubilat? 3endek chi 7ell? || Ça, c’est vrai.| Où| vont-ils mettre| les voitures ?| As-tu| une| solution ?",[("kayn parking kbir 7da ssou9. 5aSSna 5ouTTa waD7a. || Il y a| un parking| grand| près du| marché.| Il nous faut| un plan| clair.",'accord'),("la, ma_3endi 7tta 7ell. || Non,| je n’ai| aucune| solution.",'sans')],None),
+ ('contre',"hadi_kayna. fin ghadi_y7eTTou Toumoubilat? 3endek chi 7ell? || Ça, c’est vrai.| Où| vont-ils mettre| les voitures ?| As-tu| une| solution ?",[("kayn parking kbir 7da ssou9. 5aSSna 5ouTTa waD7a. || Il y a|2 un grand |1parking| près du| marché.| Il nous faut| un plan| clair.",'accord'),("la, ma_3endi 7tta 7ell. || Non,| je n’ai| aucune| solution.",'sans')],None),
  ('fache',"bchwiya, 3afak! hadi 5edmtou, machi lou3ba. chnou l7ell? || Doucement,| s’il te plaît !| C’est| son travail,| pas| un jeu.| Quelle est| la solution ?",[("sme7_liya. nbdaw ghir b SSba7. || Pardon.| Commençons| seulement| par| le matin.",'accord'),("ma_3reftch. || Je ne sais pas.",'fin-courte')],None),
  ('sans',"iwa, nbdaw ghir b SSba7. mwafe9? || Eh bien,| commençons| seulement| par| le matin.| D’accord ?",[("mwafe9! hada_houwa l7ell. || D’accord !| Voilà| la solution.",'fin-ok'),("mwafe9, walakin 5aSSna 5ouTTa waD7a. || D’accord,| mais| il nous faut| un plan| clair.",'fin-ok')],None),
- ('accord',"fikra naDya! yallah nSewwtou: chkoun m3a? || Une idée| excellente !| Allez,| votons :| qui| est pour ?",[("ana! machi ghir ana, 7tta jjiran! || Moi !|1,2 Pas seulement| moi,|5 les voisins |4aussi !",'fin-ok'),("b_Tabi3t_l7al, ana m3a! || Bien entendu,| moi,| je suis pour !",'fin-ok')],None),
- ('fin-ok',"l2aghlabiya m3a! choukran 3la dda3m. || La majorité| est pour !| Merci| pour| le soutien.",[],('reussie',"Tu as pris position, tu as écouté l’autre camp et tu as trouvé une solution. C’est ça, débattre.")),
+ ('accord',"fikra naDya! yallah nSewwtou: chkoun mwafe9? || Une idée| excellente !| Allez,| votons :| qui| est d’accord ?",[("ana! machi ghir ana, 7tta jjiran! || Moi !|1,2 Pas seulement| moi,|5 les voisins |4aussi !",'fin-ok'),("b_Tabi3t_l7al, ana m3a lfikra! || Bien entendu,| moi,| je suis pour| l’idée !",'fin-ok')],None),
+ ('fin-ok',"l2aghlabiya mwaf9a! choukran 3la dda3m. || La majorité| est d’accord !| Merci| pour| le soutien.",[],('reussie',"Tu as pris position, tu as écouté l’autre camp et tu as trouvé une solution. C’est ça, débattre.")),
  ('fin-courte',"wa5a. fekker, w men_be3d ntna9chou. || D’accord.| Réfléchis,| et| ensuite,| nous en débattrons.",[],('maladroite',"Dans un débat, critiquer ne suffit pas. Propose quelque chose : nbdaw ghir b SSba7, par exemple."))])
 u.unite([('Khadija',"la présidente de l’association du quartier"),('Yassine',"chauffeur de taxi, toujours prêt à discuter"),('Lahcen',"le patron d’un café face à la mer"),('Adam',"il donne son avis pour la première fois en public")],"Débattre sans se fâcher",
  "Dans une réunion ou au café, on se coupe souvent la parole, on parle fort, et cela ne veut pas dire qu’on se dispute. On garde pourtant des égards : on accorde un point à l’autre avant de le contredire, hadi kayna, walakin…, « ça, c’est vrai, mais… ». Aux plus âgés, on dit 3emmi ou 5alti devant le prénom. Et un débat animé finit volontiers autour d’un thé.")

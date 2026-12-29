@@ -182,10 +182,29 @@ export function phrasesAudibles(c: Contenu, connus: ReadonlySet<string>, jouable
   });
 }
 
+type PhraseSonore = [string, Phrase & { audio: string }];
+/** Phrases enregistrées rangées par mot : parcourir tout le contenu à chaque mot devenait trop lent. */
+const sonoresParContenu = new WeakMap<Contenu, Map<string, PhraseSonore[]>>();
+
+function sonoresParMot(c: Contenu): Map<string, PhraseSonore[]> {
+  const deja = sonoresParContenu.get(c);
+  if (deja) return deja;
+  const index = new Map<string, PhraseSonore[]>();
+  for (const x of phrasesAudibles(c, new Set([...c.mots.keys(), ...c.verbes.keys()]))) {
+    for (const id of new Set(x[1].segments.map((s) => s.mot_id))) {
+      if (id === null) continue;
+      const liste = index.get(id) ?? [];
+      liste.push(x);
+      index.set(id, liste);
+    }
+  }
+  sonoresParContenu.set(c, index);
+  return index;
+}
+
 /** Phrases enregistrées où un mot s'entend, les plus courtes d'abord. */
-export function entendreMot(c: Contenu, mot_id: string, nombre = 3): [string, Phrase & { audio: string }][] {
-  const connus = new Set([...c.mots.keys(), ...c.verbes.keys()]);
-  return phrasesAudibles(c, connus).filter(([, p]) => p.segments.some((s) => s.mot_id === mot_id)).sort(([, a], [, b]) => a.segments.length - b.segments.length).slice(0, nombre);
+export function entendreMot(c: Contenu, mot_id: string, nombre = 3): PhraseSonore[] {
+  return [...(sonoresParMot(c).get(mot_id) ?? [])].sort(([, a], [, b]) => a.segments.length - b.segments.length).slice(0, nombre);
 }
 
 /** Toutes les phrases enregistrées d'une unité, dans l'ordre du contenu. */

@@ -79,6 +79,9 @@ y9der_ykoun ; يقدر يكون ; expression ; - ; - ; peut-être que
 ghwat ; غوات ; nom ; b1-52-ghwat ; - ; cris
 kamal ; كمال ; nom ; - ; - ; Kamal
 9ader ; قادر ; adjectif ; - ; - ; capable
+kan3refou ; كنعرفو ; verbe ; a1-10-3ref ; kan.كن.p+3ref.عرف.r+ou.و.o ; je le connais
+me3na ; معنى ; nom ; a2-29-m3na ; - ; sens
+ma_3endouch ; ما عندوش ; expression ; - ; - ; il n’a pas
 louTilat ; لوطيلات ; nom ; a1-10-outil ; - ; les hôtels
 ''')
 u.verbe('dafe3','dafe3','دافع',['défendre (avec 3la)'],('a2-26-projets',1,0),([('7awel','dafe3'),('7awl','daf3')],[('حاول','دافع')]),conj(['défends','défends','défend','défendons','défendez','défendent'],'défendu','défendre'),'regulier','words:daf3','La source donne daf3, daf3t, ydaf3 et tdaf3 ; les autres formes suivent le modèle de 7awel. La personne ou l’idée défendue vient après 3la.',[
@@ -90,7 +93,7 @@ u.verbe('dafe3','dafe3','دافع',['défendre (avec 3la)'],('a2-26-projets',1,0
  "ghadi_ndafe3 3la l5ouTTa. || Je vais défendre| |le plan.",
  "ma_kandafe3ch 3la lghaleT! || Je ne défends pas| |celui qui a tort !",
  "dafe3{défends#verbe@b2-63-dafe3} 3la ra2yek! || Défends| |ton avis !"])
-u.verbe('tna9ech','tna9ech','تناقش',['débattre, discuter (avec m3a)'],('b1-42-excuses',1,0),([('tSale7','tna9ech'),('tSal7','tna9ch')],[('تصالح','تناقش')]),conj(['débats','débats','débat','débattons','débattez','débattent'],'débattu','débattre'),'regulier','words:tna9ch','La source donne ntna9ch et tna9ch ; les autres formes suivent le modèle de tSale7. tna9ech m3a : débattre avec quelqu’un ; f ou 3la annoncent le sujet.',[
+u.verbe('tna9ech','tna9ech','تناقش',['débattre, discuter (avec m3a)'],('b1-42-excuses',1,0),([('tSale7','tna9ech'),('tSal7','tna9ch')],[('تصالح','تناقش')]),conj(['débats','débats','débat','débattons','débattez','débattent'],'débattu','débattre'),'regulier','words:tna9ch','La source donne ntna9ch et tna9ch ; les autres formes suivent le modèle de tSale7. tna9ech m3a : débattre avec quelqu’un ; f ou 3la annoncent le sujet. Sans m3a, pour un sujet, tu connais aussi kanna9ech.',[
  "bghit ntna9ech m3ak. || Je veux| débattre| avec toi.",
  "tna9echna f had lmawDou3 lbare7. || Nous avons débattu| de| ce| sujet| hier.",
  "kaytna9chou koul_nhar f l9ahwa. || Ils débattent| chaque jour| au| café.",

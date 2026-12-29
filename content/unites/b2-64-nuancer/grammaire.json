@@ -4,7 +4,7 @@
     "notion_id": "notion-nuances-aspect",
     "regle": [
       "Trois façons de dire le présent. kanlbes : l’habitude, « je mets d’habitude ». labes : l’état, « je porte en ce moment ».",
-      "gales kan- : l’action en cours, « je suis en train de ». gales veut dire « assis », mais on l’emploie même debout.",
+      "gales kan- : l’action en cours, « je suis en train de ». gales veut dire « assis », mais on l’emploie même si la personne n’est pas vraiment assise.",
       "Au passé, ajoute kan : kount labes, « je portais » ; kount gales kanakoul, « j’étais en train de manger »."
     ],
     "schema": {
@@ -1023,7 +1023,7 @@
       },
       "explication": "Si tu es en route, dis ghadi. kanmchi décrit une habitude."
     },
-    "exception": "Avec les verbes sans forme d’état courante, kan- suffit aussi pour l’instant présent : kanhDer m3ak, « je te parle ».",
+    "exception": "Pour une action, kan- seul suffit souvent : kanakoul daba, « je mange en ce moment ». gales insiste sur l’action en cours.",
     "erreurs_probables": [
       {
         "nature": "temps",
@@ -1033,7 +1033,7 @@
       {
         "nature": "accord",
         "erreur": "salma labes, galsin pour une seule personne",
-        "explication": "La forme d’état s’accorde : salma labsa, houma galsin."
+        "explication": "La forme d’état s’accorde : salma labsa, salma galsa kathDer, houma galsin."
       },
       {
         "nature": "temps",
@@ -1947,7 +1947,7 @@
       },
       "explication": "Si tu es vraiment tombé, dis seulement Te7t. kount ghadi, c’est quand tu l’as évité."
     },
-    "exception": "Avec 9erreb au passé, l’action va se faire : 9errebt nsali, « j’ai presque fini ».",
+    "exception": "Avec 9erreb au passé, l’action est toute proche : 9errebt nsali, « j’ai presque fini ». Selon le contexte, 9errebt nTi7 peut aussi vouloir dire « j’ai failli tomber ».",
     "erreurs_probables": [
       {
         "nature": "temps",
@@ -2832,9 +2832,9 @@
         "review_status": "a_relire"
       },
       {
-        "arabe": "شي ناس مع، و شي ناس ضدّ.",
-        "latin": "chi nas m3a, w chi nas Dedd.",
-        "francais": "Certains sont pour, et certains sont contre.",
+        "arabe": "شي ناس مع الفكرة، و شي ناس ضدّها.",
+        "latin": "chi nas m3a lfikra, w chi nas Deddha.",
+        "francais": "Certains sont pour l’idée, et certains sont contre.",
         "audio": null,
         "segments": [
           {
@@ -2859,13 +2859,37 @@
             ]
           },
           {
+            "arabe": "الفكرة",
+            "latin": "lfikra",
+            "mot_id": "a1-15-fikra",
+            "nature": "nom",
+            "parties": [
+              {
+                "arabe": "ال",
+                "latin": "l",
+                "nature": "article",
+                "role": "article"
+              },
+              {
+                "arabe": "فكرة",
+                "latin": "fikra",
+                "role": "radical"
+              }
+            ],
+            "glose": "l’idée",
+            "francais_indices": [
+              3,
+              4
+            ]
+          },
+          {
             "arabe": "و",
             "latin": "w",
             "mot_id": "a1-01-w",
             "nature": "connecteur",
             "glose": "et",
             "francais_indices": [
-              3
+              5
             ]
           },
           {
@@ -2875,18 +2899,31 @@
             "nature": "expression",
             "glose": "certains, certaines personnes",
             "francais_indices": [
-              4
+              6
             ]
           },
           {
-            "arabe": "ضدّ",
-            "latin": "Dedd",
+            "arabe": "ضدّها",
+            "latin": "Deddha",
             "mot_id": "b1-39-dedd",
             "nature": "preposition",
-            "glose": "contre",
+            "parties": [
+              {
+                "latin": "Dedd",
+                "arabe": "ضدّ",
+                "role": "radical"
+              },
+              {
+                "latin": "ha",
+                "arabe": "ها",
+                "role": "pronom",
+                "nature": "pronom"
+              }
+            ],
+            "glose": "contre elle",
             "francais_indices": [
-              5,
-              6
+              7,
+              8
             ]
           }
         ],

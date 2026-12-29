@@ -4,8 +4,8 @@
     "notion_id": "notion-mise-en-relief",
     "regle": [
       "Pour insister sur une personne, mets-la devant et ajoute lli : ana lli ghadi n5elleS, « c’est moi qui vais payer ».",
-      "Avec une chose, houwa ou hiya se glisse souvent avant lli : lb7er houwa lli kayjib nnas, « c’est la mer qui attire les gens ».",
-      "Pour opposer, ajoute machi : machi ana lli nsit, « ce n’est pas moi qui ai oublié »."
+      "Avec une chose, houwa ou hiya se glisse souvent avant lli : lb7er houwa lli kayjib nnas, « c’est la mer qui amène les gens ».",
+      "Pour opposer, ajoute machi : machi ana lli nsit, « ce n’est pas moi qui ai oublié ». Avec un moment aussi : lbare7 lli jina, « c’est hier que nous sommes venus »."
     ],
     "schema": {
       "arabe": "أنا اللي غادي نخلّص.",
@@ -1030,7 +1030,7 @@
     "notion_id": "notion-detacher",
     "regle": [
       "À l’oral, on annonce d’abord le sujet, puis on en parle : had TTri9, kan3refha mezyan, « cette route, je la connais bien ».",
-      "Le mot annoncé revient dans la phrase, sous forme de pronom : -ou pour un masculin, -ha pour un féminin.",
+      "Le mot annoncé revient dans la phrase, sous forme de pronom : -ou pour un masculin, -ha pour un féminin, -houm pour un pluriel. Après une voyelle, -ou devient -h.",
       "Avec une petite préposition, c’est pareil : lmoudir, hDert m3ah, « le directeur, j’ai parlé avec lui »."
     ],
     "schema": {
@@ -2192,7 +2192,7 @@
     "regle": [
       "Pour ajouter un argument : machi ghir…, « pas seulement… », puis 7tta…, « aussi, même… ».",
       "Avec des personnes ou des choses : machi ghir ana, 7tta jjiran, « pas seulement moi, les voisins aussi ».",
-      "Avec deux qualités, relance par men fou9 hadchi : machi ghir ghali, men fou9 hadchi b3id, « non seulement c’est cher, mais en plus c’est loin »."
+      "Avec deux qualités, relance par men fou9 hadchi : machi ghir ghali, w men fou9 hadchi b3id, « non seulement c’est cher, mais en plus c’est loin »."
     ],
     "schema": {
       "arabe": "ماشي غير أنا، حتى الجيران!",
@@ -2350,8 +2350,8 @@
         "review_status": "a_relire"
       },
       {
-        "arabe": "ماشي غير غالي، من فوق هادشي بعيد.",
-        "latin": "machi ghir ghali, men fou9 hadchi b3id.",
+        "arabe": "ماشي غير غالي، و من فوق هادشي بعيد.",
+        "latin": "machi ghir ghali, w men fou9 hadchi b3id.",
         "francais": "Non seulement c’est cher, mais en plus c’est loin.",
         "audio": null,
         "segments": [
@@ -2390,13 +2390,22 @@
             ]
           },
           {
+            "arabe": "و",
+            "latin": "w",
+            "mot_id": "a1-01-w",
+            "nature": "connecteur",
+            "glose": "et",
+            "francais_indices": [
+              5
+            ]
+          },
+          {
             "arabe": "من فوق هادشي",
             "latin": "men fou9 hadchi",
             "mot_id": "b2-63-men-fou9-hadchi",
             "nature": "connecteur",
             "glose": "en plus de ça",
             "francais_indices": [
-              5,
               6,
               7
             ]
@@ -2797,8 +2806,8 @@
         "review_status": "a_relire"
       },
       {
-        "arabe": "ماشي غير دراري، حتى الكبار كيلعبو.",
-        "latin": "machi ghir drari, 7tta lkbar kayle3bou.",
+        "arabe": "ماشي غير الدراري، حتى الكبار كيلعبو.",
+        "latin": "machi ghir ddrari, 7tta lkbar kayle3bou.",
         "francais": "Pas seulement les enfants : les grands aussi jouent.",
         "audio": null,
         "segments": [
@@ -2825,11 +2834,23 @@
             ]
           },
           {
-            "arabe": "دراري",
-            "latin": "drari",
+            "arabe": "الدراري",
+            "latin": "ddrari",
             "mot_id": "a2-22-drari",
             "nature": "nom",
-            "glose": "enfants, garçons",
+            "parties": [
+              {
+                "arabe": "ال",
+                "latin": "d",
+                "role": "article"
+              },
+              {
+                "arabe": "دراري",
+                "latin": "drari",
+                "role": "radical"
+              }
+            ],
+            "glose": "les enfants, les garçons",
             "francais_indices": [
               2,
               3
@@ -2893,8 +2914,8 @@
         "review_status": "a_relire"
       },
       {
-        "arabe": "ماشي غير زوينة، من فوق هادشي رخيصة!",
-        "latin": "machi ghir zwina, men fou9 hadchi r5iSa!",
+        "arabe": "ماشي غير زوينة، و من فوق هادشي رخيصة!",
+        "latin": "machi ghir zwina, w men fou9 hadchi r5iSa!",
         "francais": "Non seulement elle est belle, mais en plus elle n’est pas chère !",
         "audio": null,
         "segments": [
@@ -2945,13 +2966,22 @@
             ]
           },
           {
+            "arabe": "و",
+            "latin": "w",
+            "mot_id": "a1-01-w",
+            "nature": "connecteur",
+            "glose": "et",
+            "francais_indices": [
+              5
+            ]
+          },
+          {
             "arabe": "من فوق هادشي",
             "latin": "men fou9 hadchi",
             "mot_id": "b2-63-men-fou9-hadchi",
             "nature": "connecteur",
             "glose": "en plus de ça",
             "francais_indices": [
-              5,
               6,
               7
             ]

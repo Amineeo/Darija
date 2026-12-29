@@ -698,6 +698,25 @@ Plan accepté par l'utilisateur le 27 décembre 2026.
 | Le bilan 62 a une vingtaine de mots nouveaux et reprend tout le trajet, de Tanger à Essaouira | même modèle que les bilans A1 et A2 |
 | `ndemt`, `2i7sas`, `3emmri ma nensa` retirés de la liste de 62 et remplacés par `kifma wa3dtek`, `lli ban lik`, `lmerra jjaya` | déjà enseignés en B1 40, 43 et 37 ; ils restent cités |
 
+## Unités B2 63 et 64
+
+Écrites sans plan préalable, à la demande de l'utilisateur.
+
+| Décision | Raison |
+|---|---|
+| Quatre notions ajoutées à `content/grammaire.json` : annoncer le sujet et le reprendre, `machi ghir…, 7tta…` ; `kount ghadi`, ne pas généraliser | chaque unité enseigne trois notions |
+| Une vingtaine de mots par unité, et non 50 comme le prévoit la spécification | suite des dernières unités B1 ; les mots sans enregistrement restent sous 15 % |
+| `mwafe9` et `mttafe9` distingués dans la note | accepter une demande, ou partager un avis |
+| `3endek SSe77` enseigné à côté de `3endek l7e99` | deux tours courants, le second déjà connu |
+| Impératif de `sta7e99` absent | on n'ordonne pas de mériter |
+| `ghir ila` enseigné au sens de « seulement si », toujours après `walakin` | le même tour peut vouloir dire « sauf si » |
+| `soum3a` (réputation) signalé à côté de `Soum3a` (minaret) | seul le S les distingue |
+| « Il est pour » sans complément remplacé par `mwafe9`, ou par `m3a lfikra` | `m3a` seul pourrait être un calque du français |
+| `kournich` traité au masculin partout | emprunt sans genre attesté dans la source ; un seul choix dans l'unité |
+| Le bilan évite aussi la phrase posée juste avant une reprise, et pas seulement la toute dernière | une question ratée revient en fin de séance et cachait celle d'avant ; repéré par le test des 30 séances |
+| L'historique des phrases couvre tous les éléments, et plus seulement ceux à revoir | un exercice révise aussi d'autres éléments, dont la dernière phrase était inconnue |
+| `entendreMot` range les phrases sonores par mot | le test « un mot muet s'entend » dépassait 30 secondes avec 64 unités |
+
 ## « Mon cahier » par unité
 
 | Décision | Raison |

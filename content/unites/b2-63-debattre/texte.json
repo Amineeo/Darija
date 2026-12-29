@@ -3,8 +3,8 @@
   "titre": "Le premier dimanche",
   "phrases": [
     {
-      "arabe": "اليوم الحد، و الكورنيش بلا طوموبيلات. دراري كيلعبو، و الناس كيتساراو حدا المحيط.",
-      "latin": "lyoum l7edd, w lkournich bla Toumoubilat. drari kayle3bou, w nnas kaytsaraw 7da lmou7iT.",
+      "arabe": "اليوم الحد، و الكورنيش بلا طوموبيلات. الدراري كيلعبو، و الناس كيتساراو حدا المحيط.",
+      "latin": "lyoum l7edd, w lkournich bla Toumoubilat. ddrari kayle3bou, w nnas kaytsaraw 7da lmou7iT.",
       "francais": "Aujourd’hui, c’est dimanche, et la corniche est sans voitures. Les enfants jouent, et les gens se promènent au bord de l’océan.",
       "audio": null,
       "segments": [
@@ -98,11 +98,23 @@
           ]
         },
         {
-          "arabe": "دراري",
-          "latin": "drari",
+          "arabe": "الدراري",
+          "latin": "ddrari",
           "mot_id": "a2-22-drari",
           "nature": "nom",
-          "glose": "enfants, garçons",
+          "parties": [
+            {
+              "arabe": "ال",
+              "latin": "d",
+              "role": "article"
+            },
+            {
+              "arabe": "دراري",
+              "latin": "drari",
+              "role": "radical"
+            }
+          ],
+          "glose": "les enfants, les garçons",
           "francais_indices": [
             10,
             11
@@ -384,8 +396,8 @@
       "review_status": "a_relire"
     },
     {
-      "arabe": "ڭال ل آدم: « هاد الكورنيش، كنعرفها مزيان. ولكن اليوم اللي شفت البحر! »",
-      "latin": "gal l adam: « had lkournich, kan3refha mezyan. walakin lyoum lli cheft lb7er! »",
+      "arabe": "ڭال ل آدم: « هاد الكورنيش، كنعرفو مزيان. ولكن اليوم اللي شفت البحر! »",
+      "latin": "gal l adam: « had lkournich, kan3refou mezyan. walakin lyoum lli cheft lb7er! »",
       "francais": "Il a dit à Adam : « Cette corniche, je la connais bien. Mais c’est aujourd’hui que j’ai vu la mer ! »",
       "audio": null,
       "segments": [
@@ -455,8 +467,8 @@
           ]
         },
         {
-          "arabe": "كنعرفها",
-          "latin": "kan3refha",
+          "arabe": "كنعرفو",
+          "latin": "kan3refou",
           "mot_id": "a1-10-3ref",
           "nature": "verbe",
           "parties": [
@@ -471,13 +483,13 @@
               "role": "radical"
             },
             {
-              "latin": "ha",
-              "arabe": "ها",
+              "latin": "ou",
+              "arabe": "و",
               "role": "pronom",
               "nature": "pronom"
             }
           ],
-          "glose": "je la connais",
+          "glose": "je le connais",
           "francais_indices": [
             7,
             8,
@@ -756,7 +768,7 @@
     },
     {
       "arabe": "« ما عندو معنى! أنا اللي ڭلت نص التمن، و هو اللي ربح! »",
-      "latin": "« ma 3endou me3na! ana lli gelt neSS ttaman, w houwa lli rbe7! »",
+      "latin": "« ma 3endou me3na! ana lli goult neSS ttaman, w houwa lli rbe7! »",
       "francais": "« Ça n’a pas de sens ! C’est moi qui ai dit : moitié prix, et c’est lui qui a gagné ! »",
       "audio": null,
       "segments": [
@@ -799,21 +811,9 @@
         },
         {
           "arabe": "ڭلت",
-          "latin": "gelt",
+          "latin": "goult",
           "mot_id": "b1-38-gal",
           "nature": "verbe",
-          "parties": [
-            {
-              "arabe": "ڭل",
-              "latin": "gel",
-              "role": "radical"
-            },
-            {
-              "arabe": "ت",
-              "latin": "t",
-              "role": "suffixe"
-            }
-          ],
           "glose": "j’ai dit",
           "francais_indices": [
             10,

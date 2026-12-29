@@ -686,8 +686,8 @@
       "personnage": "Adam"
     },
     {
-      "arabe": "شنو هاد جملة؟ أڭادير كتستحقّ كتر!",
-      "latin": "chnou had joumla? agadir katsta7e99 kter!",
+      "arabe": "شنو هاد الجملة؟ أڭادير كتستحقّ كتر!",
+      "latin": "chnou had jjoumla? agadir katsta7e99 kter!",
       "francais": "C’est quoi, cette phrase ? Agadir mérite mieux !",
       "audio": null,
       "segments": [
@@ -714,11 +714,24 @@
           ]
         },
         {
-          "arabe": "جملة",
-          "latin": "joumla",
-          "mot_id": "b1-62-joumla",
+          "arabe": "الجملة",
+          "latin": "jjoumla",
+          "mot_id": null,
           "nature": "nom",
-          "glose": "phrase",
+          "parties": [
+            {
+              "latin": "j",
+              "arabe": "ال",
+              "role": "article",
+              "nature": "article"
+            },
+            {
+              "latin": "joumla",
+              "arabe": "جملة",
+              "role": "radical"
+            }
+          ],
+          "glose": "la phrase",
           "francais_indices": [
             4
           ]
@@ -738,7 +751,7 @@
           "latin": "katsta7e99",
           "mot_id": "b2-64-sta7e99",
           "nature": "verbe",
-          "glose": "tu mérites",
+          "glose": "elle mérite",
           "francais_indices": [
             6
           ]
@@ -1286,7 +1299,7 @@
       "personnage": "Yassine"
     },
     {
-      "arabe": "تموت؟ الما كان حتى ل الركبة!",
+      "arabe": "تموت؟ الما كان حتّى ل الركبة!",
       "latin": "tmout? lma kan 7ta l rrekba!",
       "francais": "Mourir ? L’eau arrivait jusqu’au genou !",
       "audio": null,
@@ -1308,7 +1321,7 @@
               "role": "radical"
             }
           ],
-          "glose": "mourir, avec « elle »",
+          "glose": "tu meurs",
           "francais_indices": [
             0
           ]
@@ -1354,22 +1367,11 @@
           ]
         },
         {
-          "arabe": "حتى",
-          "latin": "7ta",
-          "mot_id": "a2-24-7ta",
-          "nature": "connecteur",
-          "glose": "jusqu’à ce que ; avant wa7ed : même",
-          "francais_indices": [
-            4,
-            5
-          ]
-        },
-        {
-          "arabe": "ل",
-          "latin": "l",
+          "arabe": "حتّى ل",
+          "latin": "7ta l",
           "mot_id": null,
           "nature": "preposition",
-          "glose": "à",
+          "glose": "jusqu’à",
           "francais_indices": [
             4,
             5

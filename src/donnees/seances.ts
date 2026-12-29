@@ -14,6 +14,7 @@ import { quetes, type Quetes } from '../domaine/quetes.ts';
 import { bilanSeance, motsDecouverts, points, reussie, serie, total, type BilanSeance, type Serie } from '../domaine/recompenses.ts';
 import { avancer, chronometrer, composerActivites, composerCiblee, pardonner, remedier, retirerSons, VERSION_SEANCE, type Activite, type Repere, type Seance } from '../domaine/seance.ts';
 import { jourEtude } from '../domaine/temps.ts';
+import { premieresReponses } from '../domaine/statistiques.ts';
 import { sauvegardeConseillee } from '../domaine/sauvegarde.ts';
 import { DUREE_ETAPE_MAX_MS, DUREE_MAX_MS, DUREE_POSITIONNEMENT_MAX_MS, DUREE_SITUATION_MAX_MS, type ElementRef, type Evenement, type Reglages, type Reponse, type TestFait } from '../schemas/index.ts';
 import { versLigne, type BaseDarija } from './base.ts';
@@ -112,8 +113,8 @@ async function ouvrir(base: BaseDarija, ctx: Contexte, plus: Pick<Seance, 'debut
   return seance;
 }
 
-const lirePassees = async (base: BaseDarija, elements: readonly ElementRef[]) => {
-  const passees = await matieresPassees(base, elements);
+const lirePassees = async (base: BaseDarija) => {
+  const passees = await matieresPassees(base);
   return (cle: string) => passees.get(cle) ?? [];
 };
 
@@ -121,8 +122,7 @@ const lirePassees = async (base: BaseDarija, elements: readonly ElementRef[]) =>
 export async function commencerSeance(base: BaseDarija, ctx: Contexte, contenu: Contenu, choix: { minutes: number; continuer?: boolean; lecon_id?: string; jouable?: (audio: string) => boolean; micro?: boolean }): Promise<Seance | null> {
   const s = await lireSituation(base, ctx, contenu);
   const suivis = (await base.elements.toArray()).filter((x) => disponible(contenu, x.element));
-  const candidats = [...s.file.apprentissage, ...s.file.revisions].map((x) => x.element).concat(s.file.nouveaux);
-  const passees = await lirePassees(base, candidats.length > 0 ? candidats : suivis.map((x) => x.element));
+  const passees = await lirePassees(base);
   const refaite = contenu.lecons.find((l) => l.lecon.id === choix.lecon_id);
   const recentes = await base.journal.orderBy('rang').reverse().limit(200).toArray();
   const oraux = choix.micro ? (await base.journal.where('type').equals('oral').reverse().sortBy('rang')).flatMap((e) => (e.type === 'oral' ? [e] : [])) : undefined;
@@ -155,8 +155,9 @@ export async function commencerBilan(base: BaseDarija, ctx: Contexte, contenu: C
   const dernier = journal.findLast((e) => e.type === 'test' && e.unite_id === unite_id);
   const reponses = reponsesActives(journal);
   const vues = clesBilan(reponses.filter((r) => dernier?.type === 'test' && r.seance_id === dernier.seance_id));
-  const dernieres = new Map(reponses.flatMap((r) => r.effets.flatMap((e) => (e.element.sorte === 'mot' || r.phrase_id === null ? [] : [[cleElement(e.element), r.phrase_id] as const]))));
-  const questions = composerBilan(contenu, unite_id, creerHasard(Date.parse(debut)), vues, new Set(dernieres.values()));
+  // Une question ratée revient en fin de séance : la dernière phrase posée hors reprise compte aussi.
+  const dernieres = [reponses, premieresReponses(journal)].flatMap((liste) => [...new Map(liste.flatMap((r) => r.effets.flatMap((e) => (e.element.sorte === 'mot' || r.phrase_id === null ? [] : [[cleElement(e.element), r.phrase_id] as const])))).values()]);
+  const questions = composerBilan(contenu, unite_id, creerHasard(Date.parse(debut)), vues, new Set(dernieres));
   return ouvrir(base, ctx, { debut, genre: 'bilan', unite_id, activites: questions.map(({ epreuve, competence }) => ({ type: 'epreuve', epreuve, repere: null, reprise: 0, competence })) });
 }
 
@@ -181,7 +182,7 @@ export async function commencerRattrapage(base: BaseDarija, ctx: Contexte, conte
   const journal = await lireJournal(base);
   const vus = connusApresBilan(contenu, journal, unite_id);
   const elements = erreursARevoir(journal, unite_id).filter((e) => rattrapable(contenu, vus, e));
-  const activites = composerCiblee(contenu, vus, elements, EXERCICES_RATTRAPAGE, await lirePassees(base, elements), creerHasard(Date.parse(debut)));
+  const activites = composerCiblee(contenu, vus, elements, EXERCICES_RATTRAPAGE, await lirePassees(base), creerHasard(Date.parse(debut)));
   return ouvrir(base, ctx, { debut, genre: 'ciblee', unite_id, activites });
 }
 
@@ -383,6 +384,6 @@ export async function commencerRenfort(base: BaseDarija, ctx: Contexte, contenu:
   const debut = ctx.maintenant();
   const vus = connus(contenu, avancement(await lireJournal(base)));
   const cibles = elements.filter((e) => disponible(contenu, e)).slice(0, EXERCICES_RENFORT);
-  const activites = composerCiblee(contenu, vus, cibles, EXERCICES_RENFORT, await lirePassees(base, cibles), creerHasard(Date.parse(debut)));
+  const activites = composerCiblee(contenu, vus, cibles, EXERCICES_RENFORT, await lirePassees(base), creerHasard(Date.parse(debut)));
   return ouvrir(base, ctx, { debut, genre: 'ciblee', activites, ...(unite_id ? { unite_id } : {}) });
 }
