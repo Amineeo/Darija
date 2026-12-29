@@ -51,7 +51,7 @@ F('tenir-public',["Un long récit se partage : fais entendre, fais imaginer, fai
  "w ch7al b9ina temma? llil kamel! || Et| combien de temps| sommes-nous restés| là-bas ?|5 Toute |4la nuit !",
  "w chkoun kan 7da lbab? brahim! || Et| qui| était| près de| la porte ?| Brahim !",
  "ma_nTewwelch_3likoum: rje3na f SSba7. || Je ne vais pas être long :| nous sommes rentrés| le| matin.",
- "3refti chnou dar men be3d? D7ek! || Tu sais| ce qu’| il a fait| après ?|5 Il a ri !",
+ "3refti chnou dar men_be3d? D7ek! || Tu sais| ce qu’| il a fait| après ?| Il a ri !",
  "3a9el 3la lbil? l9inah te7t lkoursi! ||0,1 Tu te souviens de| la lampe torche ?| Nous l’avons trouvée| sous| le siège !",
  "tSennti a salma: ba9i ma_salitch! || Écoute bien,|1,2 Salma :|3,4 je n’ai pas encore fini !",
  "w daba, chnou ban lik? wach n3es dak llil? || Et| maintenant,|2,3,4 à ton avis,| est-ce qu’|6 il a dormi,|7 cette |8nuit-là ?"],
