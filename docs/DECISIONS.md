@@ -613,6 +613,24 @@ Plan accepté par l'utilisateur le 27 décembre 2026.
 | Sept écoutes retirées (12381, 5272, 5323, 4076, 4624, 12320, 453) | arabe standard, hors sujet, mot ambigu (`limoun`), ou texte différent du son |
 | Le parcours fait une séance par jour, son activé, jusqu'à entendre écoute, dictée et voix haute | des semaines sautées laissaient les révisions en retard repousser les dictées |
 
+## Unités B1 53 et 54
+
+Écrites sans plan préalable, à la demande de l'utilisateur.
+
+| Décision | Raison |
+|---|---|
+| Six notions ajoutées à `content/grammaire.json` : laisser faire, pour que, dire son âge, au lieu de, de plus en plus, chacun | chaque unité enseigne trois notions |
+| « Trois `3am` » retiré des usages possibles ; note sur le son ajouté de 11 à 19 (`7Dacher 3am`) | DODa ne donne que `snin` après un petit nombre |
+| `DaSer` enseigné ; note sur `daser` | DODa atteste les deux |
+| « Bénévole » écarté, remplacé par `berkasa` | aucune forme sûre dans DODa |
+| `talawwout`, `mouna5`, `fayaDan`, `chemsi`, `kahraba2i` gardés, avec une note : mots soignés ou des médias | pas de mot courant aussi précis |
+| `t9eTT3at` pour un sac déchiré, et non `therrset` | `therres` se dit de ce qui casse |
+| `kayne9Sou` au pluriel, sur le modèle de `kaykebrou` | forme absente de DODa |
+| « Ramasser un peu d'ordures » dans le texte, au lieu de « dix `7wayej` » | `7wayej` appris au sens de « vêtements » |
+| `5ra` gardé à l'écoute 1744, alors que l'unité 17 enseigne `ou5ra` | la transcription automatique entend `5ra` |
+| Note culturelle : sécheresse et restrictions d'eau datées, khettaras au passé | faits rédigés de mémoire, sans source consultée |
+| Écoutes 10967 et 2647 retirées | moqueuse ou blessante hors contexte |
+
 ## « Mon cahier » par unité
 
 | Décision | Raison |

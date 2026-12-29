@@ -163,6 +163,9 @@
   - chacune : 3 fiches, 5 leçons, 55 exercices, dialogue, texte, mise en situation ; 52 et 48 enregistrements réels, comparés à leur texte par transcription automatique (4 retirés : le son en disait plus que le texte), dont une vingtaine choisis pour faire entendre des mots d'unités plus anciennes, sans rapport avec le thème ;
   - contenu et exercices contrôlés par `relecteur-darija` ; corrections faites, non relues une seconde fois ; choix dans `docs/DECISIONS.md` ;
   - `npm run parcours` joué en entier sur chacune, l'une après l'autre, puis `npm run parcours:suivi` avec 52 unités : aucun défaut mesuré, dictée comprise. Seuls la couleur de `7ell` (« solution ») et l'article de `ssTe7` ont été corrigés ensuite, sans rejouer.
+- Unités B1 53 « L'éducation » (29 mots, verbes `rebba`, `3ellem`) et 54 « L'environnement » (29 mots, verbes `7ma`, `zre3`), écrites le 29 décembre 2026, pas encore fusionnées :
+  - chacune : 3 fiches, 5 leçons, 55 exercices, dialogue, texte, mise en situation ; 62 et 65 enregistrements réels, comparés à leur texte par transcription automatique, dont une partie sans rapport avec le thème, pour faire entendre des mots plus anciens (241 mots sur 1 613 restent sans enregistrement) ;
+  - contenu et exercices contrôlés par `relecteur-darija` ; corrections faites, non relues une seconde fois ; choix dans `docs/DECISIONS.md` ;
 - Consignes « J'observe » des unités 1 à 48 comparées une à une aux phrases affichées, le 28 décembre 2026 : 23 réécrites, dans les unités 20, 23, 26, 28, 29, 30, 33, 34, 42 et 48 ; elles demandaient une chose absente de l'écran, souvent tirée du dialogue. Fusionné le 28 décembre 2026, avec l'accord de l'utilisateur.
 - Tirage des questions allégé le 28 décembre 2026 : le test « questions sans double réponse » dépassait de nouveau 30 secondes. `tirer`, dans `src/domaine/epreuves.ts`, sort les phrases une à une au lieu de mélanger toute la liste ; même hasard, mais pas les mêmes questions qu'avant pour une graine donnée (deux tests ajoutés). La suite de tests passe de 132 à 54 secondes. Fusionné le 28 décembre 2026, avec l'accord de l'utilisateur.
 - Composition des séances, corrigée le 28 décembre 2026 : la même question pouvait être posée deux fois de suite pour deux mots différents (test ajouté).
@@ -173,7 +176,7 @@
 - « Mon cahier » découpé par unité le 28 décembre 2026, pas encore fusionné : une section repliable par unité dans Règles, Verbes et Mots, toutes fermées à l'ouverture sauf s'il n'y en a qu'une ; environ 4 500 pixels de haut au lieu de 108 000 à 340 000. Fermée, une section s'imprime en entier (texte des PDF comparé avant et après, rien de perdu) et la recherche du navigateur l'ouvre (essayé dans Chromium seulement). L'écran « Chercher » n'a pas changé. Rangement dans `src/domaine/cahier.ts`, composant `Depliant`, tests dans `tests/cahier.test.tsx`.
 
 ## Reste
-- Phase 9 seulement si l'utilisateur la demande. Contenu suivant : le niveau B1, la suite à partir de `b1-53`, pas encore demandée ; accord avant chaque fusion.
+- Phase 9 seulement si l'utilisateur la demande. Contenu suivant : le niveau B1, la suite à partir de `b1-55`, pas encore demandée ; accord avant chaque fusion.
 - Plan accepté le 26 décembre 2026, deux unités à la fois, accord avant chaque fusion : 13 « Le temps qu'il fait » (sortir, tomber), 14 « Le téléphone » (appeler, envoyer), 15 « Goûts et envies » (préférer, jouer), 16 « Bilan A1 » (monter, arriver ; une vingtaine de mots nouveaux, trajet Chefchaouen-Casablanca).
 - Textes sans enregistrement : `docs/AUDIO_MANQUANT.md`. Surtout les dialogues, les textes et les phrases de leçon.
 
@@ -182,7 +185,7 @@
 
 ## Points connus
 - Le parcours de l'unité 12 s'est arrêté deux fois sur un délai de 5 secondes (une photo d'écran, puis le retour à l'unité après « Terminer »), avec d'autres contrôles en parallèle ; joué seul, il passe en entier. La photo a de nouveau dépassé 5 secondes sur l'unité 14, deux parcours à la fois : `scripts/parcours.ts` lui laisse maintenant 20 secondes. Cause du second arrêt non établie : si « Terminer » reste sans effet, chercher dans `src/ecrans/Seance.tsx`.
-- Les enregistrements des unités 9 à 52 ont été comparés à leur texte par transcription automatique ; personne ne les a écoutés.
+- Les enregistrements des unités 9 à 54 ont été comparés à leur texte par transcription automatique ; personne ne les a écoutés.
 - Dictée dans `npm run parcours`, corrigée le 28 décembre 2026 : le scénario sautait des semaines, et les révisions en retard passaient avant les dictées ; il fait maintenant une séance par jour, son activé. Il photographie le début et la fin des pages de plus de 6 000 pixels : le cahier entier bloquait la photo avant d'être découpé par unité.
 - `/bilan-progression` enregistre ses bilans dans `docs/bilans/`, donc dans un dépôt public : demander à l'utilisateur avant le premier vrai bilan.
 - Le test de positionnement grandira avec les unités : `src/domaine/positionnement.ts` garde 15 à 25 questions jusqu'à 16 unités, vérifié par un test.

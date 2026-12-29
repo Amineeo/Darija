@@ -1,0 +1,107 @@
+from u54b import *
+F=u.fiche
+F('au-lieu-de',["Devant un nom : f blaSt. f blaSt lmika, « à la place du sac plastique ». Mot à mot : « dans la place de ».","Devant un verbe : f blaSt ma, puis la forme courte. f blaSt ma tlou7ha, « au lieu de la jeter ».","Avec une personne : f blaSti, « à ma place » ; f blaStek, « à ta place » ; f blaStha, « à sa place »."],
+ "hezz 9effa f_blaSt lmika. || Prends| un panier| à la place| du sac plastique.",
+ "Le français dit « à la place de » ou « au lieu de » devant un nom, et seulement « au lieu de » devant un verbe. Le darija garde f blaSt, et ajoute ma devant le verbe.",[
+ "hezz 9effa f_blaSt lmika. || Prends| un panier| à la place| du sac plastique.",
+ "zre3na jerda f_blaSt lberkasa. || Nous avons planté| un jardin| à la place| de la benne.",
+ "f_blaSt_ma tlou7ha, 3Tiha liya. || Au lieu de| la jeter,| donne-la|3 -moi.",
+ "f_blaSt_ma tji f TToumoubil, aji f lpikala. || Au lieu de| venir| en| voiture,| viens| à| vélo.",
+ "chreb lma f_blaSt lmounaDa. || Bois| de l’eau| à la place| du soda.",
+ "Sle7ha f_blaSt_ma tchri we7da jdida. || Répare-la| au lieu d’| en acheter| une| neuve.",
+ "ma_bghitch lplastik. 3Tini lkarToun f_blaStou. || Je ne veux pas| de plastique.| Donne-moi| du carton| à la place.",
+ "had lmika t9eTT3at, hezz 9effa f_blaStha. || Ce| sac plastique| est déchiré,| prends| un panier| à sa place.",
+ "f_blaSt_ma tDeyye3 lma, sedd rroubini. || Au lieu de| gaspiller| l’eau,| ferme| le robinet.",
+ "bnaw ma3mel f_blaSt lghaba. || Ils ont construit| une usine| à la place| de la forêt.",
+ "f_blaSt_ma nghewwtou, yallah nn99iw! || Au lieu de| crier,| allons| nettoyer !",
+ "koun kount f_blaStek, ma_nlou7ch hadchi. ||0,1 Si j’étais| à ta place,| je ne jetterais pas| ça."],
+ "f_blaSt_ma katlou7ha, 3Tiha liya. || Au lieu de| la jeter,| donne-la|3 -moi.","Après f blaSt ma, la forme courte, sans kat- : tlou7ha.",
+ "On entend aussi blaSt ma, sans f. Le sens est le même.",[
+ ('vocabulaire',"f blaSt tlou7ha","Devant un verbe, il faut ma : f blaSt ma tlou7ha."),
+ ('temps',"f blaSt ma katDeyye3","Forme courte : f blaSt ma tDeyye3."),
+ ('vocabulaire',"f blaSa lmika","Devant un nom, blaSa devient blaSt : f blaSt lmika.")])
+F('de-plus-en-plus',["De plus en plus : ghadi w kayzid, mot à mot « il va et il augmente ». SSehd ghadi w kayzid, « il fait de plus en plus chaud ».","De moins en moins : ghadi w kayne9S. lma ghadi w kayne9S, « il y a de moins en moins d’eau ».","Les deux verbes s’accordent : au féminin, ghadya w katzid ; au pluriel, ghadyin w kayzidou. On peut mettre un autre verbe : ghadi w kaykber, « il grandit de plus en plus »."],
+ "SSehd ghadi w kayzid. || La chaleur|1,2,3 augmente de plus en plus.",
+ "Le français dit « de plus en plus » devant l’adjectif ou le nom. Le darija le dit avec deux verbes : « la chaleur va et augmente ».",[
+ "SSehd ghadi w kayzid. || La chaleur|1,2,3 augmente de plus en plus.",
+ "lma ghadi w kayne9S. || L’eau|1,2,3 diminue de plus en plus.",
+ "lmdina ghadya w katkber. || La ville|1,2,3 grandit de plus en plus.",
+ "l7acharat ghadyin w kayne9Sou. || Les insectes|1,2,3 sont de moins en moins nombreux.",
+ "ttalawwout ghadi w kayzid f lmdina. || La pollution|1,2,3 augmente de plus en plus| dans| la ville.",
+ "chchejrat ghadyin w kaykebrou. || Les arbres|1,2,3 grandissent de plus en plus.",
+ "lwad ghadi w kaynchef. || La rivière|1,2,3 s’assèche de plus en plus.",
+ "koul_3am, chchta katne9S. || Chaque année,| la pluie| diminue.",
+ "nhar 3la nhar, zzbel kayzid. || De jour| en| jour,| les ordures| augmentent.",
+ "had l3am, SSehd kter men l3am_lli_fat. || Cette| année,| la chaleur| est plus forte| que| l’an dernier.",
+ "hadchi ghadi w kaywelli S3ib. || Cela|1,2,3 devient de plus en plus| difficile.",
+ "ghadi_n7tajou lma kter. || Nous aurons besoin|2 de plus |1d’eau."],
+ "lmdina ghadi w kaykber. || La ville|1,2,3 grandit de plus en plus.","lmdina est féminin : ghadya w katkber.",
+ "Pour comparer une seule fois, kter men suffit : kter men l3am lli fat, « plus que l’an dernier ».",[
+ ('accord',"lmdina ghadi w katkber","Les deux verbes s’accordent : ghadya w katkber."),
+ ('temps',"SSehd ghadi yzid, pour « de plus en plus chaud »","ghadi yzid est un futur, « il va augmenter ». De plus en plus : ghadi w kayzid."),
+ ('vocabulaire',"kter w kter, calqué sur le français","On l’entend parfois, mais le tour le plus courant a deux verbes : ghadi w kayzid.")])
+F('chacun',["Chacun, chacune : koul wa7ed, koul we7da. Le verbe est au singulier : koul wa7ed jab sTel, « chacun a apporté un seau ».","Devant un nom sans article, koul veut dire « chaque » : koul nhar, koul dar. Pour dire « tout, toute », il se place après le nom et prend un pronom : ddar koulha, « toute la maison ».","Pour partager le travail, on met la forme courte : koul wa7ed ya5oud nebta, « que chacun prenne une plante »."],
+ "koul_wa7ed ya5oud nebta. || Que chacun| prenne| une plante.",
+ "Comme en français, chacun est au singulier. Mais koulchi, « tout le monde », et koul wa7ed, « chacun », ne disent pas la même chose : avec koul wa7ed, on distribue.",[
+ "koul_wa7ed ya5oud nebta. || Que chacun| prenne| une plante.",
+ "koul_wa7ed yjme3 zzbel dyalou. || Que chacun| ramasse|3 ses |2ordures.",
+ "koul_we7da jabet 9effa. || Chacune| a apporté| un panier.",
+ "koul_wa7ed 3endou fikra. || Chacun| a| une idée.",
+ "koul_dar 3endha chejra. || Chaque maison| a| un arbre.",
+ "koul_nhar kans9i nnebta dyali. || Chaque jour,| j’arrose|3 ma |2plante.",
+ "koul_wa7ed mes2oul 3la zzen9a dyalou. || Chacun| est responsable|2 de|4 sa |3rue.",
+ "koul_wa7ed fina y9der y3awen. || Chacun| de nous| peut| aider.",
+ "koul_wa7ed yn99i 9eddam darou. || Que chacun| nettoie| devant| sa maison.",
+ "koul_wa7ed w ra2you. || À chacun|1,2 son avis.",
+ "koulchi hDer, walakin 7tta_wa7ed ma_3awen. || Tout le monde| a parlé,| mais| personne| n’a aidé.",
+ "koul_wa7ed jab sTel d lma. || Chacun| a apporté| un seau| d’|4 eau."],
+ "koul_wa7ed ya5dou nebta. || Que chacun| prenne| une plante.","koul wa7ed est au singulier : ya5oud.",
+ "Au féminin, koul we7da ne sert que si le groupe est uniquement féminin.",[
+ ('accord',"koul wa7ed jabou sTel","Au singulier : koul wa7ed jab sTel."),
+ ('affixe',"koul nnhar, pour « chaque jour »","Sans article : koul nhar."),
+ ('vocabulaire',"koulchi ya5oud nebta, pour « chacun une plante »","La phrase est juste, mais veut dire « tout le monde ». Pour distribuer : koul wa7ed ya5oud nebta.")])
+u.dialogue("La plante d’Adam","À Marrakech, un dimanche matin. Salma a invité Adam à nettoyer un terrain du quartier avec son association.",[
+ "Salma : Sba7_l5ir, a adam! mer7ba_bik m3a ljem3iya! || Bonjour|1,2 Adam !| Bienvenue| à| l’association !",
+ "Adam : Sba7_nnour! ach ghadi_ndirou lyoum? || Bonjour !| Qu’|2 allons-nous faire| aujourd’hui ?",
+ "Salma : ghadi_nn99iw had lblaSa. chouf: lmika, lplastik… koulchi mousse5! || Nous allons nettoyer| cet| endroit.| Regarde :| les sacs,| le plastique…| tout| est sale !",
+ "Adam : 7chouma! chkoun kaylou7 hadchi hna? || C’est une honte !| Qui| jette| ça| ici ?",
+ "Salma : koulchi! lberkasa 9eddamhoum, w kaylou7ou zzbel f l2arD. || Tout le monde !| La benne| est devant eux,| et| ils jettent| les ordures| par|7 terre.",
+ "L7ajj Driss : f Sghouri, hadi kant jerda. daba lma ghadi w kayne9S, w SSehd ghadi w kayzid. ||0,1 Quand j’étais petit,|2 c’|3était| un jardin.| Maintenant,| l’eau|7,8,9 diminue de plus en plus,| et| la chaleur|12,13,14 augmente de plus en plus.",
+ "Adam : 3endek_l7e99, a l7ajj. chnou n9edrou ndirou? || Tu as raison,|1,2 Hajj.| Que| pouvons-nous| faire ?",
+ "L7ajj Driss : nzer3ou! chchjer kay7mi ddar men SSehd. || Plantons !| Les arbres| protègent| la maison| de| la chaleur.",
+ "Adam : fikra mezyana! f_blaSt zzbel, ndirou jerda Sghira. ||1 Bonne |0idée !| À la place| des ordures,| faisons|5 un |6petit |5jardin.",
+ "Salma : yallah! koul_wa7ed ya5oud nebta w yzre3ha. || Allez !| Que chacun| prenne| une plante| et| la plante.",
+ "L7ajj Driss : w ma_tDeyy3ouch lma! koul nebta, sTel Sghir, w Safi. || Et| ne gaspillez pas| l’eau !| Chaque| plante,|5 un |6petit |5seau,| et| c’est tout.",
+ "Adam : wa5a. ana ghadi_nebda b hadi, 7da lbab. zwina! || D’accord.| Moi,| je vais commencer| par| celle-ci,| près de| la porte.| Elle est belle !",
+ "Salma : adam, fin houwa lma? ma_b9a walou f ssToula! || Adam,| où| est| l’eau ?| Il ne reste| rien| dans| les seaux !",
+ "Adam : t9ada! 3Titou l had nnebta. ba9a 3eTchana, walakin ma_katchrebch! || Il n’y en a plus !| Je l’ai donnée| à| cette| plante.| Elle a encore| soif,| mais| elle ne boit pas !",
+ "L7ajj Driss : Deyye3ti lma koullou 3la nebta we7da? || Tu as gaspillé|2 toute |1l’eau| pour|5 une seule |4plante ?",
+ "Adam : walakin, a l7ajj, chouf ch7al zwina! 5eDra, n9iya, w ma_fiha 7tta 7achara! || Mais,|1,2 Hajj,| regarde| comme| elle est belle !| Verte,| propre,| et| sans| un seul| insecte !",
+ "L7ajj Driss : a weldi… hadi plastik! ||0,1 Mon fils…| c’est| du plastique !",
+ "Adam : nari! w ana men_SSba7 kanhDer m3aha! || Oh non !| Et| moi,| depuis ce matin,| je parle| avec elle !",
+ "Salma : hhhh! ma3lich! hadi nebta ma_5aSShach lma, ma_5aSShach chchemch! || Ha ha ha !| Ce n’est pas grave !| C’est| une plante| qui n’a pas besoin| d’eau,| qui n’a pas besoin| de soleil !",
+ "L7ajj Driss : Safi, lou7ha… la, la! machi f l2arD! f lberkasa! || Bon,| jette-la…| non,| non !| Pas| par|6 terre !| Dans| la benne !"],[
+ ("Que font les gens du quartier ?",["Ils arrosent le jardin","Ils nettoient chaque dimanche","Ils jettent leurs ordures par terre"],2,"kaylou7ou zzbel f l2arD."),
+ ("Selon Hajj Driss, à quoi servent les arbres ?",["À protéger la maison de la chaleur","À cacher les ordures","À vendre des fruits"],0,"chchjer kay7mi ddar men SSehd."),
+ ("Pourquoi la plante d’Adam ne boit-elle pas ?",["Il lui a donné trop peu d’eau","Elle est en plastique","Elle est malade"],1,"hadi plastik!")])
+u.texte("Une plage trop propre",[
+ "f SSif, karim w wladou mchaw l lb7er. || Un| été,| Karim| et| ses enfants| sont allés| à| la mer.",
+ "walakin rremla kant 3amra b lmika w lplastik. || Mais| le sable| était| plein| de| sacs| et| de plastique.",
+ "karim gal: « f_blaSt_ma nt9ell9ou, yallah njem3ou! koul_wa7ed yjme3 chwiya d zzbel. » || Karim| a dit :| « Au lieu de| nous énerver,| allez,| ramassons !| Que chacun| ramasse| un peu| d’|10 ordures. »",
+ "nnas chafouhoum, w bdaw 7tta houma kayjem3ou zzbel. || Les gens| les ont vus,| et| se sont mis|5 eux |4aussi|6 à ramasser| les ordures.",
+ "men_be3d sa3a, rremla wellat n9iya, w koulchi fer7an. || Au bout d’|1 une heure,| le sable| est devenu| propre,| et| tout le monde| était content.",
+ "7eTTou zzbel f lberkasa, w glesou 7da lb7er. || Ils ont mis| les ordures| dans| la benne,| et| se sont assis| près de| la mer.",
+ "f dik_ssa3a, jat wa7ed lmouja kbira… w ddat SebbaT karim! || À| ce moment-là,|2 est arrivée|3,4 une |5grande |4vague…| et| elle a emporté| les chaussures| de Karim !",
+ "daba lb7er n9i, walakin karim rje3 l ddar bla SebbaT! || Maintenant,| la mer| est propre,| mais| Karim| est rentré| à| la maison| sans| chaussures !"],[
+ ("Que propose Karim ?",["De changer de plage","Que chacun ramasse un peu d’ordures","D’appeler la commune"],1,"koul wa7ed yjme3 chwiya d zzbel."),
+ ("Que font les autres gens ?",["Ils ramassent aussi","Ils rient de Karim","Ils partent"],0,"bdaw 7tta houma kayjem3ou zzbel."),
+ ("Pourquoi Karim rentre-t-il sans chaussures ?",["Il les a jetées dans la benne","Il les a données à un enfant","Une vague les a emportées"],2,"jat wa7ed lmouja kbira… w ddat SebbaT karim!")])
+u.situation("Un sac par la fenêtre","Un voisin vient de jeter un sac d’ordures dans la rue. Parle-lui avec tact, et trouve une solution.","Le voisin",[
+ ('debut',"salam! wach kayn chi mouchkil? || Bonjour !| Est-ce qu’|2 il y a|3,4 un problème ?",[("salam! wach had lmika dyalek? || Bonjour !| Est-ce que| ce| sac| est à toi ?",'aide'),("nta mousse5! ma_7chemtich? || Tu| es sale !| Tu n’as pas honte ?",'fache')],None),
+ ('fache',"hDer b l7tiram! zzen9a machi dyalek. || Parle| avec| respect !| La rue|4 n’est pas| à toi.",[("3endek_l7e99, sme7_liya. walakin zzen9a dyalna koulna. || Tu as raison,| pardon.| Mais| la rue| est à nous| tous.",'aide'),("ghadi_n3eyyeT l lboulis! || Je vais appeler|1,2 la police !",'fin-courte')],None),
+ ('aide',"iyeh, dyali. lberkasa b3ida, w ana mezroub. || Oui,| il est à moi.| La benne| est loin,| et| je| suis pressé.",[("lmika kat5esser zzen9a, w katjib l7acharat. || Le sac| abîme| la rue,| et| attire| les insectes.",'suite'),("f_blaSt_ma tlou7ha hna, 3Tiha liya. || Au lieu de| la jeter| ici,| donne-la|4 -moi.",'suite')],None),
+ ('suite',"fi3lan, 3endek_l7e99. walakin chnou ndirou? koulchi kaylou7 hna! || En effet,| tu as raison.| Mais| que| faire ?| Tout le monde| jette| ici !",[("nhDrou m3a lbaladiya, bach tjib berkasa ou5ra. || Parlons| avec| la commune,| pour qu’|4 elle apporte|6 une autre |5benne.",'fin-ok'),("ma_3reftch. ana 3yit! || Je ne sais pas.| Moi,| je suis fatigué !",'fin-courte')],None),
+ ('fin-ok',"fikra mezyana! w ana ghadi_njme3 zzbel dyali daba. ||1 Bonne |0idée !| Et| moi,| je vais ramasser|6 mes |5ordures| tout de suite.",[],('reussie',"Tu as expliqué le problème sans insulter, puis proposé une solution commune.")),
+ ('fin-courte',"iwa, dir lli bghiti. bslama! || Eh bien,| fais| ce que| tu veux.| Au revoir !",[],('maladroite',"Le sac est toujours dans la rue. Essaie : f blaSt ma tlou7ha hna…, ou nhDrou m3a lbaladiya."))])
+u.unite([('Adam',"l’apprenant, plein de bonne volonté"),('Salma',"son amie, membre d’une association du quartier"),('L7ajj Driss',"le voisin âgé, qui sait jardiner")],"Protéger la nature",
+ "Le Maroc manque souvent d’eau. À partir de 2018, plusieurs années de sécheresse ont vidé des barrages ; en 2024, des villes ont réduit l’eau la nuit et fermé les hammams quelques jours par semaine. Des gestes anciens reviennent : le panier, l9effa, à la place du sac plastique, interdit dans les commerces depuis 2016 ; le verre rapporté à l’épicier. Autrefois, la khettara, un canal souterrain, amenait l’eau aux champs autour de Marrakech ; quelques-unes servent encore dans les oasis. Dans les quartiers, des associations plantent des arbres, peignent les murs et nettoient les plages. Une phrase à garder : ma tDeyye3ch lma, « ne gaspille pas l’eau ».")

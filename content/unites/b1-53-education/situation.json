@@ -1,0 +1,1394 @@
+{
+  "id": "b1-53-situation",
+  "titre": "Rendez-vous avec la maîtresse",
+  "mission": "Ton fils a raté un contrôle, et la maîtresse veut te parler. Comprends le problème, et propose une solution.",
+  "depart": "debut",
+  "noeuds": [
+    {
+      "id": "debut",
+      "personnage": "La maîtresse",
+      "replique": {
+        "arabe": "سلام! ولدك دكي، ولكن سقط ف الفرض.",
+        "latin": "salam! weldek dki, walakin s9eT f lferD.",
+        "francais": "Bonjour ! Ton fils est intelligent, mais il a raté le contrôle.",
+        "audio": null,
+        "segments": [
+          {
+            "arabe": "سلام",
+            "latin": "salam",
+            "mot_id": "a1-01-salam",
+            "nature": "expression",
+            "glose": "salut",
+            "francais_indices": [
+              0
+            ]
+          },
+          {
+            "arabe": "ولدك",
+            "latin": "weldek",
+            "mot_id": "a1-02-weld",
+            "nature": "nom",
+            "parties": [
+              {
+                "latin": "weld",
+                "arabe": "ولد",
+                "role": "radical"
+              },
+              {
+                "latin": "ek",
+                "arabe": "ك",
+                "role": "pronom",
+                "nature": "pronom"
+              }
+            ],
+            "glose": "ton fils",
+            "francais_indices": [
+              1,
+              2
+            ]
+          },
+          {
+            "arabe": "دكي",
+            "latin": "dki",
+            "mot_id": "b1-51-dki",
+            "nature": "adjectif",
+            "glose": "intelligent",
+            "francais_indices": [
+              3,
+              4
+            ]
+          },
+          {
+            "arabe": "ولكن",
+            "latin": "walakin",
+            "mot_id": "a1-02-walakin",
+            "nature": "connecteur",
+            "glose": "mais",
+            "francais_indices": [
+              5
+            ]
+          },
+          {
+            "arabe": "سقط",
+            "latin": "s9eT",
+            "mot_id": "a2-29-s9ett",
+            "nature": "verbe",
+            "glose": "il a échoué",
+            "francais_indices": [
+              6,
+              7,
+              8
+            ]
+          },
+          {
+            "arabe": "ف",
+            "latin": "f",
+            "mot_id": "a1-01-f",
+            "nature": "preposition",
+            "glose": "dans",
+            "francais_indices": [
+              9,
+              10
+            ]
+          },
+          {
+            "arabe": "الفرض",
+            "latin": "lferD",
+            "mot_id": "b1-53-ferd",
+            "nature": "nom",
+            "parties": [
+              {
+                "latin": "l",
+                "arabe": "ال",
+                "role": "article",
+                "nature": "article"
+              },
+              {
+                "latin": "ferD",
+                "arabe": "فرض",
+                "role": "radical"
+              }
+            ],
+            "glose": "le contrôle",
+            "francais_indices": [
+              9,
+              10
+            ]
+          }
+        ]
+      },
+      "choix": [
+        {
+          "phrase": {
+            "arabe": "سلام! واش يمكن ليك تشرحي ليا المشكل؟",
+            "latin": "salam! wach yemken lik tchre7i liya lmouchkil?",
+            "francais": "Bonjour ! Est-ce que tu pourrais m’expliquer le problème ?",
+            "audio": null,
+            "segments": [
+              {
+                "arabe": "سلام",
+                "latin": "salam",
+                "mot_id": "a1-01-salam",
+                "nature": "expression",
+                "glose": "salut",
+                "francais_indices": [
+                  0
+                ]
+              },
+              {
+                "arabe": "واش",
+                "latin": "wach",
+                "mot_id": "a1-01-wach",
+                "nature": "interrogatif",
+                "glose": "est-ce que",
+                "francais_indices": [
+                  1,
+                  2
+                ]
+              },
+              {
+                "arabe": "يمكن ليك",
+                "latin": "yemken lik",
+                "mot_id": "b1-52-yemken-lik",
+                "nature": "expression",
+                "glose": "tu peux, tu pourrais",
+                "francais_indices": [
+                  3,
+                  4
+                ]
+              },
+              {
+                "arabe": "تشرحي",
+                "latin": "tchre7i",
+                "mot_id": "b1-42-chre7",
+                "nature": "verbe",
+                "parties": [
+                  {
+                    "latin": "t",
+                    "arabe": "ت",
+                    "role": "prefixe"
+                  },
+                  {
+                    "latin": "chre7",
+                    "arabe": "شرح",
+                    "role": "radical"
+                  },
+                  {
+                    "latin": "i",
+                    "arabe": "ي",
+                    "role": "suffixe"
+                  }
+                ],
+                "glose": "expliquer, avec « tu », à une femme",
+                "francais_indices": [
+                  6
+                ]
+              },
+              {
+                "arabe": "ليا",
+                "latin": "liya",
+                "mot_id": "a1-14-liya",
+                "nature": "preposition",
+                "parties": [
+                  {
+                    "arabe": "ل",
+                    "latin": "l",
+                    "nature": "preposition",
+                    "role": "preposition"
+                  },
+                  {
+                    "arabe": "يا",
+                    "latin": "iya",
+                    "nature": "pronom",
+                    "role": "pronom"
+                  }
+                ],
+                "glose": "à moi, me",
+                "francais_indices": [
+                  5
+                ]
+              },
+              {
+                "arabe": "المشكل",
+                "latin": "lmouchkil",
+                "mot_id": "a1-14-mouchkil",
+                "nature": "nom",
+                "parties": [
+                  {
+                    "arabe": "ال",
+                    "latin": "l",
+                    "role": "article"
+                  },
+                  {
+                    "arabe": "مشكل",
+                    "latin": "mouchkil",
+                    "role": "radical"
+                  }
+                ],
+                "glose": "le problème",
+                "francais_indices": [
+                  7,
+                  8
+                ]
+              }
+            ]
+          },
+          "suivant": "aide"
+        },
+        {
+          "phrase": {
+            "arabe": "سقط؟ غادي نعاقبو دابا!",
+            "latin": "s9eT? ghadi n3a9bou daba!",
+            "francais": "Il a raté ? Je vais le punir tout de suite !",
+            "audio": null,
+            "segments": [
+              {
+                "arabe": "سقط",
+                "latin": "s9eT",
+                "mot_id": "a2-29-s9ett",
+                "nature": "verbe",
+                "glose": "il a échoué",
+                "francais_indices": [
+                  0,
+                  1,
+                  2
+                ]
+              },
+              {
+                "arabe": "غادي نعاقبو",
+                "latin": "ghadi n3a9bou",
+                "mot_id": "b1-53-kan3a9eb",
+                "nature": "verbe",
+                "glose": "je vais le punir",
+                "francais_indices": [
+                  3,
+                  4,
+                  5,
+                  6
+                ]
+              },
+              {
+                "arabe": "دابا",
+                "latin": "daba",
+                "mot_id": "a1-02-daba",
+                "nature": "adverbe",
+                "glose": "maintenant",
+                "francais_indices": [
+                  7,
+                  8,
+                  9
+                ]
+              }
+            ]
+          },
+          "suivant": "punir"
+        }
+      ],
+      "fin": null
+    },
+    {
+      "id": "punir",
+      "personnage": "La maîtresse",
+      "replique": {
+        "arabe": "لا، عافاك. العقوبة ما غاديش تعاونو.",
+        "latin": "la, 3afak. l3ou9ouba ma ghadich t3awnou.",
+        "francais": "Non, s’il te plaît. La punition ne va pas l’aider.",
+        "audio": null,
+        "segments": [
+          {
+            "arabe": "لا",
+            "latin": "la",
+            "mot_id": null,
+            "nature": "adverbe",
+            "glose": "non",
+            "francais_indices": [
+              0
+            ]
+          },
+          {
+            "arabe": "عافاك",
+            "latin": "3afak",
+            "mot_id": "a1-03-3afak",
+            "nature": "expression",
+            "glose": "s’il te plaît",
+            "francais_indices": [
+              1,
+              2,
+              3,
+              4
+            ]
+          },
+          {
+            "arabe": "العقوبة",
+            "latin": "l3ou9ouba",
+            "mot_id": "b1-53-3ou9ouba",
+            "nature": "nom",
+            "parties": [
+              {
+                "latin": "l",
+                "arabe": "ال",
+                "role": "article",
+                "nature": "article"
+              },
+              {
+                "latin": "3ou9ouba",
+                "arabe": "عقوبة",
+                "role": "radical"
+              }
+            ],
+            "glose": "la punition",
+            "francais_indices": [
+              5,
+              6
+            ]
+          },
+          {
+            "arabe": "ما غاديش",
+            "latin": "ma ghadich",
+            "mot_id": null,
+            "nature": "negation",
+            "parties": [
+              {
+                "arabe": "ما ",
+                "latin": "ma ",
+                "role": "negation"
+              },
+              {
+                "arabe": "غادي",
+                "latin": "ghadi",
+                "role": "radical"
+              },
+              {
+                "arabe": "ش",
+                "latin": "ch",
+                "role": "negation"
+              }
+            ],
+            "glose": "ne va pas, au futur",
+            "francais_indices": [
+              7,
+              8,
+              9,
+              10,
+              11
+            ]
+          },
+          {
+            "arabe": "تعاونو",
+            "latin": "t3awnou",
+            "mot_id": "a2-25-3awen",
+            "nature": "verbe",
+            "parties": [
+              {
+                "latin": "t",
+                "arabe": "ت",
+                "role": "prefixe"
+              },
+              {
+                "latin": "3awn",
+                "arabe": "عاون",
+                "role": "radical"
+              },
+              {
+                "latin": "ou",
+                "arabe": "و",
+                "role": "pronom",
+                "nature": "pronom"
+              }
+            ],
+            "glose": "l’aider, avec « elle »",
+            "francais_indices": [
+              7,
+              8,
+              9,
+              10,
+              11
+            ]
+          }
+        ]
+      },
+      "choix": [
+        {
+          "phrase": {
+            "arabe": "عندك الحقّ. شنو المشكل؟",
+            "latin": "3endek l7e99. chnou lmouchkil?",
+            "francais": "Tu as raison. Quel est le problème ?",
+            "audio": null,
+            "segments": [
+              {
+                "arabe": "عندك الحقّ",
+                "latin": "3endek l7e99",
+                "mot_id": "a2-35-3endek-l7e99",
+                "nature": "expression",
+                "glose": "tu as raison",
+                "francais_indices": [
+                  0,
+                  1,
+                  2
+                ]
+              },
+              {
+                "arabe": "شنو",
+                "latin": "chnou",
+                "mot_id": "a1-01-chnou",
+                "nature": "interrogatif",
+                "glose": "quoi",
+                "francais_indices": [
+                  3,
+                  4
+                ]
+              },
+              {
+                "arabe": "المشكل",
+                "latin": "lmouchkil",
+                "mot_id": "a1-14-mouchkil",
+                "nature": "nom",
+                "parties": [
+                  {
+                    "arabe": "ال",
+                    "latin": "l",
+                    "role": "article"
+                  },
+                  {
+                    "arabe": "مشكل",
+                    "latin": "mouchkil",
+                    "role": "radical"
+                  }
+                ],
+                "glose": "le problème",
+                "francais_indices": [
+                  5,
+                  6
+                ]
+              }
+            ]
+          },
+          "suivant": "aide"
+        },
+        {
+          "phrase": {
+            "arabe": "أنا نعاقبو، و صافي!",
+            "latin": "ana n3a9bou, w Safi!",
+            "francais": "Moi, je le punis, et c’est tout !",
+            "audio": null,
+            "segments": [
+              {
+                "arabe": "أنا",
+                "latin": "ana",
+                "mot_id": "a1-01-ana",
+                "nature": "pronom",
+                "glose": "moi, je",
+                "francais_indices": [
+                  0
+                ]
+              },
+              {
+                "arabe": "نعاقبو",
+                "latin": "n3a9bou",
+                "mot_id": "b1-53-kan3a9eb",
+                "nature": "verbe",
+                "parties": [
+                  {
+                    "latin": "n",
+                    "arabe": "ن",
+                    "role": "prefixe"
+                  },
+                  {
+                    "latin": "3a9b",
+                    "arabe": "عاقب",
+                    "role": "radical"
+                  },
+                  {
+                    "latin": "ou",
+                    "arabe": "و",
+                    "role": "pronom",
+                    "nature": "pronom"
+                  }
+                ],
+                "glose": "le punir, avec « je »",
+                "francais_indices": [
+                  1,
+                  2,
+                  3
+                ]
+              },
+              {
+                "arabe": "و",
+                "latin": "w",
+                "mot_id": "a1-01-w",
+                "nature": "connecteur",
+                "glose": "et",
+                "francais_indices": [
+                  4
+                ]
+              },
+              {
+                "arabe": "صافي",
+                "latin": "Safi",
+                "mot_id": "a1-04-safi",
+                "nature": "expression",
+                "glose": "c’est bon, d’accord",
+                "francais_indices": [
+                  5,
+                  6,
+                  7
+                ]
+              }
+            ]
+          },
+          "suivant": "fin-courte"
+        }
+      ],
+      "fin": null
+    },
+    {
+      "id": "aide",
+      "personnage": "La maîtresse",
+      "replique": {
+        "arabe": "كان غايب جوج مرات، و ما حفظش الدرس.",
+        "latin": "kan ghayeb jouj merrat, w ma 7feDch dders.",
+        "francais": "Il a été absent deux fois, et il n’a pas appris la leçon.",
+        "audio": null,
+        "segments": [
+          {
+            "arabe": "كان",
+            "latin": "kan",
+            "mot_id": "a1-02-kan",
+            "nature": "verbe",
+            "parties": [
+              {
+                "arabe": "كان",
+                "latin": "kan",
+                "role": "radical"
+              }
+            ],
+            "glose": "il était",
+            "francais_indices": [
+              0,
+              1,
+              2,
+              3
+            ]
+          },
+          {
+            "arabe": "غايب",
+            "latin": "ghayeb",
+            "mot_id": "b1-53-ghayeb",
+            "nature": "adjectif",
+            "glose": "absent",
+            "francais_indices": [
+              0,
+              1,
+              2,
+              3
+            ]
+          },
+          {
+            "arabe": "جوج مرات",
+            "latin": "jouj merrat",
+            "mot_id": "a1-09-merra",
+            "nature": "nombre",
+            "glose": "deux fois",
+            "francais_indices": [
+              4,
+              5
+            ]
+          },
+          {
+            "arabe": "و",
+            "latin": "w",
+            "mot_id": "a1-01-w",
+            "nature": "connecteur",
+            "glose": "et",
+            "francais_indices": [
+              6
+            ]
+          },
+          {
+            "arabe": "ما حفظش",
+            "latin": "ma 7feDch",
+            "mot_id": "b1-53-n7fed",
+            "nature": "verbe",
+            "glose": "il n’a pas appris par cœur",
+            "francais_indices": [
+              7,
+              8,
+              9,
+              10,
+              11
+            ]
+          },
+          {
+            "arabe": "الدرس",
+            "latin": "dders",
+            "mot_id": "a2-29-ders",
+            "nature": "nom",
+            "parties": [
+              {
+                "arabe": "ال",
+                "latin": "d",
+                "role": "article"
+              },
+              {
+                "arabe": "درس",
+                "latin": "ders",
+                "role": "radical"
+              }
+            ],
+            "glose": "la leçon",
+            "francais_indices": [
+              12,
+              13
+            ]
+          }
+        ]
+      },
+      "choix": [
+        {
+          "phrase": {
+            "arabe": "غادي نعاونو ف الدار، باش يفهم مزيان.",
+            "latin": "ghadi n3awnou f ddar, bach yfhem mezyan.",
+            "francais": "Je vais l’aider à la maison, pour qu’il comprenne bien.",
+            "audio": null,
+            "segments": [
+              {
+                "arabe": "غادي نعاونو",
+                "latin": "ghadi n3awnou",
+                "mot_id": "a2-25-3awen",
+                "nature": "verbe",
+                "glose": "nous allons aider",
+                "francais_indices": [
+                  0,
+                  1,
+                  2,
+                  3
+                ]
+              },
+              {
+                "arabe": "ف",
+                "latin": "f",
+                "mot_id": "a1-01-f",
+                "nature": "preposition",
+                "glose": "dans",
+                "francais_indices": [
+                  4
+                ]
+              },
+              {
+                "arabe": "الدار",
+                "latin": "ddar",
+                "mot_id": "a1-02-ddar",
+                "nature": "nom",
+                "parties": [
+                  {
+                    "arabe": "ال",
+                    "latin": "d",
+                    "role": "article"
+                  },
+                  {
+                    "arabe": "دار",
+                    "latin": "dar",
+                    "role": "radical"
+                  }
+                ],
+                "glose": "la maison",
+                "francais_indices": [
+                  5,
+                  6
+                ]
+              },
+              {
+                "arabe": "باش",
+                "latin": "bach",
+                "mot_id": "a2-20-bach",
+                "nature": "connecteur",
+                "glose": "pour, afin de",
+                "francais_indices": [
+                  7,
+                  8
+                ]
+              },
+              {
+                "arabe": "يفهم",
+                "latin": "yfhem",
+                "mot_id": null,
+                "nature": "verbe",
+                "parties": [
+                  {
+                    "latin": "y",
+                    "arabe": "ي",
+                    "role": "prefixe"
+                  },
+                  {
+                    "latin": "fhem",
+                    "arabe": "فهم",
+                    "role": "radical"
+                  }
+                ],
+                "glose": "comprendre, avec « il »",
+                "francais_indices": [
+                  9,
+                  10
+                ]
+              },
+              {
+                "arabe": "مزيان",
+                "latin": "mezyan",
+                "mot_id": "a1-01-mezyan",
+                "nature": "adverbe",
+                "glose": "bien",
+                "francais_indices": [
+                  11
+                ]
+              }
+            ]
+          },
+          "suivant": "suite"
+        },
+        {
+          "phrase": {
+            "arabe": "ما فهمتش. شنو خاصّو يحفظ؟",
+            "latin": "ma fhemtch. chnou 5aSSou y7feD?",
+            "francais": "Je n’ai pas compris. Que doit-il apprendre par cœur ?",
+            "audio": null,
+            "segments": [
+              {
+                "arabe": "ما فهمتش",
+                "latin": "ma fhemtch",
+                "mot_id": "a2-29-fhem",
+                "nature": "verbe",
+                "glose": "je n’ai pas compris",
+                "francais_indices": [
+                  0,
+                  1,
+                  2,
+                  3,
+                  4
+                ]
+              },
+              {
+                "arabe": "شنو",
+                "latin": "chnou",
+                "mot_id": "a1-01-chnou",
+                "nature": "interrogatif",
+                "glose": "quoi",
+                "francais_indices": [
+                  5
+                ]
+              },
+              {
+                "arabe": "خاصّو",
+                "latin": "5aSSou",
+                "mot_id": "a1-16-5assni",
+                "nature": "verbe",
+                "parties": [
+                  {
+                    "arabe": "خاصّ",
+                    "latin": "5aSS",
+                    "role": "radical"
+                  },
+                  {
+                    "arabe": "و",
+                    "latin": "ou",
+                    "nature": "pronom",
+                    "role": "pronom"
+                  }
+                ],
+                "glose": "il lui faut, il lui manque",
+                "francais_indices": [
+                  6
+                ]
+              },
+              {
+                "arabe": "يحفظ",
+                "latin": "y7feD",
+                "mot_id": "b1-53-n7fed",
+                "nature": "verbe",
+                "parties": [
+                  {
+                    "latin": "y",
+                    "arabe": "ي",
+                    "role": "prefixe"
+                  },
+                  {
+                    "latin": "7feD",
+                    "arabe": "حفظ",
+                    "role": "radical"
+                  }
+                ],
+                "glose": "apprendre par cœur, avec « il »",
+                "francais_indices": [
+                  7,
+                  8,
+                  9
+                ]
+              }
+            ]
+          },
+          "suivant": "suite"
+        }
+      ],
+      "fin": null
+    },
+    {
+      "id": "suite",
+      "personnage": "La maîtresse",
+      "replique": {
+        "arabe": "خاصّو يحفظ جوج صفحات. و التيليفون؟ كيلعب بيه بزاف!",
+        "latin": "5aSSou y7feD jouj Saf7at. w ttilifoun? kayl3eb bih bezzaf!",
+        "francais": "Il doit apprendre par cœur deux pages. Et le téléphone ? Il joue beaucoup avec !",
+        "audio": null,
+        "segments": [
+          {
+            "arabe": "خاصّو",
+            "latin": "5aSSou",
+            "mot_id": "a1-16-5assni",
+            "nature": "verbe",
+            "parties": [
+              {
+                "arabe": "خاصّ",
+                "latin": "5aSS",
+                "role": "radical"
+              },
+              {
+                "arabe": "و",
+                "latin": "ou",
+                "nature": "pronom",
+                "role": "pronom"
+              }
+            ],
+            "glose": "il lui faut, il lui manque",
+            "francais_indices": [
+              0,
+              1
+            ]
+          },
+          {
+            "arabe": "يحفظ",
+            "latin": "y7feD",
+            "mot_id": "b1-53-n7fed",
+            "nature": "verbe",
+            "parties": [
+              {
+                "latin": "y",
+                "arabe": "ي",
+                "role": "prefixe"
+              },
+              {
+                "latin": "7feD",
+                "arabe": "حفظ",
+                "role": "radical"
+              }
+            ],
+            "glose": "apprendre par cœur, avec « il »",
+            "francais_indices": [
+              2,
+              3,
+              4
+            ]
+          },
+          {
+            "arabe": "جوج",
+            "latin": "jouj",
+            "mot_id": "a1-04-jouj",
+            "nature": "nombre",
+            "glose": "deux",
+            "francais_indices": [
+              5
+            ]
+          },
+          {
+            "arabe": "صفحات",
+            "latin": "Saf7at",
+            "mot_id": "a2-29-saf7a",
+            "nature": "nom",
+            "parties": [
+              {
+                "latin": "Saf7",
+                "arabe": "صفح",
+                "role": "radical"
+              },
+              {
+                "latin": "at",
+                "arabe": "ات",
+                "role": "suffixe"
+              }
+            ],
+            "glose": "pages",
+            "francais_indices": [
+              6
+            ]
+          },
+          {
+            "arabe": "و",
+            "latin": "w",
+            "mot_id": "a1-01-w",
+            "nature": "connecteur",
+            "glose": "et",
+            "francais_indices": [
+              7
+            ]
+          },
+          {
+            "arabe": "التيليفون",
+            "latin": "ttilifoun",
+            "mot_id": "a1-14-tilifoun",
+            "nature": "nom",
+            "parties": [
+              {
+                "arabe": "ال",
+                "latin": "t",
+                "role": "article"
+              },
+              {
+                "arabe": "تيليفون",
+                "latin": "tilifoun",
+                "role": "radical"
+              }
+            ],
+            "glose": "le téléphone",
+            "francais_indices": [
+              8,
+              9
+            ]
+          },
+          {
+            "arabe": "كيلعب",
+            "latin": "kayl3eb",
+            "mot_id": "a1-15-l3eb",
+            "nature": "verbe",
+            "parties": [
+              {
+                "arabe": "كي",
+                "latin": "kay",
+                "role": "prefixe"
+              },
+              {
+                "arabe": "لعب",
+                "latin": "l3eb",
+                "role": "radical"
+              }
+            ],
+            "glose": "il joue",
+            "francais_indices": [
+              10,
+              11
+            ]
+          },
+          {
+            "arabe": "بيه",
+            "latin": "bih",
+            "mot_id": null,
+            "nature": "preposition",
+            "parties": [
+              {
+                "arabe": "بي",
+                "latin": "bi",
+                "nature": "preposition",
+                "role": "radical"
+              },
+              {
+                "arabe": "ه",
+                "latin": "h",
+                "nature": "pronom",
+                "role": "pronom"
+              }
+            ],
+            "glose": "avec lui : ici, le",
+            "francais_indices": [
+              13
+            ]
+          },
+          {
+            "arabe": "بزاف",
+            "latin": "bezzaf",
+            "mot_id": "a1-03-bezzaf",
+            "nature": "adverbe",
+            "glose": "beaucoup, très",
+            "francais_indices": [
+              12
+            ]
+          }
+        ]
+      },
+      "choix": [
+        {
+          "phrase": {
+            "arabe": "ما غاديش نخلّيه يلعب بيه قبل ما يحفظ.",
+            "latin": "ma ghadich n5ellih yl3eb bih 9bel ma y7feD.",
+            "francais": "Je ne le laisserai pas jouer avec avant d’avoir appris.",
+            "audio": null,
+            "segments": [
+              {
+                "arabe": "ما غاديش",
+                "latin": "ma ghadich",
+                "mot_id": null,
+                "nature": "negation",
+                "parties": [
+                  {
+                    "arabe": "ما ",
+                    "latin": "ma ",
+                    "role": "negation"
+                  },
+                  {
+                    "arabe": "غادي",
+                    "latin": "ghadi",
+                    "role": "radical"
+                  },
+                  {
+                    "arabe": "ش",
+                    "latin": "ch",
+                    "role": "negation"
+                  }
+                ],
+                "glose": "ne va pas, au futur",
+                "francais_indices": [
+                  0,
+                  1,
+                  2,
+                  3,
+                  4
+                ]
+              },
+              {
+                "arabe": "نخلّيه",
+                "latin": "n5ellih",
+                "mot_id": "a1-14-5elli",
+                "nature": "verbe",
+                "parties": [
+                  {
+                    "latin": "n",
+                    "arabe": "ن",
+                    "role": "prefixe"
+                  },
+                  {
+                    "latin": "5elli",
+                    "arabe": "خلّي",
+                    "role": "radical"
+                  },
+                  {
+                    "latin": "h",
+                    "arabe": "ه",
+                    "role": "pronom",
+                    "nature": "pronom"
+                  }
+                ],
+                "glose": "le laisser, avec « je »",
+                "francais_indices": [
+                  0,
+                  1,
+                  2,
+                  3,
+                  4
+                ]
+              },
+              {
+                "arabe": "يلعب",
+                "latin": "yl3eb",
+                "mot_id": "a1-15-l3eb",
+                "nature": "verbe",
+                "parties": [
+                  {
+                    "arabe": "ي",
+                    "latin": "y",
+                    "role": "prefixe"
+                  },
+                  {
+                    "arabe": "لعب",
+                    "latin": "l3eb",
+                    "role": "radical"
+                  }
+                ],
+                "glose": "jouer, avec « il »",
+                "francais_indices": [
+                  5
+                ]
+              },
+              {
+                "arabe": "بيه",
+                "latin": "bih",
+                "mot_id": null,
+                "nature": "preposition",
+                "parties": [
+                  {
+                    "arabe": "بي",
+                    "latin": "bi",
+                    "nature": "preposition",
+                    "role": "radical"
+                  },
+                  {
+                    "arabe": "ه",
+                    "latin": "h",
+                    "nature": "pronom",
+                    "role": "pronom"
+                  }
+                ],
+                "glose": "avec lui : ici, le",
+                "francais_indices": [
+                  6
+                ]
+              },
+              {
+                "arabe": "قبل ما",
+                "latin": "9bel ma",
+                "mot_id": "a1-12-9bel",
+                "nature": "connecteur",
+                "glose": "avant de",
+                "francais_indices": [
+                  7
+                ]
+              },
+              {
+                "arabe": "يحفظ",
+                "latin": "y7feD",
+                "mot_id": "b1-53-n7fed",
+                "nature": "verbe",
+                "parties": [
+                  {
+                    "latin": "y",
+                    "arabe": "ي",
+                    "role": "prefixe"
+                  },
+                  {
+                    "latin": "7feD",
+                    "arabe": "حفظ",
+                    "role": "radical"
+                  }
+                ],
+                "glose": "apprendre par cœur, avec « il »",
+                "francais_indices": [
+                  8,
+                  9,
+                  10
+                ]
+              }
+            ]
+          },
+          "suivant": "fin-ok"
+        },
+        {
+          "phrase": {
+            "arabe": "التيليفون ديالو، ماشي ديالي!",
+            "latin": "ttilifoun dyalou, machi dyali!",
+            "francais": "Le téléphone est à lui, pas à moi !",
+            "audio": null,
+            "segments": [
+              {
+                "arabe": "التيليفون",
+                "latin": "ttilifoun",
+                "mot_id": "a1-14-tilifoun",
+                "nature": "nom",
+                "parties": [
+                  {
+                    "arabe": "ال",
+                    "latin": "t",
+                    "role": "article"
+                  },
+                  {
+                    "arabe": "تيليفون",
+                    "latin": "tilifoun",
+                    "role": "radical"
+                  }
+                ],
+                "glose": "le téléphone",
+                "francais_indices": [
+                  0,
+                  1
+                ]
+              },
+              {
+                "arabe": "ديالو",
+                "latin": "dyalou",
+                "mot_id": "a1-02-dyal",
+                "nature": "pronom",
+                "parties": [
+                  {
+                    "arabe": "ديال",
+                    "latin": "dyal",
+                    "role": "radical"
+                  },
+                  {
+                    "arabe": "و",
+                    "latin": "ou",
+                    "role": "pronom"
+                  }
+                ],
+                "glose": "à lui : son, sa",
+                "francais_indices": [
+                  2,
+                  3,
+                  4
+                ]
+              },
+              {
+                "arabe": "ماشي",
+                "latin": "machi",
+                "mot_id": "a1-01-machi",
+                "nature": "negation",
+                "glose": "ne… pas",
+                "francais_indices": [
+                  5
+                ]
+              },
+              {
+                "arabe": "ديالي",
+                "latin": "dyali",
+                "mot_id": "a1-02-dyal",
+                "nature": "pronom",
+                "parties": [
+                  {
+                    "arabe": "ديال",
+                    "latin": "dyal",
+                    "role": "radical"
+                  },
+                  {
+                    "arabe": "ي",
+                    "latin": "i",
+                    "role": "pronom"
+                  }
+                ],
+                "glose": "à moi : mon, ma",
+                "francais_indices": [
+                  6,
+                  7
+                ]
+              }
+            ]
+          },
+          "suivant": "fin-courte"
+        }
+      ],
+      "fin": null
+    },
+    {
+      "id": "fin-ok",
+      "personnage": "La maîtresse",
+      "replique": {
+        "arabe": "مزيان بزاف! الله يخلّي ليك ولدك.",
+        "latin": "mezyan bezzaf! llah y5elli lik weldek.",
+        "francais": "Très bien ! Que Dieu te garde ton fils.",
+        "audio": null,
+        "segments": [
+          {
+            "arabe": "مزيان",
+            "latin": "mezyan",
+            "mot_id": "a1-01-mezyan",
+            "nature": "adverbe",
+            "glose": "bien",
+            "francais_indices": [
+              1
+            ]
+          },
+          {
+            "arabe": "بزاف",
+            "latin": "bezzaf",
+            "mot_id": "a1-03-bezzaf",
+            "nature": "adverbe",
+            "glose": "beaucoup, très",
+            "francais_indices": [
+              0
+            ]
+          },
+          {
+            "arabe": "الله يخلّي ليك",
+            "latin": "llah y5elli lik",
+            "mot_id": "b1-53-llah-y5elli-lik",
+            "nature": "expression",
+            "glose": "que Dieu te garde",
+            "francais_indices": [
+              2,
+              3,
+              4,
+              5
+            ]
+          },
+          {
+            "arabe": "ولدك",
+            "latin": "weldek",
+            "mot_id": "a1-02-weld",
+            "nature": "nom",
+            "parties": [
+              {
+                "latin": "weld",
+                "arabe": "ولد",
+                "role": "radical"
+              },
+              {
+                "latin": "ek",
+                "arabe": "ك",
+                "role": "pronom",
+                "nature": "pronom"
+              }
+            ],
+            "glose": "ton fils",
+            "francais_indices": [
+              6,
+              7
+            ]
+          }
+        ]
+      },
+      "choix": [],
+      "fin": {
+        "type": "reussie",
+        "explication": "Tu as écouté, puis proposé une solution claire. La maîtresse est contente."
+      }
+    },
+    {
+      "id": "fin-courte",
+      "personnage": "La maîtresse",
+      "replique": {
+        "arabe": "إوا… صافي. بسلامة.",
+        "latin": "iwa… Safi. bslama.",
+        "francais": "Eh bien… d’accord. Au revoir.",
+        "audio": null,
+        "segments": [
+          {
+            "arabe": "إوا",
+            "latin": "iwa",
+            "mot_id": "b1-39-iwa",
+            "nature": "expression",
+            "glose": "eh bien, alors",
+            "francais_indices": [
+              0,
+              1
+            ]
+          },
+          {
+            "arabe": "صافي",
+            "latin": "Safi",
+            "mot_id": "a1-04-safi",
+            "nature": "expression",
+            "glose": "c’est bon, d’accord",
+            "francais_indices": [
+              2,
+              3
+            ]
+          },
+          {
+            "arabe": "بسلامة",
+            "latin": "bslama",
+            "mot_id": "a1-01-bslama",
+            "nature": "expression",
+            "glose": "au revoir",
+            "francais_indices": [
+              4,
+              5
+            ]
+          }
+        ]
+      },
+      "choix": [],
+      "fin": {
+        "type": "maladroite",
+        "explication": "La discussion s’arrête là, et le problème reste. Essaie : ghadi n3awnou…, ou ma ghadich n5ellih…"
+      }
+    }
+  ],
+  "source": {
+    "type": "modele",
+    "ref": null
+  },
+  "doute": null,
+  "review_status": "a_relire"
+}

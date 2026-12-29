@@ -1,0 +1,1392 @@
+{
+  "id": "b1-54-situation",
+  "titre": "Un sac par la fenêtre",
+  "mission": "Un voisin vient de jeter un sac d’ordures dans la rue. Parle-lui avec tact, et trouve une solution.",
+  "depart": "debut",
+  "noeuds": [
+    {
+      "id": "debut",
+      "personnage": "Le voisin",
+      "replique": {
+        "arabe": "سلام! واش كاين شي مشكل؟",
+        "latin": "salam! wach kayn chi mouchkil?",
+        "francais": "Bonjour ! Est-ce qu’il y a un problème ?",
+        "audio": null,
+        "segments": [
+          {
+            "arabe": "سلام",
+            "latin": "salam",
+            "mot_id": "a1-01-salam",
+            "nature": "expression",
+            "glose": "salut",
+            "francais_indices": [
+              0
+            ]
+          },
+          {
+            "arabe": "واش",
+            "latin": "wach",
+            "mot_id": "a1-01-wach",
+            "nature": "interrogatif",
+            "glose": "est-ce que",
+            "francais_indices": [
+              1,
+              2
+            ]
+          },
+          {
+            "arabe": "كاين",
+            "latin": "kayn",
+            "mot_id": "a1-07-kayn",
+            "nature": "expression",
+            "glose": "il y a",
+            "francais_indices": [
+              3,
+              4,
+              5
+            ]
+          },
+          {
+            "arabe": "شي",
+            "latin": "chi",
+            "mot_id": null,
+            "nature": "article",
+            "glose": "un certain, du",
+            "francais_indices": [
+              6,
+              7
+            ]
+          },
+          {
+            "arabe": "مشكل",
+            "latin": "mouchkil",
+            "mot_id": "a1-14-mouchkil",
+            "nature": "nom",
+            "glose": "problème",
+            "francais_indices": [
+              6,
+              7
+            ]
+          }
+        ]
+      },
+      "choix": [
+        {
+          "phrase": {
+            "arabe": "سلام! واش هاد الميكا ديالك؟",
+            "latin": "salam! wach had lmika dyalek?",
+            "francais": "Bonjour ! Est-ce que ce sac est à toi ?",
+            "audio": null,
+            "segments": [
+              {
+                "arabe": "سلام",
+                "latin": "salam",
+                "mot_id": "a1-01-salam",
+                "nature": "expression",
+                "glose": "salut",
+                "francais_indices": [
+                  0
+                ]
+              },
+              {
+                "arabe": "واش",
+                "latin": "wach",
+                "mot_id": "a1-01-wach",
+                "nature": "interrogatif",
+                "glose": "est-ce que",
+                "francais_indices": [
+                  1,
+                  2
+                ]
+              },
+              {
+                "arabe": "هاد",
+                "latin": "had",
+                "mot_id": null,
+                "nature": "pronom",
+                "glose": "ce, cette",
+                "francais_indices": [
+                  3
+                ]
+              },
+              {
+                "arabe": "الميكا",
+                "latin": "lmika",
+                "mot_id": "b1-54-mika",
+                "nature": "nom",
+                "parties": [
+                  {
+                    "latin": "l",
+                    "arabe": "ال",
+                    "role": "article",
+                    "nature": "article"
+                  },
+                  {
+                    "latin": "mika",
+                    "arabe": "ميكا",
+                    "role": "radical"
+                  }
+                ],
+                "glose": "le sac plastique",
+                "francais_indices": [
+                  4
+                ]
+              },
+              {
+                "arabe": "ديالك",
+                "latin": "dyalek",
+                "mot_id": "a1-02-dyal",
+                "nature": "pronom",
+                "parties": [
+                  {
+                    "arabe": "ديال",
+                    "latin": "dyal",
+                    "role": "radical"
+                  },
+                  {
+                    "arabe": "ك",
+                    "latin": "ek",
+                    "role": "pronom"
+                  }
+                ],
+                "glose": "à toi : ton, ta",
+                "francais_indices": [
+                  5,
+                  6,
+                  7
+                ]
+              }
+            ]
+          },
+          "suivant": "aide"
+        },
+        {
+          "phrase": {
+            "arabe": "نتا موسّخ! ما حشمتيش؟",
+            "latin": "nta mousse5! ma 7chemtich?",
+            "francais": "Tu es sale ! Tu n’as pas honte ?",
+            "audio": null,
+            "segments": [
+              {
+                "arabe": "نتا",
+                "latin": "nta",
+                "mot_id": "a1-01-nta",
+                "nature": "pronom",
+                "glose": "toi, à un homme",
+                "francais_indices": [
+                  0
+                ]
+              },
+              {
+                "arabe": "موسّخ",
+                "latin": "mousse5",
+                "mot_id": "a2-21-mousse5",
+                "nature": "adjectif",
+                "glose": "sale",
+                "francais_indices": [
+                  1,
+                  2
+                ]
+              },
+              {
+                "arabe": "ما حشمتيش",
+                "latin": "ma 7chemtich",
+                "mot_id": "b1-43-7chemt",
+                "nature": "verbe",
+                "glose": "tu n’as pas honte",
+                "francais_indices": [
+                  3,
+                  4,
+                  5,
+                  6,
+                  7
+                ]
+              }
+            ]
+          },
+          "suivant": "fache"
+        }
+      ],
+      "fin": null
+    },
+    {
+      "id": "fache",
+      "personnage": "Le voisin",
+      "replique": {
+        "arabe": "هضر ب الحترام! الزنقة ماشي ديالك.",
+        "latin": "hDer b l7tiram! zzen9a machi dyalek.",
+        "francais": "Parle avec respect ! La rue n’est pas à toi.",
+        "audio": null,
+        "segments": [
+          {
+            "arabe": "هضر",
+            "latin": "hDer",
+            "mot_id": "a1-01-hder",
+            "nature": "verbe",
+            "parties": [
+              {
+                "arabe": "هضر",
+                "latin": "hDer",
+                "role": "radical"
+              }
+            ],
+            "glose": "parle",
+            "francais_indices": [
+              0
+            ]
+          },
+          {
+            "arabe": "ب",
+            "latin": "b",
+            "mot_id": null,
+            "nature": "preposition",
+            "glose": "avec, de",
+            "francais_indices": [
+              1
+            ]
+          },
+          {
+            "arabe": "الحترام",
+            "latin": "l7tiram",
+            "mot_id": "b1-42-7tiram",
+            "nature": "nom",
+            "parties": [
+              {
+                "arabe": "ال",
+                "latin": "l",
+                "nature": "article",
+                "role": "article"
+              },
+              {
+                "arabe": "حترام",
+                "latin": "7tiram",
+                "role": "radical"
+              }
+            ],
+            "glose": "le respect",
+            "francais_indices": [
+              2
+            ]
+          },
+          {
+            "arabe": "الزنقة",
+            "latin": "zzen9a",
+            "mot_id": "a1-05-zen9a",
+            "nature": "nom",
+            "parties": [
+              {
+                "arabe": "ال",
+                "latin": "z",
+                "role": "article"
+              },
+              {
+                "arabe": "زنقة",
+                "latin": "zen9a",
+                "role": "radical"
+              }
+            ],
+            "glose": "la rue",
+            "francais_indices": [
+              3,
+              4
+            ]
+          },
+          {
+            "arabe": "ماشي",
+            "latin": "machi",
+            "mot_id": "a1-01-machi",
+            "nature": "negation",
+            "glose": "ne… pas",
+            "francais_indices": [
+              5,
+              6,
+              7
+            ]
+          },
+          {
+            "arabe": "ديالك",
+            "latin": "dyalek",
+            "mot_id": "a1-02-dyal",
+            "nature": "pronom",
+            "parties": [
+              {
+                "arabe": "ديال",
+                "latin": "dyal",
+                "role": "radical"
+              },
+              {
+                "arabe": "ك",
+                "latin": "ek",
+                "role": "pronom"
+              }
+            ],
+            "glose": "à toi : ton, ta",
+            "francais_indices": [
+              8,
+              9
+            ]
+          }
+        ]
+      },
+      "choix": [
+        {
+          "phrase": {
+            "arabe": "عندك الحقّ، سمح ليا. ولكن الزنقة ديالنا كلّنا.",
+            "latin": "3endek l7e99, sme7 liya. walakin zzen9a dyalna koulna.",
+            "francais": "Tu as raison, pardon. Mais la rue est à nous tous.",
+            "audio": null,
+            "segments": [
+              {
+                "arabe": "عندك الحقّ",
+                "latin": "3endek l7e99",
+                "mot_id": "a2-35-3endek-l7e99",
+                "nature": "expression",
+                "glose": "tu as raison",
+                "francais_indices": [
+                  0,
+                  1,
+                  2
+                ]
+              },
+              {
+                "arabe": "سمح ليا",
+                "latin": "sme7 liya",
+                "mot_id": null,
+                "nature": "expression",
+                "glose": "pardon, à un homme",
+                "francais_indices": [
+                  3
+                ]
+              },
+              {
+                "arabe": "ولكن",
+                "latin": "walakin",
+                "mot_id": "a1-02-walakin",
+                "nature": "connecteur",
+                "glose": "mais",
+                "francais_indices": [
+                  4
+                ]
+              },
+              {
+                "arabe": "الزنقة",
+                "latin": "zzen9a",
+                "mot_id": "a1-05-zen9a",
+                "nature": "nom",
+                "parties": [
+                  {
+                    "arabe": "ال",
+                    "latin": "z",
+                    "role": "article"
+                  },
+                  {
+                    "arabe": "زنقة",
+                    "latin": "zen9a",
+                    "role": "radical"
+                  }
+                ],
+                "glose": "la rue",
+                "francais_indices": [
+                  5,
+                  6
+                ]
+              },
+              {
+                "arabe": "ديالنا",
+                "latin": "dyalna",
+                "mot_id": "a1-02-dyal",
+                "nature": "pronom",
+                "glose": "notre, nos, à nous",
+                "francais_indices": [
+                  7,
+                  8,
+                  9
+                ]
+              },
+              {
+                "arabe": "كلّنا",
+                "latin": "koulna",
+                "mot_id": null,
+                "nature": "pronom",
+                "parties": [
+                  {
+                    "arabe": "كلّ",
+                    "latin": "koul",
+                    "role": "radical"
+                  },
+                  {
+                    "arabe": "نا",
+                    "latin": "na",
+                    "nature": "pronom",
+                    "role": "pronom"
+                  }
+                ],
+                "glose": "nous tous",
+                "francais_indices": [
+                  10
+                ]
+              }
+            ]
+          },
+          "suivant": "aide"
+        },
+        {
+          "phrase": {
+            "arabe": "غادي نعيّط ل البوليس!",
+            "latin": "ghadi n3eyyeT l lboulis!",
+            "francais": "Je vais appeler la police !",
+            "audio": null,
+            "segments": [
+              {
+                "arabe": "غادي نعيّط",
+                "latin": "ghadi n3eyyeT",
+                "mot_id": "a1-14-3eyyet",
+                "nature": "verbe",
+                "glose": "je vais appeler",
+                "francais_indices": [
+                  0,
+                  1,
+                  2
+                ]
+              },
+              {
+                "arabe": "ل",
+                "latin": "l",
+                "mot_id": null,
+                "nature": "preposition",
+                "glose": "à",
+                "francais_indices": [
+                  3,
+                  4
+                ]
+              },
+              {
+                "arabe": "البوليس",
+                "latin": "lboulis",
+                "mot_id": "a2-35-boulis",
+                "nature": "nom",
+                "parties": [
+                  {
+                    "arabe": "ال",
+                    "latin": "l",
+                    "nature": "article",
+                    "role": "article"
+                  },
+                  {
+                    "arabe": "بوليس",
+                    "latin": "boulis",
+                    "role": "radical"
+                  }
+                ],
+                "glose": "la police",
+                "francais_indices": [
+                  3,
+                  4
+                ]
+              }
+            ]
+          },
+          "suivant": "fin-courte"
+        }
+      ],
+      "fin": null
+    },
+    {
+      "id": "aide",
+      "personnage": "Le voisin",
+      "replique": {
+        "arabe": "إيه، ديالي. البركاسة بعيدة، و أنا مزروب.",
+        "latin": "iyeh, dyali. lberkasa b3ida, w ana mezroub.",
+        "francais": "Oui, il est à moi. La benne est loin, et je suis pressé.",
+        "audio": null,
+        "segments": [
+          {
+            "arabe": "إيه",
+            "latin": "iyeh",
+            "mot_id": "a1-01-iyeh",
+            "nature": "expression",
+            "glose": "oui",
+            "francais_indices": [
+              0
+            ]
+          },
+          {
+            "arabe": "ديالي",
+            "latin": "dyali",
+            "mot_id": "a1-02-dyal",
+            "nature": "pronom",
+            "parties": [
+              {
+                "arabe": "ديال",
+                "latin": "dyal",
+                "role": "radical"
+              },
+              {
+                "arabe": "ي",
+                "latin": "i",
+                "role": "pronom"
+              }
+            ],
+            "glose": "à moi : mon, ma",
+            "francais_indices": [
+              1,
+              2,
+              3,
+              4
+            ]
+          },
+          {
+            "arabe": "البركاسة",
+            "latin": "lberkasa",
+            "mot_id": "b1-54-berkasa",
+            "nature": "nom",
+            "parties": [
+              {
+                "latin": "l",
+                "arabe": "ال",
+                "role": "article",
+                "nature": "article"
+              },
+              {
+                "latin": "berkasa",
+                "arabe": "بركاسة",
+                "role": "radical"
+              }
+            ],
+            "glose": "la benne",
+            "francais_indices": [
+              5,
+              6
+            ]
+          },
+          {
+            "arabe": "بعيدة",
+            "latin": "b3ida",
+            "mot_id": "a1-05-b3id",
+            "nature": "adjectif",
+            "parties": [
+              {
+                "arabe": "بعيد",
+                "latin": "b3id",
+                "role": "radical"
+              },
+              {
+                "arabe": "ة",
+                "latin": "a",
+                "role": "suffixe"
+              }
+            ],
+            "glose": "loin, au féminin",
+            "francais_indices": [
+              7,
+              8
+            ]
+          },
+          {
+            "arabe": "و",
+            "latin": "w",
+            "mot_id": "a1-01-w",
+            "nature": "connecteur",
+            "glose": "et",
+            "francais_indices": [
+              9
+            ]
+          },
+          {
+            "arabe": "أنا",
+            "latin": "ana",
+            "mot_id": "a1-01-ana",
+            "nature": "pronom",
+            "glose": "moi, je",
+            "francais_indices": [
+              10
+            ]
+          },
+          {
+            "arabe": "مزروب",
+            "latin": "mezroub",
+            "mot_id": "a1-05-mezroub",
+            "nature": "adjectif",
+            "glose": "pressé",
+            "francais_indices": [
+              11,
+              12
+            ]
+          }
+        ]
+      },
+      "choix": [
+        {
+          "phrase": {
+            "arabe": "الميكا كتخسّر الزنقة، و كتجيب الحشرات.",
+            "latin": "lmika kat5esser zzen9a, w katjib l7acharat.",
+            "francais": "Le sac abîme la rue, et attire les insectes.",
+            "audio": null,
+            "segments": [
+              {
+                "arabe": "الميكا",
+                "latin": "lmika",
+                "mot_id": "b1-54-mika",
+                "nature": "nom",
+                "parties": [
+                  {
+                    "latin": "l",
+                    "arabe": "ال",
+                    "role": "article",
+                    "nature": "article"
+                  },
+                  {
+                    "latin": "mika",
+                    "arabe": "ميكا",
+                    "role": "radical"
+                  }
+                ],
+                "glose": "le sac plastique",
+                "francais_indices": [
+                  0,
+                  1
+                ]
+              },
+              {
+                "arabe": "كتخسّر",
+                "latin": "kat5esser",
+                "mot_id": "b1-54-kay5esser",
+                "nature": "verbe",
+                "parties": [
+                  {
+                    "latin": "kat",
+                    "arabe": "كت",
+                    "role": "prefixe"
+                  },
+                  {
+                    "latin": "5esser",
+                    "arabe": "خسّر",
+                    "role": "radical"
+                  }
+                ],
+                "glose": "elle abîme",
+                "francais_indices": [
+                  2
+                ]
+              },
+              {
+                "arabe": "الزنقة",
+                "latin": "zzen9a",
+                "mot_id": "a1-05-zen9a",
+                "nature": "nom",
+                "parties": [
+                  {
+                    "arabe": "ال",
+                    "latin": "z",
+                    "role": "article"
+                  },
+                  {
+                    "arabe": "زنقة",
+                    "latin": "zen9a",
+                    "role": "radical"
+                  }
+                ],
+                "glose": "la rue",
+                "francais_indices": [
+                  3,
+                  4
+                ]
+              },
+              {
+                "arabe": "و",
+                "latin": "w",
+                "mot_id": "a1-01-w",
+                "nature": "connecteur",
+                "glose": "et",
+                "francais_indices": [
+                  5
+                ]
+              },
+              {
+                "arabe": "كتجيب",
+                "latin": "katjib",
+                "mot_id": "a2-17-jab",
+                "nature": "verbe",
+                "parties": [
+                  {
+                    "arabe": "كت",
+                    "latin": "kat",
+                    "role": "prefixe"
+                  },
+                  {
+                    "arabe": "جيب",
+                    "latin": "jib",
+                    "role": "radical"
+                  }
+                ],
+                "glose": "elle donne, elle apporte",
+                "francais_indices": [
+                  6
+                ]
+              },
+              {
+                "arabe": "الحشرات",
+                "latin": "l7acharat",
+                "mot_id": "b1-54-7acharat",
+                "nature": "nom",
+                "parties": [
+                  {
+                    "latin": "l",
+                    "arabe": "ال",
+                    "role": "article",
+                    "nature": "article"
+                  },
+                  {
+                    "latin": "7acharat",
+                    "arabe": "حشرات",
+                    "role": "radical"
+                  }
+                ],
+                "glose": "les insectes",
+                "francais_indices": [
+                  7,
+                  8
+                ]
+              }
+            ]
+          },
+          "suivant": "suite"
+        },
+        {
+          "phrase": {
+            "arabe": "ف بلاصة ما تلوحها هنا، عطيها ليا.",
+            "latin": "f blaSt ma tlou7ha hna, 3Tiha liya.",
+            "francais": "Au lieu de la jeter ici, donne-la-moi.",
+            "audio": null,
+            "segments": [
+              {
+                "arabe": "ف بلاصة ما",
+                "latin": "f blaSt ma",
+                "mot_id": "b1-54-f-blast",
+                "nature": "connecteur",
+                "glose": "au lieu de, avant un verbe",
+                "francais_indices": [
+                  0,
+                  1,
+                  2
+                ]
+              },
+              {
+                "arabe": "تلوحها",
+                "latin": "tlou7ha",
+                "mot_id": "b1-54-nlou7",
+                "nature": "verbe",
+                "parties": [
+                  {
+                    "latin": "t",
+                    "arabe": "ت",
+                    "role": "prefixe"
+                  },
+                  {
+                    "latin": "lou7",
+                    "arabe": "لوح",
+                    "role": "radical"
+                  },
+                  {
+                    "latin": "ha",
+                    "arabe": "ها",
+                    "role": "pronom",
+                    "nature": "pronom"
+                  }
+                ],
+                "glose": "la jeter, avec « tu »",
+                "francais_indices": [
+                  3,
+                  4
+                ]
+              },
+              {
+                "arabe": "هنا",
+                "latin": "hna",
+                "mot_id": "a1-01-hna",
+                "nature": "adverbe",
+                "glose": "ici",
+                "francais_indices": [
+                  5
+                ]
+              },
+              {
+                "arabe": "عطيها",
+                "latin": "3Tiha",
+                "mot_id": "a2-32-3ta",
+                "nature": "verbe",
+                "parties": [
+                  {
+                    "latin": "3Ti",
+                    "arabe": "عطي",
+                    "role": "radical"
+                  },
+                  {
+                    "latin": "ha",
+                    "arabe": "ها",
+                    "role": "pronom",
+                    "nature": "pronom"
+                  }
+                ],
+                "glose": "donne-la",
+                "francais_indices": [
+                  6
+                ]
+              },
+              {
+                "arabe": "ليا",
+                "latin": "liya",
+                "mot_id": "a1-14-liya",
+                "nature": "preposition",
+                "parties": [
+                  {
+                    "arabe": "ل",
+                    "latin": "l",
+                    "nature": "preposition",
+                    "role": "preposition"
+                  },
+                  {
+                    "arabe": "يا",
+                    "latin": "iya",
+                    "nature": "pronom",
+                    "role": "pronom"
+                  }
+                ],
+                "glose": "à moi, me",
+                "francais_indices": [
+                  6
+                ]
+              }
+            ]
+          },
+          "suivant": "suite"
+        }
+      ],
+      "fin": null
+    },
+    {
+      "id": "suite",
+      "personnage": "Le voisin",
+      "replique": {
+        "arabe": "فعلا، عندك الحقّ. ولكن شنو نديرو؟ كولشي كيلوح هنا!",
+        "latin": "fi3lan, 3endek l7e99. walakin chnou ndirou? koulchi kaylou7 hna!",
+        "francais": "En effet, tu as raison. Mais que faire ? Tout le monde jette ici !",
+        "audio": null,
+        "segments": [
+          {
+            "arabe": "فعلا",
+            "latin": "fi3lan",
+            "mot_id": "b1-39-fi3lan",
+            "nature": "adverbe",
+            "glose": "en effet, effectivement",
+            "francais_indices": [
+              0,
+              1
+            ]
+          },
+          {
+            "arabe": "عندك الحقّ",
+            "latin": "3endek l7e99",
+            "mot_id": "a2-35-3endek-l7e99",
+            "nature": "expression",
+            "glose": "tu as raison",
+            "francais_indices": [
+              2,
+              3,
+              4
+            ]
+          },
+          {
+            "arabe": "ولكن",
+            "latin": "walakin",
+            "mot_id": "a1-02-walakin",
+            "nature": "connecteur",
+            "glose": "mais",
+            "francais_indices": [
+              5
+            ]
+          },
+          {
+            "arabe": "شنو",
+            "latin": "chnou",
+            "mot_id": "a1-01-chnou",
+            "nature": "interrogatif",
+            "glose": "quoi",
+            "francais_indices": [
+              6
+            ]
+          },
+          {
+            "arabe": "نديرو",
+            "latin": "ndirou",
+            "mot_id": "a1-01-dar",
+            "nature": "verbe",
+            "glose": "faire, avec « nous »",
+            "francais_indices": [
+              7
+            ]
+          },
+          {
+            "arabe": "كولشي",
+            "latin": "koulchi",
+            "mot_id": "a1-07-koulchi",
+            "nature": "pronom",
+            "glose": "tout",
+            "francais_indices": [
+              8,
+              9,
+              10
+            ]
+          },
+          {
+            "arabe": "كيلوح",
+            "latin": "kaylou7",
+            "mot_id": "b1-54-nlou7",
+            "nature": "verbe",
+            "parties": [
+              {
+                "latin": "kay",
+                "arabe": "كي",
+                "role": "prefixe"
+              },
+              {
+                "latin": "lou7",
+                "arabe": "لوح",
+                "role": "radical"
+              }
+            ],
+            "glose": "il jette",
+            "francais_indices": [
+              11
+            ]
+          },
+          {
+            "arabe": "هنا",
+            "latin": "hna",
+            "mot_id": "a1-01-hna",
+            "nature": "adverbe",
+            "glose": "ici",
+            "francais_indices": [
+              12
+            ]
+          }
+        ]
+      },
+      "choix": [
+        {
+          "phrase": {
+            "arabe": "نهضرو مع البلدية، باش تجيب بركاسة أخرى.",
+            "latin": "nhDrou m3a lbaladiya, bach tjib berkasa ou5ra.",
+            "francais": "Parlons avec la commune, pour qu’elle apporte une autre benne.",
+            "audio": null,
+            "segments": [
+              {
+                "arabe": "نهضرو",
+                "latin": "nhDrou",
+                "mot_id": "a1-01-hder",
+                "nature": "verbe",
+                "parties": [
+                  {
+                    "arabe": "ن",
+                    "latin": "n",
+                    "role": "prefixe"
+                  },
+                  {
+                    "arabe": "هضر",
+                    "latin": "hDr",
+                    "role": "radical"
+                  },
+                  {
+                    "arabe": "و",
+                    "latin": "ou",
+                    "role": "suffixe"
+                  }
+                ],
+                "glose": "parler, avec « nous »",
+                "francais_indices": [
+                  0
+                ]
+              },
+              {
+                "arabe": "مع",
+                "latin": "m3a",
+                "mot_id": "a1-02-m3a",
+                "nature": "preposition",
+                "glose": "avec",
+                "francais_indices": [
+                  1
+                ]
+              },
+              {
+                "arabe": "البلدية",
+                "latin": "lbaladiya",
+                "mot_id": "a2-33-baladiya",
+                "nature": "nom",
+                "parties": [
+                  {
+                    "arabe": "ال",
+                    "latin": "l",
+                    "nature": "article",
+                    "role": "article"
+                  },
+                  {
+                    "arabe": "بلدية",
+                    "latin": "baladiya",
+                    "role": "radical"
+                  }
+                ],
+                "glose": "la mairie",
+                "francais_indices": [
+                  2,
+                  3
+                ]
+              },
+              {
+                "arabe": "باش",
+                "latin": "bach",
+                "mot_id": "a2-20-bach",
+                "nature": "connecteur",
+                "glose": "pour, afin de",
+                "francais_indices": [
+                  4,
+                  5
+                ]
+              },
+              {
+                "arabe": "تجيب",
+                "latin": "tjib",
+                "mot_id": "a2-17-jab",
+                "nature": "verbe",
+                "parties": [
+                  {
+                    "arabe": "ت",
+                    "latin": "t",
+                    "role": "prefixe"
+                  },
+                  {
+                    "arabe": "جيب",
+                    "latin": "jib",
+                    "role": "radical"
+                  }
+                ],
+                "glose": "apporter, avec « tu »",
+                "francais_indices": [
+                  6,
+                  7
+                ]
+              },
+              {
+                "arabe": "بركاسة",
+                "latin": "berkasa",
+                "mot_id": "b1-54-berkasa",
+                "nature": "nom",
+                "glose": "benne",
+                "francais_indices": [
+                  10
+                ]
+              },
+              {
+                "arabe": "أخرى",
+                "latin": "ou5ra",
+                "mot_id": "a2-17-ou5ra",
+                "nature": "adjectif",
+                "glose": "autre, pour un nom féminin",
+                "francais_indices": [
+                  8,
+                  9
+                ]
+              }
+            ]
+          },
+          "suivant": "fin-ok"
+        },
+        {
+          "phrase": {
+            "arabe": "ما عرفتش. أنا عييت!",
+            "latin": "ma 3reftch. ana 3yit!",
+            "francais": "Je ne sais pas. Moi, je suis fatigué !",
+            "audio": null,
+            "segments": [
+              {
+                "arabe": "ما عرفتش",
+                "latin": "ma 3reftch",
+                "mot_id": "a1-10-3ref",
+                "nature": "verbe",
+                "glose": "je ne sais pas, je ne connais pas",
+                "francais_indices": [
+                  0,
+                  1,
+                  2,
+                  3
+                ]
+              },
+              {
+                "arabe": "أنا",
+                "latin": "ana",
+                "mot_id": "a1-01-ana",
+                "nature": "pronom",
+                "glose": "moi, je",
+                "francais_indices": [
+                  4
+                ]
+              },
+              {
+                "arabe": "عييت",
+                "latin": "3yit",
+                "mot_id": "a2-18-3yit",
+                "nature": "verbe",
+                "parties": [
+                  {
+                    "arabe": "عيي",
+                    "latin": "3yi",
+                    "role": "radical"
+                  },
+                  {
+                    "arabe": "ت",
+                    "latin": "t",
+                    "role": "suffixe"
+                  }
+                ],
+                "glose": "je suis fatigué",
+                "francais_indices": [
+                  5,
+                  6,
+                  7
+                ]
+              }
+            ]
+          },
+          "suivant": "fin-courte"
+        }
+      ],
+      "fin": null
+    },
+    {
+      "id": "fin-ok",
+      "personnage": "Le voisin",
+      "replique": {
+        "arabe": "فكرة مزيانة! و أنا غادي نجمع الزبل ديالي دابا.",
+        "latin": "fikra mezyana! w ana ghadi njme3 zzbel dyali daba.",
+        "francais": "Bonne idée ! Et moi, je vais ramasser mes ordures tout de suite.",
+        "audio": null,
+        "segments": [
+          {
+            "arabe": "فكرة",
+            "latin": "fikra",
+            "mot_id": "a1-15-fikra",
+            "nature": "nom",
+            "glose": "idée",
+            "francais_indices": [
+              1
+            ]
+          },
+          {
+            "arabe": "مزيانة",
+            "latin": "mezyana",
+            "mot_id": "a1-01-mezyan",
+            "nature": "adjectif",
+            "parties": [
+              {
+                "arabe": "مزيان",
+                "latin": "mezyan",
+                "role": "radical"
+              },
+              {
+                "arabe": "ة",
+                "latin": "a",
+                "role": "suffixe"
+              }
+            ],
+            "glose": "bonne",
+            "francais_indices": [
+              0
+            ]
+          },
+          {
+            "arabe": "و",
+            "latin": "w",
+            "mot_id": "a1-01-w",
+            "nature": "connecteur",
+            "glose": "et",
+            "francais_indices": [
+              2
+            ]
+          },
+          {
+            "arabe": "أنا",
+            "latin": "ana",
+            "mot_id": "a1-01-ana",
+            "nature": "pronom",
+            "glose": "moi, je",
+            "francais_indices": [
+              3
+            ]
+          },
+          {
+            "arabe": "غادي نجمع",
+            "latin": "ghadi njme3",
+            "mot_id": "a2-20-njme3",
+            "nature": "verbe",
+            "glose": "je vais ranger, faire les bagages",
+            "francais_indices": [
+              4,
+              5,
+              6
+            ]
+          },
+          {
+            "arabe": "الزبل",
+            "latin": "zzbel",
+            "mot_id": "b1-52-zbel",
+            "nature": "nom",
+            "parties": [
+              {
+                "arabe": "ال",
+                "latin": "z",
+                "nature": "article",
+                "role": "article"
+              },
+              {
+                "arabe": "زبل",
+                "latin": "zbel",
+                "role": "radical"
+              }
+            ],
+            "glose": "la poubelle, les ordures",
+            "francais_indices": [
+              8
+            ]
+          },
+          {
+            "arabe": "ديالي",
+            "latin": "dyali",
+            "mot_id": "a1-02-dyal",
+            "nature": "pronom",
+            "parties": [
+              {
+                "arabe": "ديال",
+                "latin": "dyal",
+                "role": "radical"
+              },
+              {
+                "arabe": "ي",
+                "latin": "i",
+                "role": "pronom"
+              }
+            ],
+            "glose": "à moi : mon, ma",
+            "francais_indices": [
+              7
+            ]
+          },
+          {
+            "arabe": "دابا",
+            "latin": "daba",
+            "mot_id": "a1-02-daba",
+            "nature": "adverbe",
+            "glose": "maintenant",
+            "francais_indices": [
+              9,
+              10,
+              11
+            ]
+          }
+        ]
+      },
+      "choix": [],
+      "fin": {
+        "type": "reussie",
+        "explication": "Tu as expliqué le problème sans insulter, puis proposé une solution commune."
+      }
+    },
+    {
+      "id": "fin-courte",
+      "personnage": "Le voisin",
+      "replique": {
+        "arabe": "إوا، دير اللي بغيتي. بسلامة!",
+        "latin": "iwa, dir lli bghiti. bslama!",
+        "francais": "Eh bien, fais ce que tu veux. Au revoir !",
+        "audio": null,
+        "segments": [
+          {
+            "arabe": "إوا",
+            "latin": "iwa",
+            "mot_id": "b1-39-iwa",
+            "nature": "expression",
+            "glose": "eh bien, alors",
+            "francais_indices": [
+              0,
+              1
+            ]
+          },
+          {
+            "arabe": "دير",
+            "latin": "dir",
+            "mot_id": "a1-01-dar",
+            "nature": "verbe",
+            "glose": "mets, fais",
+            "francais_indices": [
+              2
+            ]
+          },
+          {
+            "arabe": "اللي",
+            "latin": "lli",
+            "mot_id": null,
+            "nature": "connecteur",
+            "glose": "qui, que",
+            "francais_indices": [
+              3,
+              4
+            ]
+          },
+          {
+            "arabe": "بغيتي",
+            "latin": "bghiti",
+            "mot_id": "a1-03-bgha",
+            "nature": "verbe",
+            "parties": [
+              {
+                "arabe": "بغي",
+                "latin": "bghi",
+                "role": "radical"
+              },
+              {
+                "arabe": "تي",
+                "latin": "ti",
+                "role": "suffixe"
+              }
+            ],
+            "glose": "tu veux",
+            "francais_indices": [
+              5,
+              6
+            ]
+          },
+          {
+            "arabe": "بسلامة",
+            "latin": "bslama",
+            "mot_id": "a1-01-bslama",
+            "nature": "expression",
+            "glose": "au revoir",
+            "francais_indices": [
+              7,
+              8
+            ]
+          }
+        ]
+      },
+      "choix": [],
+      "fin": {
+        "type": "maladroite",
+        "explication": "Le sac est toujours dans la rue. Essaie : f blaSt ma tlou7ha hna…, ou nhDrou m3a lbaladiya."
+      }
+    }
+  ],
+  "source": {
+    "type": "modele",
+    "ref": null
+  },
+  "doute": null,
+  "review_status": "a_relire"
+}

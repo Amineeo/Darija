@@ -1,0 +1,107 @@
+from u53b import *
+F=u.fiche
+F('laisser-faire',["Laisser quelqu’un faire : 5elli, la personne, puis la forme courte. 5elli weldek yl3eb, « laisse ton fils jouer ».","La personne peut être un petit mot collé : 5ellini, « laisse-moi » ; 5ellih, « laisse-le » ; 5elliha, « laisse-la » ; 5ellihoum, « laisse-les ».","Le verbe suit la personne : 5ellini n9ra (moi), 5ellih y9ra (lui). Pour interdire : ma t5ellihch yl3eb, « ne le laisse pas jouer »."],
+ "5ellih yl3eb chwiya. || Laisse-le| jouer| un peu.",
+ "Le français garde l’infinitif : « laisse-le jouer ». En darija, le verbe change avec la personne : « laisse-le il-joue ».",[
+ "5elli weldek yl3eb. || Laisse| ton fils| jouer.",
+ "5ellini n9ra, 3afak. || Laisse-moi| étudier,| s’il te plaît.",
+ "5ellih yn3es, 3endou lmedrasa ghedda. || Laisse-le| dormir,| il a| école| demain.",
+ "ma_t5ellihch yl3eb b ttilifoun. || Ne le laisse pas| jouer| avec| le téléphone.",
+ "5ellini n3ellmek. || Laisse-moi| t’apprendre.",
+ "baba ma_5ellanich n5rej lbare7. || Mon père| ne m’a pas laissé| sortir| hier.",
+ "5ellitou ychre7 liya. || Je l’ai laissé|2 m’|1expliquer.",
+ "ma_ghadich n5ellih ykdeb 3liya. ||0,1 Je ne le laisserai pas|3 me |2mentir.",
+ "5ellihoum yle3bou f lbit. || Laisse-les| jouer| dans| la chambre.",
+ "3lach ma_t5ellihach t9ra? || Pourquoi| ne pas la laisser| étudier ?",
+ "wach t5ellini nchouf defterek? || Est-ce que| tu me laisses| voir| ton cahier ?",
+ "5elliw ddrari yne3sou! || Laissez| les enfants| dormir !"],
+ "5ellih kayl3eb. || Laisse-le| jouer.","Après 5elli, la forme courte, sans kay- : yl3eb.",
+ "Seul, 5elli veut aussi dire « garder » ou « laisser quelque part » : 5ellit Tabliyti f lkar, « j’ai laissé ma blouse dans le car ».",[
+ ('temps',"5ellini kan9ra","Forme courte : 5ellini n9ra."),
+ ('personne',"5ellih n9ra, pour « laisse-le étudier »","Le verbe suit la personne : 5ellih y9ra."),
+ ('negation',"ma 5ellihch yl3eb, pour « ne le laisse pas jouer »","Pour un ordre négatif, il faut t- : ma t5ellihch.")])
+F('pour-que',["Dire le but : bach et la forme courte. kan9ra bach nnje7, « j’étudie pour réussir ».","La personne peut changer : bouchra dart swaye3 l weldha bach ynje7, « … pour qu’il réussisse ». C’est toujours bach.","Pour ne pas : bach ma…ch. kteb bach ma tnsach, « écris pour ne pas oublier »."],
+ "3awen weldek bach ynje7. || Aide| ton fils| pour qu’|3 il réussisse.",
+ "Le français a « pour » et « pour que », avec le subjonctif. Le darija emploie bach dans les deux cas, et le verbe dit de qui on parle.",[
+ "3awen weldek bach ynje7. || Aide| ton fils| pour qu’|3 il réussisse.",
+ "kan7feD dders koul_nhar bach nnje7. || J’apprends par cœur| la leçon| chaque jour| pour| réussir.",
+ "kteb had lkelma f ddefter bach ma_tnsach. || Écris| ce| mot| dans| le cahier| pour| ne pas oublier.",
+ "n3es bekri bach ma_tt3eTTelch 3la lkar. || Dors| tôt| pour| ne pas être en retard| pour| le car.",
+ "ghadi_n3awed dders bach yfhem koulchi. || Je vais répéter| la leçon| pour que|4 tout le monde |3comprenne.",
+ "3Taha ja2iza bach yferre7ha. || Il lui a donné| une récompense| pour| la rendre contente.",
+ "bach ydir lisans, 5aSSou lbak. || Pour| faire| une licence,| il lui faut| le bac.",
+ "3ellemni ddarija bach nhDer m3a nnas. || Apprends-moi| la darija| pour que| je parle| avec| les gens.",
+ "9ra mezyan bach tstafed. || Étudie| bien| pour| en tirer profit.",
+ "ma_t3a9ebch weldek bach yfhem, chre7 lih! || Ne punis pas| ton fils| pour qu’|3 il comprenne,| explique|5 -lui !",
+ "dar swaye3 bach ma_ys9eTch. || Il a pris| des cours particuliers| pour| ne pas échouer.",
+ "goul liya chnou n7feD bach nkoun wajed. || Dis|1 -moi| quoi| apprendre par cœur| pour| être| prêt."],
+ "kan9ra bach kannje7. || J’étudie| pour| réussir.","Après bach, la forme courte, sans kan- : nnje7.",
+ "Avec un nom ou un pronom, « pour » se dit l : had lktab l weldi, « ce livre est pour mon fils ». Dans le sens de « pour », bach va avec un verbe.",[
+ ('temps',"bach kaynje7","Forme courte : bach ynje7."),
+ ('negation',"bach machi tensa","La négation entoure le verbe : bach ma tnsach."),
+ ('vocabulaire',"had lktab bach weldi","Devant une personne : l weldi.")])
+F('dire-age',["Demander l’âge : ch7al f 3mrek?, mot à mot « combien dans ta vie ? ». Pour lui : f 3mrou ; pour elle : f 3mrha.","Répondre avec 3end : 3endi tlatin 3am, « j’ai trente ans ». Ou avec f 3mri : f 3mri tlatin 3am.","De trois à dix, le mot est au pluriel, snin : 5ems snin, seb3 snin. Après dix, il est au singulier, 3am : 3echrin 3am. Deux ans : 3amayn."],
+ "ch7al f_3mrou? 3endou seb3_snin. || Quel âge| a-t-il ?| Il a| sept ans.",
+ "Le français demande « quel âge ? » ; le darija demande « combien ? ». Et il compte avec deux mots : snin jusqu’à dix, 3am ensuite.",[
+ "ch7al f_3mrek? || Quel âge| as-tu ?",
+ "3endi 3echrin 3am. || J’ai| vingt| ans.",
+ "weldi 3endou seb3_snin. || Mon fils| a| sept ans.",
+ "ch7al f_3mrha, bentek? || Quel âge| a-t-elle,| ta fille ?",
+ "3endha 5ems_snin, ba9a f rrawD. || Elle a| cinq ans,| elle est encore| à| la maternelle.",
+ "9rib ykemmel tmen_snin. || Il va bientôt| avoir| huit ans.",
+ "melli kan 3endi 3echr_snin, kount DaSer. || Quand|1,2 j’avais| dix ans,| j’étais| turbulent.",
+ "d5el l lmedrasa f_3mrou sett_snin. || Il est entré| à| l’école| à| six ans.",
+ "7na 9edd_9edd, f_3mrna tlatin 3am. || Nous,| nous avons le même âge :| nous avons| trente| ans.",
+ "weldha SSghir 3endou 3amayn. || Son |1petit |0fils| a| deux ans.",
+ "chkoun kber, nta wella 5ouk? || Qui| est le plus âgé,| toi| ou| ton frère ?",
+ "ba9i Sghir, 3endou ghir telt_snin. || Il est encore| petit,| il a| seulement| trois ans."],
+ "3endi 3echrin snin. || J’ai| vingt| ans.","Après dix, le singulier : 3echrin 3am.",
+ "De 11 à 19, on entend un petit son de plus avant 3am : 7Dacher 3am, « onze ans » ; tmenTacher 3am, « dix-huit ans ».",[
+ ('vocabulaire',"ana 3echrin 3am","On n’« est » pas un âge, on l’a : 3endi 3echrin 3am."),
+ ('accord',"seb3 3am","De trois à dix : snin. seb3 snin."),
+ ('vocabulaire',"achmen 3mer 3endek?","La question se fait avec ch7al : ch7al f 3mrek?")])
+u.dialogue("Un âne à lunettes","À Marrakech, un après-midi. Bouchra, la voisine d’Adam, est au travail. Il va chercher son fils Ilyas à l’école.",[
+ "Adam : salam! ana adam, jar bouchra. jit 3la ilyas. || Bonjour !| Je| suis Adam,| le voisin| de Bouchra.| Je viens| pour| Ilyas.",
+ "La maîtresse : mer7ba! galt_liya bouchra. ilyas ba9i kayjme3 defterou. || Bienvenue !|2 Bouchra |1me l’a dit.| Ilyas| est encore| en train de ranger| son cahier.",
+ "Adam : ch7al f_3mrou? seb3_snin, yak? || Quel âge| a-t-il ?| Sept ans,| n’est-ce pas ?",
+ "La maîtresse : iyeh, w 9rib ykemmel tmen_snin. || Oui,| et| il va bientôt| avoir| huit ans.",
+ "Adam : w kidayr f l9raya? moujtahid? || Et| comment est-il| à| l’école ?| Il est studieux ?",
+ "La maîtresse : moujtahid f l7sab{le_calcul}, walakin chwiya DaSer: lbare7 rsem 7mar f SSebboura! || Studieux| en| calcul,| mais| un peu| turbulent :| hier,| il a dessiné| un âne| au| tableau !",
+ "Adam : 7mar? w wach 3a9ebtih? || Un âne ?| Et| est-ce que| tu l’as puni ?",
+ "La maîtresse : ana ma_kan3a9ebch. 5ellitou ychre7 liya, w gal: « hada baba f SSba7! » || Moi,| je ne punis pas.| Je l’ai laissé|4 m’|3expliquer,| et| il a dit :| « C’est| papa,| le|10 matin ! »",
+ "Adam : hhhh! w 9ra dders dyalou? || Ha ha ha !| Et| il a étudié|4 sa |3leçon ?",
+ "La maîtresse : mazal. 5aSSou y7feD had SSaf7a bach ynje7 f lferD dyal ghedda. || Pas encore.| Il doit| apprendre par cœur| cette| page| pour| réussir| au|8 contrôle| de| demain.",
+ "Adam : wa5a, ghadi_n3awnou. ilyas, yallah! fin Tabliytek? || D’accord,| je vais l’aider.| Ilyas,| on y va !| Où| est ta blouse ?",
+ "Ilyas : 3emmi adam! 5ellitha f lkar, bach ma_nnsahach f l9ism! || Tonton| Adam !| Je l’ai laissée| dans| le car,| pour| ne pas l’oublier| en| classe !",
+ "Adam : fikra… dkiya. w chnou t3ellemti lyoum? || Une idée…| intelligente.| Et| qu’est-ce que| tu as appris| aujourd’hui ?",
+ "Ilyas : lmou3ellima 3ellmatna nketbou « 7mar ». 5ellini n3ellmek! || La maîtresse| nous a appris| à écrire| « âne ».| Laisse-moi| t’apprendre !",
+ "Adam : 3ellemni, 3afak! ana ba9i f rrawD dyal l3arbiya. || Apprends-moi,| s’il te plaît !| Moi,| je suis encore| à| la maternelle| de| l’arabe.",
+ "Bouchra : hani_jit! choukran, a adam. wach ilyas kan mrebbi? || Me voilà !| Merci,|2,3 Adam.| Est-ce qu’|5 Ilyas| a été| sage ?",
+ "Adam : bezzaf! rebbitih mezyan. ghir… choufi had SSaf7a. || Très sage !| Tu l’as |2bien |1élevé.| Seulement…| regarde| cette| page.",
+ "Bouchra : nari! 7mar b nnDaDer? ilyas, wach hada bbak? || Oh non !| Un âne| avec| des lunettes ?| Ilyas,| est-ce que| c’est| ton père ?",
+ "Ilyas : la, a mama! baba ma_3endouch nnDaDer. hada 3emmi adam! || Mais non,|1,2 maman !| Papa| n’a pas| de lunettes.| C’est| tonton| Adam !",
+ "Adam : hhhh! llah_y5elli_lik had lfennan, a bouchra! || Ha ha ha !| Que Dieu te garde| cet| artiste,|4,5 Bouchra !"],[
+ ("Que fait la maîtresse après le dessin au tableau ?",["Elle punit Ilyas","Elle le laisse expliquer","Elle appelle son père"],1,"ana ma kan3a9ebch. 5ellitou ychre7 liya."),
+ ("Pourquoi Ilyas a-t-il laissé sa blouse dans le car ?",["Pour ne pas l’oublier en classe","Parce qu’elle est trop petite","Parce que le car était en retard"],0,"5ellitha f lkar, bach ma nnsahach f l9ism!"),
+ ("Qui est l’âne à lunettes ?",["Le père d’Ilyas","La maîtresse","Adam"],2,"baba ma 3endouch nnDaDer. hada 3emmi adam!")])
+u.texte("La voiture du bac",[
+ "youssef kay9ra f llisi, w had l3am 3endou lbak. || Youssef| étudie| au| lycée,| et| cette| année,| il passe| le bac.",
+ "bbah gal_lih: « ila nje7ti, ghadi_nchri lik Toumoubil! » || Son père| lui a dit :| « Si| tu réussis,| je vais |5t’|4acheter| une voiture ! »",
+ "youssef dar swaye3 f lfransawiya, w b9a kay7feD llil w nnhar. || Youssef| a pris| des cours particuliers| de| français,| et| il a continué| à apprendre par cœur| nuit| et| jour.",
+ "mou katgoul koul_lila: « 5ellih yn3es chwiya! » || Sa mère| dit| chaque nuit :| « Laisse-le| dormir| un peu ! »",
+ "f lle5er, youssef nje7 b nou9Ta mezyana. ||0,1 Finalement,| Youssef| a réussi| avec| une |6bonne |5note.",
+ "bbah fre7 bezzaf, w 3Tah kadou bach yferr7ou. || Son père| a été |2très |1content,| et| il lui a donné| un cadeau| pour| lui faire plaisir.",
+ "youssef 7ell lkadou, w l9a Toumoubil 7emra… || Youssef| a ouvert| le cadeau,| et| il a trouvé| une voiture| rouge…",
+ "Sghira b7al gouma! || Petite| comme| une gomme !"],[
+ ("Que promet le père ?",["Une voiture si Youssef réussit","Un voyage après le bac","Des cours de conduite"],0,"ila nje7ti, ghadi nchri lik Toumoubil!"),
+ ("Que veut la mère, chaque nuit ?",["Que Youssef apprenne encore","Que Youssef sorte avec ses amis","Que Youssef dorme un peu"],2,"5ellih yn3es chwiya!"),
+ ("Quelle est la surprise ?",["La voiture est en panne","La voiture est un jouet","Il n’y a pas de cadeau"],1,"Sghira b7al gouma!")])
+u.situation("Rendez-vous avec la maîtresse","Ton fils a raté un contrôle, et la maîtresse veut te parler. Comprends le problème, et propose une solution.","La maîtresse",[
+ ('debut',"salam! weldek dki, walakin s9eT f lferD. || Bonjour !| Ton fils| est intelligent,| mais| il a raté|5,6 le contrôle.",[("salam! wach yemken_lik tchre7i liya lmouchkil? || Bonjour !| Est-ce que| tu pourrais|4 m’|3expliquer| le problème ?",'aide'),("s9eT? ghadi_n3a9bou daba! || Il a raté ?| Je vais le punir| tout de suite !",'punir')],None),
+ ('punir',"la, 3afak. l3ou9ouba ma_ghadich t3awnou. || Non,| s’il te plaît.| La punition|3,4 ne va pas l’aider.",[("3endek_l7e99. chnou lmouchkil? || Tu as raison.| Quel est| le problème ?",'aide'),("ana n3a9bou, w Safi! || Moi,| je le punis,| et| c’est tout !",'fin-courte')],None),
+ ('aide',"kan ghayeb jouj_merrat, w ma_7feDch dders. ||0,1 Il a été absent| deux fois,| et| il n’a pas appris| la leçon.",[("ghadi_n3awnou f ddar, bach yfhem mezyan. || Je vais l’aider| à| la maison,| pour qu’|4 il comprenne| bien.",'suite'),("ma_fhemtch. chnou 5aSSou y7feD? || Je n’ai pas compris.| Que| doit-il| apprendre par cœur ?",'suite')],None),
+ ('suite',"5aSSou y7feD jouj Saf7at. w ttilifoun? kayl3eb bih bezzaf! || Il doit| apprendre par cœur| deux| pages.| Et| le téléphone ?| Il joue |8beaucoup |7avec !",[("ma_ghadich n5ellih yl3eb bih 9bel_ma y7feD. ||0,1 Je ne le laisserai pas| jouer| avec| avant| d’avoir appris.",'fin-ok'),("ttilifoun dyalou, machi dyali! || Le téléphone| est à lui,| pas| à moi !",'fin-courte')],None),
+ ('fin-ok',"mezyan bezzaf! llah_y5elli_lik weldek. ||1 Très |0bien !| Que Dieu te garde| ton fils.",[],('reussie',"Tu as écouté, puis proposé une solution claire. La maîtresse est contente.")),
+ ('fin-courte',"iwa… Safi. bslama. || Eh bien…| d’accord.| Au revoir.",[],('maladroite',"La discussion s’arrête là, et le problème reste. Essaie : ghadi n3awnou…, ou ma ghadich n5ellih…"))])
+u.unite([('Adam',"l’apprenant, qui rend service à sa voisine"),('Bouchra',"sa voisine, la mère d’Ilyas"),('Ilyas',"sept ans, bon en calcul et en dessin"),('La maîtresse',"l’institutrice d’Ilyas")],"À l’école",
+ "Beaucoup d’enfants marocains commencent par la maternelle, rrawD, ou par lmsid, l’école coranique du quartier, où l’on apprend à écrire et à réciter. Ensuite viennent six ans de primaire, trois ans de collège et trois ans de lycée, jusqu’au bac. En classe, on passe de l’arabe au français, et maintenant aussi à l’amazighe et à l’anglais. Avant les examens, les cours particuliers, swaye3, sont très répandus, et ils pèsent sur le budget des familles. Quand tu parles à des parents de leurs enfants, une phrase leur fera toujours plaisir : llah y5elli lik wladek, « que Dieu te garde tes enfants ».")
