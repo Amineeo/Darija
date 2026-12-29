@@ -479,7 +479,7 @@
       {
         "arabe": "كون كان كيسمع ليا، كان غادي ينجح.",
         "latin": "koun kan kaysme3 liya, kan ghadi ynje7.",
-        "francais": "S’il écoutait mes conseils, il réussirait.",
+        "francais": "S’il m’écoutait, il réussirait.",
         "audio": null,
         "segments": [
           {
@@ -507,7 +507,8 @@
             "glose": "il était",
             "francais_indices": [
               1,
-              2
+              2,
+              3
             ]
           },
           {
@@ -530,7 +531,8 @@
             "glose": "il écoute",
             "francais_indices": [
               1,
-              2
+              2,
+              3
             ]
           },
           {
@@ -554,8 +556,9 @@
             ],
             "glose": "à moi, me",
             "francais_indices": [
-              3,
-              4
+              1,
+              2,
+              3
             ]
           },
           {
@@ -565,8 +568,8 @@
             "nature": "expression",
             "glose": "il allait",
             "francais_indices": [
-              5,
-              6
+              4,
+              5
             ]
           },
           {
@@ -588,8 +591,8 @@
             ],
             "glose": "réussir, avec « il »",
             "francais_indices": [
-              5,
-              6
+              4,
+              5
             ]
           }
         ],
@@ -602,8 +605,8 @@
         "review_status": "a_relire"
       },
       {
-        "arabe": "كون كان التمن رخيص، كون شريتها.",
-        "latin": "koun kan ttaman r5iS, koun chritha.",
+        "arabe": "كون كان التمن رخيص، كون شريتو.",
+        "latin": "koun kan ttaman r5iS, koun chritou.",
         "francais": "Si le prix était bas, je l’achèterais.",
         "audio": null,
         "segments": [
@@ -680,29 +683,11 @@
             ]
           },
           {
-            "arabe": "شريتها",
-            "latin": "chritha",
+            "arabe": "شريتو",
+            "latin": "chritou",
             "mot_id": "a1-04-chra",
             "nature": "verbe",
-            "parties": [
-              {
-                "arabe": "شري",
-                "latin": "chri",
-                "role": "radical"
-              },
-              {
-                "arabe": "ت",
-                "latin": "t",
-                "role": "suffixe"
-              },
-              {
-                "arabe": "ها",
-                "latin": "ha",
-                "nature": "pronom",
-                "role": "pronom"
-              }
-            ],
-            "glose": "je l’ai achetée",
+            "glose": "je l’ai acheté",
             "francais_indices": [
               5,
               6,
@@ -818,8 +803,8 @@
         "review_status": "a_relire"
       },
       {
-        "arabe": "شنو غادي تدير كون ربحتي مليون؟",
-        "latin": "chnou ghadi tdir koun rbe7ti melyoun?",
+        "arabe": "شنو كنتي غادي تدير كون ربحتي مليون؟",
+        "latin": "chnou kounti ghadi tdir koun rbe7ti melyoun?",
         "francais": "Que ferais-tu si tu gagnais un million ?",
         "audio": null,
         "segments": [
@@ -834,11 +819,21 @@
             ]
           },
           {
-            "arabe": "غادي تدير",
-            "latin": "ghadi tdir",
+            "arabe": "كنتي غادي",
+            "latin": "kounti ghadi",
+            "mot_id": "b2-64-kount-ghadi",
+            "nature": "expression",
+            "glose": "tu allais",
+            "francais_indices": [
+              1
+            ]
+          },
+          {
+            "arabe": "تدير",
+            "latin": "tdir",
             "mot_id": "a1-01-dar",
             "nature": "verbe",
-            "glose": "faire, futur, avec « tu »",
+            "glose": "faire, avec « tu »",
             "francais_indices": [
               1
             ]
@@ -1483,7 +1478,7 @@
       },
       "explication": "Tu n’es pas à sa place : c’est imaginaire. Dis koun, pas ila."
     },
-    "exception": "koun a deux autres emplois : l’ordre « sois », koun hani, et koun ghir, « si seulement ». Au Maroc, beaucoup de gens disent kon.",
+    "exception": "Pour un état en cours, on entend aussi koun ana na3es, « je dormirais », sans verbe au passé. koun a deux autres emplois : l’ordre « sois », koun hani, et koun ghir, « si seulement ». Au Maroc, beaucoup de gens disent kon.",
     "erreurs_probables": [
       {
         "nature": "temps",
@@ -1514,7 +1509,7 @@
     "regle": [
       "koun ghir et le passé : un regret, ou un souhait qui ne se réalise pas. koun ghir skett, « si seulement je m’étais tu ».",
       "kantmenna koun dit la même chose, plus calmement : kantmenna koun kounti hna, « j’aimerais que tu sois ici ».",
-      "Avec ma krehtch, koun fait un regret poli : ma krehtch koun mchit, « j’aurais bien aimé y aller »."
+      "Avec ma krehtch, koun fait un regret ou un souhait poli : ma krehtch koun mchit, « j’aurais bien aimé y aller »."
     ],
     "schema": {
       "arabe": "كون غير سكتت!",
@@ -2401,7 +2396,7 @@
       {
         "nature": "temps",
         "erreur": "koun ghir tji, pour « si seulement tu étais venu »",
-        "explication": "Le regret veut le passé : koun ghir jiti."
+        "explication": "Pour un regret, le passé : koun ghir jiti. koun ghir tji dit un souhait encore possible."
       },
       {
         "nature": "vocabulaire",
@@ -3499,8 +3494,8 @@
       },
       {
         "nature": "vocabulaire",
-        "erreur": "ana 9ne3t, pour « je suis convaincu »",
-        "explication": "9ne3t : j’ai convaincu quelqu’un. Pour toi-même : ana m9tane3."
+        "erreur": "9ne3t, pour « je suis convaincu »",
+        "explication": "9ne3t est ambigu : « j’ai convaincu », ou « je me suis contenté ». Dis : ana m9tane3."
       }
     ],
     "source": {

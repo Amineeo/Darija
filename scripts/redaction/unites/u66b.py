@@ -1,7 +1,7 @@
 from u66a import *
 M=u.mot
 D='sentences.csv:'
-M('3e9d','عقد','3e9d','3a9d,l3e9d,l3a9d,3eqd',['contrat'],'nom',"9ra l3e9d mezyan! || Lis| le contrat| bien !",D+'5345','m',note="Mot soigné ; à l’oral, on dit aussi kounTra. Pluriel 3ou9oud.",assoc='a2-27-kountra a2-33-3e9d-lizdiyad')
+M('3e9d','عقد','3e9d','3a9d,l3e9d,l3a9d,3eqd',['contrat'],'nom',"9ra l3e9d mezyan! || Lis|2 bien |1le contrat !",D+'5345','m',note="Mot soigné ; à l’oral, on dit aussi kounTra. Pluriel 3ou9oud.",assoc='a2-27-kountra a2-33-3e9d-lizdiyad')
 M('saf9a','صفقة','Saf9a','saf9a,safqa,saf9aa',['affaire, marché (conclu)'],'nom',"hadi Saf9a mezyana. || C’est|2 une bonne |1affaire.",D+'6149','f',assoc='a2-28-choughl')
 M('chrik','شريك','chrik','charik,chrrik,cherik',['associé, partenaire'],'nom',"yassin houwa chriki. || Yassine| est| mon associé.",D+'5860','m',note="Au féminin : chrika.",assoc='a2-26-charika')
 M('5esm','خصم','5eSm','5esm,khesm,5asm',['remise, rabais'],'nom',"wach kayn chi 5eSm? || Est-ce qu’| il y a| une| remise ?",D+'11520','m',note="Aussi courant : ta5fiD, ou ne99eS chwiya, « baisse un peu ».",assoc='b1-45-ta5fid')
@@ -14,7 +14,7 @@ M('niha2iyan','نهائياً','niha2iyan','nihaiyan,niha2iyane,nihaian',['pas d
 M('a5ir-kelma','آخر كلمة','a5ir kelma','akhir kelma,a5ir klma,akher kelma',['dernier mot, dernière offre'],'expression',"tlatin, a5ir_kelma! || Trente,| c’est mon dernier mot !",D+'4385','f',assoc='a2-19-a5ir-taman')
 M('kima-m9errer','كيما مقرّر','kima m9errer','kima m9arrar,kima mo9arar,kima kan m9errer',['comme prévu'],'expression',"nbdaw ghedda, kima_m9errer. || Nous commençons| demain,| comme prévu.",D+'3755',note="Au passé : kima kan m9errer.",assoc='b1-38-kima')
 M('bi3-w-chra','بيع وشرا','bi3 w chra','bi3 ou chra,lbi3 w chra,be3 w chra',['commerce, achat et vente'],'expression',"l7sen kayfhem f lbi3_w_chchra. || Lahcen| s’y connaît| en| commerce.",D+'10499','m',assoc='a2-19-ba3 a1-04-chra')
-M('nwafe9','نوافق','nwafe9','nwafa9,nwafeq,nwafe9e',['accepter (avec « je »)'],'verbe',"bch7al bghiti bach twafe9? || Combien| veux-tu| pour| accepter ?",D+'3396',note="Passé : wafe9t, « j’ai accepté ».",assoc='b2-63-mwafe9')
+M('nwafe9','نوافق','nwafe9','nwafa9,nwafeq,nwafe9e',['accepter (avec « je »)'],'verbe',"bch7al bghiti bach twafe9? || Combien| veux-tu| pour| accepter ?",D+'3396',note="S’emploie après un autre mot : bghit nwafe9, wach nwafe9. Seul, pour dire oui : mwafe9, et mwaf9a pour une femme. Passé : wafe9t, « j’ai accepté ».",assoc='b2-63-mwafe9')
 M('chart','شرط','charT','chart,cherT,shart',['condition'],'nom',"3endi wa7ed chcharT. || J’ai| une| condition.",'words:charT','m',note="Pluriel chrouT. b charT : à condition que.",assoc='b2-64-ghir-ila')
 M('te3wid','تعويض','te3wiD','te3wid,ta3wid,t3wid',['dédommagement, compensation'],'nom',"ila 5esrat, 3Tini te3wiD. || Si| elle s’abîme,| donne-moi| un dédommagement.",'words:t3wiD','m',note="Mot soigné, celui des contrats et des assurances.",assoc='b1-55-lasourans')
 M('zayed','زايد','zayed','zayd,zaid,zayedd',['en plus, supplémentaire'],'adjectif',"wach kayna chi blaSa zayda? || Est-ce qu’| il y a| une| place| en plus ?",D+'273',note="Il s’accorde : zayda, zaydin.",assoc='a2-17-zid')

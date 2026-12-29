@@ -8,8 +8,8 @@
       "id": "debut",
       "personnage": "Soumiya",
       "replique": {
-        "arabe": "عجبوني الحلوات ديالك! بغيت عشرين كل نهار. ب عشرة درهم ل الواحد؟",
-        "latin": "3ejbouni l7elwat dyalek! bghit 3echrin koul nhar. b 3echra derhem l lwa7ed?",
+        "arabe": "عجبوني الحلوات ديالك! بغيت عشرين كل نهار. ب عشرة دراهم ل الوحدة؟",
+        "latin": "3ejbouni l7elwat dyalek! bghit 3echrin koul nhar. b 3echra drahem l lwe7da?",
         "francais": "Ils m’ont plu, tes gâteaux ! J’en veux vingt chaque jour. À dix dirhams pièce ?",
         "audio": null,
         "segments": [
@@ -151,11 +151,11 @@
             ]
           },
           {
-            "arabe": "درهم",
-            "latin": "derhem",
+            "arabe": "دراهم",
+            "latin": "drahem",
             "mot_id": "a1-03-derhem",
             "nature": "nom",
-            "glose": "dirham",
+            "glose": "dirhams",
             "francais_indices": [
               14
             ]
@@ -171,11 +171,23 @@
             ]
           },
           {
-            "arabe": "الواحد",
-            "latin": "lwa7ed",
-            "mot_id": null,
+            "arabe": "الوحدة",
+            "latin": "lwe7da",
+            "mot_id": "a1-06-lwe7da",
             "nature": "nombre",
-            "glose": "l’unité, pièce",
+            "parties": [
+              {
+                "arabe": "ال",
+                "latin": "l",
+                "role": "article"
+              },
+              {
+                "arabe": "وحدة",
+                "latin": "we7da",
+                "role": "radical"
+              }
+            ],
+            "glose": "une heure",
             "francais_indices": [
               15
             ]
@@ -375,9 +387,9 @@
       "choix": [
         {
           "phrase": {
-            "arabe": "خمسطاش درهم، آخر كلمة.",
-            "latin": "5emsTach derhem, a5ir kelma.",
-            "francais": "Quinze dirhams, c’est mon dernier mot.",
+            "arabe": "خمسطاش، آخر كلمة.",
+            "latin": "5emsTach, a5ir kelma.",
+            "francais": "Quinze, c’est mon dernier mot.",
             "audio": null,
             "segments": [
               {
@@ -391,27 +403,17 @@
                 ]
               },
               {
-                "arabe": "درهم",
-                "latin": "derhem",
-                "mot_id": "a1-03-derhem",
-                "nature": "nom",
-                "glose": "dirham",
-                "francais_indices": [
-                  1
-                ]
-              },
-              {
                 "arabe": "آخر كلمة",
                 "latin": "a5ir kelma",
                 "mot_id": "b2-66-a5ir-kelma",
                 "nature": "expression",
                 "glose": "dernier mot",
                 "francais_indices": [
+                  1,
                   2,
                   3,
                   4,
-                  5,
-                  6
+                  5
                 ]
               }
             ]
@@ -456,9 +458,9 @@
       "id": "prix",
       "personnage": "Soumiya",
       "replique": {
-        "arabe": "إوا، طناش درهم. موافق؟",
-        "latin": "iwa, Tnach derhem. mwafe9?",
-        "francais": "Bon, douze dirhams. D’accord ?",
+        "arabe": "إوا، طناش. موافق؟",
+        "latin": "iwa, Tnach. mwafe9?",
+        "francais": "Bon, douze. D’accord ?",
         "audio": null,
         "segments": [
           {
@@ -482,24 +484,14 @@
             ]
           },
           {
-            "arabe": "درهم",
-            "latin": "derhem",
-            "mot_id": "a1-03-derhem",
-            "nature": "nom",
-            "glose": "dirham",
-            "francais_indices": [
-              2
-            ]
-          },
-          {
             "arabe": "موافق",
             "latin": "mwafe9",
             "mot_id": "b2-63-mwafe9",
             "nature": "adjectif",
             "glose": "d’accord, qui accepte",
             "francais_indices": [
-              3,
-              4
+              2,
+              3
             ]
           }
         ]
@@ -507,32 +499,22 @@
       "choix": [
         {
           "phrase": {
-            "arabe": "نوافق، ب شرط نص الفلوس يكون مدفوع دابا.",
-            "latin": "nwafe9, b charT neSS lflous ykoun medfou3 daba.",
-            "francais": "J’accepte, à condition que la moitié de l’argent soit payée maintenant.",
+            "arabe": "موافق، ب شرط نص الفلوس يكون مدفوع دابا.",
+            "latin": "mwafe9, b charT neSS lflous ykoun medfou3 daba.",
+            "francais": "Je suis d’accord, à condition que la moitié de l’argent soit payée maintenant.",
             "audio": null,
             "segments": [
               {
-                "arabe": "نوافق",
-                "latin": "nwafe9",
-                "mot_id": "b2-66-nwafe9",
-                "nature": "verbe",
-                "parties": [
-                  {
-                    "latin": "n",
-                    "arabe": "ن",
-                    "role": "prefixe"
-                  },
-                  {
-                    "latin": "wafe9",
-                    "arabe": "وافق",
-                    "role": "radical"
-                  }
-                ],
-                "glose": "accepter, avec « je »",
+                "arabe": "موافق",
+                "latin": "mwafe9",
+                "mot_id": "b2-63-mwafe9",
+                "nature": "adjectif",
+                "glose": "d’accord, qui accepte",
                 "francais_indices": [
                   0,
-                  1
+                  1,
+                  2,
+                  3
                 ]
               },
               {
@@ -542,8 +524,8 @@
                 "nature": "connecteur",
                 "glose": "à condition que",
                 "francais_indices": [
-                  2,
-                  3
+                  4,
+                  5
                 ]
               },
               {
@@ -553,9 +535,9 @@
                 "nature": "nom",
                 "glose": "demi, moitié",
                 "francais_indices": [
-                  4,
-                  5,
-                  6
+                  6,
+                  7,
+                  8
                 ]
               },
               {
@@ -577,9 +559,9 @@
                 ],
                 "glose": "l’argent",
                 "francais_indices": [
-                  7,
-                  8,
-                  9
+                  9,
+                  10,
+                  11
                 ]
               },
               {
@@ -589,7 +571,7 @@
                 "nature": "verbe",
                 "glose": "être, avec « il »",
                 "francais_indices": [
-                  10
+                  12
                 ]
               },
               {
@@ -599,7 +581,7 @@
                 "nature": "adjectif",
                 "glose": "payé",
                 "francais_indices": [
-                  11
+                  13
                 ]
               },
               {
@@ -609,7 +591,7 @@
                 "nature": "adverbe",
                 "glose": "maintenant",
                 "francais_indices": [
-                  12
+                  14
                 ]
               }
             ]
@@ -1601,7 +1583,7 @@
       "choix": [],
       "fin": {
         "type": "maladroite",
-        "explication": "Pour négocier, propose un chiffre : 5emsTach derhem, a5ir kelma."
+        "explication": "Pour négocier, propose un chiffre : 5emsTach, a5ir kelma."
       }
     }
   ],

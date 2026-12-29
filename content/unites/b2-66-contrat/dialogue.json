@@ -4,8 +4,8 @@
   "contexte": "Soumiya dirige l’hôtel voisin. Elle veut trente petits-déjeuners chaque matin, et elle apporte un contrat au café de Lahcen. Adam et Yassine écoutent.",
   "repliques": [
     {
-      "arabe": "السلام، أ سي الحسن. هادا العقد: تلاتين فطور كل الصباح، ل مدّة ديال عام.",
-      "latin": "ssalam, a si l7sen. hada l3e9d: tlatin fTour koul SSba7, l moudda dyal 3am.",
+      "arabe": "السلام، أ سي الحسن. هادا العقد: تلاتين فطور كل صباح، ل مدّة ديال عام.",
+      "latin": "ssalam, a si l7sen. hada l3e9d: tlatin fTour koul Sba7, l moudda dyal 3am.",
       "francais": "Bonjour, monsieur Lahcen. Voici le contrat : trente petits-déjeuners chaque matin, pour une durée d’un an.",
       "audio": null,
       "segments": [
@@ -117,23 +117,11 @@
           ]
         },
         {
-          "arabe": "الصباح",
-          "latin": "SSba7",
+          "arabe": "صباح",
+          "latin": "Sba7",
           "mot_id": "a1-06-sba7",
           "nature": "nom",
-          "parties": [
-            {
-              "arabe": "ال",
-              "latin": "S",
-              "role": "article"
-            },
-            {
-              "arabe": "صباح",
-              "latin": "Sba7",
-              "role": "radical"
-            }
-          ],
-          "glose": "le matin",
+          "glose": "matin",
           "francais_indices": [
             9
           ]
@@ -526,9 +514,9 @@
       "personnage": "Lahcen"
     },
     {
-      "arabe": "بشوية، أ عمي الحسن! العقد باش نتفاوضو عليه.",
-      "latin": "bchwiya, a 3emmi l7sen! l3e9d bach ntfawDou 3lih.",
-      "francais": "Doucement, monsieur Lahcen ! Un contrat, c’est fait pour qu’on le négocie.",
+      "arabe": "بشوية، أ عمي الحسن! العقد، خاصّنا نتفاوضو عليه!",
+      "latin": "bchwiya, a 3emmi l7sen! l3e9d, 5aSSna ntfawDou 3lih!",
+      "francais": "Doucement, monsieur Lahcen ! Un contrat, il faut le négocier !",
       "audio": null,
       "segments": [
         {
@@ -609,16 +597,27 @@
           ]
         },
         {
-          "arabe": "باش",
-          "latin": "bach",
-          "mot_id": "a2-20-bach",
-          "nature": "connecteur",
-          "glose": "pour, afin de",
+          "arabe": "خاصّنا",
+          "latin": "5aSSna",
+          "mot_id": "a1-16-5assni",
+          "nature": "verbe",
+          "parties": [
+            {
+              "arabe": "خاصّ",
+              "latin": "5aSS",
+              "role": "radical"
+            },
+            {
+              "arabe": "نا",
+              "latin": "na",
+              "nature": "pronom",
+              "role": "pronom"
+            }
+          ],
+          "glose": "il nous faut",
           "francais_indices": [
             5,
-            6,
-            7,
-            8
+            6
           ]
         },
         {
@@ -628,10 +627,8 @@
           "nature": "verbe",
           "glose": "négocier, avec « nous »",
           "francais_indices": [
-            9,
-            10,
-            11,
-            12
+            7,
+            8
           ]
         },
         {
@@ -654,10 +651,8 @@
           ],
           "glose": "sur lui ; ici : le",
           "francais_indices": [
-            9,
-            10,
-            11,
-            12
+            7,
+            8
           ]
         }
       ],
@@ -1474,8 +1469,8 @@
       "personnage": "Lahcen"
     },
     {
-      "arabe": "التمن محدّد ل ستة شهور. من بعد، نتفاوضو من جديد.",
-      "latin": "ttaman m7edded l setta chhour. men be3d, ntfawDou men jdid.",
+      "arabe": "التمن محدّد ل ستّ شهور. من بعد، نتفاوضو من جديد.",
+      "latin": "ttaman m7edded l sett chhour. men be3d, ntfawDou men jdid.",
       "francais": "Le prix est fixé pour six mois. Ensuite, nous négocierons de nouveau.",
       "audio": null,
       "segments": [
@@ -1524,11 +1519,11 @@
           ]
         },
         {
-          "arabe": "ستة",
-          "latin": "setta",
+          "arabe": "ستّ",
+          "latin": "sett",
           "mot_id": "a1-04-setta",
           "nature": "nombre",
-          "glose": "six",
+          "glose": "six, devant un nom",
           "francais_indices": [
             5
           ]
@@ -1737,29 +1732,17 @@
       "personnage": "Lahcen"
     },
     {
-      "arabe": "نوافق! ولكن أنا كنشرب جوج قهاوي.",
-      "latin": "nwafe9! walakin ana kanchreb jouj 9hawi.",
-      "francais": "J’accepte ! Mais moi, je bois deux cafés.",
+      "arabe": "موافقة! ولكن أنا كنشرب جوج قهاوي.",
+      "latin": "mwaf9a! walakin ana kanchreb jouj 9hawi.",
+      "francais": "D’accord ! Mais moi, je bois deux cafés.",
       "audio": null,
       "segments": [
         {
-          "arabe": "نوافق",
-          "latin": "nwafe9",
-          "mot_id": "b2-66-nwafe9",
-          "nature": "verbe",
-          "parties": [
-            {
-              "latin": "n",
-              "arabe": "ن",
-              "role": "prefixe"
-            },
-            {
-              "latin": "wafe9",
-              "arabe": "وافق",
-              "role": "radical"
-            }
-          ],
-          "glose": "accepter, avec « je »",
+          "arabe": "موافقة",
+          "latin": "mwaf9a",
+          "mot_id": "b2-63-mwafe9",
+          "nature": "adjectif",
+          "glose": "d’accord (elle)",
           "francais_indices": [
             0,
             1
@@ -1902,7 +1885,7 @@
     },
     {
       "arabe": "أ عمي الحسن… مكتوب هنا: الفطور واجد ف الستّة. يعني خاصّك تفيق ف الخمسة!",
-      "latin": "a 3emmi l7sen… mektoub hna: lfTour wajed f setta. ya3ni 5aSSek tfi9 f l5emsa!",
+      "latin": "a 3emmi l7sen… mektoub hna: lfTour wajed f ssetta. ya3ni 5aSSek tfi9 f l5emsa!",
       "francais": "Monsieur Lahcen… il est écrit ici : petit-déjeuner prêt à six heures. Donc tu dois te lever à cinq heures !",
       "audio": null,
       "segments": [
@@ -2005,7 +1988,7 @@
         },
         {
           "arabe": "ف الستّة",
-          "latin": "f setta",
+          "latin": "f ssetta",
           "mot_id": "a1-04-setta",
           "nature": "expression",
           "glose": "à six heures",

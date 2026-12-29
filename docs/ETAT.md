@@ -189,6 +189,10 @@
   - deux défauts corrigés dans l'application, avec tests : une phrase vue la fois d'avant pouvait revenir au bilan ou en révision ; la recherche des phrases sonores d'un mot devenait trop lente ;
   - `npm run parcours` joué en entier sur chacune, l'une après l'autre, puis `npm run parcours:suivi` avec 64 unités : aucun défaut mesuré ; écrans regardés en clair et en sombre ;
   - vu à l'écran : du balisage de rédaction (`{…}`) dans une explication de l'unité 64. Corrigé après les parcours, ainsi que dans les unités 49 (dialogue) et 62 (note d'un verbe) ; `ecrire.py` refuse désormais ce balisage.
+- Unités B2 65 « Convaincre » (21 mots et expressions, verbes `9ne3`, `fekker`) et 66 « Négocier un contrat » (21 mots et expressions, verbes `sina`, `tfaweD`), écrites le 29 décembre 2026, en attente de l'accord de l'utilisateur pour la fusion :
+  - chacune : 3 fiches, 5 leçons, 55 exercices, dialogue, texte, mise en situation ; 32 et 27 enregistrements réels, comparés à leur texte par transcription automatique ;
+  - relues une fois par `relecteur-darija`, puis corrigées ; 14,8 % de mots sans enregistrement (280 sur 1 897) ;
+  - parcours : en cours.
 - Consignes « J'observe » des unités 1 à 48 comparées une à une aux phrases affichées, le 28 décembre 2026 : 23 réécrites, dans les unités 20, 23, 26, 28, 29, 30, 33, 34, 42 et 48 ; elles demandaient une chose absente de l'écran, souvent tirée du dialogue. Fusionné le 28 décembre 2026, avec l'accord de l'utilisateur.
 - Tirage des questions allégé le 28 décembre 2026 : le test « questions sans double réponse » dépassait de nouveau 30 secondes. `tirer`, dans `src/domaine/epreuves.ts`, sort les phrases une à une au lieu de mélanger toute la liste ; même hasard, mais pas les mêmes questions qu'avant pour une graine donnée (deux tests ajoutés). La suite de tests passe de 132 à 54 secondes. Fusionné le 28 décembre 2026, avec l'accord de l'utilisateur.
 - Composition des séances, corrigée le 28 décembre 2026 : la même question pouvait être posée deux fois de suite pour deux mots différents (test ajouté).
@@ -199,7 +203,7 @@
 - « Mon cahier » découpé par unité le 28 décembre 2026, fusionné le 29 avec l'accord de l'utilisateur : une section repliable par unité dans Règles, Verbes et Mots, toutes fermées à l'ouverture sauf s'il n'y en a qu'une ; environ 4 500 pixels de haut au lieu de 108 000 à 340 000. Fermée, une section s'imprime en entier (texte des PDF comparé avant et après, rien de perdu) et la recherche du navigateur l'ouvre (essayé dans Chromium seulement). L'écran « Chercher » n'a pas changé. Rangement dans `src/domaine/cahier.ts`, composant `Depliant`, tests dans `tests/cahier.test.tsx`.
 
 ## Reste
-- Phase 9 seulement si l'utilisateur la demande. Contenu suivant : le niveau B2, à partir de `b2-65`, pas encore demandé ; accord avant chaque fusion.
+- Phase 9 seulement si l'utilisateur la demande. Contenu suivant : le niveau B2, à partir de `b2-67`, pas encore demandé ; accord avant chaque fusion.
 - Plan accepté le 26 décembre 2026, deux unités à la fois, accord avant chaque fusion : 13 « Le temps qu'il fait » (sortir, tomber), 14 « Le téléphone » (appeler, envoyer), 15 « Goûts et envies » (préférer, jouer), 16 « Bilan A1 » (monter, arriver ; une vingtaine de mots nouveaux, trajet Chefchaouen-Casablanca).
 - Textes sans enregistrement : `docs/AUDIO_MANQUANT.md`. Surtout les dialogues, les textes et les phrases de leçon.
 

@@ -43,9 +43,9 @@ kount_f_blaStek ; كنت ف بلاصتك ; expression ; - ; - ; j’étais à ta
 yassin ; ياسين ; nom ; - ; - ; Yassine
 5adija ; خديجة ; nom ; - ; - ; Khadija
 l7sen ; الحسن ; nom ; - ; - ; Lahcen
-f_setta_d_SSba7 ; ف الستّة د الصباح ; expression ; a1-04-setta ; - ; à six heures du matin
-f_setta ; ف الستّة ; expression ; a1-04-setta ; - ; à six heures
-f_setta_w_neSS ; ف الستّة ونصّ ; expression ; a1-04-setta ; - ; à six heures et demie
+f_ssetta_d_SSba7 ; ف الستّة د الصباح ; expression ; a1-04-setta ; - ; à six heures du matin
+f_ssetta ; ف الستّة ; expression ; a1-04-setta ; - ; à six heures
+f_ssetta_w_neSS ; ف الستّة ونصّ ; expression ; a1-04-setta ; - ; à six heures et demie
 f_tmenya ; ف التمنية ; expression ; - ; - ; à huit heures
 me7loula ; محلولة ; adjectif ; a1-07-7ell ; me7loul.محلول.r+a.ة.s ; ouverte
 mwalin_TTaksiyat ; موالين الطاكسيات ; expression ; - ; - ; les chauffeurs de taxi
@@ -65,7 +65,11 @@ kayjri ; كيجري ; verbe ; a2-31-jri ; kay.كي.p+jri.جري.r ; il court
 7da_lb7er ; حدا البحر ; expression ; a1-05-b7er ; - ; au bord de la mer
 ma_nebda ; ما نبدا ; verbe ; a1-12-kanbda ; - ; que je commence
 be3dha ; بعدها ; adverbe ; - ; - ; après
-ghadi_y5elles ; غادي يخلّص ; verbe ; a2-28-5elles ; - ; il va payer
+kent ; كنت ; verbe ; a1-02-kan ; - ; j’étais
+kenti ; كنتي ; verbe ; a1-02-kan ; - ; tu étais
+l5emsin ; الخمسين ; nombre ; - ; l.ال.a+5emsin.خمسين.r ; les cinquante
+la5ra ; لاخرى ; adjectif ; a2-17-ou5ra ; - ; l’autre, les autres
+lmya ; المية ; nombre ; a2-19-mya ; - ; cent
 fe9t ; فقت ; verbe ; a1-12-fa9 ; fe9.فق.r+t.ت.s ; je me suis réveillé
 m3ak ; معاك ; preposition ; a1-02-m3a ; m3a.معا.r+k.ك.o ; avec toi
 kay7seb ; كيحسب ; verbe ; - ; kay.كي.p+7seb.حسب.r ; il compte
@@ -73,6 +77,7 @@ koulhoum ; كلّهم ; pronom ; - ; koul.كلّ.r+houm.هم.o ; tous
 ma_klitch ; ما كليتش ; verbe ; a1-04-kla ; - ; je n’ai pas mangé
 ma_jitich ; ما جيتيش ; verbe ; a1-05-ja ; - ; tu n’es pas venu
 ma_kountch_ghadi ; ما كنتش غادي ; expression ; b2-64-kount-ghadi ; - ; je n’allais pas
+kounti_ghadi ; كنتي غادي ; expression ; b2-64-kount-ghadi ; - ; tu allais
 kan_ghadi ; كان غادي ; expression ; b2-64-kount-ghadi ; - ; il allait
 kan_3endi ; كان عندي ; expression ; - ; - ; j’avais
 kan_3endna ; كان عندنا ; expression ; - ; - ; nous avions

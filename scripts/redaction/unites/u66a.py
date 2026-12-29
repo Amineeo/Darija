@@ -58,9 +58,14 @@ ghadi_yweSSel ; غادي يوصّل ; verbe ; - ; - ; il va livrer
 ywSel ; يوصل ; verbe ; a1-16-wsel ; y.ي.p+wSel.وصل.r ; arriver, avec « il »
 l3ziz ; العزيز ; adjectif ; - ; - ; cher (affectueux)
 chhour ; شهور ; nom ; a2-20-chher-jay ; - ; mois (au pluriel)
+5elleSnaha ; خلّصناها ; verbe ; a2-28-5elles ; - ; nous l’avons payée
+f_ssetta ; ف الستّة ; expression ; a1-04-setta ; - ; à six heures
 jem3a ; جمعة ; nom ; a1-06-jem3a ; - ; vendredi
 9hawi ; قهاوي ; nom ; a1-03-9ahwa ; - ; cafés
-mebyou3in ; مبيوعين ; adjectif ; a2-19-ba3 ; mebyou3.مبيوع.r+in.ين.s ; vendus
+mektoubin ; مكتوبين ; adjectif ; a2-28-kteb ; mektoub.مكتوب.r+in.ين.s ; écrits
+lmawa3id ; المواعيد ; nom ; a2-33-maw3id ; - ; les rendez-vous
+sett ; ستّ ; nombre ; a1-04-setta ; - ; six, devant un nom
+lba9i ; الباقي ; nom ; - ; l.ال.a+ba9i.باقي.r ; le reste
 mefhoum ; مفهوم ; adjectif ; a2-29-fhem ; - ; compris
 mesrou9 ; مسروق ; adjectif ; b1-46-tsre9 ; - ; volé
 mektouba ; مكتوبة ; adjectif ; a2-28-kteb ; mektoub.مكتوب.r+a.ة.s ; écrite
@@ -76,7 +81,7 @@ me7loul ; محلول ; adjectif ; a1-07-7ell ; - ; ouvert
 mTeyyba ; مطيّبة ; adjectif ; a1-08-tiyyeb ; - ; cuisinée
 kateb ; كاتب ; adjectif ; a2-28-kteb ; - ; qui a écrit
 treddha ; تردّها ; verbe ; b1-45-redd ; t.ت.p+redd.ردّ.r+ha.ها.o ; la rendre, avec « tu »
-t5elles ; تخلّص ; verbe ; a2-28-5elles ; t.ت.p+5elles.خلّص.r ; payer, avec « tu »
+t5elleS ; تخلّص ; verbe ; a2-28-5elles ; t.ت.p+5elleS.خلّص.r ; payer, avec « tu »
 ma_nt3eTTlouch ; ما نتعطّلوش ; verbe ; - ; - ; que nous ne soyons pas en retard
 n5eddem ; نخدّم ; verbe ; b1-44-5eddem ; n.ن.p+5eddem.خدّم.r ; embaucher, avec « je »
 nkri ; نكري ; verbe ; a2-27-kra ; n.ن.p+kri.كري.r ; louer, avec « je »
@@ -95,7 +100,7 @@ Tnach ; طناش ; nombre ; - ; - ; douze
 n9rah ; نقراه ; verbe ; - ; n.ن.p+9ra.قرا.r+h.ه.o ; le lire (moi)
 ma_hDernach ; ما هضرناش ; verbe ; a1-01-hder ; - ; nous n’avons pas parlé
 ma_nweSlouch ; ما نوصلوش ; verbe ; a1-16-wsel ; - ; que nous n’arrivions pas
-5ellestha ; خلّصتها ; verbe ; a2-28-5elles ; 5elles.خلّص.r+t.ت.s+ha.ها.o ; je l’ai payée
+5elleStha ; خلّصتها ; verbe ; a2-28-5elles ; 5elleS.خلّص.r+t.ت.s+ha.ها.o ; je l’ai payée
 kanchekrek ; كنشكرك ; verbe ; - ; kan.كن.p+chekr.شكر.r+ek.ك.o ; je te remercie
 kanchekrouk ; كنشكروك ; verbe ; - ; kan.كن.p+chekr.شكر.r+ou.و.s+k.ك.o ; nous te remercions
 kan_5aSSou ; كان خاصّو ; expression ; - ; - ; il devait

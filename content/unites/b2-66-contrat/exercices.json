@@ -101,7 +101,7 @@
     "phrase": {
       "arabe": "قرا العقد مزيان!",
       "latin": "9ra l3e9d mezyan!",
-      "francais": "Lis le contrat bien !",
+      "francais": "Lis bien le contrat !",
       "audio": null,
       "segments": [
         {
@@ -134,8 +134,8 @@
           ],
           "glose": "le contrat",
           "francais_indices": [
-            1,
-            2
+            2,
+            3
           ]
         },
         {
@@ -145,7 +145,7 @@
           "nature": "adverbe",
           "glose": "bien",
           "francais_indices": [
-            3
+            1
           ]
         }
       ]
@@ -294,8 +294,8 @@
     "doute": null,
     "review_status": "a_relire",
     "phrase": {
-      "arabe": "تلاتين فطور كل الصباح.",
-      "latin": "tlatin fTour koul SSba7.",
+      "arabe": "تلاتين فطور كل صباح.",
+      "latin": "tlatin fTour koul Sba7.",
       "francais": "Trente petits-déjeuners chaque matin.",
       "audio": null,
       "segments": [
@@ -330,23 +330,11 @@
           ]
         },
         {
-          "arabe": "الصباح",
-          "latin": "SSba7",
+          "arabe": "صباح",
+          "latin": "Sba7",
           "mot_id": "a1-06-sba7",
           "nature": "nom",
-          "parties": [
-            {
-              "arabe": "ال",
-              "latin": "S",
-              "role": "article"
-            },
-            {
-              "arabe": "صباح",
-              "latin": "Sba7",
-              "role": "radical"
-            }
-          ],
-          "glose": "le matin",
+          "glose": "matin",
           "francais_indices": [
             3
           ]
@@ -777,6 +765,58 @@
         ]
       },
       {
+        "arabe": "بشحال ف النهار؟",
+        "latin": "bch7al f nnhar?",
+        "francais": "C’est combien par jour ?",
+        "audio": null,
+        "segments": [
+          {
+            "arabe": "بشحال",
+            "latin": "bch7al",
+            "mot_id": "a1-04-bch7al",
+            "nature": "interrogatif",
+            "glose": "à combien",
+            "francais_indices": [
+              0,
+              1,
+              2
+            ]
+          },
+          {
+            "arabe": "ف",
+            "latin": "f",
+            "mot_id": "a1-01-f",
+            "nature": "preposition",
+            "glose": "dans",
+            "francais_indices": [
+              3
+            ]
+          },
+          {
+            "arabe": "النهار",
+            "latin": "nnhar",
+            "mot_id": "a1-06-nhar",
+            "nature": "nom",
+            "parties": [
+              {
+                "arabe": "ال",
+                "latin": "n",
+                "role": "article"
+              },
+              {
+                "arabe": "نهار",
+                "latin": "nhar",
+                "role": "radical"
+              }
+            ],
+            "glose": "le jour",
+            "francais_indices": [
+              4
+            ]
+          }
+        ]
+      },
+      {
         "arabe": "شحال ل النهار؟",
         "latin": "ch7al l nnhar?",
         "francais": "Combien par jour ?",
@@ -1195,6 +1235,190 @@
         ]
       },
       {
+        "arabe": "كل واحد ب عشرين درهم.",
+        "latin": "koul wa7ed b 3echrin derhem.",
+        "francais": "Chaque pièce à vingt dirhams.",
+        "audio": null,
+        "segments": [
+          {
+            "arabe": "كل",
+            "latin": "koul",
+            "mot_id": null,
+            "nature": "adjectif",
+            "glose": "chaque",
+            "francais_indices": [
+              0
+            ]
+          },
+          {
+            "arabe": "واحد",
+            "latin": "wa7ed",
+            "mot_id": "a1-14-wa7ed",
+            "nature": "nombre",
+            "glose": "un",
+            "francais_indices": [
+              1
+            ]
+          },
+          {
+            "arabe": "ب",
+            "latin": "b",
+            "mot_id": null,
+            "nature": "preposition",
+            "glose": "avec, de",
+            "francais_indices": [
+              2
+            ]
+          },
+          {
+            "arabe": "عشرين",
+            "latin": "3echrin",
+            "mot_id": "a1-04-3echrin",
+            "nature": "nombre",
+            "glose": "vingt",
+            "francais_indices": [
+              3
+            ]
+          },
+          {
+            "arabe": "درهم",
+            "latin": "derhem",
+            "mot_id": "a1-03-derhem",
+            "nature": "nom",
+            "glose": "dirham",
+            "francais_indices": [
+              4
+            ]
+          }
+        ]
+      },
+      {
+        "arabe": "ب عشرين درهم ل الوحدة.",
+        "latin": "b 3echrin derhem l lwe7da.",
+        "francais": "À vingt dirhams - pièce.",
+        "audio": null,
+        "segments": [
+          {
+            "arabe": "ب",
+            "latin": "b",
+            "mot_id": null,
+            "nature": "preposition",
+            "glose": "avec, de",
+            "francais_indices": [
+              0
+            ]
+          },
+          {
+            "arabe": "عشرين",
+            "latin": "3echrin",
+            "mot_id": "a1-04-3echrin",
+            "nature": "nombre",
+            "glose": "vingt",
+            "francais_indices": [
+              1
+            ]
+          },
+          {
+            "arabe": "درهم",
+            "latin": "derhem",
+            "mot_id": "a1-03-derhem",
+            "nature": "nom",
+            "glose": "dirham",
+            "francais_indices": [
+              2
+            ]
+          },
+          {
+            "arabe": "ل",
+            "latin": "l",
+            "mot_id": null,
+            "nature": "preposition",
+            "glose": "à",
+            "francais_indices": []
+          },
+          {
+            "arabe": "الوحدة",
+            "latin": "lwe7da",
+            "mot_id": "a1-06-lwe7da",
+            "nature": "nombre",
+            "parties": [
+              {
+                "arabe": "ال",
+                "latin": "l",
+                "role": "article"
+              },
+              {
+                "arabe": "وحدة",
+                "latin": "we7da",
+                "role": "radical"
+              }
+            ],
+            "glose": "une heure",
+            "francais_indices": [
+              3
+            ]
+          }
+        ]
+      },
+      {
+        "arabe": "عشرين درهم ل الوحدة.",
+        "latin": "3echrin derhem l lwe7da.",
+        "francais": "Vingt dirhams - pièce.",
+        "audio": null,
+        "segments": [
+          {
+            "arabe": "عشرين",
+            "latin": "3echrin",
+            "mot_id": "a1-04-3echrin",
+            "nature": "nombre",
+            "glose": "vingt",
+            "francais_indices": [
+              0
+            ]
+          },
+          {
+            "arabe": "درهم",
+            "latin": "derhem",
+            "mot_id": "a1-03-derhem",
+            "nature": "nom",
+            "glose": "dirham",
+            "francais_indices": [
+              1
+            ]
+          },
+          {
+            "arabe": "ل",
+            "latin": "l",
+            "mot_id": null,
+            "nature": "preposition",
+            "glose": "à",
+            "francais_indices": []
+          },
+          {
+            "arabe": "الوحدة",
+            "latin": "lwe7da",
+            "mot_id": "a1-06-lwe7da",
+            "nature": "nombre",
+            "parties": [
+              {
+                "arabe": "ال",
+                "latin": "l",
+                "role": "article"
+              },
+              {
+                "arabe": "وحدة",
+                "latin": "we7da",
+                "role": "radical"
+              }
+            ],
+            "glose": "une heure",
+            "francais_indices": [
+              2
+            ]
+          }
+        ]
+      },
+      {
         "arabe": "الواحد ب عشرين درهم.",
         "latin": "lwa7ed b 3echrin derhem.",
         "francais": "La pièce à vingt dirhams.",
@@ -1310,32 +1534,22 @@
     "doute": null,
     "review_status": "a_relire",
     "phrase": {
-      "arabe": "نوافق، ب شرط تجي بكري.",
-      "latin": "nwafe9, b charT tji bekri.",
-      "francais": "J’accepte, à condition que tu viennes tôt.",
+      "arabe": "موافق، ب شرط تجي بكري.",
+      "latin": "mwafe9, b charT tji bekri.",
+      "francais": "Je suis d’accord, à condition que tu viennes tôt.",
       "audio": null,
       "segments": [
         {
-          "arabe": "نوافق",
-          "latin": "nwafe9",
-          "mot_id": "b2-66-nwafe9",
-          "nature": "verbe",
-          "parties": [
-            {
-              "latin": "n",
-              "arabe": "ن",
-              "role": "prefixe"
-            },
-            {
-              "latin": "wafe9",
-              "arabe": "وافق",
-              "role": "radical"
-            }
-          ],
-          "glose": "accepter, avec « je »",
+          "arabe": "موافق",
+          "latin": "mwafe9",
+          "mot_id": "b2-63-mwafe9",
+          "nature": "adjectif",
+          "glose": "d’accord, qui accepte",
           "francais_indices": [
             0,
-            1
+            1,
+            2,
+            3
           ]
         },
         {
@@ -1345,8 +1559,8 @@
           "nature": "connecteur",
           "glose": "à condition que",
           "francais_indices": [
-            2,
-            3
+            4,
+            5
           ]
         },
         {
@@ -1368,9 +1582,9 @@
           ],
           "glose": "venir, avec « tu »",
           "francais_indices": [
-            4,
-            5,
-            6
+            6,
+            7,
+            8
           ]
         },
         {
@@ -1380,15 +1594,15 @@
           "nature": "adverbe",
           "glose": "tôt",
           "francais_indices": [
-            7
+            9
           ]
         }
       ]
     },
     "choix": [
-      "J’accepte, même si tu viens tard.",
+      "D’accord, même si tu viens tard.",
       "Je refuse, tu viens trop tôt.",
-      "J’accepte, à condition que tu viennes tôt."
+      "D’accord, à condition que tu viennes tôt."
     ],
     "bonne": 2
   },
@@ -1412,7 +1626,7 @@
     "review_status": "a_relire",
     "phrase": {
       "arabe": "واخا، ب شرط تخلّص دابا.",
-      "latin": "wa5a, b charT t5elles daba.",
+      "latin": "wa5a, b charT t5elleS daba.",
       "francais": "D’accord, à condition que tu paies maintenant.",
       "audio": null,
       "segments": [
@@ -1440,7 +1654,7 @@
         },
         {
           "arabe": "تخلّص",
-          "latin": "t5elles",
+          "latin": "t5elleS",
           "mot_id": "a2-28-5elles",
           "nature": "verbe",
           "parties": [
@@ -1450,7 +1664,7 @@
               "role": "prefixe"
             },
             {
-              "latin": "5elles",
+              "latin": "5elleS",
               "arabe": "خلّص",
               "role": "radical"
             }
@@ -1489,7 +1703,7 @@
   {
     "id": "b2-66-l2-ex3",
     "type": "transformation",
-    "consigne": "Même phrase, mais négative : « à condition que nous ne soyons pas en retard »",
+    "consigne": "Dire la condition au négatif : « à condition que nous ne soyons pas en retard » (être en retard, avec « nous » : nt3eTTlou)",
     "explication": "b charT, puis ma et le verbe.",
     "cibles": [
       {
@@ -1918,6 +2132,13 @@
         2,
         4,
         3
+      ],
+      [
+        2,
+        3,
+        4,
+        0,
+        1
       ]
     ]
   },
@@ -2483,6 +2704,351 @@
         ]
       },
       {
+        "arabe": "أنا مقاول داتي، كنخدم عند راسي.",
+        "latin": "ana mou9awil dati, kan5dem 3end rasi.",
+        "francais": "Moi, je suis auto-entrepreneur, je travaille pour mon compte.",
+        "audio": null,
+        "segments": [
+          {
+            "arabe": "أنا",
+            "latin": "ana",
+            "mot_id": "a1-01-ana",
+            "nature": "pronom",
+            "glose": "moi, je",
+            "francais_indices": [
+              0
+            ]
+          },
+          {
+            "arabe": "مقاول داتي",
+            "latin": "mou9awil dati",
+            "mot_id": "b2-66-mou9awil-dati",
+            "nature": "expression",
+            "glose": "auto-entrepreneur",
+            "francais_indices": [
+              1,
+              2,
+              3
+            ]
+          },
+          {
+            "arabe": "كنخدم",
+            "latin": "kan5dem",
+            "mot_id": "a1-12-5dem",
+            "nature": "verbe",
+            "parties": [
+              {
+                "arabe": "كن",
+                "latin": "kan",
+                "role": "prefixe"
+              },
+              {
+                "arabe": "خدم",
+                "latin": "5dem",
+                "role": "radical"
+              }
+            ],
+            "glose": "je travaille",
+            "francais_indices": [
+              4,
+              5
+            ]
+          },
+          {
+            "arabe": "عند راسي",
+            "latin": "3end rasi",
+            "mot_id": "a2-28-3end-rasi",
+            "nature": "expression",
+            "glose": "à mon compte",
+            "francais_indices": [
+              6,
+              7,
+              8
+            ]
+          }
+        ]
+      },
+      {
+        "arabe": "أنا مقاول داتي، خدّام عند راسي.",
+        "latin": "ana mou9awil dati, 5eddam 3end rasi.",
+        "francais": "Moi, je suis auto-entrepreneur, je travaille pour mon compte.",
+        "audio": null,
+        "segments": [
+          {
+            "arabe": "أنا",
+            "latin": "ana",
+            "mot_id": "a1-01-ana",
+            "nature": "pronom",
+            "glose": "moi, je",
+            "francais_indices": [
+              0
+            ]
+          },
+          {
+            "arabe": "مقاول داتي",
+            "latin": "mou9awil dati",
+            "mot_id": "b2-66-mou9awil-dati",
+            "nature": "expression",
+            "glose": "auto-entrepreneur",
+            "francais_indices": [
+              1,
+              2,
+              3
+            ]
+          },
+          {
+            "arabe": "خدّام",
+            "latin": "5eddam",
+            "mot_id": "a2-26-5eddam",
+            "nature": "adjectif",
+            "glose": "qui travaille",
+            "francais_indices": [
+              4,
+              5
+            ]
+          },
+          {
+            "arabe": "عند راسي",
+            "latin": "3end rasi",
+            "mot_id": "a2-28-3end-rasi",
+            "nature": "expression",
+            "glose": "à mon compte",
+            "francais_indices": [
+              6,
+              7,
+              8
+            ]
+          }
+        ]
+      },
+      {
+        "arabe": "أنا مقاول داتي، خدّامة عند راسي.",
+        "latin": "ana mou9awil dati, 5eddama 3end rasi.",
+        "francais": "Moi, je suis auto-entrepreneur, je travaille pour mon compte.",
+        "audio": null,
+        "segments": [
+          {
+            "arabe": "أنا",
+            "latin": "ana",
+            "mot_id": "a1-01-ana",
+            "nature": "pronom",
+            "glose": "moi, je",
+            "francais_indices": [
+              0
+            ]
+          },
+          {
+            "arabe": "مقاول داتي",
+            "latin": "mou9awil dati",
+            "mot_id": "b2-66-mou9awil-dati",
+            "nature": "expression",
+            "glose": "auto-entrepreneur",
+            "francais_indices": [
+              1,
+              2,
+              3
+            ]
+          },
+          {
+            "arabe": "خدّامة",
+            "latin": "5eddama",
+            "mot_id": "a2-26-5eddam",
+            "nature": "adjectif",
+            "parties": [
+              {
+                "arabe": "خدّام",
+                "latin": "5eddam",
+                "role": "radical"
+              },
+              {
+                "arabe": "ة",
+                "latin": "a",
+                "role": "suffixe"
+              }
+            ],
+            "glose": "qui travaille, au féminin",
+            "francais_indices": [
+              4,
+              5
+            ]
+          },
+          {
+            "arabe": "عند راسي",
+            "latin": "3end rasi",
+            "mot_id": "a2-28-3end-rasi",
+            "nature": "expression",
+            "glose": "à mon compte",
+            "francais_indices": [
+              6,
+              7,
+              8
+            ]
+          }
+        ]
+      },
+      {
+        "arabe": "أنا مقاول داتي، و كنخدم عند راسي.",
+        "latin": "ana mou9awil dati, w kan5dem 3end rasi.",
+        "francais": "Moi, je suis auto-entrepreneur, et je travaille pour mon compte.",
+        "audio": null,
+        "segments": [
+          {
+            "arabe": "أنا",
+            "latin": "ana",
+            "mot_id": "a1-01-ana",
+            "nature": "pronom",
+            "glose": "moi, je",
+            "francais_indices": [
+              0
+            ]
+          },
+          {
+            "arabe": "مقاول داتي",
+            "latin": "mou9awil dati",
+            "mot_id": "b2-66-mou9awil-dati",
+            "nature": "expression",
+            "glose": "auto-entrepreneur",
+            "francais_indices": [
+              1,
+              2,
+              3
+            ]
+          },
+          {
+            "arabe": "و",
+            "latin": "w",
+            "mot_id": "a1-01-w",
+            "nature": "connecteur",
+            "glose": "et",
+            "francais_indices": [
+              4
+            ]
+          },
+          {
+            "arabe": "كنخدم",
+            "latin": "kan5dem",
+            "mot_id": "a1-12-5dem",
+            "nature": "verbe",
+            "parties": [
+              {
+                "arabe": "كن",
+                "latin": "kan",
+                "role": "prefixe"
+              },
+              {
+                "arabe": "خدم",
+                "latin": "5dem",
+                "role": "radical"
+              }
+            ],
+            "glose": "je travaille",
+            "francais_indices": [
+              5,
+              6
+            ]
+          },
+          {
+            "arabe": "عند راسي",
+            "latin": "3end rasi",
+            "mot_id": "a2-28-3end-rasi",
+            "nature": "expression",
+            "glose": "à mon compte",
+            "francais_indices": [
+              7,
+              8,
+              9
+            ]
+          }
+        ]
+      },
+      {
+        "arabe": "أنا مقاول داتي، خدّامة ل راسي.",
+        "latin": "ana mou9awil dati, 5eddama l rasi.",
+        "francais": "Moi, je suis auto-entrepreneur, je travaille pour mon compte.",
+        "audio": null,
+        "segments": [
+          {
+            "arabe": "أنا",
+            "latin": "ana",
+            "mot_id": "a1-01-ana",
+            "nature": "pronom",
+            "glose": "moi, je",
+            "francais_indices": [
+              0
+            ]
+          },
+          {
+            "arabe": "مقاول داتي",
+            "latin": "mou9awil dati",
+            "mot_id": "b2-66-mou9awil-dati",
+            "nature": "expression",
+            "glose": "auto-entrepreneur",
+            "francais_indices": [
+              1,
+              2,
+              3
+            ]
+          },
+          {
+            "arabe": "خدّامة",
+            "latin": "5eddama",
+            "mot_id": "a2-26-5eddam",
+            "nature": "adjectif",
+            "parties": [
+              {
+                "arabe": "خدّام",
+                "latin": "5eddam",
+                "role": "radical"
+              },
+              {
+                "arabe": "ة",
+                "latin": "a",
+                "role": "suffixe"
+              }
+            ],
+            "glose": "qui travaille, au féminin",
+            "francais_indices": [
+              4,
+              5
+            ]
+          },
+          {
+            "arabe": "ل",
+            "latin": "l",
+            "mot_id": null,
+            "nature": "preposition",
+            "glose": "à",
+            "francais_indices": [
+              6
+            ]
+          },
+          {
+            "arabe": "راسي",
+            "latin": "rasi",
+            "mot_id": "a1-09-ras",
+            "nature": "nom",
+            "parties": [
+              {
+                "arabe": "راس",
+                "latin": "ras",
+                "role": "radical"
+              },
+              {
+                "arabe": "ي",
+                "latin": "i",
+                "nature": "pronom",
+                "role": "pronom"
+              }
+            ],
+            "glose": "ma tête",
+            "francais_indices": [
+              7,
+              8
+            ]
+          }
+        ]
+      },
+      {
         "arabe": "أنا مقاول داتي، خدّام ل راسي.",
         "latin": "ana mou9awil dati, 5eddam l rasi.",
         "francais": "Moi, je suis auto-entrepreneur, je travaille pour mon compte.",
@@ -2561,7 +3127,7 @@
         "arabe": "أنا مقاول داتي، و كنخدم ل راسي.",
         "latin": "ana mou9awil dati, w kan5dem l rasi.",
         "francais": "Moi, je suis auto-entrepreneur, et je travaille pour mon compte.",
-        "audio": "b2-66/ecoute-10.mp3",
+        "audio": "b2-66/ecoute-9.mp3",
         "segments": [
           {
             "arabe": "أنا",
@@ -2864,7 +3430,7 @@
     "id": "b2-66-l2-ex11",
     "type": "saisie",
     "consigne": "Répondre en darija",
-    "explication": "nwafe9, b charT, puis tkoun.",
+    "explication": "mwafe9, b charT, puis tkoun.",
     "cibles": [
       {
         "sorte": "notion",
@@ -2878,35 +3444,25 @@
     },
     "doute": null,
     "review_status": "a_relire",
-    "enonce": "Un ami veut louer ta maison. Réponds : « J’accepte, à condition qu’elle soit toujours propre. » (qu’elle soit : tkoun ; toujours : dima ; propre : n9iya)",
+    "enonce": "Un ami veut louer ta maison. Réponds : « Je suis d’accord, à condition qu’elle soit toujours propre. » (qu’elle soit : tkoun ; toujours : dima ; propre : n9iya)",
     "reponses": [
       {
-        "arabe": "نوافق، ب شرط تكون ديما نقية.",
-        "latin": "nwafe9, b charT tkoun dima n9iya.",
-        "francais": "J’accepte, à condition qu’elle soit toujours propre.",
+        "arabe": "موافق، ب شرط تكون ديما نقية.",
+        "latin": "mwafe9, b charT tkoun dima n9iya.",
+        "francais": "Je suis d’accord, à condition qu’elle soit toujours propre.",
         "audio": null,
         "segments": [
           {
-            "arabe": "نوافق",
-            "latin": "nwafe9",
-            "mot_id": "b2-66-nwafe9",
-            "nature": "verbe",
-            "parties": [
-              {
-                "latin": "n",
-                "arabe": "ن",
-                "role": "prefixe"
-              },
-              {
-                "latin": "wafe9",
-                "arabe": "وافق",
-                "role": "radical"
-              }
-            ],
-            "glose": "accepter, avec « je »",
+            "arabe": "موافق",
+            "latin": "mwafe9",
+            "mot_id": "b2-63-mwafe9",
+            "nature": "adjectif",
+            "glose": "d’accord, qui accepte",
             "francais_indices": [
               0,
-              1
+              1,
+              2,
+              3
             ]
           },
           {
@@ -2916,8 +3472,8 @@
             "nature": "connecteur",
             "glose": "à condition que",
             "francais_indices": [
-              2,
-              3
+              4,
+              5
             ]
           },
           {
@@ -2927,9 +3483,9 @@
             "nature": "verbe",
             "glose": "être, avec « elle »",
             "francais_indices": [
-              4,
-              5,
-              6
+              6,
+              7,
+              8
             ]
           },
           {
@@ -2939,7 +3495,7 @@
             "nature": "adverbe",
             "glose": "tout le temps",
             "francais_indices": [
-              7
+              9
             ]
           },
           {
@@ -2949,38 +3505,28 @@
             "nature": "adjectif",
             "glose": "propre, au féminin",
             "francais_indices": [
-              8
+              10
             ]
           }
         ]
       },
       {
-        "arabe": "نوافق، ب شرط تكون نقية ديما.",
-        "latin": "nwafe9, b charT tkoun n9iya dima.",
-        "francais": "J’accepte, à condition qu’elle soit propre toujours.",
+        "arabe": "موافق، ب شرط تكون نقية ديما.",
+        "latin": "mwafe9, b charT tkoun n9iya dima.",
+        "francais": "Je suis d’accord, à condition qu’elle soit propre toujours.",
         "audio": null,
         "segments": [
           {
-            "arabe": "نوافق",
-            "latin": "nwafe9",
-            "mot_id": "b2-66-nwafe9",
-            "nature": "verbe",
-            "parties": [
-              {
-                "latin": "n",
-                "arabe": "ن",
-                "role": "prefixe"
-              },
-              {
-                "latin": "wafe9",
-                "arabe": "وافق",
-                "role": "radical"
-              }
-            ],
-            "glose": "accepter, avec « je »",
+            "arabe": "موافق",
+            "latin": "mwafe9",
+            "mot_id": "b2-63-mwafe9",
+            "nature": "adjectif",
+            "glose": "d’accord, qui accepte",
             "francais_indices": [
               0,
-              1
+              1,
+              2,
+              3
             ]
           },
           {
@@ -2990,8 +3536,8 @@
             "nature": "connecteur",
             "glose": "à condition que",
             "francais_indices": [
-              2,
-              3
+              4,
+              5
             ]
           },
           {
@@ -3001,9 +3547,9 @@
             "nature": "verbe",
             "glose": "être, avec « elle »",
             "francais_indices": [
-              4,
-              5,
-              6
+              6,
+              7,
+              8
             ]
           },
           {
@@ -3013,7 +3559,7 @@
             "nature": "adjectif",
             "glose": "propre, au féminin",
             "francais_indices": [
-              7
+              9
             ]
           },
           {
@@ -3023,7 +3569,7 @@
             "nature": "adverbe",
             "glose": "tout le temps",
             "francais_indices": [
-              8
+              10
             ]
           }
         ]
@@ -3165,20 +3711,20 @@
         ]
       },
       {
-        "arabe": "كنوافق، ب شرط تكون ديما نقية.",
-        "latin": "kanwafe9, b charT tkoun dima n9iya.",
+        "arabe": "نوافق، ب شرط تكون ديما نقية.",
+        "latin": "nwafe9, b charT tkoun dima n9iya.",
         "francais": "J’accepte, à condition qu’elle soit toujours propre.",
         "audio": null,
         "segments": [
           {
-            "arabe": "كنوافق",
-            "latin": "kanwafe9",
+            "arabe": "نوافق",
+            "latin": "nwafe9",
             "mot_id": "b2-66-nwafe9",
             "nature": "verbe",
             "parties": [
               {
-                "latin": "kan",
-                "arabe": "كن",
+                "latin": "n",
+                "arabe": "ن",
                 "role": "prefixe"
               },
               {
@@ -3187,7 +3733,7 @@
                 "role": "radical"
               }
             ],
-            "glose": "j’accepte",
+            "glose": "accepter, avec « je »",
             "francais_indices": [
               0,
               1
@@ -3234,6 +3780,283 @@
             "glose": "propre, au féminin",
             "francais_indices": [
               8
+            ]
+          }
+        ]
+      },
+      {
+        "arabe": "موافقة، ب شرط تكون ديما نقية.",
+        "latin": "mwaf9a, b charT tkoun dima n9iya.",
+        "francais": "Je suis d’accord, à condition qu’elle soit toujours propre.",
+        "audio": null,
+        "segments": [
+          {
+            "arabe": "موافقة",
+            "latin": "mwaf9a",
+            "mot_id": "b2-63-mwafe9",
+            "nature": "adjectif",
+            "glose": "d’accord (elle)",
+            "francais_indices": [
+              0,
+              1,
+              2,
+              3
+            ]
+          },
+          {
+            "arabe": "ب شرط",
+            "latin": "b charT",
+            "mot_id": "b2-66-chart",
+            "nature": "connecteur",
+            "glose": "à condition que",
+            "francais_indices": [
+              4,
+              5
+            ]
+          },
+          {
+            "arabe": "تكون",
+            "latin": "tkoun",
+            "mot_id": "a1-02-kan",
+            "nature": "verbe",
+            "glose": "être, avec « elle »",
+            "francais_indices": [
+              6,
+              7,
+              8
+            ]
+          },
+          {
+            "arabe": "ديما",
+            "latin": "dima",
+            "mot_id": "a1-02-dima",
+            "nature": "adverbe",
+            "glose": "tout le temps",
+            "francais_indices": [
+              9
+            ]
+          },
+          {
+            "arabe": "نقية",
+            "latin": "n9iya",
+            "mot_id": "a1-07-n9i",
+            "nature": "adjectif",
+            "glose": "propre, au féminin",
+            "francais_indices": [
+              10
+            ]
+          }
+        ]
+      },
+      {
+        "arabe": "أنا موافقة، ب شرط تكون ديما نقية.",
+        "latin": "ana mwaf9a, b charT tkoun dima n9iya.",
+        "francais": "Moi, je suis d’accord, à condition qu’elle soit toujours propre.",
+        "audio": null,
+        "segments": [
+          {
+            "arabe": "أنا",
+            "latin": "ana",
+            "mot_id": "a1-01-ana",
+            "nature": "pronom",
+            "glose": "moi, je",
+            "francais_indices": [
+              0
+            ]
+          },
+          {
+            "arabe": "موافقة",
+            "latin": "mwaf9a",
+            "mot_id": "b2-63-mwafe9",
+            "nature": "adjectif",
+            "glose": "d’accord (elle)",
+            "francais_indices": [
+              1,
+              2,
+              3,
+              4
+            ]
+          },
+          {
+            "arabe": "ب شرط",
+            "latin": "b charT",
+            "mot_id": "b2-66-chart",
+            "nature": "connecteur",
+            "glose": "à condition que",
+            "francais_indices": [
+              5,
+              6
+            ]
+          },
+          {
+            "arabe": "تكون",
+            "latin": "tkoun",
+            "mot_id": "a1-02-kan",
+            "nature": "verbe",
+            "glose": "être, avec « elle »",
+            "francais_indices": [
+              7,
+              8,
+              9
+            ]
+          },
+          {
+            "arabe": "ديما",
+            "latin": "dima",
+            "mot_id": "a1-02-dima",
+            "nature": "adverbe",
+            "glose": "tout le temps",
+            "francais_indices": [
+              10
+            ]
+          },
+          {
+            "arabe": "نقية",
+            "latin": "n9iya",
+            "mot_id": "a1-07-n9i",
+            "nature": "adjectif",
+            "glose": "propre, au féminin",
+            "francais_indices": [
+              11
+            ]
+          }
+        ]
+      },
+      {
+        "arabe": "صافي، ب شرط تكون ديما نقية.",
+        "latin": "Safi, b charT tkoun dima n9iya.",
+        "francais": "C’est bon, à condition qu’elle soit toujours propre.",
+        "audio": null,
+        "segments": [
+          {
+            "arabe": "صافي",
+            "latin": "Safi",
+            "mot_id": "a1-04-safi",
+            "nature": "expression",
+            "glose": "c’est bon, d’accord",
+            "francais_indices": [
+              0,
+              1,
+              2
+            ]
+          },
+          {
+            "arabe": "ب شرط",
+            "latin": "b charT",
+            "mot_id": "b2-66-chart",
+            "nature": "connecteur",
+            "glose": "à condition que",
+            "francais_indices": [
+              3,
+              4
+            ]
+          },
+          {
+            "arabe": "تكون",
+            "latin": "tkoun",
+            "mot_id": "a1-02-kan",
+            "nature": "verbe",
+            "glose": "être, avec « elle »",
+            "francais_indices": [
+              5,
+              6,
+              7
+            ]
+          },
+          {
+            "arabe": "ديما",
+            "latin": "dima",
+            "mot_id": "a1-02-dima",
+            "nature": "adverbe",
+            "glose": "tout le temps",
+            "francais_indices": [
+              8
+            ]
+          },
+          {
+            "arabe": "نقية",
+            "latin": "n9iya",
+            "mot_id": "a1-07-n9i",
+            "nature": "adjectif",
+            "glose": "propre, au féminin",
+            "francais_indices": [
+              9
+            ]
+          }
+        ]
+      },
+      {
+        "arabe": "كنوافق، ب شرط تكون ديما نقية.",
+        "latin": "kanwafe9, b charT tkoun dima n9iya.",
+        "francais": "Je suis d’accord, à condition qu’elle soit toujours propre.",
+        "audio": null,
+        "segments": [
+          {
+            "arabe": "كنوافق",
+            "latin": "kanwafe9",
+            "mot_id": "b2-66-nwafe9",
+            "nature": "verbe",
+            "parties": [
+              {
+                "latin": "kan",
+                "arabe": "كن",
+                "role": "prefixe"
+              },
+              {
+                "latin": "wafe9",
+                "arabe": "وافق",
+                "role": "radical"
+              }
+            ],
+            "glose": "j’accepte",
+            "francais_indices": [
+              0,
+              1,
+              2,
+              3
+            ]
+          },
+          {
+            "arabe": "ب شرط",
+            "latin": "b charT",
+            "mot_id": "b2-66-chart",
+            "nature": "connecteur",
+            "glose": "à condition que",
+            "francais_indices": [
+              4,
+              5
+            ]
+          },
+          {
+            "arabe": "تكون",
+            "latin": "tkoun",
+            "mot_id": "a1-02-kan",
+            "nature": "verbe",
+            "glose": "être, avec « elle »",
+            "francais_indices": [
+              6,
+              7,
+              8
+            ]
+          },
+          {
+            "arabe": "ديما",
+            "latin": "dima",
+            "mot_id": "a1-02-dima",
+            "nature": "adverbe",
+            "glose": "tout le temps",
+            "francais_indices": [
+              9
+            ]
+          },
+          {
+            "arabe": "نقية",
+            "latin": "n9iya",
+            "mot_id": "a1-07-n9i",
+            "nature": "adjectif",
+            "glose": "propre, au féminin",
+            "francais_indices": [
+              10
             ]
           }
         ]
@@ -3341,7 +4164,7 @@
       "arabe": "هادشي ماشي عادل!",
       "latin": "hadchi machi 3adil!",
       "francais": "Ça, ce n’est pas juste !",
-      "audio": "b2-66/ecoute-20.mp3",
+      "audio": "b2-66/ecoute-19.mp3",
       "segments": [
         {
           "arabe": "هادشي",
@@ -4348,6 +5171,71 @@
         ]
       },
       {
+        "arabe": "سميتي هنا مكتوبة.",
+        "latin": "smiyti hna mektouba.",
+        "francais": "Mon nom, ici, est écrit.",
+        "audio": null,
+        "segments": [
+          {
+            "arabe": "سميتي",
+            "latin": "smiyti",
+            "mot_id": "a1-01-smiya",
+            "nature": "nom",
+            "parties": [
+              {
+                "arabe": "سميت",
+                "latin": "smiyt",
+                "role": "radical"
+              },
+              {
+                "arabe": "ي",
+                "latin": "i",
+                "nature": "pronom",
+                "role": "pronom"
+              }
+            ],
+            "glose": "mon nom : je m’appelle",
+            "francais_indices": [
+              0,
+              1
+            ]
+          },
+          {
+            "arabe": "هنا",
+            "latin": "hna",
+            "mot_id": "a1-01-hna",
+            "nature": "adverbe",
+            "glose": "ici",
+            "francais_indices": [
+              2
+            ]
+          },
+          {
+            "arabe": "مكتوبة",
+            "latin": "mektouba",
+            "mot_id": "a2-28-kteb",
+            "nature": "adjectif",
+            "parties": [
+              {
+                "latin": "mektoub",
+                "arabe": "مكتوب",
+                "role": "radical"
+              },
+              {
+                "latin": "a",
+                "arabe": "ة",
+                "role": "suffixe"
+              }
+            ],
+            "glose": "écrite",
+            "francais_indices": [
+              3,
+              4
+            ]
+          }
+        ]
+      },
+      {
         "arabe": "هنا مكتوبة سميتي.",
         "latin": "hna mektouba smiyti.",
         "francais": "Ici est écrit mon nom.",
@@ -4508,7 +5396,7 @@
           "arabe": "هادشي ماشي عادل!",
           "latin": "hadchi machi 3adil!",
           "francais": "Ça, ce n’est pas juste !",
-          "audio": "b2-66/ecoute-20.mp3",
+          "audio": "b2-66/ecoute-19.mp3",
           "segments": [
             {
               "arabe": "هادشي",
@@ -4893,19 +5781,51 @@
         ]
       },
       {
+        "arabe": "مدفوعة!",
+        "latin": "medfou3a!",
+        "francais": "Elle est payée !",
+        "audio": null,
+        "segments": [
+          {
+            "arabe": "مدفوعة",
+            "latin": "medfou3a",
+            "mot_id": "a2-33-dfe3",
+            "nature": "adjectif",
+            "parties": [
+              {
+                "latin": "medfou3",
+                "arabe": "مدفوع",
+                "role": "radical"
+              },
+              {
+                "latin": "a",
+                "arabe": "ة",
+                "role": "suffixe"
+              }
+            ],
+            "glose": "payée",
+            "francais_indices": [
+              0,
+              1,
+              2
+            ]
+          }
+        ]
+      },
+      {
         "arabe": "خلّصتها!",
-        "latin": "5ellestha!",
+        "latin": "5elleStha!",
         "francais": "Je l’ai payée !",
         "audio": null,
         "segments": [
           {
             "arabe": "خلّصتها",
-            "latin": "5ellestha",
+            "latin": "5elleStha",
             "mot_id": "a2-28-5elles",
             "nature": "verbe",
             "parties": [
               {
-                "latin": "5elles",
+                "latin": "5elleS",
                 "arabe": "خلّص",
                 "role": "radical"
               },
@@ -4927,6 +5847,89 @@
               1,
               2,
               3
+            ]
+          }
+        ]
+      },
+      {
+        "arabe": "خلّصناها!",
+        "latin": "5elleSnaha!",
+        "francais": "Nous l’avons payée !",
+        "audio": null,
+        "segments": [
+          {
+            "arabe": "خلّصناها",
+            "latin": "5elleSnaha",
+            "mot_id": "a2-28-5elles",
+            "nature": "verbe",
+            "glose": "nous l’avons payée",
+            "francais_indices": [
+              0,
+              1,
+              2,
+              3
+            ]
+          }
+        ]
+      },
+      {
+        "arabe": "الفاكتورة خلّصتها!",
+        "latin": "lfaktoura 5elleStha!",
+        "francais": "La facture, je l’ai payée !",
+        "audio": null,
+        "segments": [
+          {
+            "arabe": "الفاكتورة",
+            "latin": "lfaktoura",
+            "mot_id": "a2-21-faktoura",
+            "nature": "nom",
+            "parties": [
+              {
+                "arabe": "ال",
+                "latin": "l",
+                "role": "article"
+              },
+              {
+                "arabe": "فاكتورة",
+                "latin": "faktoura",
+                "role": "radical"
+              }
+            ],
+            "glose": "la facture",
+            "francais_indices": [
+              0,
+              1
+            ]
+          },
+          {
+            "arabe": "خلّصتها",
+            "latin": "5elleStha",
+            "mot_id": "a2-28-5elles",
+            "nature": "verbe",
+            "parties": [
+              {
+                "latin": "5elleS",
+                "arabe": "خلّص",
+                "role": "radical"
+              },
+              {
+                "latin": "t",
+                "arabe": "ت",
+                "role": "suffixe"
+              },
+              {
+                "latin": "ha",
+                "arabe": "ها",
+                "role": "pronom",
+                "nature": "pronom"
+              }
+            ],
+            "glose": "je l’ai payée",
+            "francais_indices": [
+              2,
+              3,
+              4,
+              5
             ]
           }
         ]
@@ -5928,6 +6931,69 @@
         ]
       },
       {
+        "arabe": "إمتا الموعد النهائي؟",
+        "latin": "imta lmaw3id nniha2i?",
+        "francais": "Quelle est la date limite ?",
+        "audio": null,
+        "segments": [
+          {
+            "arabe": "إمتا",
+            "latin": "imta",
+            "mot_id": "a1-06-imta",
+            "nature": "interrogatif",
+            "glose": "quand",
+            "francais_indices": [
+              0,
+              1
+            ]
+          },
+          {
+            "arabe": "الموعد النهائي",
+            "latin": "lmaw3id nniha2i",
+            "mot_id": "b2-66-maw3id-niha2i",
+            "nature": "expression",
+            "glose": "la date limite",
+            "francais_indices": [
+              2,
+              3,
+              4
+            ]
+          }
+        ]
+      },
+      {
+        "arabe": "الموعد النهائي فوقاش؟",
+        "latin": "lmaw3id nniha2i fou9ach?",
+        "francais": "La date limite, c’est quand ?",
+        "audio": null,
+        "segments": [
+          {
+            "arabe": "الموعد النهائي",
+            "latin": "lmaw3id nniha2i",
+            "mot_id": "b2-66-maw3id-niha2i",
+            "nature": "expression",
+            "glose": "la date limite",
+            "francais_indices": [
+              0,
+              1,
+              2
+            ]
+          },
+          {
+            "arabe": "فوقاش",
+            "latin": "fou9ach",
+            "mot_id": "b1-46-fou9ach",
+            "nature": "interrogatif",
+            "glose": "quand",
+            "francais_indices": [
+              3,
+              4,
+              5
+            ]
+          }
+        ]
+      },
+      {
         "arabe": "فوقاش آخر نهار؟",
         "latin": "fou9ach a5ir nhar?",
         "francais": "Quel est le dernier jour ?",
@@ -6392,7 +7458,7 @@
     },
     "doute": null,
     "review_status": "a_relire",
-    "enonce": "L’artisan demande : « kifach ghadi t5elles? » Propose : « La moitié maintenant, et la moitié à la fin. » (à la fin : f lle5er)",
+    "enonce": "L’artisan demande : « kifach ghadi t5elleS? » Propose : « La moitié maintenant, et la moitié à la fin. » (à la fin : f lle5er)",
     "reponses": [
       {
         "arabe": "نص دابا، و نص ف اللخر.",
@@ -6437,6 +7503,93 @@
             "mot_id": "a1-04-ness",
             "nature": "nom",
             "glose": "demi, moitié",
+            "francais_indices": [
+              4,
+              5
+            ]
+          },
+          {
+            "arabe": "ف",
+            "latin": "f",
+            "mot_id": "a1-01-f",
+            "nature": "preposition",
+            "glose": "dans",
+            "francais_indices": [
+              6,
+              7,
+              8
+            ]
+          },
+          {
+            "arabe": "اللخر",
+            "latin": "lle5er",
+            "mot_id": null,
+            "nature": "adjectif",
+            "glose": "dernier, nouveau",
+            "francais_indices": [
+              6,
+              7,
+              8
+            ]
+          }
+        ]
+      },
+      {
+        "arabe": "نص دابا، و الباقي ف اللخر.",
+        "latin": "neSS daba, w lba9i f lle5er.",
+        "francais": "La moitié maintenant, et le reste à la fin.",
+        "audio": null,
+        "segments": [
+          {
+            "arabe": "نص",
+            "latin": "neSS",
+            "mot_id": "a1-04-ness",
+            "nature": "nom",
+            "glose": "demi, moitié",
+            "francais_indices": [
+              0,
+              1
+            ]
+          },
+          {
+            "arabe": "دابا",
+            "latin": "daba",
+            "mot_id": "a1-02-daba",
+            "nature": "adverbe",
+            "glose": "maintenant",
+            "francais_indices": [
+              2
+            ]
+          },
+          {
+            "arabe": "و",
+            "latin": "w",
+            "mot_id": "a1-01-w",
+            "nature": "connecteur",
+            "glose": "et",
+            "francais_indices": [
+              3
+            ]
+          },
+          {
+            "arabe": "الباقي",
+            "latin": "lba9i",
+            "mot_id": null,
+            "nature": "nom",
+            "parties": [
+              {
+                "latin": "l",
+                "arabe": "ال",
+                "role": "article",
+                "nature": "article"
+              },
+              {
+                "latin": "ba9i",
+                "arabe": "باقي",
+                "role": "radical"
+              }
+            ],
+            "glose": "le reste",
             "francais_indices": [
               4,
               5
@@ -7615,6 +8768,58 @@
         ]
       },
       {
+        "arabe": "شكرا على قتراحك.",
+        "latin": "choukran 3la 9tira7ek.",
+        "francais": "Merci pour ta proposition.",
+        "audio": null,
+        "segments": [
+          {
+            "arabe": "شكرا",
+            "latin": "choukran",
+            "mot_id": "a1-01-choukran",
+            "nature": "expression",
+            "glose": "merci",
+            "francais_indices": [
+              0
+            ]
+          },
+          {
+            "arabe": "على",
+            "latin": "3la",
+            "mot_id": "a1-05-3la",
+            "nature": "preposition",
+            "glose": "sur, à",
+            "francais_indices": [
+              1
+            ]
+          },
+          {
+            "arabe": "قتراحك",
+            "latin": "9tira7ek",
+            "mot_id": "b2-66-9tira7",
+            "nature": "nom",
+            "parties": [
+              {
+                "latin": "9tira7",
+                "arabe": "قتراح",
+                "role": "radical"
+              },
+              {
+                "latin": "ek",
+                "arabe": "ك",
+                "role": "pronom",
+                "nature": "pronom"
+              }
+            ],
+            "glose": "ta proposition",
+            "francais_indices": [
+              2,
+              3
+            ]
+          }
+        ]
+      },
+      {
         "arabe": "شكرا على القتراح ديالكم.",
         "latin": "choukran 3la l9tira7 dyalkoum.",
         "francais": "Merci pour votre proposition.",
@@ -7872,6 +9077,47 @@
         ]
       },
       {
+        "arabe": "فين نقدر نسيني؟",
+        "latin": "fin n9der nsini?",
+        "francais": "Où est-ce que je peux signer ?",
+        "audio": null,
+        "segments": [
+          {
+            "arabe": "فين",
+            "latin": "fin",
+            "mot_id": "a1-02-fin",
+            "nature": "interrogatif",
+            "glose": "où",
+            "francais_indices": [
+              0
+            ]
+          },
+          {
+            "arabe": "نقدر",
+            "latin": "n9der",
+            "mot_id": "a1-14-n9der",
+            "nature": "verbe",
+            "glose": "je peux",
+            "francais_indices": [
+              1,
+              2,
+              3,
+              4
+            ]
+          },
+          {
+            "arabe": "نسيني",
+            "latin": "nsini",
+            "mot_id": "b2-66-sina",
+            "nature": "verbe",
+            "glose": "signer, avec « je »",
+            "francais_indices": [
+              5
+            ]
+          }
+        ]
+      },
+      {
         "arabe": "فين غادي نسيني؟",
         "latin": "fin ghadi nsini?",
         "francais": "Où vais-je signer ?",
@@ -8003,7 +9249,7 @@
         "phrase": {
           "arabe": "بلاتي، ما تسينيش! قرا العقد مزيان.",
           "latin": "blati, ma tsinich! 9ra l3e9d mezyan.",
-          "francais": "Attends, ne signe pas ! Lis le contrat bien.",
+          "francais": "Attends, ne signe pas ! Lis bien le contrat.",
           "audio": null,
           "segments": [
             {
@@ -8058,8 +9304,8 @@
               ],
               "glose": "le contrat",
               "francais_indices": [
-                5,
-                6
+                6,
+                7
               ]
             },
             {
@@ -8069,7 +9315,7 @@
               "nature": "adverbe",
               "glose": "bien",
               "francais_indices": [
-                7
+                5
               ]
             }
           ]

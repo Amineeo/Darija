@@ -1,7 +1,7 @@
 {
   "id": "b2-65-situation",
   "titre": "Encore une semaine",
-  "mission": "Après trois jours, Lahcen est fatigué : il ne veut plus ouvrir à six heures. Convaincs-le de continuer. Donne un exemple, rassure-le et propose ton aide.",
+  "mission": "Depuis trois jours, c’est Lahcen qui ouvre à six heures. Il est fatigué, il veut arrêter. Convaincs-le de continuer. Donne un exemple, rassure-le et propose ton aide.",
   "depart": "debut",
   "noeuds": [
     {
@@ -9,7 +9,7 @@
       "personnage": "Lahcen",
       "replique": {
         "arabe": "عييت! ف الستّة بكري بزاف. علاش نحلّ؟",
-        "latin": "3yit! f setta bekri bezzaf. 3lach n7ell?",
+        "latin": "3yit! f ssetta bekri bezzaf. 3lach n7ell?",
         "francais": "Je suis fatigué ! Six heures, c’est trop tôt. Pourquoi ouvrir ?",
         "audio": null,
         "segments": [
@@ -39,7 +39,7 @@
           },
           {
             "arabe": "ف الستّة",
-            "latin": "f setta",
+            "latin": "f ssetta",
             "mot_id": "a1-04-setta",
             "nature": "expression",
             "glose": "à six heures",
@@ -613,8 +613,8 @@
       "choix": [
         {
           "phrase": {
-            "arabe": "الفلوس! القهوة عامرة كل الصباح.",
-            "latin": "lflous! l9ahwa 3amra koul SSba7.",
+            "arabe": "الفلوس! القهوة عامرة كل صباح.",
+            "latin": "lflous! l9ahwa 3amra koul Sba7.",
             "francais": "L’argent ! Le café est plein chaque matin.",
             "audio": null,
             "segments": [
@@ -686,23 +686,11 @@
                 ]
               },
               {
-                "arabe": "الصباح",
-                "latin": "SSba7",
+                "arabe": "صباح",
+                "latin": "Sba7",
                 "mot_id": "a1-06-sba7",
                 "nature": "nom",
-                "parties": [
-                  {
-                    "arabe": "ال",
-                    "latin": "S",
-                    "role": "article"
-                  },
-                  {
-                    "arabe": "صباح",
-                    "latin": "Sba7",
-                    "role": "radical"
-                  }
-                ],
-                "glose": "le matin",
+                "glose": "matin",
                 "francais_indices": [
                   7
                 ]
@@ -926,24 +914,11 @@
       "id": "accord",
       "personnage": "Lahcen",
       "replique": {
-        "arabe": "نص مقتنع. و شكون غادي يفيق معايا؟",
-        "latin": "neSS m9tane3. w chkoun ghadi yfi9 m3aya?",
-        "francais": "Je suis à moitié convaincu. Et qui va se lever avec moi ?",
+        "arabe": "مقتنع خمسين ف المية. و شكون غادي يفيق معايا؟",
+        "latin": "m9tane3 5emsin f lmya. w chkoun ghadi yfi9 m3aya?",
+        "francais": "Je suis convaincu à cinquante pour cent. Et qui va se lever avec moi ?",
         "audio": null,
         "segments": [
-          {
-            "arabe": "نص",
-            "latin": "neSS",
-            "mot_id": "a1-04-ness",
-            "nature": "nom",
-            "glose": "demi, moitié",
-            "francais_indices": [
-              0,
-              1,
-              2,
-              3
-            ]
-          },
           {
             "arabe": "مقتنع",
             "latin": "m9tane3",
@@ -951,7 +926,40 @@
             "nature": "adjectif",
             "glose": "convaincu",
             "francais_indices": [
+              0,
+              1,
+              2
+            ]
+          },
+          {
+            "arabe": "خمسين",
+            "latin": "5emsin",
+            "mot_id": null,
+            "nature": "nombre",
+            "glose": "cinquante",
+            "francais_indices": [
+              3,
               4
+            ]
+          },
+          {
+            "arabe": "ف",
+            "latin": "f",
+            "mot_id": "a1-01-f",
+            "nature": "preposition",
+            "glose": "dans",
+            "francais_indices": [
+              5
+            ]
+          },
+          {
+            "arabe": "المية",
+            "latin": "lmya",
+            "mot_id": "a2-19-mya",
+            "nature": "nombre",
+            "glose": "cent",
+            "francais_indices": [
+              6
             ]
           },
           {
@@ -961,7 +969,7 @@
             "nature": "connecteur",
             "glose": "et",
             "francais_indices": [
-              5
+              7
             ]
           },
           {
@@ -971,7 +979,7 @@
             "nature": "interrogatif",
             "glose": "qui",
             "francais_indices": [
-              6
+              8
             ]
           },
           {
@@ -981,9 +989,9 @@
             "nature": "verbe",
             "glose": "il va se réveiller",
             "francais_indices": [
-              7,
-              8,
-              9
+              9,
+              10,
+              11
             ]
           },
           {
@@ -1007,8 +1015,8 @@
             ],
             "glose": "avec moi",
             "francais_indices": [
-              10,
-              11
+              12,
+              13
             ]
           }
         ]
@@ -1017,7 +1025,7 @@
         {
           "phrase": {
             "arabe": "أنا! غدا ف الستّة، أنا هنا.",
-            "latin": "ana! ghedda f setta, ana hna.",
+            "latin": "ana! ghedda f ssetta, ana hna.",
             "francais": "Moi ! Demain à six heures, je suis là.",
             "audio": null,
             "segments": [
@@ -1043,7 +1051,7 @@
               },
               {
                 "arabe": "ف الستّة",
-                "latin": "f setta",
+                "latin": "f ssetta",
                 "mot_id": "a1-04-setta",
                 "nature": "expression",
                 "glose": "à six heures",
@@ -1151,7 +1159,7 @@
       "personnage": "Lahcen",
       "replique": {
         "arabe": "ف كلمة وحدة: مقتنع! غدا ف الستّة!",
-        "latin": "f kelma we7da: m9tane3! ghedda f setta!",
+        "latin": "f kelma we7da: m9tane3! ghedda f ssetta!",
         "francais": "En un mot : convaincu ! Demain à six heures !",
         "audio": null,
         "segments": [
@@ -1189,7 +1197,7 @@
           },
           {
             "arabe": "ف الستّة",
-            "latin": "f setta",
+            "latin": "f ssetta",
             "mot_id": "a1-04-setta",
             "nature": "expression",
             "glose": "à six heures",

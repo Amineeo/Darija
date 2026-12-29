@@ -717,6 +717,22 @@ Plan accepté par l'utilisateur le 27 décembre 2026.
 | L'historique des phrases couvre tous les éléments, et plus seulement ceux à revoir | un exercice révise aussi d'autres éléments, dont la dernière phrase était inconnue |
 | `entendreMot` range les phrases sonores par mot | le test « un mot muet s'entend » dépassait 30 secondes avec 64 unités |
 
+## Unités B2 65 et 66
+
+Écrites sans plan préalable, à la demande de l'utilisateur.
+
+| Décision | Raison |
+|---|---|
+| Cinq notions ajoutées à `content/grammaire.json` : `koun ghir`, dire sa certitude ; poser une condition avec `b charT`, participe passif, chiffrer un accord | chaque unité enseigne trois notions |
+| `kent` et `kenti` acceptés à la saisie dans l'unité 65, à côté de `kount` et `kounti` | prononciation courante, entendue dans les enregistrements |
+| `koun ghir` + verbe court signalé, mais seul le passé est travaillé | la source atteste les deux ; le souhait encore possible vient en note |
+| `9ne3t` seul présenté comme ambigu, et non comme faux | il veut dire aussi « se contenter » |
+| `nwafe9` gardé après un autre mot ; seul, pour dire oui : `mwafe9`, `mwaf9a` | c'est l'usage le plus sûr |
+| « À moitié convaincu » remplacé par `5emsin f lmya` | `neSS m9tane3` pourrait être un calque du français |
+| `7alla` et `me7loul` : aucune des deux présentée comme fautive | la source atteste `7alla` pour un commerce |
+| `sett chhour`, `myat derhem`, `koul Sba7` ; « quinze » et « douze » sans `derhem` dans la mise en situation | formes déjà enseignées ; la terminaison en `-er` de onze à dix-neuf n'est pas encore au programme |
+| Deux enregistrements écartés de l'unité 66 | traduction contradictoire, ou `3la 7sab` employé dans un sens douteux |
+
 ## « Mon cahier » par unité
 
 | Décision | Raison |
