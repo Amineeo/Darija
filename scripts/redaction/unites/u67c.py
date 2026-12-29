@@ -56,7 +56,7 @@ F('commenter',["Pour demander un avis : ach ban lik f…?, « que penses-tu de�
  "lwaD3 tkeffes had_ttawa5ir. || La situation| a empiré| ces derniers temps.",
  "f_naDari, hadi moubadara mezyana. || À mon avis,| c’est|3 une bonne |2initiative."],
  "ach ban lik 3la had l5bar? ||0,1,2 Que penses-tu| sur| cette| nouvelle ?","Avec ban lik, le sujet vient après f : ach ban lik f had l5bar.",
- "kayzid s’accorde avec le sujet : l2asi3ar katzid tTle3, « les prix ne font qu’augmenter ». On entend aussi chnou ban lik, avec le même sens.",[
+ "kayzid s’accorde avec le sujet : l7ala ghir katzid ttkeffes, « la situation ne fait qu’empirer ». On entend aussi chnou ban lik, avec le même sens.",[
  ('vocabulaire',"ach katban f had l5bar?","La question toute faite : ach ban lik f had l5bar?"),
  ('temps',"hadchi ghir kayzid tkeffes","Après kayzid, le verbe court : ytkeffes."),
  ('vocabulaire',"l7ousn l7eDD, pour une mauvaise nouvelle","l7ousn l7eDD : par chance. l sou2 l7eDD : par malheur.")])

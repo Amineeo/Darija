@@ -1,0 +1,105 @@
+from u68b import *
+F=u.fiche
+F('nominalisations',["Pour parler d’une activité en général, prends son nom, avec l’article : TTyab, « cuisiner » ; lheDra, « parler » ; l9raya, « étudier » ; nn3as, « dormir ».","Ce nom peut être le sujet : TTyab S3ib, « cuisiner est difficile ». Il peut suivre f ou 3la : ma kan3refch f TTyab, « je ne m’y connais pas en cuisine ».","Accorde l’adjectif. Fin en -a, en général féminin : l9raya mouhimma, lktaba S3iba. Les autres sont masculins : TTyab S3ib, nn3as zwin."],
+ "TTyab S3ib. || Cuisiner| est difficile.",
+ "Le français met souvent l’infinitif : « cuisiner est difficile ». La darija n’a pas d’infinitif : elle met un nom avec l’article.",[
+ "TTyab S3ib. || Cuisiner| est difficile.",
+ "l9raya mouhimma bezzaf. || Étudier,|2 c’est très |1important.",
+ "kat3jebni lktaba. || J’aime| écrire.",
+ "lheDra sahla! || Parler,| c’est facile !",
+ "nn3as mezyan l SSe77a. || Dormir,| c’est bon| pour| la santé.",
+ "ma_kan3refch f TTyab. || Je ne m’y connais pas| en| cuisine.",
+ "zzwaj machi dima sahel. || Le mariage| n’est pas| toujours| facile.",
+ "3endi Sou3oubat f nn3as. || J’ai| des difficultés| à| dormir.",
+ "l5edma f l7anout S3iba. || Travailler| au|2 magasin| est difficile.",
+ "baraka men lheDra! || Assez| de| paroles !",
+ "l9raya f lmdina ghalya. || Étudier| en| ville| coûte cher.",
+ "TTyab houwa lhiwaya dyali. || Cuisiner,| c’est|3 mon |2passe-temps."],
+ "kanTiyyeb S3ib. || Je cuisine| est difficile.","Un verbe conjugué ne peut pas être le sujet. Prends le nom : TTyab S3ib.",
+ "Un verbe n’a pas toujours un nom courant. On peut alors tourner la phrase avec un verbe court : sahel tDiyye3 lwe9t, « perdre du temps, c’est facile ». Et après un verbe comme bgha, garde le verbe court : bghit nTiyyeb, « je veux cuisiner ».",[
+ ('accord',"lktaba S3ib","lktaba est féminin : lktaba S3iba."),
+ ('vocabulaire',"Tyab S3ib","Une activité en général prend l’article : TTyab S3ib."),
+ ('radical',"bghit TTyab, pour « je veux cuisiner »","Après bgha, le verbe court : bghit nTiyyeb.")])
+F('droit',["Avoir le droit de : 3endi l7e99, puis le verbe court. 3endi l7e99 nerta7, « j’ai le droit de me reposer ».","Ne pas avoir le droit : ma 3endekch l7e99 tgles hna, « tu n’as pas le droit de t’asseoir ici ».","Pour affirmer un droit : men 7e99i, men 7e99ek, men 7e99ha… men 7e99ha t9ra, « elle a le droit d’étudier »."],
+ "men_7e99ha t9ra. ||0 Elle a le droit| d’étudier.",
+ "Le français dit « j’ai raison » et « j’ai le droit ». La darija dit 3endi l7e99 pour les deux : seul, « j’ai raison » ; suivi d’un verbe, « j’ai le droit de ».",[
+ "men_7e99ha t9ra. ||0 Elle a le droit| d’étudier.",
+ "ma_3endekch l7e99 tgles hna. ||0,1 Tu n’as pas le droit| de t’asseoir| ici.",
+ "3endi l7e99 nerta7! ||0,1 J’ai le droit| de me reposer !",
+ "3endek l7e99. ||0,1 Tu as raison.",
+ "men_7e99ek tbeddel ra2yek. ||0 Tu as le droit| de changer| d’avis.",
+ "men_7e99i nsewwel! ||0 J’ai le droit| de demander !",
+ "koul_wa7ed 3endou l7e99 yhDer. || Chacun|1,2 a le droit| de parler.",
+ "wach 3endna l7e99 nde5lou? || Est-ce que|1,2 nous avons le droit| d’entrer ?",
+ "ma_3endi l7e99 ngoul walou! ||0,1 Je n’ai le droit| de dire| rien !",
+ "hadou l7ou9ou9 dyalna! || Ce sont|2 nos |1droits !",
+ "nnsa w rrjal 3endhoum nefs l7ou9ou9. || Les femmes| et| les hommes| ont| les mêmes| droits.",
+ "men_7e99na n3erfou l7a9i9a. ||0 Nous avons le droit| de savoir| la vérité."],
+ "3endi l7e99 bach nerta7. ||0,1 J’ai le droit| pour| me reposer.","Pas de mot pour « de » : le verbe court suit directement. 3endi l7e99 nerta7.",
+ "men 7e99i se dit aussi seul, pour répondre : « c’est mon droit ! ». Pour une simple permission, on dit plutôt wach momkin… ? ou wach n9der… ?",[
+ ('temps',"3endi l7e99 kanerta7","Après l7e99, le verbe court : nerta7."),
+ ('personne',"men 7e99ek n9ra","La personne est la même deux fois : men 7e99ek t9ra."),
+ ('negation',"3endekch l7e99 tgles","Il manque ma : ma 3endekch l7e99 tgles.")])
+F('influence',["Dire ce qui a un effet : 2etter, puis 3la. ttilifoun kay2etter 3la nn3as, « le téléphone a un effet sur le sommeil ». Avec une personne : kay2etter 3liya.","Dire que quelqu’un compte : l3eb dewr f…, « jouer un rôle dans ». l3a2ila katl3eb dewr kbir f l7ayat dyalna.","Avec un nom : 3endou 2atar 3la…, « il a un effet sur… ». Pour nuancer : 2atar kbir, 2atar Sghir."],
+ "ttilifoun kay2etter 3la nn3as. || Le téléphone|1,2 a un effet sur| le sommeil.",
+ "Le français dit « influencer quelqu’un », sans préposition. La darija met toujours 3la : kay2etter 3liya, « il m’influence ».",[
+ "ttilifoun kay2etter 3la nn3as. || Le téléphone|1,2 a un effet sur| le sommeil.",
+ "l3a2ila katl3eb dewr kbir. || La famille| joue|3 un grand |2rôle.",
+ "lmakla 3endha 2atar 3la SSe77a. || La nourriture| a| un effet| sur| la santé.",
+ "hadchi ma_kay2etterch 3liya. || Ça|1,2 n’a pas d’effet sur moi.",
+ "ljiran l3bou dewr mouhimm f had lmechrou3. || Les voisins| ont joué| un rôle| important| dans| ce| projet.",
+ "wach ssiyasa kat2etter 3la l7ayat dyalna? || Est-ce que| la politique|2,3 a un effet sur|5 notre |4vie ?",
+ "chkoun 2etter 3lik? || Qui|1,2 t’a influencé ?",
+ "lmousi9a 3endha 2atar mezyan 3liya. || La musique| a| un effet| positif| sur moi.",
+ "lwalidin kayl3bou dewr kbir f l9raya. || Les parents| jouent|3 un grand |2rôle| dans| les études.",
+ "ttaman kay2etter 3la nnas kamlin. || Le prix|1,2 a un effet sur|4 tous |3les gens.",
+ "lmou3ellima 2ettrat 3liya bezzaf. || La maîtresse|1,2,3 m’a beaucoup influencé.",
+ "chnou ddewr dyalek f ddar? || Quel est|2 ton |1rôle| à| la maison ?"],
+ "ttilifoun kay2etterni. || Le téléphone| m’influence.","La personne ne se colle pas au verbe : elle suit 3la. kay2etter 3liya.",
+ "En ville, on entend aussi 2etter f, avec le même sens. L’unité garde 3la, la forme la plus fréquente dans les enregistrements.",[
+ ('vocabulaire',"kay2etter nn3as","Il manque 3la : kay2etter 3la nn3as."),
+ ('accord',"lmakla 3endou 2atar","lmakla est féminin : 3endha 2atar."),
+ ('vocabulaire',"kaydir dewr f…, pour « jouer un rôle »","Comme en français, on « joue » : kayl3eb dewr f…")])
+u.dialogue("Le débat du jeudi","À Agadir, Khadija organise un débat au café de Lahcen. Yassine est venu avec son neveu Rayan, seize ans, les yeux sur son téléphone.",[
+ "Khadija : lmawDou3 dyal lyoum: lmousawat f ddar. chkoun 5aSSou yTiyyeb? || Le sujet| d’| aujourd’hui :| l’égalité| à| la maison.| Qui| doit| cuisiner ?",
+ "Lahcen : sahla! TTyab dyal nnsa. hadi hiya l7ayat. || Facile !| La cuisine,| c’est pour| les femmes.|4,5 C’est| la vie.",
+ "Khadija : w hna, f_l9ahwa, chkoun kayTiyyeb? || Et| ici,| au café,| qui| cuisine ?",
+ "Lahcen : …ana. walakin hadak machi Tyab, hadik 5edma! || …Moi.| Mais| ça,| ce n’est pas| de la cuisine,| ça,| c’est du travail !",
+ "Yassine : 3endou l7e99. 5oubz me7rou9 machi Tyab. ||0,1 Il a raison.| Du pain| brûlé,| ce n’est pas| de la cuisine.",
+ "Khadija : a l7sen, had l3e9liya 5aSSha ttbeddel. nnsa w rrjal 3endhoum nefs l7ou9ou9. ||0,1 Lahcen,| cette| mentalité| doit| changer.| Les femmes| et| les hommes| ont| les mêmes| droits.",
+ "Adam : ana bdit kanTiyyeb melli kent mourahi9. lwalidin l3bou dewr kbir f hadchi. || Moi,|1,2 j’ai commencé à cuisiner| quand| j’étais| adolescent.| Mes parents| ont joué|9 un grand |8rôle| dans| ça.",
+ "Lahcen : w chkoun kayghsel lmma3en? || Et| qui| fait| la vaisselle ?",
+ "Adam : …lmousawat Sou3ouba kbira. || …L’égalité,|2 c’est une grande |1difficulté.",
+ "Yassine : w jjil jjdid? chouf rayan: 3ayech f ttilifoun. a rayan, 7na kanhDrou 3lik! || Et|2 la nouvelle |1génération ?| Regarde| Rayan :| il vit| dans| le téléphone.|8,9 Rayan,| nous| parlons| de toi !",
+ "Rayan : sme3t. ntouma lkbar, dima kattchekkaw! ttilifoun kay2etter 3lina, wa5a. w nta, a 5ali? || J’ai entendu.| Vous,| les grands,| toujours| vous vous plaignez.| Le téléphone|6,7 nous influence,| d’accord.| Et| toi,|11,12 tonton ?",
+ "Yassine : ana? men_7e99i nchouf lmaTch! || Moi ?| J’ai le droit| de regarder| le match !",
+ "Khadija : w l3amal_ttatawou3i? 3emmrek derti chi 3amal_tatawou3i, a rayan? || Et| le bénévolat ?| As-tu déjà| fait| du| bénévolat,|6,7 Rayan ?",
+ "Rayan : iyeh. koul nhar ssebt, f_dar_l3ajaza. kan3ellemhoum kifach yst3mlou ttilifoun. || Oui.| Chaque|2,3 samedi,| à la maison de retraite.| Je leur apprends| comment| utiliser| le téléphone.",
+ "Yassine : f_dar_l3ajaza? w 3lach ma_goultich liya? || À la maison de retraite ?| Et| pourquoi|3,4 ne me l’as-tu pas dit ?",
+ "Rayan : 3eyyeTt lik telt merrat. kenti katchouf lmaTch. ||0,1 Je t’ai appelé| trois| fois.| Tu étais| en train de regarder| le match.",
+ "Khadija : tbarkellah! hada houwa ddewr dyal ferd f lmoujtama3. daba, nSewwtou: chkoun bgha lmousawat? || Bravo !|1,2 Voilà| le rôle| d’| un membre| de| la société.| Maintenant,| votons :| qui| veut| l’égalité ?",
+ "Lahcen : koulna! || Nous tous !",
+ "Khadija : mezyan bezzaf. lmma3en hna. chkoun ghadi_yebda? … a rrjal, fin mchitou? ||1 Très |0bien.| La vaisselle| est ici.| Qui| va commencer ? …|6,7 Les hommes,| où| êtes-vous partis ?"],[
+ ("Selon Lahcen, pourquoi ce qu’il fait au café n’est-il pas « de la cuisine » ?",["Parce que c’est du travail","Parce que le pain est brûlé","Parce que Khadija l’aide"],0,"hadak machi Tyab, hadik 5edma!"),
+ ("Que fait Rayan le samedi ?",["Il regarde le match","Il dort toute la journée","Il aide des personnes âgées avec leur téléphone"],2,"koul nhar sebt, f dar l3ajaza."),
+ ("Que se passe-t-il après le vote ?",["Les hommes font la vaisselle","Les hommes ont disparu","Khadija fait la vaisselle"],1,"a rrjal, fin mchitou?")])
+u.texte("L’affiche de Rayan",[
+ "ana rayan, mourahi9 men agadir. koul nhar ssebt, kandir 3amal_tatawou3i f_dar_l3ajaza. || Moi,| c’est Rayan,| un adolescent| d’| Agadir.| Chaque|6,7 samedi,| je fais| du bénévolat| à la maison de retraite.",
+ "nnas kaygoulou belli ttilifoun 3endou ghir silbiyat. S7i7, kay2etter 3lina. walakin 3endou 7tta 2atar 2ijabi. || Les gens| disent| que| le téléphone| a| seulement| de mauvais côtés.| C’est vrai,|8,9 il nous influence.| Mais| il a| aussi| un effet| positif.",
+ "lalla 3icha 3endha tmanin 3am. bentha sakna f kanada. daba, kathDer m3aha koul nhar f ttilifoun! || Madame| Aïcha| a| quatre-vingts| ans.| Sa fille| vit| au| Canada.| Maintenant,| elle parle| avec elle| chaque| jour| au| téléphone !",
+ "f lewwel, ttilifoun kan te7addi kbir liha. daba, hiya lli kat3ellem S7abha! ||0,1 Au début,| le téléphone| était|5 un grand |4défi| pour elle.| Maintenant,| c’est elle| qui| apprend| à ses amis !",
+ "w hiya, 3ellmatni TTyab. TTajin dyali tTewwer bezzaf! || Et| elle,| elle m’a appris| à cuisiner.|5 Mon |4tajine|7 a beaucoup |6évolué !",
+ "koul_wa7ed 3endou dewr, w koul_wa7ed 3endou l7e99 yt3ellem. ajiw m3ana! || Chacun| a| un rôle,| et| chacun|5,6 a le droit| d’apprendre.| Venez| avec nous !"],[
+ ("Pourquoi Rayan va-t-il à la maison de retraite ?",["Pour rendre visite à son grand-père","Pour aider, comme bénévole","Pour travailler dans la cuisine"],1,"kandir 3amal tatawou3i f dar l3ajaza."),
+ ("Que dit Rayan du téléphone ?",["Il n’a que des mauvais côtés","Il n’a aucun effet sur les jeunes","Il a aussi un effet positif"],2,"3endou 7tta 2atar 2ijabi."),
+ ("Qu’est-ce que Rayan a appris de lalla Aïcha ?",["À cuisiner","À téléphoner au Canada","À jouer aux cartes"],0,"3ellmatni TTyab.")])
+u.situation("Qui fait la vaisselle ?","Tu vis en colocation avec Rayan, qui ne quitte pas son téléphone. La vaisselle attend depuis trois jours. Discute avec lui, sans te fâcher, et trouvez un accord.","Rayan",[
+ ('debut',"ana 3eyyan. men_7e99i nerta7, yak? || Moi,| je suis fatigué.| J’ai le droit| de me reposer,| non ?",[("men_7e99ek, walakin 7tta ana 3endi l7e99 nerta7. ||0 Tu as le droit,| mais|3 moi |2aussi,|4,5 j’ai le droit| de me reposer.",'droit'),("hadi ghir 2ananiya! || Ça, c’est|2 de l’égoïsme |1pur !",'fache')],None),
+ ('fache',"iwa, ma_kan7emlch nti9ad! || Eh bien,| je ne supporte pas| la critique !",[("sme7_liya. bghit ghir lmousawat. || Pardon.| Je veux| seulement| l’égalité.",'droit'),("wa5a, ana ghadi_nghsel lmma3en bou7di. || D’accord,| moi,| je vais laver| la vaisselle| tout seul.",'fin-courte')],None),
+ ('droit',"m39oul. walakin lmma3en Sou3ouba kbira… || C’est raisonnable.| Mais| la vaisselle,|4 c’est une grande |3difficulté…",[("koul_wa7ed 3endou dewr: nta lmma3en, ana TTyab. || Chacun| a| un rôle :| toi,| la vaisselle,| moi,| la cuisine.",'accord'),("chouf l7aja b Tari9a 2ijabiya: hada te7addi! || Regarde| la chose| d’| une façon| positive :| c’est| un défi !",'accord')],None),
+ ('accord',"wa5a. nta ghadi_tTiyyeb koul nhar? || D’accord.| Toi,| tu vas cuisiner| chaque| jour ?",[("la, nhar ana, nhar nta. hadi hiya lmousawat! || Non,| un jour| moi,| un jour| toi.|5,6 C’est ça,| l’égalité !",'fin-ok'),("iyeh, koul nhar! || Oui,| chaque| jour !",'fin-vite')],None),
+ ('fin-ok',"mwafe9! w chkoun ghadi_yebda? ana? kent 3aref! || D’accord !| Et| qui| va commencer ?| Moi ?|5,6 Je le savais !",[],('reussie',"Tu as reconnu son droit, défendu le tien et partagé les rôles. Une vraie discussion.")),
+ ('fin-vite',"tbarkellah 3lik! had l3e9liya kat3jebni! ||0,1 Bravo !| Cette| mentalité| me plaît !",[],('reussie',"Vous êtes d’accord, mais tu cuisineras tous les jours. Pour partager : nhar ana, nhar nta.")),
+ ('fin-courte',"choukran! nta 2ijabi bezzaf! || Merci !| Toi,|3 tu es très |2positif !",[],('maladroite',"Tu feras la vaisselle jusqu’à l’été. Défends ton droit : 7tta ana 3endi l7e99 nerta7."))])
+u.unite([('Khadija',"elle anime le débat, et ne lâche rien"),('Lahcen',"il cuisine toute la journée, mais ne l’avoue pas"),('Rayan',"seize ans, neveu de Yassine, plein de surprises"),('Yassine',"il critique le téléphone, sauf pour le match"),('Adam',"pour l’égalité, sauf devant la vaisselle")],"Les aînés, au cœur de la famille",
+ "Au Maroc, beaucoup de familles gardent leurs aînés à la maison, et l’on s’adresse à eux avec respect : 7ajj, 7ajja, lalla, ou 3emmi et 5alti sans lien de parenté. Embrasser la main ou le front d’un grand-parent reste un geste courant. Les façons de vivre changent, surtout en ville, et le sujet anime bien des discussions de café.")

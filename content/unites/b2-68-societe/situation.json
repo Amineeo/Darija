@@ -1,0 +1,1243 @@
+{
+  "id": "b2-68-situation",
+  "titre": "Qui fait la vaisselle ?",
+  "mission": "Tu vis en colocation avec Rayan, qui ne quitte pas son téléphone. La vaisselle attend depuis trois jours. Discute avec lui, sans te fâcher, et trouvez un accord.",
+  "depart": "debut",
+  "noeuds": [
+    {
+      "id": "debut",
+      "personnage": "Rayan",
+      "replique": {
+        "arabe": "أنا عيّان. من حقّي نرتاح، ياك؟",
+        "latin": "ana 3eyyan. men 7e99i nerta7, yak?",
+        "francais": "Moi, je suis fatigué. J’ai le droit de me reposer, non ?",
+        "audio": null,
+        "segments": [
+          {
+            "arabe": "أنا",
+            "latin": "ana",
+            "mot_id": "a1-01-ana",
+            "nature": "pronom",
+            "glose": "moi, je",
+            "francais_indices": [
+              0
+            ]
+          },
+          {
+            "arabe": "عيّان",
+            "latin": "3eyyan",
+            "mot_id": "a1-09-3eyyan",
+            "nature": "adjectif",
+            "glose": "fatigué",
+            "francais_indices": [
+              1,
+              2,
+              3
+            ]
+          },
+          {
+            "arabe": "من حقّي",
+            "latin": "men 7e99i",
+            "mot_id": "b2-68-men-7e99",
+            "nature": "expression",
+            "glose": "c’est mon droit",
+            "francais_indices": [
+              4,
+              5,
+              6,
+              7
+            ]
+          },
+          {
+            "arabe": "نرتاح",
+            "latin": "nerta7",
+            "mot_id": "a1-12-kanerta7",
+            "nature": "verbe",
+            "parties": [
+              {
+                "arabe": "ن",
+                "latin": "n",
+                "role": "prefixe"
+              },
+              {
+                "arabe": "رتاح",
+                "latin": "erta7",
+                "role": "radical"
+              }
+            ],
+            "glose": "se reposer, avec « je »",
+            "francais_indices": [
+              8,
+              9,
+              10
+            ]
+          },
+          {
+            "arabe": "ياك",
+            "latin": "yak",
+            "mot_id": "a2-36-yak",
+            "nature": "expression",
+            "glose": "n’est-ce pas",
+            "francais_indices": [
+              11
+            ]
+          }
+        ]
+      },
+      "choix": [
+        {
+          "phrase": {
+            "arabe": "من حقّك، ولكن حتى أنا عندي الحقّ نرتاح.",
+            "latin": "men 7e99ek, walakin 7tta ana 3endi l7e99 nerta7.",
+            "francais": "Tu as le droit, mais moi aussi, j’ai le droit de me reposer.",
+            "audio": null,
+            "segments": [
+              {
+                "arabe": "من حقّك",
+                "latin": "men 7e99ek",
+                "mot_id": "b2-68-men-7e99",
+                "nature": "expression",
+                "glose": "c’est ton droit",
+                "francais_indices": [
+                  0,
+                  1,
+                  2,
+                  3
+                ]
+              },
+              {
+                "arabe": "ولكن",
+                "latin": "walakin",
+                "mot_id": "a1-02-walakin",
+                "nature": "connecteur",
+                "glose": "mais",
+                "francais_indices": [
+                  4
+                ]
+              },
+              {
+                "arabe": "حتى",
+                "latin": "7tta",
+                "mot_id": "a1-03-7tta",
+                "nature": "adverbe",
+                "glose": "aussi",
+                "francais_indices": [
+                  6
+                ]
+              },
+              {
+                "arabe": "أنا",
+                "latin": "ana",
+                "mot_id": "a1-01-ana",
+                "nature": "pronom",
+                "glose": "moi, je",
+                "francais_indices": [
+                  5
+                ]
+              },
+              {
+                "arabe": "عندي",
+                "latin": "3endi",
+                "mot_id": "a1-02-3endi",
+                "nature": "expression",
+                "parties": [
+                  {
+                    "arabe": "عند",
+                    "latin": "3end",
+                    "role": "radical"
+                  },
+                  {
+                    "arabe": "ي",
+                    "latin": "i",
+                    "role": "pronom"
+                  }
+                ],
+                "glose": "j’ai",
+                "francais_indices": [
+                  7,
+                  8,
+                  9,
+                  10
+                ]
+              },
+              {
+                "arabe": "الحقّ",
+                "latin": "l7e99",
+                "mot_id": null,
+                "nature": "nom",
+                "glose": "la raison, le droit",
+                "francais_indices": [
+                  7,
+                  8,
+                  9,
+                  10
+                ]
+              },
+              {
+                "arabe": "نرتاح",
+                "latin": "nerta7",
+                "mot_id": "a1-12-kanerta7",
+                "nature": "verbe",
+                "parties": [
+                  {
+                    "arabe": "ن",
+                    "latin": "n",
+                    "role": "prefixe"
+                  },
+                  {
+                    "arabe": "رتاح",
+                    "latin": "erta7",
+                    "role": "radical"
+                  }
+                ],
+                "glose": "se reposer, avec « je »",
+                "francais_indices": [
+                  11,
+                  12,
+                  13
+                ]
+              }
+            ]
+          },
+          "suivant": "droit"
+        },
+        {
+          "phrase": {
+            "arabe": "هادي غير أنانية!",
+            "latin": "hadi ghir 2ananiya!",
+            "francais": "Ça, c’est de l’égoïsme pur !",
+            "audio": null,
+            "segments": [
+              {
+                "arabe": "هادي",
+                "latin": "hadi",
+                "mot_id": "a1-02-hadi",
+                "nature": "pronom",
+                "glose": "celle-ci, c’est",
+                "francais_indices": [
+                  0,
+                  1,
+                  2
+                ]
+              },
+              {
+                "arabe": "غير",
+                "latin": "ghir",
+                "mot_id": "a1-04-ghir",
+                "nature": "adverbe",
+                "glose": "seulement",
+                "francais_indices": [
+                  6
+                ]
+              },
+              {
+                "arabe": "أنانية",
+                "latin": "2ananiya",
+                "mot_id": "b2-68-2ananiya",
+                "nature": "nom",
+                "glose": "égoïsme",
+                "francais_indices": [
+                  3,
+                  4,
+                  5
+                ]
+              }
+            ]
+          },
+          "suivant": "fache"
+        }
+      ],
+      "fin": null
+    },
+    {
+      "id": "fache",
+      "personnage": "Rayan",
+      "replique": {
+        "arabe": "إوا، ما كنحملش نتيقاد!",
+        "latin": "iwa, ma kan7emlch nti9ad!",
+        "francais": "Eh bien, je ne supporte pas la critique !",
+        "audio": null,
+        "segments": [
+          {
+            "arabe": "إوا",
+            "latin": "iwa",
+            "mot_id": "b1-39-iwa",
+            "nature": "expression",
+            "glose": "eh bien, alors",
+            "francais_indices": [
+              0,
+              1
+            ]
+          },
+          {
+            "arabe": "ما كنحملش",
+            "latin": "ma kan7emlch",
+            "mot_id": null,
+            "nature": "verbe",
+            "glose": "je ne supporte pas",
+            "francais_indices": [
+              2,
+              3,
+              4,
+              5
+            ]
+          },
+          {
+            "arabe": "نتيقاد",
+            "latin": "nti9ad",
+            "mot_id": "b2-68-nti9ad",
+            "nature": "nom",
+            "glose": "critique",
+            "francais_indices": [
+              6,
+              7
+            ]
+          }
+        ]
+      },
+      "choix": [
+        {
+          "phrase": {
+            "arabe": "سمح ليا. بغيت غير المساواة.",
+            "latin": "sme7 liya. bghit ghir lmousawat.",
+            "francais": "Pardon. Je veux seulement l’égalité.",
+            "audio": null,
+            "segments": [
+              {
+                "arabe": "سمح ليا",
+                "latin": "sme7 liya",
+                "mot_id": null,
+                "nature": "expression",
+                "glose": "pardon, à un homme",
+                "francais_indices": [
+                  0
+                ]
+              },
+              {
+                "arabe": "بغيت",
+                "latin": "bghit",
+                "mot_id": "a1-03-bgha",
+                "nature": "verbe",
+                "parties": [
+                  {
+                    "arabe": "بغي",
+                    "latin": "bghi",
+                    "role": "radical"
+                  },
+                  {
+                    "arabe": "ت",
+                    "latin": "t",
+                    "role": "suffixe"
+                  }
+                ],
+                "glose": "je veux",
+                "francais_indices": [
+                  1,
+                  2
+                ]
+              },
+              {
+                "arabe": "غير",
+                "latin": "ghir",
+                "mot_id": "a1-04-ghir",
+                "nature": "adverbe",
+                "glose": "seulement",
+                "francais_indices": [
+                  3
+                ]
+              },
+              {
+                "arabe": "المساواة",
+                "latin": "lmousawat",
+                "mot_id": "b2-68-mousawat",
+                "nature": "nom",
+                "parties": [
+                  {
+                    "latin": "l",
+                    "arabe": "ال",
+                    "role": "article",
+                    "nature": "article"
+                  },
+                  {
+                    "latin": "mousawat",
+                    "arabe": "مساواة",
+                    "role": "radical"
+                  }
+                ],
+                "glose": "l’égalité",
+                "francais_indices": [
+                  4,
+                  5
+                ]
+              }
+            ]
+          },
+          "suivant": "droit"
+        },
+        {
+          "phrase": {
+            "arabe": "واخا، أنا غادي نغسل المّاعن بوحدي.",
+            "latin": "wa5a, ana ghadi nghsel lmma3en bou7di.",
+            "francais": "D’accord, moi, je vais laver la vaisselle tout seul.",
+            "audio": null,
+            "segments": [
+              {
+                "arabe": "واخا",
+                "latin": "wa5a",
+                "mot_id": "a1-03-wa5a",
+                "nature": "expression",
+                "glose": "d’accord",
+                "francais_indices": [
+                  0,
+                  1
+                ]
+              },
+              {
+                "arabe": "أنا",
+                "latin": "ana",
+                "mot_id": "a1-01-ana",
+                "nature": "pronom",
+                "glose": "moi, je",
+                "francais_indices": [
+                  2
+                ]
+              },
+              {
+                "arabe": "غادي نغسل",
+                "latin": "ghadi nghsel",
+                "mot_id": "a1-12-kanghsel",
+                "nature": "verbe",
+                "glose": "je vais laver",
+                "francais_indices": [
+                  3,
+                  4,
+                  5
+                ]
+              },
+              {
+                "arabe": "المّاعن",
+                "latin": "lmma3en",
+                "mot_id": null,
+                "nature": "nom",
+                "glose": "la vaisselle",
+                "francais_indices": [
+                  6,
+                  7
+                ]
+              },
+              {
+                "arabe": "بوحدي",
+                "latin": "bou7di",
+                "mot_id": "a2-18-bou7di",
+                "nature": "adverbe",
+                "parties": [
+                  {
+                    "arabe": "بوحد",
+                    "latin": "bou7d",
+                    "role": "radical"
+                  },
+                  {
+                    "arabe": "ي",
+                    "latin": "i",
+                    "nature": "pronom",
+                    "role": "pronom"
+                  }
+                ],
+                "glose": "tout seul, avec « je »",
+                "francais_indices": [
+                  8,
+                  9
+                ]
+              }
+            ]
+          },
+          "suivant": "fin-courte"
+        }
+      ],
+      "fin": null
+    },
+    {
+      "id": "droit",
+      "personnage": "Rayan",
+      "replique": {
+        "arabe": "معقول. ولكن المّاعن صعوبة كبيرة…",
+        "latin": "m39oul. walakin lmma3en Sou3ouba kbira…",
+        "francais": "C’est raisonnable. Mais la vaisselle, c’est une grande difficulté…",
+        "audio": null,
+        "segments": [
+          {
+            "arabe": "معقول",
+            "latin": "m39oul",
+            "mot_id": "b1-52-m39oul",
+            "nature": "adjectif",
+            "glose": "raisonnable, juste",
+            "francais_indices": [
+              0,
+              1,
+              2
+            ]
+          },
+          {
+            "arabe": "ولكن",
+            "latin": "walakin",
+            "mot_id": "a1-02-walakin",
+            "nature": "connecteur",
+            "glose": "mais",
+            "francais_indices": [
+              3
+            ]
+          },
+          {
+            "arabe": "المّاعن",
+            "latin": "lmma3en",
+            "mot_id": null,
+            "nature": "nom",
+            "glose": "la vaisselle",
+            "francais_indices": [
+              4,
+              5
+            ]
+          },
+          {
+            "arabe": "صعوبة",
+            "latin": "Sou3ouba",
+            "mot_id": "b2-68-sou3ouba",
+            "nature": "nom",
+            "glose": "difficulté",
+            "francais_indices": [
+              10
+            ]
+          },
+          {
+            "arabe": "كبيرة",
+            "latin": "kbira",
+            "mot_id": "a1-02-kbir",
+            "nature": "adjectif",
+            "parties": [
+              {
+                "arabe": "كبير",
+                "latin": "kbir",
+                "role": "radical"
+              },
+              {
+                "arabe": "ة",
+                "latin": "a",
+                "role": "suffixe"
+              }
+            ],
+            "glose": "grande",
+            "francais_indices": [
+              6,
+              7,
+              8,
+              9
+            ]
+          }
+        ]
+      },
+      "choix": [
+        {
+          "phrase": {
+            "arabe": "كل واحد عندو دور: نتا المّاعن، أنا الطياب.",
+            "latin": "koul wa7ed 3endou dewr: nta lmma3en, ana TTyab.",
+            "francais": "Chacun a un rôle : toi, la vaisselle, moi, la cuisine.",
+            "audio": null,
+            "segments": [
+              {
+                "arabe": "كل واحد",
+                "latin": "koul wa7ed",
+                "mot_id": "b1-54-koul-wa7ed",
+                "nature": "pronom",
+                "glose": "chacun",
+                "francais_indices": [
+                  0
+                ]
+              },
+              {
+                "arabe": "عندو",
+                "latin": "3endou",
+                "mot_id": "a1-02-3endi",
+                "nature": "expression",
+                "parties": [
+                  {
+                    "arabe": "عند",
+                    "latin": "3end",
+                    "role": "radical"
+                  },
+                  {
+                    "arabe": "و",
+                    "latin": "ou",
+                    "role": "pronom"
+                  }
+                ],
+                "glose": "il a",
+                "francais_indices": [
+                  1
+                ]
+              },
+              {
+                "arabe": "دور",
+                "latin": "dewr",
+                "mot_id": "b2-68-dewr",
+                "nature": "nom",
+                "glose": "rôle",
+                "francais_indices": [
+                  2,
+                  3
+                ]
+              },
+              {
+                "arabe": "نتا",
+                "latin": "nta",
+                "mot_id": "a1-01-nta",
+                "nature": "pronom",
+                "glose": "toi, à un homme",
+                "francais_indices": [
+                  4
+                ]
+              },
+              {
+                "arabe": "المّاعن",
+                "latin": "lmma3en",
+                "mot_id": null,
+                "nature": "nom",
+                "glose": "la vaisselle",
+                "francais_indices": [
+                  5,
+                  6
+                ]
+              },
+              {
+                "arabe": "أنا",
+                "latin": "ana",
+                "mot_id": "a1-01-ana",
+                "nature": "pronom",
+                "glose": "moi, je",
+                "francais_indices": [
+                  7
+                ]
+              },
+              {
+                "arabe": "الطياب",
+                "latin": "TTyab",
+                "mot_id": "b2-68-tyab",
+                "nature": "nom",
+                "parties": [
+                  {
+                    "latin": "T",
+                    "arabe": "ال",
+                    "role": "article",
+                    "nature": "article"
+                  },
+                  {
+                    "latin": "Tyab",
+                    "arabe": "طياب",
+                    "role": "radical"
+                  }
+                ],
+                "glose": "la cuisine, le fait de cuisiner",
+                "francais_indices": [
+                  8,
+                  9
+                ]
+              }
+            ]
+          },
+          "suivant": "accord"
+        },
+        {
+          "phrase": {
+            "arabe": "شوف الحاجة ب طريقة إيجابية: هادا تحدّي!",
+            "latin": "chouf l7aja b Tari9a 2ijabiya: hada te7addi!",
+            "francais": "Regarde la chose d’une façon positive : c’est un défi !",
+            "audio": null,
+            "segments": [
+              {
+                "arabe": "شوف",
+                "latin": "chouf",
+                "mot_id": "a1-02-chaf",
+                "nature": "verbe",
+                "parties": [
+                  {
+                    "arabe": "شوف",
+                    "latin": "chouf",
+                    "role": "radical"
+                  }
+                ],
+                "glose": "regarde",
+                "francais_indices": [
+                  0
+                ]
+              },
+              {
+                "arabe": "الحاجة",
+                "latin": "l7aja",
+                "mot_id": null,
+                "nature": "nom",
+                "parties": [
+                  {
+                    "arabe": "ال",
+                    "latin": "l",
+                    "nature": "article",
+                    "role": "article"
+                  },
+                  {
+                    "arabe": "حاجة",
+                    "latin": "7aja",
+                    "role": "radical"
+                  }
+                ],
+                "glose": "la chose",
+                "francais_indices": [
+                  1,
+                  2
+                ]
+              },
+              {
+                "arabe": "ب",
+                "latin": "b",
+                "mot_id": null,
+                "nature": "preposition",
+                "glose": "avec, de",
+                "francais_indices": [
+                  3
+                ]
+              },
+              {
+                "arabe": "طريقة",
+                "latin": "Tari9a",
+                "mot_id": null,
+                "nature": "nom",
+                "glose": "manière, façon",
+                "francais_indices": [
+                  4,
+                  5
+                ]
+              },
+              {
+                "arabe": "إيجابية",
+                "latin": "2ijabiya",
+                "mot_id": "b2-68-2ijabi",
+                "nature": "adjectif",
+                "glose": "positive",
+                "francais_indices": [
+                  6
+                ]
+              },
+              {
+                "arabe": "هادا",
+                "latin": "hada",
+                "mot_id": "a1-02-hada",
+                "nature": "pronom",
+                "glose": "celui-ci, c’est",
+                "francais_indices": [
+                  7,
+                  8
+                ]
+              },
+              {
+                "arabe": "تحدّي",
+                "latin": "te7addi",
+                "mot_id": "b2-68-te7addi",
+                "nature": "nom",
+                "glose": "défi",
+                "francais_indices": [
+                  9,
+                  10
+                ]
+              }
+            ]
+          },
+          "suivant": "accord"
+        }
+      ],
+      "fin": null
+    },
+    {
+      "id": "accord",
+      "personnage": "Rayan",
+      "replique": {
+        "arabe": "واخا. نتا غادي تطيّب كل نهار؟",
+        "latin": "wa5a. nta ghadi tTiyyeb koul nhar?",
+        "francais": "D’accord. Toi, tu vas cuisiner chaque jour ?",
+        "audio": null,
+        "segments": [
+          {
+            "arabe": "واخا",
+            "latin": "wa5a",
+            "mot_id": "a1-03-wa5a",
+            "nature": "expression",
+            "glose": "d’accord",
+            "francais_indices": [
+              0,
+              1
+            ]
+          },
+          {
+            "arabe": "نتا",
+            "latin": "nta",
+            "mot_id": "a1-01-nta",
+            "nature": "pronom",
+            "glose": "toi, à un homme",
+            "francais_indices": [
+              2
+            ]
+          },
+          {
+            "arabe": "غادي تطيّب",
+            "latin": "ghadi tTiyyeb",
+            "mot_id": "a1-08-tiyyeb",
+            "nature": "verbe",
+            "glose": "cuisiner, futur, avec « tu »",
+            "francais_indices": [
+              3,
+              4,
+              5
+            ]
+          },
+          {
+            "arabe": "كل",
+            "latin": "koul",
+            "mot_id": null,
+            "nature": "adjectif",
+            "glose": "chaque",
+            "francais_indices": [
+              6
+            ]
+          },
+          {
+            "arabe": "نهار",
+            "latin": "nhar",
+            "mot_id": "a1-06-nhar",
+            "nature": "nom",
+            "glose": "jour",
+            "francais_indices": [
+              7
+            ]
+          }
+        ]
+      },
+      "choix": [
+        {
+          "phrase": {
+            "arabe": "لا، نهار أنا، نهار نتا. هادي هي المساواة!",
+            "latin": "la, nhar ana, nhar nta. hadi hiya lmousawat!",
+            "francais": "Non, un jour moi, un jour toi. C’est ça, l’égalité !",
+            "audio": null,
+            "segments": [
+              {
+                "arabe": "لا",
+                "latin": "la",
+                "mot_id": null,
+                "nature": "adverbe",
+                "glose": "non",
+                "francais_indices": [
+                  0
+                ]
+              },
+              {
+                "arabe": "نهار",
+                "latin": "nhar",
+                "mot_id": "a1-06-nhar",
+                "nature": "nom",
+                "glose": "jour",
+                "francais_indices": [
+                  1,
+                  2
+                ]
+              },
+              {
+                "arabe": "أنا",
+                "latin": "ana",
+                "mot_id": "a1-01-ana",
+                "nature": "pronom",
+                "glose": "moi, je",
+                "francais_indices": [
+                  3
+                ]
+              },
+              {
+                "arabe": "نهار",
+                "latin": "nhar",
+                "mot_id": "a1-06-nhar",
+                "nature": "nom",
+                "glose": "jour",
+                "francais_indices": [
+                  4,
+                  5
+                ]
+              },
+              {
+                "arabe": "نتا",
+                "latin": "nta",
+                "mot_id": "a1-01-nta",
+                "nature": "pronom",
+                "glose": "toi, à un homme",
+                "francais_indices": [
+                  6
+                ]
+              },
+              {
+                "arabe": "هادي",
+                "latin": "hadi",
+                "mot_id": "a1-02-hadi",
+                "nature": "pronom",
+                "glose": "celle-ci, c’est",
+                "francais_indices": [
+                  7,
+                  8,
+                  9
+                ]
+              },
+              {
+                "arabe": "هي",
+                "latin": "hiya",
+                "mot_id": "a1-01-hiya",
+                "nature": "pronom",
+                "glose": "elle",
+                "francais_indices": [
+                  7,
+                  8,
+                  9
+                ]
+              },
+              {
+                "arabe": "المساواة",
+                "latin": "lmousawat",
+                "mot_id": "b2-68-mousawat",
+                "nature": "nom",
+                "parties": [
+                  {
+                    "latin": "l",
+                    "arabe": "ال",
+                    "role": "article",
+                    "nature": "article"
+                  },
+                  {
+                    "latin": "mousawat",
+                    "arabe": "مساواة",
+                    "role": "radical"
+                  }
+                ],
+                "glose": "l’égalité",
+                "francais_indices": [
+                  10,
+                  11
+                ]
+              }
+            ]
+          },
+          "suivant": "fin-ok"
+        },
+        {
+          "phrase": {
+            "arabe": "إيه، كل نهار!",
+            "latin": "iyeh, koul nhar!",
+            "francais": "Oui, chaque jour !",
+            "audio": null,
+            "segments": [
+              {
+                "arabe": "إيه",
+                "latin": "iyeh",
+                "mot_id": "a1-01-iyeh",
+                "nature": "expression",
+                "glose": "oui",
+                "francais_indices": [
+                  0
+                ]
+              },
+              {
+                "arabe": "كل",
+                "latin": "koul",
+                "mot_id": null,
+                "nature": "adjectif",
+                "glose": "chaque",
+                "francais_indices": [
+                  1
+                ]
+              },
+              {
+                "arabe": "نهار",
+                "latin": "nhar",
+                "mot_id": "a1-06-nhar",
+                "nature": "nom",
+                "glose": "jour",
+                "francais_indices": [
+                  2
+                ]
+              }
+            ]
+          },
+          "suivant": "fin-vite"
+        }
+      ],
+      "fin": null
+    },
+    {
+      "id": "fin-ok",
+      "personnage": "Rayan",
+      "replique": {
+        "arabe": "موافق! و شكون غادي يبدا؟ أنا؟ كنت عارف!",
+        "latin": "mwafe9! w chkoun ghadi yebda? ana? kent 3aref!",
+        "francais": "D’accord ! Et qui va commencer ? Moi ? Je le savais !",
+        "audio": null,
+        "segments": [
+          {
+            "arabe": "موافق",
+            "latin": "mwafe9",
+            "mot_id": "b2-63-mwafe9",
+            "nature": "adjectif",
+            "glose": "d’accord, qui accepte",
+            "francais_indices": [
+              0,
+              1
+            ]
+          },
+          {
+            "arabe": "و",
+            "latin": "w",
+            "mot_id": "a1-01-w",
+            "nature": "connecteur",
+            "glose": "et",
+            "francais_indices": [
+              2
+            ]
+          },
+          {
+            "arabe": "شكون",
+            "latin": "chkoun",
+            "mot_id": "a1-01-chkoun",
+            "nature": "interrogatif",
+            "glose": "qui",
+            "francais_indices": [
+              3
+            ]
+          },
+          {
+            "arabe": "غادي يبدا",
+            "latin": "ghadi yebda",
+            "mot_id": "b1-41-bda",
+            "nature": "verbe",
+            "glose": "il va commencer",
+            "francais_indices": [
+              4,
+              5
+            ]
+          },
+          {
+            "arabe": "أنا",
+            "latin": "ana",
+            "mot_id": "a1-01-ana",
+            "nature": "pronom",
+            "glose": "moi, je",
+            "francais_indices": [
+              6
+            ]
+          },
+          {
+            "arabe": "كنت",
+            "latin": "kent",
+            "mot_id": "a1-02-kan",
+            "nature": "verbe",
+            "glose": "j’étais",
+            "francais_indices": [
+              7,
+              8,
+              9
+            ]
+          },
+          {
+            "arabe": "عارف",
+            "latin": "3aref",
+            "mot_id": "a1-10-3ref",
+            "nature": "adjectif",
+            "glose": "il connaît, qui sait",
+            "francais_indices": [
+              7,
+              8,
+              9
+            ]
+          }
+        ]
+      },
+      "choix": [],
+      "fin": {
+        "type": "reussie",
+        "explication": "Tu as reconnu son droit, défendu le tien et partagé les rôles. Une vraie discussion."
+      }
+    },
+    {
+      "id": "fin-vite",
+      "personnage": "Rayan",
+      "replique": {
+        "arabe": "تبارك الله عليك! هاد العقلية كتعجبني!",
+        "latin": "tbarkellah 3lik! had l3e9liya kat3jebni!",
+        "francais": "Bravo ! Cette mentalité me plaît !",
+        "audio": null,
+        "segments": [
+          {
+            "arabe": "تبارك الله",
+            "latin": "tbarkellah",
+            "mot_id": "a2-25-tbarkellah",
+            "nature": "expression",
+            "glose": "bravo, quelle merveille",
+            "francais_indices": [
+              0
+            ]
+          },
+          {
+            "arabe": "عليك",
+            "latin": "3lik",
+            "mot_id": "a1-05-3la",
+            "nature": "preposition",
+            "parties": [
+              {
+                "arabe": "عل",
+                "latin": "3l",
+                "nature": "preposition",
+                "role": "radical"
+              },
+              {
+                "arabe": "يك",
+                "latin": "ik",
+                "nature": "pronom",
+                "role": "pronom"
+              }
+            ],
+            "glose": "sur toi ; ici : toi",
+            "francais_indices": [
+              0
+            ]
+          },
+          {
+            "arabe": "هاد",
+            "latin": "had",
+            "mot_id": null,
+            "nature": "pronom",
+            "glose": "ce, cette",
+            "francais_indices": [
+              1
+            ]
+          },
+          {
+            "arabe": "العقلية",
+            "latin": "l3e9liya",
+            "mot_id": "b2-68-3e9liya",
+            "nature": "nom",
+            "parties": [
+              {
+                "latin": "l",
+                "arabe": "ال",
+                "role": "article",
+                "nature": "article"
+              },
+              {
+                "latin": "3e9liya",
+                "arabe": "عقلية",
+                "role": "radical"
+              }
+            ],
+            "glose": "la mentalité",
+            "francais_indices": [
+              2
+            ]
+          },
+          {
+            "arabe": "كتعجبني",
+            "latin": "kat3jebni",
+            "mot_id": null,
+            "nature": "verbe",
+            "parties": [
+              {
+                "arabe": "كتعجب",
+                "latin": "kat3jeb",
+                "role": "radical"
+              },
+              {
+                "arabe": "ني",
+                "latin": "ni",
+                "nature": "pronom",
+                "role": "pronom"
+              }
+            ],
+            "glose": "elle me plaît : j’aime",
+            "francais_indices": [
+              3,
+              4
+            ]
+          }
+        ]
+      },
+      "choix": [],
+      "fin": {
+        "type": "reussie",
+        "explication": "Vous êtes d’accord, mais tu cuisineras tous les jours. Pour partager : nhar ana, nhar nta."
+      }
+    },
+    {
+      "id": "fin-courte",
+      "personnage": "Rayan",
+      "replique": {
+        "arabe": "شكرا! نتا إيجابي بزاف!",
+        "latin": "choukran! nta 2ijabi bezzaf!",
+        "francais": "Merci ! Toi, tu es très positif !",
+        "audio": null,
+        "segments": [
+          {
+            "arabe": "شكرا",
+            "latin": "choukran",
+            "mot_id": "a1-01-choukran",
+            "nature": "expression",
+            "glose": "merci",
+            "francais_indices": [
+              0
+            ]
+          },
+          {
+            "arabe": "نتا",
+            "latin": "nta",
+            "mot_id": "a1-01-nta",
+            "nature": "pronom",
+            "glose": "toi, à un homme",
+            "francais_indices": [
+              1
+            ]
+          },
+          {
+            "arabe": "إيجابي",
+            "latin": "2ijabi",
+            "mot_id": "b2-68-2ijabi",
+            "nature": "adjectif",
+            "glose": "positif",
+            "francais_indices": [
+              5
+            ]
+          },
+          {
+            "arabe": "بزاف",
+            "latin": "bezzaf",
+            "mot_id": "a1-03-bezzaf",
+            "nature": "adverbe",
+            "glose": "beaucoup, très",
+            "francais_indices": [
+              2,
+              3,
+              4
+            ]
+          }
+        ]
+      },
+      "choix": [],
+      "fin": {
+        "type": "maladroite",
+        "explication": "Tu feras la vaisselle jusqu’à l’été. Défends ton droit : 7tta ana 3endi l7e99 nerta7."
+      }
+    }
+  ],
+  "source": {
+    "type": "modele",
+    "ref": null
+  },
+  "doute": null,
+  "review_status": "a_relire"
+}
