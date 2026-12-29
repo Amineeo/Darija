@@ -1,0 +1,1307 @@
+{
+  "id": "b2-67-situation",
+  "titre": "Vrai ou faux ?",
+  "mission": "Yassine t’appelle, affolé : on lui a dit que le gouvernement va fermer la plage. Demande sa source, garde la tête froide et commente avec prudence.",
+  "depart": "debut",
+  "noeuds": [
+    {
+      "id": "debut",
+      "personnage": "Yassine",
+      "replique": {
+        "arabe": "سمعتي الخبر؟ تڭال ليّا بلي الحكومة غادي تسدّ البحر!",
+        "latin": "sme3ti l5bar? ttgal liya belli l7oukouma ghadi tsedd lb7er!",
+        "francais": "Tu as entendu la nouvelle ? On m’a dit que le gouvernement va fermer la plage !",
+        "audio": null,
+        "segments": [
+          {
+            "arabe": "سمعتي",
+            "latin": "sme3ti",
+            "mot_id": "a2-30-sme3",
+            "nature": "verbe",
+            "parties": [
+              {
+                "arabe": "سمع",
+                "latin": "sme3",
+                "role": "radical"
+              },
+              {
+                "arabe": "تي",
+                "latin": "ti",
+                "role": "suffixe"
+              }
+            ],
+            "glose": "tu as écouté",
+            "francais_indices": [
+              0,
+              1,
+              2
+            ]
+          },
+          {
+            "arabe": "الخبر",
+            "latin": "l5bar",
+            "mot_id": "a2-18-5bar",
+            "nature": "nom",
+            "parties": [
+              {
+                "arabe": "ال",
+                "latin": "l",
+                "role": "article"
+              },
+              {
+                "arabe": "خبر",
+                "latin": "5bar",
+                "role": "radical"
+              }
+            ],
+            "glose": "la nouvelle",
+            "francais_indices": [
+              3,
+              4
+            ]
+          },
+          {
+            "arabe": "تڭال ليّا",
+            "latin": "ttgal liya",
+            "mot_id": "b2-67-ttgal-liya",
+            "nature": "expression",
+            "glose": "on m’a dit",
+            "francais_indices": [
+              5,
+              6,
+              7,
+              8
+            ]
+          },
+          {
+            "arabe": "بلي",
+            "latin": "belli",
+            "mot_id": null,
+            "nature": "connecteur",
+            "glose": "que",
+            "francais_indices": [
+              9
+            ]
+          },
+          {
+            "arabe": "الحكومة",
+            "latin": "l7oukouma",
+            "mot_id": "b2-67-7oukouma",
+            "nature": "nom",
+            "parties": [
+              {
+                "latin": "l",
+                "arabe": "ال",
+                "role": "article",
+                "nature": "article"
+              },
+              {
+                "latin": "7oukouma",
+                "arabe": "حكومة",
+                "role": "radical"
+              }
+            ],
+            "glose": "le gouvernement",
+            "francais_indices": [
+              10,
+              11
+            ]
+          },
+          {
+            "arabe": "غادي تسدّ",
+            "latin": "ghadi tsedd",
+            "mot_id": "a2-21-sedd",
+            "nature": "verbe",
+            "glose": "elle va fermer",
+            "francais_indices": [
+              12,
+              13
+            ]
+          },
+          {
+            "arabe": "البحر",
+            "latin": "lb7er",
+            "mot_id": "a1-05-b7er",
+            "nature": "nom",
+            "parties": [
+              {
+                "arabe": "ال",
+                "latin": "l",
+                "role": "article"
+              },
+              {
+                "arabe": "بحر",
+                "latin": "b7er",
+                "role": "radical"
+              }
+            ],
+            "glose": "la mer, la plage",
+            "francais_indices": [
+              14,
+              15
+            ]
+          }
+        ]
+      },
+      "choix": [
+        {
+          "phrase": {
+            "arabe": "شكون ڭالها ليك؟",
+            "latin": "chkoun galha lik?",
+            "francais": "Qui te l’a dit ?",
+            "audio": null,
+            "segments": [
+              {
+                "arabe": "شكون",
+                "latin": "chkoun",
+                "mot_id": "a1-01-chkoun",
+                "nature": "interrogatif",
+                "glose": "qui",
+                "francais_indices": [
+                  0
+                ]
+              },
+              {
+                "arabe": "ڭالها",
+                "latin": "galha",
+                "mot_id": "b1-38-gal",
+                "nature": "verbe",
+                "parties": [
+                  {
+                    "arabe": "ڭال",
+                    "latin": "gal",
+                    "role": "radical"
+                  },
+                  {
+                    "arabe": "ها",
+                    "latin": "ha",
+                    "nature": "pronom",
+                    "role": "pronom"
+                  }
+                ],
+                "glose": "il l’a dite",
+                "francais_indices": [
+                  1,
+                  2,
+                  3,
+                  4
+                ]
+              },
+              {
+                "arabe": "ليك",
+                "latin": "lik",
+                "mot_id": "a1-14-liya",
+                "nature": "preposition",
+                "parties": [
+                  {
+                    "arabe": "ل",
+                    "latin": "l",
+                    "nature": "preposition",
+                    "role": "preposition"
+                  },
+                  {
+                    "arabe": "يك",
+                    "latin": "ik",
+                    "nature": "pronom",
+                    "role": "pronom"
+                  }
+                ],
+                "glose": "à toi, te",
+                "francais_indices": [
+                  1,
+                  2,
+                  3,
+                  4
+                ]
+              }
+            ]
+          },
+          "suivant": "source"
+        },
+        {
+          "phrase": {
+            "arabe": "يا لطيف! يلاه نحدّرو الناس!",
+            "latin": "ya latif! yallah n7eddrou nnas!",
+            "francais": "Mon Dieu ! Allons avertir les gens !",
+            "audio": null,
+            "segments": [
+              {
+                "arabe": "يا لطيف",
+                "latin": "ya latif",
+                "mot_id": null,
+                "nature": "expression",
+                "glose": "mon Dieu !",
+                "francais_indices": [
+                  0,
+                  1
+                ]
+              },
+              {
+                "arabe": "يلاه",
+                "latin": "yallah",
+                "mot_id": "a1-13-yallah",
+                "nature": "expression",
+                "glose": "allons-y, allez",
+                "francais_indices": [
+                  2
+                ]
+              },
+              {
+                "arabe": "نحدّرو",
+                "latin": "n7eddrou",
+                "mot_id": "b2-67-7edder",
+                "nature": "verbe",
+                "glose": "avertir, avec « nous »",
+                "francais_indices": [
+                  3
+                ]
+              },
+              {
+                "arabe": "الناس",
+                "latin": "nnas",
+                "mot_id": "a1-16-nas",
+                "nature": "nom",
+                "parties": [
+                  {
+                    "arabe": "ال",
+                    "latin": "n",
+                    "role": "article"
+                  },
+                  {
+                    "arabe": "ناس",
+                    "latin": "nas",
+                    "role": "radical"
+                  }
+                ],
+                "glose": "les gens",
+                "francais_indices": [
+                  4,
+                  5
+                ]
+              }
+            ]
+          },
+          "suivant": "panique"
+        }
+      ],
+      "fin": null
+    },
+    {
+      "id": "panique",
+      "personnage": "Yassine",
+      "replique": {
+        "arabe": "بلاتي، بلاتي. أنا ما متأكّدش…",
+        "latin": "blati, blati. ana ma met2ekkedch…",
+        "francais": "Attends, attends. Moi, je n’en suis pas sûr…",
+        "audio": null,
+        "segments": [
+          {
+            "arabe": "بلاتي",
+            "latin": "blati",
+            "mot_id": "a2-35-blati",
+            "nature": "expression",
+            "glose": "attends un instant",
+            "francais_indices": [
+              0
+            ]
+          },
+          {
+            "arabe": "بلاتي",
+            "latin": "blati",
+            "mot_id": "a2-35-blati",
+            "nature": "expression",
+            "glose": "attends un instant",
+            "francais_indices": [
+              1
+            ]
+          },
+          {
+            "arabe": "أنا",
+            "latin": "ana",
+            "mot_id": "a1-01-ana",
+            "nature": "pronom",
+            "glose": "moi, je",
+            "francais_indices": [
+              2
+            ]
+          },
+          {
+            "arabe": "ما متأكّدش",
+            "latin": "ma met2ekkedch",
+            "mot_id": "a2-20-met2ekked",
+            "nature": "adjectif",
+            "glose": "pas sûr",
+            "francais_indices": [
+              3,
+              4,
+              5,
+              6,
+              7,
+              8
+            ]
+          }
+        ]
+      },
+      "choix": [
+        {
+          "phrase": {
+            "arabe": "إوا، شنو المصدر ديالك؟",
+            "latin": "iwa, chnou lmaSdar dyalek?",
+            "francais": "Alors, quelle est ta source ?",
+            "audio": null,
+            "segments": [
+              {
+                "arabe": "إوا",
+                "latin": "iwa",
+                "mot_id": "b1-39-iwa",
+                "nature": "expression",
+                "glose": "eh bien, alors",
+                "francais_indices": [
+                  0
+                ]
+              },
+              {
+                "arabe": "شنو",
+                "latin": "chnou",
+                "mot_id": "a1-01-chnou",
+                "nature": "interrogatif",
+                "glose": "quoi",
+                "francais_indices": [
+                  1,
+                  2
+                ]
+              },
+              {
+                "arabe": "المصدر",
+                "latin": "lmaSdar",
+                "mot_id": "b2-67-masdar",
+                "nature": "nom",
+                "parties": [
+                  {
+                    "latin": "l",
+                    "arabe": "ال",
+                    "role": "article",
+                    "nature": "article"
+                  },
+                  {
+                    "latin": "maSdar",
+                    "arabe": "مصدر",
+                    "role": "radical"
+                  }
+                ],
+                "glose": "la source",
+                "francais_indices": [
+                  4
+                ]
+              },
+              {
+                "arabe": "ديالك",
+                "latin": "dyalek",
+                "mot_id": "a1-02-dyal",
+                "nature": "pronom",
+                "parties": [
+                  {
+                    "arabe": "ديال",
+                    "latin": "dyal",
+                    "role": "radical"
+                  },
+                  {
+                    "arabe": "ك",
+                    "latin": "ek",
+                    "role": "pronom"
+                  }
+                ],
+                "glose": "à toi : ton, ta",
+                "francais_indices": [
+                  3
+                ]
+              }
+            ]
+          },
+          "suivant": "source"
+        },
+        {
+          "phrase": {
+            "arabe": "أنا عيّطت ل كولشي!",
+            "latin": "ana 3eyyeTt l koulchi!",
+            "francais": "Moi, j’ai appelé tout le monde !",
+            "audio": null,
+            "segments": [
+              {
+                "arabe": "أنا",
+                "latin": "ana",
+                "mot_id": "a1-01-ana",
+                "nature": "pronom",
+                "glose": "moi, je",
+                "francais_indices": [
+                  0
+                ]
+              },
+              {
+                "arabe": "عيّطت",
+                "latin": "3eyyeTt",
+                "mot_id": "a1-14-3eyyet",
+                "nature": "verbe",
+                "parties": [
+                  {
+                    "arabe": "عيّط",
+                    "latin": "3eyyeT",
+                    "role": "radical"
+                  },
+                  {
+                    "arabe": "ت",
+                    "latin": "t",
+                    "role": "suffixe"
+                  }
+                ],
+                "glose": "j’ai appelé",
+                "francais_indices": [
+                  1,
+                  2,
+                  3
+                ]
+              },
+              {
+                "arabe": "ل",
+                "latin": "l",
+                "mot_id": null,
+                "nature": "preposition",
+                "glose": "à",
+                "francais_indices": [
+                  1,
+                  2,
+                  3
+                ]
+              },
+              {
+                "arabe": "كولشي",
+                "latin": "koulchi",
+                "mot_id": "a1-07-koulchi",
+                "nature": "pronom",
+                "glose": "tout",
+                "francais_indices": [
+                  4,
+                  5,
+                  6
+                ]
+              }
+            ]
+          },
+          "suivant": "fin-courte"
+        }
+      ],
+      "fin": null
+    },
+    {
+      "id": "source",
+      "personnage": "Yassine",
+      "replique": {
+        "arabe": "واحد الكليان. سوّلتو، ڭال ليا بلي قراها ف فيسبوك.",
+        "latin": "wa7ed lkliyan. sewweltou, gal liya belli 9raha f fisbouk.",
+        "francais": "Un client. Je lui ai demandé, il m’a dit qu’il l’avait lue sur Facebook.",
+        "audio": null,
+        "segments": [
+          {
+            "arabe": "واحد",
+            "latin": "wa7ed",
+            "mot_id": "a1-14-wa7ed",
+            "nature": "nombre",
+            "glose": "un",
+            "francais_indices": [
+              0
+            ]
+          },
+          {
+            "arabe": "الكليان",
+            "latin": "lkliyan",
+            "mot_id": "a2-19-kliyan",
+            "nature": "nom",
+            "parties": [
+              {
+                "arabe": "ال",
+                "latin": "l",
+                "role": "article"
+              },
+              {
+                "arabe": "كليان",
+                "latin": "kliyan",
+                "role": "radical"
+              }
+            ],
+            "glose": "le client",
+            "francais_indices": [
+              1
+            ]
+          },
+          {
+            "arabe": "سوّلتو",
+            "latin": "sewweltou",
+            "mot_id": "a1-10-sewwel",
+            "nature": "verbe",
+            "parties": [
+              {
+                "latin": "sewwel",
+                "arabe": "سوّل",
+                "role": "radical"
+              },
+              {
+                "latin": "t",
+                "arabe": "ت",
+                "role": "suffixe"
+              },
+              {
+                "latin": "ou",
+                "arabe": "و",
+                "role": "pronom",
+                "nature": "pronom"
+              }
+            ],
+            "glose": "je lui ai demandé",
+            "francais_indices": [
+              2,
+              3,
+              4,
+              5
+            ]
+          },
+          {
+            "arabe": "ڭال",
+            "latin": "gal",
+            "mot_id": "b1-38-gal",
+            "nature": "verbe",
+            "glose": "il a dit",
+            "francais_indices": [
+              6,
+              7,
+              8,
+              9
+            ]
+          },
+          {
+            "arabe": "ليا",
+            "latin": "liya",
+            "mot_id": "a1-14-liya",
+            "nature": "preposition",
+            "parties": [
+              {
+                "arabe": "ل",
+                "latin": "l",
+                "nature": "preposition",
+                "role": "preposition"
+              },
+              {
+                "arabe": "يا",
+                "latin": "iya",
+                "nature": "pronom",
+                "role": "pronom"
+              }
+            ],
+            "glose": "à moi, me",
+            "francais_indices": [
+              6,
+              7,
+              8,
+              9
+            ]
+          },
+          {
+            "arabe": "بلي",
+            "latin": "belli",
+            "mot_id": null,
+            "nature": "connecteur",
+            "glose": "que",
+            "francais_indices": [
+              10
+            ]
+          },
+          {
+            "arabe": "قراها",
+            "latin": "9raha",
+            "mot_id": "a1-12-kan9ra",
+            "nature": "verbe",
+            "parties": [
+              {
+                "arabe": "قرا",
+                "latin": "9ra",
+                "role": "radical"
+              },
+              {
+                "arabe": "ها",
+                "latin": "ha",
+                "nature": "pronom",
+                "role": "pronom"
+              }
+            ],
+            "glose": "lis-la",
+            "francais_indices": [
+              11,
+              12,
+              13,
+              14
+            ]
+          },
+          {
+            "arabe": "ف",
+            "latin": "f",
+            "mot_id": "a1-01-f",
+            "nature": "preposition",
+            "glose": "dans",
+            "francais_indices": [
+              15
+            ]
+          },
+          {
+            "arabe": "فيسبوك",
+            "latin": "fisbouk",
+            "mot_id": "b1-47-fisbouk",
+            "nature": "nom",
+            "glose": "Facebook",
+            "francais_indices": [
+              16
+            ]
+          }
+        ]
+      },
+      "choix": [
+        {
+          "phrase": {
+            "arabe": "و سوّلتيه فوقاش غادي تسدّ؟",
+            "latin": "w sewweltih fou9ach ghadi tsedd?",
+            "francais": "Et tu lui as demandé quand elle fermera ?",
+            "audio": null,
+            "segments": [
+              {
+                "arabe": "و",
+                "latin": "w",
+                "mot_id": "a1-01-w",
+                "nature": "connecteur",
+                "glose": "et",
+                "francais_indices": [
+                  0
+                ]
+              },
+              {
+                "arabe": "سوّلتيه",
+                "latin": "sewweltih",
+                "mot_id": "a1-10-sewwel",
+                "nature": "verbe",
+                "parties": [
+                  {
+                    "latin": "sewwel",
+                    "arabe": "سوّل",
+                    "role": "radical"
+                  },
+                  {
+                    "latin": "ti",
+                    "arabe": "تي",
+                    "role": "suffixe"
+                  },
+                  {
+                    "latin": "h",
+                    "arabe": "ه",
+                    "role": "pronom",
+                    "nature": "pronom"
+                  }
+                ],
+                "glose": "tu lui as demandé",
+                "francais_indices": [
+                  1,
+                  2,
+                  3,
+                  4
+                ]
+              },
+              {
+                "arabe": "فوقاش",
+                "latin": "fou9ach",
+                "mot_id": "b1-46-fou9ach",
+                "nature": "interrogatif",
+                "glose": "quand",
+                "francais_indices": [
+                  5
+                ]
+              },
+              {
+                "arabe": "غادي تسدّ",
+                "latin": "ghadi tsedd",
+                "mot_id": "a2-21-sedd",
+                "nature": "verbe",
+                "glose": "elle va fermer",
+                "francais_indices": [
+                  6,
+                  7
+                ]
+              }
+            ]
+          },
+          "suivant": "detail"
+        },
+        {
+          "phrase": {
+            "arabe": "فيسبوك؟ يمكن هادي غير إشاعة.",
+            "latin": "fisbouk? yemken hadi ghir 2icha3a.",
+            "francais": "Facebook ? Peut-être que c’est seulement une rumeur.",
+            "audio": null,
+            "segments": [
+              {
+                "arabe": "فيسبوك",
+                "latin": "fisbouk",
+                "mot_id": "b1-47-fisbouk",
+                "nature": "nom",
+                "glose": "Facebook",
+                "francais_indices": [
+                  0
+                ]
+              },
+              {
+                "arabe": "يمكن",
+                "latin": "yemken",
+                "mot_id": "a1-13-yemken",
+                "nature": "adverbe",
+                "glose": "peut-être",
+                "francais_indices": [
+                  1,
+                  2
+                ]
+              },
+              {
+                "arabe": "هادي",
+                "latin": "hadi",
+                "mot_id": "a1-02-hadi",
+                "nature": "pronom",
+                "glose": "celle-ci, c’est",
+                "francais_indices": [
+                  3,
+                  4
+                ]
+              },
+              {
+                "arabe": "غير",
+                "latin": "ghir",
+                "mot_id": "a1-04-ghir",
+                "nature": "adverbe",
+                "glose": "seulement",
+                "francais_indices": [
+                  5
+                ]
+              },
+              {
+                "arabe": "إشاعة",
+                "latin": "2icha3a",
+                "mot_id": "b1-47-2icha3a",
+                "nature": "nom",
+                "glose": "rumeur",
+                "francais_indices": [
+                  6,
+                  7
+                ]
+              }
+            ]
+          },
+          "suivant": "detail"
+        }
+      ],
+      "fin": null
+    },
+    {
+      "id": "detail",
+      "personnage": "Yassine",
+      "replique": {
+        "arabe": "الله أعلم. أش بان ليك ف هادشي؟",
+        "latin": "llahou 2a3lem. ach ban lik f hadchi?",
+        "francais": "Dieu seul le sait. Que penses-tu de ça ?",
+        "audio": null,
+        "segments": [
+          {
+            "arabe": "الله أعلم",
+            "latin": "llahou 2a3lem",
+            "mot_id": "b2-67-llahou-a3lem",
+            "nature": "expression",
+            "glose": "Dieu seul le sait",
+            "francais_indices": [
+              0,
+              1,
+              2,
+              3
+            ]
+          },
+          {
+            "arabe": "أش",
+            "latin": "ach",
+            "mot_id": "a1-01-chnou",
+            "nature": "interrogatif",
+            "glose": "quoi",
+            "francais_indices": [
+              4,
+              5
+            ]
+          },
+          {
+            "arabe": "بان",
+            "latin": "ban",
+            "mot_id": "b1-39-ban",
+            "nature": "verbe",
+            "glose": "il a semblé",
+            "francais_indices": [
+              4,
+              5
+            ]
+          },
+          {
+            "arabe": "ليك",
+            "latin": "lik",
+            "mot_id": "a1-14-liya",
+            "nature": "preposition",
+            "parties": [
+              {
+                "arabe": "ل",
+                "latin": "l",
+                "nature": "preposition",
+                "role": "preposition"
+              },
+              {
+                "arabe": "يك",
+                "latin": "ik",
+                "nature": "pronom",
+                "role": "pronom"
+              }
+            ],
+            "glose": "à toi, te",
+            "francais_indices": [
+              4,
+              5
+            ]
+          },
+          {
+            "arabe": "ف",
+            "latin": "f",
+            "mot_id": "a1-01-f",
+            "nature": "preposition",
+            "glose": "dans",
+            "francais_indices": [
+              6
+            ]
+          },
+          {
+            "arabe": "هادشي",
+            "latin": "hadchi",
+            "mot_id": "a1-04-hadchi",
+            "nature": "pronom",
+            "glose": "ça, tout ça",
+            "francais_indices": [
+              7
+            ]
+          }
+        ]
+      },
+      "choix": [
+        {
+          "phrase": {
+            "arabe": "نشوفو الأخبار قبل ما نڭولو شي حاجة.",
+            "latin": "nchoufou l2a5bar 9bel ma ngoulou chi 7aja.",
+            "francais": "Regardons les infos avant de dire quelque chose.",
+            "audio": null,
+            "segments": [
+              {
+                "arabe": "نشوفو",
+                "latin": "nchoufou",
+                "mot_id": "a1-02-chaf",
+                "nature": "verbe",
+                "glose": "voir, avec « nous »",
+                "francais_indices": [
+                  0
+                ]
+              },
+              {
+                "arabe": "الأخبار",
+                "latin": "l2a5bar",
+                "mot_id": "b1-47-2a5bar",
+                "nature": "nom",
+                "parties": [
+                  {
+                    "arabe": "ال",
+                    "latin": "l",
+                    "nature": "article",
+                    "role": "article"
+                  },
+                  {
+                    "arabe": "أخبار",
+                    "latin": "2a5bar",
+                    "role": "radical"
+                  }
+                ],
+                "glose": "les infos, les nouvelles",
+                "francais_indices": [
+                  1,
+                  2
+                ]
+              },
+              {
+                "arabe": "قبل",
+                "latin": "9bel",
+                "mot_id": "a1-12-9bel",
+                "nature": "preposition",
+                "glose": "avant",
+                "francais_indices": [
+                  3
+                ]
+              },
+              {
+                "arabe": "ما نڭولو",
+                "latin": "ma ngoulou",
+                "mot_id": "b1-38-gal",
+                "nature": "verbe",
+                "glose": "que nous disions",
+                "francais_indices": [
+                  4,
+                  5
+                ]
+              },
+              {
+                "arabe": "شي حاجة",
+                "latin": "chi 7aja",
+                "mot_id": "a1-03-chi-7aja",
+                "nature": "expression",
+                "glose": "quelque chose",
+                "francais_indices": [
+                  6,
+                  7
+                ]
+              }
+            ]
+          },
+          "suivant": "fin-ok"
+        },
+        {
+          "phrase": {
+            "arabe": "بدون تعليق! يلاه ل البحر!",
+            "latin": "bidoun te3li9! yallah l lb7er!",
+            "francais": "Sans commentaire ! Allons à la plage !",
+            "audio": null,
+            "segments": [
+              {
+                "arabe": "بدون تعليق",
+                "latin": "bidoun te3li9",
+                "mot_id": "b2-67-bidoun-ta3li9",
+                "nature": "expression",
+                "glose": "sans commentaire",
+                "francais_indices": [
+                  0,
+                  1
+                ]
+              },
+              {
+                "arabe": "يلاه",
+                "latin": "yallah",
+                "mot_id": "a1-13-yallah",
+                "nature": "expression",
+                "glose": "allons-y, allez",
+                "francais_indices": [
+                  2
+                ]
+              },
+              {
+                "arabe": "ل",
+                "latin": "l",
+                "mot_id": null,
+                "nature": "preposition",
+                "glose": "à",
+                "francais_indices": [
+                  3
+                ]
+              },
+              {
+                "arabe": "البحر",
+                "latin": "lb7er",
+                "mot_id": "a1-05-b7er",
+                "nature": "nom",
+                "parties": [
+                  {
+                    "arabe": "ال",
+                    "latin": "l",
+                    "role": "article"
+                  },
+                  {
+                    "arabe": "بحر",
+                    "latin": "b7er",
+                    "role": "radical"
+                  }
+                ],
+                "glose": "la mer, la plage",
+                "francais_indices": [
+                  4,
+                  5
+                ]
+              }
+            ]
+          },
+          "suivant": "fin-ok"
+        }
+      ],
+      "fin": null
+    },
+    {
+      "id": "fin-ok",
+      "personnage": "Yassine",
+      "replique": {
+        "arabe": "عندك الحقّ. و لسوء الحضّ، أنا حدّرت ڭاع الكليان ديالي!",
+        "latin": "3endek l7e99. w l sou2 l7eDD, ana 7eddert ga3 lkliyan dyali!",
+        "francais": "Tu as raison. Et par malheur, moi, j’ai averti tous mes clients !",
+        "audio": null,
+        "segments": [
+          {
+            "arabe": "عندك",
+            "latin": "3endek",
+            "mot_id": "a1-02-3endi",
+            "nature": "expression",
+            "parties": [
+              {
+                "arabe": "عند",
+                "latin": "3end",
+                "role": "radical"
+              },
+              {
+                "arabe": "ك",
+                "latin": "ek",
+                "role": "pronom"
+              }
+            ],
+            "glose": "tu as",
+            "francais_indices": [
+              0,
+              1,
+              2
+            ]
+          },
+          {
+            "arabe": "الحقّ",
+            "latin": "l7e99",
+            "mot_id": null,
+            "nature": "nom",
+            "glose": "la raison, le droit",
+            "francais_indices": [
+              0,
+              1,
+              2
+            ]
+          },
+          {
+            "arabe": "و",
+            "latin": "w",
+            "mot_id": "a1-01-w",
+            "nature": "connecteur",
+            "glose": "et",
+            "francais_indices": [
+              3
+            ]
+          },
+          {
+            "arabe": "لسوء الحضّ",
+            "latin": "l sou2 l7eDD",
+            "mot_id": "b2-67-l-sou2-l7edd",
+            "nature": "expression",
+            "glose": "par malheur",
+            "francais_indices": [
+              4,
+              5
+            ]
+          },
+          {
+            "arabe": "أنا",
+            "latin": "ana",
+            "mot_id": "a1-01-ana",
+            "nature": "pronom",
+            "glose": "moi, je",
+            "francais_indices": [
+              6
+            ]
+          },
+          {
+            "arabe": "حدّرت",
+            "latin": "7eddert",
+            "mot_id": "b2-67-7edder",
+            "nature": "verbe",
+            "glose": "j’ai averti",
+            "francais_indices": [
+              7,
+              8,
+              9
+            ]
+          },
+          {
+            "arabe": "ڭاع",
+            "latin": "ga3",
+            "mot_id": null,
+            "nature": "adjectif",
+            "glose": "tous, toutes",
+            "francais_indices": [
+              10
+            ]
+          },
+          {
+            "arabe": "الكليان",
+            "latin": "lkliyan",
+            "mot_id": "a2-19-kliyan",
+            "nature": "nom",
+            "parties": [
+              {
+                "arabe": "ال",
+                "latin": "l",
+                "role": "article"
+              },
+              {
+                "arabe": "كليان",
+                "latin": "kliyan",
+                "role": "radical"
+              }
+            ],
+            "glose": "le client",
+            "francais_indices": [
+              12
+            ]
+          },
+          {
+            "arabe": "ديالي",
+            "latin": "dyali",
+            "mot_id": "a1-02-dyal",
+            "nature": "pronom",
+            "parties": [
+              {
+                "arabe": "ديال",
+                "latin": "dyal",
+                "role": "radical"
+              },
+              {
+                "arabe": "ي",
+                "latin": "i",
+                "role": "pronom"
+              }
+            ],
+            "glose": "à moi : mon, ma",
+            "francais_indices": [
+              11
+            ]
+          }
+        ]
+      },
+      "choix": [],
+      "fin": {
+        "type": "reussie",
+        "explication": "Tu as demandé la source et tu as attendu avant de répéter. Voilà comment s’arrête une rumeur."
+      }
+    },
+    {
+      "id": "fin-courte",
+      "personnage": "Yassine",
+      "replique": {
+        "arabe": "ويلي! دابا المدينة كاملة خايفة!",
+        "latin": "wili! daba lmdina kamla 5ayfa!",
+        "francais": "Oh là là ! Maintenant, toute la ville a peur !",
+        "audio": null,
+        "segments": [
+          {
+            "arabe": "ويلي",
+            "latin": "wili",
+            "mot_id": null,
+            "nature": "expression",
+            "glose": "oh là là",
+            "francais_indices": [
+              0,
+              1,
+              2
+            ]
+          },
+          {
+            "arabe": "دابا",
+            "latin": "daba",
+            "mot_id": "a1-02-daba",
+            "nature": "adverbe",
+            "glose": "maintenant",
+            "francais_indices": [
+              3
+            ]
+          },
+          {
+            "arabe": "المدينة",
+            "latin": "lmdina",
+            "mot_id": "a1-05-mdina",
+            "nature": "nom",
+            "parties": [
+              {
+                "arabe": "ال",
+                "latin": "l",
+                "role": "article"
+              },
+              {
+                "arabe": "مدينة",
+                "latin": "mdina",
+                "role": "radical"
+              }
+            ],
+            "glose": "la médina, la ville",
+            "francais_indices": [
+              5,
+              6
+            ]
+          },
+          {
+            "arabe": "كاملة",
+            "latin": "kamla",
+            "mot_id": "a2-21-kamel",
+            "nature": "adjectif",
+            "parties": [
+              {
+                "arabe": "كامل",
+                "latin": "kaml",
+                "role": "radical"
+              },
+              {
+                "arabe": "ة",
+                "latin": "a",
+                "role": "suffixe"
+              }
+            ],
+            "glose": "entière, toute",
+            "francais_indices": [
+              4
+            ]
+          },
+          {
+            "arabe": "خايفة",
+            "latin": "5ayfa",
+            "mot_id": "a2-18-5eft",
+            "nature": "adjectif",
+            "parties": [
+              {
+                "arabe": "خايف",
+                "latin": "5ayf",
+                "role": "radical"
+              },
+              {
+                "arabe": "ة",
+                "latin": "a",
+                "role": "suffixe"
+              }
+            ],
+            "glose": "qui a peur, au féminin",
+            "francais_indices": [
+              7,
+              8
+            ]
+          }
+        ]
+      },
+      "choix": [],
+      "fin": {
+        "type": "maladroite",
+        "explication": "La rumeur a gagné. Demande d’abord : chkoun galha lik?"
+      }
+    }
+  ],
+  "source": {
+    "type": "modele",
+    "ref": null
+  },
+  "doute": null,
+  "review_status": "a_relire"
+}
