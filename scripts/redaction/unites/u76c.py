@@ -12,7 +12,7 @@ F('plus-que-parfait',["Pour dire « était déjà parti » : kan, puis le verbe 
  "l3a2ila kanet tferr9at f 3am_lboun. || La famille|1,2 s’était dispersée| pendant| l’année de la famine.",
  "kount cheftou 9bel l3ers. ||0,1 Je l’avais vu| avant| la noce.",
  "melli l9aw lwSiya, kanou t5aSmou. || Quand| ils ont trouvé| le testament,|3,4 ils s’étaient disputés.",
- "3emmi kan wella 3eskri f dak_lwe9t. || Mon oncle|1,2 était devenu| soldat|4,5 à cette époque.".replace("|4,5 à cette époque","|4 à|5 cette époque"),
+ "3emmi kan wella{il_est_devenu#verbe@a2-36-wella} 3eskri f dak_lwe9t. || Mon oncle|1,2 était devenu| soldat|4,5 à cette époque.".replace("|4,5 à cette époque","|4 à|5 cette époque"),
  "wach kounti 3refti had l9iSSa? || Est-ce que|1,2 tu avais connu| cette| histoire ?".replace("kounti 3refti","kounti sme3ti").replace("tu avais connu","tu avais entendu"),
  "jedda kanet kebbat atay melli d5elna. || Grand-mère|1,2 avait servi| le thé| quand| nous sommes entrés."],
  "melli jit, kan kaymchi. || Quand| je suis arrivé,|2,3 il était parti.","kan kaymchi veut dire « il allait ». « Il était parti » : kan mcha.",
@@ -88,7 +88,7 @@ u.dialogue("Une feuille ne suffit pas","Chez la grand-mère de Salma, un vendred
 u.texte("Le surnom",[
  "jedd salma kan yatim: bah kan mat 9bel ma ytzad. || Le grand-père de| Salma| était| orphelin :| son père|5,6 était mort| avant|8,9 sa naissance.",
  "f 3am_lboun, l3a2ila tferr9at, w koul_wa7ed mcha l mdina. || Pendant| l’année de la famine,| la famille| s’est dispersée,| et| chacun| est parti| dans| une ville.",
- "houwa trebba 3end 5altou, w 5ouh l7sen wella 3eskri. || Lui,| il a été élevé| chez| sa tante,| et| son frère| Lahcen| est devenu| soldat.",
+ "houwa trebba 3end 5altou, w 5ouh l7sen wella{il_est_devenu#verbe@a2-36-wella} 3eskri. || Lui,| il a été élevé| chez| sa tante,| et| son frère| Lahcen| est devenu| soldat.",
  "men_be3d 3echrin 3am, f ssou9, sme3 wa7ed rrajel kay3eyyeT: « a jmel! » || Après| vingt| ans,| au| marché,| il a entendu|6,7 un homme| crier :|9,10 « Chameau ! »",
  "« jmel » kan la9ab dyalou, w ghir l3a2ila kat3erfou. || « Chameau »| était|3 son |2surnom,| et| seule| la famille| le connaissait.",
  "dar, w l9a 5ouh 9eddamou. bkaw nhar kamel… w jjmel d ssou9 mcha! || Il s’est retourné| et| a trouvé| son frère| devant lui.| Ils ont pleuré|7 toute |6la journée…| et| le chameau|10,11 du marché| est parti !"],[

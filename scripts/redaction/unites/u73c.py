@@ -87,7 +87,7 @@ u.dialogue("Le loup de Ouarzazate","Ouarzazate, dix heures du matin. Adam et Bra
  ("Quelle surprise les attend le matin ?",["Le chameau a mangé la voiture","La voiture n’a plus d’essence","L’hôtel était tout près"],2,"louTil kan 7dana, b3id b jouj kilou!")])
 u.texte("L’histoire qui grandit",[
  "adam 3awed{il_a_raconté} l9iSSa l salma f louTil, w kan kayn jmel wa7ed. || Adam| a raconté| l’histoire| à| Salma,| à| l’hôtel,| et|8,9 il y avait|11 un seul |10chameau.",
- "f l9ahwa, 3awedha l moul_l7anout: wella{il_y_a_maintenant} kayn jmel w jouj dyab! || Au| café,| il l’a racontée| à| l’épicier :|5,6 il y a maintenant| un chameau| et| deux| loups !",
+ "f l9ahwa, 3awedha l moul_l7anout: wella{il_est_devenu#verbe@a2-36-wella} kayn jmel w jouj dyab! || Au| café,| il l’a racontée| à| l’épicier :|5,6 il y a maintenant| un chameau| et| deux| loups !",
  "f l3chiya, zad l7nech, w lberd dyal sibiriya. || Le| soir,| il a ajouté| le serpent| et| le froid| de| Sibérie.",
  "nnas b9aw kaysm3ouh moudda_Twila, w 7tta_wa7ed ma_bgha ynouD. || Les gens| ont continué à| l’écouter| longtemps,| et| personne| n’a voulu| partir.",
  "wa7ed dderri sewwlou: « w jjmel? chnou galt lih mratou? » || Un| garçon| lui a demandé :| « Et| le chameau ?| Qu’est-ce que|6,7 lui a dit| sa femme ? »",
