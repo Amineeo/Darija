@@ -197,7 +197,8 @@
 - Unités B2 67 « L'actualité » (21 mots et expressions, verbes `3len`, `7edder`) et 68 « La société » (21 mots et expressions, verbes `2etter`, `tTewwer`), écrites le 29 décembre 2026, en attente de l'accord de l'utilisateur pour la fusion :
   - chacune : 3 fiches, 5 leçons, 55 exercices, dialogue, texte, mise en situation ; 28 enregistrements réels par unité, comparés à leur texte par transcription automatique ;
   - relues une fois par `relecteur-darija`, puis corrigées ; 14,8 % de mots sans enregistrement (287 sur 1 939) ;
-  - parcours à jouer.
+  - `npm run parcours` joué en entier sur chacune, l'une après l'autre, puis `npm run parcours:suivi` avec 68 unités ; écrans regardés en clair et en sombre ;
+  - défaut mesuré pendant le parcours de la 68 : l'atelier de conjugaison figeait l'écran 2,6 secondes à l'ouverture, parce que chaque forme verbale était comparée aux 5 117 autres. `src/domaine/atelier.ts` les range maintenant par verbe (calcul : 2,1 → 1,0 seconde, test ajouté) ; parcours de la 68 à rejouer.
 - Consignes « J'observe » des unités 1 à 48 comparées une à une aux phrases affichées, le 28 décembre 2026 : 23 réécrites, dans les unités 20, 23, 26, 28, 29, 30, 33, 34, 42 et 48 ; elles demandaient une chose absente de l'écran, souvent tirée du dialogue. Fusionné le 28 décembre 2026, avec l'accord de l'utilisateur.
 - Tirage des questions allégé le 28 décembre 2026 : le test « questions sans double réponse » dépassait de nouveau 30 secondes. `tirer`, dans `src/domaine/epreuves.ts`, sort les phrases une à une au lieu de mélanger toute la liste ; même hasard, mais pas les mêmes questions qu'avant pour une graine donnée (deux tests ajoutés). La suite de tests passe de 132 à 54 secondes. Fusionné le 28 décembre 2026, avec l'accord de l'utilisateur.
 - Composition des séances, corrigée le 28 décembre 2026 : la même question pouvait être posée deux fois de suite pour deux mots différents (test ajouté).

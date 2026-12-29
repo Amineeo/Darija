@@ -257,6 +257,24 @@ describe('atelier de conjugaison', () => {
     expect(suite.map((q) => q.forme.type === 'ecrire' && q.forme.attendues[0]?.latin)).toEqual(['katdiri']);
   });
 
+  it('avec tout le contenu, part toujours d’une autre forme étudiée du même verbe', () => {
+    const connus = new Set([...contenu.mots.keys(), ...contenu.verbes.keys()]);
+    const large = etudie(contenu, connus);
+    const cles = new Map(large.verbes.map((v) => [v.id, new Set(large.formes.filter((x) => x.verbe === v).map((x) => x.forme.latin))]));
+    const choix: ChoixAtelier = { verbes: large.verbes.map((v) => v.id), temps: large.temps, personnes: large.personnes, types: [], defi: false };
+    for (const type of ['personne', 'temps', 'negatif'] as const) {
+      const suite = composerAtelier(contenu, connus, { ...choix, types: [type] }, creerHasard(5));
+      expect(suite).toHaveLength(10);
+      for (const q of suite) {
+        if (q.forme.type !== 'ecrire') throw new Error('forme inattendue');
+        const formes = cles.get(q.elements[0]?.id ?? '');
+        expect(formes).toContain(q.forme.phrase?.latin);
+        expect(formes).toContain(q.forme.attendues[0]?.latin);
+      }
+    }
+    expect(composerAtelier(contenu, connus, { ...choix, types: ['question'] }, creerHasard(5))).toHaveLength(10);
+  });
+
   it('le défi s’arrête après une minute de réponses', async () => {
     await passerBilan(20);
     let s = non(await commencerAtelier(base, t.ctx, contenu, { ...tout, defi: true }));

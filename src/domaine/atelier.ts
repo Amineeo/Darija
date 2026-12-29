@@ -1,6 +1,6 @@
 import type { FormeVerbale, Personne, Phrase, Temps, Verbe } from '../schemas/index.ts';
 import { phrasesAccessibles, type Contenu } from './contenu.ts';
-import { melanger, possibles, type Epreuve, type OptionChoix } from './epreuves.ts';
+import { melanger, possibles, tirer, type Epreuve, type OptionChoix } from './epreuves.ts';
 import { NOMS_PERSONNES, NOMS_TEMPS, formesPresentees, memePersonne } from './grammaire.ts';
 import type { Hasard } from './hasard.ts';
 import { varier } from './seance.ts';
@@ -79,17 +79,21 @@ export function composerAtelier(contenu: Contenu, connus: ReadonlySet<string>, c
   const permis = typesPossibles(e).filter((t) => choix.types.includes(t));
   const cibles = e.formes.filter(({ verbe, forme }) => choix.verbes.includes(verbe.id) && choix.temps.includes(forme.temps) && choix.personnes.includes(forme.personne));
   const element = (verbe: Verbe, f: FormeVerbale) => [{ sorte: 'conjugaison' as const, id: verbe.id, variante: f.temps }];
-  const soeur = (verbe: Verbe, f: FormeVerbale, plus: Partial<FormeVerbale>) => {
-    const but = cleForme({ ...f, ...plus });
-    return e.formes.find((x) => x.verbe === verbe && cleForme(x.forme) === but)?.forme;
-  };
+  /** Formes étudiées, verbe par verbe : les reparcourir toutes pour chaque question figeait l'écran avec des milliers de formes. */
+  const formesDe = new Map<string, Map<string, FormeVerbale>>(e.verbes.map((v) => [v.id, new Map()]));
+  for (const { verbe, forme } of e.formes) {
+    const siennes = formesDe.get(verbe.id);
+    if (siennes && !siennes.has(cleForme(forme))) siennes.set(cleForme(forme), forme);
+  }
+  const siennes = (verbe: Verbe) => [...(formesDe.get(verbe.id)?.values() ?? [])];
+  const soeur = (verbe: Verbe, f: FormeVerbale, plus: Partial<FormeVerbale>) => formesDe.get(verbe.id)?.get(cleForme({ ...f, ...plus }));
 
   if (choix.defi) {
     const questions = cibles.flatMap(({ verbe, forme }): Epreuve[] => {
       const vues = new Set([forme.latin]);
-      const autres = melanger(e.formes, hasard).filter((x) => x.verbe === verbe && !vues.has(x.forme.latin) && vues.add(x.forme.latin)).slice(0, 2);
+      const autres = melanger(siennes(verbe), hasard).filter((f) => !vues.has(f.latin) && vues.add(f.latin)).slice(0, 2);
       if (autres.length === 0) return [];
-      const options = melanger([forme, ...autres.map((x) => x.forme)], hasard);
+      const options = melanger([forme, ...autres], hasard);
       return [{
         phrase_id: cle(verbe, 'defi', forme), exercice: 'conjugaison', consigne: 'Choisir la bonne forme', elements: element(verbe, forme), nature_erreur: 'personne', explication: null, correction: enPhrase(verbe, forme),
         forme: {
@@ -113,7 +117,7 @@ export function composerAtelier(contenu: Contenu, connus: ReadonlySet<string>, c
     });
 
   for (const { verbe, forme } of cibles) {
-    const source = melanger(e.formes, hasard).find((x) => x.verbe === verbe && x.forme.temps === forme.temps && x.forme.polarite === forme.polarite && x.forme.personne !== forme.personne)?.forme;
+    const [source] = tirer(siennes(verbe).filter((f) => f.temps === forme.temps && f.polarite === forme.polarite && f.personne !== forme.personne), hasard);
     if (source) ecrire('personne', verbe, forme, enPhrase(verbe, source), `Passer à « ${NOMS_PERSONNES[forme.personne]} »`);
     for (const temps of e.temps) {
       const autre = temps === forme.temps ? undefined : soeur(verbe, forme, { temps });
@@ -122,12 +126,14 @@ export function composerAtelier(contenu: Contenu, connus: ReadonlySet<string>, c
     const affirmative = forme.polarite === 'negatif' ? soeur(verbe, forme, { polarite: 'affirmatif' }) : undefined;
     if (affirmative) ecrire('negatif', verbe, forme, enPhrase(verbe, affirmative), 'Mettre au négatif');
   }
+  const ciblesParCle = new Map(cibles.map((x) => [`${x.verbe.id}/${cleForme(x.forme)}`, x]));
   // Répondre à une question : seule la forme du verbe est demandée, elle vient du contenu.
   for (const [, p] of phrasesAccessibles(contenu, connus)) {
     if (!permis.includes('question') || !p.francais.includes('?')) continue;
     for (const s of p.segments) {
-      const demande = e.formes.find((x) => x.verbe.id === s.mot_id && x.forme.latin === s.latin && x.forme.personne.startsWith('2s') && s.glose && memePersonne(x.forme.personne, x.forme.temps, s.glose));
-      const reponse = demande && cibles.find((x) => x.verbe === demande.verbe && cleForme(x.forme) === cleForme({ ...demande.forme, personne: '1s' }));
+      const verbe = s.mot_id && s.glose ? contenu.verbes.get(s.mot_id) : undefined;
+      const demande = verbe && siennes(verbe).find((f) => f.latin === s.latin && f.personne.startsWith('2s') && s.glose && memePersonne(f.personne, f.temps, s.glose));
+      const reponse = demande && ciblesParCle.get(`${verbe.id}/${cleForme({ ...demande, personne: '1s' })}`);
       if (reponse) ecrire('question', reponse.verbe, reponse.forme, p, 'Répondre avec « je » : écrire le verbe seul');
     }
   }
