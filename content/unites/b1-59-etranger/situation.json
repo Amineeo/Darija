@@ -561,8 +561,8 @@
       "id": "raison",
       "personnage": "Driss",
       "replique": {
-        "arabe": "الخدمة. كاينة البطالة هنا. ولكن كنخاف من الغربة.",
-        "latin": "l5edma. kayna lbiTala hna. walakin kan5af men lghourba.",
+        "arabe": "الخدمة. كاينة البطالة هنا. ولكن خايف من الغربة.",
+        "latin": "l5edma. kayna lbiTala hna. walakin 5ayef men lghourba.",
         "francais": "Le travail. Il y a du chômage ici. Mais j’ai peur de vivre loin de chez moi.",
         "audio": null,
         "segments": [
@@ -646,23 +646,11 @@
             ]
           },
           {
-            "arabe": "كنخاف",
-            "latin": "kan5af",
-            "mot_id": null,
-            "nature": "verbe",
-            "parties": [
-              {
-                "arabe": "كن",
-                "latin": "kan",
-                "role": "prefixe"
-              },
-              {
-                "arabe": "خاف",
-                "latin": "5af",
-                "role": "radical"
-              }
-            ],
-            "glose": "j’ai peur",
+            "arabe": "خايف",
+            "latin": "5ayef",
+            "mot_id": "a2-18-5eft",
+            "nature": "adjectif",
+            "glose": "qui a peur",
             "francais_indices": [
               9,
               10,
@@ -901,8 +889,8 @@
       "id": "peur",
       "personnage": "Driss",
       "replique": {
-        "arabe": "خويا هاجر قبل منّي. تكرفص ف الأوّل، و دابا لاباس عليه.",
-        "latin": "5ouya hajer 9bel menni. tkerfeS f lewwel, w daba labas 3lih.",
+        "arabe": "خويا هاجر قبل منّي. تكرفص ف الأوّل، و دابا حالو مزيان.",
+        "latin": "5ouya hajer 9bel menni. tkerfeS f lewwel, w daba 7alou mezyan.",
         "francais": "Mon frère a émigré avant moi. Il a galéré au début, et maintenant, il va bien.",
         "audio": null,
         "segments": [
@@ -1019,11 +1007,24 @@
             ]
           },
           {
-            "arabe": "لاباس",
-            "latin": "labas",
-            "mot_id": "a1-01-labas",
-            "nature": "expression",
-            "glose": "ça va",
+            "arabe": "حالو",
+            "latin": "7alou",
+            "mot_id": "a1-13-7al",
+            "nature": "nom",
+            "parties": [
+              {
+                "latin": "7al",
+                "arabe": "حال",
+                "role": "radical"
+              },
+              {
+                "latin": "ou",
+                "arabe": "و",
+                "role": "pronom",
+                "nature": "pronom"
+              }
+            ],
+            "glose": "son état",
             "francais_indices": [
               13,
               14,
@@ -1031,24 +1032,11 @@
             ]
           },
           {
-            "arabe": "عليه",
-            "latin": "3lih",
-            "mot_id": null,
-            "nature": "preposition",
-            "parties": [
-              {
-                "arabe": "عل",
-                "latin": "3l",
-                "role": "radical"
-              },
-              {
-                "arabe": "يه",
-                "latin": "ih",
-                "nature": "pronom",
-                "role": "pronom"
-              }
-            ],
-            "glose": "sur lui ; ici : le",
+            "arabe": "مزيان",
+            "latin": "mezyan",
+            "mot_id": "a1-01-mezyan",
+            "nature": "adverbe",
+            "glose": "bien",
             "francais_indices": [
               13,
               14,
@@ -1618,9 +1606,9 @@
       "id": "fin-ok",
       "personnage": "Driss",
       "replique": {
-        "arabe": "شكرا أ خويا. دابا فهمت راسي حسن.",
-        "latin": "choukran a 5ouya. daba fhemt rasi 7sen.",
-        "francais": "Merci, mon frère. Maintenant, je me comprends mieux.",
+        "arabe": "شكرا أ خويا. دابا بانت ليا الطريق.",
+        "latin": "choukran a 5ouya. daba bant liya TTri9.",
+        "francais": "Merci, mon frère. Maintenant, j’y vois plus clair.",
         "audio": null,
         "segments": [
           {
@@ -1679,62 +1667,83 @@
             ]
           },
           {
-            "arabe": "فهمت",
-            "latin": "fhemt",
-            "mot_id": "a2-29-fhem",
+            "arabe": "بانت",
+            "latin": "bant",
+            "mot_id": "b1-39-ban",
             "nature": "verbe",
             "parties": [
               {
-                "arabe": "فهم",
-                "latin": "fhem",
+                "latin": "ban",
+                "arabe": "بان",
                 "role": "radical"
               },
               {
-                "arabe": "ت",
                 "latin": "t",
+                "arabe": "ت",
                 "role": "suffixe"
               }
             ],
-            "glose": "j’ai compris",
+            "glose": "elle est apparue",
             "francais_indices": [
               4,
               5,
-              6
+              6,
+              7,
+              8
             ]
           },
           {
-            "arabe": "راسي",
-            "latin": "rasi",
-            "mot_id": "a1-09-ras",
-            "nature": "nom",
+            "arabe": "ليا",
+            "latin": "liya",
+            "mot_id": "a1-14-liya",
+            "nature": "preposition",
             "parties": [
               {
-                "arabe": "راس",
-                "latin": "ras",
-                "role": "radical"
+                "arabe": "ل",
+                "latin": "l",
+                "nature": "preposition",
+                "role": "preposition"
               },
               {
-                "arabe": "ي",
-                "latin": "i",
+                "arabe": "يا",
+                "latin": "iya",
                 "nature": "pronom",
                 "role": "pronom"
               }
             ],
-            "glose": "ma tête",
+            "glose": "à moi, me",
             "francais_indices": [
               4,
               5,
-              6
+              6,
+              7,
+              8
             ]
           },
           {
-            "arabe": "حسن",
-            "latin": "7sen",
-            "mot_id": "a1-09-7sen",
-            "nature": "adverbe",
-            "glose": "mieux",
+            "arabe": "الطريق",
+            "latin": "TTri9",
+            "mot_id": "a1-10-tri9",
+            "nature": "nom",
+            "parties": [
+              {
+                "arabe": "ال",
+                "latin": "T",
+                "role": "article"
+              },
+              {
+                "arabe": "طريق",
+                "latin": "Tri9",
+                "role": "radical"
+              }
+            ],
+            "glose": "le chemin",
             "francais_indices": [
-              7
+              4,
+              5,
+              6,
+              7,
+              8
             ]
           }
         ]

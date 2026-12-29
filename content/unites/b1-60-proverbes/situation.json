@@ -1,0 +1,1506 @@
+{
+  "id": "b1-60-situation",
+  "titre": "Un proverbe pour Halima",
+  "mission": "Halima a acheté un téléphone sur Internet et il n’arrive pas. Écoute-la et place le bon proverbe au bon moment.",
+  "depart": "debut",
+  "noeuds": [
+    {
+      "id": "debut",
+      "personnage": "Halima",
+      "replique": {
+        "arabe": "شريت تيليفون جديد من الأنترنيت ب مية درهم! ولكن مازال ما جاش.",
+        "latin": "chrit tilifoun jdid men lantirnit b myat derhem! walakin mazal ma jach.",
+        "francais": "J’ai acheté un nouveau téléphone sur Internet pour cent dirhams ! Mais il n’est pas encore arrivé.",
+        "audio": null,
+        "segments": [
+          {
+            "arabe": "شريت",
+            "latin": "chrit",
+            "mot_id": "a1-04-chra",
+            "nature": "verbe",
+            "glose": "j’ai acheté",
+            "francais_indices": [
+              0,
+              1,
+              2
+            ]
+          },
+          {
+            "arabe": "تيليفون",
+            "latin": "tilifoun",
+            "mot_id": "a1-14-tilifoun",
+            "nature": "nom",
+            "glose": "téléphone",
+            "francais_indices": [
+              5
+            ]
+          },
+          {
+            "arabe": "جديد",
+            "latin": "jdid",
+            "mot_id": "a1-07-jdid",
+            "nature": "adjectif",
+            "glose": "neuf, nouveau",
+            "francais_indices": [
+              3,
+              4
+            ]
+          },
+          {
+            "arabe": "من",
+            "latin": "men",
+            "mot_id": "a1-01-men",
+            "nature": "preposition",
+            "glose": "de",
+            "francais_indices": [
+              6
+            ]
+          },
+          {
+            "arabe": "الأنترنيت",
+            "latin": "lantirnit",
+            "mot_id": "a1-14-antirnit",
+            "nature": "nom",
+            "parties": [
+              {
+                "arabe": "ال",
+                "latin": "l",
+                "role": "article"
+              },
+              {
+                "arabe": "أنترنيت",
+                "latin": "antirnit",
+                "role": "radical"
+              }
+            ],
+            "glose": "l’internet",
+            "francais_indices": [
+              7
+            ]
+          },
+          {
+            "arabe": "ب",
+            "latin": "b",
+            "mot_id": null,
+            "nature": "preposition",
+            "glose": "avec, de",
+            "francais_indices": [
+              8
+            ]
+          },
+          {
+            "arabe": "مية",
+            "latin": "myat",
+            "mot_id": "a2-19-mya",
+            "nature": "nombre",
+            "glose": "cent, devant un nom",
+            "francais_indices": [
+              9
+            ]
+          },
+          {
+            "arabe": "درهم",
+            "latin": "derhem",
+            "mot_id": "a1-03-derhem",
+            "nature": "nom",
+            "glose": "dirham",
+            "francais_indices": [
+              10
+            ]
+          },
+          {
+            "arabe": "ولكن",
+            "latin": "walakin",
+            "mot_id": "a1-02-walakin",
+            "nature": "connecteur",
+            "glose": "mais",
+            "francais_indices": [
+              11
+            ]
+          },
+          {
+            "arabe": "مازال",
+            "latin": "mazal",
+            "mot_id": "a1-13-mazal",
+            "nature": "adverbe",
+            "glose": "encore, pas encore",
+            "francais_indices": [
+              12,
+              13,
+              14,
+              15,
+              16,
+              17
+            ]
+          },
+          {
+            "arabe": "ما جاش",
+            "latin": "ma jach",
+            "mot_id": "a1-05-ja",
+            "nature": "verbe",
+            "glose": "il n’est pas venu",
+            "francais_indices": [
+              12,
+              13,
+              14,
+              15,
+              16,
+              17
+            ]
+          }
+        ]
+      },
+      "choix": [
+        {
+          "phrase": {
+            "arabe": "مية درهم؟ فيها إنّ!",
+            "latin": "myat derhem? fiha inna!",
+            "francais": "Cent dirhams ? Il y a anguille sous roche !",
+            "audio": null,
+            "segments": [
+              {
+                "arabe": "مية",
+                "latin": "myat",
+                "mot_id": "a2-19-mya",
+                "nature": "nombre",
+                "glose": "cent, devant un nom",
+                "francais_indices": [
+                  0
+                ]
+              },
+              {
+                "arabe": "درهم",
+                "latin": "derhem",
+                "mot_id": "a1-03-derhem",
+                "nature": "nom",
+                "glose": "dirham",
+                "francais_indices": [
+                  1
+                ]
+              },
+              {
+                "arabe": "فيها إنّ",
+                "latin": "fiha inna",
+                "mot_id": "b1-60-fiha-inna",
+                "nature": "expression",
+                "glose": "il y a anguille sous roche",
+                "francais_indices": [
+                  2,
+                  3,
+                  4,
+                  5,
+                  6,
+                  7
+                ]
+              }
+            ]
+          },
+          "suivant": "doute"
+        },
+        {
+          "phrase": {
+            "arabe": "سمن و عسل!",
+            "latin": "smen w 3sel!",
+            "francais": "En parfaite entente !",
+            "audio": "b1-60/ecoute-12.mp3",
+            "segments": [
+              {
+                "arabe": "سمن و عسل",
+                "latin": "smen w 3sel",
+                "mot_id": "b1-60-smen-w-3sel",
+                "nature": "expression",
+                "glose": "en parfaite entente",
+                "francais_indices": [
+                  0,
+                  1,
+                  2
+                ]
+              }
+            ]
+          },
+          "suivant": "perdu"
+        }
+      ],
+      "fin": null
+    },
+    {
+      "id": "perdu",
+      "personnage": "Halima",
+      "replique": {
+        "arabe": "سمن و عسل؟ أنا كنهضر على تيليفون، ماشي على الماكلة!",
+        "latin": "smen w 3sel? ana kanhDer 3la tilifoun, machi 3la lmakla!",
+        "francais": "Du beurre et du miel ? Moi, je parle d’un téléphone, pas de nourriture !",
+        "audio": null,
+        "segments": [
+          {
+            "arabe": "سمن",
+            "latin": "smen",
+            "mot_id": null,
+            "nature": "nom",
+            "glose": "beurre salé",
+            "francais_indices": [
+              0,
+              1
+            ]
+          },
+          {
+            "arabe": "و",
+            "latin": "w",
+            "mot_id": "a1-01-w",
+            "nature": "connecteur",
+            "glose": "et",
+            "francais_indices": [
+              2
+            ]
+          },
+          {
+            "arabe": "عسل",
+            "latin": "3sel",
+            "mot_id": "a1-08-3sel",
+            "nature": "nom",
+            "glose": "miel",
+            "francais_indices": [
+              3,
+              4
+            ]
+          },
+          {
+            "arabe": "أنا",
+            "latin": "ana",
+            "mot_id": "a1-01-ana",
+            "nature": "pronom",
+            "glose": "moi, je",
+            "francais_indices": [
+              5
+            ]
+          },
+          {
+            "arabe": "كنهضر",
+            "latin": "kanhDer",
+            "mot_id": "a1-01-hder",
+            "nature": "verbe",
+            "parties": [
+              {
+                "arabe": "كن",
+                "latin": "kan",
+                "role": "prefixe"
+              },
+              {
+                "arabe": "هضر",
+                "latin": "hDer",
+                "role": "radical"
+              }
+            ],
+            "glose": "je parle",
+            "francais_indices": [
+              6,
+              7
+            ]
+          },
+          {
+            "arabe": "على",
+            "latin": "3la",
+            "mot_id": "a1-05-3la",
+            "nature": "preposition",
+            "glose": "sur, à",
+            "francais_indices": [
+              8
+            ]
+          },
+          {
+            "arabe": "تيليفون",
+            "latin": "tilifoun",
+            "mot_id": "a1-14-tilifoun",
+            "nature": "nom",
+            "glose": "téléphone",
+            "francais_indices": [
+              9,
+              10
+            ]
+          },
+          {
+            "arabe": "ماشي",
+            "latin": "machi",
+            "mot_id": "a1-01-machi",
+            "nature": "negation",
+            "glose": "ne… pas",
+            "francais_indices": [
+              11
+            ]
+          },
+          {
+            "arabe": "على",
+            "latin": "3la",
+            "mot_id": "a1-05-3la",
+            "nature": "preposition",
+            "glose": "sur, à",
+            "francais_indices": [
+              12
+            ]
+          },
+          {
+            "arabe": "الماكلة",
+            "latin": "lmakla",
+            "mot_id": "a1-08-makla",
+            "nature": "nom",
+            "parties": [
+              {
+                "arabe": "ال",
+                "latin": "l",
+                "role": "article"
+              },
+              {
+                "arabe": "ماكلة",
+                "latin": "makla",
+                "role": "radical"
+              }
+            ],
+            "glose": "la nourriture, le repas",
+            "francais_indices": [
+              13
+            ]
+          }
+        ]
+      },
+      "choix": [
+        {
+          "phrase": {
+            "arabe": "سمحي ليا. بغيت نڭول: فيها إنّ.",
+            "latin": "sme7i liya. bghit ngoul: fiha inna.",
+            "francais": "Pardon. Je voulais dire : il y a anguille sous roche.",
+            "audio": null,
+            "segments": [
+              {
+                "arabe": "سمحي ليا",
+                "latin": "sme7i liya",
+                "mot_id": null,
+                "nature": "expression",
+                "glose": "pardon, à une femme",
+                "francais_indices": [
+                  0
+                ]
+              },
+              {
+                "arabe": "بغيت",
+                "latin": "bghit",
+                "mot_id": "a1-03-bgha",
+                "nature": "verbe",
+                "parties": [
+                  {
+                    "arabe": "بغي",
+                    "latin": "bghi",
+                    "role": "radical"
+                  },
+                  {
+                    "arabe": "ت",
+                    "latin": "t",
+                    "role": "suffixe"
+                  }
+                ],
+                "glose": "je veux",
+                "francais_indices": [
+                  1,
+                  2
+                ]
+              },
+              {
+                "arabe": "نڭول",
+                "latin": "ngoul",
+                "mot_id": "a1-14-goul",
+                "nature": "verbe",
+                "parties": [
+                  {
+                    "arabe": "ن",
+                    "latin": "n",
+                    "role": "prefixe"
+                  },
+                  {
+                    "arabe": "ڭول",
+                    "latin": "goul",
+                    "role": "radical"
+                  }
+                ],
+                "glose": "dire, avec « je »",
+                "francais_indices": [
+                  3
+                ]
+              },
+              {
+                "arabe": "فيها إنّ",
+                "latin": "fiha inna",
+                "mot_id": "b1-60-fiha-inna",
+                "nature": "expression",
+                "glose": "il y a anguille sous roche",
+                "francais_indices": [
+                  4,
+                  5,
+                  6,
+                  7,
+                  8,
+                  9
+                ]
+              }
+            ]
+          },
+          "suivant": "doute"
+        },
+        {
+          "phrase": {
+            "arabe": "ما عرفتش.",
+            "latin": "ma 3reftch.",
+            "francais": "Je ne sais pas.",
+            "audio": "a1-10/ecoute-3.mp3",
+            "segments": [
+              {
+                "arabe": "ما عرفتش",
+                "latin": "ma 3reftch",
+                "mot_id": "a1-10-3ref",
+                "nature": "verbe",
+                "glose": "je ne sais pas, je ne connais pas",
+                "francais_indices": [
+                  0,
+                  1,
+                  2,
+                  3
+                ]
+              }
+            ]
+          },
+          "suivant": "fin-courte"
+        }
+      ],
+      "fin": null
+    },
+    {
+      "id": "doute",
+      "personnage": "Halima",
+      "replique": {
+        "arabe": "عندك الحقّ… البيّاع ما بقاش كيجاوب. و أنا خلّصت! ندمت بزاف.",
+        "latin": "3endek l7e99… lbeyya3 ma b9ach kayjaweb. w ana 5elleSt! ndemt bezzaf.",
+        "francais": "Tu as raison… Le vendeur ne répond plus. Et moi, j’ai payé ! Je le regrette beaucoup.",
+        "audio": null,
+        "segments": [
+          {
+            "arabe": "عندك الحقّ",
+            "latin": "3endek l7e99",
+            "mot_id": "a2-35-3endek-l7e99",
+            "nature": "expression",
+            "glose": "tu as raison",
+            "francais_indices": [
+              0,
+              1,
+              2
+            ]
+          },
+          {
+            "arabe": "البيّاع",
+            "latin": "lbeyya3",
+            "mot_id": "a2-19-beyya3",
+            "nature": "nom",
+            "parties": [
+              {
+                "arabe": "ال",
+                "latin": "l",
+                "role": "article"
+              },
+              {
+                "arabe": "بيّاع",
+                "latin": "beyya3",
+                "role": "radical"
+              }
+            ],
+            "glose": "le vendeur",
+            "francais_indices": [
+              3,
+              4
+            ]
+          },
+          {
+            "arabe": "ما بقاش",
+            "latin": "ma b9ach",
+            "mot_id": "b1-40-b9a",
+            "nature": "verbe",
+            "glose": "il ne reste plus",
+            "francais_indices": [
+              5,
+              6,
+              7
+            ]
+          },
+          {
+            "arabe": "كيجاوب",
+            "latin": "kayjaweb",
+            "mot_id": "b1-44-jaweb",
+            "nature": "verbe",
+            "parties": [
+              {
+                "latin": "kay",
+                "arabe": "كي",
+                "role": "prefixe"
+              },
+              {
+                "latin": "jaweb",
+                "arabe": "جاوب",
+                "role": "radical"
+              }
+            ],
+            "glose": "il répond",
+            "francais_indices": [
+              5,
+              6,
+              7
+            ]
+          },
+          {
+            "arabe": "و",
+            "latin": "w",
+            "mot_id": "a1-01-w",
+            "nature": "connecteur",
+            "glose": "et",
+            "francais_indices": [
+              8
+            ]
+          },
+          {
+            "arabe": "أنا",
+            "latin": "ana",
+            "mot_id": "a1-01-ana",
+            "nature": "pronom",
+            "glose": "moi, je",
+            "francais_indices": [
+              9
+            ]
+          },
+          {
+            "arabe": "خلّصت",
+            "latin": "5elleSt",
+            "mot_id": "a2-28-5elles",
+            "nature": "verbe",
+            "parties": [
+              {
+                "arabe": "خلّص",
+                "latin": "5elleS",
+                "role": "radical"
+              },
+              {
+                "arabe": "ت",
+                "latin": "t",
+                "role": "suffixe"
+              }
+            ],
+            "glose": "j’ai payé",
+            "francais_indices": [
+              10,
+              11,
+              12
+            ]
+          },
+          {
+            "arabe": "ندمت",
+            "latin": "ndemt",
+            "mot_id": "b1-40-ndemt",
+            "nature": "verbe",
+            "parties": [
+              {
+                "arabe": "ندم",
+                "latin": "ndem",
+                "role": "radical"
+              },
+              {
+                "arabe": "ت",
+                "latin": "t",
+                "role": "suffixe"
+              }
+            ],
+            "glose": "j’ai regretté",
+            "francais_indices": [
+              13,
+              14,
+              15
+            ]
+          },
+          {
+            "arabe": "بزاف",
+            "latin": "bezzaf",
+            "mot_id": "a1-03-bezzaf",
+            "nature": "adverbe",
+            "glose": "beaucoup, très",
+            "francais_indices": [
+              16
+            ]
+          }
+        ]
+      },
+      "choix": [
+        {
+          "phrase": {
+            "arabe": "اللي فات مات، أ حليمة. غير مية درهم!",
+            "latin": "lli fat mat, a 7lima. ghir myat derhem!",
+            "francais": "Le passé est le passé, Halima. Ce n’est que cent dirhams !",
+            "audio": null,
+            "segments": [
+              {
+                "arabe": "اللي فات مات",
+                "latin": "lli fat mat",
+                "mot_id": "b1-60-lli-fat-mat",
+                "nature": "expression",
+                "glose": "le passé est le passé",
+                "francais_indices": [
+                  0,
+                  1,
+                  2,
+                  3,
+                  4
+                ]
+              },
+              {
+                "arabe": "أ",
+                "latin": "a",
+                "mot_id": null,
+                "nature": "expression",
+                "glose": "ô, pour appeler",
+                "francais_indices": [
+                  5
+                ]
+              },
+              {
+                "arabe": "حليمة",
+                "latin": "7lima",
+                "mot_id": null,
+                "nature": "nom",
+                "glose": "Halima",
+                "francais_indices": [
+                  5
+                ]
+              },
+              {
+                "arabe": "غير",
+                "latin": "ghir",
+                "mot_id": "a1-04-ghir",
+                "nature": "adverbe",
+                "glose": "seulement",
+                "francais_indices": [
+                  6,
+                  7,
+                  8,
+                  9
+                ]
+              },
+              {
+                "arabe": "مية",
+                "latin": "myat",
+                "mot_id": "a2-19-mya",
+                "nature": "nombre",
+                "glose": "cent, devant un nom",
+                "francais_indices": [
+                  10
+                ]
+              },
+              {
+                "arabe": "درهم",
+                "latin": "derhem",
+                "mot_id": "a1-03-derhem",
+                "nature": "nom",
+                "glose": "dirham",
+                "francais_indices": [
+                  11
+                ]
+              }
+            ]
+          },
+          "suivant": "suite"
+        },
+        {
+          "phrase": {
+            "arabe": "اللي زرب تعطّل!",
+            "latin": "lli zreb t3eTTel!",
+            "francais": "Qui se presse arrive en retard !",
+            "audio": "b1-60/ecoute-1.mp3",
+            "segments": [
+              {
+                "arabe": "اللي زرب تعطّل",
+                "latin": "lli zreb t3eTTel",
+                "mot_id": "b1-60-lli-zreb-t3ettel",
+                "nature": "expression",
+                "glose": "qui se presse arrive en retard",
+                "francais_indices": [
+                  0,
+                  1,
+                  2,
+                  3,
+                  4,
+                  5
+                ]
+              }
+            ]
+          },
+          "suivant": "pique"
+        }
+      ],
+      "fin": null
+    },
+    {
+      "id": "pique",
+      "personnage": "Halima",
+      "replique": {
+        "arabe": "إيه، زربت! ولكن ماشي وقت الأمثال دابا. أنا معصّبة!",
+        "latin": "iyeh, zrebt! walakin machi we9t l2amtal daba. ana m3eSSba!",
+        "francais": "Oui, je me suis pressée ! Mais ce n’est pas le moment des proverbes, là. Je suis énervée !",
+        "audio": null,
+        "segments": [
+          {
+            "arabe": "إيه",
+            "latin": "iyeh",
+            "mot_id": "a1-01-iyeh",
+            "nature": "expression",
+            "glose": "oui",
+            "francais_indices": [
+              0
+            ]
+          },
+          {
+            "arabe": "زربت",
+            "latin": "zrebt",
+            "mot_id": "b1-40-zreb",
+            "nature": "verbe",
+            "parties": [
+              {
+                "latin": "zreb",
+                "arabe": "زرب",
+                "role": "radical"
+              },
+              {
+                "latin": "t",
+                "arabe": "ت",
+                "role": "suffixe"
+              }
+            ],
+            "glose": "je me suis pressé",
+            "francais_indices": [
+              1,
+              2,
+              3,
+              4
+            ]
+          },
+          {
+            "arabe": "ولكن",
+            "latin": "walakin",
+            "mot_id": "a1-02-walakin",
+            "nature": "connecteur",
+            "glose": "mais",
+            "francais_indices": [
+              5
+            ]
+          },
+          {
+            "arabe": "ماشي",
+            "latin": "machi",
+            "mot_id": "a1-01-machi",
+            "nature": "negation",
+            "glose": "ne… pas",
+            "francais_indices": [
+              6,
+              7,
+              8,
+              9
+            ]
+          },
+          {
+            "arabe": "وقت",
+            "latin": "we9t",
+            "mot_id": "a1-12-we9t",
+            "nature": "nom",
+            "glose": "temps, moment",
+            "francais_indices": [
+              10,
+              11
+            ]
+          },
+          {
+            "arabe": "الأمثال",
+            "latin": "l2amtal",
+            "mot_id": "b1-60-matal",
+            "nature": "nom",
+            "parties": [
+              {
+                "latin": "l",
+                "arabe": "ال",
+                "role": "article",
+                "nature": "article"
+              },
+              {
+                "latin": "2amtal",
+                "arabe": "أمثال",
+                "role": "radical"
+              }
+            ],
+            "glose": "les proverbes",
+            "francais_indices": [
+              12,
+              13
+            ]
+          },
+          {
+            "arabe": "دابا",
+            "latin": "daba",
+            "mot_id": "a1-02-daba",
+            "nature": "adverbe",
+            "glose": "maintenant",
+            "francais_indices": [
+              14
+            ]
+          },
+          {
+            "arabe": "أنا",
+            "latin": "ana",
+            "mot_id": "a1-01-ana",
+            "nature": "pronom",
+            "glose": "moi, je",
+            "francais_indices": [
+              15,
+              16
+            ]
+          },
+          {
+            "arabe": "معصّبة",
+            "latin": "m3eSSba",
+            "mot_id": "b1-42-m3esseb",
+            "nature": "adjectif",
+            "parties": [
+              {
+                "arabe": "معصّب",
+                "latin": "m3eSSb",
+                "role": "radical"
+              },
+              {
+                "arabe": "ة",
+                "latin": "a",
+                "role": "suffixe"
+              }
+            ],
+            "glose": "énervée",
+            "francais_indices": [
+              17
+            ]
+          }
+        ]
+      },
+      "choix": [
+        {
+          "phrase": {
+            "arabe": "سمحي ليا. غادي نعاونك تلقاي واحد آخور.",
+            "latin": "sme7i liya. ghadi n3awnek tl9ay wa7ed a5our.",
+            "francais": "Pardon. Je vais t’aider à en trouver un autre.",
+            "audio": null,
+            "segments": [
+              {
+                "arabe": "سمحي ليا",
+                "latin": "sme7i liya",
+                "mot_id": null,
+                "nature": "expression",
+                "glose": "pardon, à une femme",
+                "francais_indices": [
+                  0
+                ]
+              },
+              {
+                "arabe": "غادي نعاونك",
+                "latin": "ghadi n3awnek",
+                "mot_id": "a2-25-3awen",
+                "nature": "verbe",
+                "glose": "je vais t’aider",
+                "francais_indices": [
+                  1,
+                  2,
+                  3,
+                  4
+                ]
+              },
+              {
+                "arabe": "تلقاي",
+                "latin": "tl9ay",
+                "mot_id": "a2-22-l9a",
+                "nature": "verbe",
+                "parties": [
+                  {
+                    "arabe": "ت",
+                    "latin": "t",
+                    "role": "prefixe"
+                  },
+                  {
+                    "arabe": "لقا",
+                    "latin": "l9a",
+                    "role": "radical"
+                  },
+                  {
+                    "arabe": "ي",
+                    "latin": "y",
+                    "role": "suffixe"
+                  }
+                ],
+                "glose": "trouver, avec « tu (femme) »",
+                "francais_indices": [
+                  5,
+                  6,
+                  7
+                ]
+              },
+              {
+                "arabe": "واحد",
+                "latin": "wa7ed",
+                "mot_id": "a1-14-wa7ed",
+                "nature": "nombre",
+                "glose": "un",
+                "francais_indices": [
+                  8,
+                  9
+                ]
+              },
+              {
+                "arabe": "آخور",
+                "latin": "a5our",
+                "mot_id": "a2-17-a5our",
+                "nature": "adjectif",
+                "glose": "autre, pour un nom masculin",
+                "francais_indices": [
+                  8,
+                  9
+                ]
+              }
+            ]
+          },
+          "suivant": "suite"
+        },
+        {
+          "phrase": {
+            "arabe": "ولكن الصراحة راحة!",
+            "latin": "walakin SSara7a ra7a!",
+            "francais": "Mais la franchise soulage !",
+            "audio": null,
+            "segments": [
+              {
+                "arabe": "ولكن",
+                "latin": "walakin",
+                "mot_id": "a1-02-walakin",
+                "nature": "connecteur",
+                "glose": "mais",
+                "francais_indices": [
+                  0
+                ]
+              },
+              {
+                "arabe": "الصراحة راحة",
+                "latin": "SSara7a ra7a",
+                "mot_id": "b1-60-sara7a-ra7a",
+                "nature": "expression",
+                "glose": "la franchise soulage",
+                "francais_indices": [
+                  1,
+                  2,
+                  3
+                ]
+              }
+            ]
+          },
+          "suivant": "fin-courte"
+        }
+      ],
+      "fin": null
+    },
+    {
+      "id": "suite",
+      "personnage": "Halima",
+      "replique": {
+        "arabe": "و دابا، فين نشري واحد آخور؟",
+        "latin": "w daba, fin nchri wa7ed a5our?",
+        "francais": "Et maintenant, où est-ce que j’en achète un autre ?",
+        "audio": null,
+        "segments": [
+          {
+            "arabe": "و",
+            "latin": "w",
+            "mot_id": "a1-01-w",
+            "nature": "connecteur",
+            "glose": "et",
+            "francais_indices": [
+              0
+            ]
+          },
+          {
+            "arabe": "دابا",
+            "latin": "daba",
+            "mot_id": "a1-02-daba",
+            "nature": "adverbe",
+            "glose": "maintenant",
+            "francais_indices": [
+              1
+            ]
+          },
+          {
+            "arabe": "فين",
+            "latin": "fin",
+            "mot_id": "a1-02-fin",
+            "nature": "interrogatif",
+            "glose": "où",
+            "francais_indices": [
+              2
+            ]
+          },
+          {
+            "arabe": "نشري",
+            "latin": "nchri",
+            "mot_id": "a1-04-chra",
+            "nature": "verbe",
+            "parties": [
+              {
+                "arabe": "ن",
+                "latin": "n",
+                "role": "prefixe"
+              },
+              {
+                "arabe": "شري",
+                "latin": "chri",
+                "role": "radical"
+              }
+            ],
+            "glose": "acheter, avec « je »",
+            "francais_indices": [
+              3,
+              4,
+              5,
+              6,
+              7
+            ]
+          },
+          {
+            "arabe": "واحد",
+            "latin": "wa7ed",
+            "mot_id": "a1-14-wa7ed",
+            "nature": "nombre",
+            "glose": "un",
+            "francais_indices": [
+              8,
+              9
+            ]
+          },
+          {
+            "arabe": "آخور",
+            "latin": "a5our",
+            "mot_id": "a2-17-a5our",
+            "nature": "adjectif",
+            "glose": "autre, pour un nom masculin",
+            "francais_indices": [
+              8,
+              9
+            ]
+          }
+        ]
+      },
+      "choix": [
+        {
+          "phrase": {
+            "arabe": "شريه من الحانوت، و شوفيه قبل. اللي خاف نجا!",
+            "latin": "chrih men l7anout, w choufih 9bel. lli 5af nja!",
+            "francais": "Achète-le au magasin, et regarde-le avant. Prudence est mère de sûreté !",
+            "audio": null,
+            "segments": [
+              {
+                "arabe": "شريه",
+                "latin": "chrih",
+                "mot_id": "a1-04-chra",
+                "nature": "verbe",
+                "parties": [
+                  {
+                    "latin": "chri",
+                    "arabe": "شري",
+                    "role": "radical"
+                  },
+                  {
+                    "latin": "h",
+                    "arabe": "ه",
+                    "role": "pronom",
+                    "nature": "pronom"
+                  }
+                ],
+                "glose": "achète-le",
+                "francais_indices": [
+                  0
+                ]
+              },
+              {
+                "arabe": "من",
+                "latin": "men",
+                "mot_id": "a1-01-men",
+                "nature": "preposition",
+                "glose": "de",
+                "francais_indices": [
+                  1
+                ]
+              },
+              {
+                "arabe": "الحانوت",
+                "latin": "l7anout",
+                "mot_id": "a1-05-7anout",
+                "nature": "nom",
+                "parties": [
+                  {
+                    "arabe": "ال",
+                    "latin": "l",
+                    "role": "article"
+                  },
+                  {
+                    "arabe": "حانوت",
+                    "latin": "7anout",
+                    "role": "radical"
+                  }
+                ],
+                "glose": "la boutique",
+                "francais_indices": [
+                  2
+                ]
+              },
+              {
+                "arabe": "و",
+                "latin": "w",
+                "mot_id": "a1-01-w",
+                "nature": "connecteur",
+                "glose": "et",
+                "francais_indices": [
+                  3
+                ]
+              },
+              {
+                "arabe": "شوفيه",
+                "latin": "choufih",
+                "mot_id": "a1-02-chaf",
+                "nature": "verbe",
+                "parties": [
+                  {
+                    "latin": "choufi",
+                    "arabe": "شوفي",
+                    "role": "radical"
+                  },
+                  {
+                    "latin": "h",
+                    "arabe": "ه",
+                    "role": "pronom",
+                    "nature": "pronom"
+                  }
+                ],
+                "glose": "regarde-le, à une femme",
+                "francais_indices": [
+                  4
+                ]
+              },
+              {
+                "arabe": "قبل",
+                "latin": "9bel",
+                "mot_id": "a1-12-9bel",
+                "nature": "preposition",
+                "glose": "avant",
+                "francais_indices": [
+                  5
+                ]
+              },
+              {
+                "arabe": "اللي خاف نجا",
+                "latin": "lli 5af nja",
+                "mot_id": "b1-60-lli-5af-nja",
+                "nature": "expression",
+                "glose": "prudence est mère de sûreté",
+                "francais_indices": [
+                  6,
+                  7,
+                  8,
+                  9,
+                  10
+                ]
+              }
+            ]
+          },
+          "suivant": "fin-ok"
+        },
+        {
+          "phrase": {
+            "arabe": "سوّلي ختك، تعرفي فين.",
+            "latin": "sewwli 5tek, t3erfi fin.",
+            "francais": "Demande à ta sœur, tu sauras où.",
+            "audio": null,
+            "segments": [
+              {
+                "arabe": "سوّلي",
+                "latin": "sewwli",
+                "mot_id": "a1-10-sewwel",
+                "nature": "verbe",
+                "parties": [
+                  {
+                    "arabe": "سوّل",
+                    "latin": "sewwl",
+                    "role": "radical"
+                  },
+                  {
+                    "arabe": "ي",
+                    "latin": "i",
+                    "role": "suffixe"
+                  }
+                ],
+                "glose": "demande",
+                "francais_indices": [
+                  0,
+                  1
+                ]
+              },
+              {
+                "arabe": "ختك",
+                "latin": "5tek",
+                "mot_id": "a1-02-5ti",
+                "nature": "nom",
+                "parties": [
+                  {
+                    "arabe": "خت",
+                    "latin": "5t",
+                    "role": "radical"
+                  },
+                  {
+                    "arabe": "ك",
+                    "latin": "ek",
+                    "nature": "pronom",
+                    "role": "pronom"
+                  }
+                ],
+                "glose": "ta sœur",
+                "francais_indices": [
+                  2,
+                  3
+                ]
+              },
+              {
+                "arabe": "تعرفي",
+                "latin": "t3erfi",
+                "mot_id": "a1-10-3ref",
+                "nature": "verbe",
+                "parties": [
+                  {
+                    "latin": "t",
+                    "arabe": "ت",
+                    "role": "prefixe"
+                  },
+                  {
+                    "latin": "3erf",
+                    "arabe": "عرف",
+                    "role": "radical"
+                  },
+                  {
+                    "latin": "i",
+                    "arabe": "ي",
+                    "role": "suffixe"
+                  }
+                ],
+                "glose": "savoir, avec « tu », à une femme",
+                "francais_indices": [
+                  4,
+                  5
+                ]
+              },
+              {
+                "arabe": "فين",
+                "latin": "fin",
+                "mot_id": "a1-02-fin",
+                "nature": "interrogatif",
+                "glose": "où",
+                "francais_indices": [
+                  6
+                ]
+              }
+            ]
+          },
+          "suivant": "fin-ok"
+        }
+      ],
+      "fin": null
+    },
+    {
+      "id": "fin-ok",
+      "personnage": "Halima",
+      "replique": {
+        "arabe": "تبارك الله عليك! كتهضر بحال شي حكيم.",
+        "latin": "tbarkellah 3lik! kathDer b7al chi 7akim.",
+        "francais": "Bravo ! Tu parles comme un sage.",
+        "audio": null,
+        "segments": [
+          {
+            "arabe": "تبارك الله عليك",
+            "latin": "tbarkellah 3lik",
+            "mot_id": "a2-25-tbarkellah",
+            "nature": "expression",
+            "glose": "bravo à toi",
+            "francais_indices": [
+              0
+            ]
+          },
+          {
+            "arabe": "كتهضر",
+            "latin": "kathDer",
+            "mot_id": "a1-01-hder",
+            "nature": "verbe",
+            "parties": [
+              {
+                "arabe": "كت",
+                "latin": "kat",
+                "role": "prefixe"
+              },
+              {
+                "arabe": "هضر",
+                "latin": "hDer",
+                "role": "radical"
+              }
+            ],
+            "glose": "tu parles",
+            "francais_indices": [
+              1,
+              2
+            ]
+          },
+          {
+            "arabe": "بحال",
+            "latin": "b7al",
+            "mot_id": "a1-15-b7al",
+            "nature": "preposition",
+            "glose": "comme",
+            "francais_indices": [
+              3
+            ]
+          },
+          {
+            "arabe": "شي",
+            "latin": "chi",
+            "mot_id": null,
+            "nature": "article",
+            "glose": "un certain, du",
+            "francais_indices": [
+              4
+            ]
+          },
+          {
+            "arabe": "حكيم",
+            "latin": "7akim",
+            "mot_id": "b1-60-7akim",
+            "nature": "nom",
+            "glose": "sage",
+            "francais_indices": [
+              5
+            ]
+          }
+        ]
+      },
+      "choix": [],
+      "fin": {
+        "type": "reussie",
+        "explication": "Tu as placé tes proverbes au bon moment, puis tu as donné un vrai conseil. Halima rit déjà."
+      }
+    },
+    {
+      "id": "fin-courte",
+      "personnage": "Halima",
+      "replique": {
+        "arabe": "واخا… من بعد. عندي الكليان.",
+        "latin": "wa5a… men be3d. 3endi lkliyan.",
+        "francais": "D’accord… plus tard. J’ai des clients.",
+        "audio": null,
+        "segments": [
+          {
+            "arabe": "واخا",
+            "latin": "wa5a",
+            "mot_id": "a1-03-wa5a",
+            "nature": "expression",
+            "glose": "d’accord",
+            "francais_indices": [
+              0,
+              1
+            ]
+          },
+          {
+            "arabe": "من",
+            "latin": "men",
+            "mot_id": "a1-01-men",
+            "nature": "preposition",
+            "glose": "de",
+            "francais_indices": [
+              2,
+              3
+            ]
+          },
+          {
+            "arabe": "بعد",
+            "latin": "be3d",
+            "mot_id": null,
+            "nature": "preposition",
+            "glose": "après",
+            "francais_indices": [
+              2,
+              3
+            ]
+          },
+          {
+            "arabe": "عندي",
+            "latin": "3endi",
+            "mot_id": "a1-02-3endi",
+            "nature": "expression",
+            "parties": [
+              {
+                "arabe": "عند",
+                "latin": "3end",
+                "role": "radical"
+              },
+              {
+                "arabe": "ي",
+                "latin": "i",
+                "role": "pronom"
+              }
+            ],
+            "glose": "j’ai",
+            "francais_indices": [
+              4,
+              5
+            ]
+          },
+          {
+            "arabe": "الكليان",
+            "latin": "lkliyan",
+            "mot_id": "a2-19-kliyan",
+            "nature": "nom",
+            "parties": [
+              {
+                "arabe": "ال",
+                "latin": "l",
+                "role": "article"
+              },
+              {
+                "arabe": "كليان",
+                "latin": "kliyan",
+                "role": "radical"
+              }
+            ],
+            "glose": "le client",
+            "francais_indices": [
+              6,
+              7
+            ]
+          }
+        ]
+      },
+      "choix": [],
+      "fin": {
+        "type": "maladroite",
+        "explication": "Un proverbe mal placé agace. Écoute d’abord, puis choisis : fiha inna pour un doute, lli fat mat pour consoler."
+      }
+    }
+  ],
+  "source": {
+    "type": "modele",
+    "ref": null
+  },
+  "doute": null,
+  "review_status": "a_relire"
+}

@@ -1,0 +1,108 @@
+from u60b import *
+F=u.fiche
+F('celui-qui',["lli, suivi d’un verbe, veut dire « celui qui », « qui » : tout le monde, sans nommer personne.","Dans un proverbe, les verbes sont souvent au passé, pour une vérité générale : lli zreb t3eTTel, « qui se presse arrive en retard ».","Pour en parler avec tes mots, emploie le présent : lli kayzreb, kayt3eTTel."],
+ "lli zreb t3eTTel{a_pris_du_retard#verbe@b1-60-lli-zreb-t3ettel}. || Celui qui| se presse| arrive en retard.",
+ "Le français dit ses proverbes au présent : « Qui se presse arrive en retard. » La darija emploie souvent le passé, sans parler d’hier.",[
+ "lli zreb t3eTTel{a_pris_du_retard#verbe@b1-60-lli-zreb-t3ettel}. || Celui qui| se presse| arrive en retard.",
+ "lli 5af nja{s’en_est_sorti#verbe@b1-60-lli-5af-nja}. || Celui qui| a peur| s’en sort.",
+ "lli fat mat{est_mort#verbe@b1-60-lli-fat-mat}. || Ce qui| est passé| est mort.",
+ "lli 3eDDou l7nech kay5af men l7bel. || Celui que|2 le serpent|1 a mordu| a peur| de| la corde.",
+ "lli mcha bla_3raDa, ybat bla 3cha. || Celui qui| va quelque part| sans invitation| passe la nuit| sans| dîner.",
+ "lli 7fer chi 7oufra, kayTi7 fiha. || Celui qui| creuse| un| trou| tombe| dedans.",
+ "lli kayfi9 bekri, kayl9a lblaSa. || Celui qui| se lève| tôt| trouve| une place.",
+ "lli bgha ynje7, 5aSSou y5dem. || Celui qui| veut| réussir| doit| travailler.",
+ "lli ma_fhemch, ysewwel. || Celui qui| n’a pas compris,| qu’il demande.",
+ "lli ja lewwel, ya5oud lblaSa. || Celui qui| arrive| le premier| prend| la place.",
+ "lli kayzreb bezzaf, kaynsa chi 7aja. || Celui qui|1,2 se presse trop| oublie|4,5 quelque chose.",
+ "ga3 lli kay3erfou bba, kaybghiwh. ||0 Tous |1ceux qui| connaissent| mon père| l’aiment."],
+ "chkoun zreb t3eTTel. || Celui qui| se presse| arrive en retard.","chkoun pose une question : « qui ? ». Pour « celui qui », dis lli.",
+ "lli sert aussi pour les choses : lli fat, « ce qui est passé ».",[
+ ('vocabulaire',"chkoun zreb t3eTTel","chkoun sert à demander « qui ? ». Ici : lli zreb."),
+ ('vocabulaire',"houwa lli zreb, pour parler de tout le monde","houwa désigne une personne précise. Pour tout le monde, lli suffit."),
+ ('temps',"comprendre lli zreb comme « hier, il s’est pressé »","Dans un proverbe, ce passé vaut pour toujours.")])
+F('fais-et-tu-verras',["Un ordre, puis le verbe court, sans rien entre les deux : le second est le résultat. sewwel, t3ref : « demande, tu sauras ».","Avec une négation : ma tzrebch, tweSel, « ne te presse pas, tu arriveras ».","C’est le même sens qu’avec ila : ila sewwelti, ghadi t3ref, « si tu demandes, tu sauras »."],
+ "sewwel, t3ref. || Demande,| tu sauras.",
+ "Le français met le futur : « tu sauras ». La darija garde le verbe court : t3ref, sans ghadi.",[
+ "sewwel, t3ref. || Demande,| tu sauras.",
+ "sedd, tl9a ma t7ell{tu_ouvriras#verbe@b1-60-sedd-tl9a}. || Ferme,| tu trouveras| quoi|3 ouvrir.",
+ "ma_tzrebch, tweSel. || Ne te presse pas,| tu arriveras.",
+ "fi9 bekri, tl9a lblaSa. || Lève-toi| tôt,| tu trouveras| une place.",
+ "goul liya chnou bik, n3awnek. ||0,1 Dis-moi|2,3 ce que tu as,| je t’aiderai.",
+ "3Tini lkas, n3emmrou lik. || Donne-moi| le verre,|2,3 je te le remplis.",
+ "9elleb mezyan, tl9ah. || Cherche| bien,| tu le trouveras.",
+ "Sber chwiya, tfhem. || Patiente| un peu,| tu comprendras.",
+ "jerreb, tchouf! || Essaie,| tu verras !",
+ "gles 7daya, n7ki lik. || Assieds-toi| près de moi,|2,3 je vais te raconter.",
+ "3eyyeT lih daba, yjawbek. ||0,1 Appelle-le| maintenant,| il te répondra.",
+ "5rej daba, tweSel f lwe9t. || Pars| maintenant,| tu arriveras| à| l’heure."],
+ "sewwel, kat3ref. || Demande,| tu sauras.","Après l’ordre, le verbe est court : t3ref, sans kat-.",
+ "Entre les deux, on peut ajouter w ou bach : sewwel bach t3ref, « demande pour savoir ».",[
+ ('temps',"sewwel, kat3ref","Le résultat se dit avec le verbe court : t3ref."),
+ ('temps',"ma tzrebch, wSelti","wSelti est au passé. Ici : tweSel."),
+ ('vocabulaire',"ila sewwel, t3ref","Avec ila, le verbe s’accorde : ila sewwelti. Sinon, enlève ila : sewwel, t3ref.")])
+F('placer-proverbe',["Pour annoncer un proverbe : kif kaygoulou, « comme on dit », ou lmatal kaygoul, « le proverbe dit ».","Le proverbe se place à la fin, après la situation : ma l9itch TTaksi. 5irha f ghirha!","Pour en demander le sens : chnou kay3ni had lmatal? Pour l’expliquer : ya3ni…, « c’est-à-dire… »."],
+ "kif_kaygoulou: lli_zreb_t3eTTel. || Comme on dit :| qui se presse arrive en retard.",
+ "Un proverbe ne se traduit pas mot à mot. Cherche le proverbe français qui sert dans la même situation.",[
+ "kif_kaygoulou: lli_zreb_t3eTTel. || Comme on dit :| qui se presse arrive en retard.",
+ "lmatal kaygoul: ljar_9bel_ddar. || Le proverbe| dit :| choisis ton voisin avant ta maison.",
+ "jeddi kaygoul dima: lfya9_bekri_b_dheb_mechri. || Mon grand-père| dit| toujours :| se lever tôt vaut de l’or.",
+ "chnou kay3ni had lmatal? || Que| veut dire| ce| proverbe ?",
+ "ma_l9ina 7tta blaSa. 5irha_f_ghirha! || Nous n’avons trouvé| aucune| place.| Ce sera pour une prochaine fois !",
+ "ma_tb9ach tfekker f hadchi: lli_fat_mat. || Arrête de| penser| à| ça :| le passé est le passé.",
+ "7mati w mrati, smen_w_3sel. || Ma belle-mère| et| ma femme| s’entendent à merveille.",
+ "bghit nsafer, walakin l3in_baSira_w_lyedd_9Sira. || Je veux| voyager,| mais| je n’ai pas les moyens.",
+ "goul liya l7e99, SSara7a_ra7a. ||0,1 Dis-moi| la vérité,| la franchise soulage.",
+ "had TToumoubil r5iSa bezzaf. fiha_inna! || Cette| voiture| est|3 trop |2bon marché.| Il y a anguille sous roche !",
+ "7feDt matal jdid: ma_t9derch tSeffe9 b yedd we7da. || J’ai appris|2 un nouveau |1proverbe :| tu ne peux pas| applaudir| avec|7 une seule |6main.",
+ "lli_5af_nja, ya3ni 5aSSek tredd balek. || Prudence est mère de sûreté,| c’est-à-dire que| tu dois|3,4 faire attention."],
+ "lli_fat_mat! ma_l9itch TTaksi. || Le passé est le passé !| Je n’ai pas trouvé| de taxi.","Pour une occasion ratée, dis plutôt 5irha f ghirha, et après la situation.",
+ "Un proverbe console ou fait sourire. Répété trop souvent, il ressemble à une leçon : un seul suffit.",[
+ ('vocabulaire',"lli fat mat, pour un taxi raté","Pour une occasion ratée : 5irha f ghirha."),
+ ('vocabulaire',"chnou kaygoul had lmatal?, pour demander le sens","Le sens : chnou kay3ni had lmatal?"),
+ ('ordre',"lli zreb t3eTTel, kif kaygoulou, dit avant la situation","Raconte d’abord, puis place le proverbe.")])
+u.dialogue("Le bon proverbe au bon moment","À Essaouira, au café du port. Adam a un cahier neuf. Halima, la patronne, et son père, 3emmi Lhouari, vieux pêcheur, l’observent.",[
+ "7lima : a adam, chnou f had ddefter? ||0,1 Adam,| qu’y a-t-il| dans| ce| cahier ?",
+ "Adam : l2amtal! kan7feD matal jdid koul_nhar. || Les proverbes !| J’apprends|3 un nouveau |2proverbe|4 chaque jour.",
+ "3emmi Lhouari : mezyan! w chnou 7feDti lyoum? || Bien !| Et| qu’est-ce que| tu as appris| aujourd’hui ?",
+ "Adam : « lli_zreb_t3eTTel. » ya3ni lli kayzreb bezzaf, kaywSel m3eTTel. || « Qui se presse arrive en retard. »| C’est-à-dire que| celui qui|3,4 se presse trop| arrive| en retard.",
+ "3emmi Lhouari : tbarkellah_3lik! w lbare7, klak lkelb dyal jjiran, yak? || Bravo !| Et| hier,|4 le chien| des| voisins|3 t’a mangé,| non ?",
+ "Adam : la, 3eDDni ghir chwiya! w daba kan5af men ga3 lklab. || Non,| il m’a mordu|2,3 juste un peu !| Et| maintenant,| j’ai peur| de| tous| les chiens.",
+ "3emmi Lhouari : goul: « lli 3eDDou l7nech kay5af men l7bel. » || Dis :| « Celui que|3 le serpent|2 a mordu| a peur| de| la corde. »",
+ "Adam : walakin hada kelb, machi 7nech! || Mais| c’est| un chien,| pas| un serpent !",
+ "7lima : a sidi, hada matal! ma_kayn la 7nech, la 7bel! ||0,1 Mon bon monsieur,| c’est| un proverbe !| Il n’y a| ni| serpent| ni| corde !",
+ "Adam : ah, fhemt. w TToubis dyali? mcha 3liya had SSba7! || Ah,| j’ai compris.| Et|4 mon |3bus ?|5,6 Je l’ai raté|7,8 ce matin !",
+ "7lima : goul: « 5irha_f_ghirha. » lyoum mcha, ghedda kayn. || Dis :| « Ce sera pour une prochaine fois. »| Aujourd’hui,| il est parti,| demain,| il y en a un.",
+ "Adam : « lli_fat_mat! » || « Le passé est le passé ! »",
+ "3emmi Lhouari : la la! « lli_fat_mat », katgoulha l wa7ed nadem, bach ynsa. ||0,1 Non, non !| « Le passé est le passé »,| tu le dis| à| quelqu’un| qui regrette,| pour| qu’il oublie.",
+ "Adam : S3ib chwiya… walakin 9eTra_b_9eTra_kay7mel_lwad! ||1 Un peu |0difficile…| mais| petit à petit, l’oiseau fait son nid !",
+ "3emmi Lhouari : tbarkellah_3lik! w daba, chkoun chreb atay dyali? lkas 5awi! || Bravo !| Et| maintenant,| qui| a bu|6 mon |5thé ?| Le verre| est vide !",
+ "Adam : ma_3reftch! chkoun? || Je ne sais pas !| Qui ?",
+ "7lima : adam… lkas f yeddek! || Adam…| le verre| est dans| ta main !",
+ "3emmi Lhouari : ah! « kayde99_w_ygoul_chkoun »! || Ah !| « Il fait l’innocent » !",
+ "Adam : sme7_liya, a 3emmi. SSara7a_ra7a: ana lli chrebtou! || Pardonne-moi,|1,2 mon oncle.| La franchise soulage :| c’est moi| qui| l’ai bu !",
+ "3emmi Lhouari : chefti? daba 7eTTiti lmatal f_blaStou. yallah, kas a5our… w hada dyali! || Tu vois ?| Maintenant,| tu as mis| le proverbe| à sa place.| Allez,|7 un autre |6verre…| et| celui-ci| est à moi !"],[
+ ("Que veut dire « lli zreb t3eTTel », selon Adam ?",["Celui qui se presse trop arrive en retard","Celui qui se lève tôt arrive à l’heure","Celui qui attend le bus s’ennuie"],0,"lli kayzreb bezzaf, kaywSel m3eTTel."),
+ ("Pourquoi Adam a-t-il peur des chiens ?",["Il a rêvé d’un serpent","Le chien des voisins l’a mordu","Halima lui a raconté une histoire"],1,"3eDDni ghir chwiya!"),
+ ("Qui a bu le thé de 3emmi Lhouari ?",["Halima","Un voisin","Adam"],2,"ana lli chrebtou!")])
+u.texte("Celui qui se presse",[
+ "karim fa9 m3eTTel. lbes dghya, w 5rej kayjri. || Karim| s’est réveillé| en retard.| Il s’est habillé| vite,| et| il est sorti| en courant.",
+ "f TTri9, chaf rejlih: sebbaT k7el, w sebbaT byeD! || En| chemin,| il a regardé| ses pieds :| une chaussure| noire,| et| une chaussure| blanche !",
+ "rje3 l ddar, beddel SSebbaT, w jra l lma7eTTa. walakin TToubis mcha! || Il est rentré| à| la maison,| il a changé| de chaussures,| et| il a couru| à| la gare.| Mais| le bus| était parti !",
+ "jartou galt lih: « lli_zreb_t3eTTel, a weldi! » || Sa voisine|1,2 lui a dit :| « Qui se presse arrive en retard,|4,5 mon petit ! »",
+ "3eyyeT l S7abou. 7tta wa7ed ma_jaweb, ghir driss. ja b TToumoubil f 5ems d9aye9. || Il a appelé|1,2 ses amis.|3,4 Personne| n’a répondu,| sauf| Driss.| Il est venu| en| voiture| en| cinq| minutes.",
+ "karim gal lih: « SSadi9_we9t_DDi9! choukran, a 5ouya. » || Karim|1,2 lui a dit :| « C’est dans le besoin qu’on connaît ses amis !| Merci,|5,6 mon frère. »",
+ "f l5edma, lmoudir kan wa9ef f lbab. karim gal: « lli_fat_mat, a sidi! » || Au| travail,| le directeur|3,4 se tenait debout| à| la porte.| Karim| a dit :| « Le passé est le passé,|10,11 monsieur ! »",
+ "lmoudir D7ek: « 3endek_l7e99. w SSalir dyal had SSba7… 7tta houwa fat! » || Le directeur| a ri :| « Tu as raison.| Et| le salaire| de|6,7 ce matin…|8,9 lui aussi| est passé ! »"],[
+ ("Pourquoi Karim rentre-t-il chez lui ?",["Il a oublié ses clés","Il a mis deux chaussures différentes","Il est malade"],1,"sebbaT k7el, w sebbaT byeD!"),
+ ("Qui l’aide ?",["Driss","Sa voisine","Le directeur"],0,"ja b TToumoubil f 5ems d9aye9."),
+ ("Que veut dire le directeur à la fin ?",["Il augmente Karim","Il est très en colère","Karim ne sera pas payé pour la matinée"],2,"SSalir dyal had SSba7… 7tta houwa fat!")])
+u.situation("Un proverbe pour Halima","Halima a acheté un téléphone sur Internet et il n’arrive pas. Écoute-la et place le bon proverbe au bon moment.","Halima",[
+ ('debut',"chrit tilifoun jdid men lantirnit b myat derhem! walakin mazal ma_jach. || J’ai acheté|2 un nouveau |1téléphone| sur| Internet| pour| cent| dirhams !| Mais|9,10 il n’est pas encore arrivé.",[("myat derhem? fiha_inna! || Cent| dirhams ?| Il y a anguille sous roche !",'doute'),("smen_w_3sel! || En parfaite entente !",'perdu')],None),
+ ('perdu',"smen w 3sel? ana kanhDer 3la tilifoun, machi 3la lmakla! || Du beurre| et| du miel ?| Moi,| je parle| d’|un téléphone,| pas| de| nourriture !",[("sme7i_liya. bghit ngoul: fiha_inna. || Pardon.| Je voulais| dire :| il y a anguille sous roche.",'doute'),("ma_3reftch. || Je ne sais pas.",'fin-courte')],None),
+ ('doute',"3endek_l7e99… lbeyya3 ma_b9ach kayjaweb. w ana 5elleSt! ndemt bezzaf. || Tu as raison…| Le vendeur|2,3 ne répond plus.| Et| moi,| j’ai payé !|7 Je le regrette|8 beaucoup.",[("lli_fat_mat, a 7lima. ghir myat derhem! || Le passé est le passé,|1,2 Halima.| Ce n’est que| cent| dirhams !",'suite'),("lli_zreb_t3eTTel! || Qui se presse arrive en retard !",'pique')],None),
+ ('pique',"iyeh, zrebt! walakin machi we9t l2amtal daba. ana m3eSSba! || Oui,| je me suis pressée !| Mais| ce n’est pas| le moment| des proverbes,| là.| Je suis| énervée !",[("sme7i_liya. ghadi_n3awnek tl9ay wa7ed a5our. || Pardon.| Je vais t’aider| à en trouver|3,4 un autre.",'suite'),("walakin SSara7a_ra7a! || Mais| la franchise soulage !",'fin-courte')],None),
+ ('suite',"w daba, fin nchri wa7ed a5our? || Et| maintenant,| où| est-ce que j’en achète|4,5 un autre ?",[("chrih men l7anout, w choufih 9bel. lli_5af_nja! || Achète-le| au|2 magasin,| et| regarde-le| avant.| Prudence est mère de sûreté !",'fin-ok'),("sewwli 5tek, t3erfi fin. || Demande à| ta sœur,| tu sauras| où.",'fin-ok')],None),
+ ('fin-ok',"tbarkellah_3lik! kathDer b7al chi 7akim. || Bravo !| Tu parles| comme| un| sage.",[],('reussie',"Tu as placé tes proverbes au bon moment, puis tu as donné un vrai conseil. Halima rit déjà.")),
+ ('fin-courte',"wa5a… men be3d. 3endi lkliyan. || D’accord…|1,2 plus tard.| J’ai| des clients.",[],('maladroite',"Un proverbe mal placé agace. Écoute d’abord, puis choisis : fiha inna pour un doute, lli fat mat pour consoler."))])
+u.unite([('Adam',"l’apprenant, qui note un proverbe par jour"),('Halima',"patronne du café du port"),('3emmi Lhouari',"son père, vieux pêcheur, grand connaisseur de proverbes")],"Un proverbe, une situation",
+ "Les proverbes reviennent souvent dans la conversation, à la maison comme au marché. Ils permettent de conseiller sans donner d’ordre, de consoler, ou de se moquer gentiment. Certains se disent avec un seul début de phrase, que l’autre complète en souriant. Un même proverbe peut varier d’une ville ou d’une famille à l’autre. Si tu en entends un nouveau, demande : chnou kay3ni had lmatal? La réponse vient souvent avec une histoire.")

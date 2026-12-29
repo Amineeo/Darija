@@ -31,11 +31,12 @@ z3emt ; زعمت ; verbe ; z3emt ; z3em.زعم.r+t.ت.s ; j’ai osé
 ma_z3emtch ; ما زعمتش ; verbe ; z3emt ; - ; je n’ai pas osé
 z3em ; زعم ; verbe ; z3emt ; - ; ose, aie du cran
 tfare9 ; تفارق ; verbe ; tfare9 ; - ; il s’est séparé
-tfar9na ; تفارقنا ; verbe ; tfare9 ; tfar9.تفارق.r+na.نا.s ; nous nous sommes séparés
+tfare9na ; تفارقنا ; verbe ; tfare9 ; tfare9.تفارق.r+na.نا.s ; nous nous sommes séparés
 tfara9ti ; تفارقتي ; verbe ; tfare9 ; tfara9.تفارق.r+ti.تي.s ; tu t’es séparé
-sni ; سني ; verbe ; sni ; - ; signe
-tsni ; تسني ; verbe ; sni ; t.ت.p+sni.سني.r ; signer, avec « tu »
-snit ; سنيت ; verbe ; sni ; sni.سني.r+t.ت.s ; j’ai signé
+tsni ; تسني ; verbe ; a2-27-nsini ; t.ت.p+sni.سني.r ; signer, avec « tu »
+tsini ; تسيني ; verbe ; a2-27-nsini ; t.ت.p+sini.سيني.r ; signer, avec « tu »
+3chir ; عشير ; nom ; 3chir ; - ; ami proche
+3chiri ; عشيري ; nom ; 3chir ; 3chir.عشير.r+i.ي.o ; mon meilleur ami
 m3a_ssalama ; مع السلامة ; expression ; m3a-ssalama ; - ; au revoir
 mouhajirin ; مهاجرين ; nom ; mouhajir ; mouhajir.مهاجر.r+in.ين.s ; immigrés
 lmouhajirin ; المهاجرين ; nom ; mouhajir ; l.ال.a+mouhajir.مهاجر.r+in.ين.s ; les immigrés
@@ -71,7 +72,7 @@ salma ; سلمى ; nom ; - ; - ; Salma
 bladi ; بلادي ; nom ; a2-20-blad ; blad.بلاد.r+i.ي.o ; mon pays
 sa3douni ; ساعدوني ; verbe ; - ; sa3d.ساعد.r+ou.و.s+ni.ني.o ; ils m’ont aidé
 f_lewwel ; ف الأوّل ; adverbe ; a1-10-lewwel ; - ; au début
-katkerfeS ; كتكرفص ; verbe ; tkerfes ; - ; elle galère
+kattkerfeS ; كتتكرفص ; verbe ; tkerfes ; - ; elle galère
 3aycha ; عايشة ; adjectif ; b1-38-3ach ; 3aych.عايش.r+a.ة.s ; elle vit
 3ayech ; عايش ; adjectif ; b1-38-3ach ; - ; qui vit
 b7alkoum ; بحالكم ; preposition ; a1-15-b7al ; b7al.بحال.r+koum.كم.o ; comme vous
@@ -99,8 +100,12 @@ ghadi_ttwe77echha ; غادي تتوحّشها ; verbe ; a1-16-twe77echt ; - ; el
 ma_3ejbnich ; ما عجبنيش ; verbe ; - ; - ; il ne m’a pas plu
 9errer ; قرّر ; verbe ; a2-20-9errert ; - ; décide
 n3awdou ; نعاودو ; verbe ; a1-14-3awed ; n.ن.p+3awd.عاود.r+ou.و.s ; refaire, avec « nous »
-skna ; سكنّا ; verbe ; a1-07-sken ; - ; nous avons habité
+skenna ; سكنّا ; verbe ; a1-07-sken ; - ; nous avons habité
+7alou ; حالو ; nom ; a1-13-7al ; 7al.حال.r+ou.و.o ; son état
 ytzewwej ; يتزوّج ; verbe ; b1-49-tzewwej ; y.ي.p+tzewwej.تزوّج.r ; se marier, avec « il »
+kan3erfou ; كنعرفو ; verbe ; a1-10-3ref ; kan.كن.p+3erf.عرف.r+ou.و.s ; nous connaissons
+bant ; بانت ; verbe ; b1-39-ban ; ban.بان.r+t.ت.s ; elle est apparue
+baghya ; باغية ; adjectif ; a1-03-bgha ; - ; elle veut
 mmha ; مّها ; nom ; a1-02-lwalida ; mm.مّ.r+ha.ها.o ; sa mère, à elle
 ''')
 def el(g): return lambda t,p,pol: re.sub(r'\b(j|n)e (?=[aeéèiou])',r'\1’',g(t,p,pol))
@@ -113,12 +118,12 @@ u.verbe('hajer','hajer','هاجر',['émigrer','partir vivre à l’étranger'],
  "ma_hajertch, b9it f bladi. || Je n’ai pas émigré,| je suis resté| dans| mon pays.",
  "ghadi_nhajer m3a mrati. || Je vais émigrer| avec| ma femme.",
  "walidiya hajrou melli kount Sghir. || Mes parents| ont émigré| quand| j’étais| petit."])
-u.verbe('tkerfes','tkerfeS','تكرفص',['galérer, en baver'],('b1-44-entretien',1,0),([('5errej','kerfeS'),('5errj','kerfS')],[('خرّج','كرفص')]),conj(['galère','galères','galère','galérons','galérez','galèrent'],'galéré','galérer'),'regulier','sentences.csv:177','La source donne tkerfeSt et kaytkerfeS ; les autres formes suivent le modèle de t5errej. Familier.',[
+u.verbe('tkerfes','tkerfeS','تكرفص',['galérer, en baver'],('b1-44-entretien',1,0),([('5errej','kerfeS'),('5errj','kerfS')],[('خرّج','كرفص')]),conj(['galère','galères','galère','galérons','galérez','galèrent'],'galéré','galérer'),'regulier','sentences.csv:177','La source donne tkerfeSt et kaytkerfeS ; les autres formes suivent le modèle de t5errej. Familier. Avec 3la et une personne, le sens change : tkerfeS 3la chi wa7ed, « maltraiter quelqu’un ».',[
  "tkerfeSt bezzaf f_lewwel. || J’ai|1 beaucoup |0galéré|2 au début.",
  "bba tkerfeS f 7yatou. || Mon père| en a bavé| dans| sa vie.",
  "bla l5edma, ghadi_ttkerfeS. || Sans| travail,| tu vas galérer.",
  "tkerfeSna bach l9ina dar. || Nous avons galéré| pour| trouver| une maison.",
  "kaytkerfSou m3a lwra9. || Ils galèrent| avec| les papiers.",
  "wach tkerfeSti temma? || Est-ce que| tu as galéré| là-bas ?",
- "ma_tkerfeStch, sa3douni SS7ab. || Je n’ai pas galéré,|2 les amis |1m’ont aidé.",
- "jarti katkerfeS m3a wladha. || Ma voisine| galère| avec| ses enfants."])
+ "ma_tkerfeStch, sa3douni S7abi. || Je n’ai pas galéré,|2 mes amis |1m’ont aidé.",
+ "jarti kattkerfeS m3a wladha. || Ma voisine| galère| avec| ses enfants."])

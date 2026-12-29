@@ -5,7 +5,7 @@
     "regle": [
       "Depuis que : men nhar, mot à mot « depuis le jour », puis le verbe au passé. men nhar jit, « depuis que je suis venu ».",
       "On entend aussi men nhar lli, et melli. Le sens est le même : men nhar lli mcha, melli mcha.",
-      "Ce qui dure encore se dit au présent, comme en français : men nhar jit, kant3ellem. Ce qui n’arrive plus se dit au passé négatif : men nhar mcha, ma 3eyyeTch."
+      "Ce qui dure encore se dit au présent, comme en français : men nhar jit, kant3ellem. Ce qui n’est pas arrivé depuis se dit au passé négatif : men nhar mcha, ma 3eyyeTch."
     ],
     "schema": {
       "arabe": "من نهار هاجر، ما رجعش.",
@@ -63,7 +63,7 @@
         }
       ]
     },
-    "contraste_francais": "Devant un nom, « depuis » se dit men : men lbare7, « depuis hier ». Avec une durée, c’est hadi : hadi 3am, « depuis un an ».",
+    "contraste_francais": "Devant un nom, « depuis » se dit men : men lbare7, « depuis hier ». Devant un jour, men nhar convient aussi : men nhar ttnin, « depuis lundi ». Avec une durée, c’est hadi : hadi 3am, « depuis un an ».",
     "phrases": [
       {
         "arabe": "من نهار هاجر، ما رجعش.",
@@ -420,9 +420,9 @@
         "review_status": "a_relire"
       },
       {
-        "arabe": "من نهار سكنّا هنا، عرفنا ڭاع الجيران.",
-        "latin": "men nhar skna hna, 3erfna ga3 jjiran.",
-        "francais": "Depuis que nous habitons ici, nous avons connu tous les voisins.",
+        "arabe": "من نهار سكنّا هنا، كنعرفو ڭاع الجيران.",
+        "latin": "men nhar skenna hna, kan3erfou ga3 jjiran.",
+        "francais": "Depuis que nous habitons ici, nous connaissons tous les voisins.",
         "audio": null,
         "segments": [
           {
@@ -449,7 +449,7 @@
           },
           {
             "arabe": "سكنّا",
-            "latin": "skna",
+            "latin": "skenna",
             "mot_id": "a1-07-sken",
             "nature": "verbe",
             "glose": "nous avons habité",
@@ -469,27 +469,31 @@
             ]
           },
           {
-            "arabe": "عرفنا",
-            "latin": "3erfna",
+            "arabe": "كنعرفو",
+            "latin": "kan3erfou",
             "mot_id": "a1-10-3ref",
             "nature": "verbe",
             "parties": [
+              {
+                "latin": "kan",
+                "arabe": "كن",
+                "role": "prefixe"
+              },
               {
                 "latin": "3erf",
                 "arabe": "عرف",
                 "role": "radical"
               },
               {
-                "latin": "na",
-                "arabe": "نا",
+                "latin": "ou",
+                "arabe": "و",
                 "role": "suffixe"
               }
             ],
-            "glose": "nous avons connu",
+            "glose": "nous connaissons",
             "francais_indices": [
               5,
-              6,
-              7
+              6
             ]
           },
           {
@@ -499,7 +503,7 @@
             "nature": "adjectif",
             "glose": "tous, toutes",
             "francais_indices": [
-              8
+              7
             ]
           },
           {
@@ -521,8 +525,8 @@
             ],
             "glose": "les voisins",
             "francais_indices": [
-              9,
-              10
+              8,
+              9
             ]
           }
         ],
@@ -1447,7 +1451,7 @@
     "notion_id": "notion-manquer",
     "regle": [
       "« Tu me manques » : twe77echtek. Mot à mot : « je me suis langui de toi ». Celui à qui l’on manque est le sujet du verbe.",
-      "La personne qui manque se met à la fin : twe77echtek (toi), twe77echtha (elle), twe77echtou (lui), twe77echtkoum (vous).",
+      "La personne qui manque se met à la fin : twe77echtek (toi), twe77echtha (elle), twe77echtou (lui), twe77echtkoum (vous). twe77echtou est aussi la forme de « vous » au passé : la phrase le précise.",
       "Le verbe est au passé, pour un manque de maintenant. Pour plus tard : ghadi ntwe77chek, « tu vas me manquer »."
     ],
     "schema": {
@@ -1719,7 +1723,7 @@
       {
         "arabe": "مشات غير البارح، و توحّشتها!",
         "latin": "mchat ghir lbare7, w twe77echtha!",
-        "francais": "Elle est partie seulement hier, et elle me manque !",
+        "francais": "Elle n’est partie qu’hier, et elle me manque !",
         "audio": null,
         "segments": [
           {
@@ -1731,7 +1735,8 @@
             "francais_indices": [
               0,
               1,
-              2
+              2,
+              3
             ]
           },
           {
@@ -1741,6 +1746,9 @@
             "nature": "adverbe",
             "glose": "seulement",
             "francais_indices": [
+              0,
+              1,
+              2,
               3
             ]
           },
@@ -1751,7 +1759,8 @@
             "nature": "adverbe",
             "glose": "hier",
             "francais_indices": [
-              4
+              4,
+              5
             ]
           },
           {
@@ -1761,7 +1770,7 @@
             "nature": "connecteur",
             "glose": "et",
             "francais_indices": [
-              5
+              6
             ]
           },
           {
@@ -1784,9 +1793,9 @@
             ],
             "glose": "elle me manque",
             "francais_indices": [
-              6,
               7,
-              8
+              8,
+              9
             ]
           }
         ],
@@ -2060,9 +2069,9 @@
         "review_status": "a_relire"
       },
       {
-        "arabe": "واخا تكرفصت تما، توحّشت الصحاب.",
-        "latin": "wa5a tkerfeSt temma, twe77echt SS7ab.",
-        "francais": "Même si j’ai galéré là-bas, les amis me manquent.",
+        "arabe": "واخا تكرفصت تما، توحّشت صحابي.",
+        "latin": "wa5a tkerfeSt temma, twe77echt S7abi.",
+        "francais": "Même si j’ai galéré là-bas, mes amis me manquent.",
         "audio": null,
         "segments": [
           {
@@ -2110,24 +2119,11 @@
             ]
           },
           {
-            "arabe": "الصحاب",
-            "latin": "SS7ab",
+            "arabe": "صحابي",
+            "latin": "S7abi",
             "mot_id": "a1-01-sa7eb",
             "nature": "nom",
-            "parties": [
-              {
-                "arabe": "ال",
-                "latin": "S",
-                "nature": "article",
-                "role": "article"
-              },
-              {
-                "arabe": "صحاب",
-                "latin": "S7ab",
-                "role": "radical"
-              }
-            ],
-            "glose": "les amis",
+            "glose": "mes copains",
             "francais_indices": [
               6,
               7
@@ -2387,8 +2383,8 @@
       },
       {
         "nature": "temps",
-        "erreur": "kantwe77echtek",
-        "explication": "Le manque de maintenant se dit au passé : twe77echtek."
+        "erreur": "kantwe77chek, pour « tu me manques, là, maintenant »",
+        "explication": "Avec kan-, on parle plutôt d’une habitude. Pour maintenant : twe77echtek."
       },
       {
         "nature": "affixe",
@@ -2408,7 +2404,7 @@
     "notion_id": "notion-ne-pas-savoir-si",
     "regle": [
       "« Si », après « je ne sais pas » ou « je me demande », se dit wach : ma 3reftch wach nrje3, « je ne sais pas si je dois rentrer ».",
-      "Entre deux choix : wach…, wella… ma 3reftch wach nb9a wella nrje3. Le verbe reste court, sans kan-.",
+      "Entre deux choix : wach…, wella… ma 3reftch wach nb9a wella nrje3. Pour une décision à prendre, le verbe reste court, sans kan-.",
       "ila, l’autre « si », pose une condition : ila rje3t, ghadi nchoufek."
     ],
     "schema": {
@@ -2487,7 +2483,7 @@
         }
       ]
     },
-    "contraste_francais": "Le français a un seul « si » ; la darija en a deux : wach pour une question, ila pour une condition.",
+    "contraste_francais": "Le français a un seul « si ». En darija, wach sert pour une question, ila pour une condition possible.",
     "phrases": [
       {
         "arabe": "ما عرفتش واش نبقا ولا نرجع.",
@@ -3386,8 +3382,8 @@
         "review_status": "a_relire"
       },
       {
-        "arabe": "سوّل الموظّف واش خاصّك تسني.",
-        "latin": "sewwel lmouwaDDaf wach 5aSSek tsni.",
+        "arabe": "سوّل الموظّف واش خاصّك تسيني.",
+        "latin": "sewwel lmouwaDDaf wach 5aSSek tsini.",
         "francais": "Demande à l’employé si tu dois signer.",
         "audio": null,
         "segments": [
@@ -3460,9 +3456,9 @@
             ]
           },
           {
-            "arabe": "تسني",
-            "latin": "tsni",
-            "mot_id": "b1-59-sni",
+            "arabe": "تسيني",
+            "latin": "tsini",
+            "mot_id": "a2-27-nsini",
             "nature": "verbe",
             "parties": [
               {
@@ -3471,8 +3467,8 @@
                 "role": "prefixe"
               },
               {
-                "latin": "sni",
-                "arabe": "سني",
+                "latin": "sini",
+                "arabe": "سيني",
                 "role": "radical"
               }
             ],
