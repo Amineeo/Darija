@@ -91,7 +91,7 @@ u.texte("Le petit guide d’Adam",[
  "« nta malak! » ya3ni: derti chi 7aja 5ayba. || « Tu es| un ange ! »| veut dire :| tu as fait| quelque| chose| de mal.",
  "« llah_y3emmerha_dar! » hna adam ma_fhemch: wach beSSe77, wella DDe7k? || « Quel hôte généreux ! »| Là,| Adam| n’a pas compris :| est-ce que| c’est vrai,| ou| de l’humour ?",
  "sewwel moulay_7med. moulay_7med gal lih: chouf lwejh, machi ghir lkelma! || Il a demandé à| Moulay Hmed.| Moulay Hmed|3,4 lui a dit :| regarde| le visage,|7,8 pas seulement| le mot !",
- "f lle5er, adam kteb: « ana fhemt koulchi, ana dki! » 7tta_wa7ed ma 3ref wach kayD7ek. ||0,1 À la fin,| Adam| a écrit :| « Moi,|5,6 j’ai tout compris,| moi,| je suis malin ! »| Personne|10,11 n’a su| s’| il plaisantait."],[
+ "f lle5er, adam kteb: « ana fhemt koulchi, ana dki! » 7tta_wa7ed ma_3ref wach kayD7ek. ||0,1 À la fin,| Adam| a écrit :| « Moi,|5,6 j’ai tout compris,| moi,| je suis malin ! »| Personne| n’a su| s’| il plaisantait."],[
  ("Que veut dire « nta malak! » dans le cahier d’Adam ?",["Tu as fait une bêtise","Tu es très gentil","Tu es en retard"],0,"derti chi 7aja 5ayba."),
  ("Quel est le conseil de Moulay Hmed ?",["Écrire chaque mot","Regarder le visage","Ne jamais plaisanter"],1,"chouf lwejh, machi ghir lkelma!"),
  ("Que ne sait-on pas, à la fin ?",["Si Khadija est vexée","Si Lahcen a compris","Si Adam plaisante"],2,"7tta wa7ed ma 3ref wach kayD7ek.")])

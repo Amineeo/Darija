@@ -34,10 +34,10 @@ baraka_3liya ; باراكا عليا ; expression ; baraka-3liya ; - ; j’ai ma
 mcha_fiha ; مشى فيها ; expression ; mcha-fiha ; - ; il est fichu
 chouf_ljanib_lmouchri9 ; شوف الجانب المشرق ; expression ; ljanib-lmouchri9 ; - ; vois le bon côté des choses
 daba_tezyan ; دابا تزيان ; expression ; daba-tezyan ; - ; ça va s’arranger
-katD7ek_3liya ; كتضحك عليا ; expression ; - ; - ; tu te moques de moi
-katD7ki_3liya ; كتضحكي عليا ; expression ; - ; - ; tu te moques de moi, à une femme
-kanD7ek_3lik ; كنضحك عليك ; expression ; - ; - ; je me moque de toi
-kanD7ek_m3ak ; كنضحك معاك ; expression ; - ; - ; je plaisante avec toi
+katD7ek_3liya ; كتضحك عليا ; verbe ; - ; - ; tu te moques de moi
+katD7ki_3liya ; كتضحكي عليا ; verbe ; - ; - ; tu te moques de moi, à une femme
+kanD7ek_3lik ; كنضحك عليك ; verbe ; - ; - ; je me moque de toi
+kanD7ek_m3ak ; كنضحك معاك ; verbe ; - ; - ; je plaisante avec toi
 w_ana_mali ; و أنا مالي ; expression ; - ; - ; est-ce que ça me regarde
 b_l3ani ; بالعاني ; adverbe ; - ; - ; exprès
 adam ; أدام ; nom ; - ; - ; Adam

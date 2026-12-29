@@ -9338,7 +9338,7 @@ Liste produite par `npm run audio:import` : ne pas la modifier à la main. Chaqu
 - `b2-70-tar-p-7` : TTiyyara Taret l merrakech. (L’avion s’est envolé pour Marrakech.)
 - `b2-70-tar-p-8` : lwer9a ghadi tTir, sedd chcherjem! (Le papier va s’envoler, ferme la fenêtre !)
 
-## b2-71 : 93
+## b2-71 : 92
 
 - `b2-71-dialogue-r1` : chrit Toumoubil! 7mra, zwina, w r5iSa! (J’ai acheté une voiture ! Rouge, belle et pas chère !)
 - `b2-71-dialogue-r2` : a yassin, ma ymkench t7kem 3la ktab men lghlaf dyalou. (Yassine, il ne faut pas se fier aux apparences.)
@@ -9394,7 +9394,6 @@ Liste produite par `npm run audio:import` : ne pas la modifier à la main. Chaqu
 - `b2-71-illustrer-p-11` : ma t5afch, dwam l7al men lmou7al, kif kaygoulou. (N’aie pas peur, rien ne dure toujours, comme on dit.)
 - `b2-71-illustrer-p-12` : lmatal kaygoul: « lli 7fer chi 7oufra kayTi7 fiha ». (Le proverbe dit : « Tel est pris qui croyait prendre. »)
 - `b2-71-ders-exemple` : hada ders mezyan. (C’est une bonne leçon.)
-- `b2-71-l3sel-n7el` : lli bgha l3sel ySber l 9riS nn7el (on n’a rien sans peine (proverbe))
 - `b2-71-femm-mesdoud` : lfemm lmesdoud ma yde5lou debban (le silence est d’or (proverbe))
 - `b2-71-sewwel-lmjerreb` : sewwel lmjerreb w ma tsewwel Tbib (l’expérience vaut mieux que la science (proverbe))
 - `b2-71-dwam-l7al` : dwam l7al men lmou7al (rien ne dure toujours (proverbe))

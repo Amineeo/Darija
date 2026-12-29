@@ -6,7 +6,7 @@ F('verite-generale',["Un proverbe parle de tout le monde. Il commence souvent pa
  "lli 7fer chi 7oufra kayTi7 fiha. || Celui qui| creuse| un| trou| tombe| dedans.",
  "ma_t9elle9ch a weldi, dwam_l7al_men_lmou7al. || Ne t’inquiète pas,|1,2 mon garçon,| rien ne dure toujours.",
  "had lmoutour r5iS? ma_ymkench_t7kem_3la_ktab_men_lghlaf_dyalou! || Ce| moteur| n’est pas cher ?| Il ne faut pas se fier aux apparences !",
- "lli bgha l3sel ySber l 9riS nn7el. || Qui| veut| le miel| supporte|4,5 la piqûre| des abeilles.",
+ "lli bgha l3sel ySber l 9riS nn7el. || Qui| veut| le miel| supporte|5 la piqûre| des abeilles.",
  "sket a yassin: lfemm_lmesdoud_ma_yde5lou_debban. || Tais-toi,|1,2 Yassine :| le silence est d’or.",
  "sewwel jeddi: sewwel_lmjerreb_w_ma_tsewwel_Tbib. || Demande à| mon grand-père :| l’expérience vaut mieux que la science.",
  "ddar Sghira, walakin fin_ma_kayn_l7oubb_kayn_l2iman. || La maison| est petite,| mais| là où il y a de l’amour, il y a de la foi.",

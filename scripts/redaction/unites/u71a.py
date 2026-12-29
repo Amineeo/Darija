@@ -8,7 +8,7 @@ ders ; درس ; nom ; ders ; - ; leçon
 dders ; الدرس ; nom ; ders ; - ; la leçon
 ddrous ; الدروس ; nom ; ders ; - ; les leçons
 lli_7fer_chi_7oufra_kayTi7_fiha ; اللي حفر شي حفرة كيطيح فيها ; expression ; 7oufra ; - ; tel est pris qui croyait prendre
-lli_bgha_l3sel_ySber_l_9riS_nn7el ; اللي بغى العسل يصبر ل قريص النحل ; expression ; l3sel-n7el ; - ; on n’a rien sans peine
+lli_bgha_l3sel_ySber_l_9riS_nn7el ; اللي بغا العسل يصبر ل قريص النحل ; expression ; l3sel-n7el ; - ; on n’a rien sans peine
 lfemm_lmesdoud_ma_yde5lou_debban ; الفمّ المسدود ما يدخلو دبّان ; expression ; femm-mesdoud ; - ; le silence est d’or
 sewwel_lmjerreb_w_ma_tsewwel_Tbib ; سوّل المجرّب و ما تسوّل طبيب ; expression ; sewwel-lmjerreb ; - ; l’expérience vaut mieux que la science
 lmjerreb ; المجرّب ; nom ; sewwel-lmjerreb ; - ; celui qui a de l’expérience
@@ -103,6 +103,7 @@ nn7el ; النحل ; nom ; - ; - ; les abeilles
 SSghir ; الصغير ; adjectif ; - ; - ; le petit
 3emmrek_testeslem ; عمّرك تستسلم ; expression ; ma-testeslem ; - ; n’abandonne jamais
 3emmrek_testeslmi ; عمّرك تستسلمي ; expression ; ma-testeslem ; - ; n’abandonne jamais, à une femme
+ma_y9der ; ما يقدر ; verbe ; b1-40-9der ; - ; il ne peut (après « personne »)
 bi3t ; بعت ; verbe ; a2-19-ba3 ; - ; j’ai vendu
 ''')
 u.verbe('7kem','7kem','حكم',['juger (quelqu’un ou quelque chose, avec 3la)'],('a2-30-loisirs',0,0),([('sme3','7kem'),('sem3','7ekm'),('sm3','7km')],[('سمع','حكم')]),conj(['juge','juges','juge','jugeons','jugez','jugent'],'jugé','juger'),'regulier','sentences.csv:9563','La source donne t7kem ; les autres formes suivent le modèle de sme3. 7kem veut aussi dire « gouverner ».',[
@@ -112,7 +113,7 @@ u.verbe('7kem','7kem','حكم',['juger (quelqu’un ou quelque chose, avec 3la)'
  "7na ma_7kemnach 3lik. || Nous,|1,2 nous ne t’avons pas jugé.",
  "nnas kay7ekmou 3la lghlaf. || Les gens|1,2 jugent sur| la couverture.",
  "ghadi_n7kem 3la lmakla men_be3d. ||0,1 Je jugerai| le repas| après.",
- "7tta_wa7ed ma y9der y7kem 3lik. ||0 Personne|1,2 ne peut|3,4 te juger.",
+ "7tta_wa7ed ma_y9der y7kem 3lik. || Personne| ne peut|2,3 te juger.",
  "chouf mezyan, w men_be3d 7kem. || Regarde| bien,| et| après,| juge."])
 u.verbe('sbe9','sbe9','سبق',['devancer, arriver avant'],('a2-31-sport',0,0),([('rbe7','sbe9'),('reb7','seb9')],[('ربح','سبق')]),conj(['devance','devances','devance','devançons','devancez','devancent'],'devancé','devancer'),'regulier','sentences.csv:9564','La source donne kaysbe9 ; les autres formes suivent le modèle de rbe7. Avec un pronom : sbe9ni, « il est arrivé avant moi ».',[
  "adam sbe9 koulchi l l9ahwa. || Adam| a devancé| tout le monde| au| café.",
