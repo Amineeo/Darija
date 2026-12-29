@@ -204,7 +204,7 @@
   - relues une fois par `relecteur-darija`, puis corrigées ; 14,7 % de mots sans enregistrement (291 sur 1 981) ;
   - `npm run parcours` joué en entier sur chacune, l'une après l'autre, puis `npm run parcours:suivi` avec 70 unités : aucun défaut mesuré ; écrans regardés en clair et en sombre ;
   - vu à l'écran : la traduction de `ya salam` mal ponctuée, corrigée après les parcours. Reste un détail d'affichage, ancien et commun à une trentaine d'unités : un guillemet de la darija peut se retrouver seul en début ou en fin de ligne.
-- Unités B2 71 « Les proverbes » (21 mots et expressions, verbes `7kem`, `sbe9`) et 72 « L'ironie » (21 mots et expressions, verbes `lemme7`, `9echcheb`), écrites le 29 décembre 2026, en attente de l'accord de l'utilisateur pour la fusion :
+- Unités B2 71 « Les proverbes » (21 mots et expressions, verbes `7kem`, `sbe9`) et 72 « L'ironie » (21 mots et expressions, verbes `lemme7`, `9echcheb`), écrites et fusionnées le 29 décembre 2026, avec l'accord de l'utilisateur :
   - chacune : 3 fiches, 5 leçons, 55 exercices, dialogue, texte, mise en situation ; 22 et 31 enregistrements réels, comparés à leur texte par transcription automatique ;
   - relues une fois par `relecteur-darija`, puis corrigées ; 14,8 % de mots sans enregistrement (299 sur 2 023) ;
   - `npm run parcours` joué en entier sur chacune, l'une après l'autre, puis `npm run parcours:suivi` avec 72 unités : aucun défaut mesuré ; écrans regardés en clair et en sombre ;
