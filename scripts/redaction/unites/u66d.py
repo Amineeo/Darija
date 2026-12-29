@@ -5,7 +5,7 @@ def E(*a,**k):
 C="Choisir la bonne traduction"; W="Écrire la phrase en darija"; R="Répondre en darija"; O="Remettre les mots dans l’ordre"; Q="Choisir la bonne réponse"
 A="Relier chaque mot à son sens"
 # 1
-E(1,'qcm',C,'n:chiffrer','vocabulaire',"b et le prix, puis l et l’unité.",p="b 3echrin derhem l lwa7ed. || À| vingt| dirhams|3 -| pièce.",c=["Vingt dirhams pièce.","Vingt pièces à un dirham.","Vingt dirhams pour le tout."],b=0)
+E(1,'qcm',C,'n:chiffrer','vocabulaire',"b et le prix, puis l et l’unité.",p="b 3echrin derhem l lwa7ed. || À| vingt| dirhams|3,4 pièce.",c=["Vingt dirhams pièce.","Vingt pièces à un dirham.","Vingt dirhams pour le tout."],b=0)
 E(1,'trou',"Compléter : le contrat",'3e9d','vocabulaire',"l3e9d : le papier qu’on signe.",p="9ra l3e9d mezyan! || Lis|2 bien |1le contrat !",s=1,d=['l5eSm','ssel3a'])
 E(1,'transformation',"Même question, mais par jour",'n:chiffrer','vocabulaire',"l et l’unité : l nnhar.",p="bch7al l lwa7ed? || C’est combien|1,2 pièce ?",r=["bch7al l nnhar? || C’est combien| par| jour ?"])
 E(1,'ordre',O,'n:chiffrer','ordre',"Le nombre, la chose, puis le rythme.",p="tlatin fTour koul Sba7. || Trente| petits-déjeuners| chaque| matin.",o=[[2,3,0,1]])
@@ -15,7 +15,7 @@ E(1,'conjugaison',"Conjuguer « négocier » au passé, avec « nous »",'tfawed
 E(1,'saisie',W,'saf9a','accord',"Saf9a est féminin : mezyana.",e="Ton ami a acheté une moto à moitié prix. Dis-lui : « C’est une bonne affaire ! » (bonne : mezyana)",r=["hadi Saf9a mezyana! || C’est|2 une bonne |1affaire !","Saf9a mezyana! ||1 Une bonne |0affaire !"])
 E(1,'saisie',W,'n:chiffrer','vocabulaire',"bch7al, puis l nnhar.",e="Tu veux louer un vélo. Demande : « C’est combien par jour ? » (jour : nnhar)",r=["bch7al l nnhar? || C’est combien| par| jour ?","bch7al nnhar? || C’est combien,| la journée ?","bch7al f nnhar? || C’est combien| par| jour ?","ch7al l nnhar? || Combien| par| jour ?","bch7al lpikala l nnhar? || C’est combien,| le vélo,| par| jour ?"])
 E(1,'replique',Q,'niha2iyan','vocabulaire',"Refuser net une mauvaise offre.",x="On te propose dix dirhams pour ta montre toute neuve.",c=[("3echra? la, niha2iyan! || Dix ?| Non,| pas du tout !",True,"Oui : net, et on peut encore négocier."),("hadi Saf9a mezyana! || C’est|2 une bonne |1affaire !",False,"Pour lui, sûrement !"),("tfaweDna sa3tayn. || Nous avons négocié| deux heures.",False,"Il vient à peine d’arriver.")])
-E(1,'saisie',R,'n:chiffrer','vocabulaire',"b, le prix, puis l lwa7ed.",e="Au marché, tu vends des plats en terre. Un client demande : « bch7al? » Réponds : « Vingt dirhams pièce. » (vingt : 3echrin)",r=["b 3echrin derhem l lwa7ed. || À| vingt| dirhams|3 -| pièce.","3echrin derhem l lwa7ed. || Vingt| dirhams|2 -| pièce.","koul wa7ed b 3echrin derhem. || Chaque| pièce| à| vingt| dirhams.","b 3echrin derhem l lwe7da. || À| vingt| dirhams|3 -| pièce.","3echrin derhem l lwe7da. || Vingt| dirhams|2 -| pièce.","lwa7ed b 3echrin derhem. || La pièce| à| vingt| dirhams.","b 3echrin l lwa7ed. || À| vingt|2 -| pièce."])
+E(1,'saisie',R,'n:chiffrer','vocabulaire',"b, le prix, puis l lwa7ed.",e="Au marché, tu vends des plats en terre. Un client demande : « bch7al? » Réponds : « Vingt dirhams pièce. » (vingt : 3echrin)",r=["b 3echrin derhem l lwa7ed. || À| vingt| dirhams|3,4 pièce.","3echrin derhem l lwa7ed. || Vingt| dirhams|2,3 pièce.","koul wa7ed b 3echrin derhem. || Chaque| pièce| à| vingt| dirhams.","b 3echrin derhem l lwe7da. || À| vingt| dirhams|3,4 pièce.","3echrin derhem l lwe7da. || Vingt| dirhams|2,3 pièce.","lwa7ed b 3echrin derhem. || La pièce| à| vingt| dirhams.","b 3echrin l lwa7ed. || À| vingt|2,3 pièce."])
 u.lecon(1,"À combien l’unité ?","lire une offre et refuser un mauvais prix.",(0,3),['3e9d saf9a','niha2iyan bi3-w-chra tfawed'],"Repère b devant le prix, et l devant l’unité.",'chiffrer-p-1 chiffrer-p-2 chiffrer-p-4',
  ("« Cent dirhams par jour » se dit :",["f myat derhem b nnhar","b myat derhem l nnhar","myat derhem men nnhar"],1,"b pour le prix, l pour l’unité."),'chiffrer',"Discuter un prix à l’unité.")
 # 2
@@ -76,7 +76,7 @@ u.lecon(5,"Où est-ce que je signe ?","conclure un accord, sans signer trop vite
  ("Avec « j’ai une condition », on dit :",["3endi wa7ed charT","wa7ed 3endi charT","3endi wa7ed chcharT"],2,"Après wa7ed, le nom garde son article : chcharT."),'b-chart',"Négocier un petit contrat du début à la fin.",True)
 ec=u.ec
 for r,t in [
-(5345,"chkoun lli kan_5aSSou ytfaweD 3la l3e9d? || Qui| -| devait| négocier|5 le contrat ?"),
+(5345,"chkoun lli kan_5aSSou ytfaweD 3la l3e9d? || |0,1 Qui| devait| négocier|5 le contrat ?"),
 (6149,"ghadi_ndir Saf9a. || Je vais faire| une affaire."),
 (2774,"wach Safi, ttafe9na? || Est-ce que| c’est bon,| marché conclu ?"),
 #(5860,"ana mt7emmes beSSe77 3la_7sab chrik dyali. || Moi,|1,2 je suis vraiment enthousiaste| au sujet de|5 mon |4associé."),
@@ -86,7 +86,7 @@ for r,t in [
 (11462,"kanchekrouk 3la l9tira7 dyalek, walakin… || Nous te remercions| pour|3 ta |2proposition,| mais…"),
 (3634,"w 3lach bghiti tbeddel ssel3a dyalna? || Et| pourquoi| veux-tu| échanger|5 notre |4marchandise ?"),
 (6240,"ana mou9awil_dati, w kan5dem l rasi. || Moi,| je suis auto-entrepreneur,| et| je travaille| pour| mon compte."),
-(5337,"wach 9derti twfi b lmawa3id_nniha2iya? || Est-ce que| tu as pu| respecter|3 -| les délais ?"),
+(5337,"wach 9derti twfi b lmawa3id_nniha2iya? || Est-ce que| tu as pu|2,3 respecter| les délais ?"),
 (6891,"walakin 5aSSek t7tarem lmaw3id_nniha2i jjdid. || Mais| tu dois| respecter|4 la nouvelle |3date limite."),
 (2663,"la, niha2iyan! nta kat5eTTeT tnt9el l lagwira. || Non,| pas du tout !| Toi,| tu prévois| de déménager| à| Lagouira."),
 (4385,"hadi ghadi_tkoun a5ir_kelma 3endi. || Ça| sera|3 mon |2dernier mot."),
@@ -99,9 +99,9 @@ for r,t in [
 (2842,"machi 3adil. ||0,1 Ce n’est pas juste."),
 (10496,"5da_b_3in_l2i3tibar. || Il a tenu compte."),
 (6257,"lmazid men lwra9 dyal nne3na3. || Davantage| de| feuilles| de| menthe."),
-(5344,"zid 3la_dakchi, kounna ghalyin f ttaman. ||0,1 En plus de cela,| nous étions|3,4,5 trop chers|4,5 -."),
+(5344,"zid 3la_dakchi, kounna ghalyin f ttaman. ||0,1 En plus de cela,| nous étions|3,4,5 trop chers."),
 (5346,"Teb3an, kant chi Tari9a bach yhbeT ttaman chwiya? || Bien sûr,| y avait-il| un| moyen| de| baisser| le prix| un peu ?"),
-(3501,"wach katDenn belli n9der n5ellih ysini liya f lmandil? || Est-ce que| tu penses| que| je peux| lui faire|5 signer|6 -|7 sur| la serviette ?"),
+(3501,"wach katDenn belli n9der n5ellih ysini liya f lmandil? || Est-ce que| tu penses| que| je peux| lui faire|5,6 signer| sur| la serviette ?"),
 (8131,"ljtima3 ttelgha. || La réunion| a été annulée."),
 (1377,"beSSe77, had lprouji m3eTTel. || C’est vrai,| ce| projet| est en retard."),
 #(3589,"daba nfekkrou f hadchi, ghedda. || Maintenant,|1,2,3 nous y réfléchirons| demain."),

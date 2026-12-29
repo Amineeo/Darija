@@ -41,9 +41,9 @@ F('participe-passif',["Il décrit un résultat : c’est écrit, c’est payé, 
  ('vocabulaire',"l3e9d kan mektoub, pour « est écrit »","Au présent, rien devant mektoub. kan mektoub : c’était écrit."),
  ('vocabulaire',"lbab 7ell, pour « la porte est ouverte »","7ell : « il a ouvert ». Pour la porte : lbab me7loul, ou meftou7.")])
 F('chiffrer',["Le prix à l’unité : b et le prix, puis l et l’unité. b 3echrin derhem l lwa7ed, « vingt dirhams pièce » ; b myat derhem l nnhar, « cent dirhams par jour ». Pour un nom féminin : l lwe7da.","Le rythme : koul Sba7, « chaque matin » ; jouj merrat f ssimana, « deux fois par semaine ».","Les limites et les parts : 3la l2a9all, « au moins » ; kter men, « plus de » ; neSS, « la moitié » ; 3echra f lmya, « dix pour cent »."],
- "b 3echrin derhem l lwa7ed. || À| vingt| dirhams|3 -| pièce.",
+ "b 3echrin derhem l lwa7ed. || À| vingt| dirhams|3,4 pièce.",
  "Le français dit « vingt dirhams pièce », « cent dirhams par jour ». La darija garde deux petits mots : b pour le prix, l pour l’unité.",[
- "b 3echrin derhem l lwa7ed. || À| vingt| dirhams|3 -| pièce.",
+ "b 3echrin derhem l lwa7ed. || À| vingt| dirhams|3,4 pièce.",
  "bch7al l nnhar? || C’est combien| par| jour ?",
  "jouj merrat f ssimana. || Deux| fois| par| semaine.",
  "tlatin fTour koul Sba7. || Trente| petits-déjeuners| chaque| matin.",
@@ -56,7 +56,7 @@ F('chiffrer',["Le prix à l’unité : b et le prix, puis l et l’unité. b 3ec
  "b myat derhem l lila. || À| cent| dirhams| la|4 nuit.",
  "ma_n9derch_nzid 3la 5emsa_w_3echrin. || Je ne peux pas aller| au-delà de| vingt-cinq."],
  "kter 3echrin derhem. || Plus de| vingt| dirhams.","Entre kter et le nombre, il faut men : kter men 3echrin derhem.",
- "À partir de onze, le nom reste au singulier : tlatin fTour, 3echrin derhem. De deux à dix, le pluriel, et le nombre se raccourcit : sett chhour.",[
+ "À partir de onze, le nom reste au singulier : tlatin fTour, 3echrin derhem. De deux à dix, le pluriel, et le nombre se raccourcit souvent : sett chhour.",[
  ('vocabulaire',"3echrin derhem f lwa7ed","Le plus sûr, pour le prix à l’unité, est l : b 3echrin derhem l lwa7ed."),
  ('vocabulaire',"kter 3echrin","Pour dépasser un nombre : kter men 3echrin."),
  ('accord',"tlatin fTourat","À partir de onze, le singulier : tlatin fTour.")])

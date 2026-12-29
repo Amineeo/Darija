@@ -192,7 +192,8 @@
 - Unités B2 65 « Convaincre » (21 mots et expressions, verbes `9ne3`, `fekker`) et 66 « Négocier un contrat » (21 mots et expressions, verbes `sina`, `tfaweD`), écrites le 29 décembre 2026, en attente de l'accord de l'utilisateur pour la fusion :
   - chacune : 3 fiches, 5 leçons, 55 exercices, dialogue, texte, mise en situation ; 32 et 27 enregistrements réels, comparés à leur texte par transcription automatique ;
   - relues une fois par `relecteur-darija`, puis corrigées ; 14,8 % de mots sans enregistrement (280 sur 1 897) ;
-  - parcours : en cours.
+  - `npm run parcours` joué en entier sur chacune, l'une après l'autre, puis `npm run parcours:suivi` avec 66 unités : aucun défaut mesuré ; écrans regardés en clair et en sombre ;
+  - vu à l'écran : un tiret de rédaction affiché dans des traductions (« vingt dirhams - pièce »). Corrigé après les parcours dans les deux unités, absent des autres ; `comp.py` refuse désormais cette écriture.
 - Consignes « J'observe » des unités 1 à 48 comparées une à une aux phrases affichées, le 28 décembre 2026 : 23 réécrites, dans les unités 20, 23, 26, 28, 29, 30, 33, 34, 42 et 48 ; elles demandaient une chose absente de l'écran, souvent tirée du dialogue. Fusionné le 28 décembre 2026, avec l'accord de l'utilisateur.
 - Tirage des questions allégé le 28 décembre 2026 : le test « questions sans double réponse » dépassait de nouveau 30 secondes. `tirer`, dans `src/domaine/epreuves.ts`, sort les phrases une à une au lieu de mélanger toute la liste ; même hasard, mais pas les mêmes questions qu'avant pour une graine donnée (deux tests ajoutés). La suite de tests passe de 132 à 54 secondes. Fusionné le 28 décembre 2026, avec l'accord de l'utilisateur.
 - Composition des séances, corrigée le 28 décembre 2026 : la même question pouvait être posée deux fois de suite pour deux mots différents (test ajouté).

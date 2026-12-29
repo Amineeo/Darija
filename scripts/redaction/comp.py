@@ -110,6 +110,7 @@ class Unite:
                 ch=m.group(1)+m.group(3); idx=[] if m.group(2)=='-' else [int(x) for x in m.group(2).split(',')]
             else: idx=[nx]
             if m and not idx and not m.group(3).strip(): nx+=1
+            if idx and re.match(r'\s*-\s*[.,;:!?…]*$',m.group(3) if m else ''): s.err.append(f'TIRET affiché « {txt} »')
             if idx: nx=max([nx]+[i+1 for i in idx]) if len(own)>0 else max(idx)+1
             if (not full or full.endswith(' ')) and ch.startswith(' '): ch=ch.lstrip()
             if full.endswith('’') or re.match(r'\s+(,|-\w)',ch): ch=ch.lstrip()
