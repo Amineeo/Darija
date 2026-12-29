@@ -11,8 +11,8 @@ moudda_Twila ; مدّة طويلة ; expression ; moudda-twila ; - ; longtemps
 3endha_ma_t3awed ; عندها ما تعاود ; expression ; 3endou-ma-y3awed ; - ; elle a de quoi raconter
 3endi_ma_n3awed ; عندي ما نعاود ; expression ; 3endou-ma-y3awed ; - ; j’ai de quoi raconter
 bda_kayDlam_l7al ; بدا كيضلام الحال ; expression ; bda-kaydlam ; - ; la nuit commence à tomber
-medlem ; مضلم ; adjectif ; medlem ; - ; sombre
-medlma ; مضلمة ; adjectif ; medlem ; - ; sombre, au féminin
+meDlem ; مضلم ; adjectif ; medlem ; - ; sombre
+meDlma ; مضلمة ; adjectif ; medlem ; - ; sombre, au féminin
 jerra ; جرّة ; nom ; jerra ; - ; une trace
 jjerra ; الجرّة ; nom ; jerra ; - ; la trace, la piste
 men_b3id ; من بعيد ; expression ; men-b3id ; - ; de loin
@@ -34,7 +34,7 @@ me5lou3 ; مخلوع ; adjectif ; 5le3 ; - ; effrayé
 me5lou3a ; مخلوعة ; adjectif ; 5le3 ; - ; effrayée
 kantre33ed ; كنترعّد ; verbe ; tre33ed ; - ; je tremble
 kaytre33ed ; كيترعّد ; verbe ; tre33ed ; - ; il tremble
-katre33ed ; كاترعّد ; verbe ; tre33ed ; - ; elle tremble
+katre33ed ; كترعّد ; verbe ; tre33ed ; - ; elle tremble
 7all_femmou ; حالّ فمّو ; expression ; 7all-femmou ; - ; bouche bée, pour « il »
 7alla_femmha ; حالّة فمّها ; expression ; 7all-femmou ; - ; bouche bée, pour « elle »
 7alla_femmi ; حالّة فمّي ; expression ; 7all-femmou ; - ; bouche bée, dit par une femme
@@ -64,12 +64,12 @@ jerrebna ; جرّبنا ; verbe ; a1-11-jerreb ; jerreb.جرّب.r+na.نا.s ; n
 jjayya ; الجايّة ; adjectif ; a1-16-jjay ; - ; la prochaine
 jmel ; جمل ; nom ; a2-20-jmel ; - ; un chameau
 kantmchaw ; كنتمشّاو ; verbe ; a1-12-kantmechcha ; - ; nous marchons
-katsewwelni ; كاتسوّلني ; verbe ; a1-10-sewwel ; katsewwel.كاتسوّل.r+ni.ني.o ; elle me pose des questions
+katsewwelni ; كتسوّلني ; verbe ; a1-10-sewwel ; katsewwel.كتسوّل.r+ni.ني.o ; elle me pose des questions
 kaysm3ouh ; كيسمعوه ; verbe ; a2-30-sme3 ; kaysm3ou.كيسمعو.r+h.ه.o ; ils l’écoutent
 l9inah ; لقيناه ; verbe ; a2-22-l9a ; l9ina.لقينا.r+h.ه.o ; nous l’avons trouvé
 men_llewel ; من اللول ; expression ; - ; - ; depuis le début
 nejma ; نجمة ; nom ; a2-34-nejma ; - ; une étoile
-ssibiriya ; سيبيريا ; nom ; - ; - ; la Sibérie
+sibiriya ; سيبيريا ; nom ; - ; - ; la Sibérie
 tab3in ; تابعين ; adjectif ; - ; tab3.تابع.r+in.ين.s ; en train de suivre
 tbe3na ; تبعنا ; verbe ; - ; tbe3.تبع.r+na.نا.s ; nous avons suivi
 tmechchina ; تمشّينا ; verbe ; - ; - ; nous avons marché
@@ -89,6 +89,20 @@ ma_Drebna ; ما ضربنا ; verbe ; - ; - ; nous n’avons pas pris
 lmakan ; المكان ; nom ; - ; - ; l’endroit
 ghay9der ; غيقدر ; verbe ; b1-40-9der ; - ; il se peut que
 y3ejbek ; يعجبك ; verbe ; - ; y3ejb.يعجب.r+ek.ك.o ; te plaire
+dar ; دار ; verbe ; a1-01-dar ; - ; il a fait
+koul ; كول ; verbe ; a1-04-kla ; - ; mange
+lisans ; ليصانص ; nom ; - ; - ; l’essence
+7tta ; حتّى ; preposition ; - ; - ; jusqu’à, jusqu’à ce que
+n3es ; نعس ; verbe ; a1-09-n3es ; - ; il s’est endormi, il a dormi
+hreb ; هرب ; verbe ; - ; - ; sauve-toi
+zad ; زاد ; verbe ; - ; - ; il a ajouté
+kayban ; كيبان ; verbe ; b1-39-ban ; - ; il se voit
+ghadyin ; غاديين ; adjectif ; - ; - ; en route, en train d’avancer
+ma_3reft ; ما عرفت ; verbe ; a1-10-3ref ; - ; je ne sais pas
+louTil ; لوطيل ; nom ; a1-10-outil ; - ; l’hôtel
+jibi ; جيبي ; nom ; - ; - ; ma poche
+l9itou ; لقيتو ; verbe ; a2-22-l9a ; l9it.لقيت.r+ou.و.o ; je l’ai trouvé
+gelt_m3a_rasi ; ڭلت مع راسي ; expression ; - ; - ; je me suis dit
 b9ina ; بقينا ; verbe ; b1-40-b9a ; - ; nous avons continué à
 b9aw ; بقاو ; verbe ; b1-40-b9a ; - ; ils ont continué à
 b9it ; بقيت ; verbe ; b1-40-b9a ; - ; j’ai continué à
@@ -97,19 +111,19 @@ b9at ; بقات ; verbe ; b1-40-b9a ; - ; elle a continué à
 ''')
 u.verbe('5le3','5le3','خلع',['faire peur à (quelqu’un)'],('a2-30-loisirs',0,0),([('sme3','5le3'),('sem3','5el3'),('sm3','5l3')],[('سمع','خلع')]),conj(['fais peur à','fais peur à','fait peur à','faisons peur à','faites peur à','font peur à'],'fait peur à','faire peur à'),'regulier','sentences.csv:8717','La source donne 5le3ni, « il m’a fait peur » ; les autres formes suivent le modèle de sme3.',[
  "SSda3 5le3 Adam. || Le bruit| a fait peur à| Adam.".replace("Adam. ||","adam. ||"),
- "ma_t5le3ch ddrari! || Ne fais pas peur aux| enfants !",
+ "ma_t5le3ch{ne_fais_pas_peur_à} ddrari! || Ne fais pas peur aux| enfants !",
  "salma 5el3at brahim. || Salma| a fait peur à| Brahim.",
  "dak SSda3 kay5le3 nnas. ||0 Ce |1bruit| fait peur aux| gens.",
  "ghadi_n5le3 yassin! || Je vais faire peur à| Yassine !",
  "7na ma_5le3nach jjmel. || Nous,| nous n’avons pas fait peur au| chameau.",
  "lkelb kay5le3 ddib. || Le chien| fait peur au| loup.",
  "wach nti 5le3ti lkelb? || Est-ce que| c’est toi| qui as fait peur au| chien ?"])
-u.verbe('tjemmed','tjemmed','تجمّد',['geler, être gelé (de froid)'],('a2-26-projets',0,0),([('t3ellem','tjemmed'),('t3ellm','tjemmd')],[('تعلّم','تجمّد')]),el(conj(['gèle','gèles','gèle','gelons','gelez','gèlent'],'gelé','geler')),'regulier','sentences.csv:9274','La source donne tjemmedt, « je suis gelé » ; les autres formes suivent le modèle de t3ellem.',[
+u.verbe('tjemmed','tjemmed','تجمّد',['geler, être gelé (de froid)'],('a2-26-projets',0,0),([('t3ellem','tjemmed'),('t3ellm','tjemmd')],[('تعلّم','تجمّد')]),el(conj(['gèle','gèles','gèle','gelons','gelez','gèlent'],'gelé','geler')),'regulier','sentences.csv:9274','La source donne tjemmedt, « je suis gelé » ; les autres formes suivent le modèle de t3ellem. On entend aussi jmed.',[
  "tjemmedt f SSe7ra! || J’ai gelé| dans| le désert !",
  "lma tjemmed f llil. || L’eau| a gelé| pendant| la nuit.",
  "adam tjemmed, w brahim la. || Adam| a gelé,| et| Brahim,| non.",
  "salma ma_tjemmdatch. || Salma| n’a pas gelé.",
- "lbes manTa, ghadi_ttjemmed! || Mets| une couverture,| tu vas geler !",
+ "lbes jjellaba, ghadi_ttjemmed! || Mets| la djellaba,| tu vas geler !",
  "tjemmedna moudda_Twila. || Nous avons gelé| longtemps.",
  "ma_kantjemmedch b jjellaba. || Je ne gèle pas| avec| la djellaba.",
  "ddrari tjemmdou f lb7er. || Les enfants| ont gelé| dans| la mer."])

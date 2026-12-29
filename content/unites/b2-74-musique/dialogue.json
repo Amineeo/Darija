@@ -1,7 +1,7 @@
 {
   "id": "b2-74-dialogue",
   "titre": "Doum, tak, tak",
-  "contexte": "Festival de Ouarzazate, au coucher du soleil. Idir, musicien, accueille Salma et Adam derrière la scène. Son groupe joue dans une heure. Tout est prêt, presque tout.",
+  "contexte": "Festival de Ouarzazate, au coucher du soleil. Idir, musicien, accueille Salma et Adam derrière la scène. Son groupe joue tout à l’heure, juste avant l’ahwach. La foule danse déjà.",
   "repliques": [
     {
       "arabe": "مرحبا بيكم ف المهرجان! اليوم ف الليل كاين أحواش. أ آدم، أش من نوع ديال الموسيقى كيعجبك؟",
@@ -1075,7 +1075,7 @@
     {
       "arabe": "مزيان بزاف! ولكن هنا ما كاينش البيانو. كاينين غير الجمال.",
       "latin": "mezyan bezzaf! walakin hna ma kaynch lpyanou. kaynin ghir jjmal.",
-      "francais": "Très bien ! Mais ici, il n’y a pas de piano. Il y a seulement les chameaux.",
+      "francais": "Très bien ! Mais ici, il n’y a pas de piano. Il n’y a que des chameaux.",
       "audio": null,
       "segments": [
         {
@@ -1159,7 +1159,9 @@
           "francais_indices": [
             11,
             12,
-            13
+            13,
+            14,
+            15
           ]
         },
         {
@@ -1169,7 +1171,11 @@
           "nature": "adverbe",
           "glose": "seulement",
           "francais_indices": [
-            14
+            11,
+            12,
+            13,
+            14,
+            15
           ]
         },
         {
@@ -1191,8 +1197,8 @@
           ],
           "glose": "les chameaux",
           "francais_indices": [
-            15,
-            16
+            16,
+            17
           ]
         }
       ],
@@ -1206,9 +1212,9 @@
       "personnage": "Idir"
     },
     {
-      "arabe": "أ إيدير، فين تيليلا؟ المهرجان غادي يبدا دابا!",
-      "latin": "a idir, fin tilila? lmehrajan ghadi ybda daba!",
-      "francais": "Idir, où est Tilila ? Le festival va commencer maintenant !",
+      "arabe": "أ إيدير، فين تيليلا؟ دابا النوبة ديالكم!",
+      "latin": "a idir, fin tilila? daba nnouba dyalkoum!",
+      "francais": "Idir, où est Tilila ? Maintenant, c’est votre tour !",
       "audio": null,
       "segments": [
         {
@@ -1253,35 +1259,48 @@
           ]
         },
         {
-          "arabe": "المهرجان",
-          "latin": "lmehrajan",
-          "mot_id": "b2-74-mehrajan",
-          "nature": "nom",
-          "glose": "le festival",
-          "francais_indices": [
-            4,
-            5
-          ]
-        },
-        {
-          "arabe": "غادي يبدا",
-          "latin": "ghadi ybda",
-          "mot_id": null,
-          "nature": "verbe",
-          "glose": "il va commencer",
-          "francais_indices": [
-            6,
-            7
-          ]
-        },
-        {
           "arabe": "دابا",
           "latin": "daba",
           "mot_id": "a1-02-daba",
           "nature": "adverbe",
           "glose": "maintenant",
           "francais_indices": [
+            4
+          ]
+        },
+        {
+          "arabe": "النوبة",
+          "latin": "nnouba",
+          "mot_id": "a2-33-nouba",
+          "nature": "nom",
+          "parties": [
+            {
+              "arabe": "ال",
+              "latin": "n",
+              "nature": "article",
+              "role": "article"
+            },
+            {
+              "arabe": "نوبة",
+              "latin": "nouba",
+              "role": "radical"
+            }
+          ],
+          "glose": "le tour",
+          "francais_indices": [
             8
+          ]
+        },
+        {
+          "arabe": "ديالكم",
+          "latin": "dyalkoum",
+          "mot_id": null,
+          "nature": "pronom",
+          "glose": "votre",
+          "francais_indices": [
+            5,
+            6,
+            7
           ]
         }
       ],
@@ -1295,9 +1314,9 @@
       "personnage": "Salma"
     },
     {
-      "arabe": "مشكل كبير! صوتي… لا، الصوت ديالها مشا. شكون غادي يغنّي؟",
-      "latin": "mouchkil kbir! Souti… la, SSout dyalha mcha. chkoun ghadi yghenni?",
-      "francais": "Gros problème ! Ma voix… Non, sa voix a disparu. Qui va chanter ?",
+      "arabe": "مشكل كبير! تيليلا مشا ليها الصوت! شكون غادي يغنّي؟",
+      "latin": "mouchkil kbir! tilila mcha liha SSout! chkoun ghadi yghenni?",
+      "francais": "Gros problème ! Tilila n’a plus de voix ! Qui va chanter ?",
       "audio": null,
       "segments": [
         {
@@ -1321,37 +1340,62 @@
           ]
         },
         {
-          "arabe": "صوتي",
-          "latin": "Souti",
-          "mot_id": "a1-14-sout",
+          "arabe": "تيليلا",
+          "latin": "tilila",
+          "mot_id": null,
           "nature": "nom",
+          "glose": "Tilila",
+          "francais_indices": [
+            2,
+            3,
+            4,
+            5,
+            6,
+            7
+          ]
+        },
+        {
+          "arabe": "مشا",
+          "latin": "mcha",
+          "mot_id": "a1-05-mcha",
+          "nature": "verbe",
+          "glose": "il est allé",
+          "francais_indices": [
+            2,
+            3,
+            4,
+            5,
+            6,
+            7
+          ]
+        },
+        {
+          "arabe": "ليها",
+          "latin": "liha",
+          "mot_id": "a1-14-liya",
+          "nature": "preposition",
           "parties": [
             {
-              "arabe": "صوت",
-              "latin": "Sout",
-              "role": "radical"
+              "arabe": "ل",
+              "latin": "l",
+              "nature": "preposition",
+              "role": "preposition"
             },
             {
-              "arabe": "ي",
-              "latin": "i",
+              "arabe": "يها",
+              "latin": "iha",
               "nature": "pronom",
               "role": "pronom"
             }
           ],
-          "glose": "ma voix",
+          "glose": "à elle, lui",
           "francais_indices": [
             2,
-            3
-          ]
-        },
-        {
-          "arabe": "لا",
-          "latin": "la",
-          "mot_id": null,
-          "nature": "adverbe",
-          "glose": "non",
-          "francais_indices": [
-            4
+            3,
+            4,
+            5,
+            6,
+            7
           ]
         },
         {
@@ -1373,40 +1417,12 @@
           ],
           "glose": "le son",
           "francais_indices": [
-            6
-          ]
-        },
-        {
-          "arabe": "ديالها",
-          "latin": "dyalha",
-          "mot_id": "a1-02-dyal",
-          "nature": "pronom",
-          "parties": [
-            {
-              "arabe": "ديال",
-              "latin": "dyal",
-              "role": "radical"
-            },
-            {
-              "arabe": "ها",
-              "latin": "ha",
-              "role": "pronom"
-            }
-          ],
-          "glose": "à elle : son, sa",
-          "francais_indices": [
-            5
-          ]
-        },
-        {
-          "arabe": "مشا",
-          "latin": "mcha",
-          "mot_id": "a1-05-mcha",
-          "nature": "verbe",
-          "glose": "il est allé",
-          "francais_indices": [
-            7,
-            8
+            2,
+            3,
+            4,
+            5,
+            6,
+            7
           ]
         },
         {
@@ -1416,7 +1432,7 @@
           "nature": "interrogatif",
           "glose": "qui",
           "francais_indices": [
-            9
+            8
           ]
         },
         {
@@ -1426,8 +1442,8 @@
           "nature": "verbe",
           "glose": "il va chanter",
           "francais_indices": [
-            10,
-            11
+            9,
+            10
           ]
         }
       ],
@@ -1704,9 +1720,9 @@
       "personnage": "Adam"
     },
     {
-      "arabe": "صافي، هادا البندير اللي كنضرب عليه. دوم، تاك، تاك! ساهل!",
-      "latin": "Safi, hada lbendir lli kanDreb 3lih. doum, tak, tak! sahel!",
-      "francais": "Bon, voici le bendir dont je joue. Doum, tak, tak ! C’est facile !",
+      "arabe": "صافي، هادا البندير ديالي. دوم، تاك، تاك! ساهل!",
+      "latin": "Safi, hada lbendir dyali. doum, tak, tak! sahel!",
+      "francais": "Bon, voici mon bendir. Doum, tak, tak ! C’est facile !",
       "audio": null,
       "segments": [
         {
@@ -1736,52 +1752,29 @@
           "nature": "nom",
           "glose": "le bendir",
           "francais_indices": [
-            2,
             3
           ]
         },
         {
-          "arabe": "اللي",
-          "latin": "lli",
-          "mot_id": null,
-          "nature": "connecteur",
-          "glose": "qui, que",
-          "francais_indices": [
-            4
-          ]
-        },
-        {
-          "arabe": "كنضرب",
-          "latin": "kanDreb",
-          "mot_id": null,
-          "nature": "verbe",
-          "glose": "je frappe, je joue (d’un tambour)",
-          "francais_indices": [
-            5,
-            6
-          ]
-        },
-        {
-          "arabe": "عليه",
-          "latin": "3lih",
-          "mot_id": null,
-          "nature": "preposition",
+          "arabe": "ديالي",
+          "latin": "dyali",
+          "mot_id": "a1-02-dyal",
+          "nature": "pronom",
           "parties": [
             {
-              "arabe": "عل",
-              "latin": "3l",
+              "arabe": "ديال",
+              "latin": "dyal",
               "role": "radical"
             },
             {
-              "arabe": "يه",
-              "latin": "ih",
-              "nature": "pronom",
+              "arabe": "ي",
+              "latin": "i",
               "role": "pronom"
             }
           ],
-          "glose": "sur lui ; ici : le",
+          "glose": "à moi : mon, ma",
           "francais_indices": [
-            4
+            2
           ]
         },
         {
@@ -1791,7 +1784,7 @@
           "nature": "autre",
           "glose": "doum (le son grave du tambour)",
           "francais_indices": [
-            7
+            4
           ]
         },
         {
@@ -1801,7 +1794,7 @@
           "nature": "autre",
           "glose": "tak (le son aigu du tambour)",
           "francais_indices": [
-            8
+            5
           ]
         },
         {
@@ -1811,7 +1804,7 @@
           "nature": "autre",
           "glose": "tak (le son aigu du tambour)",
           "francais_indices": [
-            9
+            6
           ]
         },
         {
@@ -1821,9 +1814,9 @@
           "nature": "adjectif",
           "glose": "facile",
           "francais_indices": [
-            10,
-            11,
-            12
+            7,
+            8,
+            9
           ]
         }
       ],
@@ -2269,9 +2262,9 @@
       "personnage": "Adam"
     },
     {
-      "arabe": "عندك الصحّ، عندك موهبة: كاتصفّق بحال الموسيقيين!",
-      "latin": "3endek SSe7, 3endek mawhiba: katSeffe9 b7al lmousi9iyin!",
-      "francais": "Tu as raison, tu as un talent : tu applaudis comme les musiciens !",
+      "arabe": "عندك الصحّ، عندك موهبة: كتخلّي كولشي يضحك!",
+      "latin": "3endek SSe7, 3endek mawhiba: kat5elli koulchi yD7ek!",
+      "francais": "Tu as raison, tu as un talent : tu fais rire tout le monde !",
       "audio": null,
       "segments": [
         {
@@ -2342,35 +2335,39 @@
           ]
         },
         {
-          "arabe": "كاتصفّق",
-          "latin": "katSeffe9",
-          "mot_id": "b1-60-seffe9",
+          "arabe": "كتخلّي",
+          "latin": "kat5elli",
+          "mot_id": "b2-74-5ella",
           "nature": "verbe",
-          "glose": "tu applaudis",
+          "glose": "tu laisses",
           "francais_indices": [
             7,
-            8
-          ]
-        },
-        {
-          "arabe": "بحال",
-          "latin": "b7al",
-          "mot_id": "a1-15-b7al",
-          "nature": "preposition",
-          "glose": "comme",
-          "francais_indices": [
+            8,
             9
           ]
         },
         {
-          "arabe": "الموسيقيين",
-          "latin": "lmousi9iyin",
-          "mot_id": "b2-74-mousi9i",
-          "nature": "nom",
-          "glose": "les musiciens",
+          "arabe": "كولشي",
+          "latin": "koulchi",
+          "mot_id": "a1-07-koulchi",
+          "nature": "pronom",
+          "glose": "tout",
           "francais_indices": [
             10,
-            11
+            11,
+            12
+          ]
+        },
+        {
+          "arabe": "يضحك",
+          "latin": "yD7ek",
+          "mot_id": "b1-51-d7ek",
+          "nature": "verbe",
+          "glose": "rire, avec « il »",
+          "francais_indices": [
+            7,
+            8,
+            9
           ]
         }
       ],
@@ -2405,7 +2402,7 @@
         "Le piano vient d’arriver"
       ],
       "bonne": 0,
-      "explication": "SSout dyalha mcha. chkoun ghadi yghenni?"
+      "explication": "tilila mcha liha SSout! chkoun ghadi yghenni?"
     },
     {
       "id": "b2-74-dialogue-q3",

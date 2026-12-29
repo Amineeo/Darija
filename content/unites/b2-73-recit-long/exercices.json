@@ -115,20 +115,8 @@
           "arabe": "غاديين",
           "latin": "ghadyin",
           "mot_id": null,
-          "nature": "verbe",
-          "parties": [
-            {
-              "arabe": "غاد",
-              "latin": "ghad",
-              "role": "radical"
-            },
-            {
-              "arabe": "يين",
-              "latin": "yin",
-              "role": "suffixe"
-            }
-          ],
-          "glose": "ils vont, ils continuent à",
+          "nature": "adjectif",
+          "glose": "en route, en train d’avancer",
           "francais_indices": [
             4
           ]
@@ -282,7 +270,7 @@
     "doute": null,
     "review_status": "a_relire",
     "phrase": {
-      "arabe": "بقينا كنتمشّاو حتى عيينا.",
+      "arabe": "بقينا كنتمشّاو حتّى عيينا.",
       "latin": "b9ina kantmchaw 7tta 3yina.",
       "francais": "Nous avons continué à marcher jusqu’à être fatigués.",
       "audio": null,
@@ -311,11 +299,11 @@
           ]
         },
         {
-          "arabe": "حتى",
+          "arabe": "حتّى",
           "latin": "7tta",
-          "mot_id": "a1-03-7tta",
-          "nature": "adverbe",
-          "glose": "aussi",
+          "mot_id": null,
+          "nature": "preposition",
+          "glose": "jusqu’à, jusqu’à ce que",
           "francais_indices": [
             5,
             6
@@ -481,7 +469,7 @@
     "id": "b2-73-l1-ex7",
     "type": "trou",
     "consigne": "Compléter : sombre",
-    "explication": "lbit est masculin : medlem.",
+    "explication": "lbit est masculin : meDlem.",
     "cibles": [
       {
         "sorte": "mot",
@@ -497,7 +485,7 @@
     "review_status": "a_relire",
     "phrase": {
       "arabe": "البيت مضلم، شعل الضو!",
-      "latin": "lbit medlem, ch3el DDou!",
+      "latin": "lbit meDlem, ch3el DDou!",
       "francais": "La chambre est sombre, allume la lumière !",
       "audio": null,
       "segments": [
@@ -526,7 +514,7 @@
         },
         {
           "arabe": "مضلم",
-          "latin": "medlem",
+          "latin": "meDlem",
           "mot_id": "b2-73-medlem",
           "nature": "adjectif",
           "glose": "sombre",
@@ -789,6 +777,57 @@
         ]
       },
       {
+        "arabe": "هاد القصّة شايقة!",
+        "latin": "had l9iSSa chayi9a!",
+        "francais": "Cette histoire est captivante !",
+        "audio": null,
+        "segments": [
+          {
+            "arabe": "هاد",
+            "latin": "had",
+            "mot_id": null,
+            "nature": "pronom",
+            "glose": "ce, cette",
+            "francais_indices": [
+              0
+            ]
+          },
+          {
+            "arabe": "القصّة",
+            "latin": "l9iSSa",
+            "mot_id": "a2-18-9issa",
+            "nature": "nom",
+            "parties": [
+              {
+                "arabe": "ال",
+                "latin": "l",
+                "role": "article"
+              },
+              {
+                "arabe": "قصّة",
+                "latin": "9iSSa",
+                "role": "radical"
+              }
+            ],
+            "glose": "l’histoire",
+            "francais_indices": [
+              1
+            ]
+          },
+          {
+            "arabe": "شايقة",
+            "latin": "chayi9a",
+            "mot_id": "b2-73-chayi9",
+            "nature": "adjectif",
+            "glose": "captivante",
+            "francais_indices": [
+              2,
+              3
+            ]
+          }
+        ]
+      },
+      {
         "arabe": "قصّة شايقة!",
         "latin": "9iSSa chayi9a!",
         "francais": "Une histoire captivante !",
@@ -842,7 +881,7 @@
       {
         "phrase": {
           "arabe": "البيت مضلم.",
-          "latin": "lbit medlem.",
+          "latin": "lbit meDlem.",
           "francais": "La chambre est sombre.",
           "audio": null,
           "segments": [
@@ -871,7 +910,7 @@
             },
             {
               "arabe": "مضلم",
-              "latin": "medlem",
+              "latin": "meDlem",
               "mot_id": "b2-73-medlem",
               "nature": "adjectif",
               "glose": "sombre",
@@ -1192,8 +1231,8 @@
     "doute": null,
     "review_status": "a_relire",
     "phrase": {
-      "arabe": "شفت جرّة ف الرملة.",
-      "latin": "cheft jerra f rremla.",
+      "arabe": "شفت شي جرّة ف الرملة.",
+      "latin": "cheft chi jerra f rremla.",
       "francais": "J’ai vu une trace dans le sable.",
       "audio": null,
       "segments": [
@@ -1222,13 +1261,22 @@
           ]
         },
         {
+          "arabe": "شي",
+          "latin": "chi",
+          "mot_id": null,
+          "nature": "article",
+          "glose": "un certain, du",
+          "francais_indices": [
+            3
+          ]
+        },
+        {
           "arabe": "جرّة",
           "latin": "jerra",
           "mot_id": "b2-73-jerra",
           "nature": "nom",
           "glose": "une trace",
           "francais_indices": [
-            3,
             4
           ]
         },
@@ -1268,7 +1316,7 @@
         }
       ]
     },
-    "segment": 1,
+    "segment": 2,
     "distracteurs": [
       {
         "arabe": "كابوس",
@@ -2719,6 +2767,92 @@
         ]
       },
       {
+        "arabe": "شفت شي جرّة ف الرملة.",
+        "latin": "cheft chi jerra f rremla.",
+        "francais": "J’ai vu une trace dans le sable.",
+        "audio": null,
+        "segments": [
+          {
+            "arabe": "شفت",
+            "latin": "cheft",
+            "mot_id": "a1-02-chaf",
+            "nature": "verbe",
+            "parties": [
+              {
+                "arabe": "شف",
+                "latin": "chef",
+                "role": "radical"
+              },
+              {
+                "arabe": "ت",
+                "latin": "t",
+                "role": "suffixe"
+              }
+            ],
+            "glose": "j’ai vu",
+            "francais_indices": [
+              0,
+              1,
+              2
+            ]
+          },
+          {
+            "arabe": "شي",
+            "latin": "chi",
+            "mot_id": null,
+            "nature": "article",
+            "glose": "un certain, du",
+            "francais_indices": [
+              3
+            ]
+          },
+          {
+            "arabe": "جرّة",
+            "latin": "jerra",
+            "mot_id": "b2-73-jerra",
+            "nature": "nom",
+            "glose": "une trace",
+            "francais_indices": [
+              4
+            ]
+          },
+          {
+            "arabe": "ف",
+            "latin": "f",
+            "mot_id": "a1-01-f",
+            "nature": "preposition",
+            "glose": "dans",
+            "francais_indices": [
+              5
+            ]
+          },
+          {
+            "arabe": "الرملة",
+            "latin": "rremla",
+            "mot_id": "b1-54-remla",
+            "nature": "nom",
+            "parties": [
+              {
+                "arabe": "ال",
+                "latin": "r",
+                "nature": "article",
+                "role": "article"
+              },
+              {
+                "arabe": "رملة",
+                "latin": "remla",
+                "role": "radical"
+              }
+            ],
+            "glose": "le sable",
+            "francais_indices": [
+              6,
+              7
+            ]
+          }
+        ]
+      },
+      {
         "arabe": "جرّة.",
         "latin": "jerra.",
         "francais": "Une trace.",
@@ -3011,6 +3145,78 @@
             ]
           }
         ]
+      },
+      {
+        "arabe": "بقات حالّة فمّها.",
+        "latin": "b9at 7alla femmha.",
+        "francais": "Elle est restée bouche bée.",
+        "audio": null,
+        "segments": [
+          {
+            "arabe": "بقات",
+            "latin": "b9at",
+            "mot_id": "b1-40-b9a",
+            "nature": "verbe",
+            "glose": "est restée",
+            "francais_indices": [
+              0,
+              1,
+              2
+            ]
+          },
+          {
+            "arabe": "حالّة فمّها",
+            "latin": "7alla femmha",
+            "mot_id": "b2-73-7all-femmou",
+            "nature": "expression",
+            "glose": "bouche bée, pour « elle »",
+            "francais_indices": [
+              3,
+              4
+            ]
+          }
+        ]
+      },
+      {
+        "arabe": "هي بقات حالّة فمّها.",
+        "latin": "hiya b9at 7alla femmha.",
+        "francais": "Elle, elle est restée bouche bée.",
+        "audio": null,
+        "segments": [
+          {
+            "arabe": "هي",
+            "latin": "hiya",
+            "mot_id": "a1-01-hiya",
+            "nature": "pronom",
+            "glose": "elle",
+            "francais_indices": [
+              0
+            ]
+          },
+          {
+            "arabe": "بقات",
+            "latin": "b9at",
+            "mot_id": "b1-40-b9a",
+            "nature": "verbe",
+            "glose": "est restée",
+            "francais_indices": [
+              1,
+              2,
+              3
+            ]
+          },
+          {
+            "arabe": "حالّة فمّها",
+            "latin": "7alla femmha",
+            "mot_id": "b2-73-7all-femmou",
+            "nature": "expression",
+            "glose": "bouche bée, pour « elle »",
+            "francais_indices": [
+              4,
+              5
+            ]
+          }
+        ]
       }
     ]
   },
@@ -3145,6 +3351,13 @@
         2,
         3,
         4
+      ],
+      [
+        3,
+        4,
+        1,
+        0,
+        2
       ]
     ]
   },
@@ -3641,6 +3854,92 @@
         ]
       },
       {
+        "arabe": "بقيت الليل كامل و أنا كنترعّد.",
+        "latin": "b9it llil kamel w ana kantre33ed.",
+        "francais": "Je suis resté toute la nuit à trembler.",
+        "audio": null,
+        "segments": [
+          {
+            "arabe": "بقيت",
+            "latin": "b9it",
+            "mot_id": "b1-40-b9a",
+            "nature": "verbe",
+            "glose": "j’ai continué à",
+            "francais_indices": [
+              0,
+              1,
+              2
+            ]
+          },
+          {
+            "arabe": "الليل",
+            "latin": "llil",
+            "mot_id": "a1-06-lil",
+            "nature": "nom",
+            "parties": [
+              {
+                "arabe": "ال",
+                "latin": "l",
+                "role": "article"
+              },
+              {
+                "arabe": "ليل",
+                "latin": "lil",
+                "role": "radical"
+              }
+            ],
+            "glose": "la nuit, le soir",
+            "francais_indices": [
+              4,
+              5
+            ]
+          },
+          {
+            "arabe": "كامل",
+            "latin": "kamel",
+            "mot_id": "a2-21-kamel",
+            "nature": "adjectif",
+            "glose": "entier, tout",
+            "francais_indices": [
+              3
+            ]
+          },
+          {
+            "arabe": "و",
+            "latin": "w",
+            "mot_id": "a1-01-w",
+            "nature": "connecteur",
+            "glose": "et",
+            "francais_indices": [
+              6,
+              7
+            ]
+          },
+          {
+            "arabe": "أنا",
+            "latin": "ana",
+            "mot_id": "a1-01-ana",
+            "nature": "pronom",
+            "glose": "moi, je",
+            "francais_indices": [
+              6,
+              7
+            ]
+          },
+          {
+            "arabe": "كنترعّد",
+            "latin": "kantre33ed",
+            "mot_id": "b2-73-tre33ed",
+            "nature": "verbe",
+            "glose": "je tremble",
+            "francais_indices": [
+              6,
+              7
+            ]
+          }
+        ]
+      },
+      {
         "arabe": "الليل كامل و أنا كنترعّد.",
         "latin": "llil kamel w ana kantre33ed.",
         "francais": "Toute la nuit, moi, je tremblais.",
@@ -4094,8 +4393,8 @@
     "doute": null,
     "review_status": "a_relire",
     "phrase": {
-      "arabe": "مشينا بعيد، ساعة أوطيل كان حدانا!",
-      "latin": "mchina b3id, sa3a ouTil kan 7dana!",
+      "arabe": "مشينا بعيد، ساعة لوطيل كان حدانا!",
+      "latin": "mchina b3id, sa3a louTil kan 7dana!",
       "francais": "Nous sommes allés loin, or l’hôtel était à côté de nous !",
       "audio": null,
       "segments": [
@@ -4132,11 +4431,11 @@
           ]
         },
         {
-          "arabe": "أوطيل",
-          "latin": "ouTil",
+          "arabe": "لوطيل",
+          "latin": "louTil",
           "mot_id": "a1-10-outil",
           "nature": "nom",
-          "glose": "hôtel",
+          "glose": "l’hôtel",
           "francais_indices": [
             5,
             6
@@ -4912,6 +5211,259 @@
             ]
           }
         ]
+      },
+      {
+        "arabe": "قلّبت على الساروت، ساعة كان ف جيبي!",
+        "latin": "9ellebt 3la ssarout, sa3a kan f jibi!",
+        "francais": "J’ai cherché la clé, or elle était dans ma poche !",
+        "audio": null,
+        "segments": [
+          {
+            "arabe": "قلّبت",
+            "latin": "9ellebt",
+            "mot_id": "a2-27-9elleb",
+            "nature": "verbe",
+            "parties": [
+              {
+                "arabe": "قلّب",
+                "latin": "9elleb",
+                "role": "radical"
+              },
+              {
+                "arabe": "ت",
+                "latin": "t",
+                "role": "suffixe"
+              }
+            ],
+            "glose": "j’ai cherché",
+            "francais_indices": [
+              0,
+              1,
+              2
+            ]
+          },
+          {
+            "arabe": "على",
+            "latin": "3la",
+            "mot_id": "a1-05-3la",
+            "nature": "preposition",
+            "glose": "sur, à",
+            "francais_indices": [
+              0,
+              1,
+              2
+            ]
+          },
+          {
+            "arabe": "الساروت",
+            "latin": "ssarout",
+            "mot_id": "a1-07-sarout",
+            "nature": "nom",
+            "parties": [
+              {
+                "arabe": "ال",
+                "latin": "s",
+                "role": "article"
+              },
+              {
+                "arabe": "ساروت",
+                "latin": "sarout",
+                "role": "radical"
+              }
+            ],
+            "glose": "la clé",
+            "francais_indices": [
+              3,
+              4
+            ]
+          },
+          {
+            "arabe": "ساعة",
+            "latin": "sa3a",
+            "mot_id": "b2-73-sa3a",
+            "nature": "connecteur",
+            "glose": "or, voilà que",
+            "francais_indices": [
+              5
+            ]
+          },
+          {
+            "arabe": "كان",
+            "latin": "kan",
+            "mot_id": "a1-02-kan",
+            "nature": "verbe",
+            "parties": [
+              {
+                "arabe": "كان",
+                "latin": "kan",
+                "role": "radical"
+              }
+            ],
+            "glose": "il était",
+            "francais_indices": [
+              6,
+              7
+            ]
+          },
+          {
+            "arabe": "ف",
+            "latin": "f",
+            "mot_id": "a1-01-f",
+            "nature": "preposition",
+            "glose": "dans",
+            "francais_indices": [
+              8
+            ]
+          },
+          {
+            "arabe": "جيبي",
+            "latin": "jibi",
+            "mot_id": null,
+            "nature": "nom",
+            "glose": "ma poche",
+            "francais_indices": [
+              9,
+              10
+            ]
+          }
+        ]
+      },
+      {
+        "arabe": "قلّبت على الساروت، ساعة لقيتو ف الجيب!",
+        "latin": "9ellebt 3la ssarout, sa3a l9itou f jjib!",
+        "francais": "J’ai cherché la clé, or je l’ai trouvée dans la poche !",
+        "audio": null,
+        "segments": [
+          {
+            "arabe": "قلّبت",
+            "latin": "9ellebt",
+            "mot_id": "a2-27-9elleb",
+            "nature": "verbe",
+            "parties": [
+              {
+                "arabe": "قلّب",
+                "latin": "9elleb",
+                "role": "radical"
+              },
+              {
+                "arabe": "ت",
+                "latin": "t",
+                "role": "suffixe"
+              }
+            ],
+            "glose": "j’ai cherché",
+            "francais_indices": [
+              0,
+              1,
+              2
+            ]
+          },
+          {
+            "arabe": "على",
+            "latin": "3la",
+            "mot_id": "a1-05-3la",
+            "nature": "preposition",
+            "glose": "sur, à",
+            "francais_indices": [
+              0,
+              1,
+              2
+            ]
+          },
+          {
+            "arabe": "الساروت",
+            "latin": "ssarout",
+            "mot_id": "a1-07-sarout",
+            "nature": "nom",
+            "parties": [
+              {
+                "arabe": "ال",
+                "latin": "s",
+                "role": "article"
+              },
+              {
+                "arabe": "ساروت",
+                "latin": "sarout",
+                "role": "radical"
+              }
+            ],
+            "glose": "la clé",
+            "francais_indices": [
+              3,
+              4
+            ]
+          },
+          {
+            "arabe": "ساعة",
+            "latin": "sa3a",
+            "mot_id": "b2-73-sa3a",
+            "nature": "connecteur",
+            "glose": "or, voilà que",
+            "francais_indices": [
+              5
+            ]
+          },
+          {
+            "arabe": "لقيتو",
+            "latin": "l9itou",
+            "mot_id": "a2-22-l9a",
+            "nature": "verbe",
+            "parties": [
+              {
+                "latin": "l9it",
+                "arabe": "لقيت",
+                "role": "radical"
+              },
+              {
+                "latin": "ou",
+                "arabe": "و",
+                "role": "pronom",
+                "nature": "pronom"
+              }
+            ],
+            "glose": "je l’ai trouvé",
+            "francais_indices": [
+              6,
+              7,
+              8,
+              9
+            ]
+          },
+          {
+            "arabe": "ف",
+            "latin": "f",
+            "mot_id": "a1-01-f",
+            "nature": "preposition",
+            "glose": "dans",
+            "francais_indices": [
+              10
+            ]
+          },
+          {
+            "arabe": "الجيب",
+            "latin": "jjib",
+            "mot_id": "a2-35-jib",
+            "nature": "nom",
+            "parties": [
+              {
+                "arabe": "ال",
+                "latin": "j",
+                "nature": "article",
+                "role": "article"
+              },
+              {
+                "arabe": "جيب",
+                "latin": "jib",
+                "role": "radical"
+              }
+            ],
+            "glose": "la poche",
+            "francais_indices": [
+              11,
+              12
+            ]
+          }
+        ]
       }
     ]
   },
@@ -5285,6 +5837,78 @@
         ]
       },
       {
+        "arabe": "لا، ساعة كان غير جمل!",
+        "latin": "la, sa3a kan ghir jmel!",
+        "francais": "Non, en fait, c’était seulement un chameau !",
+        "audio": null,
+        "segments": [
+          {
+            "arabe": "لا",
+            "latin": "la",
+            "mot_id": null,
+            "nature": "adverbe",
+            "glose": "non",
+            "francais_indices": [
+              0
+            ]
+          },
+          {
+            "arabe": "ساعة",
+            "latin": "sa3a",
+            "mot_id": "b2-73-sa3a",
+            "nature": "connecteur",
+            "glose": "or, voilà que",
+            "francais_indices": [
+              1,
+              2,
+              3,
+              4
+            ]
+          },
+          {
+            "arabe": "كان",
+            "latin": "kan",
+            "mot_id": "a1-02-kan",
+            "nature": "verbe",
+            "parties": [
+              {
+                "arabe": "كان",
+                "latin": "kan",
+                "role": "radical"
+              }
+            ],
+            "glose": "il était",
+            "francais_indices": [
+              1,
+              2,
+              3,
+              4
+            ]
+          },
+          {
+            "arabe": "غير",
+            "latin": "ghir",
+            "mot_id": "a1-04-ghir",
+            "nature": "adverbe",
+            "glose": "seulement",
+            "francais_indices": [
+              5
+            ]
+          },
+          {
+            "arabe": "جمل",
+            "latin": "jmel",
+            "mot_id": "a2-20-jmel",
+            "nature": "nom",
+            "glose": "un chameau",
+            "francais_indices": [
+              6,
+              7
+            ]
+          }
+        ]
+      },
+      {
         "arabe": "لا، كان غير جمل!",
         "latin": "la, kan ghir jmel!",
         "francais": "Non, c’était seulement un chameau !",
@@ -5598,6 +6222,70 @@
         ]
       },
       {
+        "arabe": "أ سلمى، ما تخمّميش، كولشي مزيان.",
+        "latin": "a salma, ma t5emmmich, koulchi mezyan.",
+        "francais": "Salma, ne te casse pas la tête, tout va bien.",
+        "audio": null,
+        "segments": [
+          {
+            "arabe": "أ",
+            "latin": "a",
+            "mot_id": null,
+            "nature": "expression",
+            "glose": "ô, pour appeler",
+            "francais_indices": [
+              0
+            ]
+          },
+          {
+            "arabe": "سلمى",
+            "latin": "salma",
+            "mot_id": null,
+            "nature": "nom",
+            "glose": "Salma",
+            "francais_indices": [
+              0
+            ]
+          },
+          {
+            "arabe": "ما تخمّميش",
+            "latin": "ma t5emmmich",
+            "mot_id": "b2-73-ma-t5emmemch",
+            "nature": "verbe",
+            "glose": "ne te casse pas la tête, à une femme",
+            "francais_indices": [
+              1,
+              2,
+              3,
+              4,
+              5,
+              6
+            ]
+          },
+          {
+            "arabe": "كولشي",
+            "latin": "koulchi",
+            "mot_id": "a1-07-koulchi",
+            "nature": "pronom",
+            "glose": "tout",
+            "francais_indices": [
+              7
+            ]
+          },
+          {
+            "arabe": "مزيان",
+            "latin": "mezyan",
+            "mot_id": "a1-01-mezyan",
+            "nature": "adverbe",
+            "glose": "bien",
+            "francais_indices": [
+              8,
+              9
+            ]
+          }
+        ]
+      },
+      {
         "arabe": "ما تخمّميش أ سلمى، كولشي مزيان.",
         "latin": "ma t5emmmich a salma, koulchi mezyan.",
         "francais": "Ne te casse pas la tête, Salma, tout va bien.",
@@ -5682,7 +6370,7 @@
     "doute": null,
     "review_status": "a_relire",
     "phrase": {
-      "arabe": "الطوموبيل ما بغاتش تديماري، ساعة ليسانس سالا!",
+      "arabe": "الطوموبيل ما بغاتش تديماري، ساعة ليصانص سالا!",
       "latin": "TToumoubil ma bghatch tdimari, sa3a lisans sala!",
       "francais": "La voiture n’a pas voulu démarrer, or l’essence était finie !",
       "audio": null,
@@ -5756,11 +6444,11 @@
           ]
         },
         {
-          "arabe": "ليسانس",
+          "arabe": "ليصانص",
           "latin": "lisans",
-          "mot_id": "b1-44-lisans",
+          "mot_id": null,
           "nature": "nom",
-          "glose": "licence",
+          "glose": "l’essence",
           "francais_indices": [
             8,
             9
@@ -5803,6 +6491,22 @@
         3,
         4,
         5
+      ],
+      [
+        1,
+        0,
+        2,
+        3,
+        5,
+        4
+      ],
+      [
+        1,
+        2,
+        0,
+        3,
+        5,
+        4
       ]
     ]
   },
@@ -6146,41 +6850,8 @@
     },
     "doute": null,
     "review_status": "a_relire",
-    "enonce": "Ta nièce rate son gâteau pour la deuxième fois. Encourage-la : « Recommence ! La troisième fois est la bonne ! » (la troisième : ttalta)",
+    "enonce": "Ton neveu rate son gâteau pour la deuxième fois. Encourage-le : « Recommence ! La troisième fois est la bonne ! » (la troisième : ttalta)",
     "reponses": [
-      {
-        "arabe": "عاودي! التالتة تابتة!",
-        "latin": "3awdi! ttalta tabta!",
-        "francais": "Recommence ! La troisième fois est la bonne !",
-        "audio": null,
-        "segments": [
-          {
-            "arabe": "عاودي",
-            "latin": "3awdi",
-            "mot_id": "a1-14-3awed",
-            "nature": "verbe",
-            "glose": "recommence, répète, à une femme",
-            "francais_indices": [
-              0
-            ]
-          },
-          {
-            "arabe": "التالتة تابتة",
-            "latin": "ttalta tabta",
-            "mot_id": "b2-73-talta-tabta",
-            "nature": "expression",
-            "glose": "la troisième fois est la bonne",
-            "francais_indices": [
-              1,
-              2,
-              3,
-              4,
-              5,
-              6
-            ]
-          }
-        ]
-      },
       {
         "arabe": "عاود! التالتة تابتة!",
         "latin": "3awed! ttalta tabta!",

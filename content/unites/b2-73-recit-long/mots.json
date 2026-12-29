@@ -105,22 +105,52 @@
     "theme": "conversation",
     "niveau": "B2",
     "exemple": {
-      "arabe": "ما شفتكش مدّة طويلة.",
-      "latin": "ma cheftekch moudda Twila.",
-      "francais": "Je ne t’ai pas vu depuis longtemps.",
+      "arabe": "بقينا ف الطريق مدّة طويلة.",
+      "latin": "b9ina f TTri9 moudda Twila.",
+      "francais": "Nous sommes restés sur la route longtemps.",
       "audio": null,
       "segments": [
         {
-          "arabe": "ما شفتكش",
-          "latin": "ma cheftekch",
-          "mot_id": "a1-02-chaf",
+          "arabe": "بقينا",
+          "latin": "b9ina",
+          "mot_id": "b1-40-b9a",
           "nature": "verbe",
-          "glose": "je ne t’ai pas vu",
+          "glose": "nous sommes restés",
           "francais_indices": [
             0,
             1,
-            2,
-            3,
+            2
+          ]
+        },
+        {
+          "arabe": "ف",
+          "latin": "f",
+          "mot_id": "a1-01-f",
+          "nature": "preposition",
+          "glose": "dans",
+          "francais_indices": [
+            3
+          ]
+        },
+        {
+          "arabe": "الطريق",
+          "latin": "TTri9",
+          "mot_id": "a1-10-tri9",
+          "nature": "nom",
+          "parties": [
+            {
+              "arabe": "ال",
+              "latin": "T",
+              "role": "article"
+            },
+            {
+              "arabe": "طريق",
+              "latin": "Tri9",
+              "role": "radical"
+            }
+          ],
+          "glose": "le chemin",
+          "francais_indices": [
             4,
             5
           ]
@@ -132,8 +162,7 @@
           "nature": "expression",
           "glose": "longtemps",
           "francais_indices": [
-            6,
-            7
+            6
           ]
         }
       ]
@@ -296,10 +325,12 @@
   {
     "id": "b2-73-medlem",
     "arabe": "مضلم",
-    "latin": "medlem",
+    "latin": "meDlem",
     "variantes_latin": [
+      "medlem",
       "mdlem",
       "medlam",
+      "madlem",
       "mDlem"
     ],
     "francais": [
@@ -315,7 +346,7 @@
     "niveau": "B2",
     "exemple": {
       "arabe": "البيت مضلم، شعل الضو!",
-      "latin": "lbit medlem, ch3el DDou!",
+      "latin": "lbit meDlem, ch3el DDou!",
       "francais": "La chambre est sombre, allume la lumière !",
       "audio": null,
       "segments": [
@@ -344,7 +375,7 @@
         },
         {
           "arabe": "مضلم",
-          "latin": "medlem",
+          "latin": "meDlem",
           "mot_id": "b2-73-medlem",
           "nature": "adjectif",
           "glose": "sombre",
@@ -393,7 +424,7 @@
       "region": null,
       "registre": "courant",
       "arabe_standard": null,
-      "usage": "Au féminin : medlma. Même racine que Dlam, « l’obscurité »."
+      "usage": "Au féminin : meDlma. Même racine que Dlam, « l’obscurité »."
     },
     "emprunt": null,
     "source": {
@@ -424,8 +455,8 @@
     "theme": "conversation",
     "niveau": "B2",
     "exemple": {
-      "arabe": "شفت جرّة ف الرملة.",
-      "latin": "cheft jerra f rremla.",
+      "arabe": "شفت شي جرّة ف الرملة.",
+      "latin": "cheft chi jerra f rremla.",
       "francais": "J’ai vu une trace dans le sable.",
       "audio": null,
       "segments": [
@@ -454,13 +485,22 @@
           ]
         },
         {
+          "arabe": "شي",
+          "latin": "chi",
+          "mot_id": null,
+          "nature": "article",
+          "glose": "un certain, du",
+          "francais_indices": [
+            3
+          ]
+        },
+        {
           "arabe": "جرّة",
           "latin": "jerra",
           "mot_id": "b2-73-jerra",
           "nature": "nom",
           "glose": "une trace",
           "francais_indices": [
-            3,
             4
           ]
         },
@@ -505,7 +545,7 @@
       "region": null,
       "registre": "courant",
       "arabe_standard": null,
-      "usage": "Celle d’un pied, d’un animal ou d’une roue. Certaines personnes disent jorra."
+      "usage": "Celle d’un pied, d’un animal ou d’une roue. On entend aussi jorra, ou latar."
     },
     "emprunt": null,
     "source": {
@@ -553,7 +593,7 @@
           "latin": "kayban",
           "mot_id": "b1-39-ban",
           "nature": "verbe",
-          "glose": "il semble",
+          "glose": "il se voit",
           "francais_indices": [
             1,
             2
@@ -904,7 +944,7 @@
       "region": null,
       "registre": "courant",
       "arabe_standard": null,
-      "usage": "Pluriel : dyab. Dans les contes, le même mot désigne souvent le chacal."
+      "usage": "Pluriel : dyab. Le même mot désigne souvent le chacal, à la campagne et dans les contes."
     },
     "emprunt": null,
     "source": {
@@ -1412,7 +1452,7 @@
     "variantes_latin": [
       "sde9",
       "sda9",
-      "sde9 houwa"
+      "Sda9"
     ],
     "francais": [
       "s’avérer, être en fait"
@@ -1826,7 +1866,8 @@
     "variantes_latin": [
       "mat5emmemch",
       "ma tkhemmemch",
-      "matkhememch"
+      "matkhememch",
+      "ma t5emmem"
     ],
     "francais": [
       "ne te casse pas la tête, n’y pense plus"

@@ -778,6 +778,22 @@ Plan accepté par l'utilisateur le 27 décembre 2026.
 | `moumtaz` affiché, `momtaz` accepté à la saisie | la lettre o n'existe pas dans la transcription |
 | Enregistrements écartés : « rak f TTri9 S7i7 » (`TTri9` est féminin dans le cours), « ntmennaw… » (son peu clair), « 3in mika » (le son dit autre chose) | le son ou l'accord contredit le texte |
 
+## Unités B2 73 et 74
+
+Écrites sans plan préalable, à la demande de l'utilisateur.
+
+| Décision | Raison |
+|---|---|
+| Six notions ajoutées à `content/grammaire.json` : faire durer (`b9ina kantmchaw 7tta…`), faire rebondir (`sa3a`, `Sde9`), tenir son public ; dire l'effet (`kat5ellini nebki`), relative avec préposition (`lli kanghenni m3aha`), dire ce que l'on préfère | chaque unité enseigne trois notions |
+| Aucune parole de chanson, aucune chanteuse réelle : Tilila et Idir sont inventés | demande de `docs/SPEC.md` |
+| `meDlem` et `kayDlam` écrits avec D | l'arabe a un ض, comme `Dlam` |
+| `jerra` gardé, `jorra` et `latar` signalés ; `tjemmed` gardé, `jmed` signalé | usages régionaux différents |
+| `3zef` marqué plus soigné ; `kayDreb` pour le bendir | les deux verbes ne s'emploient pas partout |
+| `lhawiya tta9afiya`, `ta9afa 3amma`, `hadi2`, `lmoufeDDel` annoncés comme soignés ou venus de l'arabe standard | présents dans la source, courants dans ce sujet |
+| Le violon n'est pas présenté comme un instrument de l'ahwach : le groupe joue juste avant | exactitude culturelle |
+| Enregistrement écarté : « kan 3ndha mawhiba lmosi9a… » | la forme du mot n'est pas sûre |
+| Mots « serpent » et « effrayé » non recréés | déjà enseignés ou entendus dans l'unité 34 |
+
 ## « Mon cahier » par unité
 
 | Décision | Raison |

@@ -50,12 +50,12 @@ l2i9a3 ; الإيقاع ; nom ; 2i9a3 ; - ; le rythme
 mehrajan ; مهرجان ; nom ; mehrajan ; - ; un festival
 lmehrajan ; المهرجان ; nom ; mehrajan ; - ; le festival
 idir ; إيدير ; nom ; - ; - ; Idir
-kat5ellini ; كاتخلّيني ; verbe ; 5ella ; kat5elli.كاتخلّي.r+ni.ني.o ; elle me fait, elle me laisse
+kat5ellini ; كتخلّيني ; verbe ; 5ella ; kat5elli.كتخلّي.r+ni.ني.o ; elle me fait, elle me laisse
 kay5ellini ; كيخلّيني ; verbe ; 5ella ; kay5elli.كيخلّي.r+ni.ني.o ; il me fait, il me laisse
 kay5ellina ; كيخلّينا ; verbe ; 5ella ; kay5elli.كيخلّي.r+na.نا.o ; il nous fait, il nous laisse
-kat5ellina ; كاتخلّينا ; verbe ; 5ella ; kat5elli.كاتخلّي.r+na.نا.o ; elle nous fait, elle nous laisse
+kat5ellina ; كتخلّينا ; verbe ; 5ella ; kat5elli.كتخلّي.r+na.نا.o ; elle nous fait, elle nous laisse
 kay5ellih ; كيخلّيه ; verbe ; 5ella ; kay5elli.كيخلّي.r+h.ه.o ; il le fait, il le laisse
-kat5ellik ; كاتخلّيك ; verbe ; 5ella ; kat5elli.كاتخلّي.r+k.ك.o ; elle te fait, elle te laisse
+kat5ellik ; كتخلّيك ; verbe ; 5ella ; kat5elli.كتخلّي.r+k.ك.o ; elle te fait, elle te laisse
 kay5ellik ; كيخلّيك ; verbe ; 5ella ; kay5elli.كيخلّي.r+k.ك.o ; il te fait, il te laisse
 ma_kay5ellinich ; ما كيخلّينيش ; verbe ; 5ella ; - ; il ne me laisse pas
 5ellaha ; خلّاها ; verbe ; 5ella ; 5ella.خلّا.r+ha.ها.o ; il l’a fait, il l’a laissée
@@ -65,7 +65,7 @@ SSa7afi ; الصحافي ; nom ; a2-28-sa7afi ; - ; le journaliste
 b_nnisba_liya ; ب النسبة ليّا ; expression ; - ; - ; pour moi
 bkaw ; بكاو ; verbe ; b1-51-bka ; - ; ils ont pleuré
 mousi9a ; موسيقى ; nom ; a1-15-mousi9a ; - ; de la musique
-2ekfes ; أكفس ; adjectif ; - ; - ; le pire, la pire
+akfes ; أكفس ; adjectif ; - ; - ; le pire, la pire
 3reftha ; عرفتها ; verbe ; a1-10-3ref ; 3reft.عرفت.r+ha.ها.o ; je l’ai connue
 ma_yetchaf ; ما يتشاف ; expression ; - ; - ; de quoi voir
 5rin ; خرين ; adjectif ; - ; - ; d’autres
@@ -78,6 +78,11 @@ lmout3ellimin ; المتعلّمين ; nom ; - ; - ; les personnes instruites
 men_b3id ; من بعيد ; expression ; b2-73-men-b3id ; - ; de loin
 ntwaSlou ; نتواصلو ; verbe ; - ; ntwaSl.نتواصل.r+ou.و.s ; communiquer, avec « nous »
 2ichara ; إشارة ; nom ; - ; - ; signal
+ma_3endi ; ما عندي ; expression ; - ; - ; je n’ai
+S7ab ; صحاب ; nom ; - ; - ; des amis
+Soutou ; صوتو ; nom ; a1-14-sout ; Sout.صوت.r+ou.و.o ; sa voix
+Telle3 ; طلّع ; verbe ; - ; - ; monte (quelque chose)
+n9iya ; نقية ; adjectif ; - ; - ; propre
 doum ; دوم ; autre ; - ; - ; doum (le son grave du tambour)
 tak ; تاك ; autre ; - ; - ; tak (le son aigu du tambour)
 ghadi_yghenni ; غادي يغنّي ; verbe ; a1-15-kanghenni ; - ; il va chanter
@@ -85,7 +90,7 @@ ghenna ; غنّا ; verbe ; a1-15-kanghenni ; - ; il a chanté
 ghenniti ; غنّيتي ; verbe ; a1-15-kanghenni ; - ; tu as chanté
 kan7tarmou ; كنحترمو ; verbe ; - ; kan7tarm.كنحترم.r+ou.و.o ; je le respecte
 kanSeffe9 ; كنصفّق ; verbe ; b1-60-seffe9 ; - ; j’applaudis
-katSeffe9 ; كاتصفّق ; verbe ; b1-60-seffe9 ; - ; tu applaudis
+katSeffe9 ; كتصفّق ; verbe ; b1-60-seffe9 ; - ; tu applaudis
 kanebki ; كنبكي ; verbe ; b1-51-bka ; - ; je pleure
 kanhDrou ; كنهضرو ; verbe ; a1-01-hder ; - ; nous parlons
 kayseknou ; كيسكنو ; verbe ; a1-07-sken ; - ; ils habitent
@@ -118,7 +123,7 @@ u.verbe('3zef','3zef','عزف',['jouer (d’un instrument, avec 3la)'],('a2-28-t
  "idir kay3zef 3la lkamanja. || Idir| joue| du| violon.",
  "wach kat3zef 3la chi 2ala? || Est-ce que| tu joues| d’|3 un |4instrument ?",
  "ma_kan3zefch 3la lgitar. || Je ne joue pas| de| la guitare.",
- "tilila 3ezfat m3a lfer9a. || Tilila| a joué| avec| le groupe.",
+ "nadia 3ezfat m3a lfer9a. || Nadia| a joué| avec| le groupe.",
  "lmousi9iyin 3ezfou llil kamel. || Les musiciens| ont joué|3 toute |2la nuit.",
  "ghadi_n3zef f lmehrajan! || Je vais jouer| au| festival !",
  "3zef chi 7aja, 3afak! || Joue|1,2 quelque chose,| s’il te plaît !"])
@@ -129,5 +134,5 @@ u.verbe('5ella','5ella','خلّى',['laisser ; faire (avec un autre verbe : fair
  "salma 5ellat adam yghenni. || Salma| a laissé| Adam| chanter.",
  "ma_5ellitch SSout mjehhed. || Je n’ai pas laissé| le son| fort.",
  "ghadi_n5elli lkamanja hna. || Je vais laisser| le violon| ici.",
- "nnas 5ellaw ljew zwin. || Les gens| ont laissé| une ambiance| agréable.",
+ "nnas 5ellaw lblaSa n9iya. || Les gens| ont laissé| l’endroit| propre.",
  "wach 5elliti ttiki 3end idir? || Est-ce que| tu as laissé| le billet| chez| Idir ?"])

@@ -259,9 +259,9 @@
         },
         {
           "phrase": {
-            "arabe": "والو. الموسيقى هي الصداع.",
-            "latin": "walou. lmousi9a hiya SSda3.",
-            "francais": "Rien. La musique, c’est du bruit.",
+            "arabe": "والو. الموسيقى غير الصداع.",
+            "latin": "walou. lmousi9a ghir SSda3.",
+            "francais": "Rien. La musique, ce n’est que du bruit.",
             "audio": null,
             "segments": [
               {
@@ -298,14 +298,16 @@
                 ]
               },
               {
-                "arabe": "هي",
-                "latin": "hiya",
-                "mot_id": "a1-01-hiya",
-                "nature": "pronom",
-                "glose": "elle",
+                "arabe": "غير",
+                "latin": "ghir",
+                "mot_id": "a1-04-ghir",
+                "nature": "adverbe",
+                "glose": "seulement",
                 "francais_indices": [
                   3,
-                  4
+                  4,
+                  5,
+                  6
                 ]
               },
               {
@@ -327,8 +329,8 @@
                 ],
                 "glose": "le bruit",
                 "francais_indices": [
-                  5,
-                  6
+                  7,
+                  8
                 ]
               }
             ]
@@ -1290,9 +1292,9 @@
         },
         {
           "phrase": {
-            "arabe": "لا، لا… صوتي مشا!",
-            "latin": "la, la… Souti mcha!",
-            "francais": "Non, non… ma voix a disparu !",
+            "arabe": "لا، لا… مشا ليا الصوت!",
+            "latin": "la, la… mcha liya SSout!",
+            "francais": "Non, non… je n’ai plus de voix !",
             "audio": null,
             "segments": [
               {
@@ -1316,38 +1318,74 @@
                 ]
               },
               {
-                "arabe": "صوتي",
-                "latin": "Souti",
-                "mot_id": "a1-14-sout",
-                "nature": "nom",
-                "parties": [
-                  {
-                    "arabe": "صوت",
-                    "latin": "Sout",
-                    "role": "radical"
-                  },
-                  {
-                    "arabe": "ي",
-                    "latin": "i",
-                    "nature": "pronom",
-                    "role": "pronom"
-                  }
-                ],
-                "glose": "ma voix",
-                "francais_indices": [
-                  2,
-                  3
-                ]
-              },
-              {
                 "arabe": "مشا",
                 "latin": "mcha",
                 "mot_id": "a1-05-mcha",
                 "nature": "verbe",
                 "glose": "il est allé",
                 "francais_indices": [
+                  2,
+                  3,
                   4,
-                  5
+                  5,
+                  6,
+                  7
+                ]
+              },
+              {
+                "arabe": "ليا",
+                "latin": "liya",
+                "mot_id": "a1-14-liya",
+                "nature": "preposition",
+                "parties": [
+                  {
+                    "arabe": "ل",
+                    "latin": "l",
+                    "nature": "preposition",
+                    "role": "preposition"
+                  },
+                  {
+                    "arabe": "يا",
+                    "latin": "iya",
+                    "nature": "pronom",
+                    "role": "pronom"
+                  }
+                ],
+                "glose": "à moi, me",
+                "francais_indices": [
+                  2,
+                  3,
+                  4,
+                  5,
+                  6,
+                  7
+                ]
+              },
+              {
+                "arabe": "الصوت",
+                "latin": "SSout",
+                "mot_id": "a1-14-sout",
+                "nature": "nom",
+                "parties": [
+                  {
+                    "arabe": "ال",
+                    "latin": "S",
+                    "role": "article"
+                  },
+                  {
+                    "arabe": "صوت",
+                    "latin": "Sout",
+                    "role": "radical"
+                  }
+                ],
+                "glose": "le son",
+                "francais_indices": [
+                  2,
+                  3,
+                  4,
+                  5,
+                  6,
+                  7
                 ]
               }
             ]
@@ -1361,42 +1399,29 @@
       "id": "fin-ami",
       "personnage": "Hajar",
       "replique": {
-        "arabe": "كنضرب البندير، شوية! شكرا! يلاه، نسمعو أحواش!",
-        "latin": "kanDreb lbendir, chwiya! choukran! yallah, nsme3ou a7wach!",
-        "francais": "Je joue du bendir, un peu ! Merci ! Allez, écoutons l’ahwach !",
+        "arabe": "مزيان بزاف! شكرا! يلاه، نسمعو أحواش!",
+        "latin": "mezyan bezzaf! choukran! yallah, nsme3ou a7wach!",
+        "francais": "Très bien ! Merci ! Allez, écoutons l’ahwach !",
         "audio": null,
         "segments": [
           {
-            "arabe": "كنضرب",
-            "latin": "kanDreb",
-            "mot_id": null,
-            "nature": "verbe",
-            "glose": "je frappe, je joue (d’un tambour)",
-            "francais_indices": [
-              0,
-              1,
-              2
-            ]
-          },
-          {
-            "arabe": "البندير",
-            "latin": "lbendir",
-            "mot_id": "b2-74-bendir",
-            "nature": "nom",
-            "glose": "le bendir",
-            "francais_indices": [
-              3
-            ]
-          },
-          {
-            "arabe": "شوية",
-            "latin": "chwiya",
-            "mot_id": "a1-01-chwiya",
+            "arabe": "مزيان",
+            "latin": "mezyan",
+            "mot_id": "a1-01-mezyan",
             "nature": "adverbe",
-            "glose": "un peu",
+            "glose": "bien",
             "francais_indices": [
-              4,
-              5
+              1
+            ]
+          },
+          {
+            "arabe": "بزاف",
+            "latin": "bezzaf",
+            "mot_id": "a1-03-bezzaf",
+            "nature": "adverbe",
+            "glose": "beaucoup, très",
+            "francais_indices": [
+              0
             ]
           },
           {
@@ -1406,7 +1431,7 @@
             "nature": "expression",
             "glose": "merci",
             "francais_indices": [
-              6
+              2
             ]
           },
           {
@@ -1416,7 +1441,7 @@
             "nature": "expression",
             "glose": "allons-y, allez",
             "francais_indices": [
-              7
+              3
             ]
           },
           {
@@ -1426,7 +1451,7 @@
             "nature": "verbe",
             "glose": "écoutons",
             "francais_indices": [
-              8
+              4
             ]
           },
           {
@@ -1436,8 +1461,8 @@
             "nature": "nom",
             "glose": "l’ahwach",
             "francais_indices": [
-              9,
-              10
+              5,
+              6
             ]
           }
         ]
