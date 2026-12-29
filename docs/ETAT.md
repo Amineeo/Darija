@@ -194,7 +194,7 @@
   - relues une fois par `relecteur-darija`, puis corrigées ; 14,8 % de mots sans enregistrement (280 sur 1 897) ;
   - `npm run parcours` joué en entier sur chacune, l'une après l'autre, puis `npm run parcours:suivi` avec 66 unités : aucun défaut mesuré ; écrans regardés en clair et en sombre ;
   - vu à l'écran : un tiret de rédaction affiché dans des traductions (« vingt dirhams - pièce »). Corrigé après les parcours dans les deux unités, absent des autres ; `comp.py` refuse désormais cette écriture.
-- Unités B2 67 « L'actualité » (21 mots et expressions, verbes `3len`, `7edder`) et 68 « La société » (21 mots et expressions, verbes `2etter`, `tTewwer`), écrites le 29 décembre 2026, en attente de l'accord de l'utilisateur pour la fusion :
+- Unités B2 67 « L'actualité » (21 mots et expressions, verbes `3len`, `7edder`) et 68 « La société » (21 mots et expressions, verbes `2etter`, `tTewwer`), écrites et fusionnées le 29 décembre 2026, avec l'accord de l'utilisateur :
   - chacune : 3 fiches, 5 leçons, 55 exercices, dialogue, texte, mise en situation ; 28 enregistrements réels par unité, comparés à leur texte par transcription automatique ;
   - relues une fois par `relecteur-darija`, puis corrigées ; 14,8 % de mots sans enregistrement (287 sur 1 939) ;
   - `npm run parcours` joué en entier sur chacune, l'une après l'autre, puis `npm run parcours:suivi` avec 68 unités ; écrans regardés en clair et en sombre ;
