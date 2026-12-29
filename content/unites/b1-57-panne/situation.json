@@ -1,0 +1,1716 @@
+{
+  "id": "b1-57-situation",
+  "titre": "Chez le réparateur",
+  "mission": "Ton ordinateur ne s’allume plus. Explique la panne, demande le prix et le temps nécessaire, puis décide.",
+  "depart": "debut",
+  "noeuds": [
+    {
+      "id": "debut",
+      "personnage": "Le réparateur",
+      "replique": {
+        "arabe": "مرحبا! شنو المشكل؟",
+        "latin": "mer7ba! chnou lmouchkil?",
+        "francais": "Bienvenue ! Quel est le problème ?",
+        "audio": null,
+        "segments": [
+          {
+            "arabe": "مرحبا",
+            "latin": "mer7ba",
+            "mot_id": null,
+            "nature": "expression",
+            "glose": "bienvenue",
+            "francais_indices": [
+              0
+            ]
+          },
+          {
+            "arabe": "شنو",
+            "latin": "chnou",
+            "mot_id": "a1-01-chnou",
+            "nature": "interrogatif",
+            "glose": "quoi",
+            "francais_indices": [
+              1,
+              2
+            ]
+          },
+          {
+            "arabe": "المشكل",
+            "latin": "lmouchkil",
+            "mot_id": "a1-14-mouchkil",
+            "nature": "nom",
+            "parties": [
+              {
+                "arabe": "ال",
+                "latin": "l",
+                "role": "article"
+              },
+              {
+                "arabe": "مشكل",
+                "latin": "mouchkil",
+                "role": "radical"
+              }
+            ],
+            "glose": "le problème",
+            "francais_indices": [
+              3,
+              4
+            ]
+          }
+        ]
+      },
+      "choix": [
+        {
+          "phrase": {
+            "arabe": "هاد الپيسي ما بغاش يشعل.",
+            "latin": "had lpisi ma bghach ych3el.",
+            "francais": "Cet ordinateur ne veut pas s’allumer.",
+            "audio": null,
+            "segments": [
+              {
+                "arabe": "هاد",
+                "latin": "had",
+                "mot_id": null,
+                "nature": "pronom",
+                "glose": "ce, cette",
+                "francais_indices": [
+                  0
+                ]
+              },
+              {
+                "arabe": "الپيسي",
+                "latin": "lpisi",
+                "mot_id": "a2-28-pisi",
+                "nature": "nom",
+                "parties": [
+                  {
+                    "arabe": "ال",
+                    "latin": "l",
+                    "role": "article"
+                  },
+                  {
+                    "arabe": "پيسي",
+                    "latin": "pisi",
+                    "role": "radical"
+                  }
+                ],
+                "glose": "l’ordinateur",
+                "francais_indices": [
+                  1
+                ]
+              },
+              {
+                "arabe": "ما بغاش",
+                "latin": "ma bghach",
+                "mot_id": "a1-03-bgha",
+                "nature": "verbe",
+                "glose": "vouloir, avec « il » : négation",
+                "francais_indices": [
+                  2,
+                  3,
+                  4
+                ]
+              },
+              {
+                "arabe": "يشعل",
+                "latin": "ych3el",
+                "mot_id": "a2-21-ch3el",
+                "nature": "verbe",
+                "parties": [
+                  {
+                    "arabe": "ي",
+                    "latin": "y",
+                    "role": "prefixe"
+                  },
+                  {
+                    "arabe": "شعل",
+                    "latin": "ch3el",
+                    "role": "radical"
+                  }
+                ],
+                "glose": "s’allumer, avec « il »",
+                "francais_indices": [
+                  5,
+                  6
+                ]
+              }
+            ]
+          },
+          "suivant": "examen"
+        },
+        {
+          "phrase": {
+            "arabe": "الپيسي خاسر. صلحو!",
+            "latin": "lpisi 5aser. Sle7ou!",
+            "francais": "L’ordinateur est en panne. Répare-le !",
+            "audio": null,
+            "segments": [
+              {
+                "arabe": "الپيسي",
+                "latin": "lpisi",
+                "mot_id": "a2-28-pisi",
+                "nature": "nom",
+                "parties": [
+                  {
+                    "arabe": "ال",
+                    "latin": "l",
+                    "role": "article"
+                  },
+                  {
+                    "arabe": "پيسي",
+                    "latin": "pisi",
+                    "role": "radical"
+                  }
+                ],
+                "glose": "l’ordinateur",
+                "francais_indices": [
+                  0,
+                  1
+                ]
+              },
+              {
+                "arabe": "خاسر",
+                "latin": "5aser",
+                "mot_id": "a2-21-5aser",
+                "nature": "adjectif",
+                "glose": "en panne, abîmé",
+                "francais_indices": [
+                  2,
+                  3,
+                  4
+                ]
+              },
+              {
+                "arabe": "صلحو",
+                "latin": "Sle7ou",
+                "mot_id": "b1-57-sle7",
+                "nature": "verbe",
+                "parties": [
+                  {
+                    "latin": "Sle7",
+                    "arabe": "صلح",
+                    "role": "radical"
+                  },
+                  {
+                    "latin": "ou",
+                    "arabe": "و",
+                    "role": "pronom",
+                    "nature": "pronom"
+                  }
+                ],
+                "glose": "répare-le, il l’a réparé",
+                "francais_indices": [
+                  5
+                ]
+              }
+            ]
+          },
+          "suivant": "precise"
+        }
+      ],
+      "fin": null
+    },
+    {
+      "id": "precise",
+      "personnage": "Le réparateur",
+      "replique": {
+        "arabe": "واخا، ولكن شنو فيه؟ كيشعل ولا لا؟",
+        "latin": "wa5a, walakin chnou fih? kaych3el wella la?",
+        "francais": "D’accord, mais qu’est-ce qu’il a ? Il s’allume ou non ?",
+        "audio": null,
+        "segments": [
+          {
+            "arabe": "واخا",
+            "latin": "wa5a",
+            "mot_id": "a1-03-wa5a",
+            "nature": "expression",
+            "glose": "d’accord",
+            "francais_indices": [
+              0,
+              1
+            ]
+          },
+          {
+            "arabe": "ولكن",
+            "latin": "walakin",
+            "mot_id": "a1-02-walakin",
+            "nature": "connecteur",
+            "glose": "mais",
+            "francais_indices": [
+              2
+            ]
+          },
+          {
+            "arabe": "شنو",
+            "latin": "chnou",
+            "mot_id": "a1-01-chnou",
+            "nature": "interrogatif",
+            "glose": "quoi",
+            "francais_indices": [
+              3,
+              4
+            ]
+          },
+          {
+            "arabe": "فيه",
+            "latin": "fih",
+            "mot_id": "a2-22-fih",
+            "nature": "preposition",
+            "parties": [
+              {
+                "arabe": "في",
+                "latin": "fi",
+                "nature": "preposition",
+                "role": "radical"
+              },
+              {
+                "arabe": "ه",
+                "latin": "h",
+                "nature": "pronom",
+                "role": "pronom"
+              }
+            ],
+            "glose": "dedans ; dans lui",
+            "francais_indices": [
+              5,
+              6,
+              7
+            ]
+          },
+          {
+            "arabe": "كيشعل",
+            "latin": "kaych3el",
+            "mot_id": "a2-21-ch3el",
+            "nature": "verbe",
+            "parties": [
+              {
+                "arabe": "كي",
+                "latin": "kay",
+                "role": "prefixe"
+              },
+              {
+                "arabe": "شعل",
+                "latin": "ch3el",
+                "role": "radical"
+              }
+            ],
+            "glose": "il allume, il s’allume",
+            "francais_indices": [
+              8,
+              9,
+              10
+            ]
+          },
+          {
+            "arabe": "ولا",
+            "latin": "wella",
+            "mot_id": "a1-03-wella",
+            "nature": "connecteur",
+            "glose": "ou",
+            "francais_indices": [
+              11
+            ]
+          },
+          {
+            "arabe": "لا",
+            "latin": "la",
+            "mot_id": null,
+            "nature": "adverbe",
+            "glose": "non",
+            "francais_indices": [
+              12
+            ]
+          }
+        ]
+      },
+      "choix": [
+        {
+          "phrase": {
+            "arabe": "لا، ما بغاش يشعل، و فيه شي صداع.",
+            "latin": "la, ma bghach ych3el, w fih chi Sda3.",
+            "francais": "Non, il ne veut pas s’allumer, et il fait un bruit.",
+            "audio": null,
+            "segments": [
+              {
+                "arabe": "لا",
+                "latin": "la",
+                "mot_id": null,
+                "nature": "adverbe",
+                "glose": "non",
+                "francais_indices": [
+                  0
+                ]
+              },
+              {
+                "arabe": "ما بغاش",
+                "latin": "ma bghach",
+                "mot_id": "a1-03-bgha",
+                "nature": "verbe",
+                "glose": "vouloir, avec « il » : négation",
+                "francais_indices": [
+                  1,
+                  2,
+                  3,
+                  4
+                ]
+              },
+              {
+                "arabe": "يشعل",
+                "latin": "ych3el",
+                "mot_id": "a2-21-ch3el",
+                "nature": "verbe",
+                "parties": [
+                  {
+                    "arabe": "ي",
+                    "latin": "y",
+                    "role": "prefixe"
+                  },
+                  {
+                    "arabe": "شعل",
+                    "latin": "ch3el",
+                    "role": "radical"
+                  }
+                ],
+                "glose": "s’allumer, avec « il »",
+                "francais_indices": [
+                  5,
+                  6
+                ]
+              },
+              {
+                "arabe": "و",
+                "latin": "w",
+                "mot_id": "a1-01-w",
+                "nature": "connecteur",
+                "glose": "et",
+                "francais_indices": [
+                  7
+                ]
+              },
+              {
+                "arabe": "فيه",
+                "latin": "fih",
+                "mot_id": "a2-22-fih",
+                "nature": "preposition",
+                "parties": [
+                  {
+                    "arabe": "في",
+                    "latin": "fi",
+                    "nature": "preposition",
+                    "role": "radical"
+                  },
+                  {
+                    "arabe": "ه",
+                    "latin": "h",
+                    "nature": "pronom",
+                    "role": "pronom"
+                  }
+                ],
+                "glose": "dedans ; dans lui",
+                "francais_indices": [
+                  8,
+                  9
+                ]
+              },
+              {
+                "arabe": "شي",
+                "latin": "chi",
+                "mot_id": null,
+                "nature": "article",
+                "glose": "un certain, du",
+                "francais_indices": [
+                  10
+                ]
+              },
+              {
+                "arabe": "صداع",
+                "latin": "Sda3",
+                "mot_id": "a2-21-sda3",
+                "nature": "nom",
+                "glose": "bruit",
+                "francais_indices": [
+                  11
+                ]
+              }
+            ]
+          },
+          "suivant": "examen"
+        },
+        {
+          "phrase": {
+            "arabe": "ما عرفتش.",
+            "latin": "ma 3reftch.",
+            "francais": "Je ne sais pas.",
+            "audio": "a1-10/ecoute-3.mp3",
+            "segments": [
+              {
+                "arabe": "ما عرفتش",
+                "latin": "ma 3reftch",
+                "mot_id": "a1-10-3ref",
+                "nature": "verbe",
+                "glose": "je ne sais pas, je ne connais pas",
+                "francais_indices": [
+                  0,
+                  1,
+                  2,
+                  3
+                ]
+              }
+            ]
+          },
+          "suivant": "fin-courte"
+        }
+      ],
+      "fin": null
+    },
+    {
+      "id": "examen",
+      "personnage": "Le réparateur",
+      "replique": {
+        "arabe": "أه، خاصّنا نبدّلو القطع. بغيتي نصلحو ليك؟",
+        "latin": "ah, 5aSSna nbeddlou l9iTa3. bghiti nSle7ou lik?",
+        "francais": "Ah, il nous faut changer les pièces. Tu veux que je te le répare ?",
+        "audio": null,
+        "segments": [
+          {
+            "arabe": "أه",
+            "latin": "ah",
+            "mot_id": null,
+            "nature": "expression",
+            "glose": "ah",
+            "francais_indices": [
+              0
+            ]
+          },
+          {
+            "arabe": "خاصّنا",
+            "latin": "5aSSna",
+            "mot_id": "a1-16-5assni",
+            "nature": "verbe",
+            "parties": [
+              {
+                "arabe": "خاصّ",
+                "latin": "5aSS",
+                "role": "radical"
+              },
+              {
+                "arabe": "نا",
+                "latin": "na",
+                "nature": "pronom",
+                "role": "pronom"
+              }
+            ],
+            "glose": "il nous faut",
+            "francais_indices": [
+              1,
+              2,
+              3
+            ]
+          },
+          {
+            "arabe": "نبدّلو",
+            "latin": "nbeddlou",
+            "mot_id": "a2-21-beddel",
+            "nature": "verbe",
+            "parties": [
+              {
+                "arabe": "ن",
+                "latin": "n",
+                "role": "prefixe"
+              },
+              {
+                "arabe": "بدّل",
+                "latin": "beddl",
+                "role": "radical"
+              },
+              {
+                "arabe": "و",
+                "latin": "ou",
+                "role": "suffixe"
+              }
+            ],
+            "glose": "changer, avec « nous »",
+            "francais_indices": [
+              4
+            ]
+          },
+          {
+            "arabe": "القطع",
+            "latin": "l9iTa3",
+            "mot_id": "b1-57-9ita3",
+            "nature": "nom",
+            "parties": [
+              {
+                "latin": "l",
+                "arabe": "ال",
+                "role": "article",
+                "nature": "article"
+              },
+              {
+                "latin": "9iTa3",
+                "arabe": "قطع",
+                "role": "radical"
+              }
+            ],
+            "glose": "les pièces",
+            "francais_indices": [
+              5,
+              6
+            ]
+          },
+          {
+            "arabe": "بغيتي",
+            "latin": "bghiti",
+            "mot_id": "a1-03-bgha",
+            "nature": "verbe",
+            "parties": [
+              {
+                "arabe": "بغي",
+                "latin": "bghi",
+                "role": "radical"
+              },
+              {
+                "arabe": "تي",
+                "latin": "ti",
+                "role": "suffixe"
+              }
+            ],
+            "glose": "tu veux",
+            "francais_indices": [
+              7,
+              8
+            ]
+          },
+          {
+            "arabe": "نصلحو",
+            "latin": "nSle7ou",
+            "mot_id": "b1-57-sle7",
+            "nature": "verbe",
+            "parties": [
+              {
+                "latin": "n",
+                "arabe": "ن",
+                "role": "prefixe"
+              },
+              {
+                "latin": "Sle7",
+                "arabe": "صلح",
+                "role": "radical"
+              },
+              {
+                "latin": "ou",
+                "arabe": "و",
+                "role": "pronom",
+                "nature": "pronom"
+              }
+            ],
+            "glose": "le réparer, avec « je »",
+            "francais_indices": [
+              9,
+              10,
+              12,
+              13
+            ]
+          },
+          {
+            "arabe": "ليك",
+            "latin": "lik",
+            "mot_id": "a1-14-liya",
+            "nature": "preposition",
+            "parties": [
+              {
+                "arabe": "ل",
+                "latin": "l",
+                "nature": "preposition",
+                "role": "preposition"
+              },
+              {
+                "arabe": "يك",
+                "latin": "ik",
+                "nature": "pronom",
+                "role": "pronom"
+              }
+            ],
+            "glose": "à toi, te",
+            "francais_indices": [
+              11
+            ]
+          }
+        ]
+      },
+      "choix": [
+        {
+          "phrase": {
+            "arabe": "شحال خاصّ د الفلوس باش يتصلح؟",
+            "latin": "ch7al 5aSS d lflous bach ytSle7?",
+            "francais": "Combien faut-il d’argent pour le faire réparer ?",
+            "audio": null,
+            "segments": [
+              {
+                "arabe": "شحال",
+                "latin": "ch7al",
+                "mot_id": "a1-03-ch7al",
+                "nature": "interrogatif",
+                "glose": "combien",
+                "francais_indices": [
+                  0
+                ]
+              },
+              {
+                "arabe": "خاصّ",
+                "latin": "5aSS",
+                "mot_id": null,
+                "nature": "adjectif",
+                "glose": "privé",
+                "francais_indices": [
+                  1
+                ]
+              },
+              {
+                "arabe": "د",
+                "latin": "d",
+                "mot_id": "a1-02-dyal",
+                "nature": "preposition",
+                "glose": "de : forme courte de dyal",
+                "francais_indices": [
+                  2
+                ]
+              },
+              {
+                "arabe": "الفلوس",
+                "latin": "lflous",
+                "mot_id": "a1-03-flous",
+                "nature": "nom",
+                "parties": [
+                  {
+                    "arabe": "ال",
+                    "latin": "l",
+                    "role": "article"
+                  },
+                  {
+                    "arabe": "فلوس",
+                    "latin": "flous",
+                    "role": "radical"
+                  }
+                ],
+                "glose": "l’argent",
+                "francais_indices": [
+                  3
+                ]
+              },
+              {
+                "arabe": "باش",
+                "latin": "bach",
+                "mot_id": "a2-20-bach",
+                "nature": "connecteur",
+                "glose": "pour, afin de",
+                "francais_indices": [
+                  4
+                ]
+              },
+              {
+                "arabe": "يتصلح",
+                "latin": "ytSle7",
+                "mot_id": "b1-57-sle7",
+                "nature": "verbe",
+                "parties": [
+                  {
+                    "latin": "y",
+                    "arabe": "ي",
+                    "role": "prefixe"
+                  },
+                  {
+                    "latin": "tSle7",
+                    "arabe": "تصلح",
+                    "role": "radical"
+                  }
+                ],
+                "glose": "être réparé",
+                "francais_indices": [
+                  5,
+                  6,
+                  7
+                ]
+              }
+            ]
+          },
+          "suivant": "prix"
+        },
+        {
+          "phrase": {
+            "arabe": "إيه، صلحو!",
+            "latin": "iyeh, Sle7ou!",
+            "francais": "Oui, répare-le !",
+            "audio": null,
+            "segments": [
+              {
+                "arabe": "إيه",
+                "latin": "iyeh",
+                "mot_id": "a1-01-iyeh",
+                "nature": "expression",
+                "glose": "oui",
+                "francais_indices": [
+                  0
+                ]
+              },
+              {
+                "arabe": "صلحو",
+                "latin": "Sle7ou",
+                "mot_id": "b1-57-sle7",
+                "nature": "verbe",
+                "parties": [
+                  {
+                    "latin": "Sle7",
+                    "arabe": "صلح",
+                    "role": "radical"
+                  },
+                  {
+                    "latin": "ou",
+                    "arabe": "و",
+                    "role": "pronom",
+                    "nature": "pronom"
+                  }
+                ],
+                "glose": "répare-le, il l’a réparé",
+                "francais_indices": [
+                  1
+                ]
+              }
+            ]
+          },
+          "suivant": "surprise"
+        }
+      ],
+      "fin": null
+    },
+    {
+      "id": "surprise",
+      "personnage": "Le réparateur",
+      "replique": {
+        "arabe": "واخا. ولكن ردّ بالك، الإصلاح ب ألف درهم.",
+        "latin": "wa5a. walakin redd balek, l2iSla7 b alf derhem.",
+        "francais": "D’accord. Mais attention, la réparation est à mille dirhams.",
+        "audio": null,
+        "segments": [
+          {
+            "arabe": "واخا",
+            "latin": "wa5a",
+            "mot_id": "a1-03-wa5a",
+            "nature": "expression",
+            "glose": "d’accord",
+            "francais_indices": [
+              0,
+              1
+            ]
+          },
+          {
+            "arabe": "ولكن",
+            "latin": "walakin",
+            "mot_id": "a1-02-walakin",
+            "nature": "connecteur",
+            "glose": "mais",
+            "francais_indices": [
+              2
+            ]
+          },
+          {
+            "arabe": "ردّ بالك",
+            "latin": "redd balek",
+            "mot_id": "a2-23-redd-lbal",
+            "nature": "expression",
+            "glose": "fais attention",
+            "francais_indices": [
+              3
+            ]
+          },
+          {
+            "arabe": "الإصلاح",
+            "latin": "l2iSla7",
+            "mot_id": "b1-57-2isla7",
+            "nature": "nom",
+            "parties": [
+              {
+                "latin": "l",
+                "arabe": "ال",
+                "role": "article",
+                "nature": "article"
+              },
+              {
+                "latin": "2iSla7",
+                "arabe": "إصلاح",
+                "role": "radical"
+              }
+            ],
+            "glose": "la réparation",
+            "francais_indices": [
+              4,
+              5
+            ]
+          },
+          {
+            "arabe": "ب",
+            "latin": "b",
+            "mot_id": null,
+            "nature": "preposition",
+            "glose": "avec, de",
+            "francais_indices": [
+              6,
+              7
+            ]
+          },
+          {
+            "arabe": "ألف",
+            "latin": "alf",
+            "mot_id": "b1-45-alf",
+            "nature": "nombre",
+            "glose": "mille",
+            "francais_indices": [
+              8
+            ]
+          },
+          {
+            "arabe": "درهم",
+            "latin": "derhem",
+            "mot_id": "a1-03-derhem",
+            "nature": "nom",
+            "glose": "dirham",
+            "francais_indices": [
+              9
+            ]
+          }
+        ]
+      },
+      "choix": [
+        {
+          "phrase": {
+            "arabe": "بزاف! ڭول ليا شحال الوقت، عاد نشوف.",
+            "latin": "bezzaf! goul liya ch7al lwe9t, 3ad nchouf.",
+            "francais": "C’est trop ! Dis-moi combien de temps, et ensuite je verrai.",
+            "audio": null,
+            "segments": [
+              {
+                "arabe": "بزاف",
+                "latin": "bezzaf",
+                "mot_id": "a1-03-bezzaf",
+                "nature": "adverbe",
+                "glose": "beaucoup, très",
+                "francais_indices": [
+                  0,
+                  1,
+                  2
+                ]
+              },
+              {
+                "arabe": "ڭول",
+                "latin": "goul",
+                "mot_id": "a1-14-goul",
+                "nature": "verbe",
+                "glose": "dis",
+                "francais_indices": [
+                  3
+                ]
+              },
+              {
+                "arabe": "ليا",
+                "latin": "liya",
+                "mot_id": "a1-14-liya",
+                "nature": "preposition",
+                "parties": [
+                  {
+                    "arabe": "ل",
+                    "latin": "l",
+                    "nature": "preposition",
+                    "role": "preposition"
+                  },
+                  {
+                    "arabe": "يا",
+                    "latin": "iya",
+                    "nature": "pronom",
+                    "role": "pronom"
+                  }
+                ],
+                "glose": "à moi, me",
+                "francais_indices": [
+                  3
+                ]
+              },
+              {
+                "arabe": "شحال",
+                "latin": "ch7al",
+                "mot_id": "a1-03-ch7al",
+                "nature": "interrogatif",
+                "glose": "combien",
+                "francais_indices": [
+                  4,
+                  5
+                ]
+              },
+              {
+                "arabe": "الوقت",
+                "latin": "lwe9t",
+                "mot_id": "a1-12-we9t",
+                "nature": "nom",
+                "parties": [
+                  {
+                    "arabe": "ال",
+                    "latin": "l",
+                    "role": "article"
+                  },
+                  {
+                    "arabe": "وقت",
+                    "latin": "we9t",
+                    "role": "radical"
+                  }
+                ],
+                "glose": "le temps",
+                "francais_indices": [
+                  6
+                ]
+              },
+              {
+                "arabe": "عاد",
+                "latin": "3ad",
+                "mot_id": null,
+                "nature": "adverbe",
+                "glose": "à peine, juste",
+                "francais_indices": [
+                  7,
+                  8
+                ]
+              },
+              {
+                "arabe": "نشوف",
+                "latin": "nchouf",
+                "mot_id": "a1-02-chaf",
+                "nature": "verbe",
+                "parties": [
+                  {
+                    "arabe": "ن",
+                    "latin": "n",
+                    "role": "prefixe"
+                  },
+                  {
+                    "arabe": "شوف",
+                    "latin": "chouf",
+                    "role": "radical"
+                  }
+                ],
+                "glose": "voir, avec « je »",
+                "francais_indices": [
+                  9,
+                  10
+                ]
+              }
+            ]
+          },
+          "suivant": "temps"
+        },
+        {
+          "phrase": {
+            "arabe": "عندك الحقّ، صافي.",
+            "latin": "3endek l7e99, Safi.",
+            "francais": "Tu as raison, d’accord.",
+            "audio": null,
+            "segments": [
+              {
+                "arabe": "عندك الحقّ",
+                "latin": "3endek l7e99",
+                "mot_id": "a2-35-3endek-l7e99",
+                "nature": "expression",
+                "glose": "tu as raison",
+                "francais_indices": [
+                  0,
+                  1,
+                  2
+                ]
+              },
+              {
+                "arabe": "صافي",
+                "latin": "Safi",
+                "mot_id": "a1-04-safi",
+                "nature": "expression",
+                "glose": "c’est bon, d’accord",
+                "francais_indices": [
+                  3,
+                  4
+                ]
+              }
+            ]
+          },
+          "suivant": "fin-courte"
+        }
+      ],
+      "fin": null
+    },
+    {
+      "id": "prix",
+      "personnage": "Le réparateur",
+      "replique": {
+        "arabe": "غادي نصلحو ليك ب خمس مية درهم.",
+        "latin": "ghadi nSle7ou lik b 5ems mya derhem.",
+        "francais": "Je vais te le réparer pour cinq cents dirhams.",
+        "audio": null,
+        "segments": [
+          {
+            "arabe": "غادي نصلحو",
+            "latin": "ghadi nSle7ou",
+            "mot_id": "b1-57-sle7",
+            "nature": "verbe",
+            "glose": "je vais le réparer",
+            "francais_indices": [
+              0,
+              1,
+              3,
+              4
+            ]
+          },
+          {
+            "arabe": "ليك",
+            "latin": "lik",
+            "mot_id": "a1-14-liya",
+            "nature": "preposition",
+            "parties": [
+              {
+                "arabe": "ل",
+                "latin": "l",
+                "nature": "preposition",
+                "role": "preposition"
+              },
+              {
+                "arabe": "يك",
+                "latin": "ik",
+                "nature": "pronom",
+                "role": "pronom"
+              }
+            ],
+            "glose": "à toi, te",
+            "francais_indices": [
+              2
+            ]
+          },
+          {
+            "arabe": "ب",
+            "latin": "b",
+            "mot_id": null,
+            "nature": "preposition",
+            "glose": "avec, de",
+            "francais_indices": [
+              5
+            ]
+          },
+          {
+            "arabe": "خمس مية",
+            "latin": "5ems mya",
+            "mot_id": null,
+            "nature": "nombre",
+            "glose": "cinq cents",
+            "francais_indices": [
+              6,
+              7
+            ]
+          },
+          {
+            "arabe": "درهم",
+            "latin": "derhem",
+            "mot_id": "a1-03-derhem",
+            "nature": "nom",
+            "glose": "dirham",
+            "francais_indices": [
+              8
+            ]
+          }
+        ]
+      },
+      "choix": [
+        {
+          "phrase": {
+            "arabe": "و شحال خاصّك د الوقت باش تصلحو؟",
+            "latin": "w ch7al 5aSSek d lwe9t bach tSle7ou?",
+            "francais": "Et combien te faut-il de temps pour le réparer ?",
+            "audio": null,
+            "segments": [
+              {
+                "arabe": "و",
+                "latin": "w",
+                "mot_id": "a1-01-w",
+                "nature": "connecteur",
+                "glose": "et",
+                "francais_indices": [
+                  0
+                ]
+              },
+              {
+                "arabe": "شحال",
+                "latin": "ch7al",
+                "mot_id": "a1-03-ch7al",
+                "nature": "interrogatif",
+                "glose": "combien",
+                "francais_indices": [
+                  1
+                ]
+              },
+              {
+                "arabe": "خاصّك",
+                "latin": "5aSSek",
+                "mot_id": "a1-16-5assni",
+                "nature": "verbe",
+                "parties": [
+                  {
+                    "arabe": "خاصّ",
+                    "latin": "5aSS",
+                    "role": "radical"
+                  },
+                  {
+                    "arabe": "ك",
+                    "latin": "ek",
+                    "nature": "pronom",
+                    "role": "pronom"
+                  }
+                ],
+                "glose": "il te faut : tu dois",
+                "francais_indices": [
+                  2,
+                  3
+                ]
+              },
+              {
+                "arabe": "د",
+                "latin": "d",
+                "mot_id": "a1-02-dyal",
+                "nature": "preposition",
+                "glose": "de : forme courte de dyal",
+                "francais_indices": [
+                  4
+                ]
+              },
+              {
+                "arabe": "الوقت",
+                "latin": "lwe9t",
+                "mot_id": "a1-12-we9t",
+                "nature": "nom",
+                "parties": [
+                  {
+                    "arabe": "ال",
+                    "latin": "l",
+                    "role": "article"
+                  },
+                  {
+                    "arabe": "وقت",
+                    "latin": "we9t",
+                    "role": "radical"
+                  }
+                ],
+                "glose": "le temps",
+                "francais_indices": [
+                  5
+                ]
+              },
+              {
+                "arabe": "باش",
+                "latin": "bach",
+                "mot_id": "a2-20-bach",
+                "nature": "connecteur",
+                "glose": "pour, afin de",
+                "francais_indices": [
+                  6
+                ]
+              },
+              {
+                "arabe": "تصلحو",
+                "latin": "tSle7ou",
+                "mot_id": "b1-57-sle7",
+                "nature": "verbe",
+                "parties": [
+                  {
+                    "latin": "t",
+                    "arabe": "ت",
+                    "role": "prefixe"
+                  },
+                  {
+                    "latin": "Sle7",
+                    "arabe": "صلح",
+                    "role": "radical"
+                  },
+                  {
+                    "latin": "ou",
+                    "arabe": "و",
+                    "role": "pronom",
+                    "nature": "pronom"
+                  }
+                ],
+                "glose": "le réparer, avec « tu »",
+                "francais_indices": [
+                  7,
+                  8
+                ]
+              }
+            ]
+          },
+          "suivant": "temps"
+        },
+        {
+          "phrase": {
+            "arabe": "غالي! غادي نشري واحد جديد.",
+            "latin": "ghali! ghadi nchri wa7ed jdid.",
+            "francais": "C’est cher ! Je vais en acheter un neuf.",
+            "audio": null,
+            "segments": [
+              {
+                "arabe": "غالي",
+                "latin": "ghali",
+                "mot_id": "a1-04-ghali",
+                "nature": "adjectif",
+                "glose": "cher",
+                "francais_indices": [
+                  0,
+                  1,
+                  2
+                ]
+              },
+              {
+                "arabe": "غادي نشري",
+                "latin": "ghadi nchri",
+                "mot_id": "a1-04-chra",
+                "nature": "verbe",
+                "glose": "acheter, futur, avec « je »",
+                "francais_indices": [
+                  3,
+                  4,
+                  5,
+                  6
+                ]
+              },
+              {
+                "arabe": "واحد",
+                "latin": "wa7ed",
+                "mot_id": "a1-14-wa7ed",
+                "nature": "nombre",
+                "glose": "un",
+                "francais_indices": [
+                  7
+                ]
+              },
+              {
+                "arabe": "جديد",
+                "latin": "jdid",
+                "mot_id": "a1-07-jdid",
+                "nature": "adjectif",
+                "glose": "neuf, nouveau",
+                "francais_indices": [
+                  8
+                ]
+              }
+            ]
+          },
+          "suivant": "fin-courte"
+        }
+      ],
+      "fin": null
+    },
+    {
+      "id": "temps",
+      "personnage": "Le réparateur",
+      "replique": {
+        "arabe": "خاصّني يوماين. نهار الخميس يكون واجد.",
+        "latin": "5aSSni youmayn. nhar l5mis ykoun wajed.",
+        "francais": "Il me faut deux jours. Jeudi, il sera prêt.",
+        "audio": null,
+        "segments": [
+          {
+            "arabe": "خاصّني",
+            "latin": "5aSSni",
+            "mot_id": "a1-16-5assni",
+            "nature": "verbe",
+            "parties": [
+              {
+                "arabe": "خاصّ",
+                "latin": "5aSS",
+                "role": "radical"
+              },
+              {
+                "arabe": "ني",
+                "latin": "ni",
+                "nature": "pronom",
+                "role": "pronom"
+              }
+            ],
+            "glose": "il me faut : je dois",
+            "francais_indices": [
+              0,
+              1,
+              2
+            ]
+          },
+          {
+            "arabe": "يوماين",
+            "latin": "youmayn",
+            "mot_id": "a2-23-youmayn",
+            "nature": "nombre",
+            "glose": "deux jours",
+            "francais_indices": [
+              3,
+              4
+            ]
+          },
+          {
+            "arabe": "نهار",
+            "latin": "nhar",
+            "mot_id": "a1-06-nhar",
+            "nature": "nom",
+            "glose": "jour",
+            "francais_indices": [
+              5
+            ]
+          },
+          {
+            "arabe": "الخميس",
+            "latin": "l5mis",
+            "mot_id": "a1-06-5mis",
+            "nature": "nom",
+            "parties": [
+              {
+                "arabe": "ال",
+                "latin": "l",
+                "role": "article"
+              },
+              {
+                "arabe": "خميس",
+                "latin": "5mis",
+                "role": "radical"
+              }
+            ],
+            "glose": "jeudi",
+            "francais_indices": [
+              5
+            ]
+          },
+          {
+            "arabe": "يكون",
+            "latin": "ykoun",
+            "mot_id": "a1-02-kan",
+            "nature": "verbe",
+            "glose": "être, avec « il »",
+            "francais_indices": [
+              6,
+              7
+            ]
+          },
+          {
+            "arabe": "واجد",
+            "latin": "wajed",
+            "mot_id": "a1-08-wajed",
+            "nature": "adjectif",
+            "glose": "prêt",
+            "francais_indices": [
+              8
+            ]
+          }
+        ]
+      },
+      "choix": [
+        {
+          "phrase": {
+            "arabe": "مزيان. غادي نرجع نهار الخميس، شكرا!",
+            "latin": "mezyan. ghadi nrje3 nhar l5mis, choukran!",
+            "francais": "Bien. Je reviendrai jeudi, merci !",
+            "audio": null,
+            "segments": [
+              {
+                "arabe": "مزيان",
+                "latin": "mezyan",
+                "mot_id": "a1-01-mezyan",
+                "nature": "adverbe",
+                "glose": "bien",
+                "francais_indices": [
+                  0
+                ]
+              },
+              {
+                "arabe": "غادي نرجع",
+                "latin": "ghadi nrje3",
+                "mot_id": "a2-18-rje3",
+                "nature": "verbe",
+                "glose": "je vais rentrer",
+                "francais_indices": [
+                  1,
+                  2
+                ]
+              },
+              {
+                "arabe": "نهار",
+                "latin": "nhar",
+                "mot_id": "a1-06-nhar",
+                "nature": "nom",
+                "glose": "jour",
+                "francais_indices": [
+                  3
+                ]
+              },
+              {
+                "arabe": "الخميس",
+                "latin": "l5mis",
+                "mot_id": "a1-06-5mis",
+                "nature": "nom",
+                "parties": [
+                  {
+                    "arabe": "ال",
+                    "latin": "l",
+                    "role": "article"
+                  },
+                  {
+                    "arabe": "خميس",
+                    "latin": "5mis",
+                    "role": "radical"
+                  }
+                ],
+                "glose": "jeudi",
+                "francais_indices": [
+                  3
+                ]
+              },
+              {
+                "arabe": "شكرا",
+                "latin": "choukran",
+                "mot_id": "a1-01-choukran",
+                "nature": "expression",
+                "glose": "merci",
+                "francais_indices": [
+                  4
+                ]
+              }
+            ]
+          },
+          "suivant": "fin-ok"
+        },
+        {
+          "phrase": {
+            "arabe": "واخا، عيّط ليا ملّي يكون واجد.",
+            "latin": "wa5a, 3eyyeT liya melli ykoun wajed.",
+            "francais": "D’accord, appelle-moi quand il sera prêt.",
+            "audio": null,
+            "segments": [
+              {
+                "arabe": "واخا",
+                "latin": "wa5a",
+                "mot_id": "a1-03-wa5a",
+                "nature": "expression",
+                "glose": "d’accord",
+                "francais_indices": [
+                  0,
+                  1
+                ]
+              },
+              {
+                "arabe": "عيّط",
+                "latin": "3eyyeT",
+                "mot_id": "a1-14-3eyyet",
+                "nature": "verbe",
+                "glose": "appeler, ordre, avec « tu »",
+                "francais_indices": [
+                  2
+                ]
+              },
+              {
+                "arabe": "ليا",
+                "latin": "liya",
+                "mot_id": "a1-14-liya",
+                "nature": "preposition",
+                "parties": [
+                  {
+                    "arabe": "ل",
+                    "latin": "l",
+                    "nature": "preposition",
+                    "role": "preposition"
+                  },
+                  {
+                    "arabe": "يا",
+                    "latin": "iya",
+                    "nature": "pronom",
+                    "role": "pronom"
+                  }
+                ],
+                "glose": "à moi, me",
+                "francais_indices": [
+                  2
+                ]
+              },
+              {
+                "arabe": "ملّي",
+                "latin": "melli",
+                "mot_id": "a2-26-melli",
+                "nature": "connecteur",
+                "glose": "quand, une fois que",
+                "francais_indices": [
+                  3
+                ]
+              },
+              {
+                "arabe": "يكون",
+                "latin": "ykoun",
+                "mot_id": "a1-02-kan",
+                "nature": "verbe",
+                "glose": "être, avec « il »",
+                "francais_indices": [
+                  4,
+                  5
+                ]
+              },
+              {
+                "arabe": "واجد",
+                "latin": "wajed",
+                "mot_id": "a1-08-wajed",
+                "nature": "adjectif",
+                "glose": "prêt",
+                "francais_indices": [
+                  6
+                ]
+              }
+            ]
+          },
+          "suivant": "fin-ok"
+        }
+      ],
+      "fin": null
+    },
+    {
+      "id": "fin-ok",
+      "personnage": "Le réparateur",
+      "replique": {
+        "arabe": "مرحبا بيك! و ما تخافش، غادي يرجع مريڭل!",
+        "latin": "mer7ba bik! w ma t5afch, ghadi yrje3 mriggel!",
+        "francais": "Avec plaisir ! Et n’aie pas peur, il va revenir nickel !",
+        "audio": null,
+        "segments": [
+          {
+            "arabe": "مرحبا بيك",
+            "latin": "mer7ba bik",
+            "mot_id": "a1-16-mer7ba-bik",
+            "nature": "expression",
+            "glose": "bienvenue à toi",
+            "francais_indices": [
+              0,
+              1
+            ]
+          },
+          {
+            "arabe": "و",
+            "latin": "w",
+            "mot_id": "a1-01-w",
+            "nature": "connecteur",
+            "glose": "et",
+            "francais_indices": [
+              2
+            ]
+          },
+          {
+            "arabe": "ما تخافش",
+            "latin": "ma t5afch",
+            "mot_id": "a2-18-5eft",
+            "nature": "verbe",
+            "glose": "n’aie pas peur",
+            "francais_indices": [
+              3,
+              4,
+              5,
+              6
+            ]
+          },
+          {
+            "arabe": "غادي يرجع",
+            "latin": "ghadi yrje3",
+            "mot_id": "a2-18-rje3",
+            "nature": "verbe",
+            "glose": "il va rentrer",
+            "francais_indices": [
+              7,
+              8,
+              9
+            ]
+          },
+          {
+            "arabe": "مريڭل",
+            "latin": "mriggel",
+            "mot_id": "b1-57-mriggel",
+            "nature": "adjectif",
+            "glose": "nickel, bien réglé",
+            "francais_indices": [
+              10
+            ]
+          }
+        ]
+      },
+      "choix": [],
+      "fin": {
+        "type": "reussie",
+        "explication": "Tu as décrit la panne, demandé le prix et le temps, et tu sais quand revenir. Rien ne te surprendra."
+      }
+    },
+    {
+      "id": "fin-courte",
+      "personnage": "Le réparateur",
+      "replique": {
+        "arabe": "واخا، كيف بغيتي.",
+        "latin": "wa5a, kif bghiti.",
+        "francais": "D’accord, comme tu veux.",
+        "audio": null,
+        "segments": [
+          {
+            "arabe": "واخا",
+            "latin": "wa5a",
+            "mot_id": "a1-03-wa5a",
+            "nature": "expression",
+            "glose": "d’accord",
+            "francais_indices": [
+              0,
+              1
+            ]
+          },
+          {
+            "arabe": "كيف",
+            "latin": "kif",
+            "mot_id": null,
+            "nature": "interrogatif",
+            "glose": "comment",
+            "francais_indices": [
+              2
+            ]
+          },
+          {
+            "arabe": "بغيتي",
+            "latin": "bghiti",
+            "mot_id": "a1-03-bgha",
+            "nature": "verbe",
+            "parties": [
+              {
+                "arabe": "بغي",
+                "latin": "bghi",
+                "role": "radical"
+              },
+              {
+                "arabe": "تي",
+                "latin": "ti",
+                "role": "suffixe"
+              }
+            ],
+            "glose": "tu veux",
+            "francais_indices": [
+              3,
+              4
+            ]
+          }
+        ]
+      },
+      "choix": [],
+      "fin": {
+        "type": "maladroite",
+        "explication": "L’affaire s’arrête là. Essaie : ma bghach ych3el, puis ch7al 5aSS d lflous, et ch7al 5aSSek d lwe9t."
+      }
+    }
+  ],
+  "source": {
+    "type": "modele",
+    "ref": null
+  },
+  "doute": null,
+  "review_status": "a_relire"
+}
