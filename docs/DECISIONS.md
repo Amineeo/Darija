@@ -669,6 +669,21 @@ Plan accepté par l'utilisateur le 27 décembre 2026.
 | Dialogue et situation 58 sans « les gens se pressent tout le temps » | comparer sans généraliser à un pays |
 | Écoutes 420, 2973, 2627 et 864 retirées | tournure peu sûre, phrase obscure hors contexte, ou moqueuse |
 
+## Unités B1 59 et 60
+
+Écrites sans plan préalable, à la demande de l'utilisateur.
+
+| Décision | Raison |
+|---|---|
+| Six notions ajoutées à `content/grammaire.json` : depuis que, manquer à quelqu'un, ne pas savoir si ; celui qui, fais ceci et tu auras cela, placer un proverbe | chaque unité enseigne trois notions |
+| `sni` (« signe ») retiré avant publication, remplacé par `3chir` | doublon de `a2-27-nsini` |
+| `tkerfeS` marqué familier, avec le sens de `tkerfeS 3la` + personne | « maltraiter » : risque de malentendu |
+| Un proverbe est un seul mot-expression dans les exemples et les écoutes, découpé mot à mot dans les fiches | on l'apprend entier, puis on en comprend la construction |
+| Dans la fiche, le dernier mot d'un proverbe renvoie à la carte du proverbe | le même enregistrement sert aux deux, et le mot reste audible |
+| `smen` traduit « smen », et non « beurre » | le beurre ordinaire se dit `zebda` |
+| `koun sbe3 w koulni` écarté | sens incertain |
+| `me3za walaw Taret` enseigné ; l'ordre inverse de l'enregistrement est signalé dans la note | DODa atteste les deux |
+
 ## « Mon cahier » par unité
 
 | Décision | Raison |

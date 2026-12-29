@@ -1791,8 +1791,8 @@
         "review_status": "a_relire"
       },
       {
-        "arabe": "قنية عضّات كريم ف صبع!",
-        "latin": "9niya 3eDDat karim f Sbe3!",
+        "arabe": "قنية عضّات كريم ف صبعو!",
+        "latin": "9niya 3eDDat karim f Seb3ou!",
         "francais": "Un lapin a mordu Karim au doigt !",
         "audio": null,
         "segments": [
@@ -1839,11 +1839,24 @@
             ]
           },
           {
-            "arabe": "صبع",
-            "latin": "Sbe3",
+            "arabe": "صبعو",
+            "latin": "Seb3ou",
             "mot_id": "a1-09-sbe3",
             "nature": "nom",
-            "glose": "doigt",
+            "parties": [
+              {
+                "arabe": "صبع",
+                "latin": "Seb3",
+                "role": "radical"
+              },
+              {
+                "arabe": "و",
+                "latin": "ou",
+                "nature": "pronom",
+                "role": "pronom"
+              }
+            ],
+            "glose": "son doigt",
             "francais_indices": [
               6
             ]
@@ -2226,7 +2239,7 @@
       "type": "doda",
       "ref": "sentences.csv:8698"
     },
-    "doute": "La source donne 3eDDou, kan3eD et kay3eD ; les autres formes suivent le modèle de chedd. À ne pas confondre avec 3add, « compter ».",
+    "doute": "La source donne 3eDDou, kan3eD et kay3eD ; les autres formes suivent le modèle de chedd. Attention : 3eDDou a deux sens, « ils ont mordu » et « il l’a mordu » ; la phrase le précise.",
     "review_status": "a_relire"
   },
   {

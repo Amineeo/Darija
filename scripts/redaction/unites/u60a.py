@@ -22,8 +22,8 @@ l3in_baSira_w_lyedd_9Sira ; العين بصيرة و اليدّ قصيرة ; exp
 fiha_inna ; فيها إنّ ; expression ; fiha-inna ; - ; il y a anguille sous roche
 smen_w_3sel ; سمن و عسل ; expression ; smen-w-3sel ; - ; en parfaite entente
 sedd_tl9a_ma_t7ell ; سدّ تلقا ما تحلّ ; expression ; sedd-tl9a ; - ; mets de côté, tu en auras plus tard
-me3za_walaw_Taret ; معزة ولاو طارت ; expression ; walaw-taret ; - ; quelle tête de mule !
-walaw_Taret_me3za ; ولاو طارت معزة ; expression ; walaw-taret ; - ; quelle tête de mule !
+me3za_walaw_Taret ; معزة ولو طارت ; expression ; walaw-taret ; - ; quelle tête de mule !
+walaw_Taret_me3za ; ولو طارت معزة ; expression ; walaw-taret ; - ; quelle tête de mule !
 9eTra_b_9eTra_kay7mel_lwad ; قطرة بقطرة كيحمل الواد ; expression ; 9etra-b-9etra ; - ; petit à petit, l’oiseau fait son nid
 kayde99_w_ygoul_chkoun ; كيدقّ و يڭول شكون ; expression ; kayde99-w-ygoul ; - ; il fait l’innocent
 lfya9_bekri_b_dheb_mechri ; الفياق بكري بدهب مشري ; expression ; lfya9-bekri ; - ; se lever tôt vaut de l’or
@@ -75,10 +75,11 @@ katgoulha ; كتڭولها ; verbe ; b1-38-gal ; kat.كت.p+goul.ڭول.r+ha.ه�
 ynsa ; ينسا ; verbe ; a2-35-nsa ; y.ي.p+nsa.نسا.r ; oublier, avec « il »
 chrebtou ; شربتو ; verbe ; a1-03-chreb ; chreb.شرب.r+t.ت.s+ou.و.o ; je l’ai bu
 7eTTiti ; حطّيتي ; verbe ; a2-24-7ett ; 7eTTi.حطّي.r+ti.تي.s ; tu as mis
-SSebbaT ; الصبّاط ; nom ; a1-11-sebbat ; S.ال.a+SebbaT.صبّاط.r ; les chaussures
+klani ; كلاني ; verbe ; a1-04-kla ; kla.كلا.r+ni.ني.o ; il m’a mangé, il m’a mordu
+lma3na ; المعنى ; nom ; - ; - ; le sens
 jra ; جرا ; verbe ; a1-12-kanjri ; - ; il a couru
 jartou ; جارتو ; nom ; a1-07-jar ; jart.جارت.r+ou.و.o ; sa voisine
-smen ; سمن ; nom ; - ; - ; beurre salé
+smen ; سمن ; nom ; - ; - ; smen (beurre conservé)
 3sel ; عسل ; nom ; a1-08-3sel ; - ; miel
 zrebt ; زربت ; verbe ; b1-40-zreb ; zreb.زرب.r+t.ت.s ; je me suis pressé
 chrih ; شريه ; verbe ; a1-04-chra ; chri.شري.r+h.ه.o ; achète-le
@@ -90,10 +91,10 @@ ma_l9ina ; ما لقينا ; verbe ; a2-22-l9a ; - ; nous n’avons trouvé
 kayjaweb ; كيجاوب ; verbe ; b1-44-jaweb ; kay.كي.p+jaweb.جاوب.r ; il répond
 7lima ; حليمة ; nom ; - ; - ; Halima
 ''')
-u.verbe('3edd','3eDD','عضّ',['mordre'],('b1-45-argent',1,0),([('chedd','3eDD')],[('شدّ','عضّ')]),conj(['mords','mords','mord','mordons','mordez','mordent'],'mordu','mordre'),'double','sentences.csv:8698','La source donne 3eDDou, kan3eD et kay3eD ; les autres formes suivent le modèle de chedd. À ne pas confondre avec 3add, « compter ».',[
+u.verbe('3edd','3eDD','عضّ',['mordre'],('b1-45-argent',1,0),([('chedd','3eDD')],[('شدّ','عضّ')]),conj(['mords','mords','mord','mordons','mordez','mordent'],'mordu','mordre'),'double','sentences.csv:8698','La source donne 3eDDou, kan3eD et kay3eD ; les autres formes suivent le modèle de chedd. Attention : 3eDDou a deux sens, « ils ont mordu » et « il l’a mordu » ; la phrase le précise.',[
  "lkelb 3eDD ljar. || Le chien| a mordu| le voisin.",
  "ma_t5afch, ma_kay3eDDch! || N’aie pas peur,| il ne mord pas !",
- "9niya 3eDDat karim f Sbe3! || Un lapin| a mordu| Karim| au| doigt !",
+ "9niya 3eDDat karim f Seb3ou! || Un lapin| a mordu| Karim| au| doigt !",
  "3eDDit f teffa7a. || J’ai mordu| dans| une pomme.",
  "wach lklab dyalek kay3eDDou? || Est-ce que|2 tes |1chiens| mordent ?",
  "l7nech kay3eDD ghir ila 5af. || Le serpent| ne mord| que| s’| il a peur.",
