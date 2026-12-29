@@ -134,7 +134,7 @@ TToumoubilti ; الطوموبيلتي ; nom ; a1-16-tomobil ; - ; ma voiture
 ''')
 import re
 def el(g): return lambda t,p,pol: re.sub(r'\b(j|n)e (?=[aeéèiou])',r'\1’',g(t,p,pol))
-u.verbe('sle7','Sle7','صلح',['réparer'],('a2-33-administration',1,0),([('dfe3','Sle7'),('def3','Sel7')],[('دفع','صلح')]),conj(['répare','répares','répare','réparons','réparez','réparent'],'réparé','réparer'),'regulier','x-tra/shorts.csv','On entend aussi Selle7, de même sens. « Être réparé » : tSle7, kaytSle7.',[
+u.verbe('sle7','Sle7','صلح',['réparer'],('a2-33-administration',1,0),([('dfe3','Sle7'),('def3','Sel7')],[('دفع','صلح')]),conj(['répare','répares','répare','réparons','réparez','réparent'],'réparé','réparer'),'regulier','x-tra/shorts.csv:16911','On entend aussi Selle7, de même sens. « Être réparé » : tSle7, kaytSle7.',[
  "Sle7t lmouTour lbare7. || J’ai réparé| la moto| hier.",
  "wach t9der tSle7 liya had lkoursi? || Est-ce que| tu peux|3 me |2réparer| cette| chaise ?",
  "7mida kaySle7 koulchi! || Hmida| répare| tout !",

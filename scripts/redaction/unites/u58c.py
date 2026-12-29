@@ -1,0 +1,108 @@
+from u58b import *
+F=u.fiche
+F('meme-different',["Pareil : nefs, puis le nom avec l’article. nefs l7aja, « la même chose » ; f nefs l7ouma, « dans le même quartier ».","Différent : me5talef 3la, « différent de ». Il s’accorde : me5talfa (elle), me5talfin (ils). l7ayat hna me5talfa 3la fransa.","Entre les deux : kaychbeh l…, « il ressemble à ». katchbeh l mdinti, « elle ressemble à ma ville »."],
+ "l7ayat hna me5talfa 3la fransa. || La vie| ici| est différente| de| la France.",
+ "« Différent de » se dit avec 3la, mot à mot « sur ». Et nefs ne change pas : « le même », « la même », « les mêmes ».",[
+ "l7ayat hna me5talfa 3la fransa. || La vie| ici| est différente| de| la France.",
+ "machi nefs l7aja! || Ce n’est pas| la même| chose !",
+ "had lmdina katchbeh l mdinti. || Cette| ville| ressemble| à| ma ville.",
+ "saknin f nefs l7ouma. || Nous habitons| dans| le même| quartier.",
+ "lmakla me5talfa, walakin nnas b7al_b7al. || La cuisine| est différente,| mais| les gens| sont pareils.",
+ "nefs l5edma, nefs SSalir. || Le même| travail,| le même| salaire.",
+ "jouj bouldan me5talfin bezzaf. || Deux| pays|3 très |2différents.",
+ "3endna nefs lmabadi2. || Nous avons| les mêmes| principes.",
+ "TTa9s hna me5talef 3la lyoun. || Le climat| ici| est différent| de| Lyon.",
+ "had lbinaya ma_katchbehch l ddyour l9dam. || Cet| immeuble| ne ressemble pas| aux|4 maisons| anciennes.",
+ "wach chefti chi fer9? la, nefs l7aja. || Est-ce que| tu as vu| une| différence ?| Non,| la même| chose.",
+ "kanfi9 f nefs lwe9t koul_nhar. || Je me réveille| à| la même| heure| chaque jour."],
+ "l7ayat hna me5talfa men fransa. || La vie| ici| est différente| de| la France.","En darija, « différent de » se construit avec 3la.",
+ "b7al b7al, « pareil », se dit tout seul, sans rien après : lmakla b7al b7al.",[
+ ('vocabulaire',"me5talfa men fransa","« De » se dit ici 3la : me5talfa 3la fransa."),
+ ('accord',"l7ayat me5talef","l7ayat est féminin : me5talfa."),
+ ('accord',"nefs 7aja","Le nom garde l’article : nefs l7aja.")])
+F('opposer',["Pour opposer deux lieux ou deux personnes : la première phrase, puis amma et le second. hna l7al s5oun, amma temma, bared.","amma se place devant ce dont on va parler : amma lyoun…, amma ana…, amma lkra…","walakin, « mais », relie deux idées ; amma change de sujet : « quant à »."],
+ "hna r5iS, amma temma, ghali. || Ici,| c’est bon marché ;| mais| là-bas,| c’est cher.",
+ "À l’oral, le français dit « et là-bas, … » ou « là-bas, par contre ». La darija annonce ce changement avec amma.",[
+ "hna l7al s5oun, amma temma, bared. || Ici,| il fait| chaud ;| mais| là-bas,| froid.",
+ "hna r5iS, amma temma, ghali. || Ici,| c’est bon marché ;| mais| là-bas,| c’est cher.",
+ "samir bgha ynta9el, amma ana, bghit nb9a hna. || Samir| veut| déménager ;|3 quant à| moi,| je veux| rester| ici.",
+ "f lyoun, nna9l mezyan. amma f douwar, ma_kaynch! || À| Lyon,| les transports| sont bons.| Mais| dans| un village,| il n’y en a pas !",
+ "lkra ghali. amma lmakla, r5iSa. || Le loyer| est cher.| Quant à| la nourriture,| elle est bon marché.",
+ "bba kayfeDDel lb7er, amma mmi, ljbel. || Mon père| préfère| la mer ;| et| ma mère,| la montagne.",
+ "f SSif kayn bezzaf d nnas, amma f chchta, walou. || En| été,| il y a| beaucoup| de| monde ;| mais| en| hiver,| rien.",
+ "jarti ma_kanchoufhach. amma jari, kanchrebou atay koul_nhar! || Ma voisine,| je ne la vois pas.| Mais| mon voisin,| nous buvons| le thé| chaque jour !",
+ "l5edma sahla, amma lmoudir, S3ib! || Le travail| est facile ;| mais| le directeur,| difficile !",
+ "f lmdina kayn SSda3, amma hna, kan7ess b rra7a. || En| ville,| il y a| du bruit ;| mais| ici,|6,7 je sens|8 le calme.",
+ "TTa9s zwin. amma nniDam, 9dim chwiya. || Le climat| est beau.| Quant au| système,|4 il est|5 un peu |4vieux.",
+ "nadia kat3ref bezzaf d lbouldan. amma karim, ma_3emrou safer. || Nadia| connaît| beaucoup| de| pays.| Quant à| Karim,|7 il n’a jamais |8voyagé."],
+ "hna r5iS, ghali amma temma. || Ici,| c’est bon marché ;|3 mais| là-bas,|2 c’est cher.","amma vient juste devant le second lieu, puis on dit ce qui change.",
+ "amma wa7ed…, dans une exclamation, admire : amma wa7ed lmakla! « et alors, une cuisine ! ».",[
+ ('ordre',"ghali amma temma","amma, le second lieu, puis la différence : amma temma, ghali."),
+ ('vocabulaire',"amma, pour « mais » dans « c’est beau, mais cher »","Le sujet ne change pas : zwin, walakin ghali."),
+ ('vocabulaire',"3la 7sab temma, pour « quant à là-bas »","3la 7sab veut dire « ça dépend de ». Ici : amma temma.")])
+F('pas-autant',["« Pas aussi… que » : machi, l’adjectif, puis b7al. lkra hna machi ghali b7al temma.","Avec un verbe : ma kay…ch b7al. ma kayzerbouch b7alna, « ils ne se pressent pas autant que nous ».","« Plus que », « moins que » après un verbe : kter men, 9ell men. kay5edmou 9ell mennna, « ils travaillent moins que nous »."],
+ "lkra hna machi ghali b7al temma. || Le loyer| ici|2,3 n’est pas aussi cher| que| là-bas.",
+ "Le français a « aussi… que » et « autant que ». La darija dit seulement b7al, « comme ».",[
+ "lkra hna machi ghali b7al temma. || Le loyer| ici|2,3 n’est pas aussi cher| que| là-bas.",
+ "l5edma machi S3iba b7al l3am lli_fat. || Le travail|1,2 n’est pas aussi dur| que|4,5 l’année dernière.",
+ "nnas hna ma_kayzerbouch b7al f baris. || Les gens| ici| ne se pressent pas| comme| à| Paris.",
+ "kanchouf jirani kter men f lyoun. || Je vois| mes voisins| plus| qu’| à| Lyon.",
+ "kan5esser lflous 9ell men 9bel. || Je dépense| de l’argent| moins| qu’| avant.",
+ "hna, 3endi lwe9t kter men temma. || Ici,| j’ai|3 plus de |2temps| que| là-bas.",
+ "lbinayat machi 3alyin b7al f baris. || Les immeubles|1,2 ne sont pas aussi hauts| qu’| à| Paris.",
+ "atay dyal jedda, ma_kayn 7tta wa7ed b7alou! || Le thé| de| ma grand-mère,| il n’y en a|4,5 aucun| comme lui !",
+ "samir ma_kay5demch b7al nadia. || Samir| ne travaille pas| autant que| Nadia.",
+ "SSwira Sghira, w fiha nnas 9ell men kaza. || Essaouira| est petite,| et| elle a|5 moins de |4gens| que| Casablanca.",
+ "l7ayat b7al l7ayat: chi_nhar mezyan, chi_nhar la. || La vie| est comme| la vie :| un jour| c’est bien,| un jour| non.",
+ "kanTeyyeb kter men mmi! || Je cuisine| plus| que| ma mère !"],
+ "lkra machi ghali 3la temma. || Le loyer|1,2 n’est pas aussi cher| que| là-bas.","Pour dire « pas aussi… que », on emploie b7al.",
+ "Pour « moins », on entend 9ell men, et aussi machi b7al, plus doux.",[
+ ('vocabulaire',"machi ghali 3la temma","« Pas aussi… que » : machi… b7al."),
+ ('ordre',"kter kay5edmou men 7na","kter vient après le verbe : kay5edmou kter mennna."),
+ ('negation',"ma ghalich b7al temma","Avec un adjectif, on dit plutôt : machi ghali b7al temma.")])
+u.dialogue("Paris ou Essaouira ?","À Essaouira, sur la terrasse de L7ajja Zahra, face à la mer. Son petit-fils Reda interroge Adam.",[
+ "Reda : a adam, goul liya: fin 7sen, fransa wella lmeghrib? ||0,1 Adam,|2,3 dis-moi :| où| est-ce mieux,| la France| ou| le Maroc ?",
+ "Adam : machi nefs l7aja, a reda. l7ayat temma me5talfa 3la hna. || Ce n’est pas| la même| chose,|3,4 Reda.| La vie| là-bas| est différente| d’| ici.",
+ "Reda : bSSe7, fransa ghaniya. w 3endhoum l7ourriya! || C’est vrai,| la France| est riche.| Et| ils ont| la liberté !",
+ "Adam : ah, kaynin llavantajat. walakin 7tta lmachakil! || Oui,| il y a| les avantages.| Mais| aussi| les problèmes !",
+ "Reda : lmouhimm, ana bghit nnta9el. nniDam temma mezyan! || Bref,| moi,| je veux| déménager.| Le système| là-bas| est bon !",
+ "Adam : ch7al men 7aja sahla, bSSe7. walakin nnas dima kayzerbou. ||0,1,2 Beaucoup de choses| sont faciles,| c’est vrai.| Mais| les gens|8 se pressent |7tout le temps.",
+ "Reda : w nna9l? b_souhoula, yak? || Et| les transports ?| Facilement,| non ?",
+ "Adam : b_souhoula? hna, kanwSel f 5ems d9aye9. amma temma, sa3a f lmitrou! || Facilement ?| Ici,| j’arrive| en| cinq| minutes.| Mais| là-bas,| une heure| de| métro !",
+ "Reda : w nnas? kaychebhou lina? || Et| les gens ?|2 Ils |3nous |2ressemblent ?",
+ "Adam : bnadem houwa bnadem. walakin f baris, jarti skent 7daha 3amayn, w ma_3reftch smiytha! || Les gens| sont| les gens.| Mais| à| Paris,| ma voisine,| j’ai habité| à côté d’elle| deux ans,| et| je n’ai pas su| son nom !",
+ "Reda : 3amayn?! hna, jjiran 3arfin chnou tghddit lbare7! || Deux ans ?!| Ici,| les voisins| savent| ce que| j’ai mangé à midi| hier !",
+ "L7ajja Zahra : w chnou t3echchiti! wa5a, chkoun bgha ynta9el? || Et| ce que| tu as mangé le soir !| Bon,| qui| veut| déménager ?",
+ "Reda : ana, a jedda. l baris! 2ourouppa kamla katsennani! || Moi,|1,2 mamie.| À| Paris !| L’Europe| entière| m’attend !",
+ "L7ajja Zahra : ah, baris… 3echt temma 3echr snin. || Ah,| Paris…| J’ai vécu| là-bas| dix| ans.",
+ "Adam : 3echr snin?! nti, a l7ajja? || Dix| ans ?!| Vous,|3,4 L7ajja ?",
+ "L7ajja Zahra : iyeh! kount kanSoug TTaksi. men lmaTar l chanzilizi, w ana kanghenni! || Oui !|1,2 Je conduisais| un taxi.| De| l’aéroport| aux|7 Champs-Élysées,|8,9 en|10 chantant !",
+ "Reda : w 3lach rje3ti? || Et| pourquoi| es-tu revenue ?",
+ "L7ajja Zahra : temma, lli kayrkeb kaygoul « bounjour », w kaysket. amma hna, kay3awed liya 7yatou kamla! || Là-bas,| celui qui| monte| dit| « bonjour »,| et| se tait.| Mais| ici,|10 il me |9raconte| sa vie| entière !",
+ "Adam : ewa, a l7ajja, fin 7sen? || Alors,|1,2 L7ajja,| où| est-ce mieux ?",
+ "L7ajja Zahra : a7sen blaSa hiya lli fiha chi_7edd kaytsennak. yallah, atay wajed! || Le meilleur| endroit| est| celui| où il y a| quelqu’un| qui t’attend.| Allez,| le thé| est prêt !"],[
+ ("Selon Adam, que vaut-il mieux savoir sur Paris ?",["Tout y est bon marché","Il y a des avantages et des problèmes","Personne n’y travaille"],1,"kaynin llavantajat. walakin 7tta lmachakil!"),
+ ("Pourquoi Adam parle-t-il de sa voisine de Paris ?",["Il ne l’a jamais vraiment connue","Elle vient d’Essaouira","Elle lui a appris à cuisiner"],0,"skent 7daha 3amayn, w ma 3reftch smiytha!"),
+ ("Que faisait L7ajja Zahra à Paris ?",["Elle vendait du thé","Elle étudiait","Elle conduisait un taxi"],2,"kount kanSoug TTaksi.")])
+u.texte("Cinq minutes de marche",[
+ "samir kan saken f lyoun. hadi 3am, nta9el l SSwira. || Samir|1,2 habitait|3 à| Lyon.|5,6 Il y a un an,| il a déménagé| à| Essaouira.",
+ "f lyoun, kan saken f wa7ed lbinaya kbira, w ma_kay3ref 7tta wa7ed. || À| Lyon,|2,3 il habitait| dans|5 un |7grand |6immeuble,| et| il ne connaissait|10,11 personne.",
+ "l5edma kanet b3ida, walakin kan kaywSel f lwe9t. || Le travail| était| loin,| mais|4,5 il arrivait| à| l’heure.",
+ "amma f SSwira, l5edma 9riba bezzaf: ghir 5ems d9aye9! || Mais| à| Essaouira,| le travail| est|5 tout |4près :| juste| cinq| minutes !",
+ "walakin samir kaywSel m3eTTel koul_nhar! || Mais| Samir| arrive| en retard| chaque jour !",
+ "lmoudir sewwlou: « kifach? nta saken 7da l5edma! » || Le directeur| lui a demandé :| « Comment ça ?| Tu| habites| à côté du| travail ! »",
+ "samir gal lih: « ah, ghir 5ems d9aye9. walakin f TTri9 kayn moul_l7anout, w l7ejjam, w jari driss… w koul wa7ed kaygoul liya: aji techreb atay! » || Samir|1,2 lui a dit :| « Oui,| juste| cinq| minutes.| Mais| sur| le chemin,| il y a| l’épicier,| et| le coiffeur,| et| mon voisin| Driss…| Et|18,19 chacun|20,21 me dit :| viens| boire| le thé ! »",
+ "lmoudir D7ek: « 3endek_l7e99. gles, techreb atay! » || Le directeur| a ri :| « Tu as raison.| Assieds-toi,| bois| un thé ! »"],[
+ ("Comment était la vie de Samir à Lyon ?",["Il connaissait tous ses voisins","Il ne connaissait personne dans son immeuble","Il travaillait à côté de chez lui"],1,"ma kay3ref 7tta wa7ed."),
+ ("Pourquoi arrive-t-il en retard à Essaouira ?",["Le travail est très loin","Il se réveille tard","On l’invite à boire le thé en chemin"],2,"koul wa7ed kaygoul liya: aji techreb atay!"),
+ ("Que fait le directeur ?",["Il lui propose un thé","Il se fâche","Il change ses horaires"],0,"gles, techreb atay!")])
+u.situation("Comment c’est, chez toi ?","Une collègue marocaine te demande comment est la vie dans ton pays. Compare, avec nuance.","Ta collègue",[
+ ('debut',"goul liya, kifach l7ayat f bladek? ||0,1 Dis-moi,| comment est| la vie| dans| ton pays ?",[("me5talfa 3la hna. nnas dima kayzerbou. || Elle est différente| d’| ici.| Les gens|5 se pressent |4tout le temps.",'compare'),("hna 5ayeb, temma 7sen. || Ici,| c’est nul,| là-bas,| c’est mieux.",'froisse')],None),
+ ('froisse',"5ayeb?! w 3lach jiti l hna? || Nul ?!| Et| pourquoi| es-tu venu|4,5 ici ?",[("sme7_liya, machi hada lli bghit ngoul. koul blad fiha llavantajat dyalha. || Pardon,|1,2 ce n’est pas| ce que| je voulais| dire.| Chaque| pays| a|10 ses |9avantages.",'compare'),("ma_3reftch. || Je ne sais pas.",'fin-courte')],None),
+ ('compare',"w l7ayat ghalya temma? || Et| la vie| est chère| là-bas ?",[("lkra ghali. amma lmakla, machi ghalya b7al l9hawi! || Le loyer| est cher.| Quant à| la nourriture,|4,5 elle n’est pas aussi chère| que| les cafés !",'manque'),("iyeh, bezzaf. walakin SSalir kber men hna. || Oui,| très.| Mais| le salaire| est plus grand| qu’| ici.",'manque')],None),
+ ('manque',"w chnou 3ejbek hna kter men temma? || Et| qu’est-ce qui| t’a plu| ici| plus| que| là-bas ?",[("nnas. kan3ref jirani kamlin, machi b7al temma! || Les gens.| Je connais|3 tous |2mes voisins,|4 pas| comme| là-bas !",'question'),("walou. || Rien.",'fin-courte')],None),
+ ('question',"zwin! ana bghit nnta9el l 2ourouppa. chnou ban_lik? || C’est beau !| Moi,| je veux| déménager| en| Europe.| Qu’en|7 penses-tu ?",[("fikra mezyana, walakin sewwel lli 3ach temma. ||1 Bonne |0idée,|2 mais| demande à| quelqu’un qui| a vécu| là-bas.",'fin-ok'),("temma, tl9ay l5edma b_souhoula. amma SS7ab, 5aSShoum lwe9t. || Là-bas,| tu trouveras| du travail| facilement.| Quant aux| amis,| il leur faut| du temps.",'fin-ok')],None),
+ ('fin-ok',"3endek_l7e99. choukran, daba fhemt mezyan! || Tu as raison.| Merci,| maintenant,|4 j’ai bien |3compris !",[],('reussie',"Tu as comparé sans juger : des avantages, des limites, et ce que tu aimes ici. Ta collègue t’a compris.")),
+ ('fin-courte',"ah, wa5a… yallah nrej3ou l l5edma. || Ah,| d’accord…| Allons,| retournons| au|5 travail.",[],('maladroite',"La conversation s’arrête. Essaie : me5talfa 3la hna, puis amma pour opposer, et dis ce que tu aimes."))])
+u.unite([('Adam',"l’apprenant, prudent quand on lui demande de choisir"),('Reda',"le petit-fils de L7ajja Zahra, qui rêve de Paris"),('L7ajja Zahra',"ancienne chauffeuse de taxi parisienne, à la surprise générale")],"Comparer sans juger",
+ "« Fin 7sen, hna wella temma ? » : on te posera souvent la question. Beaucoup de familles marocaines ont un proche en Europe, et chacun a son avis sur la vie là-bas. Une réponse nuancée est mieux reçue qu’un classement : un avantage ici, un avantage là-bas, puis ce qui te plaît. Pour parler du quotidien, on compare surtout le loyer, les salaires, le temps, les voisins et la famille. Et si l’on t’invite à boire le thé pour en discuter, accepte : la réponse prendra un moment.")
