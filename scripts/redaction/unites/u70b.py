@@ -1,7 +1,7 @@
 from u70a import *
 M=u.mot
 D='sentences.csv:'
-M('ya-salam','يا سلام','ya salam','yasalam,ya slam,ya sallam',['magnifique ! ; eh bien bravo !'],'expression',"ya_salam! ch7al zwina! || Magnifique !|1,2 Qu’elle est belle !",D+'1873',note="Admiration, ou ironie : le ton décide.",registre='courant')
+M('ya-salam','يا سلام','ya salam','yasalam,ya slam,ya sallam',['magnifique ; eh bien bravo (ironie)'],'expression',"ya_salam! ch7al zwina! || Magnifique !|1,2 Qu’elle est belle !",D+'1873',note="Admiration, ou ironie : le ton décide.",registre='courant')
 M('ya-ltif','يا لطيف','ya laTif','ya latif,yaltif,ya ltif',['oh là là ! (peur, inquiétude)'],'expression',"ya_laTif! chnou w9e3? || Oh là là !| Qu’est-ce qui| s’est passé ?",D+'1032',note="Mot à mot : « ô Bienveillant », un nom de Dieu. Pour une mauvaise nouvelle, jamais pour une bonne.")
 M('tfou','تفو','tfou','tfo,tfu,tffou',['zut !'],'expression',"tfou, nsit ssarout! || Zut,| j’ai oublié| la clé !",D+'724',note="Imite le crachat : familier, et blessant si on le dit à quelqu’un.",registre='familier')
 M('ya-rebbi','يا ربّي','ya rebbi','yarebbi,yarbi,ya rabbi',['mon Dieu !'],'expression',"ya_rebbi, ch7al hadchi ghali! || Mon Dieu,|1,3 que c’est cher,|2 ça !",D+'3937',note="Fatigue, surprise ou espoir : ya rebbi nnje7, « pourvu que je réussisse ».")
