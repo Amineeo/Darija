@@ -1,0 +1,1578 @@
+{
+  "id": "b1-56-situation",
+  "titre": "Le téléphone du voisin",
+  "mission": "Un voisin âgé n’arrive plus à se servir de son téléphone. Trouve le problème, et explique-lui quoi faire.",
+  "depart": "debut",
+  "noeuds": [
+    {
+      "id": "debut",
+      "personnage": "Le voisin",
+      "replique": {
+        "arabe": "سلام، أ ولدي! تيليفوني ما بقاش خدّام. أش ندير؟",
+        "latin": "salam, a weldi! tilifouni ma b9ach 5eddam. ach ndir?",
+        "francais": "Bonjour, mon petit ! Mon téléphone ne marche plus. Que faire ?",
+        "audio": null,
+        "segments": [
+          {
+            "arabe": "سلام",
+            "latin": "salam",
+            "mot_id": "a1-01-salam",
+            "nature": "expression",
+            "glose": "salut",
+            "francais_indices": [
+              0
+            ]
+          },
+          {
+            "arabe": "أ",
+            "latin": "a",
+            "mot_id": null,
+            "nature": "expression",
+            "glose": "ô, pour appeler",
+            "francais_indices": [
+              1,
+              2
+            ]
+          },
+          {
+            "arabe": "ولدي",
+            "latin": "weldi",
+            "mot_id": "a1-02-weld",
+            "nature": "nom",
+            "parties": [
+              {
+                "arabe": "ولد",
+                "latin": "weld",
+                "role": "radical"
+              },
+              {
+                "arabe": "ي",
+                "latin": "i",
+                "nature": "pronom",
+                "role": "pronom"
+              }
+            ],
+            "glose": "mon fils",
+            "francais_indices": [
+              1,
+              2
+            ]
+          },
+          {
+            "arabe": "تيليفوني",
+            "latin": "tilifouni",
+            "mot_id": "a1-14-tilifoun",
+            "nature": "nom",
+            "parties": [
+              {
+                "arabe": "تيليفون",
+                "latin": "tilifoun",
+                "role": "radical"
+              },
+              {
+                "arabe": "ي",
+                "latin": "i",
+                "nature": "pronom",
+                "role": "pronom"
+              }
+            ],
+            "glose": "mon téléphone",
+            "francais_indices": [
+              3,
+              4
+            ]
+          },
+          {
+            "arabe": "ما بقاش",
+            "latin": "ma b9ach",
+            "mot_id": "b1-40-b9a",
+            "nature": "verbe",
+            "glose": "il ne reste plus",
+            "francais_indices": [
+              5,
+              7
+            ]
+          },
+          {
+            "arabe": "خدّام",
+            "latin": "5eddam",
+            "mot_id": "a2-26-5eddam",
+            "nature": "adjectif",
+            "glose": "qui travaille",
+            "francais_indices": [
+              6
+            ]
+          },
+          {
+            "arabe": "أش",
+            "latin": "ach",
+            "mot_id": "a1-01-chnou",
+            "nature": "interrogatif",
+            "glose": "quoi",
+            "francais_indices": [
+              8
+            ]
+          },
+          {
+            "arabe": "ندير",
+            "latin": "ndir",
+            "mot_id": "a1-01-dar",
+            "nature": "verbe",
+            "glose": "faire, avec « je »",
+            "francais_indices": [
+              9
+            ]
+          }
+        ]
+      },
+      "choix": [
+        {
+          "phrase": {
+            "arabe": "ورّيني. واش كيطفا بوحدو؟",
+            "latin": "werrini. wach kayTfa bou7dou?",
+            "francais": "Montre-moi. Est-ce qu’il s’éteint tout seul ?",
+            "audio": null,
+            "segments": [
+              {
+                "arabe": "ورّيني",
+                "latin": "werrini",
+                "mot_id": "a1-10-werrini",
+                "nature": "verbe",
+                "glose": "montre-moi",
+                "francais_indices": [
+                  0
+                ]
+              },
+              {
+                "arabe": "واش",
+                "latin": "wach",
+                "mot_id": "a1-01-wach",
+                "nature": "interrogatif",
+                "glose": "est-ce que",
+                "francais_indices": [
+                  1,
+                  2
+                ]
+              },
+              {
+                "arabe": "كيطفا",
+                "latin": "kayTfa",
+                "mot_id": "a1-14-tafi",
+                "nature": "verbe",
+                "parties": [
+                  {
+                    "latin": "kay",
+                    "arabe": "كي",
+                    "role": "prefixe"
+                  },
+                  {
+                    "latin": "Tfa",
+                    "arabe": "طفا",
+                    "role": "radical"
+                  }
+                ],
+                "glose": "il s’éteint",
+                "francais_indices": [
+                  3,
+                  4,
+                  5
+                ]
+              },
+              {
+                "arabe": "بوحدو",
+                "latin": "bou7dou",
+                "mot_id": "a2-18-bou7di",
+                "nature": "adverbe",
+                "parties": [
+                  {
+                    "arabe": "بوحد",
+                    "latin": "bou7d",
+                    "role": "radical"
+                  },
+                  {
+                    "arabe": "و",
+                    "latin": "ou",
+                    "nature": "pronom",
+                    "role": "pronom"
+                  }
+                ],
+                "glose": "tout seul, avec « il »",
+                "francais_indices": [
+                  6,
+                  7
+                ]
+              }
+            ]
+          },
+          "suivant": "suivi"
+        },
+        {
+          "phrase": {
+            "arabe": "خاسر! شري واحد جديد.",
+            "latin": "5aser! chri wa7ed jdid.",
+            "francais": "Il est cassé ! Achètes-en un neuf.",
+            "audio": null,
+            "segments": [
+              {
+                "arabe": "خاسر",
+                "latin": "5aser",
+                "mot_id": "a2-21-5aser",
+                "nature": "adjectif",
+                "glose": "en panne, abîmé",
+                "francais_indices": [
+                  0,
+                  1,
+                  2
+                ]
+              },
+              {
+                "arabe": "شري",
+                "latin": "chri",
+                "mot_id": "a1-04-chra",
+                "nature": "verbe",
+                "parties": [
+                  {
+                    "arabe": "شري",
+                    "latin": "chri",
+                    "role": "radical"
+                  }
+                ],
+                "glose": "achète",
+                "francais_indices": [
+                  3
+                ]
+              },
+              {
+                "arabe": "واحد",
+                "latin": "wa7ed",
+                "mot_id": "a1-14-wa7ed",
+                "nature": "nombre",
+                "glose": "un",
+                "francais_indices": [
+                  4
+                ]
+              },
+              {
+                "arabe": "جديد",
+                "latin": "jdid",
+                "mot_id": "a1-07-jdid",
+                "nature": "adjectif",
+                "glose": "neuf, nouveau",
+                "francais_indices": [
+                  5
+                ]
+              }
+            ]
+          },
+          "suivant": "precise"
+        }
+      ],
+      "fin": null
+    },
+    {
+      "id": "precise",
+      "personnage": "Le voisin",
+      "replique": {
+        "arabe": "لا، غالي بزاف! شوف معايا، عافاك.",
+        "latin": "la, ghali bezzaf! chouf m3aya, 3afak.",
+        "francais": "Non, c’est trop cher ! Regarde avec moi, s’il te plaît.",
+        "audio": null,
+        "segments": [
+          {
+            "arabe": "لا",
+            "latin": "la",
+            "mot_id": null,
+            "nature": "adverbe",
+            "glose": "non",
+            "francais_indices": [
+              0
+            ]
+          },
+          {
+            "arabe": "غالي",
+            "latin": "ghali",
+            "mot_id": "a1-04-ghali",
+            "nature": "adjectif",
+            "glose": "cher",
+            "francais_indices": [
+              1,
+              2,
+              4
+            ]
+          },
+          {
+            "arabe": "بزاف",
+            "latin": "bezzaf",
+            "mot_id": "a1-03-bezzaf",
+            "nature": "adverbe",
+            "glose": "beaucoup, très",
+            "francais_indices": [
+              3
+            ]
+          },
+          {
+            "arabe": "شوف",
+            "latin": "chouf",
+            "mot_id": "a1-02-chaf",
+            "nature": "verbe",
+            "parties": [
+              {
+                "arabe": "شوف",
+                "latin": "chouf",
+                "role": "radical"
+              }
+            ],
+            "glose": "regarde",
+            "francais_indices": [
+              5
+            ]
+          },
+          {
+            "arabe": "معايا",
+            "latin": "m3aya",
+            "mot_id": "a1-02-m3a",
+            "nature": "preposition",
+            "parties": [
+              {
+                "arabe": "معا",
+                "latin": "m3a",
+                "nature": "preposition",
+                "role": "radical"
+              },
+              {
+                "arabe": "يا",
+                "latin": "ya",
+                "nature": "pronom",
+                "role": "pronom"
+              }
+            ],
+            "glose": "avec moi",
+            "francais_indices": [
+              6,
+              7
+            ]
+          },
+          {
+            "arabe": "عافاك",
+            "latin": "3afak",
+            "mot_id": "a1-03-3afak",
+            "nature": "expression",
+            "glose": "s’il te plaît",
+            "francais_indices": [
+              8,
+              9,
+              10,
+              11
+            ]
+          }
+        ]
+      },
+      "choix": [
+        {
+          "phrase": {
+            "arabe": "واخا. واش كتطفا الشاشة كلّ مرّة؟",
+            "latin": "wa5a. wach katTfa chchacha koul merra?",
+            "francais": "D’accord. Est-ce que l’écran s’éteint à chaque fois ?",
+            "audio": null,
+            "segments": [
+              {
+                "arabe": "واخا",
+                "latin": "wa5a",
+                "mot_id": "a1-03-wa5a",
+                "nature": "expression",
+                "glose": "d’accord",
+                "francais_indices": [
+                  0,
+                  1
+                ]
+              },
+              {
+                "arabe": "واش",
+                "latin": "wach",
+                "mot_id": "a1-01-wach",
+                "nature": "interrogatif",
+                "glose": "est-ce que",
+                "francais_indices": [
+                  2,
+                  3
+                ]
+              },
+              {
+                "arabe": "كتطفا",
+                "latin": "katTfa",
+                "mot_id": "a1-14-tafi",
+                "nature": "verbe",
+                "parties": [
+                  {
+                    "latin": "kat",
+                    "arabe": "كت",
+                    "role": "prefixe"
+                  },
+                  {
+                    "latin": "Tfa",
+                    "arabe": "طفا",
+                    "role": "radical"
+                  }
+                ],
+                "glose": "elle s’éteint",
+                "francais_indices": [
+                  6,
+                  7
+                ]
+              },
+              {
+                "arabe": "الشاشة",
+                "latin": "chchacha",
+                "mot_id": "b1-56-chacha",
+                "nature": "nom",
+                "parties": [
+                  {
+                    "latin": "ch",
+                    "arabe": "ال",
+                    "role": "article",
+                    "nature": "article"
+                  },
+                  {
+                    "latin": "chacha",
+                    "arabe": "شاشة",
+                    "role": "radical"
+                  }
+                ],
+                "glose": "l’écran",
+                "francais_indices": [
+                  4,
+                  5
+                ]
+              },
+              {
+                "arabe": "كلّ مرّة",
+                "latin": "koul merra",
+                "mot_id": "a1-09-merra",
+                "nature": "adverbe",
+                "glose": "à chaque fois",
+                "francais_indices": [
+                  8,
+                  9,
+                  10
+                ]
+              }
+            ]
+          },
+          "suivant": "suivi"
+        },
+        {
+          "phrase": {
+            "arabe": "ما عنديش الوقت.",
+            "latin": "ma 3endich lwe9t.",
+            "francais": "Je n’ai pas le temps.",
+            "audio": null,
+            "segments": [
+              {
+                "arabe": "ما عنديش",
+                "latin": "ma 3endich",
+                "mot_id": "a1-02-3endi",
+                "nature": "negation",
+                "glose": "je n’ai pas",
+                "francais_indices": [
+                  0,
+                  1,
+                  2,
+                  3
+                ]
+              },
+              {
+                "arabe": "الوقت",
+                "latin": "lwe9t",
+                "mot_id": "a1-12-we9t",
+                "nature": "nom",
+                "parties": [
+                  {
+                    "arabe": "ال",
+                    "latin": "l",
+                    "role": "article"
+                  },
+                  {
+                    "arabe": "وقت",
+                    "latin": "we9t",
+                    "role": "radical"
+                  }
+                ],
+                "glose": "le temps",
+                "francais_indices": [
+                  4,
+                  5
+                ]
+              }
+            ]
+          },
+          "suivant": "fin-courte"
+        }
+      ],
+      "fin": null
+    },
+    {
+      "id": "suivi",
+      "personnage": "Le voisin",
+      "replique": {
+        "arabe": "إيه! وقتما نحلّ شي أپليكاسيون، الشاشة كتطفا.",
+        "latin": "iyeh! we9tma n7ell chi aplikasyoun, chchacha katTfa.",
+        "francais": "Oui ! Chaque fois que j’ouvre une application, l’écran s’éteint.",
+        "audio": null,
+        "segments": [
+          {
+            "arabe": "إيه",
+            "latin": "iyeh",
+            "mot_id": "a1-01-iyeh",
+            "nature": "expression",
+            "glose": "oui",
+            "francais_indices": [
+              0
+            ]
+          },
+          {
+            "arabe": "وقتما",
+            "latin": "we9tma",
+            "mot_id": "b1-56-we9tma",
+            "nature": "connecteur",
+            "glose": "chaque fois que, quand",
+            "francais_indices": [
+              1,
+              2,
+              3
+            ]
+          },
+          {
+            "arabe": "نحلّ",
+            "latin": "n7ell",
+            "mot_id": "a1-07-7ell",
+            "nature": "verbe",
+            "parties": [
+              {
+                "arabe": "ن",
+                "latin": "n",
+                "role": "prefixe"
+              },
+              {
+                "arabe": "حلّ",
+                "latin": "7ell",
+                "role": "radical"
+              }
+            ],
+            "glose": "ouvrir, avec « je »",
+            "francais_indices": [
+              4,
+              5
+            ]
+          },
+          {
+            "arabe": "شي",
+            "latin": "chi",
+            "mot_id": null,
+            "nature": "article",
+            "glose": "un certain, du",
+            "francais_indices": [
+              6
+            ]
+          },
+          {
+            "arabe": "أپليكاسيون",
+            "latin": "aplikasyoun",
+            "mot_id": "b1-56-aplikasyoun",
+            "nature": "nom",
+            "glose": "application",
+            "francais_indices": [
+              7
+            ]
+          },
+          {
+            "arabe": "الشاشة",
+            "latin": "chchacha",
+            "mot_id": "b1-56-chacha",
+            "nature": "nom",
+            "parties": [
+              {
+                "latin": "ch",
+                "arabe": "ال",
+                "role": "article",
+                "nature": "article"
+              },
+              {
+                "latin": "chacha",
+                "arabe": "شاشة",
+                "role": "radical"
+              }
+            ],
+            "glose": "l’écran",
+            "francais_indices": [
+              8,
+              9
+            ]
+          },
+          {
+            "arabe": "كتطفا",
+            "latin": "katTfa",
+            "mot_id": "a1-14-tafi",
+            "nature": "verbe",
+            "parties": [
+              {
+                "latin": "kat",
+                "arabe": "كت",
+                "role": "prefixe"
+              },
+              {
+                "latin": "Tfa",
+                "arabe": "طفا",
+                "role": "radical"
+              }
+            ],
+            "glose": "elle s’éteint",
+            "francais_indices": [
+              10,
+              11
+            ]
+          }
+        ]
+      },
+      "choix": [
+        {
+          "phrase": {
+            "arabe": "ورّك على هاد البوطونة باش يشعل.",
+            "latin": "werrek 3la had lbouTouna bach ych3el.",
+            "francais": "Appuie sur ce bouton pour qu’il s’allume.",
+            "audio": null,
+            "segments": [
+              {
+                "arabe": "ورّك",
+                "latin": "werrek",
+                "mot_id": "b1-56-werrek",
+                "nature": "verbe",
+                "glose": "il a appuyé",
+                "francais_indices": [
+                  0
+                ]
+              },
+              {
+                "arabe": "على",
+                "latin": "3la",
+                "mot_id": "a1-05-3la",
+                "nature": "preposition",
+                "glose": "sur, à",
+                "francais_indices": [
+                  1
+                ]
+              },
+              {
+                "arabe": "هاد",
+                "latin": "had",
+                "mot_id": null,
+                "nature": "pronom",
+                "glose": "ce, cette",
+                "francais_indices": [
+                  2
+                ]
+              },
+              {
+                "arabe": "البوطونة",
+                "latin": "lbouTouna",
+                "mot_id": "b1-56-boutouna",
+                "nature": "nom",
+                "parties": [
+                  {
+                    "latin": "l",
+                    "arabe": "ال",
+                    "role": "article",
+                    "nature": "article"
+                  },
+                  {
+                    "latin": "bouTouna",
+                    "arabe": "بوطونة",
+                    "role": "radical"
+                  }
+                ],
+                "glose": "le bouton",
+                "francais_indices": [
+                  3
+                ]
+              },
+              {
+                "arabe": "باش",
+                "latin": "bach",
+                "mot_id": "a2-20-bach",
+                "nature": "connecteur",
+                "glose": "pour, afin de",
+                "francais_indices": [
+                  4,
+                  5
+                ]
+              },
+              {
+                "arabe": "يشعل",
+                "latin": "ych3el",
+                "mot_id": "a2-21-ch3el",
+                "nature": "verbe",
+                "parties": [
+                  {
+                    "latin": "y",
+                    "arabe": "ي",
+                    "role": "prefixe"
+                  },
+                  {
+                    "latin": "ch3el",
+                    "arabe": "شعل",
+                    "role": "radical"
+                  }
+                ],
+                "glose": "s’allumer, avec « il »",
+                "francais_indices": [
+                  6,
+                  7,
+                  8
+                ]
+              }
+            ]
+          },
+          "suivant": "consigne"
+        },
+        {
+          "phrase": {
+            "arabe": "ما كاينش مشكل، خلّيه طافي.",
+            "latin": "ma kaynch mouchkil, 5ellih Tafi.",
+            "francais": "Il n’y a pas de problème, laisse-le éteint.",
+            "audio": null,
+            "segments": [
+              {
+                "arabe": "ما كاينش",
+                "latin": "ma kaynch",
+                "mot_id": "a1-07-kayn",
+                "nature": "negation",
+                "glose": "il n’y a pas",
+                "francais_indices": [
+                  0,
+                  1,
+                  2,
+                  3,
+                  4
+                ]
+              },
+              {
+                "arabe": "مشكل",
+                "latin": "mouchkil",
+                "mot_id": "a1-14-mouchkil",
+                "nature": "nom",
+                "glose": "problème",
+                "francais_indices": [
+                  5,
+                  6
+                ]
+              },
+              {
+                "arabe": "خلّيه",
+                "latin": "5ellih",
+                "mot_id": "a1-14-5elli",
+                "nature": "verbe",
+                "parties": [
+                  {
+                    "arabe": "خلّي",
+                    "latin": "5elli",
+                    "role": "radical"
+                  },
+                  {
+                    "arabe": "ه",
+                    "latin": "h",
+                    "nature": "pronom",
+                    "role": "pronom"
+                  }
+                ],
+                "glose": "garde-le, laisse-le",
+                "francais_indices": [
+                  7
+                ]
+              },
+              {
+                "arabe": "طافي",
+                "latin": "Tafi",
+                "mot_id": "a1-14-tafi",
+                "nature": "adjectif",
+                "glose": "éteint",
+                "francais_indices": [
+                  8
+                ]
+              }
+            ]
+          },
+          "suivant": "regulier"
+        }
+      ],
+      "fin": null
+    },
+    {
+      "id": "regulier",
+      "personnage": "Le voisin",
+      "replique": {
+        "arabe": "كيفاش؟ ولدي كيعيّط ليا كل نهار!",
+        "latin": "kifach? weldi kay3eyyeT liya koul nhar!",
+        "francais": "Comment ça ? Mon fils m’appelle chaque jour !",
+        "audio": null,
+        "segments": [
+          {
+            "arabe": "كيفاش",
+            "latin": "kifach",
+            "mot_id": "a1-10-kifach",
+            "nature": "interrogatif",
+            "glose": "comment",
+            "francais_indices": [
+              0,
+              1
+            ]
+          },
+          {
+            "arabe": "ولدي",
+            "latin": "weldi",
+            "mot_id": "a1-02-weld",
+            "nature": "nom",
+            "parties": [
+              {
+                "arabe": "ولد",
+                "latin": "weld",
+                "role": "radical"
+              },
+              {
+                "arabe": "ي",
+                "latin": "i",
+                "nature": "pronom",
+                "role": "pronom"
+              }
+            ],
+            "glose": "mon fils",
+            "francais_indices": [
+              2,
+              3
+            ]
+          },
+          {
+            "arabe": "كيعيّط",
+            "latin": "kay3eyyeT",
+            "mot_id": "a1-14-3eyyet",
+            "nature": "verbe",
+            "parties": [
+              {
+                "arabe": "كي",
+                "latin": "kay",
+                "role": "prefixe"
+              },
+              {
+                "arabe": "عيّط",
+                "latin": "3eyyeT",
+                "role": "radical"
+              }
+            ],
+            "glose": "il appelle",
+            "francais_indices": [
+              4,
+              5
+            ]
+          },
+          {
+            "arabe": "ليا",
+            "latin": "liya",
+            "mot_id": "a1-14-liya",
+            "nature": "preposition",
+            "parties": [
+              {
+                "arabe": "ل",
+                "latin": "l",
+                "nature": "preposition",
+                "role": "preposition"
+              },
+              {
+                "arabe": "يا",
+                "latin": "iya",
+                "nature": "pronom",
+                "role": "pronom"
+              }
+            ],
+            "glose": "à moi, me",
+            "francais_indices": [
+              4,
+              5
+            ]
+          },
+          {
+            "arabe": "كل نهار",
+            "latin": "koul nhar",
+            "mot_id": "a1-12-koul-nhar",
+            "nature": "adverbe",
+            "glose": "tous les jours",
+            "francais_indices": [
+              6,
+              7
+            ]
+          }
+        ]
+      },
+      "choix": [
+        {
+          "phrase": {
+            "arabe": "عندك الحقّ. طفيه، و عاود شعلو.",
+            "latin": "3endek l7e99. Tfih, w 3awed ch3lou.",
+            "francais": "Tu as raison. Éteins-le, et rallume-le.",
+            "audio": null,
+            "segments": [
+              {
+                "arabe": "عندك الحقّ",
+                "latin": "3endek l7e99",
+                "mot_id": "a2-35-3endek-l7e99",
+                "nature": "expression",
+                "glose": "tu as raison",
+                "francais_indices": [
+                  0,
+                  1,
+                  2
+                ]
+              },
+              {
+                "arabe": "طفيه",
+                "latin": "Tfih",
+                "mot_id": "b1-56-tfa",
+                "nature": "verbe",
+                "parties": [
+                  {
+                    "latin": "Tfi",
+                    "arabe": "طفي",
+                    "role": "radical"
+                  },
+                  {
+                    "latin": "h",
+                    "arabe": "ه",
+                    "role": "pronom",
+                    "nature": "pronom"
+                  }
+                ],
+                "glose": "éteins-le",
+                "francais_indices": [
+                  3
+                ]
+              },
+              {
+                "arabe": "و",
+                "latin": "w",
+                "mot_id": "a1-01-w",
+                "nature": "connecteur",
+                "glose": "et",
+                "francais_indices": [
+                  4
+                ]
+              },
+              {
+                "arabe": "عاود",
+                "latin": "3awed",
+                "mot_id": "a1-14-3awed",
+                "nature": "verbe",
+                "glose": "recommence, répète",
+                "francais_indices": [
+                  5
+                ]
+              },
+              {
+                "arabe": "شعلو",
+                "latin": "ch3lou",
+                "mot_id": "a2-21-ch3el",
+                "nature": "verbe",
+                "parties": [
+                  {
+                    "latin": "ch3l",
+                    "arabe": "شعل",
+                    "role": "radical"
+                  },
+                  {
+                    "latin": "ou",
+                    "arabe": "و",
+                    "role": "pronom",
+                    "nature": "pronom"
+                  }
+                ],
+                "glose": "allume-le",
+                "francais_indices": [
+                  5
+                ]
+              }
+            ]
+          },
+          "suivant": "consigne"
+        },
+        {
+          "phrase": {
+            "arabe": "ڭولها ل ولدك!",
+            "latin": "goulha l weldek!",
+            "francais": "Dis-le à ton fils !",
+            "audio": null,
+            "segments": [
+              {
+                "arabe": "ڭولها",
+                "latin": "goulha",
+                "mot_id": "b1-38-gal",
+                "nature": "verbe",
+                "parties": [
+                  {
+                    "latin": "goul",
+                    "arabe": "ڭول",
+                    "role": "radical"
+                  },
+                  {
+                    "latin": "ha",
+                    "arabe": "ها",
+                    "role": "pronom",
+                    "nature": "pronom"
+                  }
+                ],
+                "glose": "dis-le",
+                "francais_indices": [
+                  0
+                ]
+              },
+              {
+                "arabe": "ل",
+                "latin": "l",
+                "mot_id": null,
+                "nature": "preposition",
+                "glose": "à",
+                "francais_indices": [
+                  1
+                ]
+              },
+              {
+                "arabe": "ولدك",
+                "latin": "weldek",
+                "mot_id": "a1-02-weld",
+                "nature": "nom",
+                "parties": [
+                  {
+                    "arabe": "ولد",
+                    "latin": "weld",
+                    "role": "radical"
+                  },
+                  {
+                    "arabe": "ك",
+                    "latin": "ek",
+                    "nature": "pronom",
+                    "role": "pronom"
+                  }
+                ],
+                "glose": "ton fils",
+                "francais_indices": [
+                  2,
+                  3
+                ]
+              }
+            ]
+          },
+          "suivant": "fin-courte"
+        }
+      ],
+      "fin": null
+    },
+    {
+      "id": "consigne",
+      "personnage": "Le voisin",
+      "replique": {
+        "arabe": "شعل! ولكن الباتري خاوية. أش ندير دابا؟",
+        "latin": "ch3el! walakin lbatri 5awya. ach ndir daba?",
+        "francais": "Il s’est allumé ! Mais la batterie est vide. Que faire maintenant ?",
+        "audio": null,
+        "segments": [
+          {
+            "arabe": "شعل",
+            "latin": "ch3el",
+            "mot_id": "a2-21-ch3el",
+            "nature": "verbe",
+            "glose": "allume",
+            "francais_indices": [
+              0,
+              1,
+              2,
+              3
+            ]
+          },
+          {
+            "arabe": "ولكن",
+            "latin": "walakin",
+            "mot_id": "a1-02-walakin",
+            "nature": "connecteur",
+            "glose": "mais",
+            "francais_indices": [
+              4
+            ]
+          },
+          {
+            "arabe": "الباتري",
+            "latin": "lbatri",
+            "mot_id": "a1-14-batri",
+            "nature": "nom",
+            "parties": [
+              {
+                "arabe": "ال",
+                "latin": "l",
+                "role": "article"
+              },
+              {
+                "arabe": "باتري",
+                "latin": "batri",
+                "role": "radical"
+              }
+            ],
+            "glose": "la batterie",
+            "francais_indices": [
+              5,
+              6
+            ]
+          },
+          {
+            "arabe": "خاوية",
+            "latin": "5awya",
+            "mot_id": "a1-05-5awi",
+            "nature": "adjectif",
+            "parties": [
+              {
+                "arabe": "خاوي",
+                "latin": "5awy",
+                "role": "radical"
+              },
+              {
+                "arabe": "ة",
+                "latin": "a",
+                "role": "suffixe"
+              }
+            ],
+            "glose": "libre, vide, au féminin",
+            "francais_indices": [
+              7,
+              8
+            ]
+          },
+          {
+            "arabe": "أش",
+            "latin": "ach",
+            "mot_id": "a1-01-chnou",
+            "nature": "interrogatif",
+            "glose": "quoi",
+            "francais_indices": [
+              9
+            ]
+          },
+          {
+            "arabe": "ندير",
+            "latin": "ndir",
+            "mot_id": "a1-01-dar",
+            "nature": "verbe",
+            "glose": "faire, avec « je »",
+            "francais_indices": [
+              10
+            ]
+          },
+          {
+            "arabe": "دابا",
+            "latin": "daba",
+            "mot_id": "a1-02-daba",
+            "nature": "adverbe",
+            "glose": "maintenant",
+            "francais_indices": [
+              11
+            ]
+          }
+        ]
+      },
+      "choix": [
+        {
+          "phrase": {
+            "arabe": "دير الخيط ف الپريز، و تسنّا ساعة.",
+            "latin": "dir l5iT f lbriz, w tsenna sa3a.",
+            "francais": "Mets le fil dans la prise, et attends une heure.",
+            "audio": null,
+            "segments": [
+              {
+                "arabe": "دير",
+                "latin": "dir",
+                "mot_id": "a1-01-dar",
+                "nature": "verbe",
+                "glose": "mets, fais",
+                "francais_indices": [
+                  0
+                ]
+              },
+              {
+                "arabe": "الخيط",
+                "latin": "l5iT",
+                "mot_id": "b1-56-5it",
+                "nature": "nom",
+                "parties": [
+                  {
+                    "latin": "l",
+                    "arabe": "ال",
+                    "role": "article",
+                    "nature": "article"
+                  },
+                  {
+                    "latin": "5iT",
+                    "arabe": "خيط",
+                    "role": "radical"
+                  }
+                ],
+                "glose": "le fil",
+                "francais_indices": [
+                  1,
+                  2
+                ]
+              },
+              {
+                "arabe": "ف",
+                "latin": "f",
+                "mot_id": "a1-01-f",
+                "nature": "preposition",
+                "glose": "dans",
+                "francais_indices": [
+                  3
+                ]
+              },
+              {
+                "arabe": "الپريز",
+                "latin": "lbriz",
+                "mot_id": "b1-56-briz",
+                "nature": "nom",
+                "parties": [
+                  {
+                    "latin": "l",
+                    "arabe": "ال",
+                    "role": "article",
+                    "nature": "article"
+                  },
+                  {
+                    "latin": "briz",
+                    "arabe": "پريز",
+                    "role": "radical"
+                  }
+                ],
+                "glose": "la prise",
+                "francais_indices": [
+                  4,
+                  5
+                ]
+              },
+              {
+                "arabe": "و",
+                "latin": "w",
+                "mot_id": "a1-01-w",
+                "nature": "connecteur",
+                "glose": "et",
+                "francais_indices": [
+                  6
+                ]
+              },
+              {
+                "arabe": "تسنّا",
+                "latin": "tsenna",
+                "mot_id": "a1-14-tsenna",
+                "nature": "verbe",
+                "glose": "attends",
+                "francais_indices": [
+                  7
+                ]
+              },
+              {
+                "arabe": "ساعة",
+                "latin": "sa3a",
+                "mot_id": "a1-06-sa3a",
+                "nature": "nom",
+                "glose": "heure",
+                "francais_indices": [
+                  8,
+                  9
+                ]
+              }
+            ]
+          },
+          "suivant": "fin-ok"
+        },
+        {
+          "phrase": {
+            "arabe": "والو. خلّيه هاكا.",
+            "latin": "walou. 5ellih hakka.",
+            "francais": "Rien. Laisse-le comme ça.",
+            "audio": null,
+            "segments": [
+              {
+                "arabe": "والو",
+                "latin": "walou",
+                "mot_id": "a1-15-walou",
+                "nature": "pronom",
+                "glose": "rien",
+                "francais_indices": [
+                  0
+                ]
+              },
+              {
+                "arabe": "خلّيه",
+                "latin": "5ellih",
+                "mot_id": "a1-14-5elli",
+                "nature": "verbe",
+                "parties": [
+                  {
+                    "arabe": "خلّي",
+                    "latin": "5elli",
+                    "role": "radical"
+                  },
+                  {
+                    "arabe": "ه",
+                    "latin": "h",
+                    "nature": "pronom",
+                    "role": "pronom"
+                  }
+                ],
+                "glose": "garde-le, laisse-le",
+                "francais_indices": [
+                  1
+                ]
+              },
+              {
+                "arabe": "هاكا",
+                "latin": "hakka",
+                "mot_id": "a2-36-hakka",
+                "nature": "adverbe",
+                "glose": "comme ça",
+                "francais_indices": [
+                  2,
+                  3
+                ]
+              }
+            ]
+          },
+          "suivant": "fin-courte"
+        }
+      ],
+      "fin": null
+    },
+    {
+      "id": "fin-ok",
+      "personnage": "Le voisin",
+      "replique": {
+        "arabe": "الله يخلّيك، أ ولدي! وقتما حتاجيتك، غادي نعيّط ليك!",
+        "latin": "llah y5ellik, a weldi! we9tma 7tajitek, ghadi n3eyyeT lik!",
+        "francais": "Merci beaucoup, mon petit ! Chaque fois que j’aurai besoin de toi, je vais t’appeler !",
+        "audio": null,
+        "segments": [
+          {
+            "arabe": "الله يخلّيك",
+            "latin": "llah y5ellik",
+            "mot_id": "a1-14-y5ellik",
+            "nature": "expression",
+            "glose": "s’il te plaît, poli",
+            "francais_indices": [
+              0,
+              1
+            ]
+          },
+          {
+            "arabe": "أ",
+            "latin": "a",
+            "mot_id": null,
+            "nature": "expression",
+            "glose": "ô, pour appeler",
+            "francais_indices": [
+              2,
+              3
+            ]
+          },
+          {
+            "arabe": "ولدي",
+            "latin": "weldi",
+            "mot_id": "a1-02-weld",
+            "nature": "nom",
+            "parties": [
+              {
+                "arabe": "ولد",
+                "latin": "weld",
+                "role": "radical"
+              },
+              {
+                "arabe": "ي",
+                "latin": "i",
+                "nature": "pronom",
+                "role": "pronom"
+              }
+            ],
+            "glose": "mon fils",
+            "francais_indices": [
+              2,
+              3
+            ]
+          },
+          {
+            "arabe": "وقتما",
+            "latin": "we9tma",
+            "mot_id": "b1-56-we9tma",
+            "nature": "connecteur",
+            "glose": "chaque fois que, quand",
+            "francais_indices": [
+              4,
+              5,
+              6
+            ]
+          },
+          {
+            "arabe": "حتاجيتك",
+            "latin": "7tajitek",
+            "mot_id": "a2-33-kan7taj",
+            "nature": "verbe",
+            "parties": [
+              {
+                "latin": "7taji",
+                "arabe": "حتاجي",
+                "role": "radical"
+              },
+              {
+                "latin": "t",
+                "arabe": "ت",
+                "role": "suffixe"
+              },
+              {
+                "latin": "ek",
+                "arabe": "ك",
+                "role": "pronom",
+                "nature": "pronom"
+              }
+            ],
+            "glose": "j’ai besoin de toi",
+            "francais_indices": [
+              7,
+              8,
+              9,
+              10,
+              11
+            ]
+          },
+          {
+            "arabe": "غادي نعيّط",
+            "latin": "ghadi n3eyyeT",
+            "mot_id": "a1-14-3eyyet",
+            "nature": "verbe",
+            "glose": "je vais appeler",
+            "francais_indices": [
+              12,
+              13,
+              14
+            ]
+          },
+          {
+            "arabe": "ليك",
+            "latin": "lik",
+            "mot_id": "a1-14-liya",
+            "nature": "preposition",
+            "parties": [
+              {
+                "arabe": "ل",
+                "latin": "l",
+                "nature": "preposition",
+                "role": "preposition"
+              },
+              {
+                "arabe": "يك",
+                "latin": "ik",
+                "nature": "pronom",
+                "role": "pronom"
+              }
+            ],
+            "glose": "à toi, te",
+            "francais_indices": [
+              15
+            ]
+          }
+        ]
+      },
+      "choix": [],
+      "fin": {
+        "type": "reussie",
+        "explication": "Tu as trouvé le problème et expliqué chaque geste. Ton voisin a compris, et il va te rappeler souvent."
+      }
+    },
+    {
+      "id": "fin-courte",
+      "personnage": "Le voisin",
+      "replique": {
+        "arabe": "واخا، شكرا. غادي نسوّل ولدي.",
+        "latin": "wa5a, choukran. ghadi nsewwel weldi.",
+        "francais": "D’accord, merci. Je vais demander à mon fils.",
+        "audio": null,
+        "segments": [
+          {
+            "arabe": "واخا",
+            "latin": "wa5a",
+            "mot_id": "a1-03-wa5a",
+            "nature": "expression",
+            "glose": "d’accord",
+            "francais_indices": [
+              0,
+              1
+            ]
+          },
+          {
+            "arabe": "شكرا",
+            "latin": "choukran",
+            "mot_id": "a1-01-choukran",
+            "nature": "expression",
+            "glose": "merci",
+            "francais_indices": [
+              2
+            ]
+          },
+          {
+            "arabe": "غادي نسوّل",
+            "latin": "ghadi nsewwel",
+            "mot_id": null,
+            "nature": "verbe",
+            "glose": "je vais demander à",
+            "francais_indices": [
+              3,
+              4,
+              5,
+              6
+            ]
+          },
+          {
+            "arabe": "ولدي",
+            "latin": "weldi",
+            "mot_id": "a1-02-weld",
+            "nature": "nom",
+            "parties": [
+              {
+                "arabe": "ولد",
+                "latin": "weld",
+                "role": "radical"
+              },
+              {
+                "arabe": "ي",
+                "latin": "i",
+                "nature": "pronom",
+                "role": "pronom"
+              }
+            ],
+            "glose": "mon fils",
+            "francais_indices": [
+              7,
+              8
+            ]
+          }
+        ]
+      },
+      "choix": [],
+      "fin": {
+        "type": "maladroite",
+        "explication": "Ton voisin repart avec un téléphone en panne. Essaie : werrini, puis werrek 3la had lbouTouna bach…"
+      }
+    }
+  ],
+  "source": {
+    "type": "modele",
+    "ref": null
+  },
+  "doute": null,
+  "review_status": "a_relire"
+}
