@@ -183,7 +183,7 @@
   - chacune : 3 fiches, 5 leçons, 55 exercices, dialogue, texte, mise en situation ; 45 et 28 enregistrements réels, comparés à leur texte par transcription automatique (268 mots sur 1 811 restent sans enregistrement, soit 14,8 %) ;
   - contenu et exercices contrôlés par `relecteur-darija` ; corrections faites, non relues une seconde fois ; choix dans `docs/DECISIONS.md` ;
   - `npm run parcours` joué en entier sur chacune, l'une après l'autre, puis `npm run parcours:suivi` avec 62 unités : aucun défaut mesuré, dictée comprise ; écrans regardés en clair et en sombre.
-- Unités B2 63 « Débattre » (22 mots et expressions, verbes `dafe3`, `tna9ech`) et 64 « Nuancer » (22 mots et expressions, verbes `sta7e99`, `9erreb`), écrites le 29 décembre 2026, en attente de l'accord de l'utilisateur pour la fusion ; elles ouvrent le niveau B2 et l'étape d'Agadir :
+- Unités B2 63 « Débattre » (22 mots et expressions, verbes `dafe3`, `tna9ech`) et 64 « Nuancer » (22 mots et expressions, verbes `sta7e99`, `9erreb`), écrites et fusionnées le 29 décembre 2026, avec l'accord de l'utilisateur ; elles ouvrent le niveau B2 et l'étape d'Agadir :
   - chacune : 3 fiches, 5 leçons, 55 exercices, dialogue, texte, mise en situation ; 29 enregistrements réels par unité, comparés à leur texte par transcription automatique ;
   - relues une fois par `relecteur-darija`, puis corrigées ; 14,9 % de mots sans enregistrement (276 sur 1 855) ;
   - deux défauts corrigés dans l'application, avec tests : une phrase vue la fois d'avant pouvait revenir au bilan ou en révision ; la recherche des phrases sonores d'un mot devenait trop lente ;
