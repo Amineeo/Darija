@@ -372,9 +372,9 @@
       "personnage": "L7ajja Zahra"
     },
     {
-      "arabe": "ما تقلّقيش، أ الحاجة. ماشي خاسرة، غير ديشارجا.",
-      "latin": "ma t9ell9ich, a l7ajja. machi 5asra, ghir dicharja.",
-      "francais": "Ne t’inquiète pas, L7ajja. Elle n’est pas en panne, elle est juste déchargée.",
+      "arabe": "ما تقلّقيش، أ الحاجة. ماشي خاسرة، الباتري خاوية.",
+      "latin": "ma t9ell9ich, a l7ajja. machi 5asra, lbatri 5awya.",
+      "francais": "Ne t’inquiète pas, L7ajja. Elle n’est pas en panne, la batterie est vide.",
       "audio": null,
       "segments": [
         {
@@ -465,24 +465,48 @@
           ]
         },
         {
-          "arabe": "غير",
-          "latin": "ghir",
-          "mot_id": "a1-04-ghir",
-          "nature": "adverbe",
-          "glose": "seulement",
+          "arabe": "الباتري",
+          "latin": "lbatri",
+          "mot_id": "a1-14-batri",
+          "nature": "nom",
+          "parties": [
+            {
+              "arabe": "ال",
+              "latin": "l",
+              "role": "article"
+            },
+            {
+              "arabe": "باتري",
+              "latin": "batri",
+              "role": "radical"
+            }
+          ],
+          "glose": "la batterie",
           "francais_indices": [
             11,
-            12,
-            13
+            12
           ]
         },
         {
-          "arabe": "ديشارجا",
-          "latin": "dicharja",
-          "mot_id": "b1-56-dicharja",
+          "arabe": "خاوية",
+          "latin": "5awya",
+          "mot_id": "a1-05-5awi",
           "nature": "adjectif",
-          "glose": "à plat, déchargé",
+          "parties": [
+            {
+              "arabe": "خاوي",
+              "latin": "5awy",
+              "role": "radical"
+            },
+            {
+              "arabe": "ة",
+              "latin": "a",
+              "role": "suffixe"
+            }
+          ],
+          "glose": "libre, vide, au féminin",
           "francais_indices": [
+            13,
             14
           ]
         }
@@ -853,9 +877,9 @@
       "personnage": "L7ajja Zahra"
     },
     {
-      "arabe": "هههه! ديري الخيط ف الپريز، و ورّكي على هاد البوطونة.",
-      "latin": "hhhh! diri l5iT f lbriz, w werrki 3la had lbouTouna.",
-      "francais": "Ha ha ha ! Mets le fil dans la prise, et appuie sur ce bouton.",
+      "arabe": "هههه! ديري الخيط ف البريز، و ورّكي على هاد البوطونة الحمرا.",
+      "latin": "hhhh! diri l5iT f lbriz, w werrki 3la had lbouTouna l7emra.",
+      "francais": "Ha ha ha ! Mets le fil dans la prise, et appuie sur ce bouton rouge.",
       "audio": null,
       "segments": [
         {
@@ -927,7 +951,7 @@
           ]
         },
         {
-          "arabe": "الپريز",
+          "arabe": "البريز",
           "latin": "lbriz",
           "mot_id": "b1-56-briz",
           "nature": "nom",
@@ -940,7 +964,7 @@
             },
             {
               "latin": "briz",
-              "arabe": "پريز",
+              "arabe": "بريز",
               "role": "radical"
             }
           ],
@@ -1011,6 +1035,28 @@
           "glose": "le bouton",
           "francais_indices": [
             13
+          ]
+        },
+        {
+          "arabe": "الحمرا",
+          "latin": "l7emra",
+          "mot_id": "a1-11-7mer",
+          "nature": "adjectif",
+          "parties": [
+            {
+              "arabe": "ال",
+              "latin": "l",
+              "role": "article"
+            },
+            {
+              "arabe": "حمرا",
+              "latin": "7emra",
+              "role": "radical"
+            }
+          ],
+          "glose": "rouge, au féminin : avec l’article, comme le nom",
+          "francais_indices": [
+            14
           ]
         }
       ],
@@ -2349,17 +2395,18 @@
           "nature": "nom",
           "parties": [
             {
-              "arabe": "ال",
               "latin": "t",
-              "role": "article"
+              "arabe": "ال",
+              "role": "article",
+              "nature": "article"
             },
             {
-              "arabe": "تلاجة",
               "latin": "tellaja",
+              "arabe": "تلاجة",
               "role": "radical"
             }
           ],
-          "glose": "le réfrigérateur",
+          "glose": "le frigo",
           "francais_indices": [
             8,
             9
@@ -2442,7 +2489,7 @@
         "L’écran est bloqué"
       ],
       "bonne": 1,
-      "explication": "machi 5asra, ghir dicharja."
+      "explication": "machi 5asra, lbatri 5awya."
     },
     {
       "id": "b1-56-dialogue-q2",

@@ -980,7 +980,7 @@
       "region": null,
       "registre": "courant",
       "arabe_standard": null,
-      "usage": "Au féminin : mtab3a. Pour le médecin qui te suit : mtabe3 m3a Tbib."
+      "usage": "Au féminin : mtab3a. « Être suivi par un médecin » : mtabe3 3end TTbib."
     },
     "emprunt": null,
     "source": {
@@ -1589,8 +1589,8 @@
           "arabe": "من بعد",
           "latin": "men be3d",
           "mot_id": "a1-05-men-be3d",
-          "nature": "adverbe",
-          "glose": "après, ensuite",
+          "nature": "preposition",
+          "glose": "après",
           "francais_indices": [
             5
           ]
@@ -1626,7 +1626,7 @@
       "region": null,
       "registre": "courant",
       "arabe_standard": null,
-      "usage": "Au féminin : r9i9a. Se dit aussi d’une chose fine."
+      "usage": "Au féminin : r9i9a. Se dit aussi d’une chose fine. Pour une personne, on dit aussi D3if."
     },
     "emprunt": null,
     "source": {
@@ -1784,8 +1784,8 @@
     "theme": "sante",
     "niveau": "B1",
     "exemple": {
-      "arabe": "الجسم محتاج الراحة.",
-      "latin": "jjism m7taj rra7a.",
+      "arabe": "الجسم محتاج ل الراحة.",
+      "latin": "jjism m7taj l rra7a.",
       "francais": "Le corps a besoin de repos.",
       "audio": null,
       "segments": [
@@ -1825,6 +1825,16 @@
           ]
         },
         {
+          "arabe": "ل",
+          "latin": "l",
+          "mot_id": null,
+          "nature": "preposition",
+          "glose": "à",
+          "francais_indices": [
+            4
+          ]
+        },
+        {
           "arabe": "الراحة",
           "latin": "rra7a",
           "mot_id": "a2-23-ra7a",
@@ -1843,7 +1853,6 @@
           ],
           "glose": "le repos",
           "francais_indices": [
-            4,
             5
           ]
         }
@@ -1885,8 +1894,8 @@
     "theme": "sante",
     "niveau": "B1",
     "exemple": {
-      "arabe": "سمعت بلّي نتا مريض. ما يكون باس!",
-      "latin": "sme3t bila nta mriD. ma ykoun bas!",
+      "arabe": "سمعت بلي نتا مريض. ما يكون باس!",
+      "latin": "sme3t belli nta mriD. ma ykoun bas!",
       "francais": "J’ai appris que tu es malade. J’espère que ce n’est rien !",
       "audio": null,
       "segments": [
@@ -1915,8 +1924,8 @@
           ]
         },
         {
-          "arabe": "بلّي",
-          "latin": "bila",
+          "arabe": "بلي",
+          "latin": "belli",
           "mot_id": null,
           "nature": "connecteur",
           "glose": "que",
@@ -2640,17 +2649,29 @@
     "theme": "sante",
     "niveau": "B1",
     "exemple": {
-      "arabe": "كيتمشّى ب العكّاز.",
+      "arabe": "كيتمشّا ب العكّاز.",
       "latin": "kaytmechcha b l3oukkaz.",
       "francais": "Il marche avec une canne.",
       "audio": null,
       "segments": [
         {
-          "arabe": "كيتمشّى",
+          "arabe": "كيتمشّا",
           "latin": "kaytmechcha",
           "mot_id": "a1-12-kantmechcha",
           "nature": "verbe",
-          "glose": "il se promène",
+          "parties": [
+            {
+              "latin": "kay",
+              "arabe": "كي",
+              "role": "prefixe"
+            },
+            {
+              "latin": "tmechcha",
+              "arabe": "تمشّا",
+              "role": "radical"
+            }
+          ],
+          "glose": "il marche",
           "francais_indices": [
             0,
             1
@@ -3097,7 +3118,7 @@
       "region": null,
       "registre": "courant",
       "arabe_standard": null,
-      "usage": "Sans rien manger ni boire depuis le réveil."
+      "usage": "Sans avoir mangé depuis le réveil. Pour l’eau et les médicaments, demande au médecin."
     },
     "emprunt": null,
     "source": {

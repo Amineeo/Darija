@@ -7,7 +7,12 @@
     "arabe": "برا",
     "latin": "bra",
     "modele": "defectueux",
-    "temps_absents": [],
+    "temps_absents": [
+      {
+        "temps": "imperatif",
+        "raison": "On n’ordonne pas de guérir. Pour le souhaiter : lah ychafik."
+      }
+    ],
     "formes": [
       {
         "temps": "passe",
@@ -1536,142 +1541,6 @@
           }
         ],
         "audio": null
-      },
-      {
-        "temps": "imperatif",
-        "personne": "2sm",
-        "polarite": "affirmatif",
-        "arabe": "برا",
-        "latin": "bra",
-        "parties": [
-          {
-            "latin": "bra",
-            "role": "radical"
-          }
-        ],
-        "audio": null
-      },
-      {
-        "temps": "imperatif",
-        "personne": "2sm",
-        "polarite": "negatif",
-        "arabe": "ما تبراش",
-        "latin": "ma tbrach",
-        "parties": [
-          {
-            "latin": "ma",
-            "role": "negation"
-          },
-          {
-            "latin": "t",
-            "role": "prefixe"
-          },
-          {
-            "latin": "bra",
-            "role": "radical"
-          },
-          {
-            "latin": "ch",
-            "role": "negation"
-          }
-        ],
-        "audio": null
-      },
-      {
-        "temps": "imperatif",
-        "personne": "2sf",
-        "polarite": "affirmatif",
-        "arabe": "براي",
-        "latin": "bray",
-        "parties": [
-          {
-            "latin": "bra",
-            "role": "radical"
-          },
-          {
-            "latin": "y",
-            "role": "suffixe"
-          }
-        ],
-        "audio": null
-      },
-      {
-        "temps": "imperatif",
-        "personne": "2sf",
-        "polarite": "negatif",
-        "arabe": "ما تبرايش",
-        "latin": "ma tbraych",
-        "parties": [
-          {
-            "latin": "ma",
-            "role": "negation"
-          },
-          {
-            "latin": "t",
-            "role": "prefixe"
-          },
-          {
-            "latin": "bra",
-            "role": "radical"
-          },
-          {
-            "latin": "y",
-            "role": "suffixe"
-          },
-          {
-            "latin": "ch",
-            "role": "negation"
-          }
-        ],
-        "audio": null
-      },
-      {
-        "temps": "imperatif",
-        "personne": "2p",
-        "polarite": "affirmatif",
-        "arabe": "براو",
-        "latin": "braw",
-        "parties": [
-          {
-            "latin": "bra",
-            "role": "radical"
-          },
-          {
-            "latin": "w",
-            "role": "suffixe"
-          }
-        ],
-        "audio": null
-      },
-      {
-        "temps": "imperatif",
-        "personne": "2p",
-        "polarite": "negatif",
-        "arabe": "ما تبراوش",
-        "latin": "ma tbrawch",
-        "parties": [
-          {
-            "latin": "ma",
-            "role": "negation"
-          },
-          {
-            "latin": "t",
-            "role": "prefixe"
-          },
-          {
-            "latin": "bra",
-            "role": "radical"
-          },
-          {
-            "latin": "w",
-            "role": "suffixe"
-          },
-          {
-            "latin": "ch",
-            "role": "negation"
-          }
-        ],
-        "audio": null
       }
     ],
     "phrases": [
@@ -2474,7 +2343,7 @@
         "temps": "passe",
         "personne": "3sm",
         "polarite": "negatif",
-        "arabe": "ما داوىش",
+        "arabe": "ما داواش",
         "latin": "ma dawach",
         "parties": [
           {
@@ -2496,7 +2365,7 @@
         "temps": "passe",
         "personne": "3sf",
         "polarite": "affirmatif",
-        "arabe": "داوىت",
+        "arabe": "داوات",
         "latin": "dawat",
         "parties": [
           {
@@ -2514,7 +2383,7 @@
         "temps": "passe",
         "personne": "3sf",
         "polarite": "negatif",
-        "arabe": "ما داوىتش",
+        "arabe": "ما داواتش",
         "latin": "ma dawatch",
         "parties": [
           {
@@ -2628,7 +2497,7 @@
         "temps": "passe",
         "personne": "3p",
         "polarite": "affirmatif",
-        "arabe": "داوىو",
+        "arabe": "داواو",
         "latin": "dawaw",
         "parties": [
           {
@@ -2646,7 +2515,7 @@
         "temps": "passe",
         "personne": "3p",
         "polarite": "negatif",
-        "arabe": "ما داوىوش",
+        "arabe": "ما داواوش",
         "latin": "ma dawawch",
         "parties": [
           {
@@ -4040,7 +3909,7 @@
         "review_status": "a_relire"
       },
       {
-        "arabe": "جدّة داوىت راسها ب القرنفل.",
+        "arabe": "جدّة داوات راسها ب القرنفل.",
         "latin": "jedda dawat rasha b l9renfel.",
         "francais": "Ma grand-mère s’est soignée toute seule avec du clou de girofle.",
         "audio": null,
@@ -4057,7 +3926,7 @@
             ]
           },
           {
-            "arabe": "داوىت",
+            "arabe": "داوات",
             "latin": "dawat",
             "mot_id": "b1-55-dawa",
             "nature": "verbe",
@@ -4523,9 +4392,9 @@
         "review_status": "a_relire"
       },
       {
-        "arabe": "داوي الجرحة ب الما و الصابون.",
-        "latin": "dawi jjer7a b lma w SSaboun.",
-        "francais": "Soigne la blessure avec de l’eau et du savon.",
+        "arabe": "داوي الجرحة الصغيرة ب الما و الصابون.",
+        "latin": "dawi jjer7a SSghira b lma w SSaboun.",
+        "francais": "Soigne la petite blessure avec de l’eau et du savon.",
         "audio": null,
         "segments": [
           {
@@ -4558,6 +4427,33 @@
             "glose": "la plaie, la blessure",
             "francais_indices": [
               1,
+              3
+            ]
+          },
+          {
+            "arabe": "الصغيرة",
+            "latin": "SSghira",
+            "mot_id": "a1-02-sghir",
+            "nature": "adjectif",
+            "parties": [
+              {
+                "arabe": "ال",
+                "latin": "S",
+                "role": "article"
+              },
+              {
+                "arabe": "صغير",
+                "latin": "Sghir",
+                "role": "radical"
+              },
+              {
+                "arabe": "ة",
+                "latin": "a",
+                "role": "suffixe"
+              }
+            ],
+            "glose": "petite, cadette",
+            "francais_indices": [
               2
             ]
           },
@@ -4568,7 +4464,7 @@
             "nature": "preposition",
             "glose": "avec, de",
             "francais_indices": [
-              3
+              4
             ]
           },
           {
@@ -4590,9 +4486,9 @@
             ],
             "glose": "l’eau, de l’eau",
             "francais_indices": [
-              4,
               5,
-              6
+              6,
+              7
             ]
           },
           {
@@ -4602,7 +4498,7 @@
             "nature": "connecteur",
             "glose": "et",
             "francais_indices": [
-              7
+              8
             ]
           },
           {
@@ -4624,8 +4520,8 @@
             ],
             "glose": "le savon",
             "francais_indices": [
-              8,
-              9
+              9,
+              10
             ]
           }
         ],

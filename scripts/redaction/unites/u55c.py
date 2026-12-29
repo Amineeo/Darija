@@ -6,7 +6,7 @@ F('posologie',["Combien de fois : merra, jouj merrat, telt merrat… puis f nnha
  "5oud ddwa jouj_merrat f nnhar. || Prends| le médicament| deux fois|3,4 par jour.",
  "kanchreb ssirou telt_merrat f nnhar. || Je bois| le sirop| trois fois|3,4 par jour.",
  "7ebba koul tmen_swaye3. || Un comprimé| toutes les| huit heures.",
- "5oud lkina men_be3d lmakla, machi 9bel. || Prends| le cachet| après| le repas,| pas| avant.",
+ "5oud lkina men_be3d{après#preposition} lmakla, machi 9bel. || Prends| le cachet| après| le repas,| pas| avant.",
  "dir had tta7alil 3la_rri9. || Fais| ces| analyses| à jeun.",
  "dir lpoumada merra f nnhar, 9bel nn3as. || Mets| la pommade| une fois|3,4 par jour,| avant| de dormir.",
  "ch7al men merra f nnhar? || Combien| de| fois|3,4 par jour ?",
@@ -18,7 +18,7 @@ F('posologie',["Combien de fois : merra, jouj merrat, telt merrat… puis f nnha
  "5oud ddwa jouj_merrat l nhar. || Prends| le médicament| deux fois| par| jour.","« Par jour » se dit f nnhar, avec f et l’article.",
  "« Deux jours » se dit youmayn, et « deux fois » jouj merrat ou merrtayn. Les deux s’entendent.",[
  ('vocabulaire',"koul jouj merrat","koul va avec la durée : koul tmen swaye3. Pour le nombre de fois : jouj merrat f nnhar."),
- ('accord',"tlata merrat","Devant le nom, tlata devient telt : telt merrat."),
+ ('accord',"tlata merrat","Devant merrat, tlata devient telt : telt merrat. De même : telt iyam, « trois jours »."),
  ('vocabulaire',"men be3d ma lmakla","men be3d suffit devant un nom : men be3d lmakla.")])
 F('aller-mieux',["Ça va mieux : wellit 7sen, « je vais mieux maintenant ». On peut comparer : ana 7sen men lbare7.","Ça continue : mazal ou ba9i, puis le présent. mazal kayDerrni, « j’ai encore mal ».","C’est fini : ma b9ach, puis le présent. ma b9ach kayDerrni, « je n’ai plus mal ». Ça empire : l7ri9 kayzid, « la douleur augmente »."],
  "ana 7sen men lbare7. || Je| vais mieux| qu’|3 hier.",
@@ -31,16 +31,16 @@ F('aller-mieux',["Ça va mieux : wellit 7sen, « je vais mieux maintenant ». On
  "rejli mazal menfou5a chwiya. || Ma jambe|1 est encore|3 un peu |2enflée.",
  "kan kay7ekkni bezzaf, w daba t7essen. ||0,1 Ça me démangeait| beaucoup,| et| maintenant| ça va mieux.",
  "baba bra, l7emdoullah. || Mon père| est guéri,| Dieu merci.",
- "mazal ma_brit, ba9i 3eyyan. ||0 Je ne suis pas encore |1guéri,| je suis encore| fatigué.",
+ "mazal ma_britch, ba9i 3eyyan. ||0 Je ne suis pas encore |1guéri,| je suis encore| fatigué.",
  "ila zad l7ri9, 3eyyeT liya. ||0 Si|2 la douleur |1augmente,|3,4 appelle-moi.",
  "lyoum wellit 7sen chwiya. || Aujourd’hui,|1 je vais |3un peu |2mieux.",
- "koul_nhar ana 7sen men lyoum lli 9blou. || Chaque jour,| je| vais mieux| que| le jour| d’|6 avant."],
- "ma_mazalch kayDerrni Dehri. || Je n’ai plus| mal| au dos.","mazal ne se met pas au négatif. « Ne… plus » se dit ma b9ach : ma b9ach kayDerrni.",
+ "Dehri 7sen men lbare7, walakin rejli la. || Mon dos| va mieux| qu’|3 hier,| mais| ma jambe,| non."],
+ "ma_mazalch kayDerrni Dehri. || Je n’ai plus| mal| au dos.","On ne dit pas ma mazalch. « Ne… plus » : ma b9ach kayDerrni. Et « pas encore » : mazal, puis la négation, mazal ma britch.",
  "Avec un mot féminin, tout change : ma b9atch katDerrni, « je n’ai plus mal » (à la dent, à la jambe).",[
  ('negation',"ma mazalch","« Ne… plus » : ma b9ach."),
  ('temps',"mazal Derrni","Après mazal, le présent : mazal kayDerrni."),
  ('accord',"ma b9ach katDerrni Dersa","Dersa est féminin : ma b9atch katDerrni.")])
-F('rapporter-consigne',["Rapporter un ordre ou un conseil : gal liya, puis la forme courte. TTbib gal liya nchreb lma, « le médecin m’a dit de boire de l’eau ».","Le verbe suit la personne qui doit agir : gal liya nchreb (moi), gal lih ychreb (lui), gal liha tchreb (elle).","Pour interdire : gal liya ma nakoulch lmel7a, « il m’a dit de ne pas manger de sel ». Pour une information, on ajoute bila : gal liya bila 3endi TTanSyou."],
+F('rapporter-consigne',["Rapporter un ordre ou un conseil : gal liya, puis la forme courte. TTbib gal liya nchreb lma, « le médecin m’a dit de boire de l’eau ».","Le verbe suit la personne qui doit agir : gal liya nchreb (moi), gal lih ychreb (lui), gal liha tchreb (elle).","Pour interdire : gal liya ma nakoulch lmel7a, « il m’a dit de ne pas manger de sel ». Pour une information, on ajoute belli : gal liya belli 3endi TTanSyou."],
  "TTbib gal_liya nchreb lma. || Le médecin| m’a dit| de boire| de l’eau.",
  "Le français garde l’infinitif : « il m’a dit de boire ». En darija, le verbe change avec la personne : « il m’a dit je-bois ».",[
  "TTbib gal_liya nchreb lma bezzaf. || Le médecin| m’a dit| de boire|4 beaucoup |3d’eau.",
@@ -52,14 +52,14 @@ F('rapporter-consigne',["Rapporter un ordre ou un conseil : gal liya, puis la fo
  "gal_liya nrje3 men_daba simana. || Il m’a dit| de revenir| dans| une semaine.",
  "gal_lina ma_n5afouch. || Il nous a dit| de ne pas avoir peur.",
  "goul lih ya5oud ddwa 9bel_ma yn3es. ||0,1 Dis-lui|2 de prendre| le médicament| avant de| dormir.",
- "gal_liya bila 3endi TTanSyou. || Il m’a dit| que| j’ai| de la tension.",
+ "gal_liya belli 3endi TTanSyou. || Il m’a dit| que| j’ai| de la tension.",
  "TTbib gal_liya n9Te3_lgarrou. || Le médecin| m’a dit| d’arrêter de fumer.",
  "jedda galt_liya ndir 9renfel f Dersa. || Ma grand-mère| m’a dit| de mettre| du clou de girofle| sur| la dent."],
- "TTbib gal_liya chreb lma. || Le médecin| m’a dit| de boire| de l’eau.","L’ordre chreb s’adresse à « toi ». Pour « moi », la forme courte avec n- : gal liya nchreb.",
+ "TTbib gal_liya ychreb lma. || Le médecin| m’a dit| de boire| de l’eau.","ychreb, c’est lui qui boit. Pour « moi », la forme courte avec n- : gal liya nchreb.",
  "On peut aussi citer les mots exacts, comme en français : gal liya: « chreb lma! », il m’a dit : « Bois de l’eau ! »",[
- ('personne',"gal liya ychreb lma, pour « il m’a dit de boire »","C’est moi qui bois : gal liya nchreb."),
+ ('personne',"gal lih nchreb lma, pour « il lui a dit de boire »","C’est lui qui boit : gal lih ychreb."),
  ('temps',"gal liya kanchreb lma","Pour un ordre rapporté, la forme courte : nchreb, sans kan-."),
- ('vocabulaire',"gal liya bach nchreb","« Il m’a dit de » : gal liya, puis le verbe, sans mot entre les deux.")])
+ ('negation',"gal liya la nakoul lmel7a","Pour interdire : ma…ch, comme ailleurs. gal liya ma nakoulch lmel7a.")])
 u.dialogue("Le secret du dentiste","À Essaouira, chez L7ajja Zahra, la logeuse d’Adam. C’est le matin, et Adam n’a pas dormi. Plus tard, il va chez le dentiste.",[
  "L7ajja Zahra : Sba7_l5ir, a adam! malek? wejhek menfou5! || Bonjour,|1,2 Adam !| Qu’est-ce que tu as ?| Ton visage| est enflé !",
  "Adam : katDerrni Dersa, a l7ajja. ma_n3estch llil kamel. || J’ai mal à| une dent,|2,3 L7ajja.| Je n’ai pas dormi|5,6 de toute la nuit.",
@@ -71,24 +71,24 @@ u.dialogue("Le secret du dentiste","À Essaouira, chez L7ajja Zahra, la logeuse 
  "Le dentiste : w lyoum, nta 7sen men lbare7? || Et| aujourd’hui,| tu| vas mieux| qu’|5 hier ?",
  "Adam : la, l7ri9 kayzid. mazal ma_n9derch nakoul l5oubz. || Non,| la douleur| augmente.|4 Je ne peux |3toujours |4pas|5 manger| de pain.",
  "Le dentiste : achmen dwa mtabe3 daba? || Quel| traitement| suis-tu| en ce moment ?",
- "Adam : 9renfel. jouj_merrat f nnhar, men_be3d lmakla. || Du clou de girofle.| Deux fois|2,3 par jour,| après| le repas.",
+ "Adam : 9renfel. jouj_merrat f nnhar, men_be3d{après#preposition} lmakla. || Du clou de girofle.| Deux fois|2,3 par jour,| après| le repas.",
  "Le dentiste : 9renfel?! chkoun gal_lik tdir 9renfel? || Du clou de girofle ?!| Qui| t’a dit| de mettre| du clou de girofle ?",
- "Adam : moulat_ddar. galt_liya 7tta ma_nakoulch l7elwa. || Ma logeuse.| Elle m’a dit| aussi| de ne pas manger| de gâteaux.",
+ "Adam : moulat_ddar. w galt_liya ma_nakoulch l7elwa. || Ma logeuse.| Et| elle m’a dit| de ne pas manger| de gâteaux.",
  "Le dentiste : w hiya, wach katakoul l7elwa? || Et| elle,| est-ce qu’|3 elle mange| des gâteaux ?",
  "Adam : koul_nhar! gal_liha TTbib t7bes, w hiya kat5ebbiha f lmaryou. || Chaque jour !|2 Le médecin |1lui a dit, à elle,| d’arrêter,| et| elle| les cache| dans| l’armoire.",
  "Le dentiste : hhhh! f lmaryou? smiytha l7ajja zahra, yak? || Ha ha ha !| Dans| l’armoire ?| Elle s’appelle| L7ajja| Zahra,| n’est-ce pas ?",
  "Adam : iyeh! kifach 3refti? || Oui !| Comment| le sais-tu ?",
  "Le dentiste : hadik mama! dawatni b l9renfel melli kount Sghir. || C’est| ma mère !| Elle m’a soigné| avec| du clou de girofle| quand| j’étais| petit.",
  "Adam : hhhh! dakchi_3lach welliti Tbib_ssnan! w daba, chkoun ghadi_ydawini? || Ha ha ha !| C’est pour ça| que tu es devenu| dentiste !| Et| maintenant,| qui| va me soigner ?",
- "Le dentiste : ana. 5oud had l7ebbat koul tmen_swaye3, w ma_tgoulhach l mama! || Moi.| Prends| ces| comprimés| toutes les| huit heures,| et| ne le dis pas| à| ma mère !"],[
+ "Le dentiste : ana. 5oud 7ebba koul tmen_swaye3, w ma_tgoulhach l mama! || Moi.| Prends| un comprimé| toutes les| huit heures,| et| ne le dis pas| à| ma mère !"],[
  ("Que conseille L7ajja Zahra à Adam ?",["Du clou de girofle","Un scanner","Une semaine de repos"],0,"dir 9renfel, jouj merrat f nnhar."),
  ("Comment va Adam chez le dentiste ?",["Il va mieux que la veille","Il n’a plus mal","La douleur augmente"],2,"la, l7ri9 kayzid."),
  ("Pourquoi le dentiste connaît-il L7ajja Zahra ?",["C’est sa voisine","C’est sa mère","C’est sa patiente"],1,"hadik mama!")])
 u.texte("Une heure de marche",[
  "ssi brahim mriD_b_ssekkar, w TTanSyou dyalou dima Tal3a. ||0,1 Si Brahim| est diabétique,| et|5 sa |4tension| est toujours| élevée.",
  "TTbib gal_lih yne99eS men l7elwa, w ytmechcha sa3a koul_nhar. || Le médecin| lui a dit| de réduire|3,4 les gâteaux,| et| de marcher| une heure| chaque jour.",
- "gal_lih 7tta ma_yb9ach yekmi. || Il lui a dit| aussi| de ne plus| fumer.",
- "men_be3d chher, ssi brahim rje3 3end TTbib. || Après| un mois,|2,3 Si Brahim| est retourné| chez| le médecin.",
+ "w gal_lih ma_yb9ach yekmi. || Et| il lui a dit| de ne plus| fumer.",
+ "men_be3d{après#preposition} chher, ssi brahim rje3{il_est_retourné@a2-18-rje3} 3end TTbib. || Après| un mois,|2,3 Si Brahim| est retourné| chez| le médecin.",
  "D3af, w TTanSyou dyalou t7essnat. TTbib fre7 bezzaf. || Il avait maigri,| et|3 sa |2tension| s’était améliorée.| Le médecin| était|7 très |6content.",
  "« tbarkellah 3lik! fin katmechcha? » || « Bravo|1 à toi !| Où| marches-tu ? »",
  "« 7da lb7er, a douktour. sa3a koul_nhar, 3la rejliya. » || « Au bord de| la mer,|2,3 docteur.| Une heure| chaque jour,|6,7 à pied. »",
@@ -97,9 +97,9 @@ u.texte("Une heure de marche",[
  ("Comment va-t-il après un mois ?",["Sa tension a augmenté","Il a maigri et va mieux","Il est à l’hôpital"],1,"D3af, w TTanSyou dyalou t7essnat."),
  ("Pourquoi marche-t-il au bord de la mer ?",["Pour voir le médecin","Pour respirer l’air frais","Pour acheter des gâteaux"],2,"kayn wa7ed lma7al temma, 3endou a7sen l7elwa f SSwira!")])
 u.situation("La visite de contrôle","Tu prends un traitement depuis une semaine. Explique au médecin comment tu vas, et comprends la suite.","Le médecin",[
- ('debut',"salam! kifach b9iti men_be3d simana d ddwa? || Bonjour !| Comment| vas-tu| après| une semaine| de| médicaments ?",[("ana 7sen, walakin mazal kayDerrni rasi. || Je| vais mieux,| mais|3 j’ai encore |4mal| à la tête.",'suivi'),("ma_3reftch. mazal mriD. || Je ne sais pas.| Je suis encore| malade.",'precise')],None),
+ ('debut',"salam! kifach b9iti men_be3d{après#preposition} simana d ddwa? || Bonjour !| Comment| vas-tu| après| une semaine| de| médicaments ?",[("ana 7sen, walakin mazal kayDerrni rasi. || Je| vais mieux,| mais|3 j’ai encore |4mal| à la tête.",'suivi'),("ma_3reftch. mazal mriD. || Je ne sais pas.| Je suis encore| malade.",'precise')],None),
  ('precise',"chnou kayDerrek daba? || Où| as-tu mal| maintenant ?",[("rasi mazal kayDerrni, w l7ri9 kayzid f llil. ||1 J’ai encore |2mal |0à la tête,| et| la douleur| augmente| la| nuit.",'suivi'),("walou. bghit nmchi f7ali. || Rien.| Je veux| rentrer| chez moi.",'fin-courte')],None),
- ('suivi',"w ddwa? kifach kata5dou? || Et| le médicament ?| Comment| le prends-tu ?",[("7ebba jouj_merrat f nnhar, men_be3d lmakla. || Un comprimé| deux fois|2,3 par jour,| après| le repas.",'consigne'),("melli kan39el 3lih. || Quand| je pense| à lui.",'regulier')],None),
+ ('suivi',"w ddwa? kifach kata5dou? || Et| le médicament ?| Comment| le prends-tu ?",[("7ebba jouj_merrat f nnhar, men_be3d{après#preposition} lmakla. || Un comprimé| deux fois|2,3 par jour,| après| le repas.",'consigne'),("melli kan39el 3lih. || Quand| je pense| à lui.",'regulier')],None),
  ('regulier',"la! ddwa, 5aSSek ta5dou koul_nhar. || Non !| Le médicament,| tu dois| le prendre| chaque jour.",[("3endek_l7e99. ch7al men merra f nnhar? || Tu as raison.| Combien| de| fois|4,5 par jour ?",'consigne'),("ddwa ma_3endou ma_ydir liya! || Le médicament|1 ne peut |2rien faire| pour moi !",'fin-courte')],None),
  ('consigne',"mezyan. kemmel 7ebba jouj_merrat f nnhar, w dir tta7alil 3la_rri9. || Bien.| Continue :| un comprimé| deux fois|4,5 par jour,| et| fais| les analyses| à jeun.",[("wa5a. 3la_rri9, ya3ni bla makla, yak? || D’accord.| À jeun,| c’est-à-dire| sans| manger,| n’est-ce pas ?",'fin-ok'),("tta7alil? la, ma_bghitch. || Les analyses ?| Non,| je ne veux pas.",'fin-courte')],None),
  ('fin-ok',"iyeh, bla makla. ma_ykoun_bas, nchoufek men_daba simana! || Oui,| sans| manger.| Remets-toi bien,| je te vois| dans| une semaine !",[],('reussie',"Tu as décrit ton état et ton traitement, puis vérifié la consigne. Le suivi est clair.")),

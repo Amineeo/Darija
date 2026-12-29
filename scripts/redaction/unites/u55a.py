@@ -55,6 +55,10 @@ ma_t7besch ; ما تحبسش ; verbe ; b1-41-7bes ; - ; n’arrête pas
 kaychoufni ; كيشوفني ; verbe ; a1-02-chaf ; kay.كي.p+chouf.شوف.r+ni.ني.o ; il me voit
 ma_brit ; ما بريت ; verbe ; bra ; - ; je ne suis pas guéri
 9blou ; قبلو ; preposition ; a1-12-9bel ; 9bl.قبل.P+ou.و.o ; avant lui
+kaytmechcha ; كيتمشّا ; verbe ; a1-12-kantmechcha ; kay.كي.p+tmechcha.تمشّا.r ; il marche
+katmechcha ; كتمشّا ; verbe ; a1-12-kantmechcha ; ka.ك.p+tmechcha.تمشّا.r ; tu marches
+gal_lik ; ڭال ليك ; verbe ; a2-18-gal-liya ; - ; il t’a dit
+ma_britch ; ما بريتش ; verbe ; bra ; - ; je ne suis pas guéri
 ma_mazalch ; ما مازالش ; adverbe ; - ; - ; forme à éviter
 ma_nakoulch ; ما ناكلش ; verbe ; a1-04-kla ; - ; ne pas manger, avec « je »
 ytmechcha ; يتمشّا ; verbe ; a1-12-kantmechcha ; y.ي.p+tmechcha.تمشّا.r ; marcher, avec « il »
@@ -105,12 +109,13 @@ u.verbe('bra','bra','برا',['guérir (être guéri)'],('b1-40-hypotheses',1,0)
  "had lmerD ma_kaybrach bla dwa. || Cette| maladie| ne guérit pas| sans| médicament.",
  "wladi braw, w daba ana lli mriD! || Mes enfants| sont guéris,| et| maintenant,| c’est moi| qui| suis malade !",
  "5oud_ra7tek 7ta tbra. || Prends ton temps| jusqu’à ce que| tu guérisses."])
-u.verbe('dawa','dawa','داوى',['soigner'],('a1-06-heure',0,0),([('sal','daw')],[('سالا','داوى'),('سال','داو')]),el(conj(['soigne','soignes','soigne','soignons','soignez','soignent'],'soigné','soigner')),'defectueux','sentences.csv:19781','Avec ras : dawa rasou, « il s’est soigné tout seul ».',[
+v=u.verbes[-1]; v['temps_absents']=[{'temps':'imperatif','raison':'On n’ordonne pas de guérir. Pour le souhaiter : lah ychafik.'}]; v['formes']=[f for f in v['formes'] if f['temps']!='imperatif']
+u.verbe('dawa','dawa','داوى',['soigner'],('a1-06-heure',0,0),([('sal','daw')],[('سالات','داوات'),('سالاو','داواو'),('سالاش','داواش'),('سالا','داوى'),('سال','داو')]),el(conj(['soigne','soignes','soigne','soignons','soignez','soignent'],'soigné','soigner')),'defectueux','sentences.csv:19781','Avec ras : dawa rasou, « il s’est soigné tout seul ».',[
  "had TTbib kaydawi weldi. || Ce| médecin| soigne| mon fils.",
  "jedda dawat rasha b l9renfel. || Ma grand-mère| s’est soignée|2 toute seule| avec| du clou de girofle.",
  "ma_tdawich rasek bou7dek, sir 3end TTbib. || Ne te soigne pas|1,2 tout seul,| va| chez| le médecin.",
  "chkoun dawa jjer7a dyalek? || Qui| a soigné|3 ta |2blessure ?",
  "had lklinik kaydawiw fiha ga3 nnas. ||0,1 Dans cette clinique,|2 on soigne |-|4 tout| le monde.",
  "ghadi_ndawi Dersti ghedda. || Je vais soigner| ma dent| demain.",
- "dawi jjer7a b lma w SSaboun. || Soigne| la blessure| avec| de l’eau| et| du savon.",
+ "dawi jjer7a SSghira b lma w SSaboun. || Soigne| la |2petite |1blessure|3 avec| de l’eau| et| du savon.",
  "dawina lmech dyal jjiran. || Nous avons soigné| le chat| des| voisins."])

@@ -15,9 +15,9 @@ N('lamba','لامبا','lamba','lampe','la lampe')
 N('moukalama','مكالمة','moukalama','appel','l’appel')
 N('risala','رسالة','risala','message, lettre','le message')
 N('loujisyel','لوجيسيال','loujisyel','logiciel','le logiciel')
-N('brougram','پروڭرام','brougram','programme','le programme')
+N('prougram','پروڭرام','a2-20-prougram','programme','le programme')
 N('terjama','ترجمة','terjama','traduction','la traduction')
-N('briz','پريز','briz','prise','la prise')
+N('briz','بريز','briz','prise','la prise')
 N('5iT','خيط','5it','fil','le fil')
 u.defs('''
 kayTfa ; كيطفا ; verbe ; a1-14-tafi ; kay.كي.p+Tfa.طفا.r ; il s’éteint
@@ -28,7 +28,10 @@ bjehd ; بجهد ; adverbe ; - ; - ; fort
 bjouj ; بجوج ; adverbe ; - ; - ; tous les deux
 l5Der ; الخضر ; adjectif ; a1-11-5der ; l.ال.a+5Der.خضر.r ; vert
 we9tma ; وقتما ; connecteur ; we9tma ; - ; chaque fois que, quand
-dicharja ; ديشارجا ; adjectif ; dicharja ; - ; à plat, déchargé
+dicharja ; ديشارجا ; verbe ; dicharja ; - ; il s’est déchargé
+nketbou ; نكتبو ; verbe ; a2-28-kteb ; n.ن.p+ketb.كتب.r+ou.و.s ; écrire, avec « nous »
+ma_kaynach ; ما كايناش ; negation ; a1-07-kayn ; - ; il n’y a pas, pour un nom féminin
+ttellaja ; التلاجة ; nom ; a1-07-tellaja ; t.ال.a+tellaja.تلاجة.r ; le frigo
 lalarm ; لالارم ; nom ; lalarm ; - ; l’alarme
 lizikoutour ; ليزيكوتور ; nom ; lizikoutour ; - ; les écouteurs
 5wat ; خوات ; verbe ; 5wa ; 5w.خو.r+at.ات.s ; elle s’est vidée
@@ -97,7 +100,7 @@ tchoufouh ; تشوفوه ; verbe ; a1-02-chaf ; t.ت.p+chouf.شوف.r+ou.و.s+h.
 reda ; رضا ; nom ; - ; - ; Reda
 ''')
 def el(g): return lambda t,p,pol: re.sub(r'\b(j|n)e (?=[aeéèiou])',r'\1’',g(t,p,pol))
-u.verbe('werrek','werrek','ورّك',['appuyer'],('a2-27-logement',0,0),([('9elleb','werrek'),('9ellb','werrk')],[('قلّب','ورّك')]),el(conj(['appuie','appuies','appuie','appuyons','appuyez','appuient'],'appuyé','appuyer')),'regulier','ongoing/21.csv:736','S’emploie avec 3la : werrek 3la lbouTouna, « appuie sur le bouton ».',[
+u.verbe('werrek','werrek','ورّك',['appuyer'],('a2-27-logement',0,0),([('9elleb','werrek'),('9ellb','werrk')],[('قلّب','ورّك')]),el(conj(['appuie','appuies','appuie','appuyons','appuyez','appuient'],'appuyé','appuyer')),'regulier','ongoing/21.csv:736','Devant une chose, avec 3la : werrek 3la lbouTouna, « appuie sur le bouton ». Mais : werrek hna, « appuie ici ».',[
  "werrek hna bach tch3el. || Appuie| ici| pour qu’|3 elle s’allume.",
  "werrekt 3la lbouTouna, walakin walou! || J’ai appuyé| sur| le bouton,| mais| rien !",
  "3lach katwerrek bjehd? werrek bchwiya! || Pourquoi| appuies-tu| si fort ?| Appuie| doucement !",

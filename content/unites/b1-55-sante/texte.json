@@ -301,11 +301,21 @@
       "review_status": "a_relire"
     },
     {
-      "arabe": "ڭال ليه حتى ما يبقاش يكمي.",
-      "latin": "gal lih 7tta ma yb9ach yekmi.",
-      "francais": "Il lui a dit aussi de ne plus fumer.",
+      "arabe": "و ڭال ليه ما يبقاش يكمي.",
+      "latin": "w gal lih ma yb9ach yekmi.",
+      "francais": "Et il lui a dit de ne plus fumer.",
       "audio": null,
       "segments": [
+        {
+          "arabe": "و",
+          "latin": "w",
+          "mot_id": "a1-01-w",
+          "nature": "connecteur",
+          "glose": "et",
+          "francais_indices": [
+            0
+          ]
+        },
         {
           "arabe": "ڭال ليه",
           "latin": "gal lih",
@@ -313,19 +323,9 @@
           "nature": "expression",
           "glose": "il lui a dit",
           "francais_indices": [
-            0,
             1,
             2,
-            3
-          ]
-        },
-        {
-          "arabe": "حتى",
-          "latin": "7tta",
-          "mot_id": "a1-03-7tta",
-          "nature": "adverbe",
-          "glose": "aussi",
-          "francais_indices": [
+            3,
             4
           ]
         },
@@ -382,8 +382,8 @@
           "arabe": "من بعد",
           "latin": "men be3d",
           "mot_id": "a1-05-men-be3d",
-          "nature": "adverbe",
-          "glose": "après, ensuite",
+          "nature": "preposition",
+          "glose": "après",
           "francais_indices": [
             0
           ]
@@ -426,7 +426,7 @@
           "latin": "rje3",
           "mot_id": null,
           "nature": "verbe",
-          "glose": "reviens",
+          "glose": "il est retourné@a2-18-rje3",
           "francais_indices": [
             5,
             6
@@ -625,7 +625,7 @@
       "review_status": "a_relire"
     },
     {
-      "arabe": "« تبارك الله عليك! فين كتمشّى؟ »",
+      "arabe": "« تبارك الله عليك! فين كتمشّا؟ »",
       "latin": "« tbarkellah 3lik! fin katmechcha? »",
       "francais": "« Bravo à toi ! Où marches-tu ? »",
       "audio": null,
@@ -676,11 +676,23 @@
           ]
         },
         {
-          "arabe": "كتمشّى",
+          "arabe": "كتمشّا",
           "latin": "katmechcha",
           "mot_id": "a1-12-kantmechcha",
           "nature": "verbe",
-          "glose": "elle marche",
+          "parties": [
+            {
+              "latin": "ka",
+              "arabe": "ك",
+              "role": "prefixe"
+            },
+            {
+              "latin": "tmechcha",
+              "arabe": "تمشّا",
+              "role": "radical"
+            }
+          ],
+          "glose": "tu marches",
           "francais_indices": [
             4
           ]

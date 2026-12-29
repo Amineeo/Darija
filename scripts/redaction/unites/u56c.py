@@ -1,6 +1,6 @@
 from u56b import *
 F=u.fiche
-F('servir-a',["Demander l’usage : lach kaynfe3 ? pour un masculin, lach katnfe3 ? pour un féminin. lach katnfe3 had lbouTouna? « À quoi sert ce bouton ? »","Expliquer : kanste3mlouh bach…, kanste3mlouha bach…, « on l’utilise pour… », puis la forme courte.","Avec un nom : katnfe3 f tterjama, « elle sert à la traduction »."],
+F('servir-a',["Demander l’usage : lach kaynfe3 ? pour un masculin, lach katnfe3 ? pour un féminin. lach katnfe3 had lbouTouna? « À quoi sert ce bouton ? »","Expliquer : kanste3mlouh bach…, kanste3mlouha bach…, « on l’utilise pour… », puis la forme courte.","Avec un nom : katnfe3 f tterjama, « elle sert à la traduction ». On entend aussi 3layach kaynfe3 ? et lach kaySle7 ?, de même sens."],
  "kanste3mlouha bach nSewwrou. || On l’utilise| pour| filmer.",
  "Le français dit « à quoi ça sert ». En darija, nfe3 veut dire « être utile » : « à quoi est-ce utile ? ».",[
  "lach katnfe3 had lbouTouna? || À quoi| sert| ce| bouton ?",
@@ -9,18 +9,18 @@ F('servir-a',["Demander l’usage : lach kaynfe3 ? pour un masculin, lach katnfe
  "had laplikasyoun katnfe3 f tterjama. || Cette| application| sert| à| la traduction.",
  "werrek hna bach t7ell lvidyou. || Appuie| ici| pour| ouvrir| la vidéo.",
  "ma_3reftch lach kaynfe3 had jjihaz. || Je ne sais pas| à quoi| sert| cet| appareil.",
- "lklavi kaynfe3 bach tkteb dghya. || Le clavier| sert| à| écrire| vite.",
+ "lklavi kanste3mlouh bach nketbou dghya. || Le clavier,| on l’utilise| pour| écrire| vite.",
  "kanste3mel llamba bach n9ra f llil. || J’utilise| la lampe| pour| lire| la| nuit.",
  "ach katdir had lbouTouna l7emra? || Que| fait| ce| bouton| rouge ?",
  "nadia katste3mel lantirnit bach t9ra. || Nadia| utilise| internet| pour| étudier.",
- "had lbrougram moufid bach tterjem. || Ce| programme| est utile| pour| traduire.",
+ "had lprougram moufid bach tterjem. || Ce| programme| est utile| pour| traduire.",
  "rroubou fih bezzaf d lbouTounat. lach kaynf3ou? || Le robot| a| beaucoup| de| boutons.| À quoi| servent-ils ?"],
  "kanste3mlou had l5iT bach kancharjiw. || On utilise| ce| fil| pour| charger.","Après bach, la forme courte, sans kan- : bach ncharjiw.",
  "« ach katdir? » demande ce que fait le bouton ; « lach katnfe3? » demande son utilité. Les deux se disent.",[
  ('temps',"bach kancharji","Après bach, la forme courte : bach ncharji."),
  ('accord',"lach kaynfe3 had lbouTouna","bouTouna est féminin : lach katnfe3."),
  ('vocabulaire',"3lach katnfe3 ?","3lach demande la cause, « pourquoi ». L’utilité se demande avec lach.")])
-F('chaque-fois',["we9tma, « chaque fois que », « quand », se place devant un verbe : we9tma bghiti, « quand tu veux ».","Le verbe qui suit est au passé ou à la forme courte, sans kan- : we9tma d5el, we9tma nwerrek.","koul merra, « à chaque fois », s’emploie seul. Pour le lieu : finma mchit, « partout où je vais »."],
+F('chaque-fois',["we9tma, « chaque fois que », « quand », se place devant un verbe : we9tma bghiti, « quand tu veux ».","Le plus simple : mets ensuite le passé ou la forme courte, we9tma d5el, we9tma nwerrek. On entend aussi la forme en kan-.","koul merra, « à chaque fois », s’ajoute à une phrase complète : koul merra kannsa. Pour le lieu : finma mchit, « partout où je vais »."],
  "we9tma nwerrek hna, kayTfa. || Chaque fois que| j’appuie| ici,| il s’éteint.",
  "En français, « chaque fois que tu veux » prend un présent. En darija, we9tma prend souvent un passé : we9tma bghiti.",[
  "we9tma nwerrek hna, kayTfa. || Chaque fois que| j’appuie| ici,| il s’éteint.",
@@ -29,7 +29,7 @@ F('chaque-fois',["we9tma, « chaque fois que », « quand », se place devant un
  "we9tma d5el karim l ddar, kaych3el ttelfaza. || Chaque fois que|2 Karim |1entre| à| la maison,| il allume| la télé.",
  "finma mchit, kanl9a rrizou. || Partout où| je vais,| je trouve| du réseau.",
  "we9tma 3eyyeTt lih, tilifounou Tafi. || Chaque fois que|1,2 je l’appelle,| son téléphone| est éteint.",
- "we9tma ja rrizou, SifeT lmisaj. || Quand|2 le réseau |1revient,| envoie| le message.",
+ "we9tma n7ell had laplikasyoun, lpisi kaytblouka. || Chaque fois que| j’ouvre| cette| application,| l’ordinateur| se bloque.",
  "wach katTfa koul_merra? || Est-ce qu’| elle s’éteint| à chaque fois ?",
  "we9tma 7tajitini, ana hna. || Chaque fois que| tu as besoin de moi,| je| suis là.",
  "koul_merra nefs lmouchkil: lpisi kaytblouka. || À chaque fois,| le même| problème :| l’ordinateur| se bloque.",
@@ -38,8 +38,8 @@ F('chaque-fois',["we9tma, « chaque fois que », « quand », se place devant un
  "we9tma lli bghiti, 3eyyeT liya. || Quand|2 tu veux,|3,4 appelle-moi.","we9tma contient déjà « que » : pas de lli après.",
  "mnin et melli, « quand », parlent aussi d’une seule fois ; we9tma parle de toutes les fois, ou de n’importe quand.",[
  ('vocabulaire',"we9tma lli bghiti","Sans lli : we9tma bghiti."),
- ('temps',"we9tma kanwerrek","Après we9tma, le passé ou la forme courte : we9tma nwerrek."),
- ('vocabulaire',"koul merra bghiti","koul merra s’emploie seul. Devant un verbe : we9tma bghiti.")])
+ ('ordre',"bghiti we9tma","we9tma se place devant le verbe : we9tma bghiti."),
+ ('personne',"we9tma 7tajitek, pour « quand tu as besoin de moi »","7tajitek : c’est moi qui ai besoin de toi. Ici : we9tma 7tajitini.")])
 F('tout-seul',["bou7d- prend la terminaison de la personne : bou7di (moi), bou7dek (toi), bou7dou (lui), bou7dha (elle), bou7dna (nous).","Pour un appareil : « sans que personne n’y touche ». TTabliT katTfa bou7dha, « la tablette s’éteint toute seule ».","Pour dire « sans que » : bla ma, puis la forme courte. bla ma nwerrek, « sans que j’appuie »."],
  "TTabliT katTfa bou7dha. || La tablette| s’éteint| toute seule.",
  "« Tout seul » change avec le genre en français ; en darija, il change avec la personne : bou7di, bou7dek, bou7dou…",[
@@ -64,11 +64,11 @@ u.dialogue("Le bouton rouge","À Essaouira, dans la cuisine de L7ajja Zahra. Ell
  "L7ajja Zahra : a adam, aji 3afak! TTabliT dyali katTfa bou7dha! ||0,1 Adam,| viens,| s’il te plaît !|5 Ma |4tablette| s’éteint| toute seule !",
  "Adam : werrini. wach katTfa koul_merra? || Montre-moi.| Est-ce qu’| elle s’éteint| à chaque fois ?",
  "L7ajja Zahra : iyeh! we9tma bghit ntferrej f chi vidyou, katTfa. || Oui !| Chaque fois que| je veux| regarder|4,5 une |6vidéo,| elle s’éteint.",
- "Adam : ma_t9ell9ich, a l7ajja. machi 5asra, ghir dicharja. || Ne t’inquiète pas,|1,2 L7ajja.| Elle n’est pas| en panne,| elle est juste| déchargée.",
+ "Adam : ma_t9ell9ich, a l7ajja. machi 5asra, lbatri 5awya. || Ne t’inquiète pas,|1,2 L7ajja.| Elle n’est pas| en panne,| la batterie| est vide.",
  "L7ajja Zahra : w had l5iT lbyeD, lach kaynfe3? || Et| ce| fil| blanc,| à quoi| sert-il ?",
  "Adam : hada charjour! kanste3mlouh bach ncharjiw TTabliT. || C’est| un chargeur !| On l’utilise| pour| charger| la tablette.",
  "L7ajja Zahra : charjour?! ana kanrbeT bih lma3dnous! || Un chargeur ?!| Moi,| j’attache|4 le persil |3avec !",
- "Adam : hhhh! diri l5iT f lbriz, w werrki 3la had lbouTouna. || Ha ha ha !| Mets| le fil| dans| la prise,| et| appuie| sur| ce| bouton.",
+ "Adam : hhhh! diri l5iT f lbriz, w werrki 3la had lbouTouna l7emra. || Ha ha ha !| Mets| le fil| dans| la prise,| et| appuie| sur| ce| bouton| rouge.",
  "L7ajja Zahra : ch3lat! w had laplikasyoun, lach katnfe3? || Elle s’est allumée !| Et| cette| application,| à quoi| sert-elle ?",
  "Adam : hadi lkamira. kanste3mlouha bach nSewwrou lvidyouwat. || C’est| la caméra.| On l’utilise| pour| filmer| des vidéos.",
  "L7ajja Zahra : ah, hadi kan3refha! kanste3melha koul_nhar. || Ah,| celle-là,| je la connais !| Je l’utilise| chaque jour.",
@@ -81,20 +81,20 @@ u.dialogue("Le bouton rouge","À Essaouira, dans la cuisine de L7ajja Zahra. Ell
  "Adam : hhhh! w chnou kaygoulou nnas? || Ha ha ha !| Et| que|3 disent|4 les gens ?",
  "Reda : kaygoulou: « chkoun had lfennan? bghina lvidyou jjay! » || Ils disent :| « Qui est| cet| artiste ?| On veut| la vidéo| suivante ! »",
  "L7ajja Zahra : ghedda tchoufouh! ttilifoun fou9 ttellaja, w lkamira 5eddama! || Demain,| vous la verrez !| Le téléphone| est sur| le frigo,| et| la caméra| tourne !"],[
- ("Pourquoi la tablette s’éteint-elle ?",["Elle est cassée","Elle n’est pas chargée","L’écran est bloqué"],1,"machi 5asra, ghir dicharja."),
+ ("Pourquoi la tablette s’éteint-elle ?",["Elle est cassée","Elle n’est pas chargée","L’écran est bloqué"],1,"machi 5asra, lbatri 5awya."),
  ("À quoi sert le fil blanc, pour L7ajja Zahra ?",["À attacher le persil","À filmer","À allumer le four"],0,"ana kanrbeT bih lma3dnous!"),
  ("Que filme L7ajja Zahra ?",["Sa rue","Son petit-fils","Des vidéos de cuisine… et Adam"],2,"lbare7 Sewwratek nta!")])
 u.texte("La maison intelligente",[
  "karim chra roubou kaychTTeb ddar, w lambat kaych3lou b ttilifoun. || Karim| a acheté| un robot| qui balaie| la maison,| et| des lampes| qui s’allument| avec| le téléphone.",
  "we9tma d5el l ddar, kaywerrek 3la laplikasyoun, w koulchi kaych3el bou7dou. || Chaque fois qu’|1 il entre| à| la maison,| il appuie| sur| l’application,| et| tout| s’allume| tout seul.",
  "« ttiknouloujya zwina! ma_b9itch m7taj nnouD! » || « La technologie,| c’est beau !| Je n’ai plus| besoin| de me lever ! »",
- "wa7ed llila, tilifounou b9a dicharja, w lcharjour kan f l5edma. ||0,1 Un soir,| son téléphone| est resté| à plat,| et| le chargeur| était| au| travail.",
+ "wa7ed llila, tilifounou dicharja, w lcharjour kan f l5edma. ||0,1 Un soir,| son téléphone| s’est déchargé,| et| le chargeur| était| au| travail.",
  "karim gles f DDlam sa3a kamla. || Karim| est resté assis| dans| le noir| une heure| entière.",
  "jarou driss de99 f lbab: « 3lach gales f DDlam? » || Son voisin| Driss| a frappé| à| la porte :| « Pourquoi| es-tu assis| dans| le noir ? »",
  "« tilifouni dicharja, w llambat ma_kaych3louch bla bih! » || « Mon téléphone| est à plat,| et| les lampes| ne s’allument pas| sans| lui ! »",
  "driss werrek 3la lbouTouna lli f l7iT, w DDou ch3el. || Driss| a appuyé| sur| le bouton| qui| est au| mur,| et| la lumière| s’est allumée."],[
  ("Avec quoi Karim allume-t-il ses lampes ?",["Avec son téléphone","Avec un robot","Avec une alarme"],0,"lambat kaych3lou b ttilifoun."),
- ("Pourquoi reste-t-il dans le noir ?",["Il y a une panne dans le quartier","Son téléphone est déchargé","Les lampes sont cassées"],1,"tilifounou b9a dicharja."),
+ ("Pourquoi reste-t-il dans le noir ?",["Il y a une panne dans le quartier","Son téléphone est déchargé","Les lampes sont cassées"],1,"tilifounou dicharja, w lcharjour kan f l5edma."),
  ("Que fait Driss ?",["Il prête son chargeur","Il répare la lampe","Il appuie sur le bouton du mur"],2,"driss werrek 3la lbouTouna lli f l7iT.")])
 u.situation("Le téléphone du voisin","Un voisin âgé n’arrive plus à se servir de son téléphone. Trouve le problème, et explique-lui quoi faire.","Le voisin",[
  ('debut',"salam, a weldi! tilifouni ma_b9ach 5eddam. ach ndir? || Bonjour,|1,2 mon petit !| Mon téléphone| ne|5 marche |4plus.| Que| faire ?",[("werrini. wach kayTfa bou7dou? || Montre-moi.| Est-ce qu’| il s’éteint| tout seul ?",'suivi'),("5aser! chri wa7ed jdid. || Il est cassé !| Achètes-en| un| neuf.",'precise')],None),
@@ -103,6 +103,6 @@ u.situation("Le téléphone du voisin","Un voisin âgé n’arrive plus à se se
  ('regulier',"kifach? weldi kay3eyyeT liya koul_nhar! || Comment ça ?| Mon fils|2,3 m’appelle| chaque jour !",[("3endek_l7e99. Tfih, w 3awed ch3lou. || Tu as raison.| Éteins-le,| et|3,4 rallume-le.",'consigne'),("goulha l weldek! || Dis-le| à| ton fils !",'fin-courte')],None),
  ('consigne',"ch3el! walakin lbatri 5awya. ach ndir daba? || Il s’est allumé !| Mais| la batterie| est vide.| Que| faire| maintenant ?",[("dir l5iT f lbriz, w tsenna sa3a. || Mets| le fil| dans| la prise,| et| attends| une heure.",'fin-ok'),("walou. 5ellih hakka. || Rien.| Laisse-le| comme ça.",'fin-courte')],None),
  ('fin-ok',"llah_y5ellik, a weldi! we9tma 7tajitek, ghadi_n3eyyeT lik! || Merci beaucoup,|1,2 mon petit !| Chaque fois que| j’aurai besoin de toi,| je vais t’|6 appeler !",[],('reussie',"Tu as trouvé le problème et expliqué chaque geste. Ton voisin a compris, et il va te rappeler souvent.")),
- ('fin-courte',"wa5a, choukran. ghadi_nsewwel weldi. || D’accord,| merci.| Je vais demander à| mon fils.",[],('maladroite',"Ton voisin repart avec un téléphone en panne. Essaie : werrini, puis werrek 3la had lbouTouna bach…"))])
+ ('fin-courte',"wa5a, choukran. ghadi_nsewwel weldi. || D’accord,| merci.| Je vais demander à| mon fils.",[],('maladroite',"Ton voisin repart sans solution. Essaie : werrini, puis werrek 3la had lbouTouna bach…"))])
 u.unite([('Adam',"l’apprenant, qui répare tout sauf le four"),('L7ajja Zahra',"sa logeuse à Essaouira, plus connectée qu’on ne croit"),('Reda',"le petit-fils de L7ajja Zahra")],"Le téléphone au Maroc",
  "Au Maroc, presque tout passe par le téléphone : on discute, on commande et on vend sur les messageries, souvent par messages vocaux. Beaucoup de gens n’ont pas d’abonnement : ils achètent une recharge dans une petite boutique. Le vocabulaire vient surtout du français, avec un habit marocain : tilifoun, charjour, laplikasyoun, ncharji, ntkounikta. Quand un appareil tombe en panne, on ne le jette pas : dans chaque quartier, un réparateur le remet en marche pour quelques dirhams. Et beaucoup de grands-mères ont leur chaîne de cuisine, suivie par des milliers de personnes.")

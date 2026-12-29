@@ -385,8 +385,8 @@
             "arabe": "من بعد",
             "latin": "men be3d",
             "mot_id": "a1-05-men-be3d",
-            "nature": "adverbe",
-            "glose": "après, ensuite",
+            "nature": "preposition",
+            "glose": "après",
             "francais_indices": [
               3
             ]
@@ -1358,7 +1358,7 @@
       {
         "nature": "accord",
         "erreur": "tlata merrat",
-        "explication": "Devant le nom, tlata devient telt : telt merrat."
+        "explication": "Devant merrat, tlata devient telt : telt merrat. De même : telt iyam, « trois jours »."
       },
       {
         "nature": "vocabulaire",
@@ -2068,8 +2068,8 @@
         "review_status": "a_relire"
       },
       {
-        "arabe": "مازال ما بريت، باقي عيّان.",
-        "latin": "mazal ma brit, ba9i 3eyyan.",
+        "arabe": "مازال ما بريتش، باقي عيّان.",
+        "latin": "mazal ma britch, ba9i 3eyyan.",
         "francais": "Je ne suis pas encore guéri, je suis encore fatigué.",
         "audio": null,
         "segments": [
@@ -2088,8 +2088,8 @@
             ]
           },
           {
-            "arabe": "ما بريت",
-            "latin": "ma brit",
+            "arabe": "ما بريتش",
+            "latin": "ma britch",
             "mot_id": "b1-55-bra",
             "nature": "verbe",
             "glose": "je ne suis pas guéri",
@@ -2278,30 +2278,33 @@
         "review_status": "a_relire"
       },
       {
-        "arabe": "كل نهار أنا حسن من اليوم اللي قبلو.",
-        "latin": "koul nhar ana 7sen men lyoum lli 9blou.",
-        "francais": "Chaque jour, je vais mieux que le jour d’avant.",
+        "arabe": "ضهري حسن من البارح، ولكن رجلي لا.",
+        "latin": "Dehri 7sen men lbare7, walakin rejli la.",
+        "francais": "Mon dos va mieux qu’hier, mais ma jambe, non.",
         "audio": null,
         "segments": [
           {
-            "arabe": "كل نهار",
-            "latin": "koul nhar",
-            "mot_id": "a1-12-koul-nhar",
-            "nature": "adverbe",
-            "glose": "tous les jours",
+            "arabe": "ضهري",
+            "latin": "Dehri",
+            "mot_id": "a1-09-dher",
+            "nature": "nom",
+            "parties": [
+              {
+                "arabe": "ضهر",
+                "latin": "Dehr",
+                "role": "radical"
+              },
+              {
+                "arabe": "ي",
+                "latin": "i",
+                "nature": "pronom",
+                "role": "pronom"
+              }
+            ],
+            "glose": "mon dos",
             "francais_indices": [
               0,
               1
-            ]
-          },
-          {
-            "arabe": "أنا",
-            "latin": "ana",
-            "mot_id": "a1-01-ana",
-            "nature": "pronom",
-            "glose": "moi, je",
-            "francais_indices": [
-              2
             ]
           },
           {
@@ -2311,8 +2314,8 @@
             "nature": "adverbe",
             "glose": "mieux",
             "francais_indices": [
-              3,
-              4
+              2,
+              3
             ]
           },
           {
@@ -2322,50 +2325,59 @@
             "nature": "preposition",
             "glose": "de",
             "francais_indices": [
+              4
+            ]
+          },
+          {
+            "arabe": "البارح",
+            "latin": "lbare7",
+            "mot_id": "a1-06-lbare7",
+            "nature": "adverbe",
+            "glose": "hier",
+            "francais_indices": [
               5
             ]
           },
           {
-            "arabe": "اليوم",
-            "latin": "lyoum",
-            "mot_id": "a1-06-lyoum",
-            "nature": "adverbe",
-            "glose": "aujourd’hui",
+            "arabe": "ولكن",
+            "latin": "walakin",
+            "mot_id": "a1-02-walakin",
+            "nature": "connecteur",
+            "glose": "mais",
             "francais_indices": [
-              6,
-              7
+              6
             ]
           },
           {
-            "arabe": "اللي",
-            "latin": "lli",
-            "mot_id": null,
-            "nature": "connecteur",
-            "glose": "qui, que",
+            "arabe": "رجلي",
+            "latin": "rejli",
+            "mot_id": "a1-09-rjel",
+            "nature": "nom",
+            "parties": [
+              {
+                "arabe": "رجل",
+                "latin": "rejl",
+                "role": "radical"
+              },
+              {
+                "arabe": "ي",
+                "latin": "i",
+                "nature": "pronom",
+                "role": "pronom"
+              }
+            ],
+            "glose": "ma jambe",
             "francais_indices": [
+              7,
               8
             ]
           },
           {
-            "arabe": "قبلو",
-            "latin": "9blou",
-            "mot_id": "a1-12-9bel",
-            "nature": "preposition",
-            "parties": [
-              {
-                "latin": "9bl",
-                "arabe": "قبل",
-                "role": "preposition",
-                "nature": "preposition"
-              },
-              {
-                "latin": "ou",
-                "arabe": "و",
-                "role": "pronom",
-                "nature": "pronom"
-              }
-            ],
-            "glose": "avant lui",
+            "arabe": "لا",
+            "latin": "la",
+            "mot_id": null,
+            "nature": "adverbe",
+            "glose": "non",
             "francais_indices": [
               9
             ]
@@ -2454,7 +2466,7 @@
           }
         ]
       },
-      "explication": "mazal ne se met pas au négatif. « Ne… plus » se dit ma b9ach : ma b9ach kayDerrni."
+      "explication": "On ne dit pas ma mazalch. « Ne… plus » : ma b9ach kayDerrni. Et « pas encore » : mazal, puis la négation, mazal ma britch."
     },
     "exception": "Avec un mot féminin, tout change : ma b9atch katDerrni, « je n’ai plus mal » (à la dent, à la jambe).",
     "erreurs_probables": [
@@ -2487,7 +2499,7 @@
     "regle": [
       "Rapporter un ordre ou un conseil : gal liya, puis la forme courte. TTbib gal liya nchreb lma, « le médecin m’a dit de boire de l’eau ».",
       "Le verbe suit la personne qui doit agir : gal liya nchreb (moi), gal lih ychreb (lui), gal liha tchreb (elle).",
-      "Pour interdire : gal liya ma nakoulch lmel7a, « il m’a dit de ne pas manger de sel ». Pour une information, on ajoute bila : gal liya bila 3endi TTanSyou."
+      "Pour interdire : gal liya ma nakoulch lmel7a, « il m’a dit de ne pas manger de sel ». Pour une information, on ajoute belli : gal liya belli 3endi TTanSyou."
     ],
     "schema": {
       "arabe": "الطبيب ڭال ليا نشرب الما.",
@@ -3300,8 +3312,8 @@
         "review_status": "a_relire"
       },
       {
-        "arabe": "ڭال ليا بلّي عندي الطانصيو.",
-        "latin": "gal liya bila 3endi TTanSyou.",
+        "arabe": "ڭال ليا بلي عندي الطانصيو.",
+        "latin": "gal liya belli 3endi TTanSyou.",
         "francais": "Il m’a dit que j’ai de la tension.",
         "audio": null,
         "segments": [
@@ -3319,8 +3331,8 @@
             ]
           },
           {
-            "arabe": "بلّي",
-            "latin": "bila",
+            "arabe": "بلي",
+            "latin": "belli",
             "mot_id": null,
             "nature": "connecteur",
             "glose": "que",
@@ -3534,8 +3546,8 @@
     ],
     "contre_exemple": {
       "incorrect": {
-        "arabe": "الطبيب ڭال ليا شرب الما.",
-        "latin": "TTbib gal liya chreb lma.",
+        "arabe": "الطبيب ڭال ليا يشرب الما.",
+        "latin": "TTbib gal liya ychreb lma.",
         "francais": "Le médecin m’a dit de boire de l’eau.",
         "audio": null,
         "segments": [
@@ -3575,18 +3587,23 @@
             ]
           },
           {
-            "arabe": "شرب",
-            "latin": "chreb",
+            "arabe": "يشرب",
+            "latin": "ychreb",
             "mot_id": "a1-03-chreb",
             "nature": "verbe",
             "parties": [
+              {
+                "arabe": "ي",
+                "latin": "y",
+                "role": "prefixe"
+              },
               {
                 "arabe": "شرب",
                 "latin": "chreb",
                 "role": "radical"
               }
             ],
-            "glose": "bois",
+            "glose": "boire, avec « il »",
             "francais_indices": [
               5,
               6
@@ -3618,14 +3635,14 @@
           }
         ]
       },
-      "explication": "L’ordre chreb s’adresse à « toi ». Pour « moi », la forme courte avec n- : gal liya nchreb."
+      "explication": "ychreb, c’est lui qui boit. Pour « moi », la forme courte avec n- : gal liya nchreb."
     },
     "exception": "On peut aussi citer les mots exacts, comme en français : gal liya: « chreb lma! », il m’a dit : « Bois de l’eau ! »",
     "erreurs_probables": [
       {
         "nature": "personne",
-        "erreur": "gal liya ychreb lma, pour « il m’a dit de boire »",
-        "explication": "C’est moi qui bois : gal liya nchreb."
+        "erreur": "gal lih nchreb lma, pour « il lui a dit de boire »",
+        "explication": "C’est lui qui boit : gal lih ychreb."
       },
       {
         "nature": "temps",
@@ -3633,9 +3650,9 @@
         "explication": "Pour un ordre rapporté, la forme courte : nchreb, sans kan-."
       },
       {
-        "nature": "vocabulaire",
-        "erreur": "gal liya bach nchreb",
-        "explication": "« Il m’a dit de » : gal liya, puis le verbe, sans mot entre les deux."
+        "nature": "negation",
+        "erreur": "gal liya la nakoul lmel7a",
+        "explication": "Pour interdire : ma…ch, comme ailleurs. gal liya ma nakoulch lmel7a."
       }
     ],
     "source": {

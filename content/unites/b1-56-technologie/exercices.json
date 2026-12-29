@@ -122,7 +122,7 @@
     "doute": null,
     "review_status": "a_relire",
     "phrase": {
-      "arabe": "دير الشارجور ف الپريز.",
+      "arabe": "دير الشارجور ف البريز.",
       "latin": "dir lcharjour f lbriz.",
       "francais": "Mets le chargeur dans la prise.",
       "audio": null,
@@ -172,7 +172,7 @@
           ]
         },
         {
-          "arabe": "الپريز",
+          "arabe": "البريز",
           "latin": "lbriz",
           "mot_id": "b1-56-briz",
           "nature": "nom",
@@ -185,7 +185,7 @@
             },
             {
               "latin": "briz",
-              "arabe": "پريز",
+              "arabe": "بريز",
               "role": "radical"
             }
           ],
@@ -204,8 +204,8 @@
         "latin": "lma"
       },
       {
-        "arabe": "الحيط",
-        "latin": "l7iT"
+        "arabe": "التلاجة",
+        "latin": "ttellaja"
       }
     ]
   },
@@ -524,7 +524,7 @@
       },
       {
         "mot_id": "b1-56-dicharja",
-        "francais": "déchargé, à plat"
+        "francais": "il s’est déchargé, il est à plat"
       },
       {
         "mot_id": "b1-56-briz",
@@ -755,7 +755,7 @@
     "id": "b1-56-l1-ex8",
     "type": "saisie",
     "consigne": "Écrire la phrase en darija",
-    "explication": "tilifouni, puis dicharja : pas de verbe « être ».",
+    "explication": "tilifouni, puis dicharja : « il s’est déchargé ».",
     "cibles": [
       {
         "sorte": "mot",
@@ -805,8 +805,8 @@
             "arabe": "ديشارجا",
             "latin": "dicharja",
             "mot_id": "b1-56-dicharja",
-            "nature": "adjectif",
-            "glose": "à plat, déchargé",
+            "nature": "verbe",
+            "glose": "il s’est déchargé",
             "francais_indices": [
               2,
               3,
@@ -869,12 +869,147 @@
             "arabe": "ديشارجا",
             "latin": "dicharja",
             "mot_id": "b1-56-dicharja",
-            "nature": "adjectif",
-            "glose": "à plat, déchargé",
+            "nature": "verbe",
+            "glose": "il s’est déchargé",
             "francais_indices": [
               2,
               3,
               4
+            ]
+          }
+        ]
+      },
+      {
+        "arabe": "تيليفوني ديشارجا ليا.",
+        "latin": "tilifouni dicharja liya.",
+        "francais": "Mon téléphone s’est déchargé.",
+        "audio": null,
+        "segments": [
+          {
+            "arabe": "تيليفوني",
+            "latin": "tilifouni",
+            "mot_id": "a1-14-tilifoun",
+            "nature": "nom",
+            "parties": [
+              {
+                "arabe": "تيليفون",
+                "latin": "tilifoun",
+                "role": "radical"
+              },
+              {
+                "arabe": "ي",
+                "latin": "i",
+                "nature": "pronom",
+                "role": "pronom"
+              }
+            ],
+            "glose": "mon téléphone",
+            "francais_indices": [
+              0,
+              1
+            ]
+          },
+          {
+            "arabe": "ديشارجا",
+            "latin": "dicharja",
+            "mot_id": "b1-56-dicharja",
+            "nature": "verbe",
+            "glose": "il s’est déchargé",
+            "francais_indices": [
+              2,
+              3,
+              4
+            ]
+          },
+          {
+            "arabe": "ليا",
+            "latin": "liya",
+            "mot_id": "a1-14-liya",
+            "nature": "preposition",
+            "parties": [
+              {
+                "arabe": "ل",
+                "latin": "l",
+                "nature": "preposition",
+                "role": "preposition"
+              },
+              {
+                "arabe": "يا",
+                "latin": "iya",
+                "nature": "pronom",
+                "role": "pronom"
+              }
+            ],
+            "glose": "à moi, me",
+            "francais_indices": [
+              0,
+              1
+            ]
+          }
+        ]
+      },
+      {
+        "arabe": "ديشارجا ليا التيليفون.",
+        "latin": "dicharja liya ttilifoun.",
+        "francais": "Mon téléphone s’est déchargé.",
+        "audio": null,
+        "segments": [
+          {
+            "arabe": "ديشارجا",
+            "latin": "dicharja",
+            "mot_id": "b1-56-dicharja",
+            "nature": "verbe",
+            "glose": "il s’est déchargé",
+            "francais_indices": [
+              2,
+              3,
+              4
+            ]
+          },
+          {
+            "arabe": "ليا",
+            "latin": "liya",
+            "mot_id": "a1-14-liya",
+            "nature": "preposition",
+            "parties": [
+              {
+                "arabe": "ل",
+                "latin": "l",
+                "nature": "preposition",
+                "role": "preposition"
+              },
+              {
+                "arabe": "يا",
+                "latin": "iya",
+                "nature": "pronom",
+                "role": "pronom"
+              }
+            ],
+            "glose": "à moi, me",
+            "francais_indices": [
+              0
+            ]
+          },
+          {
+            "arabe": "التيليفون",
+            "latin": "ttilifoun",
+            "mot_id": "a1-14-tilifoun",
+            "nature": "nom",
+            "parties": [
+              {
+                "arabe": "ال",
+                "latin": "t",
+                "role": "article"
+              },
+              {
+                "arabe": "تيليفون",
+                "latin": "tilifoun",
+                "role": "radical"
+              }
+            ],
+            "glose": "le téléphone",
+            "francais_indices": [
+              1
             ]
           }
         ]
@@ -1066,6 +1201,169 @@
         ]
       },
       {
+        "arabe": "واش تقدر تطفي الضو؟",
+        "latin": "wach t9der tTfi DDou?",
+        "francais": "Est-ce que tu peux éteindre la lumière ?",
+        "audio": null,
+        "segments": [
+          {
+            "arabe": "واش",
+            "latin": "wach",
+            "mot_id": "a1-01-wach",
+            "nature": "interrogatif",
+            "glose": "est-ce que",
+            "francais_indices": [
+              0,
+              1
+            ]
+          },
+          {
+            "arabe": "تقدر",
+            "latin": "t9der",
+            "mot_id": "a1-14-n9der",
+            "nature": "verbe",
+            "parties": [
+              {
+                "arabe": "ت",
+                "latin": "t",
+                "role": "prefixe"
+              },
+              {
+                "arabe": "قدر",
+                "latin": "9der",
+                "role": "radical"
+              }
+            ],
+            "glose": "tu peux",
+            "francais_indices": [
+              2,
+              3
+            ]
+          },
+          {
+            "arabe": "تطفي",
+            "latin": "tTfi",
+            "mot_id": "b1-56-tfa",
+            "nature": "verbe",
+            "glose": "éteindre, avec « tu »",
+            "francais_indices": [
+              4
+            ]
+          },
+          {
+            "arabe": "الضو",
+            "latin": "DDou",
+            "mot_id": "a1-07-dou",
+            "nature": "nom",
+            "parties": [
+              {
+                "arabe": "ال",
+                "latin": "D",
+                "role": "article"
+              },
+              {
+                "arabe": "ضو",
+                "latin": "Dou",
+                "role": "radical"
+              }
+            ],
+            "glose": "la lumière, l’électricité",
+            "francais_indices": [
+              5,
+              6
+            ]
+          }
+        ]
+      },
+      {
+        "arabe": "واش تقدر تطفي الضو، عافاك؟",
+        "latin": "wach t9der tTfi DDou, 3afak?",
+        "francais": "Est-ce que tu peux éteindre la lumière, s’il te plaît ?",
+        "audio": null,
+        "segments": [
+          {
+            "arabe": "واش",
+            "latin": "wach",
+            "mot_id": "a1-01-wach",
+            "nature": "interrogatif",
+            "glose": "est-ce que",
+            "francais_indices": [
+              0,
+              1
+            ]
+          },
+          {
+            "arabe": "تقدر",
+            "latin": "t9der",
+            "mot_id": "a1-14-n9der",
+            "nature": "verbe",
+            "parties": [
+              {
+                "arabe": "ت",
+                "latin": "t",
+                "role": "prefixe"
+              },
+              {
+                "arabe": "قدر",
+                "latin": "9der",
+                "role": "radical"
+              }
+            ],
+            "glose": "tu peux",
+            "francais_indices": [
+              2,
+              3
+            ]
+          },
+          {
+            "arabe": "تطفي",
+            "latin": "tTfi",
+            "mot_id": "b1-56-tfa",
+            "nature": "verbe",
+            "glose": "éteindre, avec « tu »",
+            "francais_indices": [
+              4
+            ]
+          },
+          {
+            "arabe": "الضو",
+            "latin": "DDou",
+            "mot_id": "a1-07-dou",
+            "nature": "nom",
+            "parties": [
+              {
+                "arabe": "ال",
+                "latin": "D",
+                "role": "article"
+              },
+              {
+                "arabe": "ضو",
+                "latin": "Dou",
+                "role": "radical"
+              }
+            ],
+            "glose": "la lumière, l’électricité",
+            "francais_indices": [
+              5,
+              6
+            ]
+          },
+          {
+            "arabe": "عافاك",
+            "latin": "3afak",
+            "mot_id": "a1-03-3afak",
+            "nature": "expression",
+            "glose": "s’il te plaît",
+            "francais_indices": [
+              7,
+              8,
+              9,
+              10
+            ]
+          }
+        ]
+      },
+      {
         "arabe": "واخا تطفي الضو، عافاك؟",
         "latin": "wa5a tTfi DDou, 3afak?",
         "francais": "Peux-tu éteindre la lumière, s’il te plaît ?",
@@ -1215,9 +1513,9 @@
       },
       {
         "phrase": {
-          "arabe": "ما تخافيش، غير ديشارجا. ديري الخيط ف الپريز.",
-          "latin": "ma t5afich, ghir dicharja. diri l5iT f lbriz.",
-          "francais": "N’aie pas peur, elle est juste à plat. Mets le fil dans la prise.",
+          "arabe": "ما تخافيش، الباتري خاوية. ديري الخيط ف البريز.",
+          "latin": "ma t5afich, lbatri 5awya. diri l5iT f lbriz.",
+          "francais": "N’aie pas peur, la batterie est vide. Mets le fil dans la prise.",
           "audio": null,
           "segments": [
             {
@@ -1234,26 +1532,49 @@
               ]
             },
             {
-              "arabe": "غير",
-              "latin": "ghir",
-              "mot_id": "a1-04-ghir",
-              "nature": "adverbe",
-              "glose": "seulement",
+              "arabe": "الباتري",
+              "latin": "lbatri",
+              "mot_id": "a1-14-batri",
+              "nature": "nom",
+              "parties": [
+                {
+                  "arabe": "ال",
+                  "latin": "l",
+                  "role": "article"
+                },
+                {
+                  "arabe": "باتري",
+                  "latin": "batri",
+                  "role": "radical"
+                }
+              ],
+              "glose": "la batterie",
               "francais_indices": [
                 4,
-                5,
-                6
+                5
               ]
             },
             {
-              "arabe": "ديشارجا",
-              "latin": "dicharja",
-              "mot_id": "b1-56-dicharja",
+              "arabe": "خاوية",
+              "latin": "5awya",
+              "mot_id": "a1-05-5awi",
               "nature": "adjectif",
-              "glose": "à plat, déchargé",
+              "parties": [
+                {
+                  "arabe": "خاوي",
+                  "latin": "5awy",
+                  "role": "radical"
+                },
+                {
+                  "arabe": "ة",
+                  "latin": "a",
+                  "role": "suffixe"
+                }
+              ],
+              "glose": "libre, vide, au féminin",
               "francais_indices": [
-                7,
-                8
+                6,
+                7
               ]
             },
             {
@@ -1275,7 +1596,7 @@
               ],
               "glose": "mets, fais, à une femme",
               "francais_indices": [
-                9
+                8
               ]
             },
             {
@@ -1298,8 +1619,8 @@
               ],
               "glose": "le fil",
               "francais_indices": [
-                10,
-                11
+                9,
+                10
               ]
             },
             {
@@ -1309,11 +1630,11 @@
               "nature": "preposition",
               "glose": "dans",
               "francais_indices": [
-                12
+                11
               ]
             },
             {
-              "arabe": "الپريز",
+              "arabe": "البريز",
               "latin": "lbriz",
               "mot_id": "b1-56-briz",
               "nature": "nom",
@@ -1326,14 +1647,14 @@
                 },
                 {
                   "latin": "briz",
-                  "arabe": "پريز",
+                  "arabe": "بريز",
                   "role": "radical"
                 }
               ],
               "glose": "la prise",
               "francais_indices": [
-                13,
-                14
+                12,
+                13
               ]
             }
           ]
@@ -1706,6 +2027,69 @@
         ]
       },
       {
+        "arabe": "بوحدي صلحتو.",
+        "latin": "bou7di Sle7tou.",
+        "francais": "Je l’ai réparé tout seul.",
+        "audio": null,
+        "segments": [
+          {
+            "arabe": "بوحدي",
+            "latin": "bou7di",
+            "mot_id": "a2-18-bou7di",
+            "nature": "adverbe",
+            "parties": [
+              {
+                "arabe": "بوحد",
+                "latin": "bou7d",
+                "role": "radical"
+              },
+              {
+                "arabe": "ي",
+                "latin": "i",
+                "nature": "pronom",
+                "role": "pronom"
+              }
+            ],
+            "glose": "tout seul, avec « je »",
+            "francais_indices": [
+              4,
+              5
+            ]
+          },
+          {
+            "arabe": "صلحتو",
+            "latin": "Sle7tou",
+            "mot_id": "a2-21-sle7",
+            "nature": "verbe",
+            "parties": [
+              {
+                "latin": "Sle7",
+                "arabe": "صلح",
+                "role": "radical"
+              },
+              {
+                "latin": "t",
+                "arabe": "ت",
+                "role": "suffixe"
+              },
+              {
+                "latin": "ou",
+                "arabe": "و",
+                "role": "pronom",
+                "nature": "pronom"
+              }
+            ],
+            "glose": "je l’ai réparé",
+            "francais_indices": [
+              0,
+              1,
+              2,
+              3
+            ]
+          }
+        ]
+      },
+      {
         "arabe": "صلحت الپيسي بوحدي.",
         "latin": "Sle7t lpisi bou7di.",
         "francais": "J’ai réparé l’ordinateur tout seul.",
@@ -1966,7 +2350,7 @@
         "latin": "lklavi"
       },
       {
-        "arabe": "الپريز",
+        "arabe": "البريز",
         "latin": "lbriz"
       }
     ]
@@ -2657,7 +3041,7 @@
     "id": "b1-56-l2-ex8",
     "type": "saisie",
     "consigne": "Écrire la phrase en darija",
-    "explication": "werrek va toujours avec 3la.",
+    "explication": "Devant une chose, werrek prend 3la.",
     "cibles": [
       {
         "sorte": "mot",
@@ -2808,6 +3192,67 @@
               5,
               6,
               7
+            ]
+          }
+        ]
+      },
+      {
+        "arabe": "ورّك على هاد البوطون.",
+        "latin": "werrek 3la had lbouToun.",
+        "francais": "Appuie sur ce bouton.",
+        "audio": null,
+        "segments": [
+          {
+            "arabe": "ورّك",
+            "latin": "werrek",
+            "mot_id": "b1-56-werrek",
+            "nature": "verbe",
+            "glose": "il a appuyé",
+            "francais_indices": [
+              0
+            ]
+          },
+          {
+            "arabe": "على",
+            "latin": "3la",
+            "mot_id": "a1-05-3la",
+            "nature": "preposition",
+            "glose": "sur, à",
+            "francais_indices": [
+              1
+            ]
+          },
+          {
+            "arabe": "هاد",
+            "latin": "had",
+            "mot_id": null,
+            "nature": "pronom",
+            "glose": "ce, cette",
+            "francais_indices": [
+              2
+            ]
+          },
+          {
+            "arabe": "البوطون",
+            "latin": "lbouToun",
+            "mot_id": "b1-56-boutouna",
+            "nature": "nom",
+            "parties": [
+              {
+                "latin": "l",
+                "arabe": "ال",
+                "role": "article",
+                "nature": "article"
+              },
+              {
+                "latin": "bouToun",
+                "arabe": "بوطون",
+                "role": "radical"
+              }
+            ],
+            "glose": "le bouton",
+            "francais_indices": [
+              3
             ]
           }
         ]
@@ -3057,6 +3502,159 @@
         ]
       },
       {
+        "arabe": "علاياش كتنفع هاد الأپليكاسيون؟",
+        "latin": "3layach katnfe3 had laplikasyoun?",
+        "francais": "À quoi sert cette application ?",
+        "audio": null,
+        "segments": [
+          {
+            "arabe": "علاياش",
+            "latin": "3layach",
+            "mot_id": null,
+            "nature": "interrogatif",
+            "glose": "à quoi",
+            "francais_indices": [
+              0,
+              1
+            ]
+          },
+          {
+            "arabe": "كتنفع",
+            "latin": "katnfe3",
+            "mot_id": null,
+            "nature": "verbe",
+            "parties": [
+              {
+                "latin": "kat",
+                "arabe": "كت",
+                "role": "prefixe"
+              },
+              {
+                "latin": "nfe3",
+                "arabe": "نفع",
+                "role": "radical"
+              }
+            ],
+            "glose": "elle sert, elle est utile",
+            "francais_indices": [
+              2
+            ]
+          },
+          {
+            "arabe": "هاد",
+            "latin": "had",
+            "mot_id": null,
+            "nature": "pronom",
+            "glose": "ce, cette",
+            "francais_indices": [
+              3
+            ]
+          },
+          {
+            "arabe": "الأپليكاسيون",
+            "latin": "laplikasyoun",
+            "mot_id": "b1-56-aplikasyoun",
+            "nature": "nom",
+            "parties": [
+              {
+                "latin": "l",
+                "arabe": "ال",
+                "role": "article",
+                "nature": "article"
+              },
+              {
+                "latin": "aplikasyoun",
+                "arabe": "أپليكاسيون",
+                "role": "radical"
+              }
+            ],
+            "glose": "l’application",
+            "francais_indices": [
+              4
+            ]
+          }
+        ]
+      },
+      {
+        "arabe": "لاش كنستعملو هاد الأپليكاسيون؟",
+        "latin": "lach kanste3mlou had laplikasyoun?",
+        "francais": "À quoi utilise-t-on cette application ?",
+        "audio": null,
+        "segments": [
+          {
+            "arabe": "لاش",
+            "latin": "lach",
+            "mot_id": null,
+            "nature": "interrogatif",
+            "glose": "vers où, pour quoi",
+            "francais_indices": [
+              0,
+              1
+            ]
+          },
+          {
+            "arabe": "كنستعملو",
+            "latin": "kanste3mlou",
+            "mot_id": "a2-23-sta3mel",
+            "nature": "verbe",
+            "parties": [
+              {
+                "latin": "kan",
+                "arabe": "كن",
+                "role": "prefixe"
+              },
+              {
+                "latin": "ste3ml",
+                "arabe": "ستعمل",
+                "role": "radical"
+              },
+              {
+                "latin": "ou",
+                "arabe": "و",
+                "role": "suffixe"
+              }
+            ],
+            "glose": "nous utilisons",
+            "francais_indices": [
+              2
+            ]
+          },
+          {
+            "arabe": "هاد",
+            "latin": "had",
+            "mot_id": null,
+            "nature": "pronom",
+            "glose": "ce, cette",
+            "francais_indices": [
+              3
+            ]
+          },
+          {
+            "arabe": "الأپليكاسيون",
+            "latin": "laplikasyoun",
+            "mot_id": "b1-56-aplikasyoun",
+            "nature": "nom",
+            "parties": [
+              {
+                "latin": "l",
+                "arabe": "ال",
+                "role": "article",
+                "nature": "article"
+              },
+              {
+                "latin": "aplikasyoun",
+                "arabe": "أپليكاسيون",
+                "role": "radical"
+              }
+            ],
+            "glose": "l’application",
+            "francais_indices": [
+              4
+            ]
+          }
+        ]
+      },
+      {
         "arabe": "أش كتدير هاد الأپليكاسيون؟",
         "latin": "ach katdir had laplikasyoun?",
         "francais": "Que fait cette application ?",
@@ -3283,18 +3881,18 @@
               "nature": "verbe",
               "parties": [
                 {
-                  "arabe": "ن",
                   "latin": "n",
+                  "arabe": "ن",
                   "role": "prefixe"
                 },
                 {
-                  "arabe": "كتب",
                   "latin": "ketb",
+                  "arabe": "كتب",
                   "role": "radical"
                 },
                 {
-                  "arabe": "و",
                   "latin": "ou",
+                  "arabe": "و",
                   "role": "suffixe"
                 }
               ],
@@ -3979,8 +4577,8 @@
     "segment": 1,
     "distracteurs": [
       {
-        "arabe": "نتيليشارجي",
-        "latin": "ntilicharji"
+        "arabe": "نورّك",
+        "latin": "nwerrek"
       },
       {
         "arabe": "ننوض",
@@ -4129,6 +4727,81 @@
             "glose": "tu veux",
             "francais_indices": [
               2,
+              3
+            ]
+          }
+        ]
+      },
+      {
+        "arabe": "وقتما بغيتي، عيّط ليا.",
+        "latin": "we9tma bghiti, 3eyyeT liya.",
+        "francais": "Quand tu veux, appelle-moi.",
+        "audio": null,
+        "segments": [
+          {
+            "arabe": "وقتما",
+            "latin": "we9tma",
+            "mot_id": "b1-56-we9tma",
+            "nature": "connecteur",
+            "glose": "chaque fois que, quand",
+            "francais_indices": [
+              0
+            ]
+          },
+          {
+            "arabe": "بغيتي",
+            "latin": "bghiti",
+            "mot_id": "a1-03-bgha",
+            "nature": "verbe",
+            "parties": [
+              {
+                "arabe": "بغي",
+                "latin": "bghi",
+                "role": "radical"
+              },
+              {
+                "arabe": "تي",
+                "latin": "ti",
+                "role": "suffixe"
+              }
+            ],
+            "glose": "tu veux",
+            "francais_indices": [
+              1,
+              2
+            ]
+          },
+          {
+            "arabe": "عيّط",
+            "latin": "3eyyeT",
+            "mot_id": "a1-14-3eyyet",
+            "nature": "verbe",
+            "glose": "appeler, ordre, avec « tu »",
+            "francais_indices": [
+              3
+            ]
+          },
+          {
+            "arabe": "ليا",
+            "latin": "liya",
+            "mot_id": "a1-14-liya",
+            "nature": "preposition",
+            "parties": [
+              {
+                "arabe": "ل",
+                "latin": "l",
+                "nature": "preposition",
+                "role": "preposition"
+              },
+              {
+                "arabe": "يا",
+                "latin": "iya",
+                "nature": "pronom",
+                "role": "pronom"
+              }
+            ],
+            "glose": "à moi, me",
+            "francais_indices": [
               3
             ]
           }
@@ -4289,7 +4962,7 @@
     "id": "b1-56-l3-ex6",
     "type": "trou",
     "consigne": "Compléter : à chaque fois",
-    "explication": "koul merra s’emploie seul, sans verbe après.",
+    "explication": "koul merra ouvre une phrase complète : koul merra, puis kannsa.",
     "cibles": [
       {
         "sorte": "notion",
@@ -5346,7 +6019,7 @@
       {
         "arabe": "تبلوكا ليا.",
         "latin": "tblouka liya.",
-        "francais": "Il s’est bloqué .",
+        "francais": "Il s’est bloqué.",
         "audio": null,
         "segments": [
           {
@@ -5382,7 +6055,12 @@
               }
             ],
             "glose": "à moi, me",
-            "francais_indices": []
+            "francais_indices": [
+              0,
+              1,
+              2,
+              3
+            ]
           }
         ]
       },
@@ -5685,7 +6363,7 @@
         "latin": "lizikoutour"
       },
       {
-        "arabe": "الپريز",
+        "arabe": "البريز",
         "latin": "lbriz"
       }
     ]
@@ -6377,6 +7055,93 @@
             "glose": "il sert, il est utile",
             "francais_indices": [
               6
+            ]
+          }
+        ]
+      },
+      {
+        "arabe": "ما عرفتش علاياش كينفع هاد الجهاز.",
+        "latin": "ma 3reftch 3layach kaynfe3 had jjihaz.",
+        "francais": "Je ne sais pas à quoi sert cet appareil.",
+        "audio": null,
+        "segments": [
+          {
+            "arabe": "ما عرفتش",
+            "latin": "ma 3reftch",
+            "mot_id": "a1-10-3ref",
+            "nature": "verbe",
+            "glose": "je ne sais pas, je ne connais pas",
+            "francais_indices": [
+              0,
+              1,
+              2,
+              3
+            ]
+          },
+          {
+            "arabe": "علاياش",
+            "latin": "3layach",
+            "mot_id": null,
+            "nature": "interrogatif",
+            "glose": "à quoi",
+            "francais_indices": [
+              4,
+              5
+            ]
+          },
+          {
+            "arabe": "كينفع",
+            "latin": "kaynfe3",
+            "mot_id": null,
+            "nature": "verbe",
+            "parties": [
+              {
+                "latin": "kay",
+                "arabe": "كي",
+                "role": "prefixe"
+              },
+              {
+                "latin": "nfe3",
+                "arabe": "نفع",
+                "role": "radical"
+              }
+            ],
+            "glose": "il sert, il est utile",
+            "francais_indices": [
+              6
+            ]
+          },
+          {
+            "arabe": "هاد",
+            "latin": "had",
+            "mot_id": null,
+            "nature": "pronom",
+            "glose": "ce, cette",
+            "francais_indices": [
+              7
+            ]
+          },
+          {
+            "arabe": "الجهاز",
+            "latin": "jjihaz",
+            "mot_id": "b1-56-jihaz",
+            "nature": "nom",
+            "parties": [
+              {
+                "latin": "j",
+                "arabe": "ال",
+                "role": "article",
+                "nature": "article"
+              },
+              {
+                "latin": "jihaz",
+                "arabe": "جهاز",
+                "role": "radical"
+              }
+            ],
+            "glose": "l’appareil",
+            "francais_indices": [
+              8
             ]
           }
         ]
@@ -7133,8 +7898,8 @@
               "arabe": "ديشارجا",
               "latin": "dicharja",
               "mot_id": "b1-56-dicharja",
-              "nature": "adjectif",
-              "glose": "à plat, déchargé",
+              "nature": "verbe",
+              "glose": "il s’est déchargé",
               "francais_indices": [
                 7,
                 8,
@@ -7507,7 +8272,7 @@
     "id": "b1-56-l5-ex1",
     "type": "qcm",
     "consigne": "Choisir la bonne traduction",
-    "explication": "tkhelli : laisser ; risala : message.",
+    "explication": "t5elli : laisser ; risala : message.",
     "cibles": [
       {
         "sorte": "mot",
@@ -7959,6 +8724,107 @@
             ]
           }
         ]
+      },
+      {
+        "arabe": "حنا درنا هاد الأپليكاسيون بوحدنا.",
+        "latin": "7na derna had laplikasyoun bou7dna.",
+        "francais": "Nous avons fait cette application tout seuls.",
+        "audio": null,
+        "segments": [
+          {
+            "arabe": "حنا",
+            "latin": "7na",
+            "mot_id": null,
+            "nature": "pronom",
+            "glose": "nous@-=حنا",
+            "francais_indices": [
+              0,
+              1,
+              2
+            ]
+          },
+          {
+            "arabe": "درنا",
+            "latin": "derna",
+            "mot_id": "a1-01-dar",
+            "nature": "verbe",
+            "parties": [
+              {
+                "arabe": "در",
+                "latin": "der",
+                "role": "radical"
+              },
+              {
+                "arabe": "نا",
+                "latin": "na",
+                "role": "suffixe"
+              }
+            ],
+            "glose": "nous avons fait",
+            "francais_indices": [
+              0,
+              1,
+              2
+            ]
+          },
+          {
+            "arabe": "هاد",
+            "latin": "had",
+            "mot_id": null,
+            "nature": "pronom",
+            "glose": "ce, cette",
+            "francais_indices": [
+              3
+            ]
+          },
+          {
+            "arabe": "الأپليكاسيون",
+            "latin": "laplikasyoun",
+            "mot_id": "b1-56-aplikasyoun",
+            "nature": "nom",
+            "parties": [
+              {
+                "latin": "l",
+                "arabe": "ال",
+                "role": "article",
+                "nature": "article"
+              },
+              {
+                "latin": "aplikasyoun",
+                "arabe": "أپليكاسيون",
+                "role": "radical"
+              }
+            ],
+            "glose": "l’application",
+            "francais_indices": [
+              4
+            ]
+          },
+          {
+            "arabe": "بوحدنا",
+            "latin": "bou7dna",
+            "mot_id": "a2-18-bou7di",
+            "nature": "adverbe",
+            "parties": [
+              {
+                "latin": "bou7d",
+                "arabe": "بوحد",
+                "role": "radical"
+              },
+              {
+                "latin": "na",
+                "arabe": "نا",
+                "role": "pronom",
+                "nature": "pronom"
+              }
+            ],
+            "glose": "tout seuls, avec « nous »",
+            "francais_indices": [
+              5,
+              6
+            ]
+          }
+        ]
       }
     ]
   },
@@ -8063,6 +8929,12 @@
         0,
         1,
         2
+      ],
+      [
+        0,
+        3,
+        1,
+        2
       ]
     ]
   },
@@ -8086,11 +8958,11 @@
       },
       {
         "sorte": "mot",
-        "id": "b1-56-brougram"
+        "id": "b1-56-terjama"
       },
       {
         "sorte": "mot",
-        "id": "b1-56-terjama"
+        "id": "b1-56-loujisyel"
       }
     ],
     "erreur_visee": "vocabulaire",
@@ -8114,12 +8986,12 @@
         "francais": "je communique, je reste en contact"
       },
       {
-        "mot_id": "b1-56-brougram",
-        "francais": "programme (informatique, emploi du temps)"
-      },
-      {
         "mot_id": "b1-56-terjama",
         "francais": "traduction"
+      },
+      {
+        "mot_id": "b1-56-loujisyel",
+        "francais": "logiciel"
       }
     ]
   },
@@ -8606,7 +9478,7 @@
     "id": "b1-56-l5-ex9",
     "type": "saisie",
     "consigne": "Écrire la phrase en darija",
-    "explication": "kantwaSel va toujours avec m3a.",
+    "explication": "kantwaSel, puis m3a devant la personne.",
     "cibles": [
       {
         "sorte": "mot",
@@ -8681,6 +9553,110 @@
               }
             ],
             "glose": "la famille",
+            "francais_indices": [
+              5,
+              6
+            ]
+          },
+          {
+            "arabe": "ب",
+            "latin": "b",
+            "mot_id": null,
+            "nature": "preposition",
+            "glose": "avec, de",
+            "francais_indices": [
+              7
+            ]
+          },
+          {
+            "arabe": "التيليفون",
+            "latin": "ttilifoun",
+            "mot_id": "a1-14-tilifoun",
+            "nature": "nom",
+            "parties": [
+              {
+                "arabe": "ال",
+                "latin": "t",
+                "role": "article"
+              },
+              {
+                "arabe": "تيليفون",
+                "latin": "tilifoun",
+                "role": "radical"
+              }
+            ],
+            "glose": "le téléphone",
+            "francais_indices": [
+              8
+            ]
+          }
+        ]
+      },
+      {
+        "arabe": "كنتواصل مع عائلتي ب التيليفون.",
+        "latin": "kantwaSel m3a 3a2ilti b ttilifoun.",
+        "francais": "Je reste en contact avec ma famille par téléphone.",
+        "audio": null,
+        "segments": [
+          {
+            "arabe": "كنتواصل",
+            "latin": "kantwaSel",
+            "mot_id": "b1-56-kantwasel",
+            "nature": "verbe",
+            "parties": [
+              {
+                "latin": "kan",
+                "arabe": "كن",
+                "role": "prefixe"
+              },
+              {
+                "latin": "twaSel",
+                "arabe": "تواصل",
+                "role": "radical"
+              }
+            ],
+            "glose": "je suis en contact",
+            "francais_indices": [
+              0,
+              1,
+              2,
+              3
+            ]
+          },
+          {
+            "arabe": "مع",
+            "latin": "m3a",
+            "mot_id": "a1-02-m3a",
+            "nature": "preposition",
+            "glose": "avec",
+            "francais_indices": [
+              4
+            ]
+          },
+          {
+            "arabe": "عائلتي",
+            "latin": "3a2ilti",
+            "mot_id": "a1-02-3a2ila",
+            "nature": "nom",
+            "parties": [
+              {
+                "latin": "3a2il",
+                "arabe": "عائل",
+                "role": "radical"
+              },
+              {
+                "latin": "t",
+                "arabe": "ت",
+                "role": "suffixe"
+              },
+              {
+                "latin": "i",
+                "arabe": "ي",
+                "role": "pronom",
+                "nature": "pronom"
+              }
+            ],
+            "glose": "ma famille",
             "francais_indices": [
               5,
               6
@@ -9200,10 +10176,6 @@
     "explication": "bach, puis la forme courte.",
     "cibles": [
       {
-        "sorte": "mot",
-        "id": "b1-56-brougram"
-      },
-      {
         "sorte": "notion",
         "id": "notion-servir-a"
       }
@@ -9215,7 +10187,7 @@
     },
     "doute": null,
     "review_status": "a_relire",
-    "enonce": "On te demande : « lach kaynfe3 had lbrougram? » Réponds : « On l’utilise pour traduire. » (traduire, avec « nous » : nterjmou)",
+    "enonce": "On te demande : « lach kaynfe3 had lprougram? » Réponds : « On l’utilise pour traduire. » (traduire, avec « nous » : nterjmou)",
     "reponses": [
       {
         "arabe": "كنستعملوه باش نترجمو.",
