@@ -61,7 +61,7 @@ F('placer-proverbe',["Pour annoncer un proverbe : kif kaygoulou, « comme on dit
  ('vocabulaire',"chnou kaygoul had lmatal?, pour demander le sens","Le sens : chnou kay3ni had lmatal?"),
  ('vocabulaire',"traduire « petit à petit, l’oiseau fait son nid » mot à mot","L’image change : 9eTra b 9eTra kay7mel lwad, « goutte à goutte, la rivière déborde ».")])
 u.dialogue("Le bon proverbe au bon moment","À Essaouira, au café du port. Adam a un cahier neuf. Halima, la patronne, et son père, 3emmi Lhouari, vieux pêcheur, l’observent.",[
- "7lima : a adam, chnou f had ddefter? ||0,1 Adam,| qu’y a-t-il| dans| ce| cahier ?",
+ "Halima : a adam, chnou f had ddefter? ||0,1 Adam,| qu’y a-t-il| dans| ce| cahier ?",
  "Adam : l2amtal! kan7feD matal jdid koul_nhar. || Les proverbes !| J’apprends|3 un nouveau |2proverbe|4 chaque jour.",
  "3emmi Lhouari : mezyan! w chnou 7feDti lyoum? || Bien !| Et| qu’est-ce que| tu as appris| aujourd’hui ?",
  "Adam : « lli_zreb_t3eTTel. » ya3ni lli kayzreb bezzaf, kaywSel m3eTTel. || « Qui se presse arrive en retard. »| C’est-à-dire que| celui qui|3,4 se presse trop| arrive| en retard.",
@@ -69,15 +69,15 @@ u.dialogue("Le bon proverbe au bon moment","À Essaouira, au café du port. Adam
  "Adam : la, 3eDDni ghir chwiya! w daba kan5af men ga3 lklab. || Non,| il m’a mordu|2,3 juste un peu !| Et| maintenant,| j’ai peur| de| tous| les chiens.",
  "3emmi Lhouari : goul: « lli 3eDDou l7nech kay5af men l7bel. » || Dis :| « Celui que|3 le serpent|2 a mordu| a peur| de| la corde. »",
  "Adam : walakin hada kelb, machi 7nech! || Mais| c’est| un chien,| pas| un serpent !",
- "7lima : a sidi, hada matal! ma_kayn la{ni#negation} 7nech, la{ni#negation} 7bel! ||0,1 Mon bon monsieur,| c’est| un proverbe !| Il n’y a| ni| serpent| ni| corde !",
+ "Halima : a sidi, hada matal! ma_kayn la{ni#negation} 7nech, la{ni#negation} 7bel! ||0,1 Mon bon monsieur,| c’est| un proverbe !| Il n’y a| ni| serpent| ni| corde !",
  "Adam : ah, fhemt. w TToubis dyali? mcha{il_est_parti#verbe} 3liya had SSba7! || Ah,| j’ai compris.| Et|4 mon |3bus ?|5,6 Je l’ai raté|7,8 ce matin !",
- "7lima : goul: « 5irha_f_ghirha. » lyoum mcha{il_est_parti#verbe}, ghedda kayn. || Dis :| « Ce sera pour une prochaine fois. »| Aujourd’hui,| il est parti,| demain,| il y en a un.",
+ "Halima : goul: « 5irha_f_ghirha. » lyoum mcha{il_est_parti#verbe}, ghedda kayn. || Dis :| « Ce sera pour une prochaine fois. »| Aujourd’hui,| il est parti,| demain,| il y en a un.",
  "Adam : « lli_fat_mat! » || « Le passé est le passé ! »",
  "3emmi Lhouari : la la! « lli_fat_mat », katgoulha l wa7ed nadem, bach ynsa. ||0,1 Non, non !| « Le passé est le passé »,| tu le dis| à| quelqu’un| qui regrette,| pour| qu’il oublie.",
  "Adam : S3ib chwiya… walakin 9eTra_b_9eTra_kay7mel_lwad! ||1 Un peu |0difficile…| mais| petit à petit, l’oiseau fait son nid !",
  "3emmi Lhouari : tbarkellah_3lik! w daba, chkoun chreb{il_a_bu#verbe} atay dyali? lkas 5awi! || Bravo !| Et| maintenant,| qui| a bu|6 mon |5thé ?| Le verre| est vide !",
  "Adam : ma_3reftch! chkoun? || Je ne sais pas !| Qui ?",
- "7lima : adam… lkas f yeddek! || Adam…| le verre| est dans| ta main !",
+ "Halima : adam… lkas f yeddek! || Adam…| le verre| est dans| ta main !",
  "3emmi Lhouari : ah! « kayde99_w_ygoul_chkoun »! || Ah !| « Il fait l’innocent » !",
  "Adam : sme7_liya, a 3emmi. SSara7a_ra7a: ana lli chrebtou! || Pardonne-moi,|1,2 mon oncle.| La franchise soulage :| c’est moi| qui| l’ai bu !",
  "3emmi Lhouari : chefti? daba 7eTTiti lmatal f_blaStou. yallah, kas a5our… w hada dyali! || Tu vois ?| Maintenant,| tu as mis| le proverbe| à sa place.| Allez,|7 un autre |6verre…| et| celui-ci| est à moi !"],[
