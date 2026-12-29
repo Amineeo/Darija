@@ -199,7 +199,7 @@
   - relues une fois par `relecteur-darija`, puis corrigées ; 14,8 % de mots sans enregistrement (287 sur 1 939) ;
   - `npm run parcours` joué en entier sur chacune, l'une après l'autre, puis `npm run parcours:suivi` avec 68 unités ; écrans regardés en clair et en sombre ;
   - défaut mesuré pendant le parcours de la 68 : l'atelier de conjugaison figeait l'écran 2,6 secondes à l'ouverture, parce que chaque forme verbale était comparée aux 5 117 autres. `src/domaine/atelier.ts` les range maintenant par verbe (calcul : 2,1 → 1,0 seconde, test ajouté) ; parcours de la 68 rejoué ensuite : aucun défaut mesuré.
-- Unités B2 69 « Politesse et registres » (21 mots et expressions, verbes `t3amel`, `9edder`) et 70 « Expressions idiomatiques » (21 mots et expressions, verbes `mat`, `Tar`), écrites le 29 décembre 2026, en attente de l'accord de l'utilisateur pour la fusion :
+- Unités B2 69 « Politesse et registres » (21 mots et expressions, verbes `t3amel`, `9edder`) et 70 « Expressions idiomatiques » (21 mots et expressions, verbes `mat`, `Tar`), écrites et fusionnées le 29 décembre 2026, avec l'accord de l'utilisateur :
   - chacune : 3 fiches, 5 leçons, 55 exercices, dialogue, texte, mise en situation ; 28 et 27 enregistrements réels, comparés à leur texte par transcription automatique ;
   - relues une fois par `relecteur-darija`, puis corrigées ; 14,7 % de mots sans enregistrement (291 sur 1 981) ;
   - `npm run parcours` joué en entier sur chacune, l'une après l'autre, puis `npm run parcours:suivi` avec 70 unités : aucun défaut mesuré ; écrans regardés en clair et en sombre ;
