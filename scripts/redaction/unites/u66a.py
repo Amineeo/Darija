@@ -114,6 +114,8 @@ Teb3an ; طبعاً ; adverbe ; b1-39-tab3an ; - ; bien sûr
 yhbeT ; يهبط ; verbe ; - ; y.ي.p+hbeT.هبط.r ; baisser, avec « il »
 lmandil ; المانديل ; nom ; - ; - ; la serviette
 lprouji ; الپروجي ; nom ; - ; - ; le projet
+lmawa3id_nniha2iya ; المواعيد النهائية ; expression ; maw3id-niha2i ; - ; les dates limites
+t7tarem ; تحتارم ; verbe ; b1-39-kan7tarem ; t.ت.p+7tarem.حتارم.r ; respecter, avec « tu »
 moul_ddar ; مول الدار ; expression ; - ; - ; le propriétaire
 lma3loumat ; المعلومات ; nom ; b1-46-ma3louma ; - ; les informations
 ''')

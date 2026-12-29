@@ -8819,7 +8819,7 @@ Liste produite par `npm run audio:import` : ne pas la modifier à la main. Chaqu
 - `b2-65-fekker-p-7` : ma fekkertch f ttaman. (Je n’ai pas pensé au prix.)
 - `b2-65-fekker-p-8` : fekkrou, w men be3d nhDerou. (Réfléchissez, et ensuite nous parlerons.)
 
-## b2-66 : 111
+## b2-66 : 112
 
 - `b2-66-dialogue-r1` : ssalam, a si l7sen. hada l3e9d: tlatin fTour koul SSba7, l moudda dyal 3am. (Bonjour, monsieur Lahcen. Voici le contrat : trente petits-déjeuners chaque matin, pour une durée d’un an.)
 - `b2-66-dialogue-r2` : 3am? hadi Saf9a mezyana! w bch7al l lwa7ed? (Un an ? C’est une bonne affaire ! Et à combien pièce ?)
@@ -8897,6 +8897,7 @@ Liste produite par `npm run audio:import` : ne pas la modifier à la main. Chaqu
 - `b2-66-a5ir-kelma-exemple` : tlatin, a5ir kelma! (Trente, c’est mon dernier mot !)
 - `b2-66-kima-m9errer` : kima m9errer (comme prévu)
 - `b2-66-kima-m9errer-exemple` : nbdaw ghedda, kima m9errer. (Nous commençons demain, comme prévu.)
+- `b2-66-bi3-w-chra` : bi3 w chra (commerce, achat et vente)
 - `b2-66-bi3-w-chra-exemple` : l7sen kayfhem f lbi3 w chchra. (Lahcen s’y connaît en commerce.)
 - `b2-66-nwafe9` : nwafe9 (accepter (avec « je »))
 - `b2-66-nwafe9-exemple` : bch7al bghiti bach twafe9? (Combien veux-tu pour accepter ?)
