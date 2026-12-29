@@ -8,7 +8,7 @@ u.defs('''
 ghadi_ntzewwej ; غادي نتزوّج ; verbe ; b1-49-tzewwej ; - ; je vais me marier
 ghanji ; غنجي ; verbe ; a1-05-ja ; ghan.غن.p+ji.جي.r ; je vais venir
 lmanDer ; المنظر ; nom ; - ; l.ال.a+manDer.منظر.r ; la vue, le paysage
-nchoufouk ; نشوفوك ; verbe ; a1-06-chaf ; n.ن.p+chouf.شوف.r+ou.و.s+k.ك.o ; nous te voyons
+nchoufouk ; نشوفوك ; verbe ; a1-02-chaf ; n.ن.p+chouf.شوف.r+ou.و.s+k.ك.o ; nous te voyons
 l2i7sas ; الإحساس ; nom ; b1-43-2i7sas ; l.ال.a+2i7sas.إحساس.r ; la sensation
 ttekya ; التكية ; nom ; - ; - ; le fait d’être allongé
 l5eyma ; الخيمة ; nom ; - ; l.ال.a+5eyma.خيمة.r ; la tente
