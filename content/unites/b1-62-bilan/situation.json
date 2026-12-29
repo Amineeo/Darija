@@ -1,18 +1,28 @@
 {
   "id": "b1-62-situation",
   "titre": "Avant de partir",
-  "mission": "C’est ta dernière soirée chez Halima, à Essaouira. Raconte, explique et donne ton avis avec nuance.",
+  "mission": "C’est ta dernière soirée chez Halima, à Essaouira. Raconte, explique et donne ton avis avec nuance. Une femme dit 3eyyana et ma sa5yach bikoum.",
   "depart": "debut",
   "noeuds": [
     {
       "id": "debut",
       "personnage": "Halima",
       "replique": {
-        "arabe": "أخيراً جيتي! غدا غادي تمشي، ياك؟ عاود ليا القصّة ديالك!",
-        "latin": "a5iran jiti! ghedda ghadi tmchi, yak? 3awed liya l9iSSa dyalek!",
+        "arabe": "وا أخيراً جيتي! غدا غادي تمشي، ياك؟ عاود ليا القصّة ديالك!",
+        "latin": "wa a5iran jiti! ghedda ghadi tmchi, yak? 3awed liya l9iSSa dyalek!",
         "francais": "Enfin, te voilà ! Demain, tu vas partir, c’est ça ? Raconte-moi ton histoire !",
         "audio": null,
         "segments": [
+          {
+            "arabe": "وا",
+            "latin": "wa",
+            "mot_id": null,
+            "nature": "expression",
+            "glose": "exclamation",
+            "francais_indices": [
+              0
+            ]
+          },
           {
             "arabe": "أخيراً",
             "latin": "a5iran",
@@ -73,7 +83,7 @@
             "latin": "3awed",
             "mot_id": "a1-14-3awed",
             "nature": "verbe",
-            "glose": "recommence, répète",
+            "glose": "raconte",
             "francais_indices": [
               10
             ]
@@ -723,17 +733,35 @@
       "id": "raconte",
       "personnage": "Halima",
       "replique": {
-        "arabe": "زوين! و دابا، شنو رأيك ف الصويرة؟ واش عجباتك؟",
-        "latin": "zwin! w daba, chnou ra2yek f SSwira? wach 3ejbatek?",
-        "francais": "C’est beau ! Et maintenant, quel est ton avis sur Essaouira ? Est-ce qu’elle t’a plu ?",
+        "arabe": "فهمتك! و دابا، شنو رأيك ف الصويرة؟ واش عجباتك؟",
+        "latin": "fhemtek! w daba, chnou ra2yek f SSwira? wach 3ejbatek?",
+        "francais": "Je te comprends ! Et maintenant, quel est ton avis sur Essaouira ? Est-ce qu’elle t’a plu ?",
         "audio": null,
         "segments": [
           {
-            "arabe": "زوين",
-            "latin": "zwin",
-            "mot_id": "a1-11-zwin",
-            "nature": "adjectif",
-            "glose": "beau",
+            "arabe": "فهمتك",
+            "latin": "fhemtek",
+            "mot_id": "a2-29-fhem",
+            "nature": "verbe",
+            "parties": [
+              {
+                "arabe": "فهم",
+                "latin": "fhem",
+                "role": "radical"
+              },
+              {
+                "arabe": "ت",
+                "latin": "t",
+                "role": "suffixe"
+              },
+              {
+                "arabe": "ك",
+                "latin": "ek",
+                "nature": "pronom",
+                "role": "pronom"
+              }
+            ],
+            "glose": "je t’ai compris",
             "francais_indices": [
               0,
               1,
@@ -1220,8 +1248,8 @@
       "choix": [
         {
           "phrase": {
-            "arabe": "لا، بدّلت رأيي! أتاي ديالك زوين بزاف.",
-            "latin": "la, beddelt ra2yi! atay dyalek zwin bezzaf.",
+            "arabe": "لا، بدّلت رأيي! أتاي ديالك بنين بزاف.",
+            "latin": "la, beddelt ra2yi! atay dyalek bnin bezzaf.",
             "francais": "Non, j’ai changé d’avis ! Ton thé est très bon.",
             "audio": null,
             "segments": [
@@ -1282,11 +1310,11 @@
                 ]
               },
               {
-                "arabe": "زوين",
-                "latin": "zwin",
-                "mot_id": "a1-11-zwin",
+                "arabe": "بنين",
+                "latin": "bnin",
+                "mot_id": "a1-03-bnin",
                 "nature": "adjectif",
-                "glose": "beau",
+                "glose": "bon, délicieux",
                 "francais_indices": [
                   8,
                   10
@@ -1498,78 +1526,53 @@
         },
         {
           "phrase": {
-            "arabe": "ما عمّرني ما ننسى هاد القهوة. غادي نرجع، إن شاء الله!",
-            "latin": "ma 3emmerni ma nensa had l9ahwa. ghadi nrje3, nchallah!",
-            "francais": "Je n’oublierai jamais ce café. Je reviendrai, si Dieu le veut !",
+            "arabe": "المرّة الجاية، غادي نبقا شهر كامل!",
+            "latin": "lmerra jjaya, ghadi nb9a chher kamel!",
+            "francais": "La prochaine fois, je resterai tout un mois !",
             "audio": null,
             "segments": [
               {
-                "arabe": "ما عمّرني ما ننسى",
-                "latin": "ma 3emmerni ma nensa",
-                "mot_id": "b1-62-ma-nensa",
+                "arabe": "المرّة الجاية",
+                "latin": "lmerra jjaya",
+                "mot_id": "b1-62-lmerra-jjaya",
                 "nature": "expression",
-                "glose": "je n’oublierai jamais",
+                "glose": "la prochaine fois",
                 "francais_indices": [
                   0,
                   1,
-                  2,
-                  3
+                  2
                 ]
               },
               {
-                "arabe": "هاد",
-                "latin": "had",
-                "mot_id": null,
-                "nature": "pronom",
-                "glose": "ce, cette",
+                "arabe": "غادي نبقا",
+                "latin": "ghadi nb9a",
+                "mot_id": "b1-40-b9a",
+                "nature": "verbe",
+                "glose": "je vais rester",
                 "francais_indices": [
+                  3,
                   4
                 ]
               },
               {
-                "arabe": "القهوة",
-                "latin": "l9ahwa",
-                "mot_id": "a1-03-9ahwa",
+                "arabe": "شهر",
+                "latin": "chher",
+                "mot_id": null,
                 "nature": "nom",
-                "parties": [
-                  {
-                    "arabe": "ال",
-                    "latin": "l",
-                    "role": "article"
-                  },
-                  {
-                    "arabe": "قهوة",
-                    "latin": "9ahwa",
-                    "role": "radical"
-                  }
-                ],
-                "glose": "le café",
-                "francais_indices": [
-                  5
-                ]
-              },
-              {
-                "arabe": "غادي نرجع",
-                "latin": "ghadi nrje3",
-                "mot_id": "a2-18-rje3",
-                "nature": "verbe",
-                "glose": "je vais rentrer",
+                "glose": "mois",
                 "francais_indices": [
                   6,
                   7
                 ]
               },
               {
-                "arabe": "إن شاء الله",
-                "latin": "nchallah",
-                "mot_id": "a2-20-nchallah",
-                "nature": "expression",
-                "glose": "si Dieu veut, j’espère",
+                "arabe": "كامل",
+                "latin": "kamel",
+                "mot_id": "a2-21-kamel",
+                "nature": "adjectif",
+                "glose": "entier, tout",
                 "francais_indices": [
-                  8,
-                  9,
-                  10,
-                  11
+                  5
                 ]
               }
             ]
@@ -1583,21 +1586,11 @@
       "id": "fin-ok",
       "personnage": "Halima",
       "replique": {
-        "arabe": "حتى حنا، ما ساخيينش بيك! طريق السلامة!",
-        "latin": "7tta 7na, ma sa5yinch bik! Tri9 ssalama!",
-        "francais": "Nous aussi, nous n’avons pas envie de te quitter ! Bonne route !",
+        "arabe": "حنا ما ساخيينش بيك! طريق السلامة!",
+        "latin": "7na ma sa5yinch bik! Tri9 ssalama!",
+        "francais": "Nous, nous n’avons pas envie de te quitter ! Bonne route !",
         "audio": null,
         "segments": [
-          {
-            "arabe": "حتى",
-            "latin": "7tta",
-            "mot_id": "a1-03-7tta",
-            "nature": "adverbe",
-            "glose": "aussi",
-            "francais_indices": [
-              0
-            ]
-          },
           {
             "arabe": "حنا",
             "latin": "7na",
@@ -1605,7 +1598,7 @@
             "nature": "pronom",
             "glose": "nous",
             "francais_indices": [
-              1
+              0
             ]
           },
           {
@@ -1615,14 +1608,14 @@
             "nature": "expression",
             "glose": "nous n’avons pas envie de te quitter",
             "francais_indices": [
+              1,
               2,
               3,
               4,
               5,
               6,
               7,
-              8,
-              9
+              8
             ]
           },
           {
@@ -1632,8 +1625,8 @@
             "nature": "expression",
             "glose": "bon voyage, bonne route",
             "francais_indices": [
-              10,
-              11
+              9,
+              10
             ]
           }
         ]

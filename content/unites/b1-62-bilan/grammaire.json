@@ -94,7 +94,7 @@
         }
       ]
     },
-    "contraste_francais": "Comme en français, « au début… ensuite… à la fin… ». Le présent de narration est moins courant : reste au passé.",
+    "contraste_francais": "Comme en français, « au début… ensuite… à la fin… ». Pour débuter, raconte au passé ; à l’oral, tu entendras aussi des récits au présent.",
     "phrases": [
       {
         "arabe": "ف البداية، ما كنت كنفهم والو.",
@@ -742,7 +742,7 @@
       },
       {
         "arabe": "عاودي ليا من اللوّل للّخر.",
-        "latin": "3awdi liya men lewwel l le5er.",
+        "latin": "3awdi liya men llewwel l lle5er.",
         "francais": "Raconte-moi du début à la fin.",
         "audio": null,
         "segments": [
@@ -782,7 +782,7 @@
           },
           {
             "arabe": "من اللوّل للّخر",
-            "latin": "men lewwel l le5er",
+            "latin": "men llewwel l lle5er",
             "mot_id": "b1-62-men-lewwel-l-le5er",
             "nature": "expression",
             "glose": "du début à la fin",
@@ -1095,9 +1095,9 @@
     ],
     "contre_exemple": {
       "incorrect": {
-        "arabe": "ف البداية، كنفهم والو.",
-        "latin": "f lbdaya, kanfhem walou.",
-        "francais": "Au début, je comprends rien.",
+        "arabe": "ف البداية، ما كنفهم والو.",
+        "latin": "f lbdaya, ma kanfhem walou.",
+        "francais": "Au début, je ne comprends rien.",
         "audio": null,
         "segments": [
           {
@@ -1134,26 +1134,15 @@
             ]
           },
           {
-            "arabe": "كنفهم",
-            "latin": "kanfhem",
+            "arabe": "ما كنفهم",
+            "latin": "ma kanfhem",
             "mot_id": "a2-29-fhem",
             "nature": "verbe",
-            "parties": [
-              {
-                "arabe": "كن",
-                "latin": "kan",
-                "role": "prefixe"
-              },
-              {
-                "arabe": "فهم",
-                "latin": "fhem",
-                "role": "radical"
-              }
-            ],
-            "glose": "je comprends",
+            "glose": "je ne comprends… (avec walou)",
             "francais_indices": [
               2,
-              3
+              3,
+              4
             ]
           },
           {
@@ -1163,7 +1152,7 @@
             "nature": "pronom",
             "glose": "rien",
             "francais_indices": [
-              4
+              5
             ]
           }
         ]
@@ -1174,7 +1163,7 @@
     "erreurs_probables": [
       {
         "nature": "temps",
-        "erreur": "f lbdaya, kanfhem walou",
+        "erreur": "f lbdaya, ma kanfhem walou",
         "explication": "Le décor passé demande kount : ma kount kanfhem walou."
       },
       {
@@ -1199,13 +1188,13 @@
     "id": "b1-62-fiche-dakchi-3lach",
     "notion_id": "notion-dakchi-3lach",
     "regle": [
-      "7it donne la cause : t3eTTelt 7it kant chta, « j’ai été en retard parce qu’il pleuvait ».",
-      "dakchi 3lach donne la conséquence : kant chta, dakchi 3lach t3eTTelt, « il pleuvait, c’est pour ça que j’ai été en retard ».",
-      "Devant un nom, dis bsbab : bsbab chta, « à cause de la pluie ». Avec une personne : bsbabek, bsbabou."
+      "Tu connais déjà 7it et dakchi 3lach ; ici, tu les enchaînes. 7it donne la cause : t3eTTelt 7it kant chchta, « j’ai été en retard parce qu’il pleuvait ».",
+      "dakchi 3lach donne la conséquence : kant chchta, dakchi 3lach t3eTTelt, « il pleuvait, c’est pour ça que j’ai été en retard ».",
+      "Devant un nom, dis bsbab : bsbab chchta, « à cause de la pluie ». Avec une personne : bsbabek, bsbabou, pour remercier ou pour reprocher."
     ],
     "schema": {
-      "arabe": "كانت شتا، داكشي علاش تعطّلت.",
-      "latin": "kant chta, dakchi 3lach t3eTTelt.",
+      "arabe": "كانت الشتا، داكشي علاش تعطّلت.",
+      "latin": "kant chchta, dakchi 3lach t3eTTelt.",
       "francais": "Il pleuvait, c’est pour ça que j’ai été en retard.",
       "audio": null,
       "segments": [
@@ -1233,11 +1222,23 @@
           ]
         },
         {
-          "arabe": "شتا",
-          "latin": "chta",
+          "arabe": "الشتا",
+          "latin": "chchta",
           "mot_id": "a1-13-chta",
           "nature": "nom",
-          "glose": "pluie",
+          "parties": [
+            {
+              "arabe": "ال",
+              "latin": "ch",
+              "role": "article"
+            },
+            {
+              "arabe": "شتا",
+              "latin": "chta",
+              "role": "radical"
+            }
+          ],
+          "glose": "la pluie",
           "francais_indices": [
             0,
             1
@@ -1288,8 +1289,8 @@
     "contraste_francais": "Le français distingue « grâce à » et « à cause de ». bsbab sert pour les deux : le contexte décide.",
     "phrases": [
       {
-        "arabe": "كانت شتا، داكشي علاش تعطّلت.",
-        "latin": "kant chta, dakchi 3lach t3eTTelt.",
+        "arabe": "كانت الشتا، داكشي علاش تعطّلت.",
+        "latin": "kant chchta, dakchi 3lach t3eTTelt.",
         "francais": "Il pleuvait, c’est pour ça que j’ai été en retard.",
         "audio": null,
         "segments": [
@@ -1317,11 +1318,23 @@
             ]
           },
           {
-            "arabe": "شتا",
-            "latin": "chta",
+            "arabe": "الشتا",
+            "latin": "chchta",
             "mot_id": "a1-13-chta",
             "nature": "nom",
-            "glose": "pluie",
+            "parties": [
+              {
+                "arabe": "ال",
+                "latin": "ch",
+                "role": "article"
+              },
+              {
+                "arabe": "شتا",
+                "latin": "chta",
+                "role": "radical"
+              }
+            ],
+            "glose": "la pluie",
             "francais_indices": [
               0,
               1
@@ -1377,8 +1390,8 @@
         "review_status": "a_relire"
       },
       {
-        "arabe": "تعطّلت حيت كانت شتا.",
-        "latin": "t3eTTelt 7it kant chta.",
+        "arabe": "تعطّلت حيت كانت الشتا.",
+        "latin": "t3eTTelt 7it kant chchta.",
         "francais": "J’ai été en retard parce qu’il pleuvait.",
         "audio": null,
         "segments": [
@@ -1443,11 +1456,23 @@
             ]
           },
           {
-            "arabe": "شتا",
-            "latin": "chta",
+            "arabe": "الشتا",
+            "latin": "chchta",
             "mot_id": "a1-13-chta",
             "nature": "nom",
-            "glose": "pluie",
+            "parties": [
+              {
+                "arabe": "ال",
+                "latin": "ch",
+                "role": "article"
+              },
+              {
+                "arabe": "شتا",
+                "latin": "chta",
+                "role": "radical"
+              }
+            ],
+            "glose": "la pluie",
             "francais_indices": [
               7,
               8
@@ -2080,7 +2105,7 @@
           {
             "arabe": "ندمتي",
             "latin": "ndemti",
-            "mot_id": "b1-62-ndemt",
+            "mot_id": "b1-40-ndemt",
             "nature": "verbe",
             "parties": [
               {
@@ -2136,8 +2161,8 @@
         "review_status": "a_relire"
       },
       {
-        "arabe": "الماكلة زوينة هنا، داكشي علاش ديما عامر.",
-        "latin": "lmakla zwina hna, dakchi 3lach dima 3amer.",
+        "arabe": "الماكلة بنينة هنا، داكشي علاش ديما عامر.",
+        "latin": "lmakla bnina hna, dakchi 3lach dima 3amer.",
         "francais": "La cuisine est bonne ici, c’est pour ça que c’est toujours plein.",
         "audio": null,
         "segments": [
@@ -2165,14 +2190,14 @@
             ]
           },
           {
-            "arabe": "زوينة",
-            "latin": "zwina",
-            "mot_id": "a1-11-zwin",
+            "arabe": "بنينة",
+            "latin": "bnina",
+            "mot_id": "a1-03-bnin",
             "nature": "adjectif",
             "parties": [
               {
-                "arabe": "زوين",
-                "latin": "zwin",
+                "arabe": "بنين",
+                "latin": "bnin",
                 "role": "radical"
               },
               {
@@ -2181,7 +2206,7 @@
                 "role": "suffixe"
               }
             ],
-            "glose": "belle",
+            "glose": "bonne, délicieuse",
             "francais_indices": [
               2,
               3
@@ -2303,9 +2328,9 @@
     ],
     "contre_exemple": {
       "incorrect": {
-        "arabe": "تعطّلت داكشي علاش كانت شتا.",
-        "latin": "t3eTTelt dakchi 3lach kant chta.",
-        "francais": "J’ai été en retard c’est pour ça que il pleuvait.",
+        "arabe": "تعطّلت داكشي علاش كانت الشتا.",
+        "latin": "t3eTTelt dakchi 3lach kant chchta.",
+        "francais": "J’ai été en retard c’est pour ça qu’il pleuvait.",
         "audio": null,
         "segments": [
           {
@@ -2372,11 +2397,23 @@
             ]
           },
           {
-            "arabe": "شتا",
-            "latin": "chta",
+            "arabe": "الشتا",
+            "latin": "chchta",
             "mot_id": "a1-13-chta",
             "nature": "nom",
-            "glose": "pluie",
+            "parties": [
+              {
+                "arabe": "ال",
+                "latin": "ch",
+                "role": "article"
+              },
+              {
+                "arabe": "شتا",
+                "latin": "chta",
+                "role": "radical"
+              }
+            ],
+            "glose": "la pluie",
             "francais_indices": [
               10,
               11
@@ -2384,24 +2421,24 @@
           }
         ]
       },
-      "explication": "La pluie est la cause : il faut 7it devant elle, ou la mettre en premier."
+      "explication": "La pluie est la cause : il faut 7it devant elle, ou la mettre en premier, avant dakchi 3lach."
     },
-    "exception": "7itach est une forme longue de 7it : même sens, même place.",
+    "exception": "7it peut aussi ouvrir la phrase : 7it kant chchta, t3eTTelt. 7itach est une forme longue de 7it.",
     "erreurs_probables": [
       {
         "nature": "ordre",
-        "erreur": "t3eTTelt, dakchi 3lach kant chta",
+        "erreur": "t3eTTelt, dakchi 3lach kant chchta",
         "explication": "La cause d’abord, puis dakchi 3lach et la conséquence."
       },
       {
         "nature": "vocabulaire",
-        "erreur": "7it chta",
-        "explication": "Devant un nom seul : bsbab chta. 7it demande une phrase : 7it kant chta."
+        "erreur": "7it chchta",
+        "explication": "Devant un nom seul : bsbab chchta. 7it demande une phrase : 7it kant chchta."
       },
       {
         "nature": "vocabulaire",
-        "erreur": "3la dakchi, pour « c’est pour ça que »",
-        "explication": "L’ordre est figé : dakchi 3lach."
+        "erreur": "walakin, pour la conséquence",
+        "explication": "walakin oppose deux idées. Pour la conséquence : dakchi 3lach."
       }
     ],
     "source": {
@@ -3380,9 +3417,9 @@
     ],
     "contre_exemple": {
       "incorrect": {
-        "arabe": "من واحد الناحية، مزيان. داكشي علاش غالي!",
-        "latin": "men wa7ed nna7ya, mezyan. dakchi 3lach ghali!",
-        "francais": "D’un côté, c’est bien. C’est pour ça que c’est cher !",
+        "arabe": "من واحد الناحية، المدينة زوينة. داكشي علاش فيها الصداع!",
+        "latin": "men wa7ed nna7ya, lmdina zwina. dakchi 3lach fiha SSda3!",
+        "francais": "D’un côté, la ville est belle. C’est pour ça qu’il y a du bruit !",
         "audio": null,
         "segments": [
           {
@@ -3398,15 +3435,49 @@
             ]
           },
           {
-            "arabe": "مزيان",
-            "latin": "mezyan",
-            "mot_id": "a1-01-mezyan",
-            "nature": "adverbe",
-            "glose": "bien",
+            "arabe": "المدينة",
+            "latin": "lmdina",
+            "mot_id": "a1-05-mdina",
+            "nature": "nom",
+            "parties": [
+              {
+                "arabe": "ال",
+                "latin": "l",
+                "role": "article"
+              },
+              {
+                "arabe": "مدينة",
+                "latin": "mdina",
+                "role": "radical"
+              }
+            ],
+            "glose": "la médina, la ville",
             "francais_indices": [
               3,
-              4,
-              5
+              4
+            ]
+          },
+          {
+            "arabe": "زوينة",
+            "latin": "zwina",
+            "mot_id": "a1-11-zwin",
+            "nature": "adjectif",
+            "parties": [
+              {
+                "arabe": "زوين",
+                "latin": "zwin",
+                "role": "radical"
+              },
+              {
+                "arabe": "ة",
+                "latin": "a",
+                "role": "suffixe"
+              }
+            ],
+            "glose": "belle",
+            "francais_indices": [
+              5,
+              6
             ]
           },
           {
@@ -3416,28 +3487,65 @@
             "nature": "connecteur",
             "glose": "c’est pour ça que",
             "francais_indices": [
-              6,
               7,
               8,
               9,
-              10
+              10,
+              11
             ]
           },
           {
-            "arabe": "غالي",
-            "latin": "ghali",
-            "mot_id": "a1-04-ghali",
-            "nature": "adjectif",
-            "glose": "cher",
+            "arabe": "فيها",
+            "latin": "fiha",
+            "mot_id": "a2-22-fih",
+            "nature": "preposition",
+            "parties": [
+              {
+                "arabe": "في",
+                "latin": "fi",
+                "nature": "preposition",
+                "role": "radical"
+              },
+              {
+                "arabe": "ها",
+                "latin": "ha",
+                "nature": "pronom",
+                "role": "pronom"
+              }
+            ],
+            "glose": "dedans ; dans elle",
             "francais_indices": [
-              11,
               12,
-              13
+              13,
+              14
+            ]
+          },
+          {
+            "arabe": "الصداع",
+            "latin": "SSda3",
+            "mot_id": "a2-21-sda3",
+            "nature": "nom",
+            "parties": [
+              {
+                "arabe": "ال",
+                "latin": "S",
+                "role": "article"
+              },
+              {
+                "arabe": "صداع",
+                "latin": "Sda3",
+                "role": "radical"
+              }
+            ],
+            "glose": "le bruit",
+            "francais_indices": [
+              15,
+              16
             ]
           }
         ]
       },
-      "explication": "dakchi 3lach annonce une conséquence. Pour opposer deux idées : walakin."
+      "explication": "Le bruit n’est pas la conséquence de la beauté : c’est l’autre face. Dis walakin."
     },
     "exception": "men jiha…, w men jiha ou5ra… s’emploie de la même façon. Tu l’as vu avec les avis.",
     "erreurs_probables": [
@@ -3454,7 +3562,7 @@
       {
         "nature": "ordre",
         "erreur": "walakin en tout premier, sans première idée",
-        "explication": "Donne d’abord une face, puis walakin et l’autre face."
+        "explication": "Dans un avis à deux faces, donne d’abord une face. Pour répondre à quelqu’un, walakin peut ouvrir la phrase."
       }
     ],
     "source": {

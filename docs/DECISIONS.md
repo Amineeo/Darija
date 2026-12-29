@@ -684,6 +684,20 @@ Plan accepté par l'utilisateur le 27 décembre 2026.
 | `koun sbe3 w koulni` écarté | sens incertain |
 | `me3za walaw Taret` enseigné ; l'ordre inverse de l'enregistrement est signalé dans la note | DODa atteste les deux |
 
+## Unités B1 61 et 62
+
+Écrites sans plan préalable, à la demande de l'utilisateur.
+
+| Décision | Raison |
+|---|---|
+| Six notions ajoutées à `content/grammaire.json` : faire répéter, mots raccourcis, insister avec `rani` ; long récit, `dakchi 3lach`, avis nuancé | chaque unité enseigne trois notions |
+| `ach` présenté comme un équivalent courant de `chnou` devant un verbe, pas comme sa forme raccourcie | `ach` est un interrogatif à part entière |
+| `rah` peut rester invariable devant une phrase entière : signalé dans la fiche | `rah chta kaTTi7`, employé dans le dialogue |
+| `gleb setta tes3oud` accordé : `gelbi` à une femme, `gelbou` à plusieurs | c'est un ordre |
+| `wayli` gardé, avec une note | plus fréquent chez les femmes |
+| Le bilan 62 a une vingtaine de mots nouveaux et reprend tout le trajet, de Tanger à Essaouira | même modèle que les bilans A1 et A2 |
+| `ndemt`, `2i7sas`, `3emmri ma nensa` retirés de la liste de 62 et remplacés par `kifma wa3dtek`, `lli ban lik`, `lmerra jjaya` | déjà enseignés en B1 40, 43 et 37 ; ils restent cités |
+
 ## « Mon cahier » par unité
 
 | Décision | Raison |

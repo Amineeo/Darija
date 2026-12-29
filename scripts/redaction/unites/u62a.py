@@ -4,7 +4,6 @@ N=u.nom
 N('bdaya','بداية','bdaya','début','le début')
 N('maDi','ماضي','madi','passé','le passé')
 N('joumla','جملة','joumla','phrase','la phrase')
-N('2i7sas','إحساس','2i7sas','sensation','la sensation')
 def el(g): return lambda t,p,pol: re.sub(r'\b(j|n)e (?=[aeéèiou])',r'\1’',g(t,p,pol))
 u.defs('''
 a5iran ; أخيراً ; adverbe ; a5iran ; - ; enfin
@@ -20,10 +19,9 @@ kifma_kat3ref ; كيفما كتعرف ; expression ; kifma-kat3ref ; - ; comme t
 kifma_kat3erfou ; كيفما كتعرفو ; expression ; kifma-kat3ref ; - ; comme vous savez
 kifma_kat3erfi ; كيفما كتعرفي ; expression ; kifma-kat3ref ; - ; comme tu sais (à une femme)
 3la_l2a9all ; على الأقلّ ; adverbe ; 3la-l2a9all ; - ; au moins
-ndemt ; ندمت ; verbe ; ndemt ; ndem.ندم.r+t.ت.s ; j’ai regretté
-ndemti ; ندمتي ; verbe ; ndemt ; ndem.ندم.r+ti.تي.s ; tu as regretté
-ma_ndemtch ; ما ندمتش ; verbe ; ndemt ; - ; je n’ai pas regretté
-ghandem ; غندم ; verbe ; ndemt ; ghan.غن.p+dem.دم.r ; je vais regretter
+ndemti ; ندمتي ; verbe ; b1-40-ndemt ; ndem.ندم.r+ti.تي.s ; tu as regretté
+ma_ndemtch ; ما ندمتش ; verbe ; b1-40-ndemt ; - ; je n’ai pas regretté
+ghandem ; غندم ; verbe ; b1-40-ndemt ; ghan.غن.p+dem.دم.r ; je vais regretter
 bsbabek ; بسبابك ; expression ; bsbabek ; - ; grâce à toi, à cause de toi
 bsbabou ; بسبابو ; expression ; bsbabek ; - ; à cause de lui, grâce à lui
 bsbabkoum ; بسبابكم ; expression ; bsbabek ; - ; grâce à vous, à cause de vous
@@ -34,14 +32,17 @@ katfta5er ; كتفتاخر ; verbe ; kayfta5er ; kat.كت.p+fta5er.فتاخر.r 
 kan7ess_b7ala ; كنحسّ بحالا ; expression ; kan7ess-b7ala ; - ; j’ai l’impression que
 ma_nTewwelch_3lik ; ما نطوّلش عليك ; expression ; ma-ntewwelch-3lik ; - ; je ne vais pas être long
 ma_nTewwelch_3likoum ; ما نطوّلش عليكم ; expression ; ma-ntewwelch-3lik ; - ; je ne vais pas être long (à plusieurs)
-men_lewwel_l_le5er ; من اللوّل للّخر ; expression ; men-lewwel-l-le5er ; - ; du début à la fin
+men_llewwel_l_lle5er ; من اللوّل للّخر ; expression ; men-lewwel-l-le5er ; - ; du début à la fin
 l7aSoul ; الحاصول ; adverbe ; l7asoul ; - ; bref, en fin de compte
 ma_sa5ich_bik ; ما ساخيش بيك ; expression ; ma-sa5ich-bik ; - ; je n’ai pas envie de te quitter
 ma_sa5yach_bik ; ما ساخياش بيك ; expression ; ma-sa5ich-bik ; - ; je n’ai pas envie de te quitter (dit par une femme)
 ma_sa5ich_bikoum ; ما ساخيش بيكم ; expression ; ma-sa5ich-bik ; - ; je n’ai pas envie de vous quitter
 ma_sa5yinch_bik ; ما ساخيينش بيك ; expression ; ma-sa5ich-bik ; - ; nous n’avons pas envie de te quitter
-ma_3emmerni_ma_nensa ; ما عمّرني ما ننسى ; expression ; ma-nensa ; - ; je n’oublierai jamais
-ma_3emmerni_ma_nensak ; ما عمّرني ما ننساك ; expression ; ma-nensa ; - ; je ne t’oublierai jamais
+ma_3emmerni_ma_nensa ; ما عمّرني ما ننسى ; expression ; b1-37-3emmri-ma-nensa ; - ; je n’oublierai jamais
+ma_3emmri_ma_nensa ; ما عمّري ما ننسى ; expression ; b1-37-3emmri-ma-nensa ; - ; je n’oublierai jamais
+kifma_wa3dtek ; كيفما واعدتك ; expression ; kifma-wa3dtek ; - ; comme je te l’ai promis
+lli_ban_lik ; اللي بان ليك ; expression ; lli-ban-lik ; - ; comme bon te semble
+lmerra_jjaya ; المرّة الجاية ; expression ; lmerra-jjaya ; - ; la prochaine fois
 ma_fesserti ; ما فسّرتي ; verbe ; fesser ; - ; tu n’as… expliqué
 lme3na ; المعنى ; nom ; - ; l.ال.a+me3na.معنى.r ; le sens
 ddrous ; الدروس ; nom ; a2-29-ders ; d.ال.a+drous.دروس.r ; les leçons
@@ -61,6 +62,7 @@ wSlou ; وصلو ; verbe ; a1-05-wselna ; wSl.وصل.r+ou.و.s ; ils sont arriv�
 ma_l9iti ; ما لقيتي ; verbe ; a2-18-l9it ; - ; tu n’as… trouvé
 ghadi_trje3 ; غادي ترجع ; verbe ; a2-18-rje3 ; - ; tu vas revenir
 TTerbouch ; الطربوش ; nom ; b1-49-terbouch ; T.ال.a+Terbouch.طربوش.r ; le chapeau
+b7alha ; بحالها ; preposition ; a1-15-b7al ; b7al.بحال.r+ha.ها.o ; comme elle
 agadir ; أڭادير ; nom ; - ; - ; Agadir
 SSwira ; الصويرة ; nom ; - ; - ; Essaouira
 fas ; فاس ; nom ; - ; - ; Fès
@@ -68,9 +70,9 @@ rrbaT ; الرباط ; nom ; - ; - ; Rabat
 Tanja ; طنجة ; nom ; - ; - ; Tanger
 merrakech ; مرّاكش ; nom ; - ; - ; Marrakech
 ''')
-u.verbe('fesser','fesser','فسّر',['expliquer'],('a1-14-telephone',0,0),([('3eyyeT','fesser'),('3eyyT','fessr')],[('عيّط','فسّر')]),el(conj(['explique','expliques','explique','expliquons','expliquez','expliquent'],'expliqué','expliquer')),'regulier','sentences.csv:16231','La source donne fesser, nfesser et tfesser ; les autres formes suivent le modèle de 3eyyeT. Un peu plus soigné que chre7 et fehhem. La personne se place après, avec l : fesser liya.',[
- "fesser liya, 3afak. ||0,1 Explique-moi,| s’il te plaît.",
- "daba ghadi_nfesser lik koulchi. || Maintenant,|1,2 je vais t’expliquer| tout.",
+u.verbe('fesser','fesser','فسّر',['expliquer'],('a1-14-telephone',0,0),([('3eyyeT','fesser'),('3eyyT','fessr')],[('عيّط','فسّر')]),el(conj(['explique','expliques','explique','expliquons','expliquez','expliquent'],'expliqué','expliquer')),'regulier','sentences.csv:16231','La source donne fesser, nfesser et tfesser ; les autres formes suivent le modèle de 3eyyeT. Un peu plus soigné que chre7 et fehhem. La personne se place après, avec l : fesser{explique#verbe@b1-62-fesser} liya.',[
+ "fesser{explique#verbe@b1-62-fesser} liya, 3afak. ||0,1 Explique-moi,| s’il te plaît.",
+ "daba ghadi_nfesser lik koulchi. || Maintenant,|1,2,3 je vais tout t’expliquer.",
  "l2oustad fesser dders mezyan. || Le professeur|1,3 a bien expliqué|2 la leçon.",
  "ma_fesserti walou! ||0 Tu n’as| rien |0expliqué !",
  "3lach ma_katfesserch bchwiya? || Pourquoi| n’expliques-tu pas| lentement ?",
@@ -78,11 +80,11 @@ u.verbe('fesser','fesser','فسّر',['expliquer'],('a1-14-telephone',0,0),([('3
  "wach t9der tfesser liya had lkelma? || Est-ce que| tu peux|2,3 m’expliquer| ce| mot ?",
  "7na kanfessrou lih, w houwa na3es! || Nous,|1,2 nous lui expliquons,| et| lui,| il dort !"])
 u.verbe('le55es','le55eS','لخّص',['résumer'],('a1-14-telephone',0,0),([('3eyyeT','le55eS'),('3eyyT','le55S')],[('عيّط','لخّص')]),conj(['résume','résumes','résume','résumons','résumez','résument'],'résumé','résumer'),'regulier','sentences.csv:12377','La source donne le55eS et nle55eS ; les autres formes suivent le modèle de 3eyyeT. Mot soigné, courant à l’école et au travail.',[
- "le55eS liya lfilm. ||0,1 Résume-moi| le film.",
+ "le55eS{résume#verbe@b1-62-le55es} liya lfilm. ||0,1 Résume-moi| le film.",
  "ghadi_nle55eS lik lktab f joumla. ||0,1 Je vais te résumer| le livre| en| une phrase.",
  "nadia le55Sat lijtima3. || Nadia| a résumé| la réunion.",
  "dima kanle55eS dderS 9bel limti7an. ||1 Je résume |0toujours| la leçon| avant| l’examen." if 0 else "dima kanle55eS ddrous. ||1 Je résume |0toujours| les leçons.",
- "ma_le55eStich, 3awedti koulchi! || Tu n’as pas résumé,| tu as raconté| tout !",
+ "ma_le55eStich, 3awedti koulchi! || Tu n’as pas résumé,|1,2 tu as tout raconté !",
  "le55eSna te9rir f Sef7a we7da. || Nous avons résumé| un rapport| en|4 une |3page.",
  "wach t9der tle55eS liya l9iSSa? || Est-ce que| tu peux|2,3 me résumer| l’histoire ?",
  "ma_le55eStch lfilm mezyan. || Je n’ai pas|2 bien |0résumé|1 le film."])
