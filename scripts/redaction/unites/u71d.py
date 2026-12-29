@@ -93,7 +93,6 @@ for r,t in [
 (9604,"yallah, te9der ddirha! || Allez,| tu peux| le faire !"),
 (9603,"rak f TTri9 SS7i7. || Tu es| sur| le bon chemin.|3 -".replace("| le bon chemin.|3 -","|3 le bon |2chemin.")),
 (9585,"3Tini 9tira7. || Donne-moi| un conseil."),
-(9571,"ntmennaw koulchi ymchi mezyan. || Espérons| que tout| se passe| bien."),
 (7479,"kif rak m3a ddenya? || Comment| vas-tu| dans| la vie ?"),
 (9428,"iyeh, 3endek SSe7. || Oui,| tu as| raison."),
 (9465,"ma_t3emmerch rasek b hadchi. ||0,1 Ne te casse pas la tête| avec| ça."),

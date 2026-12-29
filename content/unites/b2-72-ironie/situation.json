@@ -1,0 +1,1121 @@
+{
+  "id": "b2-72-situation",
+  "titre": "Le couscous de Yassine",
+  "mission": "Yassine t’invite à dîner. Il a cuisiné trois heures. Tu goûtes : c’est très, très salé. Il te regarde, plein d’espoir. Taquine-le sans le vexer.",
+  "depart": "debut",
+  "noeuds": [
+    {
+      "id": "debut",
+      "personnage": "Yassine",
+      "replique": {
+        "arabe": "طيّبت السكسو ب يدّي! كيف جاك؟",
+        "latin": "Teyyebt sseksou b yeddi! kif jak?",
+        "francais": "J’ai cuisiné le couscous de mes mains ! Comment tu le trouves ?",
+        "audio": null,
+        "segments": [
+          {
+            "arabe": "طيّبت",
+            "latin": "Teyyebt",
+            "mot_id": null,
+            "nature": "verbe",
+            "glose": "j’ai cuisiné",
+            "francais_indices": [
+              0,
+              1,
+              2
+            ]
+          },
+          {
+            "arabe": "السكسو",
+            "latin": "sseksou",
+            "mot_id": "a1-08-seksou",
+            "nature": "nom",
+            "parties": [
+              {
+                "arabe": "ال",
+                "latin": "s",
+                "role": "article"
+              },
+              {
+                "arabe": "سكسو",
+                "latin": "seksou",
+                "role": "radical"
+              }
+            ],
+            "glose": "le couscous",
+            "francais_indices": [
+              3,
+              4
+            ]
+          },
+          {
+            "arabe": "ب",
+            "latin": "b",
+            "mot_id": null,
+            "nature": "preposition",
+            "glose": "avec, de",
+            "francais_indices": [
+              5,
+              6,
+              7
+            ]
+          },
+          {
+            "arabe": "يدّي",
+            "latin": "yeddi",
+            "mot_id": "a1-09-yedd",
+            "nature": "nom",
+            "parties": [
+              {
+                "arabe": "يدّ",
+                "latin": "yedd",
+                "role": "radical"
+              },
+              {
+                "arabe": "ي",
+                "latin": "i",
+                "nature": "pronom",
+                "role": "pronom"
+              }
+            ],
+            "glose": "ma main",
+            "francais_indices": [
+              5,
+              6,
+              7
+            ]
+          },
+          {
+            "arabe": "كيف",
+            "latin": "kif",
+            "mot_id": null,
+            "nature": "interrogatif",
+            "glose": "comment",
+            "francais_indices": [
+              8
+            ]
+          },
+          {
+            "arabe": "جاك",
+            "latin": "jak",
+            "mot_id": "a1-05-ja",
+            "nature": "verbe",
+            "parties": [
+              {
+                "arabe": "جا",
+                "latin": "ja",
+                "role": "radical"
+              },
+              {
+                "arabe": "ك",
+                "latin": "k",
+                "nature": "pronom",
+                "role": "pronom"
+              }
+            ],
+            "glose": "il t’est venu",
+            "francais_indices": [
+              9,
+              10,
+              11
+            ]
+          }
+        ]
+      },
+      "choix": [
+        {
+          "phrase": {
+            "arabe": "ممتاز! عندك ف يدّيك!",
+            "latin": "momtaz! 3endek f yeddik!",
+            "francais": "Excellent ! Tu as des doigts de fée !",
+            "audio": null,
+            "segments": [
+              {
+                "arabe": "ممتاز",
+                "latin": "momtaz",
+                "mot_id": "b2-72-momtaz",
+                "nature": "adjectif",
+                "glose": "excellent",
+                "francais_indices": [
+                  0
+                ]
+              },
+              {
+                "arabe": "عندك ف يدّيك",
+                "latin": "3endek f yeddik",
+                "mot_id": "b2-72-3endou-yeddih",
+                "nature": "expression",
+                "glose": "tu as des doigts de fée",
+                "francais_indices": [
+                  1,
+                  2,
+                  3,
+                  4,
+                  5,
+                  6
+                ]
+              }
+            ]
+          },
+          "suivant": "ironie"
+        },
+        {
+          "phrase": {
+            "arabe": "خايب بزاف. نتا كلون!",
+            "latin": "5ayb bezzaf. nta kloun!",
+            "francais": "Très mauvais. Tu es un clown !",
+            "audio": null,
+            "segments": [
+              {
+                "arabe": "خايب",
+                "latin": "5ayb",
+                "mot_id": null,
+                "nature": "adjectif",
+                "glose": "mauvais, nul",
+                "francais_indices": [
+                  0,
+                  1
+                ]
+              },
+              {
+                "arabe": "بزاف",
+                "latin": "bezzaf",
+                "mot_id": "a1-03-bezzaf",
+                "nature": "adverbe",
+                "glose": "beaucoup, très",
+                "francais_indices": [
+                  0,
+                  1
+                ]
+              },
+              {
+                "arabe": "نتا",
+                "latin": "nta",
+                "mot_id": "a1-01-nta",
+                "nature": "pronom",
+                "glose": "toi, à un homme",
+                "francais_indices": [
+                  2,
+                  3
+                ]
+              },
+              {
+                "arabe": "كلون",
+                "latin": "kloun",
+                "mot_id": "b2-72-kloun",
+                "nature": "nom",
+                "glose": "un clown",
+                "francais_indices": [
+                  4,
+                  5
+                ]
+              }
+            ]
+          },
+          "suivant": "vexe"
+        }
+      ],
+      "fin": null
+    },
+    {
+      "id": "ironie",
+      "personnage": "Yassine",
+      "replique": {
+        "arabe": "واش بالصحّ، ولا كتضحك عليا؟",
+        "latin": "wach beSSe77, wella katD7ek 3liya?",
+        "francais": "C’est vrai, ou tu te moques de moi ?",
+        "audio": null,
+        "segments": [
+          {
+            "arabe": "واش",
+            "latin": "wach",
+            "mot_id": "a1-01-wach",
+            "nature": "interrogatif",
+            "glose": "est-ce que",
+            "francais_indices": [
+              0,
+              1
+            ]
+          },
+          {
+            "arabe": "بالصحّ",
+            "latin": "beSSe77",
+            "mot_id": "b2-65-besse77",
+            "nature": "adverbe",
+            "glose": "vraiment, c’est vrai",
+            "francais_indices": [
+              2
+            ]
+          },
+          {
+            "arabe": "ولا",
+            "latin": "wella",
+            "mot_id": "a1-03-wella",
+            "nature": "connecteur",
+            "glose": "ou",
+            "francais_indices": [
+              3
+            ]
+          },
+          {
+            "arabe": "كتضحك عليا",
+            "latin": "katD7ek 3liya",
+            "mot_id": null,
+            "nature": "expression",
+            "glose": "tu te moques de moi",
+            "francais_indices": [
+              4,
+              5,
+              6,
+              7,
+              8
+            ]
+          }
+        ]
+      },
+      "choix": [
+        {
+          "phrase": {
+            "arabe": "غير كنقشّب معاك! السكسو مالح شوية.",
+            "latin": "ghir kan9echcheb m3ak! sseksou male7 chwiya.",
+            "francais": "Je plaisante seulement avec toi ! Le couscous est salé, un peu.",
+            "audio": null,
+            "segments": [
+              {
+                "arabe": "غير",
+                "latin": "ghir",
+                "mot_id": "a1-04-ghir",
+                "nature": "adverbe",
+                "glose": "seulement",
+                "francais_indices": [
+                  2
+                ]
+              },
+              {
+                "arabe": "كنقشّب",
+                "latin": "kan9echcheb",
+                "mot_id": "b2-72-9echcheb",
+                "nature": "verbe",
+                "glose": "je plaisante",
+                "francais_indices": [
+                  0,
+                  1
+                ]
+              },
+              {
+                "arabe": "معاك",
+                "latin": "m3ak",
+                "mot_id": "a1-02-m3a",
+                "nature": "preposition",
+                "parties": [
+                  {
+                    "arabe": "معا",
+                    "latin": "m3a",
+                    "nature": "preposition",
+                    "role": "radical"
+                  },
+                  {
+                    "arabe": "ك",
+                    "latin": "k",
+                    "nature": "pronom",
+                    "role": "pronom"
+                  }
+                ],
+                "glose": "avec toi",
+                "francais_indices": [
+                  3,
+                  4
+                ]
+              },
+              {
+                "arabe": "السكسو",
+                "latin": "sseksou",
+                "mot_id": "a1-08-seksou",
+                "nature": "nom",
+                "parties": [
+                  {
+                    "arabe": "ال",
+                    "latin": "s",
+                    "role": "article"
+                  },
+                  {
+                    "arabe": "سكسو",
+                    "latin": "seksou",
+                    "role": "radical"
+                  }
+                ],
+                "glose": "le couscous",
+                "francais_indices": [
+                  5,
+                  6
+                ]
+              },
+              {
+                "arabe": "مالح",
+                "latin": "male7",
+                "mot_id": "a1-08-male7",
+                "nature": "adjectif",
+                "glose": "salé",
+                "francais_indices": [
+                  7,
+                  8
+                ]
+              },
+              {
+                "arabe": "شوية",
+                "latin": "chwiya",
+                "mot_id": "a1-01-chwiya",
+                "nature": "adverbe",
+                "glose": "un peu",
+                "francais_indices": [
+                  9,
+                  10
+                ]
+              }
+            ]
+          },
+          "suivant": "aveu"
+        },
+        {
+          "phrase": {
+            "arabe": "كيحساب ليك راسك دكي؟ الله يعطينا وجهك!",
+            "latin": "kay7sab lik rasek dki? llah y3Tina wejhek!",
+            "francais": "Tu te crois malin ? Quel culot !",
+            "audio": null,
+            "segments": [
+              {
+                "arabe": "كيحساب ليك راسك دكي",
+                "latin": "kay7sab lik rasek dki",
+                "mot_id": "b2-72-kay7sab-rasek",
+                "nature": "expression",
+                "glose": "tu te crois malin",
+                "francais_indices": [
+                  0,
+                  1,
+                  2,
+                  3
+                ]
+              },
+              {
+                "arabe": "الله يعطينا وجهك",
+                "latin": "llah y3Tina wejhek",
+                "mot_id": "b2-72-y3tina-wjhek",
+                "nature": "expression",
+                "glose": "quel culot",
+                "francais_indices": [
+                  4,
+                  5
+                ]
+              }
+            ]
+          },
+          "suivant": "fin-froid"
+        }
+      ],
+      "fin": null
+    },
+    {
+      "id": "vexe",
+      "personnage": "Yassine",
+      "replique": {
+        "arabe": "صافي، باراكا عليا! كل ف دارك!",
+        "latin": "Safi, baraka 3liya! koul f ddarek!",
+        "francais": "Ça suffit, j’ai ma dose ! Mange chez toi !",
+        "audio": null,
+        "segments": [
+          {
+            "arabe": "صافي",
+            "latin": "Safi",
+            "mot_id": "a1-04-safi",
+            "nature": "expression",
+            "glose": "c’est bon, d’accord",
+            "francais_indices": [
+              0,
+              1
+            ]
+          },
+          {
+            "arabe": "باراكا عليا",
+            "latin": "baraka 3liya",
+            "mot_id": "b2-72-baraka-3liya",
+            "nature": "expression",
+            "glose": "j’ai ma dose",
+            "francais_indices": [
+              2,
+              3,
+              4,
+              5
+            ]
+          },
+          {
+            "arabe": "كل",
+            "latin": "koul",
+            "mot_id": null,
+            "nature": "adjectif",
+            "glose": "chaque",
+            "francais_indices": [
+              6
+            ]
+          },
+          {
+            "arabe": "ف",
+            "latin": "f",
+            "mot_id": "a1-01-f",
+            "nature": "preposition",
+            "glose": "dans",
+            "francais_indices": [
+              7,
+              8
+            ]
+          },
+          {
+            "arabe": "دارك",
+            "latin": "ddarek",
+            "mot_id": "a1-01-dar",
+            "nature": "nom",
+            "glose": "chez toi",
+            "francais_indices": [
+              7,
+              8
+            ]
+          }
+        ]
+      },
+      "choix": [
+        {
+          "phrase": {
+            "arabe": "سمح ليا! كنت غير كنقشّب معاك!",
+            "latin": "sme7 liya! kent ghir kan9echcheb m3ak!",
+            "francais": "Pardon ! Je plaisantais seulement avec toi !",
+            "audio": null,
+            "segments": [
+              {
+                "arabe": "سمح ليا",
+                "latin": "sme7 liya",
+                "mot_id": null,
+                "nature": "expression",
+                "glose": "pardon, à un homme",
+                "francais_indices": [
+                  0
+                ]
+              },
+              {
+                "arabe": "كنت",
+                "latin": "kent",
+                "mot_id": "a1-02-kan",
+                "nature": "verbe",
+                "glose": "j’étais",
+                "francais_indices": [
+                  1,
+                  2
+                ]
+              },
+              {
+                "arabe": "غير",
+                "latin": "ghir",
+                "mot_id": "a1-04-ghir",
+                "nature": "adverbe",
+                "glose": "seulement",
+                "francais_indices": [
+                  3
+                ]
+              },
+              {
+                "arabe": "كنقشّب",
+                "latin": "kan9echcheb",
+                "mot_id": "b2-72-9echcheb",
+                "nature": "verbe",
+                "glose": "je plaisante",
+                "francais_indices": [
+                  1,
+                  2
+                ]
+              },
+              {
+                "arabe": "معاك",
+                "latin": "m3ak",
+                "mot_id": "a1-02-m3a",
+                "nature": "preposition",
+                "parties": [
+                  {
+                    "arabe": "معا",
+                    "latin": "m3a",
+                    "nature": "preposition",
+                    "role": "radical"
+                  },
+                  {
+                    "arabe": "ك",
+                    "latin": "k",
+                    "nature": "pronom",
+                    "role": "pronom"
+                  }
+                ],
+                "glose": "avec toi",
+                "francais_indices": [
+                  4,
+                  5
+                ]
+              }
+            ]
+          },
+          "suivant": "aveu"
+        },
+        {
+          "phrase": {
+            "arabe": "ربط السلوڭية: نتا ما كتعرفش تطيّب!",
+            "latin": "rbeT sslougiyya: nta ma kat3refch tTeyyeb!",
+            "francais": "Arrête tes mensonges : toi, tu ne sais pas cuisiner !",
+            "audio": null,
+            "segments": [
+              {
+                "arabe": "ربط السلوڭية",
+                "latin": "rbeT sslougiyya",
+                "mot_id": "b2-72-rbet-sslougiyya",
+                "nature": "expression",
+                "glose": "arrête tes mensonges",
+                "francais_indices": [
+                  0,
+                  1,
+                  2
+                ]
+              },
+              {
+                "arabe": "نتا",
+                "latin": "nta",
+                "mot_id": "a1-01-nta",
+                "nature": "pronom",
+                "glose": "toi, à un homme",
+                "francais_indices": [
+                  3
+                ]
+              },
+              {
+                "arabe": "ما كتعرفش",
+                "latin": "ma kat3refch",
+                "mot_id": "a1-10-3ref",
+                "nature": "verbe",
+                "glose": "tu ne sais pas",
+                "francais_indices": [
+                  4,
+                  5,
+                  6,
+                  7
+                ]
+              },
+              {
+                "arabe": "تطيّب",
+                "latin": "tTeyyeb",
+                "mot_id": null,
+                "nature": "verbe",
+                "glose": "cuisiner, avec « tu »",
+                "francais_indices": [
+                  8
+                ]
+              }
+            ]
+          },
+          "suivant": "fin-froid"
+        }
+      ],
+      "fin": null
+    },
+    {
+      "id": "aveu",
+      "personnage": "Yassine",
+      "replique": {
+        "arabe": "الصراحة… درت الملحة جوج مرّات.",
+        "latin": "SSara7a… dert lmel7a jouj merrat.",
+        "francais": "Franchement… j’ai mis le sel deux fois.",
+        "audio": null,
+        "segments": [
+          {
+            "arabe": "الصراحة",
+            "latin": "SSara7a",
+            "mot_id": "a2-19-sara7a",
+            "nature": "nom",
+            "glose": "franchement",
+            "francais_indices": [
+              0
+            ]
+          },
+          {
+            "arabe": "درت",
+            "latin": "dert",
+            "mot_id": "a1-01-dar",
+            "nature": "verbe",
+            "parties": [
+              {
+                "arabe": "در",
+                "latin": "der",
+                "role": "radical"
+              },
+              {
+                "arabe": "ت",
+                "latin": "t",
+                "role": "suffixe"
+              }
+            ],
+            "glose": "j’ai fait",
+            "francais_indices": [
+              1,
+              2,
+              3
+            ]
+          },
+          {
+            "arabe": "الملحة",
+            "latin": "lmel7a",
+            "mot_id": "a1-08-mel7a",
+            "nature": "nom",
+            "parties": [
+              {
+                "arabe": "ال",
+                "latin": "l",
+                "role": "article"
+              },
+              {
+                "arabe": "ملحة",
+                "latin": "mel7a",
+                "role": "radical"
+              }
+            ],
+            "glose": "le sel",
+            "francais_indices": [
+              4,
+              5
+            ]
+          },
+          {
+            "arabe": "جوج",
+            "latin": "jouj",
+            "mot_id": "a1-04-jouj",
+            "nature": "nombre",
+            "glose": "deux",
+            "francais_indices": [
+              6
+            ]
+          },
+          {
+            "arabe": "مرّات",
+            "latin": "merrat",
+            "mot_id": "a1-09-merra",
+            "nature": "nom",
+            "glose": "fois",
+            "francais_indices": [
+              7
+            ]
+          }
+        ]
+      },
+      "choix": [
+        {
+          "phrase": {
+            "arabe": "شوف الجانب المشرق: الما بارد!",
+            "latin": "chouf ljanib lmouchri9: lma bared!",
+            "francais": "Vois le bon côté des choses : l’eau est fraîche !",
+            "audio": null,
+            "segments": [
+              {
+                "arabe": "شوف الجانب المشرق",
+                "latin": "chouf ljanib lmouchri9",
+                "mot_id": "b2-72-ljanib-lmouchri9",
+                "nature": "expression",
+                "glose": "vois le bon côté des choses",
+                "francais_indices": [
+                  0,
+                  1,
+                  2,
+                  3,
+                  4,
+                  5
+                ]
+              },
+              {
+                "arabe": "الما",
+                "latin": "lma",
+                "mot_id": "a1-03-lma",
+                "nature": "nom",
+                "parties": [
+                  {
+                    "arabe": "ال",
+                    "latin": "l",
+                    "role": "article"
+                  },
+                  {
+                    "arabe": "ما",
+                    "latin": "ma",
+                    "role": "radical"
+                  }
+                ],
+                "glose": "l’eau, de l’eau",
+                "francais_indices": [
+                  6,
+                  7
+                ]
+              },
+              {
+                "arabe": "بارد",
+                "latin": "bared",
+                "mot_id": "a1-03-bared",
+                "nature": "adjectif",
+                "glose": "froid",
+                "francais_indices": [
+                  8,
+                  9
+                ]
+              }
+            ]
+          },
+          "suivant": "fin-ami"
+        },
+        {
+          "phrase": {
+            "arabe": "دابا تزيان! يلاه نزيدو الما!",
+            "latin": "daba tezyan! yallah nzidou lma!",
+            "francais": "Ça va s’arranger ! Allez, ajoutons de l’eau !",
+            "audio": null,
+            "segments": [
+              {
+                "arabe": "دابا تزيان",
+                "latin": "daba tezyan",
+                "mot_id": "b2-72-daba-tezyan",
+                "nature": "expression",
+                "glose": "ça va s’arranger",
+                "francais_indices": [
+                  0,
+                  1,
+                  2,
+                  3
+                ]
+              },
+              {
+                "arabe": "يلاه",
+                "latin": "yallah",
+                "mot_id": "a1-13-yallah",
+                "nature": "expression",
+                "glose": "allons-y, allez",
+                "francais_indices": [
+                  4
+                ]
+              },
+              {
+                "arabe": "نزيدو",
+                "latin": "nzidou",
+                "mot_id": null,
+                "nature": "verbe",
+                "parties": [
+                  {
+                    "latin": "nzid",
+                    "arabe": "نزيد",
+                    "role": "radical"
+                  },
+                  {
+                    "latin": "ou",
+                    "arabe": "و",
+                    "role": "suffixe"
+                  }
+                ],
+                "glose": "ajouter, avec « nous »",
+                "francais_indices": [
+                  5
+                ]
+              },
+              {
+                "arabe": "الما",
+                "latin": "lma",
+                "mot_id": "a1-03-lma",
+                "nature": "nom",
+                "parties": [
+                  {
+                    "arabe": "ال",
+                    "latin": "l",
+                    "role": "article"
+                  },
+                  {
+                    "arabe": "ما",
+                    "latin": "ma",
+                    "role": "radical"
+                  }
+                ],
+                "glose": "l’eau, de l’eau",
+                "francais_indices": [
+                  6,
+                  7,
+                  8
+                ]
+              }
+            ]
+          },
+          "suivant": "fin-eau"
+        }
+      ],
+      "fin": null
+    },
+    {
+      "id": "fin-ami",
+      "personnage": "Yassine",
+      "replique": {
+        "arabe": "نتا ملاك! يلاه، شحال بغيتي ديال الما؟",
+        "latin": "nta malak! yallah, ch7al bghiti dyal lma?",
+        "francais": "Tu es un ange ! Allez, combien veux-tu de d’eau ?",
+        "audio": null,
+        "segments": [
+          {
+            "arabe": "نتا",
+            "latin": "nta",
+            "mot_id": "a1-01-nta",
+            "nature": "pronom",
+            "glose": "toi, à un homme",
+            "francais_indices": [
+              0,
+              1
+            ]
+          },
+          {
+            "arabe": "ملاك",
+            "latin": "malak",
+            "mot_id": "b2-72-malak",
+            "nature": "nom",
+            "glose": "un ange",
+            "francais_indices": [
+              2,
+              3
+            ]
+          },
+          {
+            "arabe": "يلاه",
+            "latin": "yallah",
+            "mot_id": "a1-13-yallah",
+            "nature": "expression",
+            "glose": "allons-y, allez",
+            "francais_indices": [
+              4
+            ]
+          },
+          {
+            "arabe": "شحال",
+            "latin": "ch7al",
+            "mot_id": "a1-03-ch7al",
+            "nature": "interrogatif",
+            "glose": "combien",
+            "francais_indices": [
+              5
+            ]
+          },
+          {
+            "arabe": "بغيتي",
+            "latin": "bghiti",
+            "mot_id": "a1-03-bgha",
+            "nature": "verbe",
+            "parties": [
+              {
+                "arabe": "بغي",
+                "latin": "bghi",
+                "role": "radical"
+              },
+              {
+                "arabe": "تي",
+                "latin": "ti",
+                "role": "suffixe"
+              }
+            ],
+            "glose": "tu veux",
+            "francais_indices": [
+              6
+            ]
+          },
+          {
+            "arabe": "ديال",
+            "latin": "dyal",
+            "mot_id": "a1-02-dyal",
+            "nature": "preposition",
+            "glose": "de",
+            "francais_indices": [
+              7
+            ]
+          },
+          {
+            "arabe": "الما",
+            "latin": "lma",
+            "mot_id": "a1-03-lma",
+            "nature": "nom",
+            "parties": [
+              {
+                "arabe": "ال",
+                "latin": "l",
+                "role": "article"
+              },
+              {
+                "arabe": "ما",
+                "latin": "ma",
+                "role": "radical"
+              }
+            ],
+            "glose": "l’eau, de l’eau",
+            "francais_indices": [
+              8,
+              9
+            ]
+          }
+        ]
+      },
+      "choix": [],
+      "fin": {
+        "type": "reussie",
+        "explication": "Yassine rit, toi aussi. Tu bois deux litres d’eau, et tu reprends même un peu de couscous."
+      }
+    },
+    {
+      "id": "fin-eau",
+      "personnage": "Yassine",
+      "replique": {
+        "arabe": "ممتاز! دابا عندنا الحريرة!",
+        "latin": "momtaz! daba 3endna l7rira!",
+        "francais": "Excellent ! Maintenant, nous avons de la soupe !",
+        "audio": null,
+        "segments": [
+          {
+            "arabe": "ممتاز",
+            "latin": "momtaz",
+            "mot_id": "b2-72-momtaz",
+            "nature": "adjectif",
+            "glose": "excellent",
+            "francais_indices": [
+              0
+            ]
+          },
+          {
+            "arabe": "دابا",
+            "latin": "daba",
+            "mot_id": "a1-02-daba",
+            "nature": "adverbe",
+            "glose": "maintenant",
+            "francais_indices": [
+              1
+            ]
+          },
+          {
+            "arabe": "عندنا",
+            "latin": "3endna",
+            "mot_id": "a1-02-3endi",
+            "nature": "expression",
+            "parties": [
+              {
+                "arabe": "عند",
+                "latin": "3end",
+                "role": "radical"
+              },
+              {
+                "arabe": "نا",
+                "latin": "na",
+                "role": "pronom"
+              }
+            ],
+            "glose": "nous avons",
+            "francais_indices": [
+              2,
+              3
+            ]
+          },
+          {
+            "arabe": "الحريرة",
+            "latin": "l7rira",
+            "mot_id": "a1-08-7rira",
+            "nature": "nom",
+            "parties": [
+              {
+                "arabe": "ال",
+                "latin": "l",
+                "role": "article"
+              },
+              {
+                "arabe": "حريرة",
+                "latin": "7rira",
+                "role": "radical"
+              }
+            ],
+            "glose": "la harira",
+            "francais_indices": [
+              4,
+              5,
+              6
+            ]
+          }
+        ]
+      },
+      "choix": [],
+      "fin": {
+        "type": "reussie",
+        "explication": "Le couscous est devenu une soupe. Yassine jure que c’était prévu."
+      }
+    },
+    {
+      "id": "fin-froid",
+      "personnage": "Yassine",
+      "replique": {
+        "arabe": "الباب هنا، بسلامة.",
+        "latin": "lbab hna, bslama.",
+        "francais": "La porte est ici, au revoir.",
+        "audio": null,
+        "segments": [
+          {
+            "arabe": "الباب",
+            "latin": "lbab",
+            "mot_id": "a1-07-bab",
+            "nature": "nom",
+            "parties": [
+              {
+                "arabe": "ال",
+                "latin": "l",
+                "role": "article"
+              },
+              {
+                "arabe": "باب",
+                "latin": "bab",
+                "role": "radical"
+              }
+            ],
+            "glose": "la porte",
+            "francais_indices": [
+              0,
+              1
+            ]
+          },
+          {
+            "arabe": "هنا",
+            "latin": "hna",
+            "mot_id": "a1-01-hna",
+            "nature": "adverbe",
+            "glose": "ici",
+            "francais_indices": [
+              2,
+              3
+            ]
+          },
+          {
+            "arabe": "بسلامة",
+            "latin": "bslama",
+            "mot_id": "a1-01-bslama",
+            "nature": "expression",
+            "glose": "au revoir",
+            "francais_indices": [
+              4,
+              5
+            ]
+          }
+        ]
+      },
+      "choix": [],
+      "fin": {
+        "type": "maladroite",
+        "explication": "La pique était de trop. Rassure d’abord : kent ghir kan9echcheb m3ak."
+      }
+    }
+  ],
+  "source": {
+    "type": "modele",
+    "ref": null
+  },
+  "doute": null,
+  "review_status": "a_relire"
+}
