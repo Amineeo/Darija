@@ -96,7 +96,7 @@ u.texte("Une plage trop propre",[
  ("Que propose Karim ?",["De changer de plage","Que chacun ramasse un peu d’ordures","D’appeler la commune"],1,"koul wa7ed yjme3 chwiya d zzbel."),
  ("Que font les autres gens ?",["Ils ramassent aussi","Ils rient de Karim","Ils partent"],0,"bdaw 7tta houma kayjem3ou zzbel."),
  ("Pourquoi Karim rentre-t-il sans chaussures ?",["Il les a jetées dans la benne","Il les a données à un enfant","Une vague les a emportées"],2,"jat wa7ed lmouja kbira… w ddat SebbaT karim!")])
-u.situation("Un sac par la fenêtre","Un voisin vient de jeter un sac d’ordures dans la rue. Parle-lui avec tact, et trouve une solution.","Le voisin",[
+u.situation("Un sac dans la rue","Un voisin vient de jeter un sac d’ordures dans la rue. Parle-lui avec tact, et trouve une solution.","Le voisin",[
  ('debut',"salam! wach kayn chi mouchkil? || Bonjour !| Est-ce qu’|2 il y a|3,4 un problème ?",[("salam! wach had lmika dyalek? || Bonjour !| Est-ce que| ce| sac| est à toi ?",'aide'),("nta mousse5! ma_7chemtich? || Tu| es sale !| Tu n’as pas honte ?",'fache')],None),
  ('fache',"hDer b l7tiram! zzen9a machi dyalek. || Parle| avec| respect !| La rue|4 n’est pas| à toi.",[("3endek_l7e99, sme7_liya. walakin zzen9a dyalna koulna. || Tu as raison,| pardon.| Mais| la rue| est à nous| tous.",'aide'),("ghadi_n3eyyeT l lboulis! || Je vais appeler|1,2 la police !",'fin-courte')],None),
  ('aide',"iyeh, dyali. lberkasa b3ida, w ana mezroub. || Oui,| il est à moi.| La benne| est loin,| et| je| suis pressé.",[("lmika kat5esser zzen9a, w katjib l7acharat. || Le sac| abîme| la rue,| et| attire| les insectes.",'suite'),("f_blaSt_ma tlou7ha hna, 3Tiha liya. || Au lieu de| la jeter| ici,| donne-la|4 -moi.",'suite')],None),
