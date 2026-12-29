@@ -1,0 +1,105 @@
+from u66b import *
+F=u.fiche
+F('b-chart',["b charT, puis le verbe court : « à condition que ». nwafe9, b charT tji bekri, « j’accepte, à condition que tu viennes tôt ».","À la forme négative, ma passe devant le verbe : b charT ma nt3eTTlouch, « à condition que nous ne soyons pas en retard ».","Pour annoncer ta condition : 3endi wa7ed chcharT, « j’ai une condition », ou charTi houwa…, « ma condition, c’est… »."],
+ "nwafe9, b_charT tji bekri. || J’accepte,| à condition| que tu viennes| tôt.",
+ "Le français ajoute « que » et le subjonctif. La darija enchaîne : b charT, puis le même verbe court qu’après bghit.",[
+ "nwafe9, b_charT tji bekri. || J’accepte,| à condition| que tu viennes| tôt.",
+ "3endi wa7ed chcharT. || J’ai| une| condition.",
+ "wa5a, b_charT t5elles daba. || D’accord,| à condition| que tu paies| maintenant.",
+ "n3Tik TToumoubil, b_charT treddha ghedda. || Je te donne| la voiture,| à condition| que tu la rendes| demain.",
+ "chnou houma chchrouT dyalek? ||0,1 Quelles sont|3 tes |2conditions ?",
+ "nji m3akoum, b_charT ma_nt3eTTlouch. || Je viens| avec vous,| à condition| que nous ne soyons pas en retard.",
+ "ana mwafe9, bla_charT! || Moi,| je suis d’accord,| sans condition !",
+ "charTi houwa ttaman. || Ma condition,| c’est| le prix.",
+ "n5eddem weldek, b_charT ykoun jiddi. || J’embauche| ton fils,| à condition| qu’il soit| sérieux.",
+ "l7sen wafe9, walakin b wa7ed chcharT. || Lahcen| a accepté,| mais| à| une| condition.",
+ "nkri lik ddar, b_charT tkoun dima n9iya. ||0,1 Je te loue| la maison,| à condition| qu’elle soit| toujours| propre.",
+ "chchrouT dyal l3e9d waD7in. || Les conditions| du|2 contrat| sont claires."],
+ "nwafe9, b_charT jiti bekri. || J’accepte,| à condition| que tu viennes| tôt.","Après b charT, le verbe est court : b charT tji bekri.",
+ "ila suffit souvent : nwafe9, ila jiti bekri. Mais b charT montre que tu poses une règle.",[
+ ('temps',"b charT ghadi tji","Pas de ghadi après b charT : b charT tji."),
+ ('vocabulaire',"3endi wa7ed charT","Après wa7ed, le nom prend l’article : wa7ed chcharT."),
+ ('vocabulaire',"b charT belli tji","belli n’est pas utile ici : b charT tji.")])
+F('participe-passif',["Il décrit un résultat : c’est écrit, c’est payé, c’est ouvert. Pour un verbe à trois consonnes : me-, puis -ou- avant la dernière. kteb donne mektoub, dfe3 donne medfou3.","Pour les verbes à consonne doublée : m- et c’est tout. m7edded, « fixé » ; m9errer, « prévu » ; mTeyyeb, « cuisiné ». Et sina donne msini, « signé ».","Il s’accorde comme un adjectif : mektoub, mektouba, mektoubin."],
+ "chnou mektoub f l3e9d? || Qu’est-ce qui| est écrit| dans| le contrat ?",
+ "Le français dit « c’est écrit » avec le verbe « être ». En darija, mektoub suffit, sans verbe.",[
+ "chnou mektoub f l3e9d? || Qu’est-ce qui| est écrit| dans| le contrat ?",
+ "lfaktoura medfou3a. || La facture| est payée.",
+ "ttaman m7edded. || Le prix| est fixé.",
+ "l3e9d msini. || Le contrat| est signé.",
+ "lbab me7loul. || La porte| est ouverte.",
+ "smiyti mektouba hna. || Mon nom| est écrit| ici.",
+ "hadchi mefhoum. || C’est| compris.",
+ "TTri9 mesdouda lyoum. || La route| est fermée| aujourd’hui.",
+ "lmakla mTeyyba hna. || La nourriture| est cuisinée| ici.",
+ "had TToumoubil mekriya. || Cette| voiture| est louée.",
+ "ljtima3 m9errer nhar ttnin. || La réunion| est prévue|2,3 lundi.",
+ "l7wayej kamlin mebyou3in. ||1 Tous |0les vêtements| sont vendus."],
+ "l3e9d kateb. || Le contrat| a écrit.","kateb désigne celui qui a écrit. Pour la chose écrite : mektoub.",
+ "Avec tt-, on raconte l’événement : tsre9, « on l’a volé ». Avec mesrou9, on décrit le résultat : « il est volé ».",[
+ ('accord',"lfaktoura medfou3","Au féminin, ajoute -a : lfaktoura medfou3a."),
+ ('vocabulaire',"l3e9d kan mektoub, pour « est écrit »","Au présent, rien devant mektoub. kan mektoub : c’était écrit."),
+ ('vocabulaire',"lbab 7all, pour « la porte est ouverte »","La porte ouverte : lbab me7loul, ou meftou7.")])
+F('chiffrer',["Le prix à l’unité : b et le prix, puis l et l’unité. b 3echrin derhem l lwa7ed, « vingt dirhams pièce » ; b mya derhem l nnhar, « cent dirhams par jour ».","Le rythme : koul SSba7, « chaque matin » ; jouj merrat f ssimana, « deux fois par semaine ».","Les limites et les parts : 3la l2a9all, « au moins » ; kter men, « plus de » ; neSS, « la moitié » ; 3echra f lmya, « dix pour cent »."],
+ "b 3echrin derhem l lwa7ed. || À| vingt| dirhams|3 -| pièce.",
+ "Le français dit « vingt dirhams pièce », « cent dirhams par jour ». La darija garde deux petits mots : b pour le prix, l pour l’unité.",[
+ "b 3echrin derhem l lwa7ed. || À| vingt| dirhams|3 -| pièce.",
+ "bch7al l nnhar? || C’est combien| par| jour ?",
+ "jouj merrat f ssimana. || Deux| fois| par| semaine.",
+ "tlatin fTour koul SSba7. || Trente| petits-déjeuners| chaque| matin.",
+ "neSS daba, w neSS f lle5er. || La moitié| maintenant,| et| l’autre moitié|4,5 à la fin.",
+ "3echra f lmya dyal l5eSm. || Dix| pour| cent| de| remise.",
+ "3la_l2a9all 3am. || Au moins| un an.",
+ "l_moudda dyal setta chhour. || Pour une durée| de| six| mois.",
+ "9bel nhar ttnin. || Avant|1,2 lundi.",
+ "kter men 3echrin kliyan f nnhar. ||0,1 Plus de| vingt| clients| par| jour.",
+ "b mya derhem l lila. || À| cent| dirhams| la|4 nuit.",
+ "ma_n9derch_nzid 3la 5emsa_w_3echrin. || Je ne peux pas aller| au-delà de| vingt-cinq."],
+ "kter 3echrin derhem. || Plus de| vingt| dirhams.","Entre kter et le nombre, il faut men : kter men 3echrin derhem.",
+ "Après onze, le nom reste au singulier : tlatin fTour, 3echrin derhem. De deux à dix, le pluriel : setta chhour.",[
+ ('vocabulaire',"3echrin derhem f lwa7ed","Le prix à l’unité se dit avec l : b 3echrin derhem l lwa7ed."),
+ ('vocabulaire',"kter 3echrin","Pour dépasser un nombre : kter men 3echrin."),
+ ('accord',"tlatin fTourat","Après onze, le singulier : tlatin fTour.")])
+u.dialogue("Trente petits-déjeuners","Soumiya dirige l’hôtel voisin. Elle veut trente petits-déjeuners chaque matin, et elle apporte un contrat au café de Lahcen. Adam et Yassine écoutent.",[
+ "Soumiya : ssalam, a_si l7sen. hada l3e9d: tlatin fTour koul SSba7, l_moudda dyal 3am. || Bonjour,| monsieur| Lahcen.| Voici| le contrat :| trente| petits-déjeuners| chaque| matin,| pour une durée| d’| un an.",
+ "Lahcen : 3am? hadi Saf9a mezyana! w bch7al l lwa7ed? || Un an ?| C’est|3 une bonne |2affaire !| Et| à combien|6,7 pièce ?",
+ "Soumiya : b 3echrin derhem l lwa7ed. || À| vingt| dirhams|3,4 pièce.",
+ "Lahcen : 3echrin? la, niha2iyan! fih l3sel, zzit w lbayD. tlatin! || Vingt ?| Non,| pas du tout !| Dedans, il y a| du miel,| de l’huile| et| des œufs.| Trente !",
+ "Adam : bchwiya, a 3emmi l7sen! l3e9d bach ntfawDou 3lih. || Doucement,|1,2 monsieur| Lahcen !| Un contrat,| c’est fait pour|6,7 qu’on le négocie.",
+ "Soumiya : wa5a: 5emsa_w_3echrin, b_charT lfTour ywSel 9bel sseb3a. || D’accord :| vingt-cinq,| à condition|3 que le petit-déjeuner| arrive| avant| sept heures.",
+ "Lahcen : w chkoun lli ghadi_yweSSel? ana mou7al! || Et| qui est-ce| qui| va livrer ?| Moi,| ça m’étonnerait !",
+ "Yassine : ana, b TTaksi! walakin machi fabour: bghit nkoun chrik. || Moi,| en| taxi !| Mais| pas| gratuitement :| je veux| être| associé.",
+ "Lahcen : chrik? nta chrik ghir f lmakla! || Associé ?| Toi,| tu es associé| seulement| pour| manger !",
+ "Adam : w lflous? chnou mektoub f l3e9d? || Et| l’argent ?| Qu’est-ce qui| est écrit| dans| le contrat ?",
+ "Soumiya : neSS medfou3 f llewwel dyal chchher, w neSS f lle5er. || La moitié| est payée|2,3 au début| du|5 mois,| et| l’autre moitié| à| la fin.",
+ "Lahcen : hadchi 3adil. w ila Tle3 ttaman dyal l7lib? || C’est| juste.| Et| si|5 le prix| du|7 lait |4augmente ?",
+ "Soumiya : ttaman m7edded l setta chhour. men_be3d, ntfawDou men_jdid. || Le prix| est fixé| pour| six| mois.| Ensuite,| nous négocierons| de nouveau.",
+ "Lahcen : mezyan. a5ir_kelma: 5emsa_w_3echrin, w lmoudira tfTer m3ana koul jem3a! || Bien.| Mon dernier mot :| vingt-cinq,| et| la directrice| prend le petit-déjeuner| avec nous| chaque| vendredi !",
+ "Soumiya : nwafe9! walakin ana kanchreb jouj 9hawi. || J’accepte !| Mais| moi,| je bois| deux| cafés.",
+ "Lahcen : Safi, ttafe9na! fin nsini? || C’est bon,| marché conclu !| Où| est-ce que je signe ?",
+ "Adam : a 3emmi l7sen… mektoub hna: lfTour wajed f_setta. ya3ni 5aSSek tfi9 f l5emsa! ||0,1 Monsieur| Lahcen…| il est écrit| ici :| petit-déjeuner| prêt| à six heures.| Donc| tu dois| te lever| à| cinq heures !",
+ "Lahcen : f l5emsa? adam, a chriki l3ziz… ssarout mazal 3endek, yak? || À| cinq heures ?| Adam,|3,4,5 mon cher associé…|6 la clé,|8 tu l’as |7toujours,|9 non ?"],[
+ ("Quel prix fixent-ils pour un petit-déjeuner ?",["Vingt dirhams","Vingt-cinq dirhams","Trente dirhams"],1,"a5ir kelma: 5emsa w 3echrin."),
+ ("Qui va livrer les petits-déjeuners ?",["Yassine, en taxi","Soumiya, à pied","Lahcen, à vélo"],0,"ana, b TTaksi! walakin machi fabour."),
+ ("Pourquoi Lahcen appelle-t-il Adam « mon cher associé » ?",["Il lui offre un taxi","Il veut lui vendre le café","Il ne veut pas se lever à cinq heures"],2,"ssarout mazal 3endek, yak?")])
+u.texte("Il est écrit : chaud",[
+ "l3e9d fih jouj wra9. adam 9rah kamel, kelma_b_kelma. ||0,1 Le contrat a| deux| pages.| Adam| l’a lu| en entier,| mot à mot.",
+ "chcharT llewwel: lfTour ywSel s5oun, 9bel sseb3a. ||1 La première |0condition :| le petit-déjeuner| arrive| chaud,| avant| sept heures.",
+ "chcharT ttani: ila t3eTTel, l7sen kay3Ti 5eSm dyal 3echra f lmya. ||1 La deuxième |0condition :| s’| il est en retard,| Lahcen| accorde| une remise| de| dix| pour| cent.",
+ "nhar ttlat, TTaksi 5ser. walakin yassin weSSel lfTour f lwe9t, b lpikala! ||0,1 Mardi,| le taxi| est tombé en panne.| Mais| Yassine| a livré| le petit-déjeuner| à| l’heure,| à| vélo !",
+ "koulchi wSel s5oun, kima_m9errer. walakin lbayD… kamel mherres! || Tout| est arrivé| chaud,| comme prévu.| Mais| les œufs…| tous| cassés !",
+ "soumiya D7ekat: « mektoub f l3e9d: ywSel s5oun. 7tta_wa7ed ma_kteb: ywSel kamel! » || Soumiya| a ri :| « Il est écrit| dans| le contrat :| il arrive| chaud.| Personne| n’a écrit :| il arrive| entier ! »"],[
+ ("Que se passe-t-il si le petit-déjeuner arrive en retard ?",["Lahcen fait une remise","Le contrat est annulé","Soumiya ne paie rien"],0,"l7sen kay3Ti 5eSm dyal 3echra f lmya."),
+ ("Comment Yassine a-t-il livré le mardi ?",["En taxi","À vélo","À pied"],1,"yassin weSSel lfTour f lwe9t, b lpikala!"),
+ ("Qu’est-ce que le contrat ne disait pas ?",["Que le petit-déjeuner arrive chaud","Qu’il arrive avant sept heures","Qu’il arrive entier"],2,"7tta wa7ed ma kteb: ywSel kamel!")])
+u.situation("Négocier avec Soumiya","Tu fais de bons gâteaux au miel, et Soumiya en veut pour son hôtel. Négocie le prix, pose une condition, et vérifie le contrat avant de signer.","Soumiya",[
+ ('debut',"3ejbouni l7elwat dyalek! bghit 3echrin koul nhar. b 3echra derhem l lwa7ed? ||0 Ils m’ont plu,|2 tes |1gâteaux !| J’en veux| vingt| chaque| jour.| À| dix| dirhams|10,11 pièce ?",[("3echra 9lila. ntfawDou chwiya? || Dix,| c’est peu.| On négocie| un peu ?",'prix'),("la, niha2iyan! bslama! || Non,| pas du tout !| Au revoir !",'fache')],None),
+ ('fache',"blati! goul liya, bch7al bghiti? || Attends !|1,2 Dis-moi,| combien| veux-tu ?",[("5emsTach derhem, a5ir_kelma. || Quinze| dirhams,| c’est mon dernier mot.",'prix'),("walou, choukran. || Rien,| merci.",'fin-courte')],None),
+ ('prix',"iwa, Tnach derhem. mwafe9? || Bon,| douze| dirhams.| D’accord ?",[("nwafe9, b_charT neSS lflous ykoun medfou3 daba. || J’accepte,| à condition| que la moitié| de l’argent| soit| payée| maintenant.",'contrat'),("wa5a, walakin fin l3e9d? || D’accord,| mais| où est| le contrat ?",'contrat')],None),
+ ('contrat',"m39oul. hada l3e9d, sini hna. || C’est raisonnable.| Voici| le contrat,| signe| ici.",[("blati, bghit n9rah kelma_b_kelma. || Attends,| je veux| le lire| mot à mot.",'lecture'),("wa5a, nsini daba! || D’accord,| je signe| maintenant !",'fin-vite')],None),
+ ('lecture',"5oud_ra7tek. koulchi mektoub: ttaman, lmoudda, w l5eSm. || Prends ton temps.| Tout| est écrit :| le prix,| la durée| et| la remise.",[("5eSm? ma_hDernach 3lih! || Une remise ?|1,2 Nous n’en avons pas parlé !",'fin-ok'),("mezyan. chchrouT waD7in. || Bien.| Les conditions| sont claires.",'fin-ok')],None),
+ ('fin-ok',"3endek l7e99. nbeddlou had lkelma, w nsiniw b jouj. ||0,1 Tu as raison.| Changeons| ce| mot,| et| signons|7,8 tous les deux.",[],('reussie',"Tu as négocié, posé une condition et lu avant de signer. Une vraie affaire !")),
+ ('fin-vite',"tbarkellah 3lik! …chefti lwer9a ttanya? mektoub: l7elwa fabour nhar l7edd! ||0,1 Bravo !| … Tu as vu|4 la deuxième |3feuille ?| Il est écrit :| gâteaux| gratuits|8,9 le dimanche !",[],('maladroite',"Tu as signé trop vite. Avant de signer : blati, bghit n9rah kelma b kelma.")),
+ ('fin-courte',"5sara. ila beddelti ra2yek, ana hna. || Dommage.| Si| tu changes| d’avis,| je| suis là.",[],('maladroite',"Pour négocier, propose un chiffre : 5emsTach derhem, a5ir kelma."))])
+u.unite([('Soumiya',"la directrice de l’hôtel, précise et drôle"),('Lahcen',"le patron du café, dur en affaires"),('Adam',"il lit les contrats, même les petites lignes"),('Yassine',"chauffeur de taxi, et bientôt livreur")],"La parole et le papier",
+ "Au Maroc, la parole donnée compte beaucoup : lkelma hiya lkelma, « une parole est une parole ». Au marché, un prix accepté ne se rediscute plus, et bien des affaires se concluent autour d’un thé. Pour un logement, un travail ou une société, on passe quand même au papier, et l’on fait souvent légaliser sa signature à la mouqataa, le bureau de l’arrondissement.")
