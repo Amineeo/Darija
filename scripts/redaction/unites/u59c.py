@@ -1,9 +1,9 @@
 from u59b import *
 F=u.fiche
 F('depuis-que',["Depuis que : men nhar, mot à mot « depuis le jour », puis le verbe au passé. men nhar jit, « depuis que je suis venu ».","On entend aussi men nhar lli, et melli. Le sens est le même : men nhar lli mcha, melli mcha.","Ce qui dure encore se dit au présent, comme en français : men nhar jit, kant3ellem. Ce qui n’arrive plus se dit au passé négatif : men nhar mcha, ma 3eyyeTch."],
- "men nhar hajer, ma_rje3ch. || Depuis| qu’|2 il a émigré,|3 il n’est pas revenu.",
+ "men nhar hajer, ma_rje3ch. ||0,1 Depuis qu’|2 il a émigré,| il n’est pas revenu.",
  "Devant un nom, « depuis » se dit men : men lbare7, « depuis hier ». Avec une durée, c’est hadi : hadi 3am, « depuis un an ».",[
- "men nhar hajer, ma_rje3ch. ||0,1 Depuis que|2 il a émigré,| il n’est pas revenu.",
+ "men nhar hajer, ma_rje3ch. ||0,1 Depuis qu’|2 il a émigré,| il n’est pas revenu.",
  "men nhar jit l hna, ana fer7an. ||0,1 Depuis que| je suis venu|3,4 ici,| je suis| content.",
  "men nhar mcha, ma_3eyyeTch. ||0,1 Depuis qu’|2 il est parti,|3 il n’a pas appelé.",
  "men nhar jat l lmeghrib, katdir atay koul_nhar. ||0,1 Depuis qu’|2 elle est venue|3 au|4 Maroc,|5 elle fait|6 du thé|7 chaque jour.",
@@ -33,7 +33,7 @@ F('manquer',["« Tu me manques » : twe77echtek. Mot à mot : « je me suis lang
  "ma_twe77echtich lmakla dyal ddar? ||1 La cuisine| de| la maison|0 ne te manque pas ?",
  "twe77echtkoum kamlin! || Vous me manquez| tous !",
  "wa5a tkerfeSt temma, twe77echt SS7ab. || Même si| j’ai galéré| là-bas,|4 les amis |3me manquent.",
- "goul liha belli twe77echtiha. ||0 Dis-|1lui| qu’| elle te manque.",
+ "goul liha belli twe77echtiha. ||0,1 Dis-lui| qu’| elle te manque.",
  "chnou twe77echti kter f bladek? || Qu’est-ce qui| te manque| le plus| dans| ton pays ?"],
  "twe77echtini bezzaf. || Tu me manques| beaucoup.","twe77echtini veut dire « je te manque ». Pour « tu me manques » : twe77echtek.",
  "À l’oral, twe77echt sert aussi pour une chose ou une activité : twe77echt n3oum, « nager me manque ».",[
@@ -52,7 +52,7 @@ F('ne-pas-savoir-si',["« Si », après « je ne sais pas » ou « je me demande
  "goul liya wach fhemti wella la. ||0,1 Dis-moi| si| tu as compris| ou| non.",
  "ma_kan3refch wach ghadi_n9der n3ich temma. || Je ne sais pas| si| je pourrai| vivre| là-bas.",
  "ch7al hadi w houwa ma_3arefch wach ytzewwej wella la! ||0,1 Depuis longtemps,|2,3 il| ne sait pas| s’| il doit se marier| ou| non !",
- "ma_3reftch wach hadi fikra mezyana. || Je ne sais pas| si| c’est| une|3 bonne |3idée.",
+ "ma_3reftch wach hadi fikra mezyana. || Je ne sais pas| si| c’est|4 une bonne |3idée.",
  "sewwel lmouwaDDaf wach 5aSSek tsni. || Demande à| l’employé| si| tu dois| signer.",
  "ila rje3t, ghadi_n3eyyeT lik. || Si| je rentre,|2,3 je t’appellerai."],
  "ma_3reftch ila nb9a wella nrje3. || Je ne sais pas| si| je reste| ou si| je rentre.","ila pose une condition. Pour une question, « si » se dit wach.",
@@ -92,7 +92,7 @@ u.texte("La valise de Salma",[
  "lmouwaDDaf 7eTT yeddih 3la lberrad: « 7tta ana 3echt f lghourba. hada machi berrad, hadi rri7a dyal ddar! » || L’employé| a mis| les mains| sur| la théière :|5,6 « Moi aussi,| j’ai vécu|8,9 loin de chez moi.| Ça,| ce n’est pas| une théière,| c’est| l’odeur| de| la maison ! »",
  "salma De7kat, w lebsat jouj srawel w kebbouT: « daba, chchanTa 5fifa! » || Salma| a ri,| et| a enfilé| deux| pantalons| et| un manteau :| « Maintenant,| la valise| est légère ! »",
  "f ddar jjdida, awwel_7aja dartha: atay b nne3na3. || Dans|2 sa nouvelle |1maison,|3 la première chose| qu’elle a faite :| un thé| à| la menthe.",
- "w 3eyyTat l mmha: « twe77echtek, a mmi… w chkoun 3Tak l3sel dyal jarti?! » || Et| elle a appelé| sa mère :| « Tu me manques,|4,5 maman… »"],[
+ "w 3eyyTat l mmha: « twe77echtek, a mmi! w atay dyali machi b7al dyalek! » || Et| elle a appelé|2,3 sa mère :| « Tu me manques,|5,6 maman !| Et|9 mon |8thé|10 n’est pas|11 comme|12 le tien ! »"],[
  ("Que met la mère dans la valise ?",["Des livres","De l’huile d’olive, du miel et une théière","Des médicaments"],1,"zit l3oud, w l3sel, w 7tta lberrad."),
  ("Pourquoi l’employé comprend-il Salma ?",["Il a vécu loin de chez lui","Il connaît sa mère","Il aime le miel"],0,"7tta ana 3echt f lghourba."),
  ("Comment Salma allège-t-elle sa valise ?",["Elle laisse le miel","Elle donne la théière","Elle met sur elle des vêtements"],2,"lebsat jouj srawel w kebbouT.")])
@@ -101,8 +101,8 @@ u.situation("Partir ou rester ?","Ton voisin Driss hésite à partir vivre à l�
  ('presse',"nari, b had zzerba?! w mmi, chkoun yb9a m3aha? || Oh là là,| avec| cette| précipitation ?!| Et| ma mère,| qui| va rester| avec elle ?",[("sme7_liya, 3endek_l7e99. goul liya, chnou lli kay5ewwfek? || Pardon,| tu as raison.|2,3 Dis-moi,|4 qu’est-ce|5 qui| te fait peur ?",'peur'),("ma_3reftch. || Je ne sais pas.",'fin-courte')],None),
  ('raison',"l5edma. kayna lbiTala hna. walakin kan5af men lghourba. || Le travail.| Il y a| du chômage| ici.| Mais| j’ai peur| de| vivre loin de chez moi.",[("fhemtek. lghourba S3iba, w 3a2iltek ghadi_ttwe77echha. || Je te comprends.| Vivre loin de chez soi,| c’est dur,| et| ta famille| va te manquer.",'peur'),("lmirikan b3id. || Les États-Unis,| c’est loin.",'peur')],None),
  ('peur',"5ouya hajer 9bel menni. tkerfeS f_lewwel, w daba labas 3lih. || Mon frère| a émigré| avant| moi.| Il a galéré| au début,| et| maintenant,|8,9 il va bien.",[("sewwlou 3la l5edma w 3la lwra9 9bel ma tmchi. || Demande-lui| pour| le travail| et| pour| les papiers|6,7 avant de| partir.",'conseil'),("ewa, nta machi 5ouk. || Eh bien,| toi,| tu n’es pas| ton frère.",'fin-courte')],None),
- ('conseil',"fikra mezyana. w ila ma_3ejbnich l7al temma? ||0,1 Bonne idée.| Et| si|4,5 ça ne me plaît pas|6 là-bas ?",[("dima t9der trje3. ddar dyalek hna. || Tu peux| toujours| revenir.|3,4 Ta maison| est ici.",'fin-ok'),("machi mouchkil. sir chouf, 3ad 9errer. || Pas de| problème.| Va| voir,| et ensuite| décide.",'fin-ok')],None),
+ ('conseil',"fikra mezyana. w ila ma_3ejbnich l7al temma? ||0,1 Bonne idée.| Et| si|4,5 ça ne me plaît pas|6 là-bas ?",[("dima t9der trje3. ddar dyalek hna. ||1 Tu peux|0 toujours|2 revenir.|3,4 Ta maison| est ici.",'fin-ok'),("machi mouchkil. sir chouf, 3ad 9errer. || Pas de| problème.| Va| voir,| et ensuite| décide.",'fin-ok')],None),
  ('fin-ok',"choukran a 5ouya. daba fhemt rasi 7sen. || Merci,|1,2 mon frère.| Maintenant,|4,5 je me comprends| mieux.",[],('reussie',"Tu as posé des questions, reconnu ses craintes et conseillé de se renseigner. Driss décidera lui-même.")),
- ('fin-courte',"ewa… bslama, n3awdou nhDrou men be3d. || Bon…| au revoir,| on en|3 reparle| plus tard.",[],('maladroite',"Driss se ferme. Demande-lui pourquoi il veut partir, puis ce qui lui fait peur : fhemtek, « je te comprends »."))])
+ ('fin-courte',"ewa… bslama, n3awdou nhDrou men be3d. || Bon…| au revoir,| on en|3 reparle|4,5 plus tard.",[],('maladroite',"Driss se ferme. Demande-lui pourquoi il veut partir, puis ce qui lui fait peur : fhemtek, « je te comprends »."))])
 u.unite([('Adam',"l’apprenant, venu manger une pizza"),('Brahim',"rentré d’Italie après vingt ans, patron de pizzeria"),('L7ajja',"la mère de Brahim, reine du tajine")],"Ceux qui partent, ceux qui reviennent",
  "Beaucoup de familles marocaines ont un proche à l’étranger : en France, en Espagne, en Italie, en Belgique, aux Pays-Bas ou plus loin. L’été, les retours remplissent les maisons, et les voitures arrivent chargées. Le sujet touche vite : derrière une réussite, il y a souvent des années difficiles et une famille qui attend. Écoute avant de donner ton avis, et évite de demander combien gagne la personne. Une phrase simple suffit : lghourba S3iba, « vivre loin de chez soi, c’est dur ».")
