@@ -4146,8 +4146,8 @@
         "review_status": "a_relire"
       },
       {
-        "arabe": "غادي نسبق شتا ل الدار!",
-        "latin": "ghadi nsbe9 chta l ddar!",
+        "arabe": "غادي نسبق الشتا ل الدار!",
+        "latin": "ghadi nsbe9 chchta l ddar!",
         "francais": "Je vais devancer la pluie à la maison !",
         "audio": null,
         "segments": [
@@ -4164,11 +4164,23 @@
             ]
           },
           {
-            "arabe": "شتا",
-            "latin": "chta",
+            "arabe": "الشتا",
+            "latin": "chchta",
             "mot_id": "a1-13-chta",
             "nature": "nom",
-            "glose": "pluie",
+            "parties": [
+              {
+                "arabe": "ال",
+                "latin": "ch",
+                "role": "article"
+              },
+              {
+                "arabe": "شتا",
+                "latin": "chta",
+                "role": "radical"
+              }
+            ],
+            "glose": "la pluie",
             "francais_indices": [
               3,
               4
@@ -4272,9 +4284,9 @@
         "review_status": "a_relire"
       },
       {
-        "arabe": "سبق نتا، أنا غادي نتسنّى.",
+        "arabe": "سبق نتا، أنا غادي نتسنّا.",
         "latin": "sbe9 nta, ana ghadi ntsenna.",
-        "francais": "Passe devant, toi, moi, j’attendrai.",
+        "francais": "Toi, passe devant ; moi, j’attendrai.",
         "audio": null,
         "segments": [
           {
@@ -4284,8 +4296,8 @@
             "nature": "verbe",
             "glose": "il a devancé",
             "francais_indices": [
-              0,
-              1
+              1,
+              2
             ]
           },
           {
@@ -4295,7 +4307,7 @@
             "nature": "pronom",
             "glose": "toi, à un homme",
             "francais_indices": [
-              2
+              0
             ]
           },
           {
@@ -4309,7 +4321,7 @@
             ]
           },
           {
-            "arabe": "غادي نتسنّى",
+            "arabe": "غادي نتسنّا",
             "latin": "ghadi ntsenna",
             "mot_id": "a1-14-tsenna",
             "nature": "verbe",

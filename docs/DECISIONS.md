@@ -762,6 +762,22 @@ Plan accepté par l'utilisateur le 27 décembre 2026.
 | « Elle est morte » : `matet`, et non la forme calculée | le modèle de conjugaison donnait une forme fausse au féminin |
 | Un enregistrement avec `annani` (« que je ») écarté | arabe standard |
 
+## Unités B2 71 et 72
+
+Écrites sans plan préalable, à la demande de l'utilisateur.
+
+| Décision | Raison |
+|---|---|
+| Six notions ajoutées à `content/grammaire.json` : vérité de toujours, « tant que » (`ma 7edd`), illustrer par un proverbe ; ironie, faire semblant (`dir b rasek`), fausse question | chaque unité enseigne trois notions |
+| Proverbes gardés en un seul bloc, avec le mot à mot en note ; un seul analysé mot par mot | le sens d'un proverbe n'est pas la somme de ses mots |
+| `fin ma kayn l7oubb kayn l2iman` signalé comme n'étant pas un proverbe ancien ; `ktab men lghlaf`, `houdou2 / 3aSifa` comme images modernes | présents dans la source, origine populaire non établie |
+| `ders` écrit avec s, `derS` accepté | l'arabe a un س ; l'emphase entendue vient du r |
+| `dir rasek` sans `b` signalé et non fautif | attesté dans la source |
+| `llah y3emmerha dar` traduit par « quel hôte généreux », avec une note : se dit de toute personne serviable | la source l'applique surtout à des personnes |
+| `ljanib lmouchri9` marqué soutenu, avec l'équivalent `daba tezyan` | calque de l'arabe standard |
+| `moumtaz` affiché, `momtaz` accepté à la saisie | la lettre o n'existe pas dans la transcription |
+| Enregistrements écartés : « rak f TTri9 S7i7 » (`TTri9` est féminin dans le cours), « ntmennaw… » (son peu clair), « 3in mika » (le son dit autre chose) | le son ou l'accord contredit le texte |
+
 ## « Mon cahier » par unité
 
 | Décision | Raison |

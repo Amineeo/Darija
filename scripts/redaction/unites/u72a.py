@@ -12,7 +12,7 @@ kay7sab_lih_rasou_dki ; كيحساب ليه راسو دكي ; expression ; kay7s
 3endek_f_yeddik ; عندك ف يدّيك ; expression ; 3endou-yeddih ; - ; tu as des doigts de fée
 3endha_f_yeddiha ; عندها ف يدّيها ; expression ; 3endou-yeddih ; - ; elle a des doigts de fée
 fou9_chchb3a ; فوق الشبعة ; expression ; fou9-chchb3a ; - ; de trop, inutile
-llah_y3emmerha_dar ; الله يعمّرها دار ; expression ; y3emmerha-dar ; - ; quelle maison généreuse
+llah_y3emmerha_dar ; الله يعمّرها دار ; expression ; y3emmerha-dar ; - ; quel hôte généreux
 dyour ; ديور ; nom ; - ; - ; maisons
 dir_b_rasek ; دير ب راسك ; verbe ; dir-b-rasek ; - ; fais comme si
 diri_b_rasek ; ديري ب راسك ; verbe ; dir-b-rasek ; - ; fais comme si, à une femme
@@ -45,7 +45,7 @@ l7sen ; الحسن ; nom ; - ; - ; Lahcen
 5adija ; خديجة ; nom ; - ; - ; Khadija
 yassin ; ياسين ; nom ; - ; - ; Yassine
 moulay_7med ; مولاي حمد ; nom ; b2-69-moulay ; - ; Moulay Hmed
-bla_moutour ; بلا موتور ; expression ; - ; - ; sans moteur
+bla_moutour ; بلا موطور ; expression ; - ; - ; sans moteur
 moumtaz ; ممتاز ; adjectif ; moumtaz ; - ; excellent
 moumtaza ; ممتازة ; adjectif ; moumtaz ; moumtaz.ممتاز.r+a.ة.s ; excellente
 mitali ; مثالي ; adjectif ; mitali ; - ; parfait
@@ -64,9 +64,9 @@ chritiha ; شريتيها ; verbe ; a1-04-chra ; chriti.شريتي.r+ha.ها.o ;
 lwejh ; الوجه ; nom ; - ; - ; le visage
 Teyyebt ; طيّبت ; verbe ; - ; - ; j’ai cuisiné
 nzidou ; نزيدو ; verbe ; - ; nzid.نزيد.r+ou.و.s ; ajouter, avec « nous »
-ddarek ; دارك ; nom ; a1-01-dar ; - ; chez toi
+darek ; دارك ; nom ; a1-01-dar ; - ; chez toi
 3erfat ; عرفات ; verbe ; - ; - ; elle a su
-ma_kanlemme7 ; ما كنلمّح ; verbe ; - ; - ; je n’insinue (avec walou)
+kaydir_rasou ; كيدير راسو ; verbe ; dir-b-rasek ; - ; il fait semblant de
 ma_sme3 ; ما سمع ; verbe ; - ; - ; il n’a entendu (avec walou)
 ma_t9elle9ich ; ما تقلّقيش ; verbe ; - ; - ; ne t’inquiète pas, à une femme
 ma_kanD7ekch ; ما كنضحكش ; verbe ; b1-51-d7ek ; - ; je ne plaisante pas
@@ -81,10 +81,10 @@ u.verbe('lemme7','lemme7','لمّح',['insinuer, faire allusion (à, avec l)'],(
  "5adija lemm7at, walakin yassin ma_fhemch. || Khadija| a fait une allusion,| mais| Yassine| n’a pas compris.",
  "chnou bghiti tlemme7? || Qu’est-ce que| tu voulais| insinuer ?",
  "ma_tlemme7ch, goul nichan! || N’insinue pas,| dis-le| en face !",
- "lemme7t lih, walakin ma_fhem walou. || J’ai fait une allusion|1 devant lui,| mais| il n’a compris| rien.",
+ "lemme7t lih, walakin ma_fhem walou. ||0,1 Je lui ai fait une allusion,| mais|3,4 il n’a rien compris.",
  "houma dima kaylemm7ou l lflous. || Eux,|2 ils font |1toujours |2allusion| à| l’argent.",
- "ghadi_nlemme7 lih chwiya. || Je vais faire une allusion|1 devant lui,| légère."])
-u.verbe('9echcheb','9echcheb','قشّب',['charrier, plaisanter (avec m3a)'],('a1-14-telephone',0,0),([('3eyyeT','9echcheb'),('3eyyT','9echchb')],[('عيّط','قشّب')]),conj(['plaisante','plaisantes','plaisante','plaisantons','plaisantez','plaisantent'],'plaisanté','plaisanter'),'regulier','sentences.csv:4736','La source donne kan9echcheb ; les autres formes suivent le modèle de 3eyyeT. Mot familier ; dans certaines villes, on dit surtout kanD7ek m3ak.',[
+ "ghadi_nlemme7 lih chwiya. ||0,1 Je vais lui faire une allusion,| légère."])
+u.verbe('9echcheb','9echcheb','قشّب',['charrier, plaisanter (avec m3a)'],('a1-14-telephone',0,0),([('3eyyeT','9echcheb'),('3eyyT','9echchb')],[('عيّط','قشّب')]),conj(['plaisante','plaisantes','plaisante','plaisantons','plaisantez','plaisantent'],'plaisanté','plaisanter'),'regulier','sentences.csv:4736','La source donne kan9echcheb ; les autres formes suivent le modèle de 3eyyeT. Mot familier ; on dit aussi kanD7ek m3ak. Dans l’enregistrement, ghir s’entend presque hi.',[
  "kent ghir kan9echcheb m3ak! ||0,2 Je plaisantais|1 seulement|3 avec toi !",
  "5adija dima kat9echcheb m3a yassin. || Khadija|2 plaisante |1toujours| avec| Yassine.",
  "wach kat9echcheb, wella beSSe77? || Est-ce que| tu plaisantes,| ou| c’est vrai ?",

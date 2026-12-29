@@ -452,9 +452,9 @@
         "review_status": "a_relire"
       },
       {
-        "arabe": "ياسين صاوب الما، و دابا ما كاينش الما! عندو ف يدّيه!",
-        "latin": "yassin Saweb lma, w daba ma kaynch lma! 3endou f yeddih!",
-        "francais": "Yassine a réparé l’eau, et maintenant il n’y a plus d’eau ! Il a des doigts de fée !",
+        "arabe": "ياسين صاوب الكرسي، و دابا الكرسي مهرس! عندو ف يدّيه!",
+        "latin": "yassin Saweb lkoursi, w daba lkoursi mherres! 3endou f yeddih!",
+        "francais": "Yassine a réparé la chaise, et maintenant la chaise est cassée ! Il a des doigts de fée !",
         "audio": null,
         "segments": [
           {
@@ -479,9 +479,9 @@
             ]
           },
           {
-            "arabe": "الما",
-            "latin": "lma",
-            "mot_id": "a1-03-lma",
+            "arabe": "الكرسي",
+            "latin": "lkoursi",
+            "mot_id": "a1-07-koursi",
             "nature": "nom",
             "parties": [
               {
@@ -490,12 +490,12 @@
                 "role": "article"
               },
               {
-                "arabe": "ما",
-                "latin": "ma",
+                "arabe": "كرسي",
+                "latin": "koursi",
                 "role": "radical"
               }
             ],
-            "glose": "l’eau, de l’eau",
+            "glose": "la chaise",
             "francais_indices": [
               3,
               4
@@ -522,24 +522,9 @@
             ]
           },
           {
-            "arabe": "ما كاينش",
-            "latin": "ma kaynch",
-            "mot_id": "a1-07-kayn",
-            "nature": "negation",
-            "glose": "il n’y a pas",
-            "francais_indices": [
-              7,
-              8,
-              9,
-              10,
-              11,
-              12
-            ]
-          },
-          {
-            "arabe": "الما",
-            "latin": "lma",
-            "mot_id": "a1-03-lma",
+            "arabe": "الكرسي",
+            "latin": "lkoursi",
+            "mot_id": "a1-07-koursi",
             "nature": "nom",
             "parties": [
               {
@@ -548,14 +533,26 @@
                 "role": "article"
               },
               {
-                "arabe": "ما",
-                "latin": "ma",
+                "arabe": "كرسي",
+                "latin": "koursi",
                 "role": "radical"
               }
             ],
-            "glose": "l’eau, de l’eau",
+            "glose": "la chaise",
             "francais_indices": [
-              13
+              7,
+              8
+            ]
+          },
+          {
+            "arabe": "مهرس",
+            "latin": "mherres",
+            "mot_id": "a1-07-mherres",
+            "nature": "adjectif",
+            "glose": "cassé",
+            "francais_indices": [
+              9,
+              10
             ]
           },
           {
@@ -565,12 +562,12 @@
             "nature": "expression",
             "glose": "il a des doigts de fée",
             "francais_indices": [
+              11,
+              12,
+              13,
               14,
               15,
-              16,
-              17,
-              18,
-              19
+              16
             ]
           }
         ],
@@ -848,7 +845,7 @@
       {
         "arabe": "هاد الكاس خاوي: الله يعمّرها دار!",
         "latin": "had lkas 5awi: llah y3emmerha dar!",
-        "francais": "Ce verre est vide : quelle maison généreuse !",
+        "francais": "Ce verre est vide : quel hôte généreux !",
         "audio": null,
         "segments": [
           {
@@ -899,7 +896,7 @@
             "latin": "llah y3emmerha dar",
             "mot_id": "b2-72-y3emmerha-dar",
             "nature": "expression",
-            "glose": "quelle maison généreuse",
+            "glose": "quel hôte généreux",
             "francais_indices": [
               4,
               5,
@@ -918,7 +915,7 @@
       {
         "arabe": "أنا ملاك: ما كليت والو!",
         "latin": "ana malak: ma klit walou!",
-        "francais": "Moi, je suis un ange : je n’ai mangé rien !",
+        "francais": "Moi, je suis un ange : je n’ai rien mangé !",
         "audio": null,
         "segments": [
           {
@@ -954,7 +951,8 @@
               5,
               6,
               7,
-              8
+              8,
+              9
             ]
           },
           {
@@ -964,6 +962,10 @@
             "nature": "pronom",
             "glose": "rien",
             "francais_indices": [
+              5,
+              6,
+              7,
+              8,
               9
             ]
           }
@@ -1114,7 +1116,7 @@
         }
       ]
     },
-    "contraste_francais": "Le français change de temps : « comme si tu n’avais rien vu ». La darija garde le passé simple : ma chefti walou, « tu n’as rien vu ».",
+    "contraste_francais": "Le français change de temps : « comme si tu n’avais rien vu ». La darija garde le passé de tous les jours : ma chefti walou, « tu n’as rien vu ».",
     "phrases": [
       {
         "arabe": "دير ب راسك ما شفتي والو!",
@@ -1792,8 +1794,8 @@
     ],
     "contre_exemple": {
       "incorrect": {
-        "arabe": "دير ب راسك بلي ما شفتي والو.",
-        "latin": "dir b rasek belli ma chefti walou.",
+        "arabe": "دير ب راسك شفتي والو.",
+        "latin": "dir b rasek chefti walou.",
         "francais": "Fais comme si tu n’avais rien vu.",
         "audio": null,
         "segments": [
@@ -1810,23 +1812,23 @@
             ]
           },
           {
-            "arabe": "بلي",
-            "latin": "belli",
-            "mot_id": null,
-            "nature": "connecteur",
-            "glose": "que",
-            "francais_indices": [
-              0,
-              1,
-              2
-            ]
-          },
-          {
-            "arabe": "ما شفتي",
-            "latin": "ma chefti",
-            "mot_id": null,
+            "arabe": "شفتي",
+            "latin": "chefti",
+            "mot_id": "a1-02-chaf",
             "nature": "verbe",
-            "glose": "tu n’as vu (avec walou)",
+            "parties": [
+              {
+                "arabe": "شف",
+                "latin": "chef",
+                "role": "radical"
+              },
+              {
+                "arabe": "تي",
+                "latin": "ti",
+                "role": "suffixe"
+              }
+            ],
+            "glose": "tu as vu",
             "francais_indices": [
               3,
               4,
@@ -1851,9 +1853,9 @@
           }
         ]
       },
-      "explication": "Pas de belli après dir b rasek : dir b rasek ma chefti walou."
+      "explication": "Avec walou, le verbe garde ma : dir b rasek ma chefti walou."
     },
-    "exception": "Avec rasek, on parle de la tête de chacun : dir b rasek (toi), kaydir b rasou (lui), katdir b rasha (elle).",
+    "exception": "Avec rasek, on parle de la tête de chacun : dir b rasek (toi), kaydir b rasou (lui), katdir b rasha (elle). On entend aussi dir rasek, sans b.",
     "erreurs_probables": [
       {
         "nature": "personne",
@@ -1861,14 +1863,14 @@
         "explication": "Sa tête à lui : kaydir b rasou."
       },
       {
-        "nature": "negation",
-        "erreur": "dir b rasek chefti walou",
-        "explication": "Avec walou, le verbe garde ma : ma chefti walou."
+        "nature": "vocabulaire",
+        "erreur": "dir b rasek, pour « réfléchis »",
+        "explication": "L’expression veut dire « fais comme si ». Réfléchir : fekker."
       },
       {
         "nature": "vocabulaire",
-        "erreur": "dir rasek ma chefti walou",
-        "explication": "Il manque b : dir b rasek."
+        "erreur": "dar b rasek, pour « j’ai fait semblant »",
+        "explication": "Pour toi-même, tout change : dert b rasi."
       }
     ],
     "source": {
@@ -2622,7 +2624,7 @@
       },
       "explication": "On ne répond pas « oui » : la question est un reproche. Dis plutôt : la, kanD7ek m3ak!"
     },
-    "exception": "Le ton descend à la fin de la phrase : c’est un reproche, pas une vraie question.",
+    "exception": "Le ton et le visage montrent que c’est un reproche, pas une vraie question.",
     "erreurs_probables": [
       {
         "nature": "vocabulaire",

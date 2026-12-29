@@ -4,11 +4,11 @@ u=Unite('b2-71-proverbes',('b2-71',)); u.theme='conversation'
 N=u.nom
 def el(g): return lambda t,p,pol: re.sub(r'\b(j|n)e (?=[aeéèiou])',r'\1’',g(t,p,pol))
 u.defs('''
-derS ; درس ; nom ; ders ; - ; leçon
-dderS ; الدرس ; nom ; ders ; - ; la leçon
-ddrouS ; الدروس ; nom ; ders ; - ; les leçons
+ders ; درس ; nom ; ders ; - ; leçon
+dders ; الدرس ; nom ; ders ; - ; la leçon
+ddrous ; الدروس ; nom ; ders ; - ; les leçons
 lli_7fer_chi_7oufra_kayTi7_fiha ; اللي حفر شي حفرة كيطيح فيها ; expression ; 7oufra ; - ; tel est pris qui croyait prendre
-lli_bgha_l3sel_yesber_l_9riS_nn7el ; اللي بغى العسل يصبر ل قريص النحل ; expression ; l3sel-n7el ; - ; on n’a rien sans peine
+lli_bgha_l3sel_ySber_l_9riS_nn7el ; اللي بغى العسل يصبر ل قريص النحل ; expression ; l3sel-n7el ; - ; on n’a rien sans peine
 lfemm_lmesdoud_ma_yde5lou_debban ; الفمّ المسدود ما يدخلو دبّان ; expression ; femm-mesdoud ; - ; le silence est d’or
 sewwel_lmjerreb_w_ma_tsewwel_Tbib ; سوّل المجرّب و ما تسوّل طبيب ; expression ; sewwel-lmjerreb ; - ; l’expérience vaut mieux que la science
 lmjerreb ; المجرّب ; nom ; sewwel-lmjerreb ; - ; celui qui a de l’expérience
@@ -24,8 +24,8 @@ l7did ; الحديد ; nom ; dreb-l7did ; - ; le fer
 de99a_de99a ; دقّة دقّة ; expression ; de99a-de99a ; - ; petit à petit
 ma_3emmrek_testeslem ; ما عمّرك تستسلم ; expression ; ma-testeslem ; - ; n’abandonne jamais
 ma_3emmrek_testeslmi ; ما عمّرك تستسلمي ; expression ; ma-testeslem ; - ; n’abandonne jamais, à une femme
-ma_3emmri_nesteslem ; ما عمّرني نستسلم ; expression ; ma-testeslem ; - ; je n’abandonne jamais
-tsenna_w_chouf ; تسنّى و شوف ; expression ; tsenna-w-chouf ; - ; attends de voir
+ma_3emmri_nesteslem ; ما عمّري نستسلم ; expression ; ma-testeslem ; - ; je n’abandonne jamais
+tsenna_w_chouf ; تسنّا و شوف ; expression ; tsenna-w-chouf ; - ; attends de voir
 tsennay_w_choufi ; تسنّاي و شوفي ; expression ; tsenna-w-chouf ; - ; attends de voir, à une femme
 merra_f_ch7al ; مرّة ف شحال ; expression ; merra-f-ch7al ; - ; une fois de temps en temps
 dar_l3Sa_f_rrwiDa ; دار العصا ف الرويضة ; expression ; l3sa-f-rrwida ; - ; il a mis des bâtons dans les roues
@@ -33,7 +33,7 @@ derti_l3Sa_f_rrwiDa ; درتي العصا ف الرويضة ; expression ; l3sa-
 ferge3_rremmana ; فرڭع الرمّانة ; expression ; ferge3-remmana ; - ; il a vendu la mèche
 ferg3at_rremmana ; فرڭعات الرمّانة ; expression ; ferge3-remmana ; - ; elle a vendu la mèche
 ma_tferge3ch_rremmana ; ما تفرڭعش الرمّانة ; expression ; ferge3-remmana ; - ; ne vends pas la mèche
-jme3_ldwayer_zzman ; جمع الدواير الزمان ; expression ; jme3-dwayer ; - ; mets de côté pour les mauvais jours
+jme3_l_dwayer_zzman ; جمع ل دواير الزمان ; expression ; jme3-dwayer ; - ; mets de côté pour les mauvais jours
 ma_ymkench_ykoun_3endek_koulchi ; ما يمكنش يكون عندك كلشي ; expression ; koulchi-3endek ; - ; on ne peut pas tout avoir
 ddenya_hanya ; الدنيا هانية ; expression ; ddenya-hanya ; - ; tout va bien
 fin_ma_kayn_l7oubb_kayn_l2iman ; فين ما كاين الحبّ كاين الإيمان ; expression ; l7oubb-l2iman ; - ; là où il y a de l’amour, il y a de la foi
@@ -64,7 +64,7 @@ ma_dwach ; ما دواش ; verbe ; b1-61-dwa ; - ; il n’a pas parlé
 dwa ; دوى ; verbe ; b1-61-dwa ; - ; il a parlé
 nchriha ; نشريها ; verbe ; a1-04-chra ; nchri.نشري.r+ha.ها.o ; l’acheter, avec « je »
 lisans ; ليصانص ; nom ; - ; - ; l’essence
-bla_moutour ; بلا موتور ; expression ; - ; - ; sans moteur
+bla_moutour ; بلا موطور ; expression ; - ; - ; sans moteur
 Sberti ; صبرتي ; verbe ; b1-50-sber ; - ; tu as patienté
 9ahwtou ; قهوتو ; nom ; a1-03-9ahwa ; 9ahwt.قهوت.r+ou.و.o ; son café
 kayketbou ; كيكتبو ; verbe ; a2-28-kteb ; kayketb.كيكتب.r+ou.و.o ; il l’écrit
@@ -82,7 +82,7 @@ dderri ; الدرّي ; nom ; - ; - ; le garçon
 7oufra ; حفرة ; nom ; 7oufra ; - ; un trou
 kayTi7ou ; كيطيحو ; verbe ; a1-13-ta7 ; kayTi7.كيطيح.r+ou.و.s ; ils tombent
 ma_ghadich_n5rej ; ما غاديش نخرج ; verbe ; a1-13-5rej ; - ; je ne sortirai pas
-ghadi_ntsenna ; غادي نتسنّى ; verbe ; a1-14-tsenna ; - ; j’attendrai
+ghadi_ntsenna ; غادي نتسنّا ; verbe ; a1-14-tsenna ; - ; j’attendrai
 ghadi_nSaweb ; غادي نصاوب ; verbe ; - ; - ; je vais réparer
 ghadi_n7bes ; غادي نحبس ; verbe ; - ; - ; je vais arrêter
 S3ibin ; صعيبين ; adjectif ; a2-26-s3ib ; S3ib.صعيب.r+in.ين.s ; difficiles
@@ -97,9 +97,12 @@ SS7i7 ; الصحيح ; adjectif ; - ; - ; le bon, le correct
 ntmennaw ; نتمنّاو ; verbe ; - ; - ; espérons
 ma_t3emmerch ; ما تعمّرش ; verbe ; a2-33-3emmer ; - ; ne remplis pas
 dirha ; ديرها ; verbe ; a1-01-dar ; dir.دير.r+ha.ها.o ; fais-le
-yesber ; يصبر ; verbe ; b1-50-sber ; - ; supporte, avec « il »
+ySber ; يصبر ; verbe ; b1-50-sber ; - ; supporte, avec « il »
 9riS ; قريص ; nom ; - ; - ; la piqûre de
 nn7el ; النحل ; nom ; - ; - ; les abeilles
+SSghir ; الصغير ; adjectif ; - ; - ; le petit
+3emmrek_testeslem ; عمّرك تستسلم ; expression ; ma-testeslem ; - ; n’abandonne jamais
+3emmrek_testeslmi ; عمّرك تستسلمي ; expression ; ma-testeslem ; - ; n’abandonne jamais, à une femme
 bi3t ; بعت ; verbe ; a2-19-ba3 ; - ; j’ai vendu
 ''')
 u.verbe('7kem','7kem','حكم',['juger (quelqu’un ou quelque chose, avec 3la)'],('a2-30-loisirs',0,0),([('sme3','7kem'),('sem3','7ekm'),('sm3','7km')],[('سمع','حكم')]),conj(['juge','juges','juge','jugeons','jugez','jugent'],'jugé','juger'),'regulier','sentences.csv:9563','La source donne t7kem ; les autres formes suivent le modèle de sme3. 7kem veut aussi dire « gouverner ».',[
@@ -115,8 +118,8 @@ u.verbe('sbe9','sbe9','سبق',['devancer, arriver avant'],('a2-31-sport',0,0),(
  "adam sbe9 koulchi l l9ahwa. || Adam| a devancé| tout le monde| au| café.",
  "sbe9t yassin b d9i9a. || J’ai devancé| Yassine| d’| une minute.",
  "ma_tsbe9ch nnas f SSeff. || Ne devance pas| les gens| dans| la file.",
- "ghadi_nsbe9 chta l ddar! || Je vais devancer| la pluie| à| la maison !",
+ "ghadi_nsbe9 chchta l ddar! || Je vais devancer| la pluie| à| la maison !",
  "5adija dima katsbe9 l7sen. || Khadija|2 devance |1toujours| Lahcen.",
- "sbe9 nta, ana ghadi_ntsenna. || Passe devant,| toi,| moi,| j’attendrai.",
+ "sbe9 nta, ana ghadi_ntsenna. ||1 Toi, |0passe devant ;|2 moi,| j’attendrai.",
  "ddrari seb9ou lwalidin l lb7er. || Les enfants| ont devancé| les parents| à| la mer.",
  "wach sbe9ti TToubis? || Est-ce que| tu as devancé| le bus ?"])
