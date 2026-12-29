@@ -16,7 +16,7 @@ F('exclamation',["Pour s’exclamer sur une qualité : ch7al, puis l’adjectif 
  "ya_salam 3lik! nsitini! || Eh bien bravo| à toi !| Tu m’as oublié !",
  "ch7al Twil had lfilm! ||0,1 Qu’il est long,| ce| film !"],
  "ach lwa9a7a! || Quel| culot !","Entre ach et le nom, il faut had : ach had lwa9a7a!",
- "Avec un point d’interrogation, ch7al redevient « combien » : ch7al hadi?, « combien coûte celle-ci ? ».",[
+ "Avec un point d’interrogation, ch7al redevient « combien » : bch7al hadi?, « combien coûte celle-ci ? ».",[
  ('accord',"ch7al zwin had lmdina","lmdina est féminin : ch7al zwina."),
  ('vocabulaire',"ya laTif, pour une bonne nouvelle","ya laTif annonce la peur. Pour une joie : ya salam!"),
  ('vocabulaire',"ach had wa9a7a","Après had, le nom garde son article : ach had lwa9a7a.")])
@@ -31,12 +31,12 @@ F('exagerer',["Pour grossir ce que tu ressens : kanmout b, « je meurs de », pu
  "lflous kayTirou dghya. || L’argent| s’envole| vite.",
  "goult_lik hadchi alf merra! || Je t’ai dit| ça| mille| fois !",
  "yassin kay7ma9_3la lkoura. || Yassine| est fou de| football.",
- "ma_mettch b l5ouf, walakin 9erreb! || Je ne suis pas mort| de| peur,| mais| presque !",
+ "ma_mettch b l5ouf, walakin 9errebt! || Je ne suis pas mort| de| peur,| mais| j’ai failli !",
  "nadia kat7ma9_3la chchklaT. || Nadia| est folle de| chocolat.",
  "ma_3endich_lgana. ana 3eyyan bezzaf. || Je n’ai pas envie.| Moi,|3 je suis très |2fatigué.",
  "hadi alf 3am ma_cheftek! || Ça fait| mille| ans| que je ne t’ai pas vu !"],
  "kanmout jjou3. || Je meurs| la faim.","Il manque b : kanmout b jjou3.",
- "kanmout 3la se dit aussi pour ce que l’on adore : kaymoutou 3la l7elwa, « ils adorent les gâteaux ». Ne pas confondre : mourir de, avec b ; adorer, avec 3la.",[
+ "kanmout 3la se dit aussi pour ce que l’on adore : kaymoutou 3la l7elwa, « ils adorent les gâteaux ». Ne pas confondre : mourir de, avec b ; adorer, avec 3la. Et après hadi et une durée, ma s’emploie souvent sans -ch : hadi alf 3am ma cheftek.",[
  ('vocabulaire',"kan7ma9 b lmousi9a","Après 7ma9, c’est 3la : kan7ma9 3la lmousi9a."),
  ('personne',"lflous kayTir","lflous se dit au pluriel : lflous kayTirou."),
  ('vocabulaire',"lwe9t kayTir, pour « on vole ma montre »","Tar, c’est voler dans les airs. Voler quelque chose : sre9.")])
@@ -50,7 +50,7 @@ F('image',["Une expression ne se traduit pas mot à mot. ghare9 7tta l lwednin :
  "chrit l5oubz w cheft S7abi: Drebt_3ouSfourayn_b_7ajar_wa7ed. || J’ai acheté| le pain| et| j’ai vu| mes amis :| j’ai fait d’une pierre deux coups.",
  "yassin? bgha_ykehhelha_3maha! || Yassine ?| Il a voulu bien faire, il a tout gâché !",
  "ma_t9elle9ch, 3Ta_llah_lfouraS! || Ne t’inquiète pas,| ce ne sont pas les occasions qui manquent !",
- "nsit lmaw3id: mchat_men_bali! || J’ai oublié| le rendez-vous :| ça m’est sorti de la tête !",
+ "nsit lmaw3id: mcha_men_bali! || J’ai oublié| le rendez-vous :| ça m’est sorti de la tête !",
  "chnou lme3na dyal hadchi? || Quel est| le sens| de| ça ?",
  "nadia ghar9a_7tta_l_lwednin had ssimana. || Nadia| est débordée| cette| semaine.",
  "lli_f_9elbi_3la_lsani, sme7_liya. || Je dis tout ce que je pense,| pardon.",
@@ -63,10 +63,10 @@ F('image',["Une expression ne se traduit pas mot à mot. ghare9 7tta l lwednin :
 u.dialogue("La machine de Lahcen","À Agadir, un soir de match. Le café est plein, et la machine à café vient de rendre l’âme. Yassine a une idée. Adam, lui, collectionne les expressions, et les prend au pied de la lettre.",[
  "Lahcen : tfou! lmakina 5asra! w lyoum lmaTch! ya_rebbi! || Zut !| La machine| est en panne !| Et| aujourd’hui,| c’est le match !| Mon Dieu !",
  "Khadija : berred a l7sen. kayn dima l7ell. || Calme-toi,|1,2 Lahcen.| Il y a| toujours| une solution.",
- "Lahcen : ma_nberredch! ana ghare9_7tta_l_lwednin! || Je ne me calme pas !| Moi,| je suis débordé !",
+ "Lahcen : ma_ghadich_nberred! ana ghare9_7tta_l_lwednin! || Je ne vais pas me calmer !| Moi,| je suis débordé !",
  "Adam : ghare9? fin lma? wach njib fouTa? || Tu te noies ?| Où est| l’eau ?| Est-ce que| j’apporte| une serviette ?",
- "Khadija : la, a adam! 3endou ghir bezzaf dyal l5edma. || Non,|1,2 Adam !| Il a| seulement| beaucoup| de| travail.",
- "Yassine : ana nSaweb lmakina, w nchouf lmaTch fabour. Dreb_3ouSfourayn_b_7ajar_wa7ed! || Moi,| je répare| la machine,| et| je regarde| le match| gratuitement.| D’une pierre deux coups !",
+ "Khadija : la, a adam! ghir 3endou bezzaf dyal l5edma. || Non,|1,2 Adam !| C’est juste| qu’il a| beaucoup| de| travail.",
+ "Yassine : ana nSaweb lmakina, w nchouf lmaTch fabour. nDreb_3ouSfourayn_b_7ajar_wa7ed! || Moi,| je répare| la machine,| et| je regarde| le match| gratuitement.| D’une pierre deux coups !",
  "Adam : 3lach 3ouSfourayn? meskin TTir… || Pourquoi| deux oiseaux ?|3 L’oiseau,|2 le pauvre…",
  "Lahcen : nta, tSaweb lmakina? f_l2a7lam_dyalek! 39el 3la ttellaja! || Toi,| réparer| la machine ?| Dans tes rêves !| Souviens-toi| du| réfrigérateur !",
  "Yassine : ttellaja? daba kat5dem mezyan! || Le réfrigérateur ?| Maintenant,| il marche| bien !",
@@ -77,8 +77,8 @@ u.dialogue("La machine de Lahcen","À Agadir, un soir de match. Le café est ple
  "Yassine : …ya_laTif. ttelfaza Tfat. w DDou 7tta houwa. || …Oh là là.| La télé| s’est éteinte.| Et| la lumière|5,6 aussi.",
  "Lahcen : ya_salam! la 9ahwa, la telfaza! bgha_ykehhelha_3maha! || Eh bien bravo !| Ni| café,| ni| télé !| Il a voulu bien faire, il a tout gâché !",
  "Yassine : ach had lwa9a7a! ana bghit n3awnek! ||0,1 Quel| culot !| Moi,| je voulais| t’aider !",
- "Khadija : mezyana_fik a l7sen. nta lli gelti lih: « lkoura_3endek »! || Bien fait pour toi,|1,2 Lahcen.| C’est toi| qui|5,6 lui as dit :| « la balle est dans ton camp » !",
- "Adam : 3endi fikra. moulay_7med 3endou telfaza kbira, w SSout dyalha mjehhed bezzaf! || J’ai| une idée.| Moulay Hmed| a| une télé| immense,| et|8 son |7son|10 est très |9fort !",
+ "Khadija : mezyana_fik a l7sen. nta lli goulti lih: « lkoura_3endek »! || Bien fait pour toi,|1,2 Lahcen.| C’est toi| qui|5,6 lui as dit :| « la balle est dans ton camp » !",
+ "Adam : 3endi fikra. moulay_7med 3endou telfaza kbira, w SSout dyalha mjehhed bezzaf! || J’ai| une idée.| Moulay Hmed| a| une télé| grande,| et|8 son |7son|10 est très |9fort !",
  "Lahcen : ma_tgoulhach! a adam, nta moudhich! …w chkoun ghadi_ychreb atay bla sekkar? || Sans blague !|1,2 Adam,| tu| es incroyable !| …Et| qui| va boire| du thé| sans| sucre ?",
  "Khadija : koulna! yallah, lwe9t kayTir! || Nous tous !| Allez,| le temps| file !"],[
  ("Pourquoi Adam propose-t-il une serviette ?",["Il croit que Lahcen se noie vraiment","Il y a de l’eau partout","Lahcen a renversé du café"],0,"ghare9? fin lma?"),
@@ -97,8 +97,8 @@ u.texte("Le cahier d’Adam",[
 u.situation("Yassine et ton vélo","Ton vélo est en panne, et demain tu en as besoin. Yassine arrive, ses outils à la main et le sourire aux lèvres. Réagis avec des expressions, et gardez votre amitié en bon état.","Yassine",[
  ('debut',"lpikala dyalek 5asra? ana nSawebha! ||1 Ton |0vélo| est en panne ?| Moi,| je le répare !",[("f_l2a7lam_dyalek! || Dans tes rêves !",'vexe'),("ya_salam! wach bSSe7? || Magnifique !| Est-ce| vrai ?",'repare')],None),
  ('vexe',"ach had lwa9a7a! ana bghit ghir n3awnek! ||0,1 Quel| culot !| Moi,| je voulais| seulement| t’aider !",[("berred a 5ouya, ghir_kanDe7ek m3ak. lkoura_3endek! || Calme-toi,|1,2 mon frère,| je plaisante| avec toi.| La balle est dans ton camp !",'repare'),("ma_3endich_lgana. 5ellini bou7di. || Je ne suis pas d’humeur.| Laisse-moi| seul.",'fin-seul')],None),
- ('repare',"chouf mezyan: ana nSaweb lpikala, w nta tchreb atay! || Regarde| bien :| moi,| je répare| le vélo,| et| toi,| tu bois| un thé !",[("ya_laTif… wa5a, dir_f_balek! || Oh là là…| D’accord,| fais attention !",'accident'),("Dreb_3ouSfourayn_b_7ajar_wa7ed! ghir bchwiya. || D’une pierre deux coups !| Vas-y| doucement.",'accident')],None),
- ('accident',"…tfou. rrwiDa Taret. || …Zut.| La roue| s’est envolée.",[("bghiti tkehhelha… ma3lich, ghir_dewwezha. || Tu as voulu| bien faire…| Ce n’est rien,| passons.".replace("| passons","| laissons couler"),'fin-ami'),("Taret?! mezyana_fiya! || Envolée ?!| Bien fait pour moi !",'fin-rire')],None),
+ ('repare',"chouf mezyan: ana nSaweb lpikala, w nta tchreb atay! || Regarde| bien :| moi,| je répare| le vélo,| et| toi,| tu bois| un thé !",[("ya_laTif… wa5a, redd_balek! || Oh là là…| D’accord,| fais attention !",'accident'),("tDreb_3ouSfourayn_b_7ajar_wa7ed! ghir bchwiya. || D’une pierre deux coups !| Vas-y| doucement.",'accident')],None),
+ ('accident',"…tfou. rrwiDa Taret. || …Zut.| La roue| s’est envolée.",[("bghiti_tkehhelha_3mitiha… ma3lich, ghir_dewwezha. || Tu as voulu bien faire, tu as tout gâché…| Ce n’est rien,| passons.".replace("| passons","| laissons couler"),'fin-ami'),("Taret?! mezyana_fiya! || Envolée ?!| Bien fait pour moi !",'fin-rire')],None),
  ('fin-ami',"nta 5ouya! ana ghadi_n5elleS lmikanisyan. || Tu es| mon frère !| Moi,| je vais payer| le mécanicien.",[],('reussie',"Tu as laissé couler, et l’amitié roule encore. Le vélo, lui, attendra le mécanicien.")),
  ('fin-rire',"kanmout b DDe7k! yallah, nmchiw 3la_rejlina! || Je meurs| de| rire !| Allez,| on y va| à pied !",[],('reussie',"Deux amis à pied, morts de rire : la meilleure des réparations.")),
  ('fin-seul',"wa5a… bslama. || D’accord…| Au revoir.",[],('maladroite',"Yassine s’en va, vexé. Essaie berred, puis montre que tu plaisantais."))])

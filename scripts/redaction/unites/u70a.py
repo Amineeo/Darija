@@ -53,7 +53,7 @@ lli_f_9elbou_3la_lsanou ; اللي ف قلبو على لسانو ; expression ; 
 lli_f_9elbha_3la_lsanha ; اللي ف قلبها على لسانها ; expression ; 9elbou-3la-lsanou ; - ; elle dit tout ce qu’elle pense
 lli_f_9elbi_3la_lsani ; اللي ف قلبي على لساني ; expression ; 9elbou-3la-lsanou ; - ; je dis tout ce que je pense
 lli_f_9elbek_3la_lsanek ; اللي ف قلبك على لسانك ; expression ; 9elbou-3la-lsanou ; - ; tu dis tout ce que tu penses
-Dreb_3ouSfourayn_b_7ajar_wa7ed ; ضرب عصفورين ب حجر واحد ; expression ; 3ousfourayn ; - ; faire d’une pierre deux coups
+Dreb_3ouSfourayn_b_7ajar_wa7ed ; ضرب عصفورين ب حجر واحد ; expression ; 3ousfourayn ; - ; il a fait d’une pierre deux coups
 Drebt_3ouSfourayn_b_7ajar_wa7ed ; ضربت عصفورين ب حجر واحد ; expression ; 3ousfourayn ; - ; j’ai fait d’une pierre deux coups
 3ouSfourayn ; عصفورين ; nom ; 3ousfourayn ; - ; deux oiseaux
 bgha_ykehhelha_3maha ; بغا يكحّلها عماها ; expression ; bgha-ykehhelha ; - ; il a voulu bien faire, il a tout gâché
@@ -69,12 +69,17 @@ goult_lik ; ڭلت ليك ; verbe ; b1-38-gal ; - ; je t’ai dit
 goult_lih ; ڭلت ليه ; verbe ; b1-38-gal ; - ; je lui ai dit
 nsitini ; نسيتيني ; verbe ; a2-35-nsa ; nsiti.نسيتي.r+ni.ني.o ; tu m’as oublié
 ma_cheftek ; ما شفتك ; verbe ; a1-02-chaf ; - ; que je ne t’ai pas vu
-ma_nberredch ; ما نبرّدش ; verbe ; - ; - ; je ne me calme pas
+ma_ghadich_nberred ; ما غاديش نبرّد ; expression ; berred ; - ; je ne vais pas me calmer
 fhemtha ; فهمتها ; verbe ; a2-29-fhem ; fhemt.فهمت.r+ha.ها.o ; je l’ai comprise
 nSawebha ; نصاوبها ; verbe ; a2-35-nsaweb ; nSaweb.نصاوب.r+ha.ها.o ; je le répare
 tkehhelha ; تكحّلها ; expression ; bgha-ykehhelha ; - ; bien faire
 ghanmout ; غانموت ; verbe ; mout ; - ; je vais mourir
-annani ; أنّني ; connecteur ; - ; - ; que je
+nDreb_3ouSfourayn_b_7ajar_wa7ed ; نضرب عصفورين ب حجر واحد ; expression ; 3ousfourayn ; - ; je fais d’une pierre deux coups
+tDreb_3ouSfourayn_b_7ajar_wa7ed ; تضرب عصفورين ب حجر واحد ; expression ; 3ousfourayn ; - ; tu fais d’une pierre deux coups
+mcha_men_bali ; مشا من بالي ; expression ; mcha-men-bal ; - ; ça m’est sorti de la tête
+mcha_liya_men_bali ; مشا ليا من بالي ; expression ; mcha-men-bal ; - ; ça m’est sorti de la tête
+bghiti_tkehhelha_3mitiha ; بغيتي تكحّلها عميتيها ; expression ; bgha-ykehhelha ; - ; tu as voulu bien faire, tu as tout gâché
+9errebt ; قرّبت ; verbe ; b2-64-9erreb ; - ; j’ai failli, j’y étais presque
 l7afalat ; الحفلات ; nom ; a1-15-7efla ; - ; les fêtes
 tamaman ; تماما ; adverbe ; - ; - ; complètement
 chips ; شيبس ; nom ; - ; - ; chips
@@ -86,12 +91,12 @@ u.defs('''
 matet ; ماتت ; verbe ; mout ; mat.مات.r+et.ت.s ; elle est morte
 Taret ; طارت ; verbe ; tar ; Tar.طار.r+et.ت.s ; elle s’est envolée
 ''')
-u.verbe('mout','mat','مات',['mourir ; « mourir de », pour exagérer (avec b)'],('a2-32-fetes',1,0),([('zour','mout'),('zar','mat'),('zer','met')],[('زور','موت'),('زار','مات'),('زرت','متّ'),('زر','مت')]),etre(['meurs','meurs','meurt','mourons','mourez','meurent'],'mort','mourir'),'creux','sentences.csv:4886','La source donne ghanmout, nmout, nmoutou, ymout et kanmout ; les autres formes suivent le modèle de zar. On entend aussi mout pour « il est mort ».',[
+u.verbe('mout','mat','مات',['mourir ; « mourir de », pour exagérer (avec b)'],('a2-32-fetes',1,0),([('zour','mout'),('zar','mat'),('zer','met')],[('زور','موت'),('زار','مات'),('زرت','متّ'),('زر','مت')]),etre(['meurs','meurs','meurt','mourons','mourez','meurent'],'mort','mourir'),'creux','sentences.csv:4886','La source donne ghanmout, nmout, nmoutou, ymout et kanmout ; les autres formes suivent le modèle de zar.',[
  "kanmout b jjou3! || Je meurs| de| faim !",
  "l7sen kaymout b DDe7k. || Lahcen| meurt| de| rire.",
  "ghadi_nmoutou b l5edma! || Nous allons mourir| au| travail !",
  "nnebta matet, 7it nsitha. || La plante| est morte,| parce que| je l’ai oubliée.",
- "ma_mettch b l5ouf, walakin 9erreb! || Je ne suis pas mort| de| peur,| mais| presque !",
+ "ma_mettch b l5ouf, walakin 9errebt! || Je ne suis pas mort| de| peur,| mais| j’ai failli !",
  "wach katmouti b lberd? || Est-ce que| tu meurs| de| froid ?",
  "ddrari kaymoutou 3la l7elwa. || Les enfants| meurent| d’amour pour| les gâteaux.",
  "ma_tmoutch b jjou3, lmakla wajda! || Ne meurs pas| de| faim,| le repas| est prêt !"])
@@ -106,7 +111,7 @@ u.verbe('tar','Tar','طار',['voler (dans l’air), s’envoler'],('a2-19-achat
  "lflous kayTirou dghya. || L’argent| s’envole| vite.",
  "Tert b lfer7a! || Je me suis envolé| de| joie !",
  "TTir Tar men lbalkoun. || L’oiseau| s’est envolé| du| balcon.",
- "3emmrek Terti l merrakech? || As-tu déjà| volé| jusqu’à| Marrakech ?",
+ "TTiyyara Taret l merrakech. || L’avion| s’est envolé| pour| Marrakech.",
  "lwer9a ghadi_tTir, sedd chcherjem! || Le papier| va s’envoler,| ferme| la fenêtre !"])
 for f in u.verbes[-1]['formes']:
     if f['temps']=='passe' and f['personne']=='3sf':  # comme « Taret » et « matet », déjà employés

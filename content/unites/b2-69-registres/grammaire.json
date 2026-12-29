@@ -4,8 +4,8 @@
     "notion_id": "notion-interpeller",
     "regle": [
       "Pour appeler quelqu’un, mets a devant le nom : a sidi, « monsieur » ; a lalla, « madame » ; a yassin, « Yassine ! ».",
-      "Choisis le mot selon la personne. Un inconnu : a sidi, a lalla. Avec plus de respect : a moulay, a chrif. Du même âge, avec chaleur : a 5ouya, a 5ti. Un ami : a 3chiri.",
-      "Le titre reste sans article, même si la personne est bien définie : choukran a sidi."
+      "Choisis le mot selon la personne. Un inconnu : a sidi, a lalla. Avec plus de respect : a moulay. Cordial, dans la rue : a chrif. Du même âge, avec chaleur : a 5ouya, a 5ti. Un ami : a 3chiri.",
+      "sidi, lalla, moulay et chrif n’ont pas d’article : choukran a sidi. D’autres titres le gardent : a l7ajj, a lm3ellem."
     ],
     "schema": {
       "arabe": "شكرا أ لالّة.",
@@ -592,8 +592,8 @@
         "review_status": "a_relire"
       },
       {
-        "arabe": "أ ختي، عافاك، شحال هادي؟",
-        "latin": "a 5ti, 3afak, ch7al hadi?",
+        "arabe": "أ ختي، عافاك، بشحال هادي؟",
+        "latin": "a 5ti, 3afak, bch7al hadi?",
         "francais": "Ma sœur, s’il te plaît, combien coûte celle-ci ?",
         "audio": null,
         "segments": [
@@ -646,11 +646,23 @@
             ]
           },
           {
-            "arabe": "شحال",
-            "latin": "ch7al",
-            "mot_id": "a1-03-ch7al",
+            "arabe": "بشحال",
+            "latin": "bch7al",
+            "mot_id": "a1-04-bch7al",
             "nature": "interrogatif",
-            "glose": "combien",
+            "parties": [
+              {
+                "arabe": "ب",
+                "latin": "b",
+                "role": "preposition"
+              },
+              {
+                "arabe": "شحال",
+                "latin": "ch7al",
+                "role": "radical"
+              }
+            ],
+            "glose": "à combien",
             "francais_indices": [
               6,
               7
@@ -827,21 +839,11 @@
     ],
     "contre_exemple": {
       "incorrect": {
-        "arabe": "شكرا أ السيدي.",
-        "latin": "choukran a ssidi.",
-        "francais": "Merci le monsieur.",
+        "arabe": "أ لالّة ياسين، أجي هنا!",
+        "latin": "a lalla yassin, aji hna!",
+        "francais": "Madame Yassine, viens ici !",
         "audio": null,
         "segments": [
-          {
-            "arabe": "شكرا",
-            "latin": "choukran",
-            "mot_id": "a1-01-choukran",
-            "nature": "expression",
-            "glose": "merci",
-            "francais_indices": [
-              0
-            ]
-          },
           {
             "arabe": "أ",
             "latin": "a",
@@ -849,21 +851,62 @@
             "nature": "expression",
             "glose": "ô, pour appeler",
             "francais_indices": [
-              1,
+              0,
+              1
+            ]
+          },
+          {
+            "arabe": "لالّة",
+            "latin": "lalla",
+            "mot_id": "b2-69-lalla",
+            "nature": "nom",
+            "glose": "madame",
+            "francais_indices": [
+              0,
+              1
+            ]
+          },
+          {
+            "arabe": "ياسين",
+            "latin": "yassin",
+            "mot_id": null,
+            "nature": "nom",
+            "glose": "Yassine",
+            "francais_indices": [
+              0,
+              1
+            ]
+          },
+          {
+            "arabe": "أجي",
+            "latin": "aji",
+            "mot_id": "a1-05-ja",
+            "nature": "verbe",
+            "parties": [
+              {
+                "arabe": "أجي",
+                "latin": "aji",
+                "role": "radical"
+              }
+            ],
+            "glose": "viens",
+            "francais_indices": [
               2
             ]
           },
           {
-            "arabe": "السيدي",
-            "latin": "ssidi",
-            "mot_id": null,
-            "nature": "nom",
-            "glose": "le monsieur",
-            "francais_indices": []
+            "arabe": "هنا",
+            "latin": "hna",
+            "mot_id": "a1-01-hna",
+            "nature": "adverbe",
+            "glose": "ici",
+            "francais_indices": [
+              3
+            ]
           }
         ]
       },
-      "explication": "Quand on appelle quelqu’un, le titre n’a pas d’article : a sidi."
+      "explication": "lalla, c’est pour une femme. Dis : a yassin, ou a sidi."
     },
     "exception": "ssi, forme courte de sidi, se place devant un prénom ou un nom : ssi karim. lalla et moulay font de même : lalla 3icha, moulay 7med.",
     "erreurs_probables": [
@@ -1779,9 +1822,9 @@
         "review_status": "a_relire"
       },
       {
-        "arabe": "ما تفهمنيش غلط، القهوة زوينة!",
-        "latin": "ma tfhemnich ghalaT, l9ahwa zwina!",
-        "francais": "Ne te méprends pas, le café est beau !",
+        "arabe": "ما تفهمنيش غلط، القهوة بنينة!",
+        "latin": "ma tfhemnich ghalaT, l9ahwa bnina!",
+        "francais": "Ne te méprends pas, le café est bon !",
         "audio": null,
         "segments": [
           {
@@ -1821,14 +1864,14 @@
             ]
           },
           {
-            "arabe": "زوينة",
-            "latin": "zwina",
-            "mot_id": "a1-11-zwin",
+            "arabe": "بنينة",
+            "latin": "bnina",
+            "mot_id": "a1-03-bnin",
             "nature": "adjectif",
             "parties": [
               {
-                "arabe": "زوين",
-                "latin": "zwin",
+                "arabe": "بنين",
+                "latin": "bnin",
                 "role": "radical"
               },
               {
@@ -1837,7 +1880,7 @@
                 "role": "suffixe"
               }
             ],
-            "glose": "belle",
+            "glose": "bonne, délicieuse",
             "francais_indices": [
               6,
               7
@@ -1874,7 +1917,7 @@
             "latin": "moumkin",
             "mot_id": "a1-14-momkin",
             "nature": "expression",
-            "glose": "possible : est-ce que je peux ?",
+            "glose": "possible : est-ce que tu peux ? est-ce que je peux ?",
             "francais_indices": [
               2,
               3
@@ -1955,8 +1998,8 @@
         "review_status": "a_relire"
       },
       {
-        "arabe": "سمح ليا، ولكن هادا بلاصتي.",
-        "latin": "sme7 liya, walakin hada blaSti.",
+        "arabe": "سمح ليا، ولكن هادي بلاصتي.",
+        "latin": "sme7 liya, walakin hadi blaSti.",
         "francais": "Pardon, mais c’est ma place.",
         "audio": null,
         "segments": [
@@ -1981,11 +2024,11 @@
             ]
           },
           {
-            "arabe": "هادا",
-            "latin": "hada",
-            "mot_id": "a1-02-hada",
+            "arabe": "هادي",
+            "latin": "hadi",
+            "mot_id": "a1-02-hadi",
             "nature": "pronom",
-            "glose": "celui-ci, c’est",
+            "glose": "celle-ci, c’est",
             "francais_indices": [
               2,
               3
@@ -2035,7 +2078,7 @@
             "latin": "moumkin",
             "mot_id": "a1-14-momkin",
             "nature": "expression",
-            "glose": "possible : est-ce que je peux ?",
+            "glose": "possible : est-ce que tu peux ? est-ce que je peux ?",
             "francais_indices": [
               0,
               1,
@@ -2238,9 +2281,9 @@
           {
             "arabe": "قبل",
             "latin": "9bel",
-            "mot_id": "a1-12-9bel",
-            "nature": "preposition",
-            "glose": "avant",
+            "mot_id": null,
+            "nature": "verbe",
+            "glose": "accepte",
             "francais_indices": [
               4
             ]
@@ -2490,7 +2533,7 @@
             "latin": "moumkin",
             "mot_id": "a1-14-momkin",
             "nature": "expression",
-            "glose": "possible : est-ce que je peux ?",
+            "glose": "possible : est-ce que tu peux ? est-ce que je peux ?",
             "francais_indices": [
               2,
               3

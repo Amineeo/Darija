@@ -747,6 +747,21 @@ Plan accepté par l'utilisateur le 27 décembre 2026.
 | `tTewwer` écrit avec deux t, `Tewwerna` signalé en note | la source hésite entre les deux |
 | `transcrire.py` s'arrête si un son manque | il transcrivait du silence sans le dire |
 
+## Unités B2 69 et 70
+
+Écrites sans plan préalable, à la demande de l'utilisateur.
+
+| Décision | Raison |
+|---|---|
+| Quatre notions ajoutées à `content/grammaire.json` : appeler quelqu'un, ménager l'autre ; comprendre une image, exagérer | chaque unité enseigne trois notions |
+| Formules sèches (`3Tini ttisa3`, `jme3 femmek`) enseignées pour être comprises, avec un avertissement | l'apprenant les entendra ; les employer blesserait |
+| `sidi`, `lalla`, `moulay`, `chrif` sans article ; `a l7ajj`, `a lm3ellem` donnés comme exceptions | la règle générale était fausse |
+| `bla 2ihana`, `bkoul fara7`, `2i3tidar`, `wa9a7a` marqués soignés, avec l'équivalent de tous les jours | peu attestés à l'oral |
+| `lkoura 3endek`, `f l2a7lam dyalek`, `ktab meftou7` signalés comme images récentes, partagées avec le français | attestés dans la source, fréquence réelle incertaine |
+| `mcha men bali` pour un nom masculin, `mchat men bali` au sens vague | la source n'a que la seconde forme |
+| « Elle est morte » : `matet`, et non la forme calculée | le modèle de conjugaison donnait une forme fausse au féminin |
+| Un enregistrement avec `annani` (« que je ») écarté | arabe standard |
+
 ## « Mon cahier » par unité
 
 | Décision | Raison |

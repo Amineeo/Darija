@@ -225,23 +225,24 @@
       "personnage": "Khadija"
     },
     {
-      "arabe": "ما نبرّدش! أنا غارق حتّى ل الودنين!",
-      "latin": "ma nberredch! ana ghare9 7tta l lwednin!",
-      "francais": "Je ne me calme pas ! Moi, je suis débordé !",
+      "arabe": "ما غاديش نبرّد! أنا غارق حتّى ل الودنين!",
+      "latin": "ma ghadich nberred! ana ghare9 7tta l lwednin!",
+      "francais": "Je ne vais pas me calmer ! Moi, je suis débordé !",
       "audio": null,
       "segments": [
         {
-          "arabe": "ما نبرّدش",
-          "latin": "ma nberredch",
-          "mot_id": null,
-          "nature": "verbe",
-          "glose": "je ne me calme pas",
+          "arabe": "ما غاديش نبرّد",
+          "latin": "ma ghadich nberred",
+          "mot_id": "b2-70-berred",
+          "nature": "expression",
+          "glose": "je ne vais pas me calmer",
           "francais_indices": [
             0,
             1,
             2,
             3,
-            4
+            4,
+            5
           ]
         },
         {
@@ -251,7 +252,7 @@
           "nature": "pronom",
           "glose": "moi, je",
           "francais_indices": [
-            5
+            6
           ]
         },
         {
@@ -261,9 +262,9 @@
           "nature": "expression",
           "glose": "débordé, jusqu’au cou",
           "francais_indices": [
-            6,
             7,
-            8
+            8,
+            9
           ]
         }
       ],
@@ -384,9 +385,9 @@
       "personnage": "Adam"
     },
     {
-      "arabe": "لا، أ آدم! عندو غير بزاف ديال الخدمة.",
-      "latin": "la, a adam! 3endou ghir bezzaf dyal l5edma.",
-      "francais": "Non, Adam ! Il a seulement beaucoup de travail.",
+      "arabe": "لا، أ آدم! غير عندو بزاف ديال الخدمة.",
+      "latin": "la, a adam! ghir 3endou bezzaf dyal l5edma.",
+      "francais": "Non, Adam ! C’est juste qu’il a beaucoup de travail.",
       "audio": null,
       "segments": [
         {
@@ -420,6 +421,18 @@
           ]
         },
         {
+          "arabe": "غير",
+          "latin": "ghir",
+          "mot_id": "a1-04-ghir",
+          "nature": "adverbe",
+          "glose": "seulement",
+          "francais_indices": [
+            2,
+            3,
+            4
+          ]
+        },
+        {
           "arabe": "عندو",
           "latin": "3endou",
           "mot_id": "a1-02-3endi",
@@ -438,18 +451,9 @@
           ],
           "glose": "il a",
           "francais_indices": [
-            2,
-            3
-          ]
-        },
-        {
-          "arabe": "غير",
-          "latin": "ghir",
-          "mot_id": "a1-04-ghir",
-          "nature": "adverbe",
-          "glose": "seulement",
-          "francais_indices": [
-            4
+            5,
+            6,
+            7
           ]
         },
         {
@@ -459,7 +463,7 @@
           "nature": "adverbe",
           "glose": "beaucoup, très",
           "francais_indices": [
-            5
+            8
           ]
         },
         {
@@ -469,7 +473,7 @@
           "nature": "preposition",
           "glose": "de",
           "francais_indices": [
-            6
+            9
           ]
         },
         {
@@ -491,7 +495,7 @@
           ],
           "glose": "le travail",
           "francais_indices": [
-            7
+            10
           ]
         }
       ],
@@ -505,8 +509,8 @@
       "personnage": "Khadija"
     },
     {
-      "arabe": "أنا نصاوب الماكينة، و نشوف الماتش فابور. ضرب عصفورين ب حجر واحد!",
-      "latin": "ana nSaweb lmakina, w nchouf lmaTch fabour. Dreb 3ouSfourayn b 7ajar wa7ed!",
+      "arabe": "أنا نصاوب الماكينة، و نشوف الماتش فابور. نضرب عصفورين ب حجر واحد!",
+      "latin": "ana nSaweb lmakina, w nchouf lmaTch fabour. nDreb 3ouSfourayn b 7ajar wa7ed!",
       "francais": "Moi, je répare la machine, et je regarde le match gratuitement. D’une pierre deux coups !",
       "audio": null,
       "segments": [
@@ -634,11 +638,11 @@
           ]
         },
         {
-          "arabe": "ضرب عصفورين ب حجر واحد",
-          "latin": "Dreb 3ouSfourayn b 7ajar wa7ed",
+          "arabe": "نضرب عصفورين ب حجر واحد",
+          "latin": "nDreb 3ouSfourayn b 7ajar wa7ed",
           "mot_id": "b2-70-3ousfourayn",
           "nature": "expression",
-          "glose": "faire d’une pierre deux coups",
+          "glose": "je fais d’une pierre deux coups",
           "francais_indices": [
             11,
             12,
@@ -1671,7 +1675,7 @@
     },
     {
       "arabe": "مزيانة فيك أ الحسن. نتا اللي ڭلتي ليه: « الكورة عندك »!",
-      "latin": "mezyana fik a l7sen. nta lli gelti lih: « lkoura 3endek »!",
+      "latin": "mezyana fik a l7sen. nta lli goulti lih: « lkoura 3endek »!",
       "francais": "Bien fait pour toi, Lahcen. C’est toi qui lui as dit : « la balle est dans ton camp » !",
       "audio": null,
       "segments": [
@@ -1732,21 +1736,9 @@
         },
         {
           "arabe": "ڭلتي",
-          "latin": "gelti",
+          "latin": "goulti",
           "mot_id": "b1-38-gal",
           "nature": "verbe",
-          "parties": [
-            {
-              "arabe": "ڭل",
-              "latin": "gel",
-              "role": "radical"
-            },
-            {
-              "arabe": "تي",
-              "latin": "ti",
-              "role": "suffixe"
-            }
-          ],
           "glose": "tu as dit",
           "francais_indices": [
             9,
@@ -1808,7 +1800,7 @@
     {
       "arabe": "عندي فكرة. مولاي حمد عندو تلفازة كبيرة، و الصوت ديالها مجهّد بزاف!",
       "latin": "3endi fikra. moulay 7med 3endou telfaza kbira, w SSout dyalha mjehhed bezzaf!",
-      "francais": "J’ai une idée. Moulay Hmed a une télé immense, et son son est très fort !",
+      "francais": "J’ai une idée. Moulay Hmed a une télé grande, et son son est très fort !",
       "audio": null,
       "segments": [
         {

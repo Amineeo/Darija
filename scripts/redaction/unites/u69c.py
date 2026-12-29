@@ -1,6 +1,6 @@
 from u69b import *
 F=u.fiche
-F('interpeller',["Pour appeler quelqu’un, mets a devant le nom : a sidi, « monsieur » ; a lalla, « madame » ; a yassin, « Yassine ! ».","Choisis le mot selon la personne. Un inconnu : a sidi, a lalla. Avec plus de respect : a moulay, a chrif. Du même âge, avec chaleur : a 5ouya, a 5ti. Un ami : a 3chiri.","Le titre reste sans article, même si la personne est bien définie : choukran a sidi."],
+F('interpeller',["Pour appeler quelqu’un, mets a devant le nom : a sidi, « monsieur » ; a lalla, « madame » ; a yassin, « Yassine ! ».","Choisis le mot selon la personne. Un inconnu : a sidi, a lalla. Avec plus de respect : a moulay. Cordial, dans la rue : a chrif. Du même âge, avec chaleur : a 5ouya, a 5ti. Un ami : a 3chiri.","sidi, lalla, moulay et chrif n’ont pas d’article : choukran a sidi. D’autres titres le gardent : a l7ajj, a lm3ellem."],
  "choukran a lalla. || Merci,|1,2 madame.",
  "Le français dit « vous » pour marquer le respect. La darija dit nta ou nti à tout le monde : le respect passe par le titre et par le ton. ntouma s’adresse à plusieurs personnes.",[
  "choukran a lalla. || Merci,|1,2 madame.",
@@ -12,10 +12,10 @@ F('interpeller',["Pour appeler quelqu’un, mets a devant le nom : a sidi, « mo
  "a 5ouya, fin lma7eTTa? ||0,1 Mon frère,| où est| la gare ?",
  "msa_l5ir a lalla 3icha. || Bonsoir,|1,2 madame| Aïcha.",
  "gles hna a 3emmi. || Assieds-toi| ici,|2,3 tonton.",
- "a 5ti, 3afak, ch7al hadi? ||0,1 Ma sœur,| s’il te plaît,| combien coûte| celle-ci ?",
+ "a 5ti, 3afak, bch7al hadi? ||0,1 Ma sœur,| s’il te plaît,| combien coûte| celle-ci ?",
  "a yassin, aji hna! ||0,1 Yassine,| viens| ici !",
  "w nta a sidi, chnou katchreb? || Et| toi,|2,3 monsieur,| que| bois-tu ?"],
- "choukran a ssidi. || Merci| le monsieur.","Quand on appelle quelqu’un, le titre n’a pas d’article : a sidi.",
+ "a lalla yassin, aji hna! ||0,1,2 Madame Yassine,| viens| ici !","lalla, c’est pour une femme. Dis : a yassin, ou a sidi.",
  "ssi, forme courte de sidi, se place devant un prénom ou un nom : ssi karim. lalla et moulay font de même : lalla 3icha, moulay 7med.",[
  ('vocabulaire',"ntouma, pour une seule personne","ntouma s’adresse à plusieurs. À une personne : nta ou nti, et un titre."),
  ('vocabulaire',"a 3chiri, à un inconnu âgé","Trop familier. Dis a sidi, a moulay, ou a 3emmi."),
@@ -44,9 +44,9 @@ F('menager',["Avant une critique, prépare la personne : bla 2ihana, « sans vou
  "bla_2ihana, had l9ahwa barda. || Sans vouloir t’offenser,| ce| café| est froid.",
  "Le français adoucit avec le conditionnel : « pourriez-vous… ». La darija n’a pas cette forme : elle ajoute une formule, une question ou un titre.",[
  "bla_2ihana, had l9ahwa barda. || Sans vouloir t’offenser,| ce| café| est froid.",
- "ma_tfhemnich_ghalaT, l9ahwa zwina! || Ne te méprends pas,| le café| est beau !",
+ "ma_tfhemnich_ghalaT, l9ahwa bnina! || Ne te méprends pas,| le café| est bon !",
  "wach moumkin tsedd lbab a sidi? || Est-ce que| tu peux| fermer| la porte,|4,5 monsieur ?",
- "sme7_liya, walakin hada blaSti. || Pardon,| mais| c’est| ma place.",
+ "sme7_liya, walakin hadi blaSti. || Pardon,| mais| c’est| ma place.",
  "moumkin n9ter7 3lik chi_7aja? || Est-ce que je peux|1,2 te proposer| quelque chose ?",
  "bla_2ihana, hadchi machi S7i7. || Sans vouloir t’offenser,| ça,| ce n’est pas| vrai.",
  "sme7_liya, 9aTe3tek. || Pardon,| je t’ai interrompu.",
@@ -64,7 +64,7 @@ u.dialogue("Moulay Hmed arrive","À Agadir, le propriétaire du café de Lahcen 
  "Khadija : lyoum ghadi_yji moulay_7med, moul_l9ahwa. 3afakoum, hDrou m3ah b l7tiram! || Aujourd’hui| va venir| Moulay Hmed,| le propriétaire du café.| S’il vous plaît,| parlez| avec lui| avec| respect !",
  "Lahcen : ana dima m2eddeb! || Moi,| je suis toujours| poli !",
  "Khadija : a l7sen, lbare7 goulti l yassin: « jme3_femmek! » ||0,1 Lahcen,| hier,| tu as dit| à| Yassine :| « surveille ta langue ! »",
- "Lahcen : yassin S7abi. m3a S7abi, hadchi 3adi. || Yassine| est mon ami.| Avec| un ami,| ça,| c’est normal.",
+ "Lahcen : yassin Sa7bi. m3a S7abi, hadchi 3adi. || Yassine| est mon ami.| Avec| mes amis,| ça,| c’est normal.",
  "Adam : w ana, chnou ngoul l moulay_7med? « labas a 3chiri »? || Et| moi,| que| dire| à| Moulay Hmed ?| « Ça va,|7,8 mon pote » ?",
  "Khadija : la! goul lih « a moulay », wella « a chrif ». w bla « 3Tini_ttisa3 »! || Non !| Dis|2 -lui|3,4 « monsieur »| ou|6,7 « monsieur ».| Et| pas de| « fiche-moi la paix » !".replace("Dis|2 -lui|3,4 « monsieur »| ou|6,7 « monsieur »","Dis|2 -lui|3,4 « a moulay »| ou|6,7 « a chrif »"),
  "Moulay Hmed : llah_ys3ed_SSba7! labas 3likoum? || Bonjour !| Vous allez|2 bien ?".replace("| Vous allez|2 bien ?","|1,2 Vous allez bien ?"),
@@ -90,7 +90,7 @@ u.texte("Les leçons de Lahcen",[
  "nnas lli ma_kan3refhoumch, kangoul lihoum: « a sidi », « a lalla ». had lkelma Sghira, walakin katbeddel koulchi. || Les gens| que| je ne connais pas,|3,4 je leur dis :|5,6 « monsieur »,|7,8 « madame ».| Ce| mot| est petit,| mais| il change| tout.",
  "wa7ed nnhar, ja 3endi lwazir. gelt lih: « charaf_liya! choukran_jazilan! » houwa gal liya: « a l7sen, bghit ghir 9ahwa ». ||0,1 Un jour,| est venu| chez moi| le ministre.|5,6 Je lui ai dit :| « C’est un honneur pour moi !| Merci infiniment ! »| Lui,|10,11 il m’a dit :|12,13 « Lahcen,| je veux| juste| un café. »",
  "daba fhemt: l7tiram machi ghir lheDra. || Maintenant,| j’ai compris :| le respect,| ce n’est pas| seulement| des mots.",
- "l7tiram houwa kifach katt3amel m3a nnas. w kan9edder lli kaygoul choukran 3la koul atay. || Le respect,| c’est| la façon dont|3,4 tu traites| les gens.| Et| j’apprécie| celui qui| dit| merci| pour| chaque| thé."],[
+ "l7tiram houwa kifach katt3amel m3a nnas. w kan9edder lli kaygoul choukran 3la koul kas dyal atay. || Le respect,| c’est| la façon dont|3,4 tu traites| les gens.| Et| j’apprécie| celui qui| dit| merci| pour| chaque| verre| de| thé."],[
  ("Que dit Lahcen à ses amis ?",["Des mots brusques, pour rire","Des formules très soignées","Rien du tout"],0,"« a 3chiri, 3Tini ttisa3! » w kayDe7kou."),
  ("Que voulait le ministre ?",["Un discours","Une table au calme","Un simple café"],2,"bghit ghir 9ahwa."),
  ("Pour Lahcen, qu’est-ce que le respect ?",["Connaître beaucoup de formules","La façon de traiter les gens","Parler arabe standard"],1,"l7tiram houwa kifach katt3amel m3a nnas.")])

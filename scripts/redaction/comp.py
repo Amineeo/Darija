@@ -59,7 +59,7 @@ class Unite:
                 if p['role']=='radical': p['latin']=L(p['latin'])
             f['arabe']=A(f['arabe']); neu=''.join(p['latin'] for p in f['parties'])
             l=f['latin']
-            f['latin']=('ma ghadich ' if l.startswith('ma ghadich ') else 'ghadi ' if l.startswith('ghadi ') else 'ma ' if l.startswith('ma ') else '')+re.sub(r'^(maghadich|ghadi|ma)','',neu)
+            f['latin']=('ma ghadich ' if l.startswith('ma ghadich ') else 'ghadi ' if l.startswith('ghadi ') else 'ma ' if l.startswith('ma ') else '')+(re.sub(r'^(maghadich|ghadi|ma)','',neu) if re.match(r'(ma|ghadi) ',l) else neu)
             f['audio']=None
             g=gloses(f['temps'],f['personne'],f['polarite'])
             par=None

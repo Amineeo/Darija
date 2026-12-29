@@ -29,16 +29,19 @@ l2i3tidar ; الإعتدار ; nom ; i3tidar ; l.ال.a+2i3tidar.إعتدار.r 
 bla_2ihana ; بلا إهانة ; expression ; bla-2ihana ; - ; sans vouloir t’offenser
 ma_tfhemnich_ghalaT ; ما تفهمنيش غلط ; expression ; ma-tfhemnich-ghalat ; - ; ne te méprends pas
 n3am ; نعم ; expression ; n3am ; - ; oui ; comment ?
-m2eddeb ; مأدّب ; adjectif ; m2eddeb ; - ; poli, bien élevé
-m2eddba ; مأدّبة ; adjectif ; m2eddeb ; m2eddb.مأدّب.r+a.ة.s ; polie, bien élevée
-m2eddbin ; مأدّبين ; adjectif ; m2eddeb ; m2eddb.مأدّب.r+in.ين.s ; polis, bien élevés
+m2eddeb ; مؤدّب ; adjectif ; m2eddeb ; - ; poli, bien élevé
+m2eddba ; مؤدّبة ; adjectif ; m2eddeb ; m2eddb.مؤدّب.r+a.ة.s ; polie, bien élevée
+m2eddbin ; مؤدّبين ; adjectif ; m2eddeb ; m2eddb.مؤدّب.r+in.ين.s ; polis, bien élevés
 lhla_y5eTTik ; لهلا يخطّيك ; expression ; lhla-y5ettik ; - ; que Dieu te garde
 l7sen ; الحسن ; nom ; - ; - ; Lahcen
 5adija ; خديجة ; nom ; - ; - ; Khadija
 yassin ; ياسين ; nom ; - ; - ; Yassine
 derri_Sghir ; درّي صغير ; expression ; - ; - ; un petit enfant
 keddabin ; كدّابين ; adjectif ; b1-42-keddab ; keddab.كدّاب.r+in.ين.s ; menteurs
-ssidi ; السيدي ; nom ; - ; - ; le monsieur
+9bel ; قبل ; verbe ; - ; - ; accepte
+moumkin ; ممكن ; expression ; a1-14-momkin ; - ; possible : est-ce que tu peux ? est-ce que je peux ?
+ma_kansme3ch ; ما كنسمعش ; verbe ; a2-30-sme3 ; - ; je n’entends pas
+ma_tt3amelch ; ما تتعاملش ; verbe ; t3amel ; - ; ne traite pas
 blaSti ; بلاصتي ; nom ; a1-05-blasa ; blaSt.بلاصت.r+i.ي.o ; ma place
 n9ter7 ; نقترح ; verbe ; b1-39-kan9tare7 ; - ; proposer, avec « je »
 hDrou ; هضرو ; verbe ; a1-01-hder ; hDr.هضر.r+ou.و.s ; parlez
@@ -59,7 +62,7 @@ u.verbe('t3amel','t3amel','تعامل',['traiter (quelqu’un), réagir (avec m3
  "lmoudir t3amel m3aya mezyan. || Le directeur|1,2 m’a traité| correctement.",
  "3lach katt3amel m3aya hakka? || Pourquoi|1,2 me traites-tu| comme ça ?",
  "nadia t3amlat m3ana b7al l3a2ila. || Nadia|1,2 nous a traités| comme| la famille.",
- "ma_t3amelch m3ah b7al derri_Sghir! ||0,1 Ne le traite pas| comme| un petit enfant !",
+ "ma_tt3amelch m3ah b7al derri_Sghir! ||0,1 Ne le traite pas| comme| un petit enfant !",
  "ghadi_nt3amel m3a had lmouchkil bou7di. ||0,1 Je vais traiter| ce| problème| tout seul.",
  "ma_kant3amelch m3a keddabin. ||0,1 Je ne traite pas avec| des menteurs."])
 u.verbe('9edder','9edder','قدّر',['apprécier, estimer'],('a1-14-telephone',0,0),([('3eyyeT','9edder'),('3eyyT','9eddr')],[('عيّط','قدّر')]),el(conj(['apprécie','apprécies','apprécie','apprécions','appréciez','apprécient'],'apprécié','apprécier')),'regulier','sentences.csv:1382','La source donne kan9edder, y9edder et l’ordre 9edder ; les autres formes suivent le modèle de 3eyyeT. À ne pas confondre avec 9der, « pouvoir » : le d est ici doublé.',[
@@ -67,7 +70,7 @@ u.verbe('9edder','9edder','قدّر',['apprécier, estimer'],('a1-14-telephone',
  "nadia kat9edder l5edma dyalek. || Nadia| apprécie|3 ton |2travail.",
  "9eddert bezzaf l7tiram dyalou. ||0 J’ai |1beaucoup |0apprécié|3 son |2respect.",
  "ma_kay9eddrouch l5edma dyali. || Ils n’apprécient pas|2 mon |1travail.",
- "wach kat9eddrou lmousi9a? || Est-ce que| vous appréciez| la musique ?",
- "9edder rasek! || Apprécie|1 -toi !",
+ "wach kat9eddrou l5edma dyalna? || Est-ce que| vous appréciez|3 notre |2travail ?",
+ "9edder rasek! ||0,1 Estime-toi à ta juste valeur !",
  "lmoudir ma_9edderch l2afkar dyalna. || Le directeur| n’a pas apprécié|3 nos |2idées.",
  "7na kan9eddrou had l9arar. || Nous,| nous apprécions| cette| décision."])

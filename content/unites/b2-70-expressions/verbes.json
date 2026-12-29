@@ -146,7 +146,7 @@
         "personne": "3sm",
         "polarite": "affirmatif",
         "arabe": "مات",
-        "latin": "t",
+        "latin": "mat",
         "parties": [
           {
             "latin": "mat",
@@ -182,7 +182,7 @@
         "personne": "3sf",
         "polarite": "affirmatif",
         "arabe": "ماتت",
-        "latin": "tt",
+        "latin": "matet",
         "parties": [
           {
             "latin": "mat",
@@ -314,7 +314,7 @@
         "personne": "3p",
         "polarite": "affirmatif",
         "arabe": "ماتو",
-        "latin": "tou",
+        "latin": "matou",
         "parties": [
           {
             "latin": "mat",
@@ -1966,9 +1966,9 @@
         "review_status": "a_relire"
       },
       {
-        "arabe": "ما متّش ب الخوف، ولكن قرّب!",
-        "latin": "ma mettch b l5ouf, walakin 9erreb!",
-        "francais": "Je ne suis pas mort de peur, mais presque !",
+        "arabe": "ما متّش ب الخوف، ولكن قرّبت!",
+        "latin": "ma mettch b l5ouf, walakin 9errebt!",
+        "francais": "Je ne suis pas mort de peur, mais j’ai failli !",
         "audio": null,
         "segments": [
           {
@@ -2029,13 +2029,15 @@
             ]
           },
           {
-            "arabe": "قرّب",
-            "latin": "9erreb",
-            "mot_id": null,
+            "arabe": "قرّبت",
+            "latin": "9errebt",
+            "mot_id": "b2-64-9erreb",
             "nature": "verbe",
-            "glose": "il s’approche, il est sur le point de",
+            "glose": "j’ai failli, j’y étais presque",
             "francais_indices": [
-              8
+              8,
+              9,
+              10
             ]
           }
         ],
@@ -2298,7 +2300,7 @@
       "type": "doda",
       "ref": "sentences.csv:4886"
     },
-    "doute": "La source donne ghanmout, nmout, nmoutou, ymout et kanmout ; les autres formes suivent le modèle de zar. On entend aussi mout pour « il est mort ».",
+    "doute": "La source donne ghanmout, nmout, nmoutou, ymout et kanmout ; les autres formes suivent le modèle de zar.",
     "review_status": "a_relire"
   },
   {
@@ -3981,7 +3983,7 @@
         "arabe": "الوقت كيطير!",
         "latin": "lwe9t kayTir!",
         "francais": "Le temps file !",
-        "audio": "b2-70/ecoute-24.mp3",
+        "audio": "b2-70/ecoute-23.mp3",
         "segments": [
           {
             "arabe": "الوقت",
@@ -4339,43 +4341,56 @@
         "review_status": "a_relire"
       },
       {
-        "arabe": "عمّرك طرتي ل مرّاكش؟",
-        "latin": "3emmrek Terti l merrakech?",
-        "francais": "As-tu déjà volé jusqu’à Marrakech ?",
+        "arabe": "الطيّارة طارت ل مرّاكش.",
+        "latin": "TTiyyara Taret l merrakech.",
+        "francais": "L’avion s’est envolé pour Marrakech.",
         "audio": null,
         "segments": [
           {
-            "arabe": "عمّرك",
-            "latin": "3emmrek",
-            "mot_id": "a2-30-ma3emmri",
-            "nature": "adverbe",
+            "arabe": "الطيّارة",
+            "latin": "TTiyyara",
+            "mot_id": "a1-16-tiyyara",
+            "nature": "nom",
             "parties": [
               {
-                "arabe": "عمّر",
-                "latin": "3emmr",
-                "role": "radical"
+                "arabe": "ال",
+                "latin": "T",
+                "role": "article"
               },
               {
-                "arabe": "ك",
-                "latin": "ek",
-                "nature": "pronom",
-                "role": "pronom"
+                "arabe": "طيّارة",
+                "latin": "Tiyyara",
+                "role": "radical"
               }
             ],
-            "glose": "(as-tu) déjà",
+            "glose": "l’avion",
             "francais_indices": [
               0,
               1
             ]
           },
           {
-            "arabe": "طرتي",
-            "latin": "Terti",
+            "arabe": "طارت",
+            "latin": "Taret",
             "mot_id": "b2-70-tar",
             "nature": "verbe",
-            "glose": "tu as volé",
+            "parties": [
+              {
+                "latin": "Tar",
+                "arabe": "طار",
+                "role": "radical"
+              },
+              {
+                "latin": "et",
+                "arabe": "ت",
+                "role": "suffixe"
+              }
+            ],
+            "glose": "elle s’est envolée",
             "francais_indices": [
-              2
+              2,
+              3,
+              4
             ]
           },
           {
@@ -4385,8 +4400,7 @@
             "nature": "preposition",
             "glose": "à",
             "francais_indices": [
-              3,
-              4
+              5
             ]
           },
           {
@@ -4396,7 +4410,7 @@
             "nature": "nom",
             "glose": "Marrakech",
             "francais_indices": [
-              5
+              6
             ]
           }
         ],
