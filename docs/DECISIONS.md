@@ -631,6 +631,25 @@ Plan accepté par l'utilisateur le 27 décembre 2026.
 | Note culturelle : sécheresse et restrictions d'eau datées, khettaras au passé | faits rédigés de mémoire, sans source consultée |
 | Écoutes 10967 et 2647 retirées | moqueuse ou blessante hors contexte |
 
+## Unités B1 55 et 56
+
+Écrites sans plan préalable, à la demande de l'utilisateur.
+
+| Décision | Raison |
+|---|---|
+| Six notions ajoutées à `content/grammaire.json` : posologie, aller mieux, rapporter une consigne, à quoi ça sert, chaque fois que, tout seul | chaque unité enseigne trois notions |
+| « Il m'a dit que » avec `belli`, et non `bila` | forme déjà enseignée partout ; `bila` évoque l'arabe standard « sans » |
+| Impératif de `bra` (guérir) retiré, avec une note vers `lah ychafik` | on n'ordonne pas de guérir |
+| Note de `3la rri9` sans « ni boire » ; phrase du médecin qui conseille le sel remplacée | aucun conseil de santé risqué à retenir |
+| « Un comprimé toutes les huit heures » à la place de « prends ces comprimés » | quantité claire |
+| `jedda` gardé pour « ma grand-mère » dans les phrases | employé ainsi dans les unités précédentes |
+| `dicharja` classé verbe, « il s'est déchargé » ; pour la tablette, `lbatri 5awya` | DODa l'emploie comme un verbe ; féminin `dicharjat` non attesté |
+| `lach kaynfe3` gardé pour « à quoi ça sert » ; `3layach kaynfe3` et `lach kaySle7` signalés dans la fiche | tous se comprennent, fréquence réelle inconnue |
+| `we9tma` : passé ou forme courte conseillés, forme en `kan-` signalée | DODa atteste les trois |
+| « Programme » n'est pas un mot nouveau | déjà enseigné à l'unité 20 (`prougram`) |
+| `briz` écrit بريز | le latin et l'arabe disent la même chose |
+| Écoutes 1232 et 2986 retirées ; 1483 et 3064 rapprochées du son | texte différent de l'enregistrement |
+
 ## « Mon cahier » par unité
 
 | Décision | Raison |
