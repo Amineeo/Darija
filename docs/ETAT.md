@@ -189,7 +189,7 @@
   - deux défauts corrigés dans l'application, avec tests : une phrase vue la fois d'avant pouvait revenir au bilan ou en révision ; la recherche des phrases sonores d'un mot devenait trop lente ;
   - `npm run parcours` joué en entier sur chacune, l'une après l'autre, puis `npm run parcours:suivi` avec 64 unités : aucun défaut mesuré ; écrans regardés en clair et en sombre ;
   - vu à l'écran : du balisage de rédaction (`{…}`) dans une explication de l'unité 64. Corrigé après les parcours, ainsi que dans les unités 49 (dialogue) et 62 (note d'un verbe) ; `ecrire.py` refuse désormais ce balisage.
-- Unités B2 65 « Convaincre » (21 mots et expressions, verbes `9ne3`, `fekker`) et 66 « Négocier un contrat » (21 mots et expressions, verbes `sina`, `tfaweD`), écrites le 29 décembre 2026, en attente de l'accord de l'utilisateur pour la fusion :
+- Unités B2 65 « Convaincre » (21 mots et expressions, verbes `9ne3`, `fekker`) et 66 « Négocier un contrat » (21 mots et expressions, verbes `sina`, `tfaweD`), écrites et fusionnées le 29 décembre 2026, avec l'accord de l'utilisateur :
   - chacune : 3 fiches, 5 leçons, 55 exercices, dialogue, texte, mise en situation ; 32 et 27 enregistrements réels, comparés à leur texte par transcription automatique ;
   - relues une fois par `relecteur-darija`, puis corrigées ; 14,8 % de mots sans enregistrement (280 sur 1 897) ;
   - `npm run parcours` joué en entier sur chacune, l'une après l'autre, puis `npm run parcours:suivi` avec 66 unités : aucun défaut mesuré ; écrans regardés en clair et en sombre ;
