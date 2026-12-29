@@ -46,12 +46,12 @@ l7sen ; الحسن ; nom ; - ; - ; Lahcen
 yassin ; ياسين ; nom ; - ; - ; Yassine
 moulay_7med ; مولاي حمد ; nom ; b2-69-moulay ; - ; Moulay Hmed
 bla_moutour ; بلا موتور ; expression ; - ; - ; sans moteur
-momtaz ; ممتاز ; adjectif ; momtaz ; - ; excellent
-momtaza ; ممتازة ; adjectif ; momtaz ; momtaz.ممتاز.r+a.ة.s ; excellente
+moumtaz ; ممتاز ; adjectif ; moumtaz ; - ; excellent
+moumtaza ; ممتازة ; adjectif ; moumtaz ; moumtaz.ممتاز.r+a.ة.s ; excellente
 mitali ; مثالي ; adjectif ; mitali ; - ; parfait
 malak ; ملاك ; nom ; malak ; - ; un ange
 kloun ; كلون ; nom ; kloun ; - ; un clown
-lmaganat ; المڭانات ; nom ; a1-06-magana ; - ; les montres
+lmaganat ; المڭانات ; nom ; a2-35-magana ; - ; les montres
 ma_chefti ; ما شفتي ; verbe ; - ; - ; tu n’as vu (avec walou)
 ma_sme3ti ; ما سمعتي ; verbe ; - ; - ; tu n’as entendu (avec walou)
 kat3refni ; كتعرفني ; verbe ; - ; kat3ref.كتعرف.r+ni.ني.o ; tu me connais
@@ -71,7 +71,7 @@ ma_sme3 ; ما سمع ; verbe ; - ; - ; il n’a entendu (avec walou)
 ma_t9elle9ich ; ما تقلّقيش ; verbe ; - ; - ; ne t’inquiète pas, à une femme
 ma_kanD7ekch ; ما كنضحكش ; verbe ; b1-51-d7ek ; - ; je ne plaisante pas
 katle3b ; كتلعب ; verbe ; - ; - ; tu joues
-kankerhek ; كنكرهك ; verbe ; - ; kankerh.كنكره.r+k.ك.o ; je te déteste
+kankerhek ; كنكرهك ; verbe ; - ; kankerh.كنكره.r+ek.ك.o ; je te déteste
 kaD7ek ; كيضحك ; verbe ; b1-51-d7ek ; - ; il rit
 kayD7ek ; كيضحك ; verbe ; b1-51-d7ek ; - ; il rit
 ''')

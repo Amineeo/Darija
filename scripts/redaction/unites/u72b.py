@@ -1,7 +1,7 @@
 from u72a import *
 M=u.mot
 D='sentences.csv:'
-M('momtaz','ممتاز','momtaz','mumtaz,moumtaz,momtaze',['excellent, parfait'],'adjectif',"momtaz! nsiti ssarout! || Excellent !| Tu as oublié| la clé !",D+'4014',note="Sincère ou moqueur : c’est le ton qui décide. Mot soigné, très courant.")
+M('moumtaz','ممتاز','moumtaz','momtaz,mumtaz,moumtaze',['excellent, parfait'],'adjectif',"moumtaz! nsiti ssarout! || Excellent !| Tu as oublié| la clé !",D+'4014',note="Sincère ou moqueur : c’est le ton qui décide. Mot soigné, très courant.")
 M('mitali','مثالي','mitali','mitaly,metali,mitalli',['parfait, idéal'],'adjectif',"hadchi mitali! || C’est| parfait !",D+'958',note="De mital, « exemple ». Sert aussi à se moquer, quand tout va mal.")
 M('malak','ملاك','malak','melak,malaak,mallak',['ange'],'nom',"nta malak! || Tu es| un ange !",D+'9492',note="Un compliment… sauf si l’ange vient de manger ton gâteau.")
 M('y3tina-wjhek','الله يعطينا وجهك','llah y3Tina wejhek','lah y3tina wjhek,allah y3tina wjhek,llah ya3tina wejhek',['quel culot'],'expression',"m3eTTel, w baghi l7elwa? llah_y3Tina_wejhek! || En retard,| et| tu veux| le gâteau ?| Quel culot !",D+'10572',note="Mot à mot : « que Dieu nous donne ton visage ». Avoir du visage, c’est ne pas avoir honte.",registre='familier')

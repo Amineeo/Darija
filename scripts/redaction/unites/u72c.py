@@ -1,10 +1,10 @@
 from u72b import *
 F=u.fiche
-F('ironie',["Être ironique, c’est dire le contraire de ce que l’on pense : momtaz! devant un café froid.","Trois indices : le mot est trop beau (momtaz, malak, tbarkellah), la situation dit l’inverse, la voix traîne un peu.","Pour rassurer après coup : kent ghir kan9echcheb m3ak, « je plaisantais ». Pour vérifier : beSSe77?, « c’est vrai ? »."],
- "momtaz! m3eTTel b sa3tayn! || Parfait !| En retard| de| deux heures !",
+F('ironie',["Être ironique, c’est dire le contraire de ce que l’on pense : moumtaz! devant un café froid.","Trois indices : le mot est trop beau (moumtaz, malak, tbarkellah), la situation dit l’inverse, la voix traîne un peu.","Pour rassurer après coup : kent ghir kan9echcheb m3ak, « je plaisantais ». Pour vérifier : beSSe77?, « c’est vrai ? »."],
+ "moumtaz! m3eTTel b sa3tayn! || Parfait !| En retard| de| deux heures !",
  "Le français fait pareil : « Bravo ! » à celui qui casse un verre. Les mots sont les mêmes, seule la situation change le sens.",[
- "momtaz! m3eTTel b sa3tayn! || Parfait !| En retard| de| deux heures !",
- "momtaz! nsiti ssarout! || Excellent !| Tu as oublié| la clé !",
+ "moumtaz! m3eTTel b sa3tayn! || Parfait !| En retard| de| deux heures !",
+ "moumtaz! nsiti ssarout! || Excellent !| Tu as oublié| la clé !",
  "l9ahwa barda? hadchi mitali! || Le café| est froid ?| C’est| parfait !",
  "kliti l7elwa kamla? nta malak! || Tu as mangé| le gâteau| entier ?| Tu es| un ange !",
  "therres lkas? tbarkellah_3lik! || Il s’est cassé,| le verre ?| Bravo à toi !",
@@ -15,9 +15,9 @@ F('ironie',["Être ironique, c’est dire le contraire de ce que l’on pense : 
  "kay7sab_lik_rasek_dki, a 5ouya? || Tu te crois malin,|1,2 mon frère ?",
  "had lkas 5awi: llah_y3emmerha_dar! || Ce| verre| est vide :| quelle maison généreuse !",
  "ana malak: ma_klit walou! || Moi,| je suis un ange :| je n’ai mangé| rien !"],
- "nta machi momtaz, m3eTTel. || Tu| n’es pas| parfait,| tu es en retard.","Ici, tout est dit : ce n’est plus de l’ironie. L’ironie garde le beau mot et laisse la situation parler : momtaz!",
+ "nta machi moumtaz, m3eTTel. || Tu| n’es pas| parfait,| tu es en retard.","Ici, tout est dit : ce n’est plus de l’ironie. L’ironie garde le beau mot et laisse la situation parler : moumtaz!",
  "Si l’autre ne sourit pas, arrête et explique : l’ironie voyage mal, surtout dans une langue que l’on apprend.",[
- ('vocabulaire',"momtaz! à une personne que tu ne connais pas","Elle te croira sincère, ou vexant. Garde l’ironie pour tes proches."),
+ ('vocabulaire',"moumtaz! à une personne que tu ne connais pas","Elle te croira sincère, ou vexant. Garde l’ironie pour tes proches."),
  ('vocabulaire',"nta kloun, à un inconnu","C’est une insulte. Entre amis, seulement."),
  ('vocabulaire',"kanD7ek 3lik, pour « je plaisante avec toi »","3lik, c’est « je me moque de toi ». Avec : kanD7ek m3ak.")])
 F('faire-semblant',["dir b rasek, mot à mot « fais avec ta tête » : « fais comme si ». Le verbe dir change avec la personne : kaydir b rasou, « il fait semblant ».","Ensuite, une phrase entière, sans « que » : dir b rasek ma chefti walou, « fais comme si tu n’avais rien vu ».","Pour l’interdire : ma dirch b rasek kat3refni, « ne fais pas semblant de me connaître »."],
@@ -62,7 +62,7 @@ F('fausse-question',["Certaines questions n’attendent pas de réponse : wach k
  ('vocabulaire',"lach katlemme7? avec le sourire","Possible entre amis ; sans sourire, la dispute commence.")])
 
 u.dialogue("Deux heures de retard","Dix-neuf heures, au café de Lahcen. Khadija et Adam attendent Yassine depuis dix-sept heures. Il avait promis un gâteau, fait de ses mains. Le voilà, avec un grand sourire et une petite boîte.",[
- "Khadija : momtaz! jiti bekri a yassin! || Excellent !| Tu es venu| tôt,|3,4 Yassine !",
+ "Khadija : moumtaz! jiti bekri a yassin! || Excellent !| Tu es venu| tôt,|3,4 Yassine !",
  "Adam : bekri? walakin houwa m3eTTel b sa3tayn! || Tôt ?| Mais| il| est en retard| de| deux heures !",
  "Lahcen : a adam, 5adija katD7ek. katgoul « bekri », ya3ni « m3eTTel ». ||0,1 Adam,| Khadija| plaisante.| Elle dit| « tôt »,| c’est-à-dire| « en retard ».",
  "Yassine : sme7_liya bezzaf. TToumoubil ma_bghatch t5dem. || Pardon,| vraiment.| La voiture| n’a pas voulu| marcher.",
@@ -81,13 +81,13 @@ u.dialogue("Deux heures de retard","Dix-neuf heures, au café de Lahcen. Khadija
  "Yassine : Safi, baraka_3liya! iyeh, chritha… lbare7. || Ça suffit,| j’ai ma dose !| Oui,| je l’ai acheté…| hier.",
  "Lahcen : lbare7? mcha_fiha! || Hier ?| Il est fichu !",
  "Khadija : chouf_ljanib_lmouchri9: kayn atay, w atay s5oun. || Vois le bon côté des choses :| il y a| du thé,| et| le thé| est chaud.",
- "Adam : a yassin, had l7elwa… momtaza! ||0,1 Yassine,| ce| gâteau…| est excellent !"],[
+ "Adam : a yassin, had l7elwa… moumtaza! ||0,1 Yassine,| ce| gâteau…| est excellent !"],[
  ("Que veut dire Khadija avec « jiti bekri » ?",["Yassine est vraiment en avance","Yassine a deux heures de retard","Yassine doit repartir tôt"],1,"walakin houwa m3eTTel b sa3tayn!"),
  ("Qui a fait le gâteau ?",["Yassine, de ses mains","Lahcen","Un magasin"],2,"iyeh, chritha… lbare7."),
- ("Que pense vraiment Adam du gâteau, à la fin ?",["Il est mauvais, et Adam apprend l’ironie","Il est délicieux","Il ne l’a pas vu"],0,"a yassin, had l7elwa… momtaza!")])
+ ("Que pense vraiment Adam du gâteau, à la fin ?",["Il est mauvais, et Adam apprend l’ironie","Il est délicieux","Il ne l’a pas vu"],0,"a yassin, had l7elwa… moumtaza!")])
 u.texte("Le petit guide d’Adam",[
  "lyoum, adam kteb f ddefter dyalou lkelmat dyal 5adija. || Aujourd’hui,| Adam| a écrit| dans|5 son |4cahier| les mots| de| Khadija.",
- "« momtaz! » ya3ni: hadchi 5ayb bezzaf. || « Excellent ! »| veut dire :| c’est|4 très |3mauvais.",
+ "« moumtaz! » ya3ni: hadchi 5ayb bezzaf. || « Excellent ! »| veut dire :| c’est|4 très |3mauvais.",
  "« nta malak! » ya3ni: derti chi 7aja 5ayba. || « Tu es| un ange ! »| veut dire :| tu as fait| quelque| chose| de mal.",
  "« llah_y3emmerha_dar! » hna adam ma_fhemch: wach beSSe77, wella DDe7k? || « Quelle maison généreuse ! »| Là,| Adam| n’a pas compris :| est-ce que| c’est vrai,| ou| de l’humour ?",
  "sewwel moulay_7med. moulay_7med gal lih: chouf lwejh, machi ghir lkelma! || Il a demandé à| Moulay Hmed.| Moulay Hmed|3,4 lui a dit :| regarde| le visage,|7,8 pas seulement| le mot !",
@@ -96,12 +96,12 @@ u.texte("Le petit guide d’Adam",[
  ("Quel est le conseil de Moulay Hmed ?",["Écrire chaque mot","Regarder le visage","Ne jamais plaisanter"],1,"chouf lwejh, machi ghir lkelma!"),
  ("Que ne sait-on pas, à la fin ?",["Si Khadija est vexée","Si Lahcen a compris","Si Adam plaisante"],2,"7tta wa7ed ma 3ref wach kayD7ek.")])
 u.situation("Le couscous de Yassine","Yassine t’invite à dîner. Il a cuisiné trois heures. Tu goûtes : c’est très, très salé. Il te regarde, plein d’espoir. Taquine-le sans le vexer.","Yassine",[
- ('debut',"Teyyebt sseksou b yeddi! kif jak? ||0 J’ai cuisiné|1 le couscous|2,3 de mes mains !| Comment| tu le trouves ?",[("momtaz! 3endek_f_yeddik! || Excellent !| Tu as des doigts de fée !",'ironie'),("5ayb bezzaf. nta kloun! ||0,1 Très mauvais.| Tu es| un clown !",'vexe')],None),
+ ('debut',"Teyyebt sseksou b yeddi! kif jak? ||0 J’ai cuisiné|1 le couscous|2,3 de mes mains !| Comment| tu le trouves ?",[("moumtaz! 3endek_f_yeddik! || Excellent !| Tu as des doigts de fée !",'ironie'),("5ayb bezzaf. nta kloun! ||0,1 Très mauvais.| Tu es| un clown !",'vexe')],None),
  ('ironie',"wach beSSe77, wella katD7ek_3liya? || C’est| vrai,| ou| tu te moques de moi ?",[("ghir kan9echcheb m3ak! sseksou male7 chwiya. ||1 Je plaisante |0seulement| avec toi !| Le couscous| est salé,| un peu.",'aveu'),("kay7sab_lik_rasek_dki? llah_y3Tina_wejhek! || Tu te crois malin ?| Quel culot !",'fin-froid')],None),
  ('vexe',"Safi, baraka_3liya! koul f ddarek! || Ça suffit,| j’ai ma dose !| Mange|3,4 chez toi !",[("sme7_liya! kent ghir kan9echcheb m3ak! || Pardon !|1,3 Je plaisantais |2seulement| avec toi !",'aveu'),("rbeT_sslougiyya: nta ma_kat3refch{tu_ne_sais_pas} tTeyyeb! || Arrête tes mensonges :| toi,| tu ne sais pas| cuisiner !",'fin-froid')],None),
  ('aveu',"SSara7a… dert lmel7a jouj merrat. || Franchement…| j’ai mis| le sel| deux| fois.",[("chouf_ljanib_lmouchri9: lma bared! || Vois le bon côté des choses :| l’eau| est fraîche !",'fin-ami'),("daba_tezyan! yallah nzidou lma! || Ça va s’arranger !| Allez,| ajoutons| de l’eau !",'fin-eau')],None),
  ('fin-ami',"nta malak! yallah, ch7al bghiti dyal lma? || Tu es| un ange !| Allez,| combien|4 veux-tu|5 de |6d’eau ?",[],('reussie',"Yassine rit, toi aussi. Tu bois deux litres d’eau, et tu reprends même un peu de couscous.")),
- ('fin-eau',"momtaz! daba 3endna l7rira! || Excellent !| Maintenant,| nous avons| de la soupe !",[],('reussie',"Le couscous est devenu une soupe. Yassine jure que c’était prévu.")),
+ ('fin-eau',"moumtaz! daba 3endna l7rira! || Excellent !| Maintenant,| nous avons| de la soupe !",[],('reussie',"Le couscous est devenu une soupe. Yassine jure que c’était prévu.")),
  ('fin-froid',"lbab hna, bslama. || La porte| est ici,| au revoir.",[],('maladroite',"La pique était de trop. Rassure d’abord : kent ghir kan9echcheb m3ak."))])
 u.unite([('Khadija',"elle dit le contraire de ce qu’elle pense"),('Yassine',"deux heures de retard et un gâteau suspect"),('Lahcen',"il traduit l’ironie, et en ajoute"),('Adam',"il prend tout au mot, puis il apprend"),('Moulay Hmed',"il regarde les visages")],"Se taquiner sans se blesser",
  "Au Maroc, comme ailleurs, on se taquine beaucoup entre amis, entre cousins, avec le commerçant du coin. Le ton, le regard et le sourire disent si la phrase est sérieuse. La même formule de politesse peut être un vrai merci ou une petite pique. Avec un inconnu, une personne âgée ou au travail, mieux vaut s’en tenir au sens premier. Si tu as un doute, demande en souriant : wach beSSe77?")
