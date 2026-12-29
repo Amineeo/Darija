@@ -10,7 +10,7 @@ F('faire-reparer',["Confier quelque chose à quelqu’un : 3Tit, « j’ai donn�
  "nadia 3Tat lpikala l karim ySle7ha. || Nadia| a donné| le vélo| à| Karim| pour qu’il le répare.",
  "fin n9der nSle7 had lpisi? || Où| puis-je| faire réparer| cet| ordinateur ?",
  "3Tih l lm3ellem y9addou lik. || Donne-le| au|2 réparateur|3 pour qu’il |4te |3l’arrange.",
- "had lkoursi machi 5aser, y9der ytSle7. || Cette| chaise| n’est pas| cassée,| elle peut| être réparée.",
+ "had lkoursi mherres, walakin y9der ytSle7. || Cette| chaise| est cassée,| mais| elle peut| être réparée.",
  "bghit nSle7 lmagana dyal jeddi. || Je veux| faire réparer| la montre| de| mon grand-père.",
  "ch7al 3Titih bach ySle7 lik TToumoubil? || Combien| lui as-tu donné| pour|3 réparer|4 ta |5voiture ?",
  "TToumoubil tSawbat, ma_t5afch! || La voiture| est réparée,| n’aie pas peur !",
@@ -22,7 +22,7 @@ F('faire-reparer',["Confier quelque chose à quelqu’un : 3Tit, « j’ai donn�
  ('vocabulaire',"dert Sle7 lpisi, mot à mot « j’ai fait réparer »","On ne traduit pas « faire » par dar : 3Tit lpisi l 7mida ySle7ou.")])
 F('ne-veut-pas',["Pour une machine qui refuse de marcher : ma bghach, « il ne veut pas », puis la forme courte. lmouTour ma bghach ydimari, « la moto ne veut pas démarrer ».","On accorde avec la chose : ma bghach (il), ma bghatch (elle), ma bghawch (ils). TToumoubil ma bghatch tdimari.","Pour dire qu’il y a un défaut : fih ou fiha, puis chi. fiha chi mouchkil, « elle a un problème »."],
  "lmouTour ma_bghach ydimari. || La moto| ne veut pas| démarrer.",
- "Comme en français : « la porte ne veut pas s’ouvrir ». La darija le dit d’une machine aussi souvent que d’une personne.",[
+ "Comme en français : « la porte ne veut pas s’ouvrir ». La darija le dit aussi d’une machine.",[
  "lmouTour ma_bghach ydimari. || La moto| ne veut pas| démarrer.",
  "TToumoubil ma_bghatch tdimari f SSba7. || La voiture| ne veut pas| démarrer| le| matin.",
  "lbab ma_bghach yt7ell. || La porte| ne veut pas| s’ouvrir.",
@@ -30,7 +30,7 @@ F('ne-veut-pas',["Pour une machine qui refuse de marcher : ma bghach, « il ne v
  "jbedt l5iT, walakin rridou ma_bghach yt7errek. || J’ai tiré| le fil,| mais| le rideau| ne veut pas| bouger.",
  "TToumoubil fiha chi mouchkil. || La voiture| a| un| problème.",
  "llSa9 ma_bghach ychedd f zzaj. || La colle| ne veut pas| tenir| sur| le verre.",
- "l2ajhiza ma_bghawch y5edmou. || Les appareils| ne veulent pas| marcher.",
+ "ttilifounat ma_bghawch y5edmou. || Les téléphones| ne veulent pas| marcher.",
  "had lbouTouna ma_bghatch te5dem. || Ce| bouton| ne veut pas| marcher.",
  "ma_3reftch malou, fih chi Sda3. || Je ne sais pas| ce qu’il a,| il fait| un| bruit.",
  "karim ma_bghach ybeddel lmouTour. || Karim| ne veut pas| changer| la moto.",
@@ -40,7 +40,7 @@ F('ne-veut-pas',["Pour une machine qui refuse de marcher : ma bghach, « il ne v
  ('accord',"lbab ma bghatch yt7ell","lbab est masculin : ma bghach."),
  ('temps',"ma bghach kaydimari","Après ma bghach, la forme courte : ma bghach ydimari."),
  ('negation',"ma bgha ydimari","La négation entoure le verbe : ma bghach.")])
-F('ch7al-5ass-bach',["Demander le prix d’un travail : ch7al 5aSS d lflous bach…, puis la forme courte. Le plus court : bch7al l2iSla7? « combien la réparation ? »","Demander le temps : ch7al 5aSSek d lwe9t bach tSle7ha? « combien de temps te faut-il pour la réparer ? »","Répondre : 5aSSni simana, « il me faut une semaine » ; 5aSSha youmayn, « il lui faut deux jours »."],
+F('ch7al-5ass-bach',["Demander le prix d’un travail : ch7al 5aSS d lflous bach…, puis la forme courte. Le plus court : bch7al l2iSla7? « c’est combien, la réparation ? » (l2iSla7 est un peu soigné)","Demander le temps : ch7al 5aSSek d lwe9t bach tSle7ha? « combien de temps te faut-il pour la réparer ? »","Répondre : 5aSSni simana, « il me faut une semaine » ; 5aSSha youmayn, « il lui faut deux jours »."],
  "ch7al 5aSSek d lwe9t bach tSle7ha? || Combien| te faut-il| de| temps| pour| la réparer ?",
  "Le français dit « il me faut ». En darija, 5aSS prend la terminaison de la personne : 5aSSni, 5aSSek, 5aSShoum.",[
  "ch7al 5aSS d lflous bach tSayeb TToumoubil? || Combien| faut-il| d’|3 argent| pour| réparer| la voiture ?",
@@ -48,20 +48,20 @@ F('ch7al-5ass-bach',["Demander le prix d’un travail : ch7al 5aSS d lflous bach
  "5aSSni simana bach nSle7 lmouTour. || Il me faut| une semaine| pour| réparer| la moto.",
  "ch7al 5aSSni d ddrahem bach nbeddel zzaj? || Combien| me faut-il| de| dirhams| pour| changer| la vitre ?",
  "TToumoubil 5aSSha youmayn, machi kter. || La voiture,| il lui faut| deux jours,| pas| plus.",
- "bch7al l2iSla7, 3afak? || Combien| la réparation,| s’il te plaît ?",
+ "bch7al l2iSla7, 3afak? || C’est combien,| la réparation,| s’il te plaît ?",
  "5aSSna ghir 3echra d d9aye9 bach n9addouh. ||0 Il nous faut |1juste| dix|3,4 minutes| pour| l’arranger.",
  "ch7al 5aSShoum d lwe9t bach yjibou l9iTa3? || Combien| leur faut-il| de| temps| pour| apporter| les pièces ?",
  "wach ghir simana, wella kter? || Est-ce que| c’est juste| une semaine,| ou| plus ?",
  "5aSSou mesmar w lSa9, Safi. || Il lui faut| un clou| et| de la colle,| c’est tout.",
  "ila kan ghali bach ttSle7, ghadi_nchri we7da jdida. || Si| c’est| cher| de|4 la faire réparer,| j’en achèterai| une| neuve.",
- "goul liya ch7al, 3ad Sle7ha. ||0,1 Dis-moi| combien,| et seulement après| répare-la."],
+ "goul liya ch7al, 3ad{et_seulement_après#adverbe} Sle7ha. ||0,1 Dis-moi| combien,| et seulement après| répare-la."],
  "ch7al 5aSSek bach katSle7ha? || Combien| te faut-il| pour| la réparer ?","Après bach, la forme courte : bach tSle7ha.",
  "Demande le prix avant de laisser l’objet : goul liya ch7al, 3ad Sle7ha.",[
  ('temps',"bach kanSle7","Après bach, la forme courte : bach nSle7."),
  ('personne',"ch7al 5aSSni ?, pour « combien te faut-il ? »","« Te » : 5aSSek. 5aSSni veut dire « il me faut »."),
  ('ordre',"ch7al d lwe9t bach 5aSSek tSle7ha","5aSSek vient avant bach : ch7al 5aSSek d lwe9t bach tSle7ha.")])
 u.dialogue("La moto de L7ajja Zahra","À Essaouira, dans l’atelier de Hmida, le réparateur. Adam arrive en poussant une vieille moto rouge.",[
- "Adam : salam, a lm3ellem. had lmouTour ma_bghach ydimari. || Bonjour,|1,2 patron.| Cette| moto| ne veut pas| démarrer.",
+ "Adam : salam, a lm3ellem. had lmouTour kan 5eddam, w daba ma_bghach ydimari. || Bonjour,|1,2 patron.| Cette| moto|5,6 marchait,| et| maintenant,| elle ne veut pas| démarrer.",
  "Hmida : mer7ba! dyalek had lmouTour? || Bienvenue !| Elle est à toi,| cette| moto ?",
  "Adam : la, dyal l7ajja zahra. 3Tatou liya bach ytSle7. || Non,| elle est à|2,3 L7ajja Zahra.|5 Elle me |4l’a donnée| pour| la faire réparer.",
  "Hmida : ewa, nchoufou… lmouTour s5en, rrwiDa m3ewwja, w fih chi Sda3. || Bon,| voyons ça…| Le moteur| a chauffé,| la roue| est tordue,| et| il fait| un| bruit.",
@@ -75,12 +75,12 @@ u.dialogue("La moto de L7ajja Zahra","À Essaouira, dans l’atelier de Hmida, l
  "Hmida : a l7ajja, lmouTour dyalek 3eyyan. 5aSSou l2iSla7. ||0,1 L7ajja,|3 votre |2moto| est fatiguée.| Il lui faut| une réparation.",
  "L7ajja Zahra : 3eyyan?! 7ell dak SSendou9. 3Tini tournouvis. || Fatiguée ?!| Ouvre| cette| caisse.| Donne-moi| un tournevis.",
  "Adam : a l7ajja, reddi_balek, ghadi_t7er9i yeddek! ||0,1 L7ajja,| attention,|3 vous allez |4vous |3brûler |4la main !",
- "L7ajja Zahra : serbi, a weldi, hezz m3aya hna. jbed had l5iT… w daba, Dreba we7da! || Dépêche-toi,|1,2 mon petit,| soulève| avec moi| ici.| Tire| ce| fil…| Et| maintenant,| un coup,| un seul !",
+ "L7ajja Zahra : serbi, a weldi, hezz m3aya hna. jbed{tire#verbe} had l5iT… w daba, Dreba we7da! || Dépêche-toi,|1,2 mon petit,| soulève| avec moi| ici.| Tire| ce| fil…| Et| maintenant,| un coup,| un seul !",
  "Hmida : a l7ajja! ma_tDerbich lmouTour! ||0,1 L7ajja !| Ne frappez pas| le moteur !",
  "L7ajja Zahra : dimari, a adam! || Démarre,|1,2 Adam !",
  "Adam : 5eddam! hadi mou3jiza! || Ça marche !| C’est| un miracle !",
  "L7ajja Zahra : machi mou3jiza. hada mouTour 9dim: ila ma_bghach yfhem, Derbou! || Ce n’est pas| un miracle.| C’est|4 une vieille |3moto :|5 si| elle ne veut pas| comprendre,| frappe-la !",
- "Hmida : a l7ajja… wach ma_bghitich te5dmi m3aya? ||0,1 L7ajja…|2 Vous ne |3voulez pas| travailler| avec moi ?"],[
+ "Hmida : a l7ajja… wach ma_bghitich t5edmi m3aya? ||0,1 L7ajja…|2 Vous ne |3voulez pas| travailler| avec moi ?"],[
  ("Pourquoi Adam est-il chez Hmida ?",["Il veut acheter une moto","La moto de L7ajja Zahra ne démarre pas","Il a perdu une roue"],1,"had lmouTour ma bghach ydimari."),
  ("Combien de temps demande Hmida ?",["Une semaine, ou deux","Une heure","Trois jours"],0,"simana. wella jouj. nchallah."),
  ("Qui fait démarrer la moto ?",["Hmida, avec des pièces neuves","Adam, tout seul","L7ajja Zahra, avec un tournevis et un coup"],2,"3Tini tournouvis… w daba, Dreba we7da!")])
@@ -88,19 +88,19 @@ u.texte("La chaise de Karim",[
  "lkoursi dyal karim therres. nadia galt lih: « ddih l lm3ellem ySle7ou! » ||1 La |0chaise|1 de| Karim| s’est cassée.| Nadia|5,6 lui a dit :| « Emmène-la| chez|9 le réparateur| pour qu’il la répare ! »",
  "karim D7ek: « lach? ana n9der nSle7ou bou7di! » || Karim| a ri :| « Pour quoi faire ?| Moi,| je peux| la réparer| tout seul ! »",
  "jbed mesmar men SSendou9, w Dreb Seb3ou. || Il a sorti| un clou| de| la caisse,| et| il s’est tapé| le doigt.",
- "men_be3d, dar llSa9 f lkoursi, w gles 3lih bach ychouf wach kaychedd. || Ensuite,| il a mis| de la colle| sur| la chaise,| et| il s’est assis| dessus| pour| voir| si| elle tenait.",
- "llSa9 mezyan bezzaf: chedd mezyan… walakin f serwalou! || La colle| est|2 très |1bonne :|3,4 elle a bien tenu…| mais| à| son pantalon !",
- "bgha ynouD, walakin lkoursi naD m3ah. || Il a voulu| se lever,| mais| la chaise| s’est levée| avec lui.",
- "nadia 3eyyTat l lm3ellem: « serbi, 3afak! 3endi hna wa7ed rrajel lSe9 m3a koursi! » || Nadia| a appelé|2 le |3réparateur :| « Dépêche-toi,| s’il te plaît !| J’ai| ici|8 un |9homme| collé| à| une chaise ! »",
+ "men_be3d, dar{il_a_mis#verbe@a1-01-dar} llSa9 f lkoursi, w gles{il_s’est_assis} 3lih{dessus} bach ychouf wach kaychedd{il_tient}. || Ensuite,| il a mis| de la colle| sur| la chaise,| et| il s’est assis| dessus| pour| voir| si| elle tenait.",
+ "llSa9 mezyan{bon#adjectif} bezzaf: chedd{il_a_tenu} mezyan… walakin f serwalou! || La colle| est|2 très |1bonne :|3,4 elle a bien tenu…| mais| à| son pantalon !",
+ "bgha{il_a_voulu} ynouD, walakin lkoursi naD m3ah. || Il a voulu| se lever,| mais| la chaise| s’est levée| avec lui.",
+ "nadia 3eyyTat l lm3ellem: « serbi, 3afak! 3endi hna wa7ed rrajel laSe9 m3a koursi! » || Nadia| a appelé|2 le |3réparateur :| « Dépêche-toi,| s’il te plaît !| J’ai| ici|8 un |9homme| collé| à| une chaise ! »",
  "w lm3ellem sewwelha: « chkoun bghiti nSle7 lik llewwel, rrajel wella lkoursi? » || Et| le réparateur| lui a demandé :| « Lequel| veux-tu| que je |6te |5répare|7 en premier,| l’homme| ou| la chaise ? »"],[
  ("Que veut faire Karim ?",["Acheter une chaise neuve","Réparer la chaise tout seul","Emmener la chaise à l’atelier"],1,"ana n9der nSle7ou bou7di!"),
  ("Que se passe-t-il avec la colle ?",["Elle ne tient pas","Elle est trop chère","Karim reste collé à la chaise"],2,"walakin f serwalou!"),
  ("Que demande le réparateur ?",["Qui il doit réparer en premier","Le prix de la chaise","L’adresse de Nadia"],0,"chkoun bghiti nSle7 lik llewwel?")])
 u.situation("Chez le réparateur","Ton ordinateur ne s’allume plus. Explique la panne, demande le prix et le temps nécessaire, puis décide.","Le réparateur",[
  ('debut',"mer7ba! chnou lmouchkil? || Bienvenue !| Quel est| le problème ?",[("had lpisi ma_bghach ych3el. || Cet| ordinateur| ne veut pas| s’allumer.",'examen'),("lpisi 5aser. Sle7ou! || L’ordinateur| est en panne.| Répare-le !",'precise')],None),
- ('precise',"wa5a, walakin chnou fih? kaych3el wella la? || D’accord,| mais| qu’est-ce| qu’il a ?| Il s’allume| ou| non ?",[("la, ma_bghach ych3el, w fih chi Sda3. || Non,| il ne veut pas| s’allumer,| et| il fait| un| bruit.",'examen'),("ma_3reftch. || Je ne sais pas.",'fin-courte')],None),
+ ('precise',"wa5a, walakin chnou fih? kaych3el wella la? || D’accord,| mais| qu’est-ce| qu’il a ?| Il s’allume| ou| non ?",[("la, ma_bghach ych3el, w fih chi Sda3. || Non,| il ne veut pas| s’allumer,| et| il fait| un| bruit.",'examen'),("ma_3reftch. Safi, ghadi_nrje3 men_be3d. || Je ne sais pas.| Tant pis,| je reviendrai| plus tard.",'fin-courte')],None),
  ('examen',"ah, 5aSSna nbeddlou l9iTa3. bghiti nSle7ou lik? || Ah,| il nous faut| changer| les pièces.| Tu veux|5 que je |6te |5le répare ?",[("ch7al 5aSS d lflous bach ytSle7? || Combien| faut-il| d’|3 argent| pour| le faire réparer ?",'prix'),("iyeh, Sle7ou! || Oui,| répare-le !",'surprise')],None),
- ('surprise',"wa5a. walakin redd_balek, l2iSla7 b alf derhem. || D’accord.| Mais| attention,| la réparation| est à| mille| dirhams.",[("bezzaf! goul liya ch7al lwe9t, 3ad nchouf. || C’est trop !|1,2 Dis-moi| combien de|4 temps,| et ensuite| je verrai.",'temps'),("3endek_l7e99, Safi. || Tu as raison,| d’accord.",'fin-courte')],None),
+ ('surprise',"wa5a. walakin redd_balek, l2iSla7 b alf derhem. || D’accord.| Mais| attention,| la réparation| est à| mille| dirhams.",[("bezzaf! goul liya ch7al 5aSSek d lwe9t, 3ad{et_seulement_après#adverbe} nchouf. || C’est trop !|1,2 Dis-moi| combien| il te faut| de| temps,| et ensuite| je verrai.",'temps'),("la, bezzaf 3liya. Safi, choukran. || Non,| c’est trop| pour moi.| Tant pis,| merci.",'fin-courte')],None),
  ('prix',"ghadi_nSle7ou lik b 5ems_mya derhem. ||0 Je vais |1te |0le réparer|2 pour| cinq cents| dirhams.",[("w ch7al 5aSSek d lwe9t bach tSle7ou? || Et| combien| te faut-il| de| temps| pour| le réparer ?",'temps'),("ghali! ghadi_nchri wa7ed jdid. || C’est cher !| Je vais en acheter| un| neuf.",'fin-courte')],None),
  ('temps',"5aSSni youmayn. nhar l5mis ykoun wajed. || Il me faut| deux jours.|2,3 Jeudi,| il sera| prêt.",[("mezyan. ghadi_nrje3 nhar l5mis, choukran! || Bien.| Je reviendrai|2,3 jeudi,| merci !",'fin-ok'),("wa5a, 3eyyeT liya melli ykoun wajed. || D’accord,|1,2 appelle-moi| quand| il sera| prêt.",'fin-ok')],None),
  ('fin-ok',"mer7ba_bik! w ma_t5afch, ghadi_yrje3 mriggel! || Avec plaisir !| Et| n’aie pas peur,| il va revenir| nickel !",[],('reussie',"Tu as décrit la panne, demandé le prix et le temps, et tu sais quand revenir. Rien ne te surprendra.")),

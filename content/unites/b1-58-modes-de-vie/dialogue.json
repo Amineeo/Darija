@@ -298,9 +298,9 @@
       "personnage": "Adam"
     },
     {
-      "arabe": "بصّح، فرنسا غنية. و عندهم الحرّية!",
-      "latin": "bSSe7, fransa ghaniya. w 3endhoum l7ourriya!",
-      "francais": "C’est vrai, la France est riche. Et ils ont la liberté !",
+      "arabe": "بصّح، فرنسا غنية. و تما، غادي نكون بوحدي: الحرّية!",
+      "latin": "bSSe7, fransa ghaniya. w temma, ghadi nkoun bou7di: l7ourriya!",
+      "francais": "C’est vrai, la France est riche. Et là-bas, je serai tout seul : la liberté !",
       "audio": null,
       "segments": [
         {
@@ -360,28 +360,48 @@
           ]
         },
         {
-          "arabe": "عندهم",
-          "latin": "3endhoum",
-          "mot_id": "a2-25-3endna",
-          "nature": "preposition",
+          "arabe": "تما",
+          "latin": "temma",
+          "mot_id": "a1-05-temma",
+          "nature": "adverbe",
+          "glose": "là-bas",
+          "francais_indices": [
+            8
+          ]
+        },
+        {
+          "arabe": "غادي نكون",
+          "latin": "ghadi nkoun",
+          "mot_id": "a1-02-kan",
+          "nature": "verbe",
+          "glose": "je serai",
+          "francais_indices": [
+            9,
+            10
+          ]
+        },
+        {
+          "arabe": "بوحدي",
+          "latin": "bou7di",
+          "mot_id": "a2-18-bou7di",
+          "nature": "adverbe",
           "parties": [
             {
-              "arabe": "عند",
-              "latin": "3end",
-              "nature": "preposition",
-              "role": "preposition"
+              "arabe": "بوحد",
+              "latin": "bou7d",
+              "role": "radical"
             },
             {
-              "arabe": "هم",
-              "latin": "houm",
+              "arabe": "ي",
+              "latin": "i",
               "nature": "pronom",
               "role": "pronom"
             }
           ],
-          "glose": "chez eux ; ils ont",
+          "glose": "tout seul, avec « je »",
           "francais_indices": [
-            8,
-            9
+            11,
+            12
           ]
         },
         {
@@ -404,8 +424,8 @@
           ],
           "glose": "la liberté",
           "francais_indices": [
-            10,
-            11
+            13,
+            14
           ]
         }
       ],
@@ -419,9 +439,9 @@
       "personnage": "Reda"
     },
     {
-      "arabe": "أه، كاينين اللاڤونطاجات. ولكن حتى المشاكل!",
-      "latin": "ah, kaynin llavantajat. walakin 7tta lmachakil!",
-      "francais": "Oui, il y a les avantages. Mais aussi les problèmes !",
+      "arabe": "أه، كاينين لاڤونطاجات. ولكن حتى المشاكل!",
+      "latin": "ah, kaynin lavantajat. walakin 7tta lmachakil!",
+      "francais": "Oui, il y a des avantages. Mais aussi des problèmes !",
       "audio": null,
       "segments": [
         {
@@ -438,8 +458,8 @@
           "arabe": "كاينين",
           "latin": "kaynin",
           "mot_id": "a1-07-kayn",
-          "nature": "expression",
-          "glose": "il y a, au pluriel ; ici : sont",
+          "nature": "verbe",
+          "glose": "il y a",
           "francais_indices": [
             1,
             2,
@@ -447,17 +467,11 @@
           ]
         },
         {
-          "arabe": "اللاڤونطاجات",
-          "latin": "llavantajat",
+          "arabe": "لاڤونطاجات",
+          "latin": "lavantajat",
           "mot_id": "b1-58-lavantaj",
           "nature": "nom",
           "parties": [
-            {
-              "latin": "l",
-              "arabe": "ال",
-              "role": "article",
-              "nature": "article"
-            },
             {
               "latin": "lavantaj",
               "arabe": "لاڤونطاج",
@@ -657,9 +671,9 @@
       "personnage": "Reda"
     },
     {
-      "arabe": "شحال من حاجة ساهلة، بصّح. ولكن الناس ديما كيزربو.",
-      "latin": "ch7al men 7aja sahla, bSSe7. walakin nnas dima kayzerbou.",
-      "francais": "Beaucoup de choses sont faciles, c’est vrai. Mais les gens se pressent tout le temps.",
+      "arabe": "شحال من حاجة ساهلة، بصّح. ولكن الناس تما كيزربو كتر.",
+      "latin": "ch7al men 7aja sahla, bSSe7. walakin nnas temma kayzerbou kter.",
+      "francais": "Beaucoup de choses sont faciles, c’est vrai. Mais les gens là-bas se pressent davantage.",
       "audio": null,
       "segments": [
         {
@@ -767,15 +781,13 @@
           ]
         },
         {
-          "arabe": "ديما",
-          "latin": "dima",
-          "mot_id": "a1-02-dima",
+          "arabe": "تما",
+          "latin": "temma",
+          "mot_id": "a1-05-temma",
           "nature": "adverbe",
-          "glose": "tout le temps",
+          "glose": "là-bas",
           "francais_indices": [
-            13,
-            14,
-            15
+            11
           ]
         },
         {
@@ -802,8 +814,18 @@
           ],
           "glose": "ils se pressent",
           "francais_indices": [
-            11,
-            12
+            12,
+            13
+          ]
+        },
+        {
+          "arabe": "كتر",
+          "latin": "kter",
+          "mot_id": "a1-15-kter",
+          "nature": "adverbe",
+          "glose": "plus, davantage",
+          "francais_indices": [
+            14
           ]
         }
       ],
@@ -817,9 +839,9 @@
       "personnage": "Adam"
     },
     {
-      "arabe": "و النقل؟ بسهولة، ياك؟",
-      "latin": "w nna9l? b souhoula, yak?",
-      "francais": "Et les transports ? Facilement, non ?",
+      "arabe": "و النقل؟ كتمشي ل الخدمة بسهولة، ياك؟",
+      "latin": "w nna9l? katmchi l l5edma b souhoula, yak?",
+      "francais": "Et les transports ? On va au travail facilement, non ?",
       "audio": null,
       "segments": [
         {
@@ -857,13 +879,68 @@
           ]
         },
         {
+          "arabe": "كتمشي",
+          "latin": "katmchi",
+          "mot_id": "a1-05-mcha",
+          "nature": "verbe",
+          "parties": [
+            {
+              "arabe": "كت",
+              "latin": "kat",
+              "role": "prefixe"
+            },
+            {
+              "arabe": "مشي",
+              "latin": "mchi",
+              "role": "radical"
+            }
+          ],
+          "glose": "tu vas",
+          "francais_indices": [
+            3,
+            4
+          ]
+        },
+        {
+          "arabe": "ل",
+          "latin": "l",
+          "mot_id": null,
+          "nature": "preposition",
+          "glose": "à",
+          "francais_indices": [
+            5
+          ]
+        },
+        {
+          "arabe": "الخدمة",
+          "latin": "l5edma",
+          "mot_id": null,
+          "nature": "nom",
+          "parties": [
+            {
+              "arabe": "ال",
+              "latin": "l",
+              "role": "article"
+            },
+            {
+              "arabe": "خدمة",
+              "latin": "5edma",
+              "role": "radical"
+            }
+          ],
+          "glose": "le travail",
+          "francais_indices": [
+            6
+          ]
+        },
+        {
           "arabe": "بسهولة",
           "latin": "b souhoula",
           "mot_id": "b1-58-b-souhoula",
           "nature": "adverbe",
           "glose": "facilement",
           "francais_indices": [
-            3
+            7
           ]
         },
         {
@@ -873,7 +950,7 @@
           "nature": "expression",
           "glose": "n’est-ce pas",
           "francais_indices": [
-            4
+            8
           ]
         }
       ],
@@ -2114,9 +2191,9 @@
       "personnage": "Reda"
     },
     {
-      "arabe": "تما، اللي كيركب كيڭول « بونجور »، و كيسكت. أمّا هنا، كيعاود ليا حياتو كاملة!",
-      "latin": "temma, lli kayrkeb kaygoul « bounjour », w kaysket. amma hna, kay3awed liya 7yatou kamla!",
-      "francais": "Là-bas, celui qui monte dit « bonjour », et se tait. Mais ici, il me raconte sa vie entière !",
+      "arabe": "تما، اللي كيركب كيڭول « بونجور »، و كيسكت. أمّا هنا، اللي ڭلس حداك، كيعاود ليك حياتو كاملة!",
+      "latin": "temma, lli kayrkeb kaygoul « bounjour », w kaysket. amma hna, lli gles 7dak, kay3awed lik 7yatou kamla!",
+      "francais": "Là-bas, celui qui monte dit « bonjour », et se tait. Mais ici, celui qui s’assoit à côté de toi te raconte sa vie entière !",
       "audio": null,
       "segments": [
         {
@@ -2224,6 +2301,62 @@
           ]
         },
         {
+          "arabe": "اللي",
+          "latin": "lli",
+          "mot_id": null,
+          "nature": "connecteur",
+          "glose": "qui, que",
+          "francais_indices": [
+            11,
+            12
+          ]
+        },
+        {
+          "arabe": "ڭلس",
+          "latin": "gles",
+          "mot_id": "a2-18-gles",
+          "nature": "verbe",
+          "parties": [
+            {
+              "arabe": "ڭلس",
+              "latin": "gles",
+              "role": "radical"
+            }
+          ],
+          "glose": "s’asseoir, ordre",
+          "francais_indices": [
+            13,
+            14
+          ]
+        },
+        {
+          "arabe": "حداك",
+          "latin": "7dak",
+          "mot_id": "a2-22-7daya",
+          "nature": "preposition",
+          "parties": [
+            {
+              "arabe": "حدا",
+              "latin": "7da",
+              "nature": "preposition",
+              "role": "radical"
+            },
+            {
+              "arabe": "ك",
+              "latin": "k",
+              "nature": "pronom",
+              "role": "pronom"
+            }
+          ],
+          "glose": "à côté de toi",
+          "francais_indices": [
+            15,
+            16,
+            17,
+            18
+          ]
+        },
+        {
           "arabe": "كيعاود",
           "latin": "kay3awed",
           "mot_id": "a1-14-3awed",
@@ -2242,12 +2375,12 @@
           ],
           "glose": "il raconte",
           "francais_indices": [
-            13
+            20
           ]
         },
         {
-          "arabe": "ليا",
-          "latin": "liya",
+          "arabe": "ليك",
+          "latin": "lik",
           "mot_id": "a1-14-liya",
           "nature": "preposition",
           "parties": [
@@ -2258,16 +2391,15 @@
               "role": "preposition"
             },
             {
-              "arabe": "يا",
-              "latin": "iya",
+              "arabe": "يك",
+              "latin": "ik",
               "nature": "pronom",
               "role": "pronom"
             }
           ],
-          "glose": "à moi, me",
+          "glose": "à toi, te",
           "francais_indices": [
-            11,
-            12
+            19
           ]
         },
         {
@@ -2290,8 +2422,8 @@
           ],
           "glose": "sa vie",
           "francais_indices": [
-            14,
-            15
+            21,
+            22
           ]
         },
         {
@@ -2313,7 +2445,7 @@
           ],
           "glose": "entière, toute",
           "francais_indices": [
-            16
+            23
           ]
         }
       ],
@@ -2572,14 +2704,14 @@
   "questions": [
     {
       "id": "b1-58-dialogue-q1",
-      "question": "Selon Adam, que vaut-il mieux savoir sur Paris ?",
+      "question": "Selon Adam, comment est la vie en France ?",
       "choix": [
-        "Tout y est bon marché",
+        "Tout est bon marché",
         "Il y a des avantages et des problèmes",
-        "Personne n’y travaille"
+        "Personne ne travaille"
       ],
       "bonne": 1,
-      "explication": "kaynin llavantajat. walakin 7tta lmachakil!"
+      "explication": "kaynin lavantajat. walakin 7tta lmachakil!"
     },
     {
       "id": "b1-58-dialogue-q2",

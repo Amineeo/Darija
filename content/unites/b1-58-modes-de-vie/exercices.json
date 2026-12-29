@@ -20,7 +20,7 @@
     "phrase": {
       "arabe": "الحياة هنا مختلفة على فرنسا.",
       "latin": "l7ayat hna me5talfa 3la fransa.",
-      "francais": "La vie ici est différente de la France.",
+      "francais": "La vie ici est différente de celle de la France.",
       "audio": null,
       "segments": [
         {
@@ -86,7 +86,9 @@
           "nature": "preposition",
           "glose": "sur, à",
           "francais_indices": [
-            5
+            5,
+            6,
+            7
           ]
         },
         {
@@ -96,15 +98,15 @@
           "nature": "nom",
           "glose": "la France",
           "francais_indices": [
-            6,
-            7
+            8,
+            9
           ]
         }
       ]
     },
     "choix": [
       "La vie ici ressemble à la France.",
-      "La vie ici est différente de la France.",
+      "La vie ici est différente de celle de la France.",
       "La vie en France est difficile."
     ],
     "bonne": 1
@@ -215,7 +217,7 @@
     "depart": {
       "arabe": "الطقس هنا مختلف على ليون.",
       "latin": "TTa9s hna me5talef 3la lyoun.",
-      "francais": "Le climat ici est différent de Lyon.",
+      "francais": "Le climat ici est différent de celui de Lyon.",
       "audio": null,
       "segments": [
         {
@@ -270,7 +272,9 @@
           "nature": "preposition",
           "glose": "sur, à",
           "francais_indices": [
-            5
+            5,
+            6,
+            7
           ]
         },
         {
@@ -280,7 +284,7 @@
           "nature": "nom",
           "glose": "Lyon",
           "francais_indices": [
-            6
+            8
           ]
         }
       ]
@@ -289,7 +293,7 @@
       {
         "arabe": "الماكلة هنا مختلفة على ليون.",
         "latin": "lmakla hna me5talfa 3la lyoun.",
-        "francais": "La cuisine ici est différente de Lyon.",
+        "francais": "La cuisine ici est différente de celle de Lyon.",
         "audio": null,
         "segments": [
           {
@@ -355,7 +359,9 @@
             "nature": "preposition",
             "glose": "sur, à",
             "francais_indices": [
-              5
+              5,
+              6,
+              7
             ]
           },
           {
@@ -365,7 +371,7 @@
             "nature": "nom",
             "glose": "Lyon",
             "francais_indices": [
-              6
+              8
             ]
           }
         ]
@@ -1262,6 +1268,89 @@
         ]
       },
       {
+        "arabe": "هاد المدينة مختلفة من باريس.",
+        "latin": "had lmdina me5talfa men baris.",
+        "francais": "Cette ville est différente de Paris.",
+        "audio": null,
+        "segments": [
+          {
+            "arabe": "هاد",
+            "latin": "had",
+            "mot_id": null,
+            "nature": "pronom",
+            "glose": "ce, cette",
+            "francais_indices": [
+              0
+            ]
+          },
+          {
+            "arabe": "المدينة",
+            "latin": "lmdina",
+            "mot_id": "a1-05-mdina",
+            "nature": "nom",
+            "parties": [
+              {
+                "arabe": "ال",
+                "latin": "l",
+                "role": "article"
+              },
+              {
+                "arabe": "مدينة",
+                "latin": "mdina",
+                "role": "radical"
+              }
+            ],
+            "glose": "la médina, la ville",
+            "francais_indices": [
+              1
+            ]
+          },
+          {
+            "arabe": "مختلفة",
+            "latin": "me5talfa",
+            "mot_id": "b1-58-me5talef",
+            "nature": "adjectif",
+            "parties": [
+              {
+                "latin": "me5talf",
+                "arabe": "مختلف",
+                "role": "radical"
+              },
+              {
+                "latin": "a",
+                "arabe": "ة",
+                "role": "suffixe"
+              }
+            ],
+            "glose": "différente",
+            "francais_indices": [
+              2,
+              3
+            ]
+          },
+          {
+            "arabe": "من",
+            "latin": "men",
+            "mot_id": "a1-01-men",
+            "nature": "preposition",
+            "glose": "de",
+            "francais_indices": [
+              4
+            ]
+          },
+          {
+            "arabe": "باريس",
+            "latin": "baris",
+            "mot_id": null,
+            "nature": "nom",
+            "glose": "Paris",
+            "francais_indices": [
+              5
+            ]
+          }
+        ]
+      },
+      {
         "arabe": "هاد المدينة ماشي بحال باريس.",
         "latin": "had lmdina machi b7al baris.",
         "francais": "Cette ville n’est pas comme Paris.",
@@ -1492,8 +1581,8 @@
       },
       {
         "phrase": {
-          "arabe": "كاينين اللاڤونطاجات، ولكن الحياة غالية.",
-          "latin": "kaynin llavantajat, walakin l7ayat ghalya.",
+          "arabe": "كاينين لاڤونطاجات، ولكن الحياة غالية.",
+          "latin": "kaynin lavantajat, walakin l7ayat ghalya.",
           "francais": "Il y a des avantages, mais la vie est chère.",
           "audio": null,
           "segments": [
@@ -1510,17 +1599,11 @@
               ]
             },
             {
-              "arabe": "اللاڤونطاجات",
-              "latin": "llavantajat",
+              "arabe": "لاڤونطاجات",
+              "latin": "lavantajat",
               "mot_id": "b1-58-lavantaj",
               "nature": "nom",
               "parties": [
-                {
-                  "latin": "l",
-                  "arabe": "ال",
-                  "role": "article",
-                  "nature": "article"
-                },
                 {
                   "latin": "lavantaj",
                   "arabe": "لاڤونطاج",
@@ -3021,12 +3104,12 @@
     },
     "doute": null,
     "review_status": "a_relire",
-    "enonce": "Dis que le système est vieux. (vieux : 9dim)",
+    "enonce": "Dis que le système de travail est vieux. (de travail : dyal l5edma ; vieux : 9dim)",
     "reponses": [
       {
-        "arabe": "النظام قديم.",
-        "latin": "nniDam 9dim.",
-        "francais": "Le système est vieux.",
+        "arabe": "النظام ديال الخدمة قديم.",
+        "latin": "nniDam dyal l5edma 9dim.",
+        "francais": "Le système de travail est vieux.",
         "audio": null,
         "segments": [
           {
@@ -3054,76 +3137,55 @@
             ]
           },
           {
-            "arabe": "قديم",
-            "latin": "9dim",
-            "mot_id": "a1-07-9dim",
-            "nature": "adjectif",
-            "glose": "vieux, ancien",
-            "francais_indices": [
-              2,
-              3
-            ]
-          }
-        ]
-      },
-      {
-        "arabe": "النظام هنا قديم.",
-        "latin": "nniDam hna 9dim.",
-        "francais": "Le système ici est vieux.",
-        "audio": null,
-        "segments": [
-          {
-            "arabe": "النظام",
-            "latin": "nniDam",
-            "mot_id": "b1-58-nidam",
-            "nature": "nom",
-            "parties": [
-              {
-                "latin": "n",
-                "arabe": "ال",
-                "role": "article",
-                "nature": "article"
-              },
-              {
-                "latin": "niDam",
-                "arabe": "نظام",
-                "role": "radical"
-              }
-            ],
-            "glose": "le système",
-            "francais_indices": [
-              0,
-              1
-            ]
-          },
-          {
-            "arabe": "هنا",
-            "latin": "hna",
-            "mot_id": "a1-01-hna",
-            "nature": "adverbe",
-            "glose": "ici",
+            "arabe": "ديال",
+            "latin": "dyal",
+            "mot_id": "a1-02-dyal",
+            "nature": "preposition",
+            "glose": "de",
             "francais_indices": [
               2
             ]
           },
           {
+            "arabe": "الخدمة",
+            "latin": "l5edma",
+            "mot_id": null,
+            "nature": "nom",
+            "parties": [
+              {
+                "arabe": "ال",
+                "latin": "l",
+                "role": "article"
+              },
+              {
+                "arabe": "خدمة",
+                "latin": "5edma",
+                "role": "radical"
+              }
+            ],
+            "glose": "le travail",
+            "francais_indices": [
+              3
+            ]
+          },
+          {
             "arabe": "قديم",
             "latin": "9dim",
             "mot_id": "a1-07-9dim",
             "nature": "adjectif",
             "glose": "vieux, ancien",
             "francais_indices": [
-              3,
-              4
+              4,
+              5
             ]
           }
         ]
       },
       {
-        "arabe": "النظام قديم بزاف.",
-        "latin": "nniDam 9dim bezzaf.",
-        "francais": "Le système est très vieux.",
-        "audio": "b1-58/ecoute-29.mp3",
+        "arabe": "النظام د الخدمة قديم.",
+        "latin": "nniDam d l5edma 9dim.",
+        "francais": "Le système de travail est vieux.",
+        "audio": null,
         "segments": [
           {
             "arabe": "النظام",
@@ -3150,14 +3212,121 @@
             ]
           },
           {
+            "arabe": "د",
+            "latin": "d",
+            "mot_id": "a1-02-dyal",
+            "nature": "preposition",
+            "glose": "de : forme courte de dyal",
+            "francais_indices": [
+              2
+            ]
+          },
+          {
+            "arabe": "الخدمة",
+            "latin": "l5edma",
+            "mot_id": null,
+            "nature": "nom",
+            "parties": [
+              {
+                "arabe": "ال",
+                "latin": "l",
+                "role": "article"
+              },
+              {
+                "arabe": "خدمة",
+                "latin": "5edma",
+                "role": "radical"
+              }
+            ],
+            "glose": "le travail",
+            "francais_indices": [
+              3
+            ]
+          },
+          {
             "arabe": "قديم",
             "latin": "9dim",
             "mot_id": "a1-07-9dim",
             "nature": "adjectif",
             "glose": "vieux, ancien",
             "francais_indices": [
-              2,
-              4
+              4,
+              5
+            ]
+          }
+        ]
+      },
+      {
+        "arabe": "النظام ديال الخدمة قديم بزاف.",
+        "latin": "nniDam dyal l5edma 9dim bezzaf.",
+        "francais": "Le système de travail est très vieux.",
+        "audio": null,
+        "segments": [
+          {
+            "arabe": "النظام",
+            "latin": "nniDam",
+            "mot_id": "b1-58-nidam",
+            "nature": "nom",
+            "parties": [
+              {
+                "latin": "n",
+                "arabe": "ال",
+                "role": "article",
+                "nature": "article"
+              },
+              {
+                "latin": "niDam",
+                "arabe": "نظام",
+                "role": "radical"
+              }
+            ],
+            "glose": "le système",
+            "francais_indices": [
+              0,
+              1
+            ]
+          },
+          {
+            "arabe": "ديال",
+            "latin": "dyal",
+            "mot_id": "a1-02-dyal",
+            "nature": "preposition",
+            "glose": "de",
+            "francais_indices": [
+              2
+            ]
+          },
+          {
+            "arabe": "الخدمة",
+            "latin": "l5edma",
+            "mot_id": null,
+            "nature": "nom",
+            "parties": [
+              {
+                "arabe": "ال",
+                "latin": "l",
+                "role": "article"
+              },
+              {
+                "arabe": "خدمة",
+                "latin": "5edma",
+                "role": "radical"
+              }
+            ],
+            "glose": "le travail",
+            "francais_indices": [
+              3
+            ]
+          },
+          {
+            "arabe": "قديم",
+            "latin": "9dim",
+            "mot_id": "a1-07-9dim",
+            "nature": "adjectif",
+            "glose": "vieux, ancien",
+            "francais_indices": [
+              4,
+              6
             ]
           },
           {
@@ -3167,27 +3336,17 @@
             "nature": "adverbe",
             "glose": "beaucoup, très",
             "francais_indices": [
-              3
+              5
             ]
           }
         ]
       },
       {
-        "arabe": "هاد النظام قديم.",
-        "latin": "had nniDam 9dim.",
-        "francais": "Ce système est vieux.",
+        "arabe": "النظام د الخدمة قديم بزاف.",
+        "latin": "nniDam d l5edma 9dim bezzaf.",
+        "francais": "Le système de travail est très vieux.",
         "audio": null,
         "segments": [
-          {
-            "arabe": "هاد",
-            "latin": "had",
-            "mot_id": null,
-            "nature": "pronom",
-            "glose": "ce, cette",
-            "francais_indices": [
-              0
-            ]
-          },
           {
             "arabe": "النظام",
             "latin": "nniDam",
@@ -3208,7 +3367,40 @@
             ],
             "glose": "le système",
             "francais_indices": [
+              0,
               1
+            ]
+          },
+          {
+            "arabe": "د",
+            "latin": "d",
+            "mot_id": "a1-02-dyal",
+            "nature": "preposition",
+            "glose": "de : forme courte de dyal",
+            "francais_indices": [
+              2
+            ]
+          },
+          {
+            "arabe": "الخدمة",
+            "latin": "l5edma",
+            "mot_id": null,
+            "nature": "nom",
+            "parties": [
+              {
+                "arabe": "ال",
+                "latin": "l",
+                "role": "article"
+              },
+              {
+                "arabe": "خدمة",
+                "latin": "5edma",
+                "role": "radical"
+              }
+            ],
+            "glose": "le travail",
+            "francais_indices": [
+              3
             ]
           },
           {
@@ -3218,8 +3410,18 @@
             "nature": "adjectif",
             "glose": "vieux, ancien",
             "francais_indices": [
-              2,
-              3
+              4,
+              6
+            ]
+          },
+          {
+            "arabe": "بزاف",
+            "latin": "bezzaf",
+            "mot_id": "a1-03-bezzaf",
+            "nature": "adverbe",
+            "glose": "beaucoup, très",
+            "francais_indices": [
+              5
             ]
           }
         ]
@@ -3802,7 +4004,7 @@
   {
     "id": "b1-58-l3-ex2",
     "type": "trou",
-    "consigne": "Compléter : la solidarité",
+    "consigne": "Compléter : la compassion",
     "explication": "tta3aTouf : se mettre à la place de l’autre.",
     "cibles": [
       {
@@ -3820,7 +4022,7 @@
     "phrase": {
       "arabe": "الناس خاصّهم شوية د التعاطف.",
       "latin": "nnas 5aSShoum chwiya d tta3aTouf.",
-      "francais": "Les gens ont besoin d’un peu de solidarité.",
+      "francais": "Les gens ont besoin d’un peu de compassion.",
       "audio": null,
       "segments": [
         {
@@ -3928,7 +4130,7 @@
     "depart": {
       "arabe": "كنخسّر الفلوس قلّ من قبل.",
       "latin": "kan5esser lflous 9ell men 9bel.",
-      "francais": "Je dépense de l’argent moins qu’avant.",
+      "francais": "Je dépense moins d’argent qu’avant.",
       "audio": null,
       "segments": [
         {
@@ -3973,7 +4175,6 @@
           ],
           "glose": "l’argent",
           "francais_indices": [
-            2,
             3,
             4
           ]
@@ -3985,7 +4186,7 @@
           "nature": "adverbe",
           "glose": "moins",
           "francais_indices": [
-            5
+            2
           ]
         },
         {
@@ -3995,7 +4196,7 @@
           "nature": "preposition",
           "glose": "de",
           "francais_indices": [
-            6
+            5
           ]
         },
         {
@@ -4005,7 +4206,7 @@
           "nature": "preposition",
           "glose": "avant",
           "francais_indices": [
-            7
+            6
           ]
         }
       ]
@@ -4014,7 +4215,7 @@
       {
         "arabe": "كنخسّر الفلوس كتر من قبل.",
         "latin": "kan5esser lflous kter men 9bel.",
-        "francais": "Je dépense de l’argent plus qu’avant.",
+        "francais": "Je dépense plus d’argent qu’avant.",
         "audio": null,
         "segments": [
           {
@@ -4059,7 +4260,6 @@
             ],
             "glose": "l’argent",
             "francais_indices": [
-              2,
               3,
               4
             ]
@@ -4071,7 +4271,7 @@
             "nature": "adverbe",
             "glose": "plus, davantage",
             "francais_indices": [
-              5
+              2
             ]
           },
           {
@@ -4081,7 +4281,7 @@
             "nature": "preposition",
             "glose": "de",
             "francais_indices": [
-              6
+              5
             ]
           },
           {
@@ -4091,7 +4291,7 @@
             "nature": "preposition",
             "glose": "avant",
             "francais_indices": [
-              7
+              6
             ]
           }
         ]
@@ -4252,7 +4452,7 @@
       },
       {
         "mot_id": "b1-58-ta3atouf",
-        "francais": "solidarité, compassion"
+        "francais": "compassion, empathie"
       },
       {
         "mot_id": "b1-58-2aman",
@@ -4572,7 +4772,7 @@
         "arabe": "حنا ف أمان.",
         "latin": "7na f 2aman.",
         "francais": "Nous sommes en sécurité.",
-        "audio": "b1-58/ecoute-6.mp3",
+        "audio": "b1-58/ecoute-5.mp3",
         "segments": [
           {
             "arabe": "حنا",
@@ -4659,7 +4859,7 @@
       {
         "arabe": "حنا هنا ف أمان.",
         "latin": "7na hna f 2aman.",
-        "francais": "Nous ici, en sécurité.",
+        "francais": "Nous, ici, nous sommes en sécurité.",
         "audio": null,
         "segments": [
           {
@@ -4689,7 +4889,9 @@
             "nature": "preposition",
             "glose": "dans",
             "francais_indices": [
-              2
+              2,
+              3,
+              4
             ]
           },
           {
@@ -4699,7 +4901,7 @@
             "nature": "nom",
             "glose": "sécurité",
             "francais_indices": [
-              3
+              5
             ]
           }
         ]
@@ -7052,9 +7254,9 @@
       },
       {
         "phrase": {
-          "arabe": "الحسن تلقا الخدمة، عاد نتقل.",
-          "latin": "l7sen tl9a l5edma, 3ad nta9el.",
-          "francais": "Le mieux : trouve un travail, et ensuite déménage.",
+          "arabe": "الحسن تلقا الخدمة، عاد تنتقل.",
+          "latin": "l7sen tl9a l5edma, 3ad tnta9el.",
+          "francais": "Le mieux : que tu trouves un travail, et ensuite que tu déménages.",
           "audio": null,
           "segments": [
             {
@@ -7100,7 +7302,9 @@
               ],
               "glose": "trouver, avec « tu »",
               "francais_indices": [
-                2
+                2,
+                3,
+                4
               ]
             },
             {
@@ -7122,8 +7326,8 @@
               ],
               "glose": "le travail",
               "francais_indices": [
-                3,
-                4
+                5,
+                6
               ]
             },
             {
@@ -7133,18 +7337,20 @@
               "nature": "adverbe",
               "glose": "à peine, juste",
               "francais_indices": [
-                5,
-                6
+                7,
+                8
               ]
             },
             {
-              "arabe": "نتقل",
-              "latin": "nta9el",
+              "arabe": "تنتقل",
+              "latin": "tnta9el",
               "mot_id": "b1-58-nta9el",
               "nature": "verbe",
-              "glose": "il a déménagé",
+              "glose": "déménager, avec « tu »",
               "francais_indices": [
-                7
+                9,
+                10,
+                11
               ]
             }
           ]
@@ -7173,7 +7379,7 @@
     },
     "doute": null,
     "review_status": "a_relire",
-    "enonce": "On te demande : « wach 3emmrek 3echti f chi blad 5ra? » Réponds : « J’ai vécu là-bas deux ans. » (deux ans : 3amayn)",
+    "enonce": "On te demande : « wach 3emmrek 3echti f chi blad ou5ra? » Réponds : « J’ai vécu là-bas deux ans. » (deux ans : 3amayn)",
     "reponses": [
       {
         "arabe": "عشت تما عامين.",
@@ -8702,8 +8908,8 @@
     "choix": [
       {
         "phrase": {
-          "arabe": "كل بلاد فيها اللاڤونطاجات. تما النقل مزيان، أمّا هنا، الناس!",
-          "latin": "koul blad fiha llavantajat. temma nna9l mezyan, amma hna, nnas!",
+          "arabe": "كل بلاد فيها لاڤونطاجات. تما النقل مزيان، أمّا هنا، الناس!",
+          "latin": "koul blad fiha lavantajat. temma nna9l mezyan, amma hna, nnas!",
           "francais": "Chaque pays a des avantages. Là-bas, les transports sont bons ; mais ici, ce sont les gens !",
           "audio": null,
           "segments": [
@@ -8752,17 +8958,11 @@
               ]
             },
             {
-              "arabe": "اللاڤونطاجات",
-              "latin": "llavantajat",
+              "arabe": "لاڤونطاجات",
+              "latin": "lavantajat",
               "mot_id": "b1-58-lavantaj",
               "nature": "nom",
               "parties": [
-                {
-                  "latin": "l",
-                  "arabe": "ال",
-                  "role": "article",
-                  "nature": "article"
-                },
                 {
                   "latin": "lavantaj",
                   "arabe": "لاڤونطاج",

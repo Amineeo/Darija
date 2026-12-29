@@ -22,7 +22,7 @@
     "exemple": {
       "arabe": "الحياة هنا مختلفة على فرنسا.",
       "latin": "l7ayat hna me5talfa 3la fransa.",
-      "francais": "La vie ici est différente de la France.",
+      "francais": "La vie ici est différente de celle de la France.",
       "audio": null,
       "segments": [
         {
@@ -88,7 +88,9 @@
           "nature": "preposition",
           "glose": "sur, à",
           "francais_indices": [
-            5
+            5,
+            6,
+            7
           ]
         },
         {
@@ -98,8 +100,8 @@
           "nature": "nom",
           "glose": "la France",
           "francais_indices": [
-            6,
-            7
+            8,
+            9
           ]
         }
       ]
@@ -137,8 +139,8 @@
     "theme": "modes de vie",
     "niveau": "B1",
     "exemple": {
-      "arabe": "شنو اللاڤونطاج ديال المدينة؟",
-      "latin": "chnou llavantaj dyal lmdina?",
+      "arabe": "شنو لاڤونطاج ديال المدينة؟",
+      "latin": "chnou lavantaj dyal lmdina?",
       "francais": "Quel est l’avantage de la ville ?",
       "audio": null,
       "segments": [
@@ -154,24 +156,11 @@
           ]
         },
         {
-          "arabe": "اللاڤونطاج",
-          "latin": "llavantaj",
+          "arabe": "لاڤونطاج",
+          "latin": "lavantaj",
           "mot_id": "b1-58-lavantaj",
           "nature": "nom",
-          "parties": [
-            {
-              "latin": "l",
-              "arabe": "ال",
-              "role": "article",
-              "nature": "article"
-            },
-            {
-              "latin": "lavantaj",
-              "arabe": "لاڤونطاج",
-              "role": "radical"
-            }
-          ],
-          "glose": "l’avantage",
+          "glose": "avantage",
           "francais_indices": [
             2,
             3
@@ -436,7 +425,7 @@
       "region": null,
       "registre": "courant",
       "arabe_standard": null,
-      "usage": "Au féminin : ghaniya ; au pluriel : 2aghniya2. Le contraire : fa9ir."
+      "usage": "Au féminin : ghaniya ; au pluriel : 2aghniya. Le contraire : fa9ir."
     },
     "emprunt": null,
     "source": {
@@ -663,9 +652,9 @@
     "theme": "modes de vie",
     "niveau": "B1",
     "exemple": {
-      "arabe": "النظام هنا قديم.",
-      "latin": "nniDam hna 9dim.",
-      "francais": "Le système ici est vieux.",
+      "arabe": "النظام ديال الخدمة قديم.",
+      "latin": "nniDam dyal l5edma 9dim.",
+      "francais": "Le système de travail est vieux.",
       "audio": null,
       "segments": [
         {
@@ -693,13 +682,35 @@
           ]
         },
         {
-          "arabe": "هنا",
-          "latin": "hna",
-          "mot_id": "a1-01-hna",
-          "nature": "adverbe",
-          "glose": "ici",
+          "arabe": "ديال",
+          "latin": "dyal",
+          "mot_id": "a1-02-dyal",
+          "nature": "preposition",
+          "glose": "de",
           "francais_indices": [
             2
+          ]
+        },
+        {
+          "arabe": "الخدمة",
+          "latin": "l5edma",
+          "mot_id": null,
+          "nature": "nom",
+          "parties": [
+            {
+              "arabe": "ال",
+              "latin": "l",
+              "role": "article"
+            },
+            {
+              "arabe": "خدمة",
+              "latin": "5edma",
+              "role": "radical"
+            }
+          ],
+          "glose": "le travail",
+          "francais_indices": [
+            3
           ]
         },
         {
@@ -709,8 +720,8 @@
           "nature": "adjectif",
           "glose": "vieux, ancien",
           "francais_indices": [
-            3,
-            4
+            4,
+            5
           ]
         }
       ]
@@ -720,7 +731,7 @@
       "region": null,
       "registre": "courant",
       "arabe_standard": null,
-      "usage": null
+      "usage": "Seul, nniDam peut aussi désigner le régime politique : précise, nniDam dyal l5edma."
     },
     "emprunt": null,
     "source": {
@@ -826,7 +837,7 @@
       "region": null,
       "registre": "courant",
       "arabe_standard": null,
-      "usage": "On entend aussi b shoula. Le contraire : b zzez, « avec peine »."
+      "usage": "On entend aussi b shoula. Le contraire : b S3ouba, « difficilement »."
     },
     "emprunt": null,
     "source": {
@@ -960,7 +971,7 @@
       "arabe": "كاين بنادم بزاف هنا!",
       "latin": "kayn bnadem bezzaf hna!",
       "francais": "Il y a beaucoup de gens ici !",
-      "audio": "b1-58/ecoute-9.mp3",
+      "audio": "b1-58/ecoute-8.mp3",
       "segments": [
         {
           "arabe": "كاين",
@@ -1012,7 +1023,7 @@
       "region": null,
       "registre": "courant",
       "arabe_standard": null,
-      "usage": "Mot à mot : « fils d’Adam ». Reste au singulier."
+      "usage": "Mot à mot : « fils d’Adam ». Le mot est au singulier."
     },
     "emprunt": null,
     "source": {
@@ -1032,7 +1043,7 @@
       "taatouf"
     ],
     "francais": [
-      "solidarité, compassion"
+      "compassion, empathie"
     ],
     "type": "nom",
     "genre": "m",
@@ -1042,7 +1053,7 @@
     "exemple": {
       "arabe": "الناس خاصّهم شوية د التعاطف.",
       "latin": "nnas 5aSShoum chwiya d tta3aTouf.",
-      "francais": "Les gens ont besoin d’un peu de solidarité.",
+      "francais": "Les gens ont besoin d’un peu de compassion.",
       "audio": null,
       "segments": [
         {
@@ -1206,7 +1217,7 @@
       "region": null,
       "registre": "courant",
       "arabe_standard": null,
-      "usage": null
+      "usage": "Un peu soigné."
     },
     "emprunt": null,
     "source": {
@@ -1502,7 +1513,7 @@
       "region": null,
       "registre": "courant",
       "arabe_standard": null,
-      "usage": "Un pays : blad, ou dawla."
+      "usage": "Un peu soigné. Un pays : blad, ou dawla."
     },
     "emprunt": null,
     "source": {
@@ -1587,7 +1598,7 @@
       "region": null,
       "registre": "courant",
       "arabe_standard": null,
-      "usage": null
+      "usage": "Mot d’école, comme en arabe standard."
     },
     "emprunt": null,
     "source": {
@@ -1793,7 +1804,7 @@
       "region": null,
       "registre": "courant",
       "arabe_standard": null,
-      "usage": "Un seul : mabda2."
+      "usage": "Un peu soigné. Un seul : mabda2."
     },
     "emprunt": null,
     "source": {
@@ -2247,7 +2258,7 @@
       "region": null,
       "registre": "courant",
       "arabe_standard": null,
-      "usage": null
+      "usage": "Un peu soigné. En parlant, on entend aussi surtout, du français."
     },
     "emprunt": null,
     "source": {

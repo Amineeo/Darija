@@ -10,7 +10,7 @@
     "schema": {
       "arabe": "الحياة هنا مختلفة على فرنسا.",
       "latin": "l7ayat hna me5talfa 3la fransa.",
-      "francais": "La vie ici est différente de la France.",
+      "francais": "La vie ici est différente de celle de la France.",
       "audio": null,
       "segments": [
         {
@@ -76,7 +76,9 @@
           "nature": "preposition",
           "glose": "sur, à",
           "francais_indices": [
-            5
+            5,
+            6,
+            7
           ]
         },
         {
@@ -86,18 +88,18 @@
           "nature": "nom",
           "glose": "la France",
           "francais_indices": [
-            6,
-            7
+            8,
+            9
           ]
         }
       ]
     },
-    "contraste_francais": "« Différent de » se dit avec 3la, mot à mot « sur ». Et nefs ne change pas : « le même », « la même », « les mêmes ».",
+    "contraste_francais": "« Différent de » se dit avec 3la, mot à mot « sur » ; men s’entend parfois. Et nefs ne change pas : « le même », « la même », « les mêmes ».",
     "phrases": [
       {
         "arabe": "الحياة هنا مختلفة على فرنسا.",
         "latin": "l7ayat hna me5talfa 3la fransa.",
-        "francais": "La vie ici est différente de la France.",
+        "francais": "La vie ici est différente de celle de la France.",
         "audio": null,
         "segments": [
           {
@@ -163,7 +165,9 @@
             "nature": "preposition",
             "glose": "sur, à",
             "francais_indices": [
-              5
+              5,
+              6,
+              7
             ]
           },
           {
@@ -173,8 +177,8 @@
             "nature": "nom",
             "glose": "la France",
             "francais_indices": [
-              6,
-              7
+              8,
+              9
             ]
           }
         ],
@@ -748,7 +752,7 @@
       {
         "arabe": "الطقس هنا مختلف على ليون.",
         "latin": "TTa9s hna me5talef 3la lyoun.",
-        "francais": "Le climat ici est différent de Lyon.",
+        "francais": "Le climat ici est différent de celui de Lyon.",
         "audio": null,
         "segments": [
           {
@@ -803,7 +807,9 @@
             "nature": "preposition",
             "glose": "sur, à",
             "francais_indices": [
-              5
+              5,
+              6,
+              7
             ]
           },
           {
@@ -813,7 +819,7 @@
             "nature": "nom",
             "glose": "Lyon",
             "francais_indices": [
-              6
+              8
             ]
           }
         ],
@@ -1137,9 +1143,9 @@
     ],
     "contre_exemple": {
       "incorrect": {
-        "arabe": "الحياة هنا مختلفة من فرنسا.",
-        "latin": "l7ayat hna me5talfa men fransa.",
-        "francais": "La vie ici est différente de la France.",
+        "arabe": "الحياة هنا مختلف على فرنسا.",
+        "latin": "l7ayat hna me5talef 3la fransa.",
+        "francais": "La vie ici est différente de celle de la France.",
         "audio": null,
         "segments": [
           {
@@ -1176,36 +1182,26 @@
             ]
           },
           {
-            "arabe": "مختلفة",
-            "latin": "me5talfa",
+            "arabe": "مختلف",
+            "latin": "me5talef",
             "mot_id": "b1-58-me5talef",
             "nature": "adjectif",
-            "parties": [
-              {
-                "latin": "me5talf",
-                "arabe": "مختلف",
-                "role": "radical"
-              },
-              {
-                "latin": "a",
-                "arabe": "ة",
-                "role": "suffixe"
-              }
-            ],
-            "glose": "différente",
+            "glose": "différent",
             "francais_indices": [
               3,
               4
             ]
           },
           {
-            "arabe": "من",
-            "latin": "men",
-            "mot_id": "a1-01-men",
+            "arabe": "على",
+            "latin": "3la",
+            "mot_id": "a1-05-3la",
             "nature": "preposition",
-            "glose": "de",
+            "glose": "sur, à",
             "francais_indices": [
-              5
+              5,
+              6,
+              7
             ]
           },
           {
@@ -1215,20 +1211,20 @@
             "nature": "nom",
             "glose": "la France",
             "francais_indices": [
-              6,
-              7
+              8,
+              9
             ]
           }
         ]
       },
-      "explication": "En darija, « différent de » se construit avec 3la."
+      "explication": "l7ayat est féminin : me5talfa."
     },
     "exception": "b7al b7al, « pareil », se dit tout seul, sans rien après : lmakla b7al b7al.",
     "erreurs_probables": [
       {
         "nature": "vocabulaire",
-        "erreur": "me5talfa men fransa",
-        "explication": "« De » se dit ici 3la : me5talfa 3la fransa."
+        "erreur": "me5talfa b7al fransa",
+        "explication": "b7al veut dire « comme ». « Différent de » : me5talfa 3la fransa."
       },
       {
         "nature": "accord",
@@ -2089,9 +2085,9 @@
         "review_status": "a_relire"
       },
       {
-        "arabe": "جارتي ما كنشوفهاش. أمّا جاري، كنشربو أتاي كل نهار!",
-        "latin": "jarti ma kanchoufhach. amma jari, kanchrebou atay koul nhar!",
-        "francais": "Ma voisine, je ne la vois pas. Mais mon voisin, nous buvons le thé chaque jour !",
+        "arabe": "جارتي ما كنشوفهاش. أمّا جاري، كنشرب معاه أتاي كل نهار!",
+        "latin": "jarti ma kanchoufhach. amma jari, kanchreb m3ah atay koul nhar!",
+        "francais": "Ma voisine, je ne la vois pas. Mais mon voisin, je bois le thé avec lui chaque jour !",
         "audio": null,
         "segments": [
           {
@@ -2167,8 +2163,8 @@
             ]
           },
           {
-            "arabe": "كنشربو",
-            "latin": "kanchrebou",
+            "arabe": "كنشرب",
+            "latin": "kanchreb",
             "mot_id": "a1-03-chreb",
             "nature": "verbe",
             "parties": [
@@ -2181,17 +2177,23 @@
                 "arabe": "شرب",
                 "latin": "chreb",
                 "role": "radical"
-              },
-              {
-                "arabe": "و",
-                "latin": "ou",
-                "role": "suffixe"
               }
             ],
-            "glose": "nous buvons",
+            "glose": "je bois",
             "francais_indices": [
               10,
               11
+            ]
+          },
+          {
+            "arabe": "معاه",
+            "latin": "m3ah",
+            "mot_id": "a1-02-m3a",
+            "nature": "preposition",
+            "glose": "avec lui",
+            "francais_indices": [
+              14,
+              15
             ]
           },
           {
@@ -2212,8 +2214,8 @@
             "nature": "adverbe",
             "glose": "tous les jours",
             "francais_indices": [
-              14,
-              15
+              16,
+              17
             ]
           }
         ],
@@ -2332,7 +2334,7 @@
       {
         "arabe": "ف المدينة كاين الصداع، أمّا هنا، كنحسّ ب الراحة.",
         "latin": "f lmdina kayn SSda3, amma hna, kan7ess b rra7a.",
-        "francais": "En ville, il y a du bruit ; mais ici, je sens le calme.",
+        "francais": "En ville, il y a du bruit ; mais ici, je me sens au calme.",
         "audio": null,
         "segments": [
           {
@@ -2442,7 +2444,8 @@
             "glose": "je sens, je me sens",
             "francais_indices": [
               9,
-              10
+              10,
+              11
             ]
           },
           {
@@ -2453,7 +2456,8 @@
             "glose": "avec, de",
             "francais_indices": [
               9,
-              10
+              10,
+              11
             ]
           },
           {
@@ -2475,8 +2479,8 @@
             ],
             "glose": "le repos",
             "francais_indices": [
-              11,
-              12
+              12,
+              13
             ]
           }
         ],
@@ -2489,9 +2493,9 @@
         "review_status": "a_relire"
       },
       {
-        "arabe": "الطقس زوين. أمّا النظام، قديم شوية.",
-        "latin": "TTa9s zwin. amma nniDam, 9dim chwiya.",
-        "francais": "Le climat est beau. Quant au système, il est un peu vieux.",
+        "arabe": "الطقس زوين. أمّا الطريق، صعيبة شوية.",
+        "latin": "TTa9s zwin. amma TTri9, S3iba chwiya.",
+        "francais": "Le climat est beau. Quant à la route, elle est un peu difficile.",
         "audio": null,
         "segments": [
           {
@@ -2541,38 +2545,50 @@
             ]
           },
           {
-            "arabe": "النظام",
-            "latin": "nniDam",
-            "mot_id": "b1-58-nidam",
+            "arabe": "الطريق",
+            "latin": "TTri9",
+            "mot_id": "a1-10-tri9",
             "nature": "nom",
             "parties": [
               {
-                "latin": "n",
                 "arabe": "ال",
-                "role": "article",
-                "nature": "article"
+                "latin": "T",
+                "role": "article"
               },
               {
-                "latin": "niDam",
-                "arabe": "نظام",
+                "arabe": "طريق",
+                "latin": "Tri9",
                 "role": "radical"
               }
             ],
-            "glose": "le système",
+            "glose": "le chemin",
             "francais_indices": [
-              6
+              6,
+              7
             ]
           },
           {
-            "arabe": "قديم",
-            "latin": "9dim",
-            "mot_id": "a1-07-9dim",
+            "arabe": "صعيبة",
+            "latin": "S3iba",
+            "mot_id": "a2-26-s3ib",
             "nature": "adjectif",
-            "glose": "vieux, ancien",
+            "parties": [
+              {
+                "arabe": "صعيب",
+                "latin": "S3ib",
+                "role": "radical"
+              },
+              {
+                "arabe": "ة",
+                "latin": "a",
+                "role": "suffixe"
+              }
+            ],
+            "glose": "difficile, au féminin",
             "francais_indices": [
-              7,
               8,
-              11
+              9,
+              12
             ]
           },
           {
@@ -2582,8 +2598,8 @@
             "nature": "adverbe",
             "glose": "un peu",
             "francais_indices": [
-              9,
-              10
+              10,
+              11
             ]
           }
         ],
@@ -2814,8 +2830,8 @@
     "notion_id": "notion-pas-autant",
     "regle": [
       "« Pas aussi… que » : machi, l’adjectif, puis b7al. lkra hna machi ghali b7al temma.",
-      "Avec un verbe : ma kay…ch b7al. ma kayzerbouch b7alna, « ils ne se pressent pas autant que nous ».",
-      "« Plus que », « moins que » après un verbe : kter men, 9ell men. kay5edmou 9ell mennna, « ils travaillent moins que nous »."
+      "Avec un verbe : ma kay…ch b7al. ma kayzerbouch b7alna, « ils ne se pressent pas comme nous ».",
+      "« Plus que », « moins que » après un verbe : kter men, 9ell men. kay5edmou 9ell menna, « ils travaillent moins que nous »."
     ],
     "schema": {
       "arabe": "الكرا هنا ماشي غالي بحال تما.",
@@ -2906,7 +2922,7 @@
         }
       ]
     },
-    "contraste_francais": "Le français a « aussi… que » et « autant que ». La darija dit seulement b7al, « comme ».",
+    "contraste_francais": "Le français a « aussi… que » et « autant que ». En darija, le plus simple est b7al, « comme ».",
     "phrases": [
       {
         "arabe": "الكرا هنا ماشي غالي بحال تما.",
@@ -3325,7 +3341,7 @@
       {
         "arabe": "كنخسّر الفلوس قلّ من قبل.",
         "latin": "kan5esser lflous 9ell men 9bel.",
-        "francais": "Je dépense de l’argent moins qu’avant.",
+        "francais": "Je dépense moins d’argent qu’avant.",
         "audio": null,
         "segments": [
           {
@@ -3370,7 +3386,6 @@
             ],
             "glose": "l’argent",
             "francais_indices": [
-              2,
               3,
               4
             ]
@@ -3382,7 +3397,7 @@
             "nature": "adverbe",
             "glose": "moins",
             "francais_indices": [
-              5
+              2
             ]
           },
           {
@@ -3392,7 +3407,7 @@
             "nature": "preposition",
             "glose": "de",
             "francais_indices": [
-              6
+              5
             ]
           },
           {
@@ -3402,7 +3417,7 @@
             "nature": "preposition",
             "glose": "avant",
             "francais_indices": [
-              7
+              6
             ]
           }
         ],
@@ -3735,9 +3750,9 @@
         "review_status": "a_relire"
       },
       {
-        "arabe": "سمير ما كيخدمش بحال نادية.",
-        "latin": "samir ma kay5demch b7al nadia.",
-        "francais": "Samir ne travaille pas autant que Nadia.",
+        "arabe": "سمير كيخدم قلّ من نادية.",
+        "latin": "samir kay5dem 9ell men nadia.",
+        "francais": "Samir travaille moins que Nadia.",
         "audio": null,
         "segments": [
           {
@@ -3751,26 +3766,45 @@
             ]
           },
           {
-            "arabe": "ما كيخدمش",
-            "latin": "ma kay5demch",
+            "arabe": "كيخدم",
+            "latin": "kay5dem",
             "mot_id": "a1-12-5dem",
             "nature": "verbe",
-            "glose": "il ne travaille pas",
+            "parties": [
+              {
+                "arabe": "كي",
+                "latin": "kay",
+                "role": "prefixe"
+              },
+              {
+                "arabe": "خدم",
+                "latin": "5dem",
+                "role": "radical"
+              }
+            ],
+            "glose": "il travaille",
             "francais_indices": [
-              1,
-              2,
-              3
+              1
             ]
           },
           {
-            "arabe": "بحال",
-            "latin": "b7al",
-            "mot_id": "a1-15-b7al",
-            "nature": "preposition",
-            "glose": "comme",
+            "arabe": "قلّ",
+            "latin": "9ell",
+            "mot_id": null,
+            "nature": "adverbe",
+            "glose": "moins",
             "francais_indices": [
-              4,
-              5
+              2
+            ]
+          },
+          {
+            "arabe": "من",
+            "latin": "men",
+            "mot_id": "a1-01-men",
+            "nature": "preposition",
+            "glose": "de",
+            "francais_indices": [
+              3
             ]
           },
           {
@@ -3780,7 +3814,7 @@
             "nature": "nom",
             "glose": "Nadia",
             "francais_indices": [
-              6
+              4
             ]
           }
         ],
@@ -3795,7 +3829,7 @@
       {
         "arabe": "الصويرة صغيرة، و فيها الناس قلّ من كازا.",
         "latin": "SSwira Sghira, w fiha nnas 9ell men kaza.",
-        "francais": "Essaouira est petite, et elle a moins de gens que Casablanca.",
+        "francais": "Essaouira est petite, et il y a moins de monde qu’à Casablanca.",
         "audio": null,
         "segments": [
           {
@@ -3863,7 +3897,8 @@
             "glose": "dedans ; dans elle",
             "francais_indices": [
               4,
-              5
+              5,
+              6
             ]
           },
           {
@@ -3885,7 +3920,7 @@
             ],
             "glose": "les gens",
             "francais_indices": [
-              8
+              9
             ]
           },
           {
@@ -3895,8 +3930,8 @@
             "nature": "adverbe",
             "glose": "moins",
             "francais_indices": [
-              6,
-              7
+              7,
+              8
             ]
           },
           {
@@ -3906,7 +3941,8 @@
             "nature": "preposition",
             "glose": "de",
             "francais_indices": [
-              9
+              10,
+              11
             ]
           },
           {
@@ -3916,7 +3952,7 @@
             "nature": "nom",
             "glose": "Casablanca",
             "francais_indices": [
-              10
+              12
             ]
           }
         ],
@@ -3929,32 +3965,31 @@
         "review_status": "a_relire"
       },
       {
-        "arabe": "الحياة بحال الحياة: شي نهار مزيان، شي نهار لا.",
-        "latin": "l7ayat b7al l7ayat: chi nhar mezyan, chi nhar la.",
-        "francais": "La vie est comme la vie : un jour c’est bien, un jour non.",
+        "arabe": "اليوم ماشي بحال البارح: شي نهار مزيان، شي نهار لا.",
+        "latin": "lyoum machi b7al lbare7: chi nhar mezyan, chi nhar la.",
+        "francais": "Aujourd’hui n’est pas comme hier : un jour c’est bien, un jour non.",
         "audio": null,
         "segments": [
           {
-            "arabe": "الحياة",
-            "latin": "l7ayat",
-            "mot_id": "a2-26-7ayat",
-            "nature": "nom",
-            "parties": [
-              {
-                "arabe": "ال",
-                "latin": "l",
-                "role": "article"
-              },
-              {
-                "arabe": "حياة",
-                "latin": "7ayat",
-                "role": "radical"
-              }
-            ],
-            "glose": "la vie",
+            "arabe": "اليوم",
+            "latin": "lyoum",
+            "mot_id": "a1-06-lyoum",
+            "nature": "adverbe",
+            "glose": "aujourd’hui",
             "francais_indices": [
-              0,
-              1
+              0
+            ]
+          },
+          {
+            "arabe": "ماشي",
+            "latin": "machi",
+            "mot_id": "a1-01-machi",
+            "nature": "negation",
+            "glose": "ne… pas",
+            "francais_indices": [
+              1,
+              2,
+              3
             ]
           },
           {
@@ -3964,30 +3999,16 @@
             "nature": "preposition",
             "glose": "comme",
             "francais_indices": [
-              2,
-              3
+              4
             ]
           },
           {
-            "arabe": "الحياة",
-            "latin": "l7ayat",
-            "mot_id": "a2-26-7ayat",
-            "nature": "nom",
-            "parties": [
-              {
-                "arabe": "ال",
-                "latin": "l",
-                "role": "article"
-              },
-              {
-                "arabe": "حياة",
-                "latin": "7ayat",
-                "role": "radical"
-              }
-            ],
-            "glose": "la vie",
+            "arabe": "البارح",
+            "latin": "lbare7",
+            "mot_id": "a1-06-lbare7",
+            "nature": "adverbe",
+            "glose": "hier",
             "francais_indices": [
-              4,
               5
             ]
           },
@@ -4206,12 +4227,12 @@
       {
         "nature": "ordre",
         "erreur": "kter kay5edmou men 7na",
-        "explication": "kter vient après le verbe : kay5edmou kter mennna."
+        "explication": "kter vient après le verbe : kay5edmou kter menna."
       },
       {
         "nature": "negation",
-        "erreur": "ma ghalich b7al temma",
-        "explication": "Avec un adjectif, on dit plutôt : machi ghali b7al temma."
+        "erreur": "nnas ma kayzerbou b7al f baris",
+        "explication": "La négation se ferme avec ch : ma kayzerbouch b7al f baris."
       }
     ],
     "source": {

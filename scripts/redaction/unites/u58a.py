@@ -33,8 +33,8 @@ mtfett7in ; متفتّحين ; adjectif ; mtfette7 ; mtfett7.متفتّح.r+in.�
 ra2i3 ; رائع ; adjectif ; ra2i3 ; - ; magnifique
 ra2i3a ; رائعة ; adjectif ; ra2i3 ; ra2i3.رائع.r+a.ة.s ; magnifique, au féminin
 5ouSouSan ; خصوصا ; adverbe ; 5ousousan ; - ; surtout
-llavantaj ; اللاڤونطاج ; nom ; lavantaj ; l.ال.a+lavantaj.لاڤونطاج.r ; l’avantage
-llavantajat ; اللاڤونطاجات ; nom ; lavantaj ; l.ال.a+lavantaj.لاڤونطاج.r+at.ات.s ; les avantages
+lavantaj ; لاڤونطاج ; nom ; lavantaj ; - ; l’avantage
+lavantajat ; لاڤونطاجات ; nom ; lavantaj ; lavantaj.لاڤونطاج.r+at.ات.s ; les avantages
 lbinayat ; البنايات ; nom ; binaya ; l.ال.a+binay.بناي.r+at.ات.s ; les immeubles
 2ourouppa ; أوروبا ; nom ; 2ourouppa ; - ; l’Europe
 2ifri9ya ; إفريقيا ; nom ; - ; - ; l’Afrique
@@ -42,6 +42,8 @@ lbinayat ; البنايات ; nom ; binaya ; l.ال.a+binay.بناي.r+at.ات.s
 2almanya ; ألمانيا ; nom ; - ; - ; l’Allemagne
 2amrika ; أمريكا ; nom ; - ; - ; l’Amérique
 ljanoubiya ; الجنوبية ; adjectif ; - ; - ; du Sud, au féminin
+yassine ; ياسين ; nom ; - ; - ; Yassine
+Toumoubilti ; طوموبيلتي ; nom ; a1-16-tomobil ; Toumoubilt.طوموبيلت.r+i.ي.o ; ma voiture
 reda ; رضا ; nom ; - ; - ; Reda
 baris ; باريس ; nom ; - ; - ; Paris
 chanzilizi ; شانزيليزي ; nom ; - ; - ; les Champs-Élysées
@@ -126,10 +128,10 @@ tnebbe2 ; تنبّأ ; verbe ; - ; - ; prévoir
 ttiramisou ; التيراميسو ; nom ; - ; t.ال.a+tiramisou.تيراميسو.r ; le tiramisu
 ykounou ; يكونو ; verbe ; - ; y.ي.p+koun.كون.r+ou.و.s ; être, avec « ils »
 ''')
-u.verbe('nta9el','nta9el','نتقل',['déménager','aller vivre ailleurs'],('a2-25-invitations',1,0),([('3awen','nta9el'),('3awn','nta9l')],[('عاون','نتقل')]),conj(['déménage','déménages','déménage','déménageons','déménagez','déménagent'],'déménagé','déménager'),'regulier','sentences.csv:2665','La source donne nta9alti, tnta9l et ynta9l ; les autres formes suivent le modèle de 3awen. Pour les meubles et la maison, on entend aussi r7el.',[
+u.verbe('nta9el','nta9el','نتقل',['déménager','aller vivre ailleurs'],('a2-25-invitations',1,0),([('3awen','nta9el'),('3awn','nta9l')],[('عاون','نتقل')]),conj(['déménage','déménages','déménage','déménageons','déménagez','déménagent'],'déménagé','déménager'),'regulier','sentences.csv:2665','La source donne nta9alti, tnta9l et ynta9l ; les autres formes suivent le modèle de 3awen. Pour déménager, on dit très souvent r7el. nta9el, un peu plus soigné, se dit aussi pour changer de ville ou de pays.',[
  "nta9elt l SSwira hadi 3amayn. || J’ai déménagé| à| Essaouira|3,4 il y a deux ans.",
- "wach bghiti tnta9el l blad 5ra? || Est-ce que| tu veux| déménager| dans|5 un autre |4pays ?",
- "samir nta9el men lyoun l SSwira. || Samir| a déménagé| de| Lyon| à| Essaouira.",
+ "wach bghiti tnta9el l blad ou5ra? || Est-ce que| tu veux| déménager| dans|5 un autre |4pays ?",
+ "yassine nta9el men lyoun l SSwira. || Yassine| a déménagé| de| Lyon| à| Essaouira.",
  "3a2ilti nta9lat, w beddelna lmedrasa. || Ma famille| a déménagé,| et| nous avons changé| d’école.",
  "ma_bghinach nnta9lou, hna 7sen. || Nous ne voulons pas| déménager,|3 c’est mieux |2ici.",
  "ghadi_nnta9el l dar kbira. || Je vais déménager| dans|3 une grande |2maison.",
@@ -142,6 +144,6 @@ u.verbe('chbeh','chbeh','شبه',['ressembler (à, avec l)'],('a2-33-administrat
  "nti katchebhi l mmek bezzaf! || Tu| ressembles|4 beaucoup|2 à|3 ta mère !",
  "had lbinayat kaychebhou l be3Diyyathoum. || Ces| immeubles| se ressemblent|3,4 entre eux.",
  "l7ouma dyalna katchbeh l douwar Sghir. ||1 Notre |0quartier| ressemble| à| un |5petit |4village.",
- "wach nchbeh lih? || Est-ce que| je ressemble|2 à lui ?",
+ "wach kanchbeh lih? || Est-ce que| je ressemble|2 à lui ?",
  "kanchebhou l jeddna, ana w 5ouya. || Nous ressemblons| à| notre grand-père,|5 mon frère |4et |3moi."])
 v=u.verbes[-1]; v['temps_absents']=[{'temps':'imperatif','raison':'On ne donne pas l’ordre de ressembler à quelqu’un.'}]; v['formes']=[f for f in v['formes'] if f['temps']!='imperatif']

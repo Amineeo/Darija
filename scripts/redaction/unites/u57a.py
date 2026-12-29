@@ -98,7 +98,7 @@ ddih ; دّيه ; verbe ; - ; ddi.دّي.r+h.ه.o ; emmène-le
 lpikala ; البيكالة ; nom ; a1-15-pikala ; l.ال.a+pikala.بيكالة.r ; le vélo
 ma_bghawch ; ما بغاوش ; verbe ; a1-03-bgha ; - ; ils ne veulent pas
 y5edmou ; يخدمو ; verbe ; a1-12-5dem ; y.ي.p+5edm.خدم.r+ou.و.s ; marcher, avec « ils »
-te5dmi ; تخدمي ; verbe ; a1-12-5dem ; t.ت.p+e5dm.خدم.r+i.ي.s ; travailler, avec « tu », à une femme
+t5edmi ; تخدمي ; verbe ; a1-12-5dem ; t.ت.p+5edm.خدم.r+i.ي.s ; travailler, avec « tu », à une femme
 ybeddel ; يبدّل ; verbe ; a2-21-beddel ; y.ي.p+beddel.بدّل.r ; changer, avec « il »
 tdour ; تدور ; verbe ; - ; t.ت.p+dour.دور.r ; tourner, avec « elle »
 ddrahem ; الدراهم ; nom ; a1-03-derhem ; d.ال.a+drahem.دراهم.r ; les dirhams
@@ -128,9 +128,11 @@ l7youTa ; الحيوطا ; nom ; a2-22-7it ; l.ال.a+7youTa.حيوطا.r ; les 
 l3erch ; العرش ; nom ; - ; l.ال.a+3erch.عرش.r ; la branche
 9mecht ; قمشت ; verbe ; - ; 9mech.قمش.r+t.ت.s ; j’ai griffé
 kay3tamed ; كيعتامد ; verbe ; - ; kay.كي.p+3tamed.عتامد.r ; il repose sur
-5aSSat ; خاصّات ; verbe ; a1-16-5assni ; 5aSS.خاصّ.r+at.ات.s ; il a fallu, avec un féminin
 ssiyyara ; السيّارة ; nom ; - ; s.ال.a+siyyara.سيّارة.r ; la voiture
-TToumoubilti ; الطوموبيلتي ; nom ; a1-16-tomobil ; - ; ma voiture
+rkebti ; ركبتي ; nom ; - ; rkebt.ركبت.r+i.ي.o ; mon genou
+lou5ra ; الخرى ; adjectif ; a2-17-ou5ra ; - ; l’autre
+laSe9 ; لاصق ; adjectif ; b1-57-lse9 ; - ; collé
+Toumoubilti ; طوموبيلتي ; nom ; a1-16-tomobil ; Toumoubilt.طوموبيلت.r+i.ي.o ; ma voiture
 ''')
 import re
 def el(g): return lambda t,p,pol: re.sub(r'\b(j|n)e (?=[aeéèiou])',r'\1’',g(t,p,pol))
@@ -138,17 +140,17 @@ u.verbe('sle7','Sle7','صلح',['réparer'],('a2-33-administration',1,0),([('dfe
  "Sle7t lmouTour lbare7. || J’ai réparé| la moto| hier.",
  "wach t9der tSle7 liya had lkoursi? || Est-ce que| tu peux|3 me |2réparer| cette| chaise ?",
  "7mida kaySle7 koulchi! || Hmida| répare| tout !",
- "ma_Sle7nach lbab, mazal mesdoud. || Nous n’avons pas réparé| la porte,|2,3 elle est encore bloquée.",
+ "ma_Sle7nach lbab, mazal mesdoud. || Nous n’avons pas réparé| la porte,|2,3 elle est encore fermée.",
  "nadia Sel7at ttilifoun bou7dha. || Nadia| a réparé| le téléphone| toute seule.",
  "ghadi_nSle7 TTabla ghedda. || Je vais réparer| la table| demain.",
  "Sle7 lbouTouna, 3afak. || Répare| le bouton,| s’il te plaît.",
  "ma_kanSle7ch ttilifounat, sme7_liya. || Je ne répare pas| les téléphones,| désolé."])
 u.verbe('jbed','jbed','جبد',['tirer','sortir (de sa poche, d’un sac)'],('a2-33-administration',1,0),([('dfe3','jbed'),('def3','jebd')],[('دفع','جبد')]),conj(['tire','tires','tire','tirons','tirez','tirent'],'tiré','tirer'),'regulier','ongoing/46.csv:536','La source donne jbed, jbdi, njbed et kayjbed ; les autres formes suivent le modèle de dfe3.',[
- "jbed lbab 3endek, bach yt7ell. || Tire| la porte| vers toi,| pour qu’| elle s’ouvre.",
+ "jbed{tire#verbe} lbab 3endek{vers_toi#preposition}, bach yt7ell. || Tire| la porte| vers toi,| pour qu’| elle s’ouvre.",
  "jbedt l5iT, w llamba Tfat. || J’ai tiré| le fil,| et| la lampe| s’est éteinte.",
  "ma_tjbedch bjehd, ghadi_ytherres! || Ne tire pas| fort,| ça va casser !",
  "l7ajja zahra jebdat tournouvis men SSendou9. ||0,1 L7ajja Zahra| a sorti| un tournevis| de| la caisse.",
- "jbedna lmesmar men l7iT. || Nous avons tiré| le clou| du|3 mur.",
+ "jbedna lmesmar men l7iT. || Nous avons retiré| le clou| du|3 mur.",
  "ghadi_njbed lkarTa dyali. || Je vais sortir|2 ma |1carte.",
  "7mida kayjbed lmouTour b yeddou. || Hmida| tire| la moto| avec| sa main.",
  "jebdi rridou bchwiya, 3afak. || Tire| le rideau| doucement,| s’il te plaît."])
