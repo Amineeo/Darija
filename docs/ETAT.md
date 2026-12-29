@@ -187,7 +187,8 @@
   - chacune : 3 fiches, 5 leçons, 55 exercices, dialogue, texte, mise en situation ; 29 enregistrements réels par unité, comparés à leur texte par transcription automatique ;
   - relues une fois par `relecteur-darija`, puis corrigées ; 14,9 % de mots sans enregistrement (276 sur 1 855) ;
   - deux défauts corrigés dans l'application, avec tests : une phrase vue la fois d'avant pouvait revenir au bilan ou en révision ; la recherche des phrases sonores d'un mot devenait trop lente ;
-  - parcours complets : pas encore joués.
+  - `npm run parcours` joué en entier sur chacune, l'une après l'autre, puis `npm run parcours:suivi` avec 64 unités : aucun défaut mesuré ; écrans regardés en clair et en sombre ;
+  - vu à l'écran : du balisage de rédaction (`{…}`) dans une explication de l'unité 64. Corrigé après les parcours, ainsi que dans les unités 49 (dialogue) et 62 (note d'un verbe) ; `ecrire.py` refuse désormais ce balisage.
 - Consignes « J'observe » des unités 1 à 48 comparées une à une aux phrases affichées, le 28 décembre 2026 : 23 réécrites, dans les unités 20, 23, 26, 28, 29, 30, 33, 34, 42 et 48 ; elles demandaient une chose absente de l'écran, souvent tirée du dialogue. Fusionné le 28 décembre 2026, avec l'accord de l'utilisateur.
 - Tirage des questions allégé le 28 décembre 2026 : le test « questions sans double réponse » dépassait de nouveau 30 secondes. `tirer`, dans `src/domaine/epreuves.ts`, sort les phrases une à une au lieu de mélanger toute la liste ; même hasard, mais pas les mêmes questions qu'avant pour une graine donnée (deux tests ajoutés). La suite de tests passe de 132 à 54 secondes. Fusionné le 28 décembre 2026, avec l'accord de l'utilisateur.
 - Composition des séances, corrigée le 28 décembre 2026 : la même question pouvait être posée deux fois de suite pour deux mots différents (test ajouté).

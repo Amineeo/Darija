@@ -70,7 +70,7 @@ rrbaT ; الرباط ; nom ; - ; - ; Rabat
 Tanja ; طنجة ; nom ; - ; - ; Tanger
 merrakech ; مرّاكش ; nom ; - ; - ; Marrakech
 ''')
-u.verbe('fesser','fesser','فسّر',['expliquer'],('a1-14-telephone',0,0),([('3eyyeT','fesser'),('3eyyT','fessr')],[('عيّط','فسّر')]),el(conj(['explique','expliques','explique','expliquons','expliquez','expliquent'],'expliqué','expliquer')),'regulier','sentences.csv:16231','La source donne fesser, nfesser et tfesser ; les autres formes suivent le modèle de 3eyyeT. Un peu plus soigné que chre7 et fehhem. La personne se place après, avec l : fesser{explique#verbe@b1-62-fesser} liya.',[
+u.verbe('fesser','fesser','فسّر',['expliquer'],('a1-14-telephone',0,0),([('3eyyeT','fesser'),('3eyyT','fessr')],[('عيّط','فسّر')]),el(conj(['explique','expliques','explique','expliquons','expliquez','expliquent'],'expliqué','expliquer')),'regulier','sentences.csv:16231','La source donne fesser, nfesser et tfesser ; les autres formes suivent le modèle de 3eyyeT. Un peu plus soigné que chre7 et fehhem. La personne se place après, avec l : fesser liya.',[
  "fesser{explique#verbe@b1-62-fesser} liya, 3afak. ||0,1 Explique-moi,| s’il te plaît.",
  "daba ghadi_nfesser lik koulchi. || Maintenant,|1,2,3 je vais tout t’expliquer.",
  "l2oustad fesser dders mezyan. || Le professeur|1,3 a bien expliqué|2 la leçon.",

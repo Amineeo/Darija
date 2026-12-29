@@ -239,10 +239,19 @@ class Unite:
     def ecrire(s):
         for e in dict.fromkeys(s.err): print(e)
         if any(e.startswith(('INCONNU','INDICE')) for e in s.err): print('non écrit',len(s.err)); return False
-        d=C+s.uid; os.makedirs(d,exist_ok=True)
-        for f,o in(('unite',s.uni),('mots',s.mots),('verbes',s.verbes),('grammaire',s.gram),('lecons',s.lecons),('dialogue',s.dial),('texte',s.txt),('situation',s.sit),('exercices',s.ex),('ecoute',s.ecoute)):
+        d=C+s.uid
+        fichiers=(('unite',s.uni),('mots',s.mots),('verbes',s.verbes),('grammaire',s.gram),('lecons',s.lecons),('dialogue',s.dial),('texte',s.txt),('situation',s.sit),('exercices',s.ex),('ecoute',s.ecoute))
+        # Le balisage de rédaction ne doit jamais arriver à l'écran.
+        restes=[(f,t) for f,o in fichiers for t in textes(o) if '{' in t or '}' in t]
+        for f,t in restes: print('BALISAGE',f,t[:120])
+        if restes: return False
+        os.makedirs(d,exist_ok=True)
+        for f,o in fichiers:
             open(f'{d}/{f}.json','w').write(json.dumps(o,ensure_ascii=False,indent=2)+'\n')
         print('écrit',len(s.mots),len(s.ex),len(s.ecoute)); return True
+def textes(o):
+    if isinstance(o,str): return [o]
+    return [t for x in (o.values() if isinstance(o,dict) else o if isinstance(o,list) else ()) for t in textes(x)]
 def conj(pres,part,inf,elision=False,aux='avoir'):
     "pres : 6 formes (je tu il nous vous ils)"
     P={'1s':0,'2sm':1,'2sf':1,'3sm':2,'3sf':2,'1p':3,'2p':4,'3p':5}; S={'1s':'je','2sm':'tu','2sf':'tu','3sm':'il','3sf':'elle','1p':'nous','2p':'vous','3p':'ils'}

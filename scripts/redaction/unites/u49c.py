@@ -81,7 +81,7 @@ u.dialogue("Le mariage de Karim et Hajar","À Marrakech, un samedi soir. Adam ar
  "Adam : 3a9el! w fin ghadi_ydewzou chher_l3sel? || Je m’en souviens !| Et| où| vont-ils passer| leur lune de miel ?",
  "Salma : f chefchawen. w nta a adam, imta nfer7ou bik? || À| Chefchaouen.| Et| toi,|4,5 Adam,| quand|7,8 fêterons-nous ton mariage ?",
  "Adam : ana? ghir nsali ddjaj, nfekker! || Moi ?| Dès que| je finis| le poulet,| j’y réfléchis !"],[
- ("Pourquoi Adam est-il seul en arrivant ?",["Il s’est trompé de salle","Les invités arrivent bien plus tard que l’heure annoncée","Le mariage est annulé"],1,"ttmenya hiya l3echra! daba, ghir{seulement#adverbe} l3a2ila."),
+ ("Pourquoi Adam est-il seul en arrivant ?",["Il s’est trompé de salle","Les invités arrivent bien plus tard que l’heure annoncée","Le mariage est annulé"],1,"ttmenya hiya l3echra! daba, ghir l3a2ila."),
  ("Qui habille Hajar ?",["La neggafa","Salma","Sa mère"],0,"hadik nneggafa. hiya lli katlebbesha."),
  ("Quand vient le dîner ?",["À huit heures","Avant l’arrivée d’Adam","Dès que les porteurs ont fini, vers une heure du matin"],2,"ghir ysaliw, kayn l3cha.")])
 u.texte("Le mariage sans lumière",[
