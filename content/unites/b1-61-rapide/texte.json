@@ -3,9 +3,9 @@
   "titre": "Le message vocal",
   "phrases": [
     {
-      "arabe": "كريم ف الطاكسي. جا ليه ميساج من مّو، فيه تلاتة د دقايق د الهضرة!",
-      "latin": "karim f TTaksi. ja lih misaj men mmou, fih tlata d d9aye9 d lheDra!",
-      "francais": "Karim est dans le taxi. Il a reçu un message de sa mère, avec trois minutes de paroles !",
+      "arabe": "كريم ف الطاكسي. جاه ميساج من عند مّو، فيه تلاتة د دقايق!",
+      "latin": "karim f TTaksi. jah misaj men 3end mmou, fih tlata d d9aye9!",
+      "francais": "Karim est dans le taxi. Il a reçu un message de sa mère, de trois minutes !",
       "audio": null,
       "segments": [
         {
@@ -53,37 +53,24 @@
           ]
         },
         {
-          "arabe": "جا",
-          "latin": "ja",
-          "mot_id": "a1-10-fin-ja",
+          "arabe": "جاه",
+          "latin": "jah",
+          "mot_id": "a1-05-ja",
           "nature": "verbe",
-          "glose": "il se trouve",
-          "francais_indices": [
-            5,
-            6,
-            7
-          ]
-        },
-        {
-          "arabe": "ليه",
-          "latin": "lih",
-          "mot_id": "a1-14-liya",
-          "nature": "preposition",
           "parties": [
             {
-              "arabe": "ل",
-              "latin": "l",
-              "nature": "preposition",
-              "role": "preposition"
+              "arabe": "جا",
+              "latin": "ja",
+              "role": "radical"
             },
             {
-              "arabe": "يه",
-              "latin": "ih",
+              "arabe": "ه",
+              "latin": "h",
               "nature": "pronom",
               "role": "pronom"
             }
           ],
-          "glose": "à lui, lui",
+          "glose": "il lui est venu : il a reçu",
           "francais_indices": [
             5,
             6,
@@ -107,6 +94,16 @@
           "mot_id": "a1-01-men",
           "nature": "preposition",
           "glose": "de",
+          "francais_indices": [
+            10
+          ]
+        },
+        {
+          "arabe": "عند",
+          "latin": "3end",
+          "mot_id": null,
+          "nature": "preposition",
+          "glose": "chez",
           "francais_indices": [
             10
           ]
@@ -177,39 +174,6 @@
           "francais_indices": [
             14,
             15
-          ]
-        },
-        {
-          "arabe": "د",
-          "latin": "d",
-          "mot_id": "a1-02-dyal",
-          "nature": "preposition",
-          "glose": "de : forme courte de dyal",
-          "francais_indices": [
-            16
-          ]
-        },
-        {
-          "arabe": "الهضرة",
-          "latin": "lheDra",
-          "mot_id": "a2-36-hedra",
-          "nature": "nom",
-          "parties": [
-            {
-              "arabe": "ال",
-              "latin": "l",
-              "nature": "article",
-              "role": "article"
-            },
-            {
-              "arabe": "هضرة",
-              "latin": "heDra",
-              "role": "radical"
-            }
-          ],
-          "glose": "les paroles, la façon de parler",
-          "francais_indices": [
-            17
           ]
         }
       ],
@@ -346,9 +310,9 @@
       "review_status": "a_relire"
     },
     {
-      "arabe": "كريم سمع غير ربعة د الكلمات: « خبز، عشرين، اليوم، دغيا! »",
-      "latin": "karim sme3 ghir reb3a d lkelmat: « 5oubz, 3echrin, lyoum, dghya! »",
-      "francais": "Karim a entendu seulement quatre mots : « Pain, vingt, aujourd’hui, vite ! »",
+      "arabe": "كريم سمع غير ربعة د الكلمات: « عشرين، اليوم، الخبز، دغيا! »",
+      "latin": "karim sme3 ghir reb3a d lkelmat: « 3echrin, lyoum, l5oubz, dghya! »",
+      "francais": "Karim a entendu seulement quatre mots : « Vingt, aujourd’hui, le pain, vite ! »",
       "audio": null,
       "segments": [
         {
@@ -425,23 +389,13 @@
           ]
         },
         {
-          "arabe": "خبز",
-          "latin": "5oubz",
-          "mot_id": "a1-03-5oubz",
-          "nature": "nom",
-          "glose": "du pain",
-          "francais_indices": [
-            6
-          ]
-        },
-        {
           "arabe": "عشرين",
           "latin": "3echrin",
           "mot_id": "a1-04-3echrin",
           "nature": "nombre",
           "glose": "vingt",
           "francais_indices": [
-            7
+            6
           ]
         },
         {
@@ -451,7 +405,30 @@
           "nature": "adverbe",
           "glose": "aujourd’hui",
           "francais_indices": [
-            8
+            7
+          ]
+        },
+        {
+          "arabe": "الخبز",
+          "latin": "l5oubz",
+          "mot_id": "a1-03-5oubz",
+          "nature": "nom",
+          "parties": [
+            {
+              "arabe": "ال",
+              "latin": "l",
+              "role": "article"
+            },
+            {
+              "arabe": "خبز",
+              "latin": "5oubz",
+              "role": "radical"
+            }
+          ],
+          "glose": "le pain",
+          "francais_indices": [
+            8,
+            9
           ]
         },
         {
@@ -461,7 +438,7 @@
           "nature": "adverbe",
           "glose": "vite",
           "francais_indices": [
-            9
+            10
           ]
         }
       ],
@@ -1208,7 +1185,7 @@
     {
       "arabe": "دابا، كريم كيسمع كل ميساج جوج مرّات. و إلا ما فهمش، كيڭول: « أ الواليدة، عاودي ليا بشوية! »",
       "latin": "daba, karim kaysme3 koul misaj jouj merrat. w ila ma fhemch, kaygoul: « a lwalida, 3awdi liya bchwiya! »",
-      "francais": "Maintenant, Karim écoute chaque message deux fois. Et s’il n’a pas compris, il dit : « Maman, répète-moi ça doucement ! »",
+      "francais": "Maintenant, Karim écoute chaque message deux fois. Et s’il n’a pas compris, il dit : « Maman, répète-moi ça lentement ! »",
       "audio": null,
       "segments": [
         {

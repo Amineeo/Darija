@@ -11,7 +11,7 @@ skout ; سكوت ; expression ; skout ; - ; silence !
 fekkerni ; فكّرني ; verbe ; fekkerni ; - ; rappelle-moi
 bl_mounasaba ; بالمناسبة ; expression ; bl-mounasaba ; - ; à propos, au fait
 3la_koul_7al ; على كلّ حال ; expression ; 3la-koul-7al ; - ; en tout cas, de toute façon
-awddi ; أودّي ; expression ; awddi ; - ; ma foi, eh bien
+awddi ; أودّي ; expression ; awddi ; - ; eh bien, disons
 f_rasek ; فراسك ; expression ; f-rasek ; - ; tu le sais, tu sais
 f_5barek ; فخبارك ; expression ; f-5barek ; - ; tu es au courant ?
 3ad ; عاد ; adverbe ; 3ad ; - ; à l’instant, tout juste
@@ -25,6 +25,9 @@ ach_5barek ; أش خبارك ; expression ; ach-5barek ; - ; comment vas-tu ?
 ach_5barkoum ; أش خباركم ; expression ; ach-5barek ; - ; comment allez-vous ?
 fin_ghberti ; فين غبرتي ; expression ; fin-ghberti ; - ; où étais-tu passé ?
 ghbour_hada ; غبور هادا ; expression ; ghbour ; - ; ça fait longtemps !
+gelbi_setta_tes3oud ; ڭلبي ستّة تسعود ; expression ; gleb-setta ; - ; change de sujet (à une femme)
+gelbou_setta_tes3oud ; ڭلبو ستّة تسعود ; expression ; gleb-setta ; - ; changez de sujet
+fessri ; فسّري ; verbe ; - ; - ; explique (à une femme)
 gleb_setta_tes3oud ; ڭلب ستّة تسعود ; expression ; gleb-setta ; - ; change de sujet
 5ellini_nkemmel ; خلّيني نكمّل ; expression ; 5ellini-nkemmel ; - ; laisse-moi finir
 5elliwni_nkemmel ; خلّيوني نكمّل ; expression ; 5ellini-nkemmel ; - ; laissez-moi finir
@@ -38,7 +41,7 @@ rana ; رانا ; autre ; a2-22-rah ; ra.را.r+na.نا.o ; nous… (j’insiste
 ballik ; بالّيك ; expression ; - ; - ; il t’a semblé (ban lik, dit vite)
 ghatji ; غتجي ; verbe ; a1-05-ja ; ghat.غت.p+ji.جي.r ; tu vas venir
 ghaytzewwej ; غيتزوّج ; verbe ; b1-49-tzewwej ; ghay.غي.p+tzewwej.تزوّج.r ; il va se marier
-ghatzewwej ; غتزوّج ; verbe ; b1-49-tzewwej ; gha.غ.p+tzewwej.تزوّج.r ; tu vas te marier
+ghattzewwej ; غتتزوّج ; verbe ; b1-49-tzewwej ; ghat.غت.p+tzewwej.تزوّج.r ; tu vas te marier
 ghanakoul ; غناكل ; verbe ; a1-04-kla ; ghan.غن.p+akoul.اكل.r ; je vais manger
 ghandir ; غندير ; verbe ; a1-01-dar ; ghan.غن.p+dir.دير.r ; je vais faire
 gelti ; ڭلتي ; verbe ; b1-38-gal ; gel.ڭل.r+ti.تي.s ; tu as dit
@@ -72,15 +75,15 @@ ljaw ; الجوّ ; nom ; a1-13-jaw ; l.ال.a+jaw.جوّ.r ; le temps, la mét�
 ghatrje3i ; غترجعي ; verbe ; a2-18-rje3 ; ghat.غت.p+rje3.رجع.r+i.ي.s ; tu vas rentrer, à une femme
 mmou ; مّو ; nom ; - ; - ; sa mère
 ''')
-u.verbe('dwa','dwa','دوا',['parler'],('b1-51-humour',0,0),([('bka','dwa'),('bki','dwi'),('bk','dw')],[('بكا','دوا'),('بكي','دوي'),('بك','دو')]),conj(['parle','parles','parle','parlons','parlez','parlent'],'parlé','parler'),'defectueux','sentences.csv:4219','La source donne kadwi, tdwi, kaydwi et ndwiw ; les autres formes suivent le modèle de bka. Avec m3a pour la personne, 3la pour le sujet. À ne pas confondre avec le nom dwa, « médicament ».',[
+u.verbe('dwa','dwa','دوا',['parler'],('b1-51-humour',0,0),([('bka','dwa'),('bki','dwi'),('bk','dw')],[('بكا','دوا'),('بكي','دوي'),('بك','دو')]),conj(['parle','parles','parle','parlons','parlez','parlent'],'parlé','parler'),'defectueux','sentences.csv:4219','La source donne kadwi, tdwi, kaydwi et ndwiw ; les autres formes suivent le modèle de bka. Proche de hDer ; surtout « discuter, parler avec quelqu’un ou de quelque chose ». Avec m3a pour la personne, 3la pour le sujet. À ne pas confondre avec le nom dwa, « médicament ».',[
  "dwit m3a lmoudir. || J’ai parlé| avec| le directeur.",
  "3la men katdwiw? ||0,1 De qui| parlez-vous ?",
  "nadia katdwi bzzerba. || Nadia| parle| vite.",
- "ma_kandwich lfransawiya mezyan. || Je ne parle pas|2 bien |1français.",
+ "ma_kandwich bezzaf. || Je ne parle pas| beaucoup.",
  "wach dwiti m3aha? || Est-ce que| tu as parlé| avec elle ?",
  "aji ndwiw chwiya. || Viens,| on va parler| un peu.",
  "ghadi_ydwi m3ak ghedda. || Il va parler| avec toi| demain.",
- "ma_tdwich 3la nnas! || Ne parle pas| sur| les gens !"])
+ "ma_tdwich 3la nnas! || Ne parle pas| dans le dos| des gens !"])
 u.verbe('9ate3','9aTe3','قاطع',['interrompre','couper la parole'],('b1-59-etranger',0,0),([('hajer','9aTe3'),('hajr','9aT3')],[('هاجر','قاطع')]),el(conj(['interromps','interromps','interrompt','interrompons','interrompez','interrompent'],'interrompu','interrompre')),'regulier','sentences.csv:9258','La source donne n9aTe3, 9aTe3t et ma t9aTe3nich ; les autres formes suivent le modèle de hajer. La personne suit le verbe : 9aTe3tek, « je t’ai interrompu ».',[
  "sme7_liya 9aTe3tek. || Pardon,| je t’ai interrompu.",
  "ma_t9aTe3nich, 3afak! || Ne m’interromps pas,| s’il te plaît !",
