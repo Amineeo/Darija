@@ -650,6 +650,25 @@ Plan accepté par l'utilisateur le 27 décembre 2026.
 | `briz` écrit بريز | le latin et l'arabe disent la même chose |
 | Écoutes 1232 et 2986 retirées ; 1483 et 3064 rapprochées du son | texte différent de l'enregistrement |
 
+## Unités B1 57 et 58
+
+Écrites sans plan préalable, à la demande de l'utilisateur.
+
+| Décision | Raison |
+|---|---|
+| Six notions ajoutées à `content/grammaire.json` : ne veut pas marcher, faire réparer, combien faut-il pour ; pareil ou différent, opposer, pas autant que | chaque unité enseigne trois notions |
+| « Faire réparer » enseigné par `3Tit… l… ySle7ou`, et non par `dar` | la darija n'a pas de verbe « faire faire » employé seul |
+| `jre7t yeddi` dans l'exemple ; `jre7t rasi` signalé dans une note | `rasi` veut dire aussi « ma tête » |
+| `lou5ra` écrit pour l'écoute 212 ; `ou5ra`, et non `5ra`, dans les phrases de l'unité 58 | sans le `ou`, on entend un mot grossier |
+| « Système » : exemple `nniDam dyal l5edma`, note sur le sens politique | employé seul, le mot peut désigner le régime |
+| `ta3aTouf` traduit « compassion, empathie », et non « solidarité » | DODa donne « sympathetic » |
+| `me5talef 3la` enseigné ; `men` signalé et accepté | DODa atteste les deux |
+| `nta9el` gardé, avec une note : `r7el` est plus courant pour déménager | verbe attesté dans DODa, un peu plus soigné |
+| `lavantaj` sans second article | l'enregistrement 1502 dit `lavantaj houwa` |
+| Mots soignés gardés avec une note : `bouldan`, `9arra`, `mabadi2`, `2aman`, `moujtama3`, `5ouSouSan` | mots attestés ; registre signalé |
+| Dialogue et situation 58 sans « les gens se pressent tout le temps » | comparer sans généraliser à un pays |
+| Écoutes 420, 2973, 2627 et 864 retirées | tournure peu sûre, phrase obscure hors contexte, ou moqueuse |
+
 ## « Mon cahier » par unité
 
 | Décision | Raison |
