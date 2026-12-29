@@ -1,0 +1,106 @@
+from u71b import *
+F=u.fiche
+F('verite-generale',["Un proverbe parle de tout le monde. Il commence souvent par lli, « celui qui » : lli bgha l3sel, « qui veut le miel ».","Après lli, un verbe au passé peut décrire une vérité de toujours : lli 7fer chi 7oufra, « qui creuse un trou ».","Dans les proverbes, la négation est souvent courte : ma, sans -ch. ma yde5lou debban, « il n’y entre pas de mouches »."],
+ "lli_7fer_chi_7oufra_kayTi7_fiha. || Tel est pris qui croyait prendre.",
+ "Le français dit « qui dort dîne », au présent. La darija mélange passé et présent : lli 7fer, au passé, puis kayTi7, au présent.",[
+ "lli 7fer chi 7oufra kayTi7 fiha. || Celui qui| creuse| un| trou| tombe| dedans.",
+ "ma_t9elle9ch a weldi, dwam_l7al_men_lmou7al. || Ne t’inquiète pas,|1,2 mon garçon,| rien ne dure toujours.",
+ "had lmoutour r5iS? ma_ymkench_t7kem_3la_ktab_men_lghlaf_dyalou! || Ce| moteur| n’est pas cher ?| Il ne faut pas se fier aux apparences !",
+ "lli bgha l3sel yesber l 9riS nn7el. || Qui| veut| le miel| supporte|4,5 la piqûre| des abeilles.",
+ "sket a yassin: lfemm_lmesdoud_ma_yde5lou_debban. || Tais-toi,|1,2 Yassine :| le silence est d’or.",
+ "sewwel jeddi: sewwel_lmjerreb_w_ma_tsewwel_Tbib. || Demande à| mon grand-père :| l’expérience vaut mieux que la science.",
+ "ddar Sghira, walakin fin_ma_kayn_l7oubb_kayn_l2iman. || La maison| est petite,| mais| là où il y a de l’amour, il y a de la foi.",
+ "TToumoubil r5iSa, walakin bla_moutour: ma_ymkench_ykoun_3endek_koulchi. || La voiture| n’est pas chère,| mais| sans moteur :| on ne peut pas tout avoir.",
+ "9ra{lis} l3e9d mezyan: d5oul_l7emmam_machi_b7al_5roujou. || Lis| le contrat| bien :| on n’en sort pas comme on y est entré.",
+ "bchwiya a yassin, lli_zreb_t3eTTel. || Doucement,|1,2 Yassine,| qui se presse arrive en retard.",
+ "sir bchwiya, lli_5af_nja. || Va| doucement,| prudence est mère de sûreté.",
+ "hada dderS dyal lyoum. || C’est| la leçon| du| jour."],
+ "lli 7fer chi 7oufra kayTi7ou fiha. || Celui qui| creuse| un| trou| tombe| dedans.","lli, « celui qui », est au singulier : kayTi7. Et un proverbe ne change pas : on le dit en bloc.",
+ "Un proverbe ne prouve rien : souvent, un autre dit le contraire. Dreb l7did ma 7eddou s5oun pousse à se presser ; lli zreb t3eTTel, à ralentir.",[
+ ('vocabulaire',"lli bgha l3sel, traduit mot à mot en français","Personne ne parle de miel : dis « on n’a rien sans peine »."),
+ ('vocabulaire',"lfemm lmesdoud…, à une personne âgée","Elle entendra « tais-toi ». Garde-le pour tes amis, ou pour toi."),
+ ('ordre',"l3sel lli bgha yesber","Un proverbe garde son ordre : lli bgha l3sel yesber…")])
+F('ma-7edd',["ma 7edd… : « tant que ». Avec une terminaison de personne : ma 7eddi, ma 7eddek, ma 7eddou, ma 7eddha.","Ensuite vient un adjectif, un lieu ou un verbe : ma 7eddou s5oun, « tant qu’il est chaud » ; ma 7eddek hna, « tant que tu es ici ».","Au pluriel : ma 7eddna, ma 7eddkoum, ma 7eddhoum."],
+ "Dreb_l7did_ma_7eddou_s5oun! || Il faut battre le fer tant qu’il est chaud !",
+ "Le français dit « tant que » et ajoute « il est ». La darija met la personne à la fin de ma 7edd, et n’a pas besoin du verbe « être ».",[
+ "chreb atay ma_7eddou s5oun! || Bois| ton thé| tant qu’il est| chaud !",
+ "ma_7eddek hna, 3awenni. || Tant que tu es| ici,| aide-moi.",
+ "Dreb_l7did_ma_7eddou_s5oun! || Il faut battre le fer tant qu’il est chaud !",
+ "ma_7eddna 7da lb7er, yallah n3oumou! || Tant que nous sommes| près de| la mer,| allez,| nageons !",
+ "ma_7eddi 3eyyan, ma_ghadich_n5rej. || Tant que je suis| fatigué,| je ne sortirai pas.",
+ "ma_7eddha hna, sewwelha. || Tant qu’elle est| ici,| demande-lui.",
+ "ma_7eddkoum f lmeghrib, hDrou b ddarija! || Tant que vous êtes| au| Maroc,| parlez| en| darija !",
+ "ma_7eddhoum m3ana, ddenya_hanya. || Tant qu’ils sont| avec nous,| tout va bien.",
+ "koul l5oubz ma_7eddou s5oun. || Mange| le pain| tant qu’il est| chaud.",
+ "ma_7eddek Sghir, t3ellem! || Tant que tu es| jeune,| apprends !",
+ "ma_7eddou m9elle9, ma_thDerch m3ah. || Tant qu’il est| énervé,| ne parle pas| avec lui.",
+ "ma_7eddha 5eddama, 5elliha. || Tant qu’elle| marche,| laisse-la."],
+ "chreb atay ma_7edd s5oun. || Bois| ton thé| tant qu’il est| chaud.","Il manque la personne : ma 7eddou s5oun.",
+ "Dans ma 7edd, ma n’est pas une négation. ma 7eddou s5oun veut bien dire « tant qu’il est chaud », et non « il n’est pas chaud ».",[
+ ('personne',"atay, ma 7eddha s5oun","atay est masculin : ma 7eddou s5oun."),
+ ('negation',"ma 7eddouch s5oun","Pas de -ch : ici, ma ne nie rien. Dis ma 7eddou s5oun."),
+ ('vocabulaire',"7tta s5oun, pour « tant qu’il est chaud »","7tta, c’est « jusqu’à ». « Tant que » : ma 7edd…")])
+F('illustrer',["Pour citer un proverbe, annonce-le : lmatal kaygoul:, « le proverbe dit : » ; kif kaygoulou:, « comme on dit : ».","Puis relie-le à ta situation : ya3ni, « c’est-à-dire » ; b7al, « comme » ; hadchi kayfekkerni f, « cela me rappelle ».","Un proverbe suffit. Place-le à la fin : il résume ton idée et laisse l’autre répondre."],
+ "kif_kaygoulou: tsenna_w_chouf! || Comme on dit :| attends de voir !",
+ "Le français dit « comme dit le proverbe ». La darija dit aussi kif kaygoulou, « comme ils disent », sans préciser qui.",[
+ "lmatal_kaygoul: « lli_bgha_l3sel_yesber_l_9riS_nn7el ». || Le proverbe dit :| « On n’a rien sans peine. »",
+ "kif_kaygoulou: tsenna_w_chouf! || Comme on dit :| attends de voir !",
+ "ma_3emmrek_testeslem! || N’abandonne jamais !",
+ "yassin ferge3_rremmana, ya3ni goul_lina koulchi. || Yassine| a vendu la mèche,| c’est-à-dire| dis-nous| tout.".replace("ya3ni goul_lina koulchi. || Yassine| a vendu la mèche,| c’est-à-dire| dis-nous| tout.","ya3ni gal koulchi. || Yassine| a vendu la mèche,| c’est-à-dire| qu’il a dit| tout."),
+ "hadchi kayfekkerni f jeddi. || Cela| me rappelle|2 -| mon grand-père.".replace("| me rappelle|2 -| mon grand-père.","|1,2 me rappelle| mon grand-père."),
+ "bghina nsafrou, walakin dar_l3Sa_f_rrwiDa! || Nous voulions| voyager,| mais| il a mis des bâtons dans les roues !",
+ "kant3ellem ddarija de99a_de99a. || J’apprends| la darija| petit à petit.",
+ "hada matal 3la SSber. || C’est| un proverbe| sur| la patience.",
+ "matalan: jme3_ldwayer_zzman! || Par exemple :| mets de côté pour les mauvais jours !",
+ "kif_kaygoulou, ma_ymkench_ykoun_3endek_koulchi. || Comme on dit,| on ne peut pas tout avoir.",
+ "ma_t5afch, dwam_l7al_men_lmou7al, kif_kaygoulou. || N’aie pas peur,| rien ne dure toujours,| comme on dit.",
+ "lmatal_kaygoul: « lli_7fer_chi_7oufra_kayTi7_fiha ». || Le proverbe dit :| « Tel est pris qui croyait prendre. »"],
+ "lmatal_kaygoul: ana 3eyyan. || Le proverbe dit :| moi,| je suis fatigué.","lmatal kaygoul annonce un vrai proverbe, pas une phrase personnelle. Dis simplement : ana 3eyyan.",
+ "Entre amis, une moitié de proverbe suffit : lli zreb… Chacun connaît la fin.",[
+ ('vocabulaire',"lmatal kayhDer","Un proverbe « dit » : lmatal kaygoul."),
+ ('vocabulaire',"trois proverbes de suite","Un seul suffit, sinon on ne t’écoute plus."),
+ ('vocabulaire',"dar l3Sa f rrwiDa, traduit au pluriel","En darija, un seul bâton et une seule roue : l3Sa, rrwiDa.")])
+u.dialogue("La voiture de Yassine","À Agadir, devant le café de Lahcen. Yassine arrive à pied, très fier : il vient d’acheter une voiture. Khadija et Moulay Hmed ont chacun leurs proverbes. Adam, lui, a son cahier.",[
+ "Yassine : chrit Toumoubil! 7mra, zwina, w r5iSa! || J’ai acheté| une voiture !| Rouge,| belle| et| pas chère !",
+ "Khadija : a yassin, ma_ymkench_t7kem_3la_ktab_men_lghlaf_dyalou. ||0,1 Yassine,| il ne faut pas se fier aux apparences.",
+ "Adam : hada matal jdid! fin ddefter dyali? || C’est|2 un nouveau |1proverbe !| Où est|5 mon |4cahier ?",
+ "Lahcen : w chkoun ba3ha lik? || Et| qui|2,3 te l’a vendue ?",
+ "Yassine : wa7ed rrajel. ma_dwach bezzaf. ||0,1 Un homme.| Il n’a pas parlé| beaucoup.",
+ "Moulay Hmed : kif_kaygoulou: lfemm_lmesdoud_ma_yde5lou_debban. || Comme on dit :| le silence est d’or.",
+ "Khadija : 3lach ma_sewweltich chi_wa7ed 9bel? sewwel_lmjerreb_w_ma_tsewwel_Tbib! || Pourquoi| n’as-tu pas demandé à| quelqu’un| avant ?| L’expérience vaut mieux que la science !",
+ "Yassine : walakin Dreb_l7did_ma_7eddou_s5oun! kan 5aSSni nchriha dghya! || Mais| il faut battre le fer tant qu’il est chaud !|2,3 Je devais| l’acheter| vite !",
+ "Khadija : lli_bgha_l3sel_yesber_l_9riS_nn7el. nta ma_Sbertich 7tta d9i9a! || On n’a rien sans peine.| Toi,| tu n’as pas patienté| même| une minute !",
+ "Adam : bchwiya, 3afakoum! matal, w matal… lwer9a 3amra! || Doucement,| s’il vous plaît !| Un proverbe,| et| un proverbe…| La feuille| est pleine !",
+ "Lahcen : yallah nchoufouha. fin hiya? || Allez,| on va la voir.| Où| est-elle ?",
+ "Yassine : hahiya! 7da l9ahwa. ch7al zwina! || La voici !| À côté du| café.|3,4 Qu’elle est belle !",
+ "Lahcen : zwina, iyeh. walakin… fin lmoutour? || Belle,| oui.| Mais…| où est| le moteur ?",
+ "Yassine : lmoutour? …ya_laTif! || Le moteur ?| …Oh là là !",
+ "Moulay Hmed : daba fhemt 3lach ma_kaynch SSda3: hada lhoudou2_lli_kaysbe9_l3aSifa! || Maintenant,| je comprends| pourquoi| il n’y a pas de| bruit :| c’est| le calme avant la tempête !",
+ "Khadija : 39el 3la ttellaja lli bi3ti liya. lli_7fer_chi_7oufra_kayTi7_fiha! || Souviens-toi| du| réfrigérateur| que|4,5 tu m’as vendu.| Tel est pris qui croyait prendre !",
+ "Yassine : wa5a, hada derS. walakin ma_3emmri_nesteslem! ghadi_nSaweb lmoutour, de99a_de99a! || D’accord,| c’est| une leçon.| Mais| je n’abandonne jamais !| Je vais réparer| le moteur,| petit à petit !",
+ "Lahcen : tSaweb lmoutour? ma_kaynch lmoutour, a yassin! || Réparer| le moteur ?| Il n’y a pas de| moteur,|4,5 Yassine !",
+ "Moulay Hmed : ma_t9elle9ch a weldi. dwam_l7al_men_lmou7al. || Ne t’inquiète pas,|1,2 mon garçon.| Rien ne dure toujours.",
+ "Adam : w hada lmatal dyali ana: TToumoubil bla_moutour, ma_katchrebch lisans! || Et| voici|3,4 mon |2proverbe|4 à moi :| la voiture| sans moteur| ne boit pas| d’essence !".replace("|3,4 mon |2proverbe|4 à moi :","|3 mon |2proverbe|4 à moi :")],[
+ ("Que manque-t-il à la voiture de Yassine ?",["Les roues","Le moteur","Les portes"],1,"walakin… fin lmoutour?"),
+ ("Quel tour Yassine a-t-il joué autrefois à Khadija ?",["Il lui a vendu un réfrigérateur en panne","Il a cassé sa voiture","Il a perdu son cahier"],0,"39el 3la ttellaja lli bi3ti liya."),
+ ("Que décide Yassine à la fin ?",["Il rend la voiture","Il la vend à Lahcen","Il veut réparer un moteur qui n’existe pas"],2,"ghadi nSaweb lmoutour, de99a de99a!")])
+u.texte("Un proverbe par jour",[
+ "koul SSba7, moulay_7med kaygoul matal, w l7sen kayketbou f lwer9a. || Chaque| matin,| Moulay Hmed| dit| un proverbe,| et| Lahcen| l’écrit| sur| la feuille.",
+ "nhar_ttnin: « tsenna_w_chouf! » wa7ed rrajel tsenna l9ahwa dyalou sa3a kamla! || Lundi :| « Attends de voir ! »|2,3 Un homme| a attendu|6 son |5café| une heure| entière !",
+ "nhar ttlat: « lfemm_lmesdoud_ma_yde5lou_debban ». dak nnhar, 7tta_wa7ed ma_dwa! ||0,1 Mardi :| « Le silence est d’or. »| Ce| jour-là,| personne| n’a parlé !",
+ "nhar larb3: « lli_bgha_l3sel_yesber_l_9riS_nn7el ». ddrari bghaw l3sel fabour! ||0,1 Mercredi :| « On n’a rien sans peine. »| Les enfants| ont voulu| le miel| gratuitement !",
+ "nhar l5mis: « jme3_ldwayer_zzman! » w l7sen zad f ttaman dyal atay! ||0,1 Jeudi :| « Mets de côté pour les mauvais jours ! »| Et| Lahcen|5,6 a augmenté| le prix| du| thé !",
+ "w nhar jjem3a, chi_wa7ed kteb te7t lwer9a: « dwam_l7al_men_lmou7al »! || Et|1,2 vendredi,| quelqu’un| a écrit| sous| la feuille :| « Rien ne dure toujours » !"],[
+ ("Que s’est-il passé le jour de « lfemm lmesdoud… » ?",["Le café a fermé","Personne n’a parlé","Les enfants ont mangé du miel"],1,"dak nnhar, 7tta wa7ed ma dwa!"),
+ ("Qu’a fait Lahcen jeudi ?",["Il a augmenté le prix du thé","Il a offert le thé","Il a perdu la feuille"],0,"w l7sen zad f ttaman dyal atay!"),
+ ("Que veut dire le client avec le proverbe de vendredi ?",["Que le thé est très bon","Qu’il reviendra demain","Que ce prix ne durera pas"],2,"« dwam l7al men lmou7al »")])
+u.situation("Adam veut abandonner","Adam ferme son cahier d’un coup sec. Un enfant de six ans vient de corriger sa darija, devant tout le café. Trouve le bon proverbe, au bon moment.","Adam",[
+ ('debut',"3yit_men ddarija! ghadi_n7bes! || J’en ai assez de| la darija !| Je vais arrêter !",[("ma_3emmrek_testeslem! de99a_de99a! || N’abandonne jamais !| Petit à petit !",'motive'),("kif_kaygoulou: lfemm_lmesdoud_ma_yde5lou_debban. || Comme on dit :| le silence est d’or.",'vexe')],None),
+ ('vexe',"ya3ni nsedd femmi? 7tta nta? || C’est-à-dire| que je ferme| ma bouche ?|3,4 Toi aussi ?",[("la, sme7_liya! bghit ngoul: lli_bgha_l3sel_yesber_l_9riS_nn7el. || Non,| pardon !| Je voulais| dire :| on n’a rien sans peine.",'motive'),("tsenna_w_chouf. || Attends de voir.",'fin-froid')],None),
+ ('motive',"w ila ghleTt 9eddam nnas? || Et| si| je me trompe| devant| les gens ?",[("7tta ana kanghleT. hada howa dderS! ||0,1 Moi aussi,| je me trompe.|3,4 C’est ça,| la leçon !".replace("howa","houwa"),'plan'),("sewwel_lmjerreb_w_ma_tsewwel_Tbib: ana t3ellemt b7alek! || L’expérience vaut mieux que la science :| moi,| j’ai appris| comme toi !",'plan')],None),
+ ('plan',"wa5a. mnin nebda? || D’accord.| Par où| je commence ?",[("aji nhDerou koul_nhar, chwiya. || Viens,| on parle| chaque jour,| un peu.",'fin-ami'),("Dreb_l7did_ma_7eddou_s5oun: yallah daba! || Il faut battre le fer tant qu’il est chaud :| allez,| maintenant !",'fin-daba')],None),
+ ('fin-ami',"koul_nhar? w atay 3lik! || Chaque jour ?| Et|2 le thé| est pour toi !",[],('reussie',"Ton proverbe a rouvert le cahier d’Adam. Il te coûtera un thé par jour.")),
+ ('fin-daba',"daba? wa5a… fin hadak dderri Sghir? 3endi lih so2al! || Maintenant ?| D’accord…| Où est| ce| petit| garçon ?|6,8 J’ai une question|7 pour lui !".replace("| ce| petit| garçon ?|6,8 J’ai une question|7 pour lui !","| ce|5 petit |4garçon ?|6 J’ai|7 pour lui|8 une question !").replace("so2al","sou2al"),[],('reussie',"Adam repart au combat, crayon en main. L’enfant de six ans n’a qu’à bien se tenir.")),
+ ('fin-froid',"ntsenna chnou? bslama. || Attendre| quoi ?| Au revoir.",[],('maladroite',"Le proverbe tombait mal : Adam avait besoin d’un encouragement. Essaie ma 3emmrek testeslem."))])
+u.unite([('Yassine',"il a acheté une voiture, presque entière"),('Khadija',"un proverbe pour chaque bêtise"),('Moulay Hmed',"le propriétaire du café, sage et moqueur"),('Lahcen',"il cherche le moteur"),('Adam',"il écrit tout dans son cahier")],"Des proverbes au café",
+ "Au Maroc, les proverbes circulent dans les familles, au souk, au café. On les cite pour conseiller sans donner d’ordre, pour consoler, ou pour taquiner. Beaucoup ont plusieurs versions selon les villes : si tu entends une autre forme, elle n’est pas forcément fausse. Écoute à quel moment on les place : c’est là que se cache leur vrai sens.")
