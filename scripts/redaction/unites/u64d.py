@@ -1,0 +1,108 @@
+from u64c import *
+def E(*a,**k):
+    if 's' in k: k['seg']=k.pop('s')
+    u.E(*a,**k)
+C="Choisir la bonne traduction"; W="Écrire la phrase en darija"; R="Répondre en darija"; O="Remettre les mots dans l’ordre"; Q="Choisir la bonne réponse"
+A="Relier chaque mot à son sens"
+# 1
+E(1,'qcm',C,'n:generaliser','vocabulaire',"machi koulchi : pas tout.",p="machi koulchi ghali hna. ||1 Tout |0n’est pas| cher| ici.",c=["Rien n’est cher ici.","Tout n’est pas cher ici.","Tout est trop cher ici."],b=1)
+E(1,'trou',"Compléter : sauf",'ma3ada','vocabulaire',"ma3ada annonce l’exception.",p="koulchi ja, ma3ada yassin. || Tout le monde| est venu,| sauf| Yassine.",s=2,d=['ghir_ila','m3a'])
+E(1,'transformation',"Même phrase, mais nuancée : « pas toujours »",'n:generaliser','negation',"machi passe devant dima.",p="dima kaykoun rri7. ||0,1 Il y a toujours| du vent.",r=["machi dima kaykoun rri7. ||0,1,2 Il n’y a pas toujours| du vent."])
+E(1,'ordre',O,'ma3ada','ordre',"Le tout, ma3ada, puis l’exception.",p="koulchi zwin, ma3ada rri7. || Tout| est beau,| sauf| le vent.")
+E(1,'association',A,'ma3ada chi-nas 9lil-fin zedti-fih a1-12-merra-merra','vocabulaire',"9lil fin, rarement ; merra merra, de temps en temps.",a=[('ma3ada','sauf, à part'),('chi-nas','certains, certaines personnes'),('9lil-fin','rarement, il est rare que'),('zedti-fih','tu exagères, tu en rajoutes'),('a1-12-merra-merra','de temps en temps')])
+E(1,'trou',"Compléter : certains",'chi-nas','vocabulaire',"chi nas, puis un verbe au pluriel.",p="chi_nas kaybghiw SSda3. || Certains| aiment| le bruit.",s=0,d=['koul_nhar','ma3ada'])
+E(1,'trou',"Compléter : rarement",'9lil-fin','vocabulaire',"9lil fin se met devant le verbe.",p="9lil_fin kan5rej f llil. || C’est rare que| je sorte|2,3 le soir.",s=0,d=['chi_nas','dima'])
+E(1,'saisie',W,'n:generaliser','ordre',"machi, koulchi, puis ghali.",e="Un ami dit que tout est cher ici. Nuance : « Tout n’est pas cher ici. » (cher : ghali ; ici : hna)",r=["machi koulchi ghali hna. ||1 Tout |0n’est pas| cher| ici.","hna machi koulchi ghali. || Ici,|2 tout |1n’est pas| cher.","la, machi koulchi ghali hna. || Non,|2 tout |1n’est pas| cher| ici."])
+E(1,'saisie',W,'ma3ada','vocabulaire',"koulchi ja, ma3ada, puis le nom.",e="Tout le groupe est là, il ne manque que Yassine. Dis : « Tout le monde est venu, sauf Yassine. » (Yassine : yassin)",r=["koulchi ja, ma3ada yassin. || Tout le monde| est venu,| sauf| Yassine.","koulchi ja men_ghir yassin. || Tout le monde| est venu,| sauf| Yassine.","ja koulchi, ma3ada yassin. ||1 Tout le monde |0est venu,| sauf| Yassine.","nnas kamlin jaw, ma3ada yassin. ||1 Tous |0les gens| sont venus,| sauf| Yassine."])
+E(1,'replique',Q,'zedti-fih','vocabulaire',"Taquiner celui qui exagère.",x="Yassine jure qu’il a pêché un poisson plus grand que son taxi.",c=[("zedti_fih, a yassin! || Tu exagères,|1,2 Yassine !",True,"Oui : familier, et dit avec le sourire."),("koulchi zwin, ma3ada rri7. || Tout| est beau,| sauf| le vent.",False,"On ne parlait pas du temps."),("koulchi ghali hna. || Tout| est cher| ici.",False,"Le poisson était gratuit, d’après lui.")])
+E(1,'saisie',R,'n:generaliser','ordre',"machi dima : pas toujours.",e="On te demande : « wach dima kaykoun rri7 f agadir? » Réponds : « Non, pas toujours. »",r=["la, machi dima. || Non,| pas| toujours.","machi dima. || Pas| toujours.","la, machi dima kaykoun rri7. || Non,|1,2,3 il n’y a pas toujours| du vent."])
+u.lecon(1,"Tu exagères !","éviter « toujours » et « tout le monde ».",(0,3),['ma3ada chi-nas','9lil-fin zedti-fih'],"Repère le mot qui empêche de généraliser dans chaque phrase.",'generaliser-p-1 generaliser-p-2 generaliser-p-3',
+ ("« Tout n’est pas cher » se dit :",["koulchi machi ghali","machi koulchi ghali","ma koulchich ghali"],1,"machi porte sur koulchi, donc il passe devant."),'generaliser',"Corriger une exagération avec le sourire.")
+# 2
+E(2,'qcm',C,'n:faillir','vocabulaire',"kount ghadi nTi7 : cela a failli arriver.",p="kount_ghadi nTi7! || J’ai failli| tomber !",c=["Je suis tombé !","Je vais tomber !","J’ai failli tomber !"],b=2)
+E(2,'trou',"Compléter : de nouveau",'men-jdid','vocabulaire',"men jdid : à zéro, encore une fois.",p="yallah, nbdaw men_jdid. || Allez,| recommençons| à zéro.",s=2,d=['ma3ada','9lil_fin'])
+E(2,'transformation',"Cela n’est finalement pas arrivé : passer à « j’ai failli »",'n:faillir','temps',"Devant ghadi, ajoute kount.",p="ghadi_nensa ssarout. || Je vais oublier| la clé.",r=["kount_ghadi nensa ssarout. || J’ai failli| oublier| la clé."])
+E(2,'ordre',O,'n:faillir','ordre',"kount ghadi, le verbe court, puis la chose.",p="kount_ghadi ngoul nefs l7aja! || J’allais| dire| la même| chose !")
+E(2,'association',A,'kount-ghadi men-jdid 3la-ma-kandenn ma-3endi-7tta-fikra b1-38-mti99en','vocabulaire',"Du plus sûr au moins sûr : mti99en, 3la ma kanDenn, ma 3endi 7tta fikra.",a=[('kount-ghadi','j’allais, j’ai failli'),('men-jdid','de nouveau, à zéro'),('3la-ma-kandenn','à ce que je crois, si je ne me trompe'),('ma-3endi-7tta-fikra','je n’en ai aucune idée'),('b1-38-mti99en','sûr, certain')])
+E(2,'trou',"Compléter : à ce que je crois",'3la-ma-kandenn','vocabulaire',"3la ma kanDenn : je n’en suis pas certain.",p="3la_ma_kanDenn, houwa men agadir. || À ce que je crois,| il est| d’| Agadir.",s=0,d=['ma_3endi_7tta_fikra','men_jdid'])
+E(2,'conjugaison',"Conjuguer « s’approcher » au passé, avec « nous »",'9erreb/passe','personne',"« Nous » au passé : -na.",v=('9erreb','passe','1p','affirmatif'),p="9errebna l agadir. || Nous approchons| d’| Agadir.")
+E(2,'saisie',W,'n:faillir','temps',"kount ghadi, puis nensa.",e="Tu as rattrapé ta clé au dernier moment. Dis : « J’ai failli oublier la clé ! » (oublier : nensa ; la clé : ssarout)",r=["kount_ghadi nensa ssarout! || J’ai failli| oublier| la clé !","ana kount_ghadi nensa ssarout! || Moi,| j’ai failli| oublier| la clé !"])
+E(2,'saisie',W,'9erreb','vocabulaire',"9errebt, puis nsali.",e="On t’attend pour partir. Dis, avec le nouveau verbe : « J’ai presque fini. » (finir, avec « je » : nsali)",r=["9errebt nsali. || J’ai presque| fini.","ana 9errebt nsali. || Moi,| j’ai presque| fini.","9errebt nsali 5edmti. || J’ai presque| fini| mon travail."])
+E(2,'replique',Q,'ma-3endi-7tta-fikra','vocabulaire',"Avouer qu’on ne sait pas.",x="Un touriste te demande à quelle heure passe le bus pour l’aéroport. Tu n’en sais rien.",c=[("ma_3endi_7tta_fikra, sme7_liya. || Je n’en ai aucune idée,| pardon.",True,"Oui : net et poli."),("kount_ghadi nTi7! || J’ai failli| tomber !",False,"Il ne t’a pas poussé, il attend le bus."),("zedti_fih! || Tu exagères !",False,"Il a seulement demandé l’heure.")])
+E(2,'saisie',R,'n:faillir','temps',"kount ghadi n3eyyeT, puis lik.",e="Un ami te reproche ton silence : « 3lach ma 3eyyeTtich? » Réponds : « J’allais t’appeler ! » (appeler, avec « je » : n3eyyeT)",r=["kount_ghadi n3eyyeT lik! || J’allais|1,2 t’appeler !","sme7_liya, kount_ghadi n3eyyeT lik! || Pardon,| j’allais|2,3 t’appeler !","kount_ghadi n3eyyeT lik daba! || J’allais|1,2 t’appeler| maintenant !"])
+u.lecon(2,"J’ai failli tomber !","dire ce qui a failli arriver, et avouer un doute.",(4,8),['kount-ghadi men-jdid','3la-ma-kandenn ma-3endi-7tta-fikra 9erreb'],"Repère kan, puis ghadi : l’action allait arriver, mais elle n’est pas arrivée.",'faillir-p-1 faillir-p-2 faillir-p-4',
+ ("Tu as évité la chute de justesse. Tu dis :",["kount ghadi nTi7","ghadi nTi7","Te7t"],0,"kount ghadi, puis le verbe court : cela n’est pas arrivé."),'faillir',"Raconter une petite frayeur.")
+# 3
+E(3,'qcm',C,'n:nuances-aspect','temps',"gales kay- : l’action est en cours.",p="gales kayhDer f ttilifoun. ||0,1 Il est en train de parler| au| téléphone.",c=["Il est en train de parler au téléphone.","Il a parlé au téléphone hier.","Il parle rarement au téléphone."],b=0)
+E(3,'trou',"Compléter : une partie",'jouz2','vocabulaire',"jouz2 : une partie d’un tout.",p="hada ghir jouz2 men lmouchkil. || Ce n’est| qu’| une partie| du| problème.",s=2,d=['ma3ada','men_jdid'])
+E(3,'transformation',"Pas d’habitude, mais en ce moment : « il dort »",'n:nuances-aspect','temps',"L’état se dit na3es, sans kay-.",p="houwa kayn3es. || Lui,| il dort (d’habitude).",r=["houwa na3es. || Lui,| il dort.","houwa na3es daba. || Lui,| il dort| maintenant.","na3es. || Il dort."])
+E(3,'ordre',O,'n:nuances-aspect','ordre',"Quand, l’arrivée, puis kount gales et l’action.",p="melli jiti, kount gales kanakoul. || Quand| tu es arrivé,|2,3,4 j’étais en train de manger.",o=[[2,3,4,0,1]])
+E(3,'association',A,'jouz2 wa9i3i fayt-l9yas hadchi-lli-kayn a1-04-ness','vocabulaire',"neSS, la moitié ; jouz2, une partie.",a=[('jouz2','partie, part'),('wa9i3i','réaliste'),('fayt-l9yas','excessif, qui dépasse la mesure'),('hadchi-lli-kayn','voilà tout, c’est comme ça'),('a1-04-ness','demi, moitié')])
+E(3,'trou',"Compléter : voilà tout",'hadchi-lli-kayn','vocabulaire',"hadchi lli kayn : il n’y a rien de plus.",p="3yit, hadchi_lli_kayn. || Je suis fatigué,| voilà tout.",s=1,d=['fayt_l9yas','ma3ada'])
+E(3,'conjugaison',"Conjuguer « mériter » au présent, avec « tu »",'sta7e99/present','personne',"« Tu » au présent : kat-.",v=('sta7e99','present','2sm','affirmatif'),p="nta katsta7e99 kter! || Toi,| tu mérites| plus !")
+E(3,'saisie',W,'fayt-l9yas','vocabulaire',"hadchi, puis fayt l9yas.",e="Le prix est absurde. Proteste : « Ça dépasse la mesure ! »",r=["hadchi fayt_l9yas! || Ça| dépasse la mesure !","ttaman fayt_l9yas! || Le prix| dépasse la mesure !","fayt_l9yas! || Ça dépasse la mesure !"])
+E(3,'saisie',W,'n:nuances-aspect','temps',"L’état se dit labes, sans kan-.",e="Décris ta tenue du jour : « Aujourd’hui, je porte un manteau. » (un manteau : kebbouT ; dit par un homme ou par une femme)",r=["lyoum ana labes kebbouT. || Aujourd’hui,| moi,| je porte| un manteau.","lyoum labes kebbouT. || Aujourd’hui,| je porte| un manteau.","ana labes kebbouT lyoum. || Moi,| je porte| un manteau| aujourd’hui.","lyoum ana labsa kebbouT. || Aujourd’hui,| moi,| je porte| un manteau.","lyoum labsa kebbouT. || Aujourd’hui,| je porte| un manteau.","ana labsa kebbouT lyoum. || Moi,| je porte| un manteau| aujourd’hui."])
+E(3,'replique',Q,'wa9i3i','vocabulaire',"Ramener un rêveur sur terre.",x="Ton ami a cent dirhams en poche et veut acheter un bateau cette semaine.",c=[("3yit, hadchi_lli_kayn. || Je suis fatigué,| voilà tout.",False,"Cela ne l’aide pas à compter."),("koun{sois#verbe} wa9i3i, a Sa7bi! || Sois| réaliste,|2,3 mon ami !",True,"Oui : franc, mais amical."),("chi_nas kaybghiw SSda3. || Certains| aiment| le bruit.",False,"Quel rapport avec le bateau ?")])
+E(3,'saisie',R,'n:nuances-aspect','temps',"gales, puis kay-.",e="Au téléphone, on demande ton frère : « fin 5ouk? » Réponds : « Il est en train de manger. » (il mange : kayakoul)",r=["gales kayakoul. ||0,1 Il est en train de manger.","houwa gales kayakoul. || Lui,|1,2 il est en train de manger.","rah gales kayakoul. ||0,1,2 Il est en train de manger.","kayakoul daba. || Il mange| maintenant.","gales kayakoul daba. ||0,1 Il est en train de manger| maintenant."])
+u.lecon(3,"Il est en train de manger","distinguer l’habitude, l’état et l’action en cours.",(9,12),['jouz2 wa9i3i','fayt-l9yas hadchi-lli-kayn sta7e99'],"Compare kanlbes, l’habitude, et labes, l’état du jour.",'nuances-aspect-p-1 nuances-aspect-p-2 nuances-aspect-p-3',
+ ("Tu portes un manteau en ce moment. Tu dis :",["kanlbes kebbouT","lbest kebbouT","ana labes kebbouT"],2,"labes décrit l’état. kanlbes décrit l’habitude."),'nuances-aspect',"Dire ce que chacun est en train de faire.")
+# 4
+E(4,'qcm',C,'ghir-ila','vocabulaire',"ghir ila pose une condition.",p="ghadi_nji, walakin ghir_ila jiti nta! || Je viendrai,| mais| seulement si| tu viens,| toi !",c=["Je viendrai, même si tu ne viens pas !","Je viendrai, mais seulement si tu viens, toi !","Je ne viendrai pas, vas-y toi !"],b=1)
+E(4,'trou',"Compléter : seulement",'fa9at','vocabulaire',"fa9aT se place après le mot.",p="jouj fa9aT, 3afak. || Deux| seulement,| s’il te plaît.",s=1,d=['ma3ada','men_jdid'])
+E(4,'transformation',"Même phrase, au passé : « il portait »",'n:nuances-aspect','temps',"L’état au passé : kan, puis labes.",p="labes kaskiTa 7emra. || Il porte| une casquette| rouge.",r=["kan labes kaskiTa 7emra. ||0,1 Il portait| une casquette| rouge."])
+E(4,'ordre',O,'9lil-fin','ordre',"9lil fin d’abord, puis le verbe.",p="9lil_fin kan5rej f llil. || C’est rare que| je sorte|2,3 le soir.",o=[[2,3,0,1]])
+E(4,'association',A,'mousta9ell soum3a tafasil fa9at ghir-ila','vocabulaire',"soum3a, la réputation ; tafaSil, les détails.",a=[('mousta9ell','indépendant'),('soum3a','réputation'),('tafasil','détails'),('fa9at','seulement, uniquement'),('ghir-ila','seulement si, à condition que')])
+E(4,'trou',"Compléter : les détails",'tafasil','vocabulaire',"ttafaSil : les détails.",p="3Tini ttafaSil! || Donne-moi| les détails !",s=1,d=['chchaTi2','jouz2'])
+E(4,'conjugaison',"Conjuguer « mériter » au passé, avec « elle »",'sta7e99/passe','personne',"« Elle » au passé : -at.",v=('sta7e99','passe','3sf','affirmatif'),p="nadia sta7e99at lja2iza. || Nadia| a mérité| le prix.")
+E(4,'saisie',W,'mousta9ell','vocabulaire',"bghit nkoun, puis mousta9ell.",e="Explique pourquoi tu cherches ton propre logement : « Je veux être indépendant. » (être, avec « je » : nkoun)",r=["bghit nkoun mousta9ell. || Je veux| être| indépendant.","bghit nkoun mousta9ella. || Je veux| être| indépendante.","ana bghit nkoun mousta9ell. || Moi,| je veux| être| indépendant.","ana bghit nkoun mousta9ella. || Moi,| je veux| être| indépendante."])
+E(4,'saisie',W,'sta7e99','vocabulaire',"lmdina, katsta7e99, puis zyara.",e="Recommande une ville : « La ville mérite une visite. » (une visite : zyara)",r=["lmdina katsta7e99 zyara. || La ville| mérite| une visite.","had lmdina katsta7e99 zyara. || Cette| ville| mérite| une visite."])
+E(4,'replique',Q,'soum3a','vocabulaire',"Se fier à la réputation.",x="Un ami hésite devant un petit restaurant du port. Toi, tu en as entendu beaucoup de bien.",c=[("3endhoum soum3a mezyana. || Ils ont|2 une bonne |1réputation.",True,"Oui : tu le rassures sans promettre."),("bghit nkoun mousta9ell. || Je veux| être| indépendant.",False,"Il voulait juste déjeuner avec toi."),("ma_3endi_7tta_fikra. || Je n’en ai aucune idée.",False,"Mais si, on t’en a parlé !")])
+E(4,'saisie',R,'fa9at','vocabulaire',"jouj, puis fa9aT.",e="Le vendeur demande : « ch7al bghiti? » Réponds : « Deux seulement, s’il te plaît. » (deux : jouj)",r=["jouj fa9aT, 3afak. || Deux| seulement,| s’il te plaît.","ghir jouj, 3afak. ||1 Deux |0seulement,| s’il te plaît.","bghit jouj fa9aT, 3afak. || J’en veux| deux| seulement,| s’il te plaît.","bghit ghir jouj, 3afak. || J’en veux|2 deux |1seulement,| s’il te plaît.","jouj, 3afak. || Deux,| s’il te plaît."])
+u.lecon(4,"Seulement si tu viens","poser une condition et préciser.",(13,15),['mousta9ell soum3a','tafasil fa9at ghir-ila'],"Repère les états : saken, wakel, labes. Aucun ne commence par kan- ou kay-.",'nuances-aspect-p-9 nuances-aspect-p-11 nuances-aspect-p-12',
+ ("On t’offre à manger, mais tu as déjà mangé. Tu dis :",["ana wakel, choukran","ana kanakoul, choukran","ana gales kanakoul, choukran"],0,"wakel : j’ai déjà mangé, je n’ai plus faim."),'nuances-aspect',"Refuser un repas sans mentir.")
+# 5
+E(5,'qcm',C,'koul-wa7ed-w-dou9ou','vocabulaire',"koul wa7ed w dou9ou : les goûts ne se discutent pas.",p="9ahwa b lmel7a? koul_wa7ed_w_dou9ou! || Un café| avec| du sel ?| Chacun ses goûts !",c=["Un café sans sucre ? C’est trop cher !","Un café pour chacun, sans sel !","Un café avec du sel ? Chacun ses goûts !"],b=2)
+E(5,'trou',"Compléter : malheureusement",'lil2asaf','vocabulaire',"lil2asaf annonce une mauvaise nouvelle.",p="lil2asaf, sala lwe9t. || Malheureusement,| il est fini,| le temps.",s=0,d=['fa9aT','men_jdid'])
+E(5,'transformation',"Même phrase, au négatif",'sta7e99','negation',"ma, kaysta7e99, -ch.",p="kaysta7e99 had lflous. || Il mérite| cet| argent.",r=["ma_kaysta7e99ch had lflous. || Il ne mérite pas| cet| argent."])
+E(5,'ordre',O,'n:generaliser','ordre',"Les uns, puis les autres.",p="chi_nas m3a, w chi_nas Dedd. || Certains| sont pour,| et| certains| sont contre.",o=[[3,4,2,0,1]])
+E(5,'association',A,'moumtaz chati2 lil2asaf koul-wa7ed-w-dou9ou f-jami3-l7alat','vocabulaire',"f jami3 l7alat : quoi qu’il arrive.",a=[('moumtaz','excellent'),('chati2','plage'),('lil2asaf','malheureusement'),('koul-wa7ed-w-dou9ou','chacun ses goûts'),('f-jami3-l7alat','dans tous les cas')])
+E(5,'trou',"Compléter : dans tous les cas",'f-jami3-l7alat','vocabulaire',"f jami3 l7alat : quoi qu’il arrive.",p="f_jami3_l7alat, ghadi_nji. || Dans tous les cas,| je viendrai.",s=0,d=['lil2asaf','ma3ada'])
+E(5,'conjugaison',"Conjuguer « s’approcher » au passé, avec « elle »",'9erreb/passe','personne',"« Elle » au passé : 9errbat.",v=('9erreb','passe','3sf','affirmatif'),p="lbatri 9errbat tsali. || La batterie| est presque| finie.")
+E(5,'saisie',W,'moumtaz','accord',"fikra est féminin : moumtaza.",e="Félicite un collègue : « C’est une idée excellente. » (une idée : fikra)",r=["hadi fikra moumtaza. || C’est| une idée| excellente.","fikra moumtaza! || Une idée| excellente !","hadi fikra naDya! || C’est| une idée| excellente !"])
+E(5,'saisie',W,'chati2','vocabulaire',"chchaTi2 Twil, puis bezzaf.",e="Décris la baie, avec le nouveau mot : « La plage est très longue. » (long : Twil)",r=["chchaTi2 Twil bezzaf. || La plage| est|2 très |1longue.","had chchaTi2 Twil bezzaf. || Cette| plage| est|3 très |2longue."])
+E(5,'replique',Q,'lil2asaf','vocabulaire',"Refuser avec regret.",x="On t’invite à un mariage samedi. Tu adorerais y aller, mais tu travailles.",c=[("koul_wa7ed_w_dou9ou! || Chacun ses goûts !",False,"Aïe : on croira que tu n’aimes pas les mariés."),("lil2asaf, 5eddam ssebt. || Malheureusement,| je travaille| samedi.",True,"Oui : le regret d’abord, puis la raison."),("hadchi fayt_l9yas! || Ça| dépasse la mesure !",False,"Ce n’est qu’une invitation.")])
+E(5,'saisie',R,'n:generaliser','vocabulaire',"3ejbni koulchi, ma3ada, puis l’exception.",e="On te demande : « 3ejbek agadir? » Réponds : « Tout m’a plu, sauf le vent. » (m’a plu : 3ejbni ; le vent : rri7)",r=["3ejbni koulchi, ma3ada rri7. ||1 Tout |0m’a plu,| sauf| le vent.","koulchi 3ejbni, ma3ada rri7. || Tout| m’a plu,| sauf| le vent.","iyeh, 3ejbni koulchi, ma3ada rri7. || Oui,|2 tout |1m’a plu,| sauf| le vent.","3ejbni koulchi, men_ghir rri7. ||1 Tout |0m’a plu,| sauf| le vent."])
+u.lecon(5,"Chacun ses goûts","nuancer un avis du début à la fin.",(16,17),['moumtaz chati2','lil2asaf koul-wa7ed-w-dou9ou f-jami3-l7alat'],"Repère les outils de la nuance : ma3ada, 9lil fin, chi nas.",'generaliser-p-4 generaliser-p-5 generaliser-p-12',
+ ("« Certains sont pour, certains sont contre » se dit :",["koulchi m3a, w koulchi Dedd","chi nas m3a, w chi nas Dedd","ma3ada m3a, ma3ada Dedd"],1,"chi nas : certains. koulchi : tous."),'generaliser',"Donner un avis juste sur une ville.",True)
+ec=u.ec
+for r,t in [
+(10181,"fa9aT. || Seulement."),
+(486,"ma3ada yemken bbat jeddi, walakin kan kaychreb bezzaf. || Sauf| peut-être| le père| de mon grand-père,| mais|5,6 il buvait| beaucoup."),
+(5100,"koulchi fayt_l9yas bezzaf. || Tout| dépasse |2largement |1la mesure."),
+(269,"lil2asaf, dyali hiya frchiTa 3adiya. || Malheureusement,| la mienne|2 est| une fourchette| normale."),
+(4100,"lil2asaf, we9tna lyoum t9ada. || Malheureusement,| notre temps| pour aujourd’hui| est écoulé."),
+(3045,"ma_3endich_7tta_fikra. || Je n’en ai aucune idée."),
+(4229,"ma_3endi_7tta_fikra 3layach katdwi. || Je n’ai aucune idée| de quoi| tu parles."),
+(2923,"chi_nas ma_kay3erfounich. || Certaines personnes| ne me connaissent pas."),
+(4058,"chi_nas kaybghiw hakkak. || Certains| aiment| comme ça."),
+(9113,"9lil_fin kansta3mel lmin9ala. || Rarement| j’utilise| le rapporteur."),
+(1769,"mazal 3ajebni nkoun mousta9ell, SSara7a. || Encore,| ça me plaît| d’être| indépendant,| franchement."),
+(5486,"wayeh, y9der_ykoun hada jouz2 men lmouchkila. || Oui,| c’est peut-être| là| une partie| du| problème."),
+(3363,"ri7la l chchaTi2: hiya lli fiha! || Une excursion| à| la plage :|3,4,5 voilà ce qu’il faut !"),
+(1708,"f_jami3_l7alat, ljaw f merrakech zwin. || Dans tous les cas,| le temps| à| Marrakech| est beau."),
+(3899,"lbrim 7out byeD Sghir, katchbeh l 7out l9arouS, 3la_ma_kanDenn. || La brème| est un poisson| blanc| et petit,| elle ressemble| au|6 bar,| à ce que je crois."),
+(3085,"kount_ghadi ngoul lik belli kan 3lik tta9a3oud daba nit. || J’allais|1,2 te dire| que|4,5,6 tu devais prendre ta retraite|7,8 tout de suite."),
+(1643,"f_jami3_l7alat, hadchi kafini. || Dans tous les cas,| ça| me suffit."),
+(1991,"hadi fikra moumtaza. || C’est| une idée| excellente."),
+(1838,"walakin ghir_ila ma_kantch ghatjib m3aha lkelb dyalha. || Mais| seulement si|2,3 elle n’amène pas| avec elle|6 son |5chien."),
+(3124,"hadchi_lli_kayn. || Voilà tout."),
+(972,"kanDenn hada lwe9t bach nbdaw men_jdid. || Je pense que| c’est| le moment| de| recommencer| à zéro."),
+(3703,"ma_sewweltouch 3la ttafaSil. || Je ne l’ai pas interrogé| sur| les détails."),
+(625,"3lach katDenn katsta7e99 kter? || Pourquoi| penses-tu| mériter| plus ?"),
+(300,"katsta7e99ha. || Tu le mérites."),
+(8518,"9erreb{approche#verbe@b2-64-9erreb} liya. || Approche-toi| de moi."),
+(7944,"houwa 9erreb{il_est_sur_le_point#verbe@b2-64-9erreb} ysali. || Lui,| il est sur le point| de finir."),
+(9024,"wach kanet labsa 7izam_ssalama? || Est-ce qu’|1,2 elle portait| la ceinture de sécurité ?"),
+(9029,"kan labes chapou f l7mer. ||0,1 Il portait| un chapeau|3,4 rouge."),
+(1437,"walakin benti{tu_m’as_semblé#verbe@b1-39-ban} liya chwiya machi wa9i3iya. || Mais|1,2 tu m’as semblé| un peu|4,5 irréaliste."),
+]: ec(r,t)
