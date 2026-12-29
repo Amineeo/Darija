@@ -5,7 +5,7 @@ F('long-recit',["Un long récit tient sur trois mots : f lbdaya, « au début »
  "Comme en français, « au début… ensuite… à la fin… ». Le présent de narration est moins courant : reste au passé.",[
  "f lbdaya, ma_kount kanfhem walou. || Au| début,|2,3 je ne comprenais| rien.",
  "men_be3d, t3erreft 3la nnas. || Ensuite,|1,2 j’ai fait la connaissance| des gens.",
- "flle5er, b9it sana kamla. || À la fin,| je suis resté|3 toute |2une année.",
+ "flle5er, b9it 3am kamel. || À la fin,| je suis resté|3 toute |2une année.",
  "f lbdaya, kount bou7di. || Au| début,| j’étais| seul.",
  "men_be3d, l9it Sa7bi driss. || Ensuite,| j’ai retrouvé| mon ami| Driss.",
  "flle5er, koulchi daz mezyan. || À la fin,| tout| s’est| bien |2passé.",
@@ -33,7 +33,7 @@ F('dakchi-3lach',["7it donne la cause : t3eTTelt 7it kant chta, « j’ai été 
  "bsbab rri7, ma_mchinach l lb7er. || À cause| du vent,| nous ne sommes pas allés| à| la mer.",
  "t3eTTelna bsbabou! || Nous avons été en retard| à cause de lui !",
  "3lach ndemti? 7it ma_mchitch. || Pourquoi| as-tu regretté ?| Parce que| je n’y suis pas allé.",
- "l7out Tri hna, dakchi_3lach ghali. || Le poisson| est frais| ici,| c’est pour ça qu’| il est cher.",
+ "lmakla zwina hna, dakchi_3lach dima 3amer. || La cuisine| est bonne| ici,| c’est pour ça que|5 c’est|4 toujours|5 plein.",
  "daba fhemt 3lach! || Maintenant,| je comprends| pourquoi !"],
  "t3eTTelt dakchi_3lach kant chta. || J’ai été en retard| c’est pour ça que|2,3 il pleuvait.","La pluie est la cause : il faut 7it devant elle, ou la mettre en premier.",
  "7itach est une forme longue de 7it : même sens, même place.",[
@@ -62,26 +62,26 @@ F('nuancer',["Pour nuancer, donne deux faces : men wa7ed nna7ya…, « d’un c�
  ('ordre',"walakin en tout premier, sans première idée","Donne d’abord une face, puis walakin et l’autre face.")])
 u.dialogue("Toute l’histoire d’Adam","Le dernier soir à Essaouira, au café de Halima. Demain, Adam part pour Agadir. Salma et 3emmi Lhouari sont là.",[
  "Halima : adam, ghedda ghadi_tmchi l agadir! 3awed lina 9iSStek, men_lewwel_l_le5er. || Adam,| demain,| tu vas partir| à| Agadir !|5,6 Raconte-nous| ton histoire,| du début à la fin.",
- "Adam : kifma_bghiti! f lbdaya, kount f Tanja. awwel_merra dwit b ddarija, gelt l serbay: « ana 9ahwa bla soukkar! » || Comme tu veux !| Au| début,| j’étais| à| Tanger.| La première fois que| j’ai parlé| en| darija,| j’ai dit| au| serveur :| « Je suis| un café| sans| sucre ! »",
+ "Adam : kifma_bghiti! f lbdaya, kount f Tanja. awwel_merra dwit b ddarija, gelt l serbay: « ana 9ahwa bla sekkar! » || Comme tu veux !| Au| début,| j’étais| à| Tanger.| La première fois que| j’ai parlé| en| darija,| j’ai dit| au| serveur :| « Je suis| un café| sans| sucre ! »",
  "3emmi Lhouari : w houwa, chnou gal lik? || Et| lui,|2 qu’est-ce qu’|3,4 il t’a dit ?",
- "Adam : D7ek w gal liya: « merhaba bik, a 9ahwa! » men_be3d, wellina S7ab! || Il a ri| et|2,3 il m’a dit :|4,5 « Bienvenue,|6,7 Café ! »| Ensuite,| nous sommes devenus| amis !",
+ "Adam : D7ek w gal liya: « mer7ba bik, a 9ahwa! » men_be3d, wellina S7ab! || Il a ri| et|2,3 il m’a dit :|4,5 « Bienvenue,|6,7 Café ! »| Ensuite,| nous sommes devenus| amis !",
  "Salma : ana ghadi_nle55eS 7yatou f joumla: kaytlef, kaysewwel, w kayakoul! || Moi,| je vais résumer| sa vie| en| une phrase :| il se perd,| il demande,| et| il mange !",
  "Adam : 3la_l2a9all, kansewwel! f fas, tleft jouj swaye3 f lmdina. || Au moins,| je demande !| À| Fès,| je me suis perdu| deux| heures| dans| la médina.",
  "3emmi Lhouari : f lmaDi, ma_kanch tilifoun. dima kounna kansewwlou nnas. || Dans| le passé,| il n’y avait pas| de téléphone.|5,6 On demandait |4toujours| aux gens.",
- "Adam : bSSe7! ma_nTewwelch_3likoum: f rrbaT, sewwelt wa7ed rrajel 3la TTri9… w klit m3ah seksou! || C’est vrai !| Je ne vais pas être long :| à| Rabat,| j’ai demandé|5,6 à un homme|7 |8 mon chemin…| et| j’ai mangé| avec lui| un couscous !",
- "Halima : w 3lach kat3ellem ddarija? fesser lina! || Et| pourquoi| apprends-tu| la darija ?|4,5 Explique-nous !",
+ "Adam : bSSe7! ma_nTewwelch_3likoum: f rrbaT, sewwelt wa7ed rrajel 3la TTri9… w klit m3ah seksou! || C’est vrai !| Je ne vais pas être long :| à| Rabat,| j’ai demandé|5,6 à un homme|7,8 mon chemin…| et| j’ai mangé| avec lui| un couscous !",
+ "Halima : w 3lach katt3ellem ddarija? fesser lina! || Et| pourquoi| apprends-tu| la darija ?|4,5 Explique-nous !",
  "Adam : bghit nhDer m3a nnas, machi ghir m3a ttilifoun. dakchi_3lach bdit. || Je voulais| parler| avec| les gens,| pas| seulement| avec| le téléphone.| C’est pour ça que| j’ai commencé.",
  "Salma : w wach ndemti chi nhar? || Et| est-ce que| tu as regretté|3,4 un jour ?",
  "Adam : merra merra, kount kan7ess_b7ala ma_kanfhem walou. walakin bsbabek, kemmelt! ||0,1 Parfois,|2 j’avais|3 l’impression|3 de|4 ne |5rien |4comprendre.| Mais| grâce à toi,| j’ai continué !",
  "3emmi Lhouari : w SSwira? chnou ra2yek fiha? goul b Sara7a! || Et| Essaouira ?|2 Quel est| ton avis| sur elle ?| Parle| avec| franchise !",
- "Adam : men_wa7ed_nna7ya, rri7 S3ib. kifma_kat3erfou, dda liya jouj trabech! men_nna7ya_lou5ra, nnas Drifin bezzaf. || D’un côté,| le vent| est dur.| Comme vous savez,|4,5 il m’a pris| deux| bonnets !| De l’autre côté,| les gens| sont|11 très |10gentils.",
+ "Adam : men_wa7ed_nna7ya, rri7 S3ib. kifma_kat3erfou, dda liya TTerbouch! men_nna7ya_lou5ra, nnas Drifin bezzaf. || D’un côté,| le vent| est dur.| Comme vous savez,|4,5 il m’a pris| mon chapeau !| De l’autre côté,| les gens| sont gentils|10 comme tout.",
  "Halima : walakin f lbdaya gelti: « ma_3ejbatnich had lmdina »! || Mais| au| début,| tu as dit :| « Je n’aime pas| cette| ville » !",
  "Adam : beddelt_ra2yi! l2i7sas dyal lb7er f SSba7… ma_kaynch b7alou! || J’ai changé d’avis !| La sensation| de| la mer| le| matin…| il n’y en a pas| de pareille !",
  "3emmi Lhouari : kanfta5er bik, a weldi. a5iran, chi wa7ed kayfhem l2amtal dyali! || Je suis fier| de toi,|2,3 mon fils.| Enfin,|5,6 quelqu’un| comprend|9 mes |8proverbes !",
  "Adam : ma_3emmerni_ma_nensa had l9ahwa. ma_sa5ich_bikoum! || Je n’oublierai jamais| ce| café.| Je n’ai pas envie de vous quitter !",
- "Halima : l7aSoul, lbab dima me7loul, w atay dima s5oun. chnou tchreb, 9bel ma tmchi? || Bref,| la porte| est toujours| ouverte,| et| le thé| est toujours| chaud.| Que| veux-tu boire,|10,11 avant de| partir ?",
- "Adam : ana… 9ahwa bla soukkar, 3afak! || Je suis…| un café| sans| sucre,| s’il te plaît !"],[
- ("Qu’a dit Adam la première fois qu’il a parlé darija ?",["Je suis un café sans sucre","Je me suis perdu dans la médina","Je n’aime pas cette ville"],0,"ana 9ahwa bla soukkar!"),
+ "Halima : l7aSoul, lbab dima meftou7, w atay dima s5oun. chnou tchreb, 9bel ma tmchi? || Bref,| la porte| est toujours| ouverte,| et| le thé| est toujours| chaud.| Que| veux-tu boire,|10,11 avant de| partir ?",
+ "Adam : ana… 9ahwa bla sekkar, 3afak! || Je suis…| un café| sans| sucre,| s’il te plaît !"],[
+ ("Qu’a dit Adam la première fois qu’il a parlé darija ?",["Je suis un café sans sucre","Je me suis perdu dans la médina","Je n’aime pas cette ville"],0,"ana 9ahwa bla sekkar!"),
  ("Pourquoi Adam apprend-il la darija ?",["Pour son travail","Pour parler avec les gens","Pour lire des livres"],1,"bghit nhDer m3a nnas"),
  ("Que pense Adam d’Essaouira ?",["Il n’a pas changé d’avis : il ne l’aime pas","Il aime surtout le vent","Le vent est dur, mais les gens sont gentils"],2,"nnas Drifin bezzaf.")])
 u.texte("Le premier cahier",[
@@ -90,18 +90,18 @@ u.texte("Le premier cahier",[
  "men_be3d, bda kaykteb joumal: « wedderti TTri9? » « fin lkar? » || Ensuite," if 0 else "men_be3d, bda kaykteb joumla koul_nhar. w flle5er, kteb 9iSSa kamla. || Ensuite,|1,2 il a commencé à écrire| une phrase| chaque jour.| Et| à la fin,| il a écrit|9 toute |8une histoire.",
  "wa7ed rrajel gales 7dah, chaf ddefter w D7ek: « chkoun kteb hadchi? » ||0,1 Un homme| est assis| à côté de lui,| il a vu| le cahier| et| il a ri :| « Qui| a écrit| ça ? »",
  "adam 7ka lih koulchi: Tanja, fas, rrbaT, merrakech, SSwira. dwaw jouj swaye3! || Adam|1,2 lui a raconté| tout :| Tanger,| Fès,| Rabat,| Marrakech,| Essaouira.| Ils ont parlé| deux| heures !",
- "rrajel gal lih: « tbarkellah_3lik! 3refti bezzaf dyal lmdoun. dakchi_3lach… wach nta chifour? » || L’homme|1,2 lui a dit :| « Bravo !| Tu connais| beaucoup| de| villes.| C’est pour ça que…| Est-ce que| tu es| chauffeur ? »" if 0 else "rrajel gal lih: « tbarkellah_3lik! kat3ref ga3 lmoudoun. wach nta chifour? » || L’homme|1,2 lui a dit :| « Bravo !| Tu connais| toutes| les villes.| Est-ce que| tu es| chauffeur ? »",
+ "rrajel gal lih: « tbarkellah_3lik! 3refti bezzaf dyal lmdoun. dakchi_3lach… wach nta chifour? » || L’homme|1,2 lui a dit :| « Bravo !| Tu connais| beaucoup| de| villes.| C’est pour ça que…| Est-ce que| tu es| chauffeur ? »" if 0 else "rrajel gal lih: « tbarkellah_3lik! kat3ref ga3 lmdoun. wach nta chifour? » || L’homme|1,2 lui a dit :| « Bravo !| Tu connais| toutes| les villes.| Est-ce que| tu es| chauffeur ? »",
  "adam D7ek: « la, ana ghir kant3ellem ddarija. ma_nTewwelch_3lik: hadi ghir lbdaya! » || Adam| a ri :| « Non,|3,5 j’apprends|4 seulement|6 la darija.| Je ne vais pas être long :| ce n’est| que| le début ! »",
- "a5iran, wSlou l agadir. adam fte7 ddefter w kteb: « lyoum, chi wa7ed 7seb liya chifour. ana kanfta5er b rasi! » || Enfin,| ils sont arrivés| à| Agadir.| Adam| a ouvert| le cahier| et| a écrit :| « Aujourd’hui," if 0 else "a5iran, wSlou l agadir. adam fte7 ddefter w kteb: « lyoum, kount chifour! » || Enfin,| ils sont arrivés| à| Agadir.| Adam| a ouvert| le cahier| et| il a écrit :| « Aujourd’hui,| j’étais| chauffeur ! »"],[
+ "a5iran, wSlou l agadir. adam 7ell{il_a_ouvert#verbe} ddefter w kteb: « lyoum, chi wa7ed 7seb liya chifour. ana kanfta5er b rasi! » || Enfin,| ils sont arrivés| à| Agadir.| Adam| a ouvert| le cahier| et| a écrit :| « Aujourd’hui," if 0 else "a5iran, wSlou l agadir. adam 7ell{il_a_ouvert#verbe} ddefter w kteb: « lyoum, kount chifour! » || Enfin,| ils sont arrivés| à| Agadir.| Adam| a ouvert| le cahier| et| il a écrit :| « Aujourd’hui,| j’étais| chauffeur ! »"],[
  ("Que lit Adam dans le car ?",["Un livre sur Agadir","Son vieux cahier","Un message de Salma"],1,"ddefter l9dim dyalou"),
  ("Que fait l’homme assis à côté de lui ?",["Il rit en voyant le cahier","Il dort","Il écrit une histoire"],0,"chaf ddefter w D7ek"),
- ("Pourquoi l’homme pense-t-il qu’Adam est chauffeur ?",["Parce qu’il conduit le car","Parce qu’il parle vite","Parce qu’il connaît toutes les villes"],2,"kat3ref ga3 lmoudoun.")])
+ ("Pourquoi l’homme pense-t-il qu’Adam est chauffeur ?",["Parce qu’il conduit le car","Parce qu’il parle vite","Parce qu’il connaît toutes les villes"],2,"kat3ref ga3 lmdoun.")])
 u.situation("Avant de partir","C’est ta dernière soirée chez Halima, à Essaouira. Raconte, explique et donne ton avis avec nuance.","Halima",[
  ('debut',"a5iran jiti! ghedda ghadi_tmchi, yak? 3awed liya, kifach kanet lbdaya? || Enfin,| te voilà !| Demain,| tu vas partir,| c’est ça ?|5,6 Raconte-moi,| comment| était| le début ?" if 0 else "a5iran jiti! ghedda ghadi_tmchi, yak? 3awed liya l9iSSa dyalek! || Enfin,| te voilà !| Demain,| tu vas partir,| c’est ça ?|5,6 Raconte-moi|8 ton |7histoire !",[("f lbdaya, ma_kount kanfhem walou. men_be3d, t3erreft 3la nnas. || Au| début,|2,3 je ne comprenais| rien.| Ensuite,|6,7 j’ai fait la connaissance| des gens.",'raconte'),("l7aSoul, jit w mchit. || Bref,| je suis venu| et| je suis parti.",'court')],None),
  ('court',"hadi machi 9iSSa, hada misaj! zid, 3la_l2a9all goul liya: 3lach jiti l SSwira? || Ce n’est| pas| une histoire,| c’est| un message !| Continue,| au moins|7,8 dis-moi :| pourquoi| es-tu venu| à| Essaouira ?",[("kount 3eyyan men SSda3, dakchi_3lach jit l lb7er. || J’étais| fatigué| du| bruit,| c’est pour ça que| je suis venu| à| la mer.",'raconte'),("ma_3reftch. || Je ne sais pas.",'fin-courte')],None),
  ('raconte',"zwin! w daba, chnou ra2yek f SSwira? wach 3ejbatek? || C’est beau !| Et| maintenant,| quel est| ton avis| sur| Essaouira ?| Est-ce qu’| elle t’a plu ?",[("men_wa7ed_nna7ya, fiha rri7 bezzaf. walakin nnas Drifin! || D’un côté,| il y a|3 beaucoup |2de vent.| Mais| les gens| sont gentils !",'explique'),("rri7, rri7, rri7! || Du vent,| du vent,| du vent !",'taquine')],None),
- ('taquine',"hahaha! bSSe7, walakin ghir rri7? ma_l9iti 7tta 7aja zwina hna? || Ha ha !| C’est vrai,| mais| seulement| du vent ?| Tu n’as trouvé|6 aucune| chose| belle| ici ?",[("la, beddelt_ra2yi! atay dyalek zwin bezzaf. || Non,| j’ai changé d’avis !|3 Ton |2thé| est|5 très |4bon.",'explique'),("atay s5oun, 3la_l2a9all. || Le thé| est chaud,| au moins.",'explique')],None),
- ('explique',"choukran! w wach ghadi_trje3 3endna? || Merci !| Et| est-ce que| tu vas revenir| chez nous ?",[("akid! ma_sa5ich_bikoum, dakchi_3lach ghadi_nrje3. || Bien sûr !| Je n’ai pas envie de vous quitter,| c’est pour ça que| je vais revenir.",'fin-ok'),("ma_3emmerni_ma_nensa had l9ahwa. ghadi_nrje3, inchallah! || Je n’oublierai jamais| ce| café.| Je reviendrai,| si Dieu le veut !",'fin-ok')],None),
+ ('taquine',"ah, bSSe7, walakin ghir rri7? ma_l9iti 7tta 7aja zwina hna? || Ah,| c’est vrai,| mais| seulement| du vent ?| Tu n’as trouvé|6 aucune| chose| belle| ici ?",[("la, beddelt_ra2yi! atay dyalek zwin bezzaf. || Non,| j’ai changé d’avis !|3 Ton |2thé| est|5 très |4bon.",'explique'),("atay s5oun, 3la_l2a9all. || Le thé| est chaud,| au moins.",'explique')],None),
+ ('explique',"choukran! w wach ghadi_trje3 3endna? || Merci !| Et| est-ce que| tu vas revenir| chez nous ?",[("akid! ma_sa5ich_bikoum, dakchi_3lach ghadi_nrje3. || Bien sûr !| Je n’ai pas envie de vous quitter,| c’est pour ça que| je vais revenir.",'fin-ok'),("ma_3emmerni_ma_nensa had l9ahwa. ghadi_nrje3, nchallah! || Je n’oublierai jamais| ce| café.| Je reviendrai,| si Dieu le veut !",'fin-ok')],None),
  ('fin-ok',"7ta 7na ma_sa5yinch_bik! Tri9_ssalama, a wlidi! ||" if 0 else "7tta 7na, ma_sa5yinch_bik! Tri9_ssalama! || Nous| aussi,| nous n’avons pas envie de te quitter !| Bonne route !",[],('reussie',"Tu as raconté, expliqué et nuancé dans une seule conversation. C’est le niveau B1, et la porte de Halima reste ouverte.")),
  ('fin-courte',"iwa, wa5a. chreb{bois#verbe} atay dyalek, w men_be3d nhDrou. || Bon,| d’accord.| Bois|4 ton |3thé,| et| ensuite,| on parlera.",[],('maladroite',"Halima attendait ton histoire. Commence par f lbdaya…, puis donne une raison avec dakchi 3lach."))])
 u.unite([('Adam',"il part demain, avec son cahier plein"),('Halima',"la patronne du café, curieuse"),('Salma',"son amie, qui résume tout"),('3emmi Lhouari',"le vieux pêcheur aux proverbes")],"Partir sans se presser",
