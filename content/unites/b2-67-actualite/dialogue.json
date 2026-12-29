@@ -416,7 +416,7 @@
     },
     {
       "arabe": "تڭال ليّا! واحد الكليان ڭال ليا بلي ختو شافت الدخّان.",
-      "latin": "ttgal liya! wa7ed lkliyan gal liya belli 5tou chafet ddou55an.",
+      "latin": "ttgal liya! wa7ed lkliyan gal liya belli 5tou chaft ddou55an.",
       "francais": "On me l’a dit ! Un client m’a dit que sa sœur avait vu la fumée.",
       "audio": null,
       "segments": [
@@ -540,9 +540,21 @@
         },
         {
           "arabe": "شافت",
-          "latin": "chafet",
+          "latin": "chaft",
           "mot_id": "a1-02-chaf",
           "nature": "verbe",
+          "parties": [
+            {
+              "latin": "chaf",
+              "arabe": "شاف",
+              "role": "radical"
+            },
+            {
+              "latin": "t",
+              "arabe": "ت",
+              "role": "suffixe"
+            }
+          ],
           "glose": "elle a vu",
           "francais_indices": [
             13,
@@ -2133,8 +2145,8 @@
       "personnage": "Khadija"
     },
     {
-      "arabe": "أنا غير عاودت شنو تڭال ليّا…",
-      "latin": "ana ghir 3awedt chnou ttgal liya…",
+      "arabe": "أنا غير عاودت داكشي اللي تڭال ليّا…",
+      "latin": "ana ghir 3awedt dakchi lli ttgal liya…",
       "francais": "Moi, j’ai seulement répété ce qu’on m’a dit…",
       "audio": null,
       "segments": [
@@ -2183,13 +2195,22 @@
           ]
         },
         {
-          "arabe": "شنو",
-          "latin": "chnou",
-          "mot_id": "a1-01-chnou",
-          "nature": "interrogatif",
-          "glose": "quoi",
+          "arabe": "داكشي",
+          "latin": "dakchi",
+          "mot_id": null,
+          "nature": "pronom",
+          "glose": "cela, ce truc",
           "francais_indices": [
-            5,
+            5
+          ]
+        },
+        {
+          "arabe": "اللي",
+          "latin": "lli",
+          "mot_id": null,
+          "nature": "connecteur",
+          "glose": "qui, que",
+          "francais_indices": [
             6
           ]
         },
@@ -2463,7 +2484,7 @@
         "La police l’a appelé"
       ],
       "bonne": 1,
-      "explication": "wa7ed lkliyan gal liya belli 5tou chafet ddou55an."
+      "explication": "wa7ed lkliyan gal liya belli 5tou chaft ddou55an."
     },
     {
       "id": "b2-67-dialogue-q2",

@@ -460,9 +460,9 @@
       "id": "droit",
       "personnage": "Rayan",
       "replique": {
-        "arabe": "معقول. ولكن المّاعن صعوبة كبيرة…",
-        "latin": "m39oul. walakin lmma3en Sou3ouba kbira…",
-        "francais": "C’est raisonnable. Mais la vaisselle, c’est une grande difficulté…",
+        "arabe": "معقول. ولكن ما كنحملش المّاعن…",
+        "latin": "m39oul. walakin ma kan7emlch lmma3en…",
+        "francais": "C’est raisonnable. Mais je ne supporte pas la vaisselle…",
         "audio": null,
         "segments": [
           {
@@ -488,47 +488,25 @@
             ]
           },
           {
+            "arabe": "ما كنحملش",
+            "latin": "ma kan7emlch",
+            "mot_id": null,
+            "nature": "verbe",
+            "glose": "je ne supporte pas",
+            "francais_indices": [
+              4,
+              5,
+              6,
+              7
+            ]
+          },
+          {
             "arabe": "المّاعن",
             "latin": "lmma3en",
             "mot_id": null,
             "nature": "nom",
             "glose": "la vaisselle",
             "francais_indices": [
-              4,
-              5
-            ]
-          },
-          {
-            "arabe": "صعوبة",
-            "latin": "Sou3ouba",
-            "mot_id": "b2-68-sou3ouba",
-            "nature": "nom",
-            "glose": "difficulté",
-            "francais_indices": [
-              10
-            ]
-          },
-          {
-            "arabe": "كبيرة",
-            "latin": "kbira",
-            "mot_id": "a1-02-kbir",
-            "nature": "adjectif",
-            "parties": [
-              {
-                "arabe": "كبير",
-                "latin": "kbir",
-                "role": "radical"
-              },
-              {
-                "arabe": "ة",
-                "latin": "a",
-                "role": "suffixe"
-              }
-            ],
-            "glose": "grande",
-            "francais_indices": [
-              6,
-              7,
               8,
               9
             ]
@@ -820,9 +798,9 @@
       "choix": [
         {
           "phrase": {
-            "arabe": "لا، نهار أنا، نهار نتا. هادي هي المساواة!",
-            "latin": "la, nhar ana, nhar nta. hadi hiya lmousawat!",
-            "francais": "Non, un jour moi, un jour toi. C’est ça, l’égalité !",
+            "arabe": "لا، نهار عليا، نهار عليك. هادي هي المساواة!",
+            "latin": "la, nhar 3liya, nhar 3lik. hadi hiya lmousawat!",
+            "francais": "Non, un jour pour moi, un jour pour toi. C’est ça, l’égalité !",
             "audio": null,
             "segments": [
               {
@@ -847,13 +825,27 @@
                 ]
               },
               {
-                "arabe": "أنا",
-                "latin": "ana",
-                "mot_id": "a1-01-ana",
-                "nature": "pronom",
-                "glose": "moi, je",
+                "arabe": "عليا",
+                "latin": "3liya",
+                "mot_id": null,
+                "nature": "preposition",
+                "parties": [
+                  {
+                    "arabe": "عل",
+                    "latin": "3l",
+                    "role": "radical"
+                  },
+                  {
+                    "arabe": "يا",
+                    "latin": "iya",
+                    "nature": "pronom",
+                    "role": "pronom"
+                  }
+                ],
+                "glose": "sur moi ; ici : me",
                 "francais_indices": [
-                  3
+                  3,
+                  4
                 ]
               },
               {
@@ -863,18 +855,33 @@
                 "nature": "nom",
                 "glose": "jour",
                 "francais_indices": [
-                  4,
-                  5
+                  5,
+                  6
                 ]
               },
               {
-                "arabe": "نتا",
-                "latin": "nta",
-                "mot_id": "a1-01-nta",
-                "nature": "pronom",
-                "glose": "toi, à un homme",
+                "arabe": "عليك",
+                "latin": "3lik",
+                "mot_id": "a1-05-3la",
+                "nature": "preposition",
+                "parties": [
+                  {
+                    "arabe": "عل",
+                    "latin": "3l",
+                    "nature": "preposition",
+                    "role": "radical"
+                  },
+                  {
+                    "arabe": "يك",
+                    "latin": "ik",
+                    "nature": "pronom",
+                    "role": "pronom"
+                  }
+                ],
+                "glose": "sur toi ; ici : toi",
                 "francais_indices": [
-                  6
+                  7,
+                  8
                 ]
               },
               {
@@ -884,9 +891,9 @@
                 "nature": "pronom",
                 "glose": "celle-ci, c’est",
                 "francais_indices": [
-                  7,
-                  8,
-                  9
+                  9,
+                  10,
+                  11
                 ]
               },
               {
@@ -896,9 +903,9 @@
                 "nature": "pronom",
                 "glose": "elle",
                 "francais_indices": [
-                  7,
-                  8,
-                  9
+                  9,
+                  10,
+                  11
                 ]
               },
               {
@@ -921,8 +928,8 @@
                 ],
                 "glose": "l’égalité",
                 "francais_indices": [
-                  10,
-                  11
+                  12,
+                  13
                 ]
               }
             ]
@@ -1171,7 +1178,7 @@
       "choix": [],
       "fin": {
         "type": "reussie",
-        "explication": "Vous êtes d’accord, mais tu cuisineras tous les jours. Pour partager : nhar ana, nhar nta."
+        "explication": "Vous êtes d’accord, mais tu cuisineras tous les jours. Pour partager : nhar 3liya, nhar 3lik."
       }
     },
     {

@@ -733,6 +733,20 @@ Plan accepté par l'utilisateur le 27 décembre 2026.
 | `sett chhour`, `myat derhem`, `koul Sba7` ; « quinze » et « douze » sans `derhem` dans la mise en situation | formes déjà enseignées ; la terminaison en `-er` de onze à dix-neuf n'est pas encore au programme |
 | Deux enregistrements écartés de l'unité 66 | traduction contradictoire, ou `3la 7sab` employé dans un sens douteux |
 
+## Unités B2 67 et 68
+
+Écrites sans plan préalable, à la demande de l'utilisateur.
+
+| Décision | Raison |
+|---|---|
+| Quatre notions ajoutées à `content/grammaire.json` : prendre ses distances (`ttgal liya`), commenter une nouvelle ; avoir le droit de, avoir un effet | chaque unité enseigne trois notions |
+| `l2inti5abat` affiché, `lnti5abat` et `nnti5abat` acceptés à la saisie | la source garde l'article `l-` ; `nnti5abat` n'y figure pas |
+| `moutir lil2ihtimam` écrit comme `lil2asaf` | locution soignée figée ; l'identifiant ne change pas |
+| `3endi l7e99 bach…` et `dar dewr` non présentés comme fautifs | peut-être courants à l'oral ; `dar dewr` est attesté |
+| « C'est une grande difficulté » dit avec l'adjectif `S3ib`, et non avec `Sou3ouba` | la forme avec le nom semblait calquée du français |
+| `tTewwer` écrit avec deux t, `Tewwerna` signalé en note | la source hésite entre les deux |
+| `transcrire.py` s'arrête si un son manque | il transcrivait du silence sans le dire |
+
 ## « Mon cahier » par unité
 
 | Décision | Raison |

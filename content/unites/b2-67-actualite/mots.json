@@ -287,12 +287,14 @@
   },
   {
     "id": "b2-67-nti5abat",
-    "arabe": "نتيخابات",
-    "latin": "nti5abat",
+    "arabe": "إنتيخابات",
+    "latin": "2inti5abat",
     "variantes_latin": [
       "intikhabat",
       "l2intikhabat",
-      "nti5abate"
+      "nti5abat",
+      "nnti5abat",
+      "lnti5abat"
     ],
     "francais": [
       "élections"
@@ -306,8 +308,8 @@
     "theme": "medias",
     "niveau": "B2",
     "exemple": {
-      "arabe": "قربو النتيخابات.",
-      "latin": "9erbou nnti5abat.",
+      "arabe": "قربو الإنتيخابات.",
+      "latin": "9erbou l2inti5abat.",
       "francais": "Les élections approchent.",
       "audio": null,
       "segments": [
@@ -334,20 +336,20 @@
           ]
         },
         {
-          "arabe": "النتيخابات",
-          "latin": "nnti5abat",
+          "arabe": "الإنتيخابات",
+          "latin": "l2inti5abat",
           "mot_id": "b2-67-nti5abat",
           "nature": "nom",
           "parties": [
             {
-              "latin": "n",
+              "latin": "l",
               "arabe": "ال",
               "role": "article",
               "nature": "article"
             },
             {
-              "latin": "nti5abat",
-              "arabe": "نتيخابات",
+              "latin": "2inti5abat",
+              "arabe": "إنتيخابات",
               "role": "radical"
             }
           ],
@@ -364,7 +366,7 @@
       "region": null,
       "registre": "courant",
       "arabe_standard": null,
-      "usage": "Au pluriel. On entend aussi l2inti5abat, plus soigné. Voter : sewwet."
+      "usage": "Au pluriel, féminin. On entend aussi lnti5abat. Voter : sewwet."
     },
     "emprunt": null,
     "source": {
@@ -971,15 +973,27 @@
     "niveau": "B2",
     "exemple": {
       "arabe": "كانت صدمة كبيرة!",
-      "latin": "kanet Sedma kbira!",
+      "latin": "kant Sedma kbira!",
       "francais": "Ça a été un grand choc !",
       "audio": null,
       "segments": [
         {
           "arabe": "كانت",
-          "latin": "kanet",
+          "latin": "kant",
           "mot_id": "a1-02-kan",
           "nature": "verbe",
+          "parties": [
+            {
+              "arabe": "كان",
+              "latin": "kan",
+              "role": "radical"
+            },
+            {
+              "arabe": "ت",
+              "latin": "t",
+              "role": "suffixe"
+            }
+          ],
           "glose": "elle était",
           "francais_indices": [
             0,
@@ -1250,7 +1264,7 @@
       "region": null,
       "registre": "courant",
       "arabe_standard": null,
-      "usage": null
+      "usage": "Soigné. Pour l’appareil qui sonne, on dit plutôt lalarm."
     },
     "emprunt": null,
     "source": {
@@ -1830,10 +1844,10 @@
   {
     "id": "b2-67-moutir-l-l2ihtimam",
     "arabe": "متير للاهتمام",
-    "latin": "moutir l l2ihtimam",
+    "latin": "moutir lil2ihtimam",
     "variantes_latin": [
       "motir l2ihtimam",
-      "moutir lil2ihtimam",
+      "moutir l l2ihtimam",
       "mothir lil ihtimam"
     ],
     "francais": [
@@ -1849,7 +1863,7 @@
     "niveau": "B2",
     "exemple": {
       "arabe": "هاد الموضوع متير للاهتمام.",
-      "latin": "had lmawDou3 moutir l l2ihtimam.",
+      "latin": "had lmawDou3 moutir lil2ihtimam.",
       "francais": "Ce sujet est intéressant.",
       "audio": null,
       "segments": [
@@ -1888,7 +1902,7 @@
         },
         {
           "arabe": "متير للاهتمام",
-          "latin": "moutir l l2ihtimam",
+          "latin": "moutir lil2ihtimam",
           "mot_id": "b2-67-moutir-l-l2ihtimam",
           "nature": "expression",
           "glose": "intéressant",

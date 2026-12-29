@@ -6,7 +6,7 @@ def el(g): return lambda t,p,pol: re.sub(r'\b(j|n)e (?=[aeéèiou])',r'\1’',g(
 N('7oukouma','حكومة','7oukouma','gouvernement','le gouvernement')
 N('moubadara','مبادرة','moubadara','initiative','l’initiative')
 N('wazir','وزير','wazir','ministre','le ministre')
-N('nti5abat','نتيخابات','nti5abat','élections','les élections')
+N('2inti5abat','إنتيخابات','nti5abat','élections','les élections')
 N('7ari9','حريق','7ari9','incendie','l’incendie')
 N('Da7iya','ضحية','da7iya','victime','la victime')
 N('moujrim','مجرم','moujrim','criminel','le criminel')
@@ -30,8 +30,8 @@ l_sou2_l7eDD ; لسوء الحضّ ; expression ; l-sou2-l7edd ; - ; par malheur
 ytkeffes ; يتكفّس ; verbe ; tkeffes ; - ; empirer, avec « il »
 tkeffsat ; تكفّسات ; verbe ; tkeffes ; tkeffs.تكفّس.r+at.ات.s ; elle a empiré
 tkeffes ; تكفّس ; verbe ; tkeffes ; - ; il a empiré
-moutir_l_l2ihtimam ; متير للاهتمام ; expression ; moutir-l-l2ihtimam ; - ; intéressant
-moutira_l_l2ihtimam ; متيرة للاهتمام ; expression ; moutir-l-l2ihtimam ; - ; intéressante
+moutir_lil2ihtimam ; متير للاهتمام ; expression ; moutir-l-l2ihtimam ; - ; intéressant
+moutira_lil2ihtimam ; متيرة للاهتمام ; expression ; moutir-l-l2ihtimam ; - ; intéressante
 yassin ; ياسين ; nom ; - ; - ; Yassine
 5adija ; خديجة ; nom ; - ; - ; Khadija
 l7sen ; الحسن ; nom ; - ; - ; Lahcen
@@ -67,10 +67,15 @@ ma_cheft ; ما شفت ; verbe ; a1-02-chaf ; - ; je n’ai (rien) vu
 DDa7aya ; الضحايا ; nom ; da7iya ; D.ال.a+Da7aya.ضحايا.r ; les victimes
 3awedt ; عاودت ; verbe ; a1-14-3awed ; 3awed.عاود.r+t.ت.s ; j’ai répété
 ma_t7er9ouch ; ما تحرقوش ; verbe ; - ; - ; ne brûlez pas
+ghadi_tseddou ; غادي تسدّو ; verbe ; a2-21-sedd ; - ; elle va le fermer
 ghadi_tsedd ; غادي تسدّ ; verbe ; a2-21-sedd ; - ; elle va fermer
 ya_latif ; يا لطيف ; expression ; - ; - ; mon Dieu !
 ma_ngoulou ; ما نڭولو ; verbe ; b1-38-gal ; - ; que nous disions
 msedded ; مسدّد ; adjectif ; - ; - ; fermé
+chaft ; شافت ; verbe ; a1-02-chaf ; chaf.شاف.r+t.ت.s ; elle a vu
+kaytkeffes ; كيتكفّس ; verbe ; tkeffes ; kay.كي.p+tkeffes.تكفّس.r ; il empire
+katzid ; كتزيد ; verbe ; - ; kat.كت.p+zid.زيد.r ; elle continue à
+ttkeffes ; تتكفّس ; verbe ; tkeffes ; t.ت.p+tkeffes.تكفّس.r ; empirer, avec « elle »
 moul_l9ahwa ; مول القهوة ; expression ; - ; - ; le patron du café
 ''')
 u.verbe('3len','3len','علن',['annoncer (avec 3la)'],('a2-30-loisirs',0,0),([('sme3','3len'),('sem3','3eln'),('sm3','3ln')],[('سمع','علن')]),el(conj(['annonce','annonces','annonce','annonçons','annoncez','annoncent'],'annoncé','annoncer')),'regulier','sentences.csv:20920','La source donne n3len, t3len et 3len ; les autres formes suivent le modèle de sme3. Mot des informations ; ce qu’on annonce vient après 3la.',[
@@ -82,11 +87,11 @@ u.verbe('3len','3len','علن',['annoncer (avec 3la)'],('a2-30-loisirs',0,0),([(
  "9anat l2a5bar 3elnat 3la l5bar. || La chaîne| d’infos|2,3 a annoncé| la nouvelle.",
  "7na 3lenna 3la l7efla lbare7. || Nous,|1,2 nous avons annoncé| la fête| hier.",
  "ma_t3lench 3la walou daba! ||0,1 N’annonce| rien| maintenant !"])
-u.verbe('7edder','7edder','حدّر',['avertir, mettre en garde (contre, avec men)'],('a1-14-telephone',0,0),([('3eyyeT','7edder'),('3eyyT','7eddr')],[('عيّط','حدّر')]),el(conj(['avertis','avertis','avertit','avertissons','avertissez','avertissent'],'averti','avertir')),'regulier','sentences.csv:2704','La source donne kan7eddrek et n7eddrhoum ; les autres formes suivent le modèle de 3eyyeT. Le danger vient après men.',[
+u.verbe('7edder','7edder','حدّر',['avertir, mettre en garde (contre, avec men)'],('a1-14-telephone',0,0),([('3eyyeT','7edder'),('3eyyT','7eddr')],[('عيّط','حدّر')]),el(conj(['avertis','avertis','avertit','avertissons','avertissez','avertissent'],'averti','avertir')),'regulier','sentences.csv:2704','La source donne kan7eddrek et n7eddrhoum ; les autres formes suivent le modèle de 3eyyeT. Le danger vient après men. Un d simple : avec D, 7eDDer veut dire « préparer ».',[
  "kan7eddrek, l7out 5ayb! || Je t’avertis,| le poisson| n’est pas bon !",
  "7edderna jjiran men l7ari9. || Nous avons averti| les voisins| de| l’incendie.",
  "7eddertek, w ma_sme3tich liya! || Je t’avais averti,| et|2,3 tu ne m’as pas écouté !",
- "l7oukouma 7eddrat nnas men lberd. || Le gouvernement| a averti| les gens| contre| le froid.",
+ "l7oukouma 7eddrat nnas men lberd. || Le gouvernement| a mis en garde| les gens| contre| le froid.",
  "wach 7edderti 5tek? || Est-ce que| tu as averti| ta sœur ?",
  "7edder S7abek! || Avertis| tes amis !",
  "ghadi_n7edder l7sen. || Je vais avertir| Lahcen.",

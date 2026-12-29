@@ -1607,7 +1607,7 @@
       {
         "arabe": "ما عندي الحقّ نڭول والو!",
         "latin": "ma 3endi l7e99 ngoul walou!",
-        "francais": "Je n’ai le droit de dire rien !",
+        "francais": "Je n’ai le droit de rien dire !",
         "audio": null,
         "segments": [
           {
@@ -1657,8 +1657,7 @@
             ],
             "glose": "dire, avec « je »",
             "francais_indices": [
-              5,
-              6
+              7
             ]
           },
           {
@@ -1668,7 +1667,8 @@
             "nature": "pronom",
             "glose": "rien",
             "francais_indices": [
-              7
+              5,
+              6
             ]
           }
         ],
@@ -1952,9 +1952,9 @@
     ],
     "contre_exemple": {
       "incorrect": {
-        "arabe": "عندي الحقّ باش نرتاح.",
-        "latin": "3endi l7e99 bach nerta7.",
-        "francais": "J’ai le droit pour me reposer.",
+        "arabe": "عندي الحقّ كنرتاح.",
+        "latin": "3endi l7e99 kanerta7.",
+        "francais": "J’ai le droit je me repose.",
         "audio": null,
         "segments": [
           {
@@ -1996,24 +1996,14 @@
             ]
           },
           {
-            "arabe": "باش",
-            "latin": "bach",
-            "mot_id": "a2-20-bach",
-            "nature": "connecteur",
-            "glose": "pour, afin de",
-            "francais_indices": [
-              4
-            ]
-          },
-          {
-            "arabe": "نرتاح",
-            "latin": "nerta7",
+            "arabe": "كنرتاح",
+            "latin": "kanerta7",
             "mot_id": "a1-12-kanerta7",
             "nature": "verbe",
             "parties": [
               {
-                "arabe": "ن",
-                "latin": "n",
+                "arabe": "كن",
+                "latin": "kan",
                 "role": "prefixe"
               },
               {
@@ -2022,22 +2012,23 @@
                 "role": "radical"
               }
             ],
-            "glose": "se reposer, avec « je »",
+            "glose": "je me repose",
             "francais_indices": [
+              4,
               5,
               6
             ]
           }
         ]
       },
-      "explication": "Pas de mot pour « de » : le verbe court suit directement. 3endi l7e99 nerta7."
+      "explication": "Après l7e99, le verbe court suit : nerta7, et non kanerta7."
     },
     "exception": "men 7e99i se dit aussi seul, pour répondre : « c’est mon droit ! ». Pour une simple permission, on dit plutôt wach momkin… ? ou wach n9der… ?",
     "erreurs_probables": [
       {
         "nature": "temps",
-        "erreur": "3endi l7e99 kanerta7",
-        "explication": "Après l7e99, le verbe court : nerta7."
+        "erreur": "men 7e99i kan9ra",
+        "explication": "Après men 7e99i aussi, le verbe court : men 7e99i n9ra."
       },
       {
         "nature": "personne",
@@ -3352,7 +3343,7 @@
       },
       "explication": "La personne ne se colle pas au verbe : elle suit 3la. kay2etter 3liya."
     },
-    "exception": "En ville, on entend aussi 2etter f, avec le même sens. L’unité garde 3la, la forme la plus fréquente dans les enregistrements.",
+    "exception": "On entend aussi 2etter f, avec le même sens. L’unité garde 3la.",
     "erreurs_probables": [
       {
         "nature": "vocabulaire",
@@ -3365,9 +3356,9 @@
         "explication": "lmakla est féminin : 3endha 2atar."
       },
       {
-        "nature": "vocabulaire",
-        "erreur": "kaydir dewr f…, pour « jouer un rôle »",
-        "explication": "Comme en français, on « joue » : kayl3eb dewr f…"
+        "nature": "accord",
+        "erreur": "dewr kbira",
+        "explication": "dewr est masculin : dewr kbir."
       }
     ],
     "source": {

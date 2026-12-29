@@ -74,7 +74,8 @@ kay2etterni ; كيأتّرني ; verbe ; 2etter ; - ; il m’influence
 kattchekkaw ; كتتشكّاو ; verbe ; - ; kat.كت.p+tchekka.تشكّا.r+w.و.s ; vous vous plaignez
 kan3ellemhoum ; كنعلّمهم ; verbe ; a2-26-t3ellem ; kan.كن.p+3ellem.علّم.r+houm.هم.o ; je leur apprends
 kat3ellem ; كتعلّم ; verbe ; a2-26-t3ellem ; kat.كت.p+3ellem.علّم.r ; elle apprend (à quelqu’un)
-yst3mlou ; يستعملو ; verbe ; - ; y.ي.p+st3ml.ستعمل.r+ou.و.s ; qu’ils utilisent
+yste3mlou ; يستعملو ; verbe ; - ; y.ي.p+ste3ml.ستعمل.r+ou.و.s ; qu’ils utilisent
+sebt ; سبت ; nom ; a1-06-sebt ; - ; samedi
 telt ; تلت ; nombre ; - ; - ; trois
 agadir ; أڭادير ; nom ; - ; - ; Agadir
 3icha ; عيشة ; nom ; - ; - ; Aïcha
