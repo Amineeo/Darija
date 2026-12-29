@@ -1,0 +1,1829 @@
+{
+  "id": "b1-61-situation",
+  "titre": "Un appel trop rapide",
+  "mission": "Ta voisine Fatima t’appelle du train. Elle parle très vite. Fais-la répéter, puis vérifie ce que tu as compris.",
+  "depart": "debut",
+  "noeuds": [
+    {
+      "id": "debut",
+      "personnage": "Fatima",
+      "replique": {
+        "arabe": "ألو! عطيني ودنيك، راني ف التران! الساروت عند دريس، و المشّ ما كلاش، و أنا غنرجع غدا!",
+        "latin": "alou! 3Tini wednik, rani f ttran! ssarout 3end driss, w lmech ma klach, w ana ghanrje3 ghedda!",
+        "francais": "Allô ! Écoute-moi bien, je suis dans le train ! La clé est chez Driss, et le chat n’a pas mangé, et moi, je rentre demain !",
+        "audio": null,
+        "segments": [
+          {
+            "arabe": "ألو",
+            "latin": "alou",
+            "mot_id": "a1-14-alou",
+            "nature": "expression",
+            "glose": "allô",
+            "francais_indices": [
+              0
+            ]
+          },
+          {
+            "arabe": "عطيني ودنيك",
+            "latin": "3Tini wednik",
+            "mot_id": "b1-61-3tini-wednik",
+            "nature": "expression",
+            "glose": "écoute-moi bien",
+            "francais_indices": [
+              1,
+              2
+            ]
+          },
+          {
+            "arabe": "راني",
+            "latin": "rani",
+            "mot_id": "a2-22-rah",
+            "nature": "autre",
+            "parties": [
+              {
+                "latin": "ra",
+                "arabe": "را",
+                "role": "radical"
+              },
+              {
+                "latin": "ni",
+                "arabe": "ني",
+                "role": "pronom",
+                "nature": "pronom"
+              }
+            ],
+            "glose": "moi, je… (j’insiste)",
+            "francais_indices": [
+              3,
+              4
+            ]
+          },
+          {
+            "arabe": "ف",
+            "latin": "f",
+            "mot_id": "a1-01-f",
+            "nature": "preposition",
+            "glose": "dans",
+            "francais_indices": [
+              5
+            ]
+          },
+          {
+            "arabe": "التران",
+            "latin": "ttran",
+            "mot_id": "a1-16-tran",
+            "nature": "nom",
+            "parties": [
+              {
+                "arabe": "ال",
+                "latin": "t",
+                "role": "article"
+              },
+              {
+                "arabe": "تران",
+                "latin": "tran",
+                "role": "radical"
+              }
+            ],
+            "glose": "le train",
+            "francais_indices": [
+              6,
+              7
+            ]
+          },
+          {
+            "arabe": "الساروت",
+            "latin": "ssarout",
+            "mot_id": "a1-07-sarout",
+            "nature": "nom",
+            "parties": [
+              {
+                "arabe": "ال",
+                "latin": "s",
+                "role": "article"
+              },
+              {
+                "arabe": "ساروت",
+                "latin": "sarout",
+                "role": "radical"
+              }
+            ],
+            "glose": "la clé",
+            "francais_indices": [
+              8,
+              9
+            ]
+          },
+          {
+            "arabe": "عند",
+            "latin": "3end",
+            "mot_id": null,
+            "nature": "preposition",
+            "glose": "chez",
+            "francais_indices": [
+              10,
+              11
+            ]
+          },
+          {
+            "arabe": "دريس",
+            "latin": "driss",
+            "mot_id": null,
+            "nature": "nom",
+            "glose": "Driss",
+            "francais_indices": [
+              12
+            ]
+          },
+          {
+            "arabe": "و",
+            "latin": "w",
+            "mot_id": "a1-01-w",
+            "nature": "connecteur",
+            "glose": "et",
+            "francais_indices": [
+              13
+            ]
+          },
+          {
+            "arabe": "المشّ",
+            "latin": "lmech",
+            "mot_id": "a2-34-mech",
+            "nature": "nom",
+            "parties": [
+              {
+                "arabe": "ال",
+                "latin": "l",
+                "nature": "article",
+                "role": "article"
+              },
+              {
+                "arabe": "مشّ",
+                "latin": "mech",
+                "role": "radical"
+              }
+            ],
+            "glose": "le chat",
+            "francais_indices": [
+              14,
+              15
+            ]
+          },
+          {
+            "arabe": "ما كلاش",
+            "latin": "ma klach",
+            "mot_id": "a1-04-kla",
+            "nature": "verbe",
+            "glose": "il n’a pas mangé",
+            "francais_indices": [
+              16,
+              17,
+              18,
+              19
+            ]
+          },
+          {
+            "arabe": "و",
+            "latin": "w",
+            "mot_id": "a1-01-w",
+            "nature": "connecteur",
+            "glose": "et",
+            "francais_indices": [
+              20
+            ]
+          },
+          {
+            "arabe": "أنا",
+            "latin": "ana",
+            "mot_id": "a1-01-ana",
+            "nature": "pronom",
+            "glose": "moi, je",
+            "francais_indices": [
+              21
+            ]
+          },
+          {
+            "arabe": "غنرجع",
+            "latin": "ghanrje3",
+            "mot_id": "a2-18-rje3",
+            "nature": "verbe",
+            "glose": "je vais rentrer, avec ghadi raccourci",
+            "francais_indices": [
+              22,
+              23
+            ]
+          },
+          {
+            "arabe": "غدا",
+            "latin": "ghedda",
+            "mot_id": "a1-06-ghedda",
+            "nature": "adverbe",
+            "glose": "demain",
+            "francais_indices": [
+              24
+            ]
+          }
+        ]
+      },
+      "choix": [
+        {
+          "phrase": {
+            "arabe": "سمحي ليا، شنو ڭلتي؟ عاودي بشوية، عافاك.",
+            "latin": "sme7i liya, chnou gelti? 3awdi bchwiya, 3afak.",
+            "francais": "Pardon, qu’est-ce que tu as dit ? Répète doucement, s’il te plaît.",
+            "audio": null,
+            "segments": [
+              {
+                "arabe": "سمحي ليا",
+                "latin": "sme7i liya",
+                "mot_id": null,
+                "nature": "expression",
+                "glose": "pardon, à une femme",
+                "francais_indices": [
+                  0
+                ]
+              },
+              {
+                "arabe": "شنو",
+                "latin": "chnou",
+                "mot_id": "a1-01-chnou",
+                "nature": "interrogatif",
+                "glose": "quoi",
+                "francais_indices": [
+                  1,
+                  2,
+                  3,
+                  4,
+                  5,
+                  6
+                ]
+              },
+              {
+                "arabe": "ڭلتي",
+                "latin": "gelti",
+                "mot_id": "b1-38-gal",
+                "nature": "verbe",
+                "parties": [
+                  {
+                    "latin": "gel",
+                    "arabe": "ڭل",
+                    "role": "radical"
+                  },
+                  {
+                    "latin": "ti",
+                    "arabe": "تي",
+                    "role": "suffixe"
+                  }
+                ],
+                "glose": "tu as dit",
+                "francais_indices": [
+                  1,
+                  2,
+                  3,
+                  4,
+                  5,
+                  6
+                ]
+              },
+              {
+                "arabe": "عاودي",
+                "latin": "3awdi",
+                "mot_id": "a1-14-3awed",
+                "nature": "verbe",
+                "glose": "recommence, répète, à une femme",
+                "francais_indices": [
+                  7
+                ]
+              },
+              {
+                "arabe": "بشوية",
+                "latin": "bchwiya",
+                "mot_id": "a1-05-bchwiya",
+                "nature": "adverbe",
+                "glose": "doucement",
+                "francais_indices": [
+                  8
+                ]
+              },
+              {
+                "arabe": "عافاك",
+                "latin": "3afak",
+                "mot_id": "a1-03-3afak",
+                "nature": "expression",
+                "glose": "s’il te plaît",
+                "francais_indices": [
+                  9,
+                  10,
+                  11,
+                  12
+                ]
+              }
+            ]
+          },
+          "suivant": "lent"
+        },
+        {
+          "phrase": {
+            "arabe": "واخا، فهمت كولشي!",
+            "latin": "wa5a, fhemt koulchi!",
+            "francais": "D’accord, j’ai compris tout !",
+            "audio": null,
+            "segments": [
+              {
+                "arabe": "واخا",
+                "latin": "wa5a",
+                "mot_id": "a1-03-wa5a",
+                "nature": "expression",
+                "glose": "d’accord",
+                "francais_indices": [
+                  0,
+                  1
+                ]
+              },
+              {
+                "arabe": "فهمت",
+                "latin": "fhemt",
+                "mot_id": "a2-29-fhem",
+                "nature": "verbe",
+                "parties": [
+                  {
+                    "arabe": "فهم",
+                    "latin": "fhem",
+                    "role": "radical"
+                  },
+                  {
+                    "arabe": "ت",
+                    "latin": "t",
+                    "role": "suffixe"
+                  }
+                ],
+                "glose": "j’ai compris",
+                "francais_indices": [
+                  2,
+                  3,
+                  4
+                ]
+              },
+              {
+                "arabe": "كولشي",
+                "latin": "koulchi",
+                "mot_id": "a1-07-koulchi",
+                "nature": "pronom",
+                "glose": "tout",
+                "francais_indices": [
+                  5
+                ]
+              }
+            ]
+          },
+          "suivant": "piege"
+        }
+      ],
+      "fin": null
+    },
+    {
+      "id": "piege",
+      "personnage": "Fatima",
+      "replique": {
+        "arabe": "بالضبط؟ إوا ڭول ليا: شكون اللي ما كلاش؟",
+        "latin": "bDDebT? iwa goul liya: chkoun lli ma klach?",
+        "francais": "Vraiment ? Alors dis-moi : qui est-ce qui n’a pas mangé ?",
+        "audio": null,
+        "segments": [
+          {
+            "arabe": "بالضبط",
+            "latin": "bDDebT",
+            "mot_id": "b1-61-b-debt",
+            "nature": "adverbe",
+            "glose": "exactement",
+            "francais_indices": [
+              0
+            ]
+          },
+          {
+            "arabe": "إوا",
+            "latin": "iwa",
+            "mot_id": "b1-39-iwa",
+            "nature": "expression",
+            "glose": "eh bien, alors",
+            "francais_indices": [
+              1
+            ]
+          },
+          {
+            "arabe": "ڭول",
+            "latin": "goul",
+            "mot_id": "a1-14-goul",
+            "nature": "verbe",
+            "glose": "dis",
+            "francais_indices": [
+              2
+            ]
+          },
+          {
+            "arabe": "ليا",
+            "latin": "liya",
+            "mot_id": "a1-14-liya",
+            "nature": "preposition",
+            "parties": [
+              {
+                "arabe": "ل",
+                "latin": "l",
+                "nature": "preposition",
+                "role": "preposition"
+              },
+              {
+                "arabe": "يا",
+                "latin": "iya",
+                "nature": "pronom",
+                "role": "pronom"
+              }
+            ],
+            "glose": "à moi, me",
+            "francais_indices": [
+              2
+            ]
+          },
+          {
+            "arabe": "شكون",
+            "latin": "chkoun",
+            "mot_id": "a1-01-chkoun",
+            "nature": "interrogatif",
+            "glose": "qui",
+            "francais_indices": [
+              3
+            ]
+          },
+          {
+            "arabe": "اللي",
+            "latin": "lli",
+            "mot_id": null,
+            "nature": "connecteur",
+            "glose": "qui, que",
+            "francais_indices": [
+              4,
+              5
+            ]
+          },
+          {
+            "arabe": "ما كلاش",
+            "latin": "ma klach",
+            "mot_id": "a1-04-kla",
+            "nature": "verbe",
+            "glose": "il n’a pas mangé",
+            "francais_indices": [
+              6,
+              7,
+              8,
+              9
+            ]
+          }
+        ]
+      },
+      "choix": [
+        {
+          "phrase": {
+            "arabe": "دريس؟",
+            "latin": "driss?",
+            "francais": "Driss ?",
+            "audio": null,
+            "segments": [
+              {
+                "arabe": "دريس",
+                "latin": "driss",
+                "mot_id": null,
+                "nature": "nom",
+                "glose": "Driss",
+                "francais_indices": [
+                  0
+                ]
+              }
+            ]
+          },
+          "suivant": "rire"
+        },
+        {
+          "phrase": {
+            "arabe": "المشّ!",
+            "latin": "lmech!",
+            "francais": "Le chat !",
+            "audio": null,
+            "segments": [
+              {
+                "arabe": "المشّ",
+                "latin": "lmech",
+                "mot_id": "a2-34-mech",
+                "nature": "nom",
+                "parties": [
+                  {
+                    "arabe": "ال",
+                    "latin": "l",
+                    "nature": "article",
+                    "role": "article"
+                  },
+                  {
+                    "arabe": "مشّ",
+                    "latin": "mech",
+                    "role": "radical"
+                  }
+                ],
+                "glose": "le chat",
+                "francais_indices": [
+                  0,
+                  1
+                ]
+              }
+            ]
+          },
+          "suivant": "verifier"
+        }
+      ],
+      "fin": null
+    },
+    {
+      "id": "rire",
+      "personnage": "Fatima",
+      "replique": {
+        "arabe": "دريس؟ لا! دريس راه شبعان! المشّ اللي ما كلاش!",
+        "latin": "driss? la! driss rah chb3an! lmech lli ma klach!",
+        "francais": "Driss ? Non ! Driss, lui, est rassasié ! C’est le chat qui n’a pas mangé !",
+        "audio": null,
+        "segments": [
+          {
+            "arabe": "دريس",
+            "latin": "driss",
+            "mot_id": null,
+            "nature": "nom",
+            "glose": "Driss",
+            "francais_indices": [
+              0
+            ]
+          },
+          {
+            "arabe": "لا",
+            "latin": "la",
+            "mot_id": null,
+            "nature": "adverbe",
+            "glose": "non",
+            "francais_indices": [
+              1
+            ]
+          },
+          {
+            "arabe": "دريس",
+            "latin": "driss",
+            "mot_id": null,
+            "nature": "nom",
+            "glose": "Driss",
+            "francais_indices": [
+              2
+            ]
+          },
+          {
+            "arabe": "راه",
+            "latin": "rah",
+            "mot_id": "a2-22-rah",
+            "nature": "autre",
+            "glose": "il est (bien) là",
+            "francais_indices": [
+              3,
+              4
+            ]
+          },
+          {
+            "arabe": "شبعان",
+            "latin": "chb3an",
+            "mot_id": "a1-08-chb3an",
+            "nature": "adjectif",
+            "glose": "qui n’a plus faim",
+            "francais_indices": [
+              5
+            ]
+          },
+          {
+            "arabe": "المشّ",
+            "latin": "lmech",
+            "mot_id": "a2-34-mech",
+            "nature": "nom",
+            "parties": [
+              {
+                "arabe": "ال",
+                "latin": "l",
+                "nature": "article",
+                "role": "article"
+              },
+              {
+                "arabe": "مشّ",
+                "latin": "mech",
+                "role": "radical"
+              }
+            ],
+            "glose": "le chat",
+            "francais_indices": [
+              6,
+              7,
+              8,
+              9
+            ]
+          },
+          {
+            "arabe": "اللي",
+            "latin": "lli",
+            "mot_id": null,
+            "nature": "connecteur",
+            "glose": "qui, que",
+            "francais_indices": [
+              10
+            ]
+          },
+          {
+            "arabe": "ما كلاش",
+            "latin": "ma klach",
+            "mot_id": "a1-04-kla",
+            "nature": "verbe",
+            "glose": "il n’a pas mangé",
+            "francais_indices": [
+              11,
+              12,
+              13,
+              14
+            ]
+          }
+        ]
+      },
+      "choix": [
+        {
+          "phrase": {
+            "arabe": "أه، دابا فهمتك! يعني نوكّل المشّ؟",
+            "latin": "ah, daba fhemtek! ya3ni nwekkel lmech?",
+            "francais": "Ah, maintenant, je te comprends ! Donc, je nourris le chat ?",
+            "audio": null,
+            "segments": [
+              {
+                "arabe": "أه",
+                "latin": "ah",
+                "mot_id": null,
+                "nature": "expression",
+                "glose": "ah",
+                "francais_indices": [
+                  0
+                ]
+              },
+              {
+                "arabe": "دابا",
+                "latin": "daba",
+                "mot_id": "a1-02-daba",
+                "nature": "adverbe",
+                "glose": "maintenant",
+                "francais_indices": [
+                  1
+                ]
+              },
+              {
+                "arabe": "فهمتك",
+                "latin": "fhemtek",
+                "mot_id": "a2-29-fhem",
+                "nature": "verbe",
+                "parties": [
+                  {
+                    "arabe": "فهم",
+                    "latin": "fhem",
+                    "role": "radical"
+                  },
+                  {
+                    "arabe": "ت",
+                    "latin": "t",
+                    "role": "suffixe"
+                  },
+                  {
+                    "arabe": "ك",
+                    "latin": "ek",
+                    "nature": "pronom",
+                    "role": "pronom"
+                  }
+                ],
+                "glose": "je t’ai compris",
+                "francais_indices": [
+                  2,
+                  3,
+                  4
+                ]
+              },
+              {
+                "arabe": "يعني",
+                "latin": "ya3ni",
+                "mot_id": "b1-39-ya3ni",
+                "nature": "connecteur",
+                "glose": "c’est-à-dire, autrement dit",
+                "francais_indices": [
+                  5
+                ]
+              },
+              {
+                "arabe": "نوكّل",
+                "latin": "nwekkel",
+                "mot_id": "a2-34-nwekkel",
+                "nature": "verbe",
+                "parties": [
+                  {
+                    "arabe": "ن",
+                    "latin": "n",
+                    "role": "prefixe"
+                  },
+                  {
+                    "arabe": "وكّل",
+                    "latin": "wekkel",
+                    "role": "radical"
+                  }
+                ],
+                "glose": "donner à manger à, avec « je »",
+                "francais_indices": [
+                  6,
+                  7
+                ]
+              },
+              {
+                "arabe": "المشّ",
+                "latin": "lmech",
+                "mot_id": "a2-34-mech",
+                "nature": "nom",
+                "parties": [
+                  {
+                    "arabe": "ال",
+                    "latin": "l",
+                    "nature": "article",
+                    "role": "article"
+                  },
+                  {
+                    "arabe": "مشّ",
+                    "latin": "mech",
+                    "role": "radical"
+                  }
+                ],
+                "glose": "le chat",
+                "francais_indices": [
+                  8,
+                  9
+                ]
+              }
+            ]
+          },
+          "suivant": "verifier"
+        },
+        {
+          "phrase": {
+            "arabe": "على كلّ حال، أنا مشغول.",
+            "latin": "3la koul 7al, ana mechghoul.",
+            "francais": "De toute façon, je suis occupé.",
+            "audio": null,
+            "segments": [
+              {
+                "arabe": "على كلّ حال",
+                "latin": "3la koul 7al",
+                "mot_id": "b1-61-3la-koul-7al",
+                "nature": "expression",
+                "glose": "en tout cas, de toute façon",
+                "francais_indices": [
+                  0,
+                  1,
+                  2
+                ]
+              },
+              {
+                "arabe": "أنا",
+                "latin": "ana",
+                "mot_id": "a1-01-ana",
+                "nature": "pronom",
+                "glose": "moi, je",
+                "francais_indices": [
+                  3,
+                  4
+                ]
+              },
+              {
+                "arabe": "مشغول",
+                "latin": "mechghoul",
+                "mot_id": "a1-06-mechghoul",
+                "nature": "adjectif",
+                "glose": "occupé",
+                "francais_indices": [
+                  5
+                ]
+              }
+            ]
+          },
+          "suivant": "fin-courte"
+        }
+      ],
+      "fin": null
+    },
+    {
+      "id": "lent",
+      "personnage": "Fatima",
+      "replique": {
+        "arabe": "واخا، بشوية: الساروت… عند دريس. المشّ… ما كلاش. فهمتي؟",
+        "latin": "wa5a, bchwiya: ssarout… 3end driss. lmech… ma klach. fhemti?",
+        "francais": "D’accord, doucement : la clé… est chez Driss. Le chat… n’a pas mangé. Tu as compris ?",
+        "audio": null,
+        "segments": [
+          {
+            "arabe": "واخا",
+            "latin": "wa5a",
+            "mot_id": "a1-03-wa5a",
+            "nature": "expression",
+            "glose": "d’accord",
+            "francais_indices": [
+              0,
+              1
+            ]
+          },
+          {
+            "arabe": "بشوية",
+            "latin": "bchwiya",
+            "mot_id": "a1-05-bchwiya",
+            "nature": "adverbe",
+            "glose": "doucement",
+            "francais_indices": [
+              2
+            ]
+          },
+          {
+            "arabe": "الساروت",
+            "latin": "ssarout",
+            "mot_id": "a1-07-sarout",
+            "nature": "nom",
+            "parties": [
+              {
+                "arabe": "ال",
+                "latin": "s",
+                "role": "article"
+              },
+              {
+                "arabe": "ساروت",
+                "latin": "sarout",
+                "role": "radical"
+              }
+            ],
+            "glose": "la clé",
+            "francais_indices": [
+              3,
+              4
+            ]
+          },
+          {
+            "arabe": "عند",
+            "latin": "3end",
+            "mot_id": null,
+            "nature": "preposition",
+            "glose": "chez",
+            "francais_indices": [
+              5,
+              6
+            ]
+          },
+          {
+            "arabe": "دريس",
+            "latin": "driss",
+            "mot_id": null,
+            "nature": "nom",
+            "glose": "Driss",
+            "francais_indices": [
+              7
+            ]
+          },
+          {
+            "arabe": "المشّ",
+            "latin": "lmech",
+            "mot_id": "a2-34-mech",
+            "nature": "nom",
+            "parties": [
+              {
+                "arabe": "ال",
+                "latin": "l",
+                "nature": "article",
+                "role": "article"
+              },
+              {
+                "arabe": "مشّ",
+                "latin": "mech",
+                "role": "radical"
+              }
+            ],
+            "glose": "le chat",
+            "francais_indices": [
+              8,
+              9
+            ]
+          },
+          {
+            "arabe": "ما كلاش",
+            "latin": "ma klach",
+            "mot_id": "a1-04-kla",
+            "nature": "verbe",
+            "glose": "il n’a pas mangé",
+            "francais_indices": [
+              10,
+              11,
+              12,
+              13
+            ]
+          },
+          {
+            "arabe": "فهمتي",
+            "latin": "fhemti",
+            "mot_id": "a2-29-fhem",
+            "nature": "verbe",
+            "parties": [
+              {
+                "arabe": "فهم",
+                "latin": "fhem",
+                "role": "radical"
+              },
+              {
+                "arabe": "تي",
+                "latin": "ti",
+                "role": "suffixe"
+              }
+            ],
+            "glose": "tu as compris",
+            "francais_indices": [
+              14,
+              15,
+              16
+            ]
+          }
+        ]
+      },
+      "choix": [
+        {
+          "phrase": {
+            "arabe": "يعني نجيب الساروت من عند دريس، و نوكّل المشّ؟",
+            "latin": "ya3ni njib ssarout men 3end driss, w nwekkel lmech?",
+            "francais": "Donc, je prends la clé chez Driss, et je nourris le chat ?",
+            "audio": null,
+            "segments": [
+              {
+                "arabe": "يعني",
+                "latin": "ya3ni",
+                "mot_id": "b1-39-ya3ni",
+                "nature": "connecteur",
+                "glose": "c’est-à-dire, autrement dit",
+                "francais_indices": [
+                  0
+                ]
+              },
+              {
+                "arabe": "نجيب",
+                "latin": "njib",
+                "mot_id": "a2-17-jab",
+                "nature": "verbe",
+                "parties": [
+                  {
+                    "arabe": "ن",
+                    "latin": "n",
+                    "role": "prefixe"
+                  },
+                  {
+                    "arabe": "جيب",
+                    "latin": "jib",
+                    "role": "radical"
+                  }
+                ],
+                "glose": "apporter, avec « je »",
+                "francais_indices": [
+                  1,
+                  2
+                ]
+              },
+              {
+                "arabe": "الساروت",
+                "latin": "ssarout",
+                "mot_id": "a1-07-sarout",
+                "nature": "nom",
+                "parties": [
+                  {
+                    "arabe": "ال",
+                    "latin": "s",
+                    "role": "article"
+                  },
+                  {
+                    "arabe": "ساروت",
+                    "latin": "sarout",
+                    "role": "radical"
+                  }
+                ],
+                "glose": "la clé",
+                "francais_indices": [
+                  3,
+                  4
+                ]
+              },
+              {
+                "arabe": "من",
+                "latin": "men",
+                "mot_id": "a1-01-men",
+                "nature": "preposition",
+                "glose": "de",
+                "francais_indices": [
+                  5
+                ]
+              },
+              {
+                "arabe": "عند",
+                "latin": "3end",
+                "mot_id": null,
+                "nature": "preposition",
+                "glose": "chez",
+                "francais_indices": [
+                  5
+                ]
+              },
+              {
+                "arabe": "دريس",
+                "latin": "driss",
+                "mot_id": null,
+                "nature": "nom",
+                "glose": "Driss",
+                "francais_indices": [
+                  6
+                ]
+              },
+              {
+                "arabe": "و",
+                "latin": "w",
+                "mot_id": "a1-01-w",
+                "nature": "connecteur",
+                "glose": "et",
+                "francais_indices": [
+                  7
+                ]
+              },
+              {
+                "arabe": "نوكّل",
+                "latin": "nwekkel",
+                "mot_id": "a2-34-nwekkel",
+                "nature": "verbe",
+                "parties": [
+                  {
+                    "arabe": "ن",
+                    "latin": "n",
+                    "role": "prefixe"
+                  },
+                  {
+                    "arabe": "وكّل",
+                    "latin": "wekkel",
+                    "role": "radical"
+                  }
+                ],
+                "glose": "donner à manger à, avec « je »",
+                "francais_indices": [
+                  8,
+                  9
+                ]
+              },
+              {
+                "arabe": "المشّ",
+                "latin": "lmech",
+                "mot_id": "a2-34-mech",
+                "nature": "nom",
+                "parties": [
+                  {
+                    "arabe": "ال",
+                    "latin": "l",
+                    "nature": "article",
+                    "role": "article"
+                  },
+                  {
+                    "arabe": "مشّ",
+                    "latin": "mech",
+                    "role": "radical"
+                  }
+                ],
+                "glose": "le chat",
+                "francais_indices": [
+                  10,
+                  11
+                ]
+              }
+            ]
+          },
+          "suivant": "verifier"
+        },
+        {
+          "phrase": {
+            "arabe": "يعني نجيب المشّ من عند دريس؟",
+            "latin": "ya3ni njib lmech men 3end driss?",
+            "francais": "Donc, je prends le chat chez Driss ?",
+            "audio": null,
+            "segments": [
+              {
+                "arabe": "يعني",
+                "latin": "ya3ni",
+                "mot_id": "b1-39-ya3ni",
+                "nature": "connecteur",
+                "glose": "c’est-à-dire, autrement dit",
+                "francais_indices": [
+                  0
+                ]
+              },
+              {
+                "arabe": "نجيب",
+                "latin": "njib",
+                "mot_id": "a2-17-jab",
+                "nature": "verbe",
+                "parties": [
+                  {
+                    "arabe": "ن",
+                    "latin": "n",
+                    "role": "prefixe"
+                  },
+                  {
+                    "arabe": "جيب",
+                    "latin": "jib",
+                    "role": "radical"
+                  }
+                ],
+                "glose": "apporter, avec « je »",
+                "francais_indices": [
+                  1,
+                  2
+                ]
+              },
+              {
+                "arabe": "المشّ",
+                "latin": "lmech",
+                "mot_id": "a2-34-mech",
+                "nature": "nom",
+                "parties": [
+                  {
+                    "arabe": "ال",
+                    "latin": "l",
+                    "nature": "article",
+                    "role": "article"
+                  },
+                  {
+                    "arabe": "مشّ",
+                    "latin": "mech",
+                    "role": "radical"
+                  }
+                ],
+                "glose": "le chat",
+                "francais_indices": [
+                  3,
+                  4
+                ]
+              },
+              {
+                "arabe": "من",
+                "latin": "men",
+                "mot_id": "a1-01-men",
+                "nature": "preposition",
+                "glose": "de",
+                "francais_indices": [
+                  5
+                ]
+              },
+              {
+                "arabe": "عند",
+                "latin": "3end",
+                "mot_id": null,
+                "nature": "preposition",
+                "glose": "chez",
+                "francais_indices": [
+                  5
+                ]
+              },
+              {
+                "arabe": "دريس",
+                "latin": "driss",
+                "mot_id": null,
+                "nature": "nom",
+                "glose": "Driss",
+                "francais_indices": [
+                  6
+                ]
+              }
+            ]
+          },
+          "suivant": "rire"
+        }
+      ],
+      "fin": null
+    },
+    {
+      "id": "verifier",
+      "personnage": "Fatima",
+      "replique": {
+        "arabe": "إيه، بالضبط! و بالمناسبة، المشّ كيبغي الحوت، ماشي الخبز!",
+        "latin": "iyeh, bDDebT! w bl mounasaba, lmech kaybghi l7out, machi l5oubz!",
+        "francais": "Oui, exactement ! Et au fait, le chat aime le poisson, pas le pain !",
+        "audio": null,
+        "segments": [
+          {
+            "arabe": "إيه",
+            "latin": "iyeh",
+            "mot_id": "a1-01-iyeh",
+            "nature": "expression",
+            "glose": "oui",
+            "francais_indices": [
+              0
+            ]
+          },
+          {
+            "arabe": "بالضبط",
+            "latin": "bDDebT",
+            "mot_id": "b1-61-b-debt",
+            "nature": "adverbe",
+            "glose": "exactement",
+            "francais_indices": [
+              1
+            ]
+          },
+          {
+            "arabe": "و",
+            "latin": "w",
+            "mot_id": "a1-01-w",
+            "nature": "connecteur",
+            "glose": "et",
+            "francais_indices": [
+              2
+            ]
+          },
+          {
+            "arabe": "بالمناسبة",
+            "latin": "bl mounasaba",
+            "mot_id": "b1-61-bl-mounasaba",
+            "nature": "expression",
+            "glose": "à propos, au fait",
+            "francais_indices": [
+              3,
+              4
+            ]
+          },
+          {
+            "arabe": "المشّ",
+            "latin": "lmech",
+            "mot_id": "a2-34-mech",
+            "nature": "nom",
+            "parties": [
+              {
+                "arabe": "ال",
+                "latin": "l",
+                "nature": "article",
+                "role": "article"
+              },
+              {
+                "arabe": "مشّ",
+                "latin": "mech",
+                "role": "radical"
+              }
+            ],
+            "glose": "le chat",
+            "francais_indices": [
+              5,
+              6
+            ]
+          },
+          {
+            "arabe": "كيبغي",
+            "latin": "kaybghi",
+            "mot_id": "a1-03-bgha",
+            "nature": "verbe",
+            "parties": [
+              {
+                "arabe": "كي",
+                "latin": "kay",
+                "role": "prefixe"
+              },
+              {
+                "arabe": "بغي",
+                "latin": "bghi",
+                "role": "radical"
+              }
+            ],
+            "glose": "il aime",
+            "francais_indices": [
+              7
+            ]
+          },
+          {
+            "arabe": "الحوت",
+            "latin": "l7out",
+            "mot_id": "a1-04-7out",
+            "nature": "nom",
+            "parties": [
+              {
+                "arabe": "ال",
+                "latin": "l",
+                "role": "article"
+              },
+              {
+                "arabe": "حوت",
+                "latin": "7out",
+                "role": "radical"
+              }
+            ],
+            "glose": "le poisson",
+            "francais_indices": [
+              8,
+              9
+            ]
+          },
+          {
+            "arabe": "ماشي",
+            "latin": "machi",
+            "mot_id": "a1-01-machi",
+            "nature": "negation",
+            "glose": "ne… pas",
+            "francais_indices": [
+              10
+            ]
+          },
+          {
+            "arabe": "الخبز",
+            "latin": "l5oubz",
+            "mot_id": "a1-03-5oubz",
+            "nature": "nom",
+            "parties": [
+              {
+                "arabe": "ال",
+                "latin": "l",
+                "role": "article"
+              },
+              {
+                "arabe": "خبز",
+                "latin": "5oubz",
+                "role": "radical"
+              }
+            ],
+            "glose": "le pain",
+            "francais_indices": [
+              11,
+              12
+            ]
+          }
+        ]
+      },
+      "choix": [
+        {
+          "phrase": {
+            "arabe": "واخا! و إمتا غترجعي، اليوم ولا غدا؟",
+            "latin": "wa5a! w imta ghatrje3i, lyoum wella ghedda?",
+            "francais": "D’accord ! Et quand rentres-tu, aujourd’hui ou demain ?",
+            "audio": null,
+            "segments": [
+              {
+                "arabe": "واخا",
+                "latin": "wa5a",
+                "mot_id": "a1-03-wa5a",
+                "nature": "expression",
+                "glose": "d’accord",
+                "francais_indices": [
+                  0,
+                  1
+                ]
+              },
+              {
+                "arabe": "و",
+                "latin": "w",
+                "mot_id": "a1-01-w",
+                "nature": "connecteur",
+                "glose": "et",
+                "francais_indices": [
+                  2
+                ]
+              },
+              {
+                "arabe": "إمتا",
+                "latin": "imta",
+                "mot_id": "a1-06-imta",
+                "nature": "interrogatif",
+                "glose": "quand",
+                "francais_indices": [
+                  3
+                ]
+              },
+              {
+                "arabe": "غترجعي",
+                "latin": "ghatrje3i",
+                "mot_id": "a2-18-rje3",
+                "nature": "verbe",
+                "parties": [
+                  {
+                    "latin": "ghat",
+                    "arabe": "غت",
+                    "role": "prefixe"
+                  },
+                  {
+                    "latin": "rje3",
+                    "arabe": "رجع",
+                    "role": "radical"
+                  },
+                  {
+                    "latin": "i",
+                    "arabe": "ي",
+                    "role": "suffixe"
+                  }
+                ],
+                "glose": "tu vas rentrer, à une femme",
+                "francais_indices": [
+                  4
+                ]
+              },
+              {
+                "arabe": "اليوم",
+                "latin": "lyoum",
+                "mot_id": "a1-06-lyoum",
+                "nature": "adverbe",
+                "glose": "aujourd’hui",
+                "francais_indices": [
+                  5
+                ]
+              },
+              {
+                "arabe": "ولا",
+                "latin": "wella",
+                "mot_id": "a1-03-wella",
+                "nature": "connecteur",
+                "glose": "ou",
+                "francais_indices": [
+                  6
+                ]
+              },
+              {
+                "arabe": "غدا",
+                "latin": "ghedda",
+                "mot_id": "a1-06-ghedda",
+                "nature": "adverbe",
+                "glose": "demain",
+                "francais_indices": [
+                  7
+                ]
+              }
+            ]
+          },
+          "suivant": "fin-ok"
+        },
+        {
+          "phrase": {
+            "arabe": "صافي، راني فهمتك. الحوت ل المشّ!",
+            "latin": "Safi, rani fhemtek. l7out l lmech!",
+            "francais": "C’est bon, je t’ai comprise. Le poisson pour le chat !",
+            "audio": null,
+            "segments": [
+              {
+                "arabe": "صافي",
+                "latin": "Safi",
+                "mot_id": "a1-04-safi",
+                "nature": "expression",
+                "glose": "c’est bon, d’accord",
+                "francais_indices": [
+                  0,
+                  1,
+                  2
+                ]
+              },
+              {
+                "arabe": "راني",
+                "latin": "rani",
+                "mot_id": "a2-22-rah",
+                "nature": "autre",
+                "parties": [
+                  {
+                    "latin": "ra",
+                    "arabe": "را",
+                    "role": "radical"
+                  },
+                  {
+                    "latin": "ni",
+                    "arabe": "ني",
+                    "role": "pronom",
+                    "nature": "pronom"
+                  }
+                ],
+                "glose": "moi, je… (j’insiste)",
+                "francais_indices": [
+                  3
+                ]
+              },
+              {
+                "arabe": "فهمتك",
+                "latin": "fhemtek",
+                "mot_id": "a2-29-fhem",
+                "nature": "verbe",
+                "parties": [
+                  {
+                    "arabe": "فهم",
+                    "latin": "fhem",
+                    "role": "radical"
+                  },
+                  {
+                    "arabe": "ت",
+                    "latin": "t",
+                    "role": "suffixe"
+                  },
+                  {
+                    "arabe": "ك",
+                    "latin": "ek",
+                    "nature": "pronom",
+                    "role": "pronom"
+                  }
+                ],
+                "glose": "je t’ai compris",
+                "francais_indices": [
+                  4,
+                  5,
+                  6
+                ]
+              },
+              {
+                "arabe": "الحوت",
+                "latin": "l7out",
+                "mot_id": "a1-04-7out",
+                "nature": "nom",
+                "parties": [
+                  {
+                    "arabe": "ال",
+                    "latin": "l",
+                    "role": "article"
+                  },
+                  {
+                    "arabe": "حوت",
+                    "latin": "7out",
+                    "role": "radical"
+                  }
+                ],
+                "glose": "le poisson",
+                "francais_indices": [
+                  7,
+                  8
+                ]
+              },
+              {
+                "arabe": "ل",
+                "latin": "l",
+                "mot_id": null,
+                "nature": "preposition",
+                "glose": "à",
+                "francais_indices": [
+                  9
+                ]
+              },
+              {
+                "arabe": "المشّ",
+                "latin": "lmech",
+                "mot_id": "a2-34-mech",
+                "nature": "nom",
+                "parties": [
+                  {
+                    "arabe": "ال",
+                    "latin": "l",
+                    "nature": "article",
+                    "role": "article"
+                  },
+                  {
+                    "arabe": "مشّ",
+                    "latin": "mech",
+                    "role": "radical"
+                  }
+                ],
+                "glose": "le chat",
+                "francais_indices": [
+                  10,
+                  11
+                ]
+              }
+            ]
+          },
+          "suivant": "fin-ok"
+        }
+      ],
+      "fin": null
+    },
+    {
+      "id": "fin-ok",
+      "personnage": "Fatima",
+      "replique": {
+        "arabe": "غدا ف العشية. شكرا بزاف، راك كتفهم مزيان!",
+        "latin": "ghedda f l3chiya. choukran bezzaf, rak katfhem mezyan!",
+        "francais": "Demain soir. Merci beaucoup, tu comprends bien !",
+        "audio": null,
+        "segments": [
+          {
+            "arabe": "غدا",
+            "latin": "ghedda",
+            "mot_id": "a1-06-ghedda",
+            "nature": "adverbe",
+            "glose": "demain",
+            "francais_indices": [
+              0
+            ]
+          },
+          {
+            "arabe": "ف",
+            "latin": "f",
+            "mot_id": "a1-01-f",
+            "nature": "preposition",
+            "glose": "dans",
+            "francais_indices": [
+              1
+            ]
+          },
+          {
+            "arabe": "العشية",
+            "latin": "l3chiya",
+            "mot_id": "a1-06-3chiya",
+            "nature": "nom",
+            "parties": [
+              {
+                "arabe": "ال",
+                "latin": "l",
+                "role": "article"
+              },
+              {
+                "arabe": "عشية",
+                "latin": "3chiya",
+                "role": "radical"
+              }
+            ],
+            "glose": "la fin d’après-midi",
+            "francais_indices": [
+              1
+            ]
+          },
+          {
+            "arabe": "شكرا",
+            "latin": "choukran",
+            "mot_id": "a1-01-choukran",
+            "nature": "expression",
+            "glose": "merci",
+            "francais_indices": [
+              2
+            ]
+          },
+          {
+            "arabe": "بزاف",
+            "latin": "bezzaf",
+            "mot_id": "a1-03-bezzaf",
+            "nature": "adverbe",
+            "glose": "beaucoup, très",
+            "francais_indices": [
+              3
+            ]
+          },
+          {
+            "arabe": "راك",
+            "latin": "rak",
+            "mot_id": "a2-22-rah",
+            "nature": "autre",
+            "parties": [
+              {
+                "latin": "ra",
+                "arabe": "را",
+                "role": "radical"
+              },
+              {
+                "latin": "k",
+                "arabe": "ك",
+                "role": "pronom",
+                "nature": "pronom"
+              }
+            ],
+            "glose": "toi, tu… (j’insiste)",
+            "francais_indices": [
+              4
+            ]
+          },
+          {
+            "arabe": "كتفهم",
+            "latin": "katfhem",
+            "mot_id": "a2-29-fhem",
+            "nature": "verbe",
+            "parties": [
+              {
+                "arabe": "كت",
+                "latin": "kat",
+                "role": "prefixe"
+              },
+              {
+                "arabe": "فهم",
+                "latin": "fhem",
+                "role": "radical"
+              }
+            ],
+            "glose": "tu comprends",
+            "francais_indices": [
+              5
+            ]
+          },
+          {
+            "arabe": "مزيان",
+            "latin": "mezyan",
+            "mot_id": "a1-01-mezyan",
+            "nature": "adverbe",
+            "glose": "bien",
+            "francais_indices": [
+              6
+            ]
+          }
+        ]
+      },
+      "choix": [],
+      "fin": {
+        "type": "reussie",
+        "explication": "Tu as fait répéter, puis tu as redit l’essentiel avec tes mots. Le chat va dîner."
+      }
+    },
+    {
+      "id": "fin-courte",
+      "personnage": "Fatima",
+      "replique": {
+        "arabe": "وايلي… واخا، غادي نعيّط ل دريس. بسلامة.",
+        "latin": "wayli… wa5a, ghadi n3eyyeT l driss. bslama.",
+        "francais": "Oh là là… d’accord, je vais appeler Driss. Au revoir.",
+        "audio": null,
+        "segments": [
+          {
+            "arabe": "وايلي",
+            "latin": "wayli",
+            "mot_id": "b1-61-wayli",
+            "nature": "expression",
+            "glose": "quoi ! vraiment ?",
+            "francais_indices": [
+              0,
+              1,
+              2
+            ]
+          },
+          {
+            "arabe": "واخا",
+            "latin": "wa5a",
+            "mot_id": "a1-03-wa5a",
+            "nature": "expression",
+            "glose": "d’accord",
+            "francais_indices": [
+              3,
+              4
+            ]
+          },
+          {
+            "arabe": "غادي نعيّط",
+            "latin": "ghadi n3eyyeT",
+            "mot_id": "a1-14-3eyyet",
+            "nature": "verbe",
+            "glose": "je vais appeler",
+            "francais_indices": [
+              5,
+              6,
+              7
+            ]
+          },
+          {
+            "arabe": "ل",
+            "latin": "l",
+            "mot_id": null,
+            "nature": "preposition",
+            "glose": "à",
+            "francais_indices": [
+              5,
+              6,
+              7
+            ]
+          },
+          {
+            "arabe": "دريس",
+            "latin": "driss",
+            "mot_id": null,
+            "nature": "nom",
+            "glose": "Driss",
+            "francais_indices": [
+              8
+            ]
+          },
+          {
+            "arabe": "بسلامة",
+            "latin": "bslama",
+            "mot_id": "a1-01-bslama",
+            "nature": "expression",
+            "glose": "au revoir",
+            "francais_indices": [
+              9,
+              10
+            ]
+          }
+        ]
+      },
+      "choix": [],
+      "fin": {
+        "type": "maladroite",
+        "explication": "Fatima n’a pas eu l’aide qu’elle espérait. Redis ce que tu as compris : elle corrigera le reste."
+      }
+    }
+  ],
+  "source": {
+    "type": "modele",
+    "ref": null
+  },
+  "doute": null,
+  "review_status": "a_relire"
+}

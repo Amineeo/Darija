@@ -1,0 +1,108 @@
+from u61b import *
+F=u.fiche
+F('faire-repeter',["Pour faire répéter : chnou gelti?, « qu’est-ce que tu as dit ? », puis 3awed 3afak (à une femme : 3awdi). Pour ralentir : bchwiya.","Pour vérifier, redis l’idée avec tes mots : ya3ni ghadi yji ghedda?, « donc, il va venir demain ? ».","Si tu n’as saisi qu’une partie, dis laquelle : fhemt « ghedda », walakin ma fhemtch lblaSa."],
+ "chnou gelti? 3awed 3afak. ||1 Qu’as-tu dit |0|2 Répète,| s’il te plaît." if 0 else "sme7_liya, chnou gelti? || Pardon,|1,2 qu’est-ce que tu as dit ?",
+ "En français, « comment ? » suffit. En darija, kifach? s’emploie aussi, mais chnou gelti? est plus clair.",[
+ "sme7_liya, chnou gelti? || Pardon,|1,2 qu’est-ce que tu as dit ?",
+ "3awed 3afak, ma_sme3tch. || Répète,| s’il te plaît,| je n’ai pas entendu.",
+ "hDer bchwiya, 3afak. || Parle| doucement,| s’il te plaît.",
+ "ya3ni ghadi_yji ghedda? || Donc,| il va venir| demain ?",
+ "ma_fhemtch lkelma lle5ra. || Je n’ai pas compris|2 le dernier |1mot.",
+ "fhemt ghir neSS lheDra. || J’ai compris| seulement| la moitié| de la conversation.",
+ "chnou kat9Sed bDDebT? || Que| veux-tu dire| exactement ?",
+ "wach gelti « ghedda » wella « lyoum »? || Est-ce que| tu as dit| « demain »| ou| « aujourd’hui » ?",
+ "ya3ni 5aSSni njib l5oubz? || Donc,| je dois| apporter| le pain ?",
+ "3awdi liya nnemra, 3afak. ||0,1 Répète-moi| le numéro,| s’il te plaît.",
+ "daba fhemtek! || Maintenant,| je te comprends !",
+ "fesser liya chwiya. ||0,1 Explique-moi| un peu."],
+ "ma_fhemtch, fhemti? || Je n’ai pas compris,| tu as compris ?","fhemti? demande à l’autre s’il a compris. Pour faire répéter : chnou gelti?",
+ "Dire ce que tu as compris aide plus que ma fhemtch tout seul : l’autre ne répète que le reste.",[
+ ('vocabulaire',"3lach gelti?, pour faire répéter","3lach demande la raison : « pourquoi as-tu dit cela ? ». Dis : chnou gelti?"),
+ ('personne',"chnou gelt?, pour « qu’as-tu dit ? »","gelt, « j’ai dit ». Pour « tu » : gelti."),
+ ('temps',"chnou katgoul?, pour une phrase déjà dite","On l’entend, mais pour ce qui vient d’être dit, le passé est plus net : chnou gelti?")])
+F('formes-rapides',["ghadi se colle au verbe : ghadi nmchi devient ghanmchi, ghadi yji devient ghayji.","chnou devient souvent ach, et dyal devient d : ach katdir?, kas d atay.","Des mots se collent aussi : ban lik s’entend « ballik ». ach ballik?, « qu’en penses-tu ? », c’est ach ban lik?"],
+ "ach ghandir? ghanmchi l ddar. || Que| vais-je faire ?| Je vais aller| à| la maison.",
+ "Le français parlé fait pareil : « je ne sais pas » devient « chais pas ». Reconnais la forme courte ; tu peux garder la longue.",[
+ "ghanmchi daba. || Je vais partir| maintenant.",
+ "wach ghatji m3ana? || Est-ce que| tu vas venir| avec nous ?",
+ "driss ghaytzewwej! || Driss| va se marier !",
+ "ach katdir? || Que| fais-tu ?",
+ "ach bghiti tchreb? || Que| veux-tu| boire ?",
+ "bghit kas d atay. || Je voudrais| un verre| de| thé.",
+ "ach ballik f had l9ahwa? || Que|1 penses-tu| de| ce| café ?",
+ "ghadi_yji ghedda = ghayji ghedda. ||" if 0 else "ghayji m3a sa7bou. || Il va venir| avec| son ami.",
+ "ach w9e3 lbare7? || Que| s’est-il passé| hier ?",
+ "ghaykoun mezyan. || Ce sera| bien.",
+ "ghanakoul 3ad nmchi. || Je vais manger| et seulement après,| je partirai." if 0 else "ghanakoul w nmchi. || Je vais manger| et| partir.",
+ "ghandiro"+"" if 0 else "daba ghandir atay. || Maintenant,| je vais faire| du thé."],
+ "ghanmchit l ddar. || Je vais partir| à| la maison.","Après ghan-, le verbe est court : ghanmchi. mchit est au passé.",
+ "Dans les messages écrits, on trouve aussi ghir abrégé en « ghi », et 7tta abrégé en « ta ». Les longues formes restent toujours correctes.",[
+ ('temps',"ghankanmchi","Après gha-, pas de ka- : ghanmchi."),
+ ('personne',"ghanji, pour « tu vas venir »","ghanji, « je vais venir ». Pour « tu » : ghatji."),
+ ('vocabulaire',"ach, compris comme « pourquoi »","ach, c’est chnou : « que, quoi ». « Pourquoi », c’est 3lach.")])
+F('rani-rak',["rah prend la terminaison de la personne : rani, moi ; rak, toi (raki à une femme) ; rah, lui ; raha, elle ; rana, nous ; rakoum, vous ; rahoum, eux.","Devant un verbe ou un adjectif, il insiste ou prévient : rani 3eyyan, « je suis fatigué, tu sais ».","Il s’emploie surtout pour une chose que l’autre ne sait pas, ou semble oublier : rak m3eTTel!, « dis donc, tu es en retard ! »"],
+ "rani 3eyyan. || Je suis,| tu sais, fatigué." if 0 else "rani 3eyyan. || Je suis| fatigué, tu sais.",
+ "Le français ajoute « tu sais », « c’est que » ou « dis donc ». La darija le dit avec un seul petit mot, au début.",[
+ "rani 3eyyan. || Je suis| fatigué, tu sais.",
+ "rak m3eTTel! || Dis donc, tu es| en retard !",
+ "raki mnouwra lyoum! || Tu es| rayonnante| aujourd’hui !",
+ "rah ma_fhemch. || C’est qu’| il n’a pas compris.",
+ "raha kheddama daba. ||" if 0 else "raha 5eddama daba. || C’est qu’elle| travaille| maintenant.",
+ "rana kantsennawk! || Hé, on| t’attend !",
+ "rakoum ghaltin. || Vous| vous trompez, vous savez." if 0 else "rani gelt_lik! || Moi,| je te l’avais dit !",
+ "rahoum f lma7eTTa. || Ils sont| à| la gare.",
+ "rani fhemtek. || C’est bon,| je t’ai compris.",
+ "rak katdwi bzzerba. || Tu sais,| tu parles| vite.",
+ "sme7_liya, rani nsit. || Pardon,| c’est que| j’ai oublié.",
+ "ma_tdwich, rah na3es! || Ne parle pas,| il| dort !"],
+ "rani houwa 3eyyan. || Je suis| il| fatigué.","rani contient déjà « je ». Pour « il » : rah 3eyyan.",
+ "rah peut aussi montrer où se trouve une chose : rah fou9 TTabla, « il est sur la table ». Tu l’as vu avec les lieux.",[
+ ('personne',"rani, pour parler de l’autre","rani, c’est moi. Pour « tu » : rak, ou raki à une femme."),
+ ('ordre',"3eyyan rani","Le petit mot vient devant : rani 3eyyan."),
+ ('accord',"raha 3eyyan","raha, c’est « elle » : raha 3eyyana.")])
+u.dialogue("Vous avez parlé trop vite !","Dans un café d’Essaouira. Adam et Salma prennent un thé. Nadia arrive, et la conversation s’emballe.",[
+ "Salma : nadia! ghbour_hada! fin_ghberti? || Nadia !| Ça fait longtemps !| Où étais-tu passée ?",
+ "Nadia : ana hna! ach_kat3awdi? f_5barek? driss dar l5ouTouba! || Je suis| là !| Quoi de neuf ?| Tu es au courant ?| Driss| a fait| ses fiançailles !" if 0 else "Nadia : ghir f l5edma! ach_kat3awdi, a salma? f_5barek? driss ghaytzewwej! ||0,1,2 Toujours au travail !| Quoi de neuf,|4,5 Salma ?| Tu es au courant ?| Driss| va se marier !",
+ "Adam : sme7ou_liya… chnou geltou? hDertou bzzerba! || Pardon…|1,2 qu’avez-vous dit ?| Vous avez parlé| vite !",
+ "Salma : driss ghadi_ytzewwej. fhemti daba? || Driss| va se marier.| Tu as compris,| maintenant ?",
+ "Adam : wayli! driss? m3a men? || Quoi !| Driss ?|2,3 Avec qui ?",
+ "Nadia : awddi, 3ad sme3t l5bar. bl_mounasaba, rah ma_galha l 7edd! || Ma foi,| je viens|2 d’apprendre| la nouvelle.| Au fait,|5,6 il ne l’a dit| à| personne !",
+ "Salma : ach ballik, a adam? ghatmchi l l3ers? || Qu’|1 en dis-tu,|2,3 Adam ?| Tu iras| à| la noce ?",
+ "Adam : 3la_koul_7al, ma ghadi nfhem walou! nadia katdwi b7al ttran! || De toute façon,|1,2,3 je ne vais|4 rien |3comprendre !| Nadia| parle| comme| le train !",
+ "Nadia : ana? rani kandwi bchwiya! salma, hiya lli katdwi bzzerba! || Moi ?| Je| parle| lentement !| Salma,| c’est elle| qui| parle| vite !",
+ "Adam : wellah, fhemt ghir neSS lheDra. w f nneSS la5our, D7ekt w Safi! || Je te jure,| j’ai compris| seulement| la moitié| de la conversation.| Et|6 pendant|8 l’autre |7moitié,|9 j’ai ri,|10,11 c’est tout !",
+ "Salma : ma_t5afch, rak katfhem mezyan nit! || N’aie pas peur,| tu| comprends|4 vraiment |3bien !",
+ "Nadia : skout! gleb_setta_tes3oud! driss rah mourak! || Silence !| On change de sujet !| Driss| est| derrière toi !",
+ "Driss : salam! ach_5barkoum? 3la men katdwiw? || Salut !| Comment allez-vous ?|2,3 De qui| parlez-vous ?",
+ "Nadia : 3la… ljaw! yak, a adam? || De…| la météo !| Pas vrai,|3,4 Adam ?",
+ "Adam : iyeh! ljaw zwin lyoum, bDDebT! || Oui !| Il fait|2 beau |1|3 aujourd’hui,| exactement !" if 0 else "Adam : iyeh, bDDebT! ljaw zwin lyoum! || Oui,| exactement !|2,3 Il fait beau| aujourd’hui !",
+ "Driss : zwin? rah chta kaTTi7! nmima, yak? || Beau ?|1,2,3 Mais il pleut !| Des commérages,| hein ?",
+ "Adam : a driss, 5ellini_nkemmel! kayna wa7ed lkelma… 3la_Terf_lsani… ||0,1 Driss,| laisse-moi finir !|3,4,5 Il y a un mot…| sur le bout de ma langue…",
+ "Driss : ina kelma? goul, kansme3 lik! || Quel| mot ?| Dis,|3,4 je t’écoute !",
+ "Adam : mebrouk! ghatzewwej! || Félicitations !| Tu vas te marier !",
+ "Driss : wayli! ana? la! 5ouya lli ghaytzewwej! chkoun dwa? || Quoi !| Moi ?| Non !| C’est mon frère| qui| va se marier !| Qui| a parlé ?"],[
+ ("Pourquoi Adam n’a-t-il pas compris la nouvelle ?",["Nadia parlait en français","Nadia et Salma parlaient trop vite","Le café était fermé"],1,"hDertou bzzerba!"),
+ ("Que répond Nadia quand Driss demande de qui on parle ?",["De la météo","De son mariage","Du train"],0,"3la… ljaw!"),
+ ("Qui va se marier ?",["Driss","Adam","Le frère de Driss"],2,"5ouya lli ghaytzewwej!")])
+u.texte("Le message vocal",[
+ "karim rakeb f TTaksi. weSlou misaj men mmou: tlata d d9aye9 d lheDra! || Karim| est| dans| le taxi.| Il a reçu| un message| de| sa mère :| trois| |minutes| de| paroles !" if 0 else "karim f TTaksi. mmou seftat lih misaj fih tlata d d9aye9! || Karim| est dans| le taxi.| Sa mère| lui a envoyé|4 |un message| de| trois| |minutes !" if 0 else "karim f TTaksi. ja lih misaj men mmou, fih tlata d d9aye9 d lheDra! || Karim| est dans| le taxi.|3,4 Il a reçu| un message| de| sa mère,|8 avec|9,10,11 trois minutes| de| paroles !",
+ "mmou katdwi bzzerba, w f TTaksi kayn SSda3. || Sa mère| parle| vite,| et| dans| le taxi,| il y a| du bruit.",
+ "karim sme3 ghir reb3a d lkelmat: « 5oubz, 3echrin, lyoum, dghya! » || Karim| a entendu| seulement|3,4 quatre| mots :| « Pain,| vingt,| aujourd’hui,| vite ! »",
+ "gal: « Safi, fhemt! » mcha l lferran w chra 3echrin 5oubza. || Il a dit :| « C’est bon,| j’ai compris ! »| Il est allé| au|5 four| et| a acheté| vingt| pains.",
+ "f ddar, mmou galt lih: « wayli! chnou hadchi? » || À| la maison,| sa mère|3,4 lui a dit :| « Quoi !|6,7 Qu’est-ce que c’est que ça ? »",
+ "« gelt_lik: ghayjiw 3echrin wa7ed lyoum, w l5oubz rah kayn! jib ghir zzit, dghya! » || « Je t’ai dit :| vingt| personnes| vont venir |aujourd’hui,| et| du pain,|8,9 il y en a !| Apporte| seulement| de l’huile,| vite ! »" if 0 else "« gelt_lik: ghayjiw 3echrin wa7ed lyoum, w l5oubz rah kayn! jib ghir zzit, dghya! » || « Je t’ai dit :|2,3 vingt personnes |1vont venir|4 aujourd’hui,| et| du pain,|7,8 il y en a !| Apporte| seulement| de l’huile,| vite ! »",
+ "f l3chiya, klaw DDyaf l5oubz kamel. 3emmou gal: « bnin nit! walakin fin zzit? » || Le|1 soir,|3 les invités |2ont mangé|5 tout |4le pain.| Son oncle| a dit :|9 « Vraiment |8bon !| Mais| où est| l’huile ? »",
+ "daba, karim kaysme3 koul misaj jouj merrat. w ila ma_fhemch, kaygoul: « a lwalida, 3awdi liya bchwiya! » || Maintenant,| Karim| écoute| chaque| message| deux| fois.| Et| s’| il n’a pas compris,| il dit :|11,12 « Maman,|13,14 répète-moi ça| doucement ! »"],[
+ ("Combien de mots Karim a-t-il entendus ?",["Quatre","Vingt","Trois"],0,"reb3a d lkelmat"),
+ ("Que voulait sa mère ?",["Vingt pains","De l’huile","Un taxi"],1,"jib ghir zzit, dghya!"),
+ ("Que fait Karim maintenant ?",["Il n’écoute plus ses messages","Il prend le bus","Il écoute chaque message deux fois"],2,"koul misaj jouj merrat")])
+u.situation("Un appel trop rapide","Ta voisine Fatima t’appelle du train. Elle parle très vite. Fais-la répéter, puis vérifie ce que tu as compris.","Fatima",[
+ ('debut',"alou! 3Tini_wednik, rani f ttran! ssarout 3end driss, w lmech ma_klach, w ana ghanrje3 ghedda! || Allô !| Écoute-moi bien,| je suis| dans| le train !| La clé| est chez| Driss,| et| le chat| n’a pas mangé,| et| moi,| je rentre| demain !",[("sme7i_liya, chnou gelti? 3awdi bchwiya, 3afak. || Pardon,|1,2 qu’est-ce que tu as dit ?| Répète| doucement,| s’il te plaît.",'lent'),("wa5a, fhemt koulchi! || D’accord,| j’ai| tout |1compris !" if 0 else "wa5a, fhemt koulchi! || D’accord,| j’ai compris| tout !",'piege')],None),
+ ('piege',"bDDebT? iwa goul liya: chkoun lli ma_klach? || Vraiment ?| Alors|2,3 dis-moi :| qui| est-ce qui| n’a pas mangé ?",[("driss? || Driss ?",'rire'),("lmech! || Le chat !",'verifier')],None),
+ ('rire',"driss? la! driss rah chb3an! lmech lli ma_klach! || Driss ?| Non !| Driss,| lui, est| rassasié !| C’est le chat| qui| n’a pas mangé !",[("ah, daba fhemtek! ya3ni nwekkel lmech? || Ah,| maintenant,| je te comprends !| Donc,| je nourris| le chat ?",'verifier'),("3la_koul_7al, ana mechghoul. || De toute façon,| je suis| occupé.",'fin-courte')],None),
+ ('lent',"wa5a, bchwiya: ssarout… 3end driss. lmech… ma_klach. fhemti? || D’accord,| doucement :| la clé…| est chez| Driss.| Le chat…| n’a pas mangé.| Tu as compris ?",[("ya3ni njib ssarout men 3end driss, w nwekkel lmech? || Donc,| je prends| la clé|3,4 chez| Driss,| et| je nourris| le chat ?",'verifier'),("ya3ni njib lmech men 3end driss? || Donc,| je prends| le chat|3,4 chez| Driss ?",'rire')],None),
+ ('verifier',"iyeh, bDDebT! w bl_mounasaba, lmech kaybghi l7out, machi l5oubz! || Oui,| exactement !| Et| au fait,| le chat| aime| le poisson,| pas| le pain !",[("wa5a! w imta ghatrje3i, lyoum wella ghedda? || D’accord !| Et| quand| rentres-tu,| aujourd’hui| ou| demain ?",'fin-ok'),("Safi, rani fhemtek. l7out l lmech! || C’est bon,| je| t’ai comprise.| Le poisson| pour| le chat !",'fin-ok')],None),
+ ('fin-ok',"ghedda f l3chiya. choukran, a 5ouya, rak katfhem mezyan! || Demain| soir.|- |3 Merci,|4,5 mon frère,| tu| comprends| bien !" if 0 else "ghedda f l3chiya. choukran bezzaf, rak katfhem mezyan! || Demain|1,2 soir.| Merci| beaucoup,| tu| comprends| bien !",[],('reussie',"Tu as fait répéter, puis tu as redit l’essentiel avec tes mots. Le chat va dîner.")),
+ ('fin-courte',"wayli… wa5a, ghan3eyyeT l driss. bslama. || Oh là là…| d’accord,| je vais appeler|3 |Driss.| Au revoir." if 0 else "wayli… wa5a, ghadi_n3eyyeT l driss. bslama. || Oh là là…| d’accord,|2,3 je vais appeler| Driss.| Au revoir.",[],('maladroite',"Fatima n’a pas eu l’aide qu’elle espérait. Redis ce que tu as compris : elle corrigera le reste."))])
+u.unite([('Adam',"l’apprenant, qui ne saisit que la moitié"),('Salma',"son amie, qui le rassure"),('Nadia',"elle parle comme un train"),('Driss',"celui dont on parle")],"Suivre sans tout comprendre",
+ "Quand des amis se retrouvent, les phrases se coupent, se croisent et se mélangent parfois avec du français. Personne ne comprend chaque mot, même les habitués. Repère d’abord de qui l’on parle, puis le moment : lyoum, ghedda, lbare7. Demander de répéter n’a rien d’impoli : dis chnou gelti? avec le sourire. Et si l’on te taquine un peu, réponds sur le même ton : chwiya chwiya, rani kant3ellem!")
