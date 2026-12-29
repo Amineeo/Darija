@@ -1,0 +1,106 @@
+from u69b import *
+F=u.fiche
+F('interpeller',["Pour appeler quelqu’un, mets a devant le nom : a sidi, « monsieur » ; a lalla, « madame » ; a yassin, « Yassine ! ».","Choisis le mot selon la personne. Un inconnu : a sidi, a lalla. Avec plus de respect : a moulay, a chrif. Du même âge, avec chaleur : a 5ouya, a 5ti. Un ami : a 3chiri.","Le titre reste sans article, même si la personne est bien définie : choukran a sidi."],
+ "choukran a lalla. || Merci,|1,2 madame.",
+ "Le français dit « vous » pour marquer le respect. La darija dit nta ou nti à tout le monde : le respect passe par le titre et par le ton. ntouma s’adresse à plusieurs personnes.",[
+ "choukran a lalla. || Merci,|1,2 madame.",
+ "choukran a sidi. || Merci,|1,2 monsieur.",
+ "wa5a a moulay, ma_kayn mouchkil. || D’accord,|1,2 monsieur,| pas de| problème.",
+ "labas a 3chiri? || Ça va,|1,2 mon ami ?",
+ "llah_ys3ed_SSba7 a chrif! || Bonjour,|1,2 monsieur !",
+ "chnou bghiti a lalla? || Que| veux-tu,|2,3 madame ?",
+ "a 5ouya, fin lma7eTTa? ||0,1 Mon frère,| où est| la gare ?",
+ "msa_l5ir a lalla 3icha. || Bonsoir,|1,2 madame| Aïcha.",
+ "gles hna a 3emmi. || Assieds-toi| ici,|2,3 tonton.",
+ "a 5ti, 3afak, ch7al hadi? ||0,1 Ma sœur,| s’il te plaît,| combien coûte| celle-ci ?",
+ "a yassin, aji hna! ||0,1 Yassine,| viens| ici !",
+ "w nta a sidi, chnou katchreb? || Et| toi,|2,3 monsieur,| que| bois-tu ?"],
+ "choukran a ssidi. || Merci| le monsieur.","Quand on appelle quelqu’un, le titre n’a pas d’article : a sidi.",
+ "ssi, forme courte de sidi, se place devant un prénom ou un nom : ssi karim. lalla et moulay font de même : lalla 3icha, moulay 7med.",[
+ ('vocabulaire',"ntouma, pour une seule personne","ntouma s’adresse à plusieurs. À une personne : nta ou nti, et un titre."),
+ ('vocabulaire',"a 3chiri, à un inconnu âgé","Trop familier. Dis a sidi, a moulay, ou a 3emmi."),
+ ('accord',"a sidi, à une femme","À une femme, dis a lalla.")])
+F('registres',["La même idée se dit de plusieurs façons. Entre proches, familier : 3Tini ttisa3. Avec tout le monde, courant : sme7 liya, choukran. Pour une occasion, soigné : choukran jazilan, charaf liya.","Les formules soignées viennent souvent de l’arabe standard. Dans la conversation, une seule suffit : trop, cela fait discours.","Les formules sèches sont à comprendre d’abord : machi choughlek, ma kayhemmnich, jme3 femmek. Une même phrase fait rire un ami, et blesse un inconnu."],
+ "choukran_jazilan a sidi. || Merci infiniment,|1,2 monsieur.",
+ "Comme en français, « salut », « bonjour » et « mes hommages » ne vont pas avec les mêmes personnes. La grammaire ne change pas : ce sont les mots qui changent.",[
+ "choukran_jazilan a sidi. || Merci infiniment,|1,2 monsieur.",
+ "choukran bezzaf a 3chiri! || Merci| beaucoup,|2,3 mon ami !",
+ "tcherreft_b_me3riftek. || Je suis honoré de te connaître.",
+ "charaf_liya n3awnek. || C’est un honneur pour moi| de t’aider.",
+ "3Tini_ttisa3! || Fiche-moi la paix !",
+ "3afak, bghit nb9a bou7di. || S’il te plaît,| je veux| rester| seul.",
+ "ma_kayhemmnich! || Je m’en fiche !",
+ "ma3lich, machi mouchkil. || Ce n’est rien,| ce n’est pas| un problème.",
+ "machi_choughlek! || Ça ne te regarde pas !",
+ "sme7_liya, ma_bghitch nhDer 3la hadchi. || Pardon,| je ne veux pas| parler| de| ça.",
+ "n3am a sidi. || Oui,|1,2 monsieur.",
+ "men_dawa3i_sourouri a lalla! || Tout le plaisir est pour moi,|1,2 madame !"],
+ "3Tini_ttisa3 a sidi. || Fiche-moi la paix,|1,2 monsieur.","Le titre poli ne rattrape pas une formule brusque. Dis : 3afak, bghit nb9a bou7di.",
+ "Entre amis, on mélange exprès les niveaux pour plaisanter : men dawa3i sourouri! pour un simple café servi. Le ton fait tout.",[
+ ('vocabulaire',"jme3 femmek, à un inconnu","C’est une insulte légère. Dis plutôt : 3afak, hDer mezyan."),
+ ('vocabulaire',"choukran jazilan, à chaque phrase","Trop soigné dans une conversation entre amis : choukran suffit."),
+ ('vocabulaire',"ma kayhemmnich, pour « ce n’est pas grave »","ma kayhemmnich veut dire « je m’en fiche ». Dis ma3lich.")])
+F('menager',["Avant une critique, prépare la personne : bla 2ihana, « sans vouloir t’offenser », ou sme7 liya, « pardon », puis walakin.","Après un malentendu, rattrape-toi : ma tfhemnich ghalaT, « ne te méprends pas ». Puis redis ta pensée avec d’autres mots.","Remplace l’ordre par une question : wach moumkin…?, suivi du verbe court. wach moumkin tsedd lbab?"],
+ "bla_2ihana, had l9ahwa barda. || Sans vouloir t’offenser,| ce| café| est froid.",
+ "Le français adoucit avec le conditionnel : « pourriez-vous… ». La darija n’a pas cette forme : elle ajoute une formule, une question ou un titre.",[
+ "bla_2ihana, had l9ahwa barda. || Sans vouloir t’offenser,| ce| café| est froid.",
+ "ma_tfhemnich_ghalaT, l9ahwa zwina! || Ne te méprends pas,| le café| est beau !",
+ "wach moumkin tsedd lbab a sidi? || Est-ce que| tu peux| fermer| la porte,|4,5 monsieur ?",
+ "sme7_liya, walakin hada blaSti. || Pardon,| mais| c’est| ma place.",
+ "moumkin n9ter7 3lik chi_7aja? || Est-ce que je peux|1,2 te proposer| quelque chose ?",
+ "bla_2ihana, hadchi machi S7i7. || Sans vouloir t’offenser,| ça,| ce n’est pas| vrai.",
+ "sme7_liya, 9aTe3tek. || Pardon,| je t’ai interrompu.",
+ "3afak 9bel l2i3tidar dyali. || S’il te plaît,| accepte|3 mes |2excuses.",
+ "3endek l7e99, walakin ana ma_mttafe9ch. ||0,1 Tu as raison,| mais| moi,| je ne suis pas d’accord.",
+ "ma_tfhemnich_ghalaT, kan9edder l5edma dyalek. || Ne te méprends pas,| j’apprécie|3 ton |2travail.",
+ "wach moumkin tne99eS_men_SSout, 3afak? || Est-ce que| tu peux| baisser le son,| s’il te plaît ?",
+ "wa5a t3awed, 3afak? || Tu veux bien| répéter,| s’il te plaît ?"],
+ "bla_2ihana, nta keddab. || Sans vouloir t’offenser,| tu| es un menteur.","La formule annonce une critique, pas une insulte. Parle de la chose : hadchi machi S7i7.",
+ "Avec un proche, trop de précautions fait froid : had l9ahwa barda! dit en riant passe très bien.",[
+ ('temps',"wach moumkin katsedd","Après moumkin, le verbe court : wach moumkin tsedd."),
+ ('negation',"tfhemnich ghalaT","Il manque ma : ma tfhemnich ghalaT."),
+ ('personne',"ma tfhemnich, à une femme","À une femme, le verbe prend -i : ma tfehminich ghalaT.")])
+u.dialogue("Moulay Hmed arrive","À Agadir, le propriétaire du café de Lahcen passe ce matin. Khadija prépare tout le monde. Adam veut bien faire. Yassine, lui, est en retard, et ne sait rien.",[
+ "Khadija : lyoum ghadi_yji moulay_7med, moul_l9ahwa. 3afakoum, hDrou m3ah b l7tiram! || Aujourd’hui| va venir| Moulay Hmed,| le propriétaire du café.| S’il vous plaît,| parlez| avec lui| avec| respect !",
+ "Lahcen : ana dima m2eddeb! || Moi,| je suis toujours| poli !",
+ "Khadija : a l7sen, lbare7 goulti l yassin: « jme3_femmek! » ||0,1 Lahcen,| hier,| tu as dit| à| Yassine :| « surveille ta langue ! »",
+ "Lahcen : yassin S7abi. m3a S7abi, hadchi 3adi. || Yassine| est mon ami.| Avec| un ami,| ça,| c’est normal.",
+ "Adam : w ana, chnou ngoul l moulay_7med? « labas a 3chiri »? || Et| moi,| que| dire| à| Moulay Hmed ?| « Ça va,|7,8 mon pote » ?",
+ "Khadija : la! goul lih « a moulay », wella « a chrif ». w bla « 3Tini_ttisa3 »! || Non !| Dis|2 -lui|3,4 « monsieur »| ou|6,7 « monsieur ».| Et| pas de| « fiche-moi la paix » !".replace("Dis|2 -lui|3,4 « monsieur »| ou|6,7 « monsieur »","Dis|2 -lui|3,4 « a moulay »| ou|6,7 « a chrif »"),
+ "Moulay Hmed : llah_ys3ed_SSba7! labas 3likoum? || Bonjour !| Vous allez|2 bien ?".replace("| Vous allez|2 bien ?","|1,2 Vous allez bien ?"),
+ "Adam : llah_ys3ed_SSba7 a moulay! tcherreft_b_me3riftek! || Bonjour,|1,2 monsieur !| Je suis honoré de te connaître !",
+ "Moulay Hmed : tbarkellah! kathDer mezyan a weldi. tcherrefna! || Bravo !| Tu parles| bien,|3,4 mon garçon.| Enchanté !",
+ "Lahcen : gles a chrif! chnou tchreb? atay b nne3na3? || Assieds-toi,|1,2 monsieur !| Que| veux-tu boire ?| Un thé| à| la menthe ?",
+ "Moulay Hmed : bkoul_fara7. walakin bla sekkar, 3afak. || Avec joie.| Mais| sans| sucre,| s’il te plaît.",
+ "Lahcen : bla sekkar?! bla_2ihana a moulay, hada machi atay, hada ma s5oun! || Sans| sucre ?!| Sans vouloir t’offenser,|3,4 monsieur,| ça,| ce n’est pas| du thé,| c’est| de l’eau| chaude !",
+ "Khadija : a l7sen! kifach katt3amel m3a moulay_7med? ||0,1 Lahcen !| Comment|3,4 traites-tu| Moulay Hmed ?",
+ "Lahcen : ma_tfhemnich_ghalaT a moulay! 9bel l2i3tidar dyali! || Ne te méprends pas,|1,2 monsieur !| Accepte|5 mes |4excuses !",
+ "Yassine : a l7sen, a 3chiri! fin l9ahwa dyali? w moul_l9ahwa, ja? hadak 3ziz 3lih ghir lflous! ||0,1 Lahcen,|2,3 mon pote !| Où est|6 mon |5café ?| Et| le propriétaire du café,| il est venu ?| Celui-là,|11,12 il n’aime| que| l’argent !",
+ "Adam : a yassin… moulay_7med hna. ||0,1 Yassine…| Moulay Hmed| est ici.",
+ "Yassine : …a moulay! charaf_liya! choukran_jazilan! men_dawa3i_sourouri! lhla_y5eTTik! ||0,1 …Monsieur !| C’est un honneur pour moi !| Merci infiniment !| Tout le plaisir est pour moi !| Que Dieu te garde !",
+ "Moulay Hmed : daba, hada m2eddeb bezzaf! w nsit 3lach jit… || Eh bien,| lui,|3 il est très |2poli !| Et| j’ai oublié| pourquoi| je suis venu…",
+ "Khadija : 3la lkra a moulay… || Pour| le loyer,|2,3 monsieur…",
+ "Moulay Hmed : ah, lkra! b7al l3am_lli_fat. walakin 3Tini chwiya dyal ssekkar f atay. w machi_choughlek, a l7sen! || Ah,| le loyer !| Comme| l’année dernière.| Mais| donne-moi| un peu| de| sucre| dans| le thé.| Et| ça ne te regarde pas,|13,14 Lahcen !"],[
+ ("Que reproche Khadija à Lahcen au début ?",["D’avoir mal parlé à Yassine","D’avoir oublié le thé","D’être arrivé en retard"],0,"lbare7 goulti l yassin: « jme3 femmek! »"),
+ ("Pourquoi Lahcen présente-t-il ses excuses ?",["Il a renversé le thé","Il s’est moqué du thé sans sucre","Il n’a pas payé le loyer"],1,"hada machi atay, hada ma s5oun!"),
+ ("Que fait Yassine en découvrant Moulay Hmed ?",["Il s’en va","Il lui réclame de l’argent","Il enchaîne toutes les formules polies"],2,"charaf liya! choukran jazilan! men dawa3i sourouri!")])
+u.texte("Les leçons de Lahcen",[
+ "ana l7sen. f l9ahwa dyali, koul_wa7ed kanhDer m3ah b_Tari9a. || Moi,| c’est Lahcen.| Dans|4 mon |3café,| à chacun,|6,7 je parle| d’une façon.",
+ "S7abi, kangoul lihoum: « a 3chiri, 3Tini_ttisa3! » w kayDe7kou. || Mes amis,|1,2 je leur dis :|3,4 « Mon pote,| fiche-moi la paix ! »| Et| ils rient.",
+ "nnas lli ma_kan3refhoumch, kangoul lihoum: « a sidi », « a lalla ». had lkelma Sghira, walakin katbeddel koulchi. || Les gens| que| je ne connais pas,|3,4 je leur dis :|5,6 « monsieur »,|7,8 « madame ».| Ce| mot| est petit,| mais| il change| tout.",
+ "wa7ed nnhar, ja 3endi lwazir. gelt lih: « charaf_liya! choukran_jazilan! » houwa gal liya: « a l7sen, bghit ghir 9ahwa ». ||0,1 Un jour,| est venu| chez moi| le ministre.|5,6 Je lui ai dit :| « C’est un honneur pour moi !| Merci infiniment ! »| Lui,|10,11 il m’a dit :|12,13 « Lahcen,| je veux| juste| un café. »",
+ "daba fhemt: l7tiram machi ghir lheDra. || Maintenant,| j’ai compris :| le respect,| ce n’est pas| seulement| des mots.",
+ "l7tiram houwa kifach katt3amel m3a nnas. w kan9edder lli kaygoul choukran 3la koul atay. || Le respect,| c’est| la façon dont|3,4 tu traites| les gens.| Et| j’apprécie| celui qui| dit| merci| pour| chaque| thé."],[
+ ("Que dit Lahcen à ses amis ?",["Des mots brusques, pour rire","Des formules très soignées","Rien du tout"],0,"« a 3chiri, 3Tini ttisa3! » w kayDe7kou."),
+ ("Que voulait le ministre ?",["Un discours","Une table au calme","Un simple café"],2,"bghit ghir 9ahwa."),
+ ("Pour Lahcen, qu’est-ce que le respect ?",["Connaître beaucoup de formules","La façon de traiter les gens","Parler arabe standard"],1,"l7tiram houwa kifach katt3amel m3a nnas.")])
+u.situation("La télé de minuit","Il est minuit. La télévision de ton voisin, Moulay Hmed, un vieux monsieur, fait trembler le mur. Va frapper à sa porte et obtiens le silence, sans le blesser.","Moulay Hmed",[
+ ('debut',"n3am? chkoun? || Oui ?| Qui est-ce ?",[("msa_l5ir a moulay. ana jarek. || Bonsoir,|1,2 monsieur.| Je suis| ton voisin.",'poli'),("3Tini_ttisa3 m3a had ttelfaza! || Fiche-moi la paix| avec| cette| télé !",'fache')],None),
+ ('fache',"chnou? jme3_femmek! w machi_choughlek! || Quoi ?| Surveille ta langue !| Et| ça ne te regarde pas !",[("sme7_liya a moulay. 9bel l2i3tidar dyali. || Pardon,|1,2 monsieur.| Accepte|5 mes |4excuses.",'poli'),("ma_kayhemmnich! || Je m’en fiche !",'fin-porte')],None),
+ ('poli',"mer7ba_bik a weldi. kayn chi mouchkil? || Bienvenue,|1,2 mon garçon.| Il y a| un| problème ?",[("bla_2ihana a moulay, ma_9dertch nn3es. || Sans vouloir t’offenser,|1,2 monsieur,|3 je n’ai pas pu |4dormir.".replace("|3 je n’ai pas pu |4dormir","| je n’ai pas pu| dormir"),'tele'),("wach moumkin tne99eS_men_SSout a chrif? || Est-ce que| tu peux| baisser le son,|3,4 monsieur ?",'tele')],None),
+ ('tele',"ah, ttelfaza! ma_kansme3ch mezyan a weldi. sme7_liya. || Ah,| la télé !| Je n’entends pas| bien,|4,5 mon garçon.| Pardon.",[("ma3lich a moulay. tcherreft_b_me3riftek! || Ce n’est rien,|1,2 monsieur.| Je suis honoré de te connaître !",'fin-the'),("wa5a. || D’accord.",'fin-courte')],None),
+ ('fin-the',"lhla_y5eTTik! nta m2eddeb bezzaf. aji ghedda tchreb m3aya atay! || Que Dieu te garde !| Toi,|3 tu es très |2poli.| Viens| demain| boire| avec moi| un thé !",[],('reussie',"Un titre, une formule douce, une demande claire : tu gagnes le silence, et un ami.")),
+ ('fin-courte',"iwa, tSbe7_3la_5ir. || Eh bien,| bonne nuit.",[],('reussie',"Tu as obtenu le silence. Un mot de plus aurait réchauffé la fin : ma3lich a moulay.")),
+ ('fin-porte',"w ana 7tta ana! bslama! || Et| moi,|2,3 moi aussi !| Au revoir !".replace("w ana 7tta ana! bslama! || Et| moi,|2,3 moi aussi !| Au revoir !","7tta ana! bslama! ||0,1 Moi aussi !| Au revoir !"),[],('maladroite',"Porte fermée, et la télé encore plus fort. Commence par msa l5ir a moulay."))])
+u.unite([('Khadija',"elle veille à la politesse de tout le monde"),('Lahcen',"poli… quand il ne s’agit pas de thé"),('Adam',"il cherche le mot juste pour chacun"),('Yassine',"en retard, et trop bavard"),('Moulay Hmed',"le propriétaire du café, que l’on croit sévère")],"Se saluer prend du temps",
+ "Au Maroc, on ne passe pas tout de suite au sujet. On demande d’abord des nouvelles : la santé, la famille, les enfants. Les réponses sont souvent brèves et positives, et l’on remercie Dieu. Aller droit au but, même avec un joli titre, peut paraître froid. Avec une personne âgée, on laisse aussi passer la première, et on lui offre sa place assise.")

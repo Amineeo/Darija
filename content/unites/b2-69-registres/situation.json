@@ -1,0 +1,1042 @@
+{
+  "id": "b2-69-situation",
+  "titre": "La télé de minuit",
+  "mission": "Il est minuit. La télévision de ton voisin, Moulay Hmed, un vieux monsieur, fait trembler le mur. Va frapper à sa porte et obtiens le silence, sans le blesser.",
+  "depart": "debut",
+  "noeuds": [
+    {
+      "id": "debut",
+      "personnage": "Moulay Hmed",
+      "replique": {
+        "arabe": "نعم؟ شكون؟",
+        "latin": "n3am? chkoun?",
+        "francais": "Oui ? Qui est-ce ?",
+        "audio": null,
+        "segments": [
+          {
+            "arabe": "نعم",
+            "latin": "n3am",
+            "mot_id": "b2-69-n3am",
+            "nature": "expression",
+            "glose": "oui ; comment ?",
+            "francais_indices": [
+              0
+            ]
+          },
+          {
+            "arabe": "شكون",
+            "latin": "chkoun",
+            "mot_id": "a1-01-chkoun",
+            "nature": "interrogatif",
+            "glose": "qui",
+            "francais_indices": [
+              1,
+              2
+            ]
+          }
+        ]
+      },
+      "choix": [
+        {
+          "phrase": {
+            "arabe": "مسا الخير أ مولاي. أنا جارك.",
+            "latin": "msa l5ir a moulay. ana jarek.",
+            "francais": "Bonsoir, monsieur. Je suis ton voisin.",
+            "audio": null,
+            "segments": [
+              {
+                "arabe": "مسا الخير",
+                "latin": "msa l5ir",
+                "mot_id": "b2-69-msa-l5ir",
+                "nature": "expression",
+                "glose": "bonsoir",
+                "francais_indices": [
+                  0
+                ]
+              },
+              {
+                "arabe": "أ",
+                "latin": "a",
+                "mot_id": null,
+                "nature": "expression",
+                "glose": "ô, pour appeler",
+                "francais_indices": [
+                  1
+                ]
+              },
+              {
+                "arabe": "مولاي",
+                "latin": "moulay",
+                "mot_id": "b2-69-moulay",
+                "nature": "nom",
+                "glose": "monsieur, avec respect",
+                "francais_indices": [
+                  1
+                ]
+              },
+              {
+                "arabe": "أنا",
+                "latin": "ana",
+                "mot_id": "a1-01-ana",
+                "nature": "pronom",
+                "glose": "moi, je",
+                "francais_indices": [
+                  2,
+                  3
+                ]
+              },
+              {
+                "arabe": "جارك",
+                "latin": "jarek",
+                "mot_id": "a1-07-jar",
+                "nature": "nom",
+                "parties": [
+                  {
+                    "arabe": "جار",
+                    "latin": "jar",
+                    "role": "radical"
+                  },
+                  {
+                    "arabe": "ك",
+                    "latin": "ek",
+                    "nature": "pronom",
+                    "role": "pronom"
+                  }
+                ],
+                "glose": "ton voisin",
+                "francais_indices": [
+                  4,
+                  5
+                ]
+              }
+            ]
+          },
+          "suivant": "poli"
+        },
+        {
+          "phrase": {
+            "arabe": "عطيني التيساع مع هاد التلفازة!",
+            "latin": "3Tini ttisa3 m3a had ttelfaza!",
+            "francais": "Fiche-moi la paix avec cette télé !",
+            "audio": null,
+            "segments": [
+              {
+                "arabe": "عطيني التيساع",
+                "latin": "3Tini ttisa3",
+                "mot_id": "b2-69-3tini-ttisa3",
+                "nature": "expression",
+                "glose": "fiche-moi la paix",
+                "francais_indices": [
+                  0,
+                  1,
+                  2
+                ]
+              },
+              {
+                "arabe": "مع",
+                "latin": "m3a",
+                "mot_id": "a1-02-m3a",
+                "nature": "preposition",
+                "glose": "avec",
+                "francais_indices": [
+                  3
+                ]
+              },
+              {
+                "arabe": "هاد",
+                "latin": "had",
+                "mot_id": null,
+                "nature": "pronom",
+                "glose": "ce, cette",
+                "francais_indices": [
+                  4
+                ]
+              },
+              {
+                "arabe": "التلفازة",
+                "latin": "ttelfaza",
+                "mot_id": "a1-12-telfaza",
+                "nature": "nom",
+                "parties": [
+                  {
+                    "arabe": "ال",
+                    "latin": "t",
+                    "role": "article"
+                  },
+                  {
+                    "arabe": "تلفازة",
+                    "latin": "telfaza",
+                    "role": "radical"
+                  }
+                ],
+                "glose": "la télévision",
+                "francais_indices": [
+                  5
+                ]
+              }
+            ]
+          },
+          "suivant": "fache"
+        }
+      ],
+      "fin": null
+    },
+    {
+      "id": "fache",
+      "personnage": "Moulay Hmed",
+      "replique": {
+        "arabe": "شنو؟ جمع فمّك! و ماشي شغلك!",
+        "latin": "chnou? jme3 femmek! w machi choughlek!",
+        "francais": "Quoi ? Surveille ta langue ! Et ça ne te regarde pas !",
+        "audio": null,
+        "segments": [
+          {
+            "arabe": "شنو",
+            "latin": "chnou",
+            "mot_id": "a1-01-chnou",
+            "nature": "interrogatif",
+            "glose": "quoi",
+            "francais_indices": [
+              0
+            ]
+          },
+          {
+            "arabe": "جمع فمّك",
+            "latin": "jme3 femmek",
+            "mot_id": "b2-69-jme3-femmek",
+            "nature": "expression",
+            "glose": "surveille ta langue",
+            "francais_indices": [
+              1,
+              2,
+              3
+            ]
+          },
+          {
+            "arabe": "و",
+            "latin": "w",
+            "mot_id": "a1-01-w",
+            "nature": "connecteur",
+            "glose": "et",
+            "francais_indices": [
+              4
+            ]
+          },
+          {
+            "arabe": "ماشي شغلك",
+            "latin": "machi choughlek",
+            "mot_id": "b2-69-machi-choughlek",
+            "nature": "expression",
+            "glose": "ça ne te regarde pas",
+            "francais_indices": [
+              5,
+              6,
+              7,
+              8,
+              9
+            ]
+          }
+        ]
+      },
+      "choix": [
+        {
+          "phrase": {
+            "arabe": "سمح ليا أ مولاي. قبل الإعتدار ديالي.",
+            "latin": "sme7 liya a moulay. 9bel l2i3tidar dyali.",
+            "francais": "Pardon, monsieur. Accepte mes excuses.",
+            "audio": null,
+            "segments": [
+              {
+                "arabe": "سمح ليا",
+                "latin": "sme7 liya",
+                "mot_id": null,
+                "nature": "expression",
+                "glose": "pardon, à un homme",
+                "francais_indices": [
+                  0
+                ]
+              },
+              {
+                "arabe": "أ",
+                "latin": "a",
+                "mot_id": null,
+                "nature": "expression",
+                "glose": "ô, pour appeler",
+                "francais_indices": [
+                  1
+                ]
+              },
+              {
+                "arabe": "مولاي",
+                "latin": "moulay",
+                "mot_id": "b2-69-moulay",
+                "nature": "nom",
+                "glose": "monsieur, avec respect",
+                "francais_indices": [
+                  1
+                ]
+              },
+              {
+                "arabe": "قبل",
+                "latin": "9bel",
+                "mot_id": "a1-12-9bel",
+                "nature": "preposition",
+                "glose": "avant",
+                "francais_indices": [
+                  2
+                ]
+              },
+              {
+                "arabe": "الإعتدار",
+                "latin": "l2i3tidar",
+                "mot_id": "b2-69-i3tidar",
+                "nature": "nom",
+                "parties": [
+                  {
+                    "latin": "l",
+                    "arabe": "ال",
+                    "role": "article",
+                    "nature": "article"
+                  },
+                  {
+                    "latin": "2i3tidar",
+                    "arabe": "إعتدار",
+                    "role": "radical"
+                  }
+                ],
+                "glose": "les excuses",
+                "francais_indices": [
+                  4
+                ]
+              },
+              {
+                "arabe": "ديالي",
+                "latin": "dyali",
+                "mot_id": "a1-02-dyal",
+                "nature": "pronom",
+                "parties": [
+                  {
+                    "arabe": "ديال",
+                    "latin": "dyal",
+                    "role": "radical"
+                  },
+                  {
+                    "arabe": "ي",
+                    "latin": "i",
+                    "role": "pronom"
+                  }
+                ],
+                "glose": "à moi : mon, ma",
+                "francais_indices": [
+                  3
+                ]
+              }
+            ]
+          },
+          "suivant": "poli"
+        },
+        {
+          "phrase": {
+            "arabe": "ما كيهمّنيش!",
+            "latin": "ma kayhemmnich!",
+            "francais": "Je m’en fiche !",
+            "audio": "b2-69/ecoute-11.mp3",
+            "segments": [
+              {
+                "arabe": "ما كيهمّنيش",
+                "latin": "ma kayhemmnich",
+                "mot_id": "b2-69-ma-kayhemmnich",
+                "nature": "expression",
+                "glose": "je m’en fiche",
+                "francais_indices": [
+                  0,
+                  1,
+                  2,
+                  3
+                ]
+              }
+            ]
+          },
+          "suivant": "fin-porte"
+        }
+      ],
+      "fin": null
+    },
+    {
+      "id": "poli",
+      "personnage": "Moulay Hmed",
+      "replique": {
+        "arabe": "مرحبا بيك أ ولدي. كاين شي مشكل؟",
+        "latin": "mer7ba bik a weldi. kayn chi mouchkil?",
+        "francais": "Bienvenue, mon garçon. Il y a un problème ?",
+        "audio": null,
+        "segments": [
+          {
+            "arabe": "مرحبا بيك",
+            "latin": "mer7ba bik",
+            "mot_id": "a1-16-mer7ba-bik",
+            "nature": "expression",
+            "glose": "bienvenue à toi",
+            "francais_indices": [
+              0
+            ]
+          },
+          {
+            "arabe": "أ",
+            "latin": "a",
+            "mot_id": null,
+            "nature": "expression",
+            "glose": "ô, pour appeler",
+            "francais_indices": [
+              1,
+              2
+            ]
+          },
+          {
+            "arabe": "ولدي",
+            "latin": "weldi",
+            "mot_id": "a1-02-weld",
+            "nature": "nom",
+            "parties": [
+              {
+                "arabe": "ولد",
+                "latin": "weld",
+                "role": "radical"
+              },
+              {
+                "arabe": "ي",
+                "latin": "i",
+                "nature": "pronom",
+                "role": "pronom"
+              }
+            ],
+            "glose": "mon fils",
+            "francais_indices": [
+              1,
+              2
+            ]
+          },
+          {
+            "arabe": "كاين",
+            "latin": "kayn",
+            "mot_id": "a1-07-kayn",
+            "nature": "expression",
+            "glose": "il y a",
+            "francais_indices": [
+              3,
+              4,
+              5
+            ]
+          },
+          {
+            "arabe": "شي",
+            "latin": "chi",
+            "mot_id": null,
+            "nature": "article",
+            "glose": "un certain, du",
+            "francais_indices": [
+              6
+            ]
+          },
+          {
+            "arabe": "مشكل",
+            "latin": "mouchkil",
+            "mot_id": "a1-14-mouchkil",
+            "nature": "nom",
+            "glose": "problème",
+            "francais_indices": [
+              7
+            ]
+          }
+        ]
+      },
+      "choix": [
+        {
+          "phrase": {
+            "arabe": "بلا إهانة أ مولاي، ما قدرتش ننعس.",
+            "latin": "bla 2ihana a moulay, ma 9dertch nn3es.",
+            "francais": "Sans vouloir t’offenser, monsieur, je n’ai pas pu dormir.",
+            "audio": null,
+            "segments": [
+              {
+                "arabe": "بلا إهانة",
+                "latin": "bla 2ihana",
+                "mot_id": "b2-69-bla-2ihana",
+                "nature": "expression",
+                "glose": "sans vouloir t’offenser",
+                "francais_indices": [
+                  0,
+                  1,
+                  2,
+                  3
+                ]
+              },
+              {
+                "arabe": "أ",
+                "latin": "a",
+                "mot_id": null,
+                "nature": "expression",
+                "glose": "ô, pour appeler",
+                "francais_indices": [
+                  4
+                ]
+              },
+              {
+                "arabe": "مولاي",
+                "latin": "moulay",
+                "mot_id": "b2-69-moulay",
+                "nature": "nom",
+                "glose": "monsieur, avec respect",
+                "francais_indices": [
+                  4
+                ]
+              },
+              {
+                "arabe": "ما قدرتش",
+                "latin": "ma 9dertch",
+                "mot_id": "a1-14-n9der",
+                "nature": "verbe",
+                "glose": "je n’ai pas pu",
+                "francais_indices": [
+                  5,
+                  6,
+                  7,
+                  8,
+                  9
+                ]
+              },
+              {
+                "arabe": "ننعس",
+                "latin": "nn3es",
+                "mot_id": "a1-09-n3es",
+                "nature": "verbe",
+                "parties": [
+                  {
+                    "arabe": "ن",
+                    "latin": "n",
+                    "role": "prefixe"
+                  },
+                  {
+                    "arabe": "نعس",
+                    "latin": "n3es",
+                    "role": "radical"
+                  }
+                ],
+                "glose": "dormir, avec « je »",
+                "francais_indices": [
+                  10
+                ]
+              }
+            ]
+          },
+          "suivant": "tele"
+        },
+        {
+          "phrase": {
+            "arabe": "واش ممكن تنقّص من الصوت أ شريف؟",
+            "latin": "wach moumkin tne99eS men SSout a chrif?",
+            "francais": "Est-ce que tu peux baisser le son, monsieur ?",
+            "audio": null,
+            "segments": [
+              {
+                "arabe": "واش",
+                "latin": "wach",
+                "mot_id": "a1-01-wach",
+                "nature": "interrogatif",
+                "glose": "est-ce que",
+                "francais_indices": [
+                  0,
+                  1
+                ]
+              },
+              {
+                "arabe": "ممكن",
+                "latin": "moumkin",
+                "mot_id": "a1-14-momkin",
+                "nature": "expression",
+                "glose": "possible : est-ce que je peux ?",
+                "francais_indices": [
+                  2,
+                  3
+                ]
+              },
+              {
+                "arabe": "تنقّص من الصوت",
+                "latin": "tne99eS men SSout",
+                "mot_id": "b1-52-ne99es-men-ssout",
+                "nature": "expression",
+                "glose": "baisser le son, avec « tu »",
+                "francais_indices": [
+                  4,
+                  5,
+                  6
+                ]
+              },
+              {
+                "arabe": "أ",
+                "latin": "a",
+                "mot_id": null,
+                "nature": "expression",
+                "glose": "ô, pour appeler",
+                "francais_indices": [
+                  7
+                ]
+              },
+              {
+                "arabe": "شريف",
+                "latin": "chrif",
+                "mot_id": "b2-69-chrif",
+                "nature": "nom",
+                "glose": "monsieur, avec respect",
+                "francais_indices": [
+                  7
+                ]
+              }
+            ]
+          },
+          "suivant": "tele"
+        }
+      ],
+      "fin": null
+    },
+    {
+      "id": "tele",
+      "personnage": "Moulay Hmed",
+      "replique": {
+        "arabe": "أه، التلفازة! ما كنسمعش مزيان أ ولدي. سمح ليا.",
+        "latin": "ah, ttelfaza! ma kansme3ch mezyan a weldi. sme7 liya.",
+        "francais": "Ah, la télé ! Je n’entends pas bien, mon garçon. Pardon.",
+        "audio": null,
+        "segments": [
+          {
+            "arabe": "أه",
+            "latin": "ah",
+            "mot_id": null,
+            "nature": "expression",
+            "glose": "ah",
+            "francais_indices": [
+              0
+            ]
+          },
+          {
+            "arabe": "التلفازة",
+            "latin": "ttelfaza",
+            "mot_id": "a1-12-telfaza",
+            "nature": "nom",
+            "parties": [
+              {
+                "arabe": "ال",
+                "latin": "t",
+                "role": "article"
+              },
+              {
+                "arabe": "تلفازة",
+                "latin": "telfaza",
+                "role": "radical"
+              }
+            ],
+            "glose": "la télévision",
+            "francais_indices": [
+              1,
+              2
+            ]
+          },
+          {
+            "arabe": "ما كنسمعش",
+            "latin": "ma kansme3ch",
+            "mot_id": "a2-30-sme3",
+            "nature": "verbe",
+            "glose": "je n’écoute pas",
+            "francais_indices": [
+              3,
+              4,
+              5,
+              6
+            ]
+          },
+          {
+            "arabe": "مزيان",
+            "latin": "mezyan",
+            "mot_id": "a1-01-mezyan",
+            "nature": "adverbe",
+            "glose": "bien",
+            "francais_indices": [
+              7
+            ]
+          },
+          {
+            "arabe": "أ",
+            "latin": "a",
+            "mot_id": null,
+            "nature": "expression",
+            "glose": "ô, pour appeler",
+            "francais_indices": [
+              8,
+              9
+            ]
+          },
+          {
+            "arabe": "ولدي",
+            "latin": "weldi",
+            "mot_id": "a1-02-weld",
+            "nature": "nom",
+            "parties": [
+              {
+                "arabe": "ولد",
+                "latin": "weld",
+                "role": "radical"
+              },
+              {
+                "arabe": "ي",
+                "latin": "i",
+                "nature": "pronom",
+                "role": "pronom"
+              }
+            ],
+            "glose": "mon fils",
+            "francais_indices": [
+              8,
+              9
+            ]
+          },
+          {
+            "arabe": "سمح ليا",
+            "latin": "sme7 liya",
+            "mot_id": null,
+            "nature": "expression",
+            "glose": "pardon, à un homme",
+            "francais_indices": [
+              10
+            ]
+          }
+        ]
+      },
+      "choix": [
+        {
+          "phrase": {
+            "arabe": "ماعليش أ مولاي. تشرّفت ب معرفتك!",
+            "latin": "ma3lich a moulay. tcherreft b me3riftek!",
+            "francais": "Ce n’est rien, monsieur. Je suis honoré de te connaître !",
+            "audio": null,
+            "segments": [
+              {
+                "arabe": "ماعليش",
+                "latin": "ma3lich",
+                "mot_id": "a2-25-ma3lich",
+                "nature": "expression",
+                "glose": "ce n’est pas grave",
+                "francais_indices": [
+                  0,
+                  1,
+                  2,
+                  3
+                ]
+              },
+              {
+                "arabe": "أ",
+                "latin": "a",
+                "mot_id": null,
+                "nature": "expression",
+                "glose": "ô, pour appeler",
+                "francais_indices": [
+                  4
+                ]
+              },
+              {
+                "arabe": "مولاي",
+                "latin": "moulay",
+                "mot_id": "b2-69-moulay",
+                "nature": "nom",
+                "glose": "monsieur, avec respect",
+                "francais_indices": [
+                  4
+                ]
+              },
+              {
+                "arabe": "تشرّفت ب معرفتك",
+                "latin": "tcherreft b me3riftek",
+                "mot_id": "b2-69-tcherreft",
+                "nature": "expression",
+                "glose": "je suis honoré de te connaître",
+                "francais_indices": [
+                  5,
+                  6,
+                  7,
+                  8,
+                  9,
+                  10
+                ]
+              }
+            ]
+          },
+          "suivant": "fin-the"
+        },
+        {
+          "phrase": {
+            "arabe": "واخا.",
+            "latin": "wa5a.",
+            "francais": "D’accord.",
+            "audio": null,
+            "segments": [
+              {
+                "arabe": "واخا",
+                "latin": "wa5a",
+                "mot_id": "a1-03-wa5a",
+                "nature": "expression",
+                "glose": "d’accord",
+                "francais_indices": [
+                  0,
+                  1
+                ]
+              }
+            ]
+          },
+          "suivant": "fin-courte"
+        }
+      ],
+      "fin": null
+    },
+    {
+      "id": "fin-the",
+      "personnage": "Moulay Hmed",
+      "replique": {
+        "arabe": "لهلا يخطّيك! نتا مأدّب بزاف. أجي غدا تشرب معايا أتاي!",
+        "latin": "lhla y5eTTik! nta m2eddeb bezzaf. aji ghedda tchreb m3aya atay!",
+        "francais": "Que Dieu te garde ! Toi, tu es très poli. Viens demain boire avec moi un thé !",
+        "audio": null,
+        "segments": [
+          {
+            "arabe": "لهلا يخطّيك",
+            "latin": "lhla y5eTTik",
+            "mot_id": "b2-69-lhla-y5ettik",
+            "nature": "expression",
+            "glose": "que Dieu te garde",
+            "francais_indices": [
+              0,
+              1,
+              2,
+              3
+            ]
+          },
+          {
+            "arabe": "نتا",
+            "latin": "nta",
+            "mot_id": "a1-01-nta",
+            "nature": "pronom",
+            "glose": "toi, à un homme",
+            "francais_indices": [
+              4
+            ]
+          },
+          {
+            "arabe": "مأدّب",
+            "latin": "m2eddeb",
+            "mot_id": "b2-69-m2eddeb",
+            "nature": "adjectif",
+            "glose": "poli, bien élevé",
+            "francais_indices": [
+              8
+            ]
+          },
+          {
+            "arabe": "بزاف",
+            "latin": "bezzaf",
+            "mot_id": "a1-03-bezzaf",
+            "nature": "adverbe",
+            "glose": "beaucoup, très",
+            "francais_indices": [
+              5,
+              6,
+              7
+            ]
+          },
+          {
+            "arabe": "أجي",
+            "latin": "aji",
+            "mot_id": "a1-05-ja",
+            "nature": "verbe",
+            "parties": [
+              {
+                "arabe": "أجي",
+                "latin": "aji",
+                "role": "radical"
+              }
+            ],
+            "glose": "viens",
+            "francais_indices": [
+              9
+            ]
+          },
+          {
+            "arabe": "غدا",
+            "latin": "ghedda",
+            "mot_id": "a1-06-ghedda",
+            "nature": "adverbe",
+            "glose": "demain",
+            "francais_indices": [
+              10
+            ]
+          },
+          {
+            "arabe": "تشرب",
+            "latin": "tchreb",
+            "mot_id": "a1-03-chreb",
+            "nature": "verbe",
+            "parties": [
+              {
+                "arabe": "ت",
+                "latin": "t",
+                "role": "prefixe"
+              },
+              {
+                "arabe": "شرب",
+                "latin": "chreb",
+                "role": "radical"
+              }
+            ],
+            "glose": "boire, avec « elle »",
+            "francais_indices": [
+              11
+            ]
+          },
+          {
+            "arabe": "معايا",
+            "latin": "m3aya",
+            "mot_id": "a1-02-m3a",
+            "nature": "preposition",
+            "parties": [
+              {
+                "arabe": "معا",
+                "latin": "m3a",
+                "nature": "preposition",
+                "role": "radical"
+              },
+              {
+                "arabe": "يا",
+                "latin": "ya",
+                "nature": "pronom",
+                "role": "pronom"
+              }
+            ],
+            "glose": "avec moi",
+            "francais_indices": [
+              12,
+              13
+            ]
+          },
+          {
+            "arabe": "أتاي",
+            "latin": "atay",
+            "mot_id": "a1-03-atay",
+            "nature": "nom",
+            "glose": "thé",
+            "francais_indices": [
+              14,
+              15
+            ]
+          }
+        ]
+      },
+      "choix": [],
+      "fin": {
+        "type": "reussie",
+        "explication": "Un titre, une formule douce, une demande claire : tu gagnes le silence, et un ami."
+      }
+    },
+    {
+      "id": "fin-courte",
+      "personnage": "Moulay Hmed",
+      "replique": {
+        "arabe": "إوا، تصبح على خير.",
+        "latin": "iwa, tSbe7 3la 5ir.",
+        "francais": "Eh bien, bonne nuit.",
+        "audio": null,
+        "segments": [
+          {
+            "arabe": "إوا",
+            "latin": "iwa",
+            "mot_id": "b1-39-iwa",
+            "nature": "expression",
+            "glose": "eh bien, alors",
+            "francais_indices": [
+              0,
+              1
+            ]
+          },
+          {
+            "arabe": "تصبح على خير",
+            "latin": "tSbe7 3la 5ir",
+            "mot_id": "a2-21-tsbe7",
+            "nature": "expression",
+            "glose": "bonne nuit, à un homme",
+            "francais_indices": [
+              2,
+              3
+            ]
+          }
+        ]
+      },
+      "choix": [],
+      "fin": {
+        "type": "reussie",
+        "explication": "Tu as obtenu le silence. Un mot de plus aurait réchauffé la fin : ma3lich a moulay."
+      }
+    },
+    {
+      "id": "fin-porte",
+      "personnage": "Moulay Hmed",
+      "replique": {
+        "arabe": "حتى أنا! بسلامة!",
+        "latin": "7tta ana! bslama!",
+        "francais": "Moi aussi ! Au revoir !",
+        "audio": null,
+        "segments": [
+          {
+            "arabe": "حتى",
+            "latin": "7tta",
+            "mot_id": "a1-03-7tta",
+            "nature": "adverbe",
+            "glose": "aussi",
+            "francais_indices": [
+              0,
+              1
+            ]
+          },
+          {
+            "arabe": "أنا",
+            "latin": "ana",
+            "mot_id": "a1-01-ana",
+            "nature": "pronom",
+            "glose": "moi, je",
+            "francais_indices": [
+              0,
+              1
+            ]
+          },
+          {
+            "arabe": "بسلامة",
+            "latin": "bslama",
+            "mot_id": "a1-01-bslama",
+            "nature": "expression",
+            "glose": "au revoir",
+            "francais_indices": [
+              2,
+              3
+            ]
+          }
+        ]
+      },
+      "choix": [],
+      "fin": {
+        "type": "maladroite",
+        "explication": "Porte fermée, et la télé encore plus fort. Commence par msa l5ir a moulay."
+      }
+    }
+  ],
+  "source": {
+    "type": "modele",
+    "ref": null
+  },
+  "doute": null,
+  "review_status": "a_relire"
+}
