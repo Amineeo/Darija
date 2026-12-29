@@ -115,6 +115,13 @@ lfaracha ; الفراشة ; nom ; - ; l.ال.a+farach.فراش.r+a.ة.s ; le pap
 dewwezt ; دوّزت ; verbe ; a2-18-dewwezt ; dewwez.دوّز.r+t.ت.s ; j’ai passé
 ma_fih ; ما فيه ; expression ; - ; - ; il n’y a pas dedans
 ma_ytchaf ; ما يتشاف ; expression ; a1-02-chaf ; - ; rien à voir
+kays7ab_lina ; كيسحاب لينا ; verbe ; - ; - ; nous croyons, à tort
+aS3ab ; أصعب ; adjectif ; a2-26-s3ib ; - ; le plus difficile
+mekkensa ; مكنسة ; nom ; - ; - ; balai, aspirateur
+tti9niya ; التقنية ; nom ; - ; t.ال.a+ti9niya.تقنية.r ; la technique
+tn99i ; تنقّي ; verbe ; a2-27-kanne99i ; t.ت.p+n99i.نقّي.r ; nettoyer, avec « tu »
+fermaj ; فرماج ; nom ; a1-08-fermaj ; - ; du fromage
+vouj ; ڤوج ; nom ; - ; - ; les Vosges
 lil2asaf ; للأسف ; adverbe ; - ; - ; malheureusement
 ''')
 ec=u.ec
@@ -145,7 +152,7 @@ for r,t in [
 (11277,"kayn chi farmasyan 9rib men hna? || Y a-t-il| une| pharmacie| près| d’|5 ici ?"),
 (8323,"houwa kay7ekk snanou. || Il| se brosse| les dents."),
 (11620,"chkoun lli 7sen, SSe77a wella lflous? || Qu’est-ce| qui| est mieux,| la santé| ou| l’argent ?"),
-(11948,"kifach kaddir bach t7afeD 3la se77tek? || Comment| fais-tu| pour|4,5 garder|6 la santé ?"),
+(11948,"kifach kaddir bach t7afeD 3la se77tek? || Comment| fais-tu| pour|3,4 garder|5 la santé ?"),
 (11598,"TTbib 3Ta l lmriD chi dwayat. || Le médecin| a donné| au| malade| des| médicaments."),
 (8848,"ddwa kan lmada9 dyalou merr. || Le médicament| avait|3 un |2goût| amer."),
 (8021,"had ddwa 7lou. || Ce| médicament| est sucré."),
@@ -170,4 +177,9 @@ for r,t in [
 (8700,"lfaracha 7achara Sghira. || Le papillon| est|2 un petit |1insecte."),
 (371,"dewwezt wa7ed_nnhar ma_fih ma_ytchaf. || J’ai passé|1 une journée|2,3 vraiment mauvaise."),
 (1926,"lil2asaf, kan 3endi lkoursi lli f lkoulwar. || Malheureusement,|1,2 j’avais| le siège| qui| est du côté| du couloir."),
+(12304,"39elti fach kan kays7ab_lina llisi houwa aS3ab 7aja? || Tu te souviens| quand|2,3 nous pensions que| le lycée|5 était| le plus difficile| de tout ?"),
+(3673,"t9der tjib liya m3ak chi 7aja men lma7al lli f l9ent? || Peux-tu|2 me |1rapporter|3 avec toi|4,5 quelque chose| de| la boutique| qui| est au| coin ?"),
+(1232,"kindir ndouz l chari3 mou7emmed_l5amis? || Comment faire| pour aller| à| l’avenue| Mohammed V ?"),
+(3064,"3endi mekkensa kahraba2iya kat5dem b had tti9niya fach tn99i ddar! || J’ai| un aspirateur|1,2 électrique| qui marche| avec| cette| technique| pour| nettoyer| la maison !"),
+(3311,"fermaj mechwi mSnou3 f vouj. || Un fromage| grillé| fait| dans| les Vosges."),
 ]: ec(r,t)
