@@ -63,7 +63,7 @@ F('tout-seul',["bou7d- prend la terminaison de la personne : bou7di (moi), bou7d
 u.dialogue("Le bouton rouge","À Essaouira, dans la cuisine de L7ajja Zahra. Elle appelle Adam au secours : sa tablette est en panne. Son petit-fils Reda arrive plus tard.",[
  "L7ajja Zahra : a adam, aji 3afak! TTabliT dyali katTfa bou7dha! ||0,1 Adam,| viens,| s’il te plaît !|5 Ma |4tablette| s’éteint| toute seule !",
  "Adam : werrini. wach katTfa koul_merra? || Montre-moi.| Est-ce qu’| elle s’éteint| à chaque fois ?",
- "L7ajja Zahra : iyeh! we9tma bghit ntferrej f chi vidyou, katTfa. || Oui !| Chaque fois que| je veux| regarder|4,5 une |6vidéo,| elle s’éteint.",
+ "L7ajja Zahra : iyeh! we9tma bghit ntferrej f chi vidyou, katTfa. || Oui !| Chaque fois que| je veux|3,4 regarder|5 une |6vidéo,| elle s’éteint.",
  "Adam : ma_t9ell9ich, a l7ajja. machi 5asra, lbatri 5awya. || Ne t’inquiète pas,|1,2 L7ajja.| Elle n’est pas| en panne,| la batterie| est vide.",
  "L7ajja Zahra : w had l5iT lbyeD, lach kaynfe3? || Et| ce| fil| blanc,| à quoi| sert-il ?",
  "Adam : hada charjour! kanste3mlouh bach ncharjiw TTabliT. || C’est| un chargeur !| On l’utilise| pour| charger| la tablette.",
