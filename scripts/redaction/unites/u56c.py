@@ -24,7 +24,7 @@ F('chaque-fois',["we9tma, « chaque fois que », « quand », se place devant un
  "we9tma nwerrek hna, kayTfa. || Chaque fois que| j’appuie| ici,| il s’éteint.",
  "En français, « chaque fois que tu veux » prend un présent. En darija, we9tma prend souvent un passé : we9tma bghiti.",[
  "we9tma nwerrek hna, kayTfa. || Chaque fois que| j’appuie| ici,| il s’éteint.",
- "we9tma bghiti, 3eyyeT liya. || Quand| tu veux,| appelle-moi.",
+ "we9tma bghiti, 3eyyeT liya. || Quand| tu veux,|2,3 appelle-moi.",
  "koul_merra kannsa lkoud! || À chaque fois,| j’oublie| le code !",
  "we9tma d5el karim l ddar, kaych3el ttelfaza. || Chaque fois que|2 Karim |1entre| à| la maison,| il allume| la télé.",
  "finma mchit, kanl9a rrizou. || Partout où| je vais,| je trouve| du réseau.",
@@ -35,7 +35,7 @@ F('chaque-fois',["we9tma, « chaque fois que », « quand », se place devant un
  "koul_merra nefs lmouchkil: lpisi kaytblouka. || À chaque fois,| le même| problème :| l’ordinateur| se bloque.",
  "we9tma l9it lfourSa, kan3awen jeddi. || Chaque fois que| j’en ai| l’occasion,| j’aide| mon grand-père.",
  "aji 3endna we9tma bghiti. || Viens| chez nous| quand| tu veux."],
- "we9tma lli bghiti, 3eyyeT liya. || Quand|1 | tu veux,| appelle-moi.","we9tma contient déjà « que » : pas de lli après.",
+ "we9tma lli bghiti, 3eyyeT liya. || Quand|2 tu veux,|3,4 appelle-moi.","we9tma contient déjà « que » : pas de lli après.",
  "mnin et melli, « quand », parlent aussi d’une seule fois ; we9tma parle de toutes les fois, ou de n’importe quand.",[
  ('vocabulaire',"we9tma lli bghiti","Sans lli : we9tma bghiti."),
  ('temps',"we9tma kanwerrek","Après we9tma, le passé ou la forme courte : we9tma nwerrek."),
@@ -75,10 +75,10 @@ u.dialogue("Le bouton rouge","À Essaouira, dans la cuisine de L7ajja Zahra. Ell
  "Adam : koul_nhar?! chnou katSewwri? || Chaque jour ?!| Qu’est-ce que| tu filmes ?",
  "Reda : Sba7_l5ir! jedda, lvidyou dyal lbare7 tferrjou fih 3echr_alaf d nnas! || Bonjour !| Mamie,|7,8,9 dix mille personnes |5,6 ont regardé |2la vidéo |3,4 d’hier !",
  "Adam : achmen vidyou? || Quelle| vidéo ?",
- "Reda : jedda 3endha 9anat dyal TTyab. w lbare7 Sewwratek nta! || Ma grand-mère| a| une chaîne| de| cuisine.| Et| hier,|7 c’est toi |6qu’elle a filmé !",
+ "Reda : jedda 3endha 9anat dyal TTyab. w lbare7 Sewwratek nta! || Ma grand-mère| a| une chaîne| de| cuisine.| Et|6 hier,|8 c’est toi |7qu’elle a filmé !",
  "Adam : ana?! w chnou kount kandir? || Moi ?!| Et| qu’est-ce que|3,4 je faisais ?",
- "Reda : kounti kat9elleb 3la lbouTouna dyal lferran… neSS sa3a! || Tu| cherchais|2 | le bouton| du| four…| pendant une demi-| heure !",
- "Adam : hhhh! w chnou kaygoulou nnas? || Ha ha ha !| Et| que|4 les gens |3disent |-ils ?",
+ "Reda : kounti kat9elleb 3la lbouTouna dyal lferran… neSS sa3a! ||0 Tu |1,2cherchais|3 le bouton| du| four…|6,7 pendant une demi-heure !",
+ "Adam : hhhh! w chnou kaygoulou nnas? || Ha ha ha !| Et| que|3 disent|4 les gens ?",
  "Reda : kaygoulou: « chkoun had lfennan? bghina lvidyou jjay! » || Ils disent :| « Qui est| cet| artiste ?| On veut| la vidéo| suivante ! »",
  "L7ajja Zahra : ghedda tchoufouh! ttilifoun fou9 ttellaja, w lkamira 5eddama! || Demain,| vous la verrez !| Le téléphone| est sur| le frigo,| et| la caméra| tourne !"],[
  ("Pourquoi la tablette s’éteint-elle ?",["Elle est cassée","Elle n’est pas chargée","L’écran est bloqué"],1,"machi 5asra, ghir dicharja."),

@@ -14,7 +14,7 @@ F('posologie',["Combien de fois : merra, jouj merrat, telt merrat… puis f nnha
  "5oudou simana kamla, w ma_t7besch. || Prends-le| une semaine| entière,| et| n’arrête pas.",
  "TTbib kaychoufni merra f chchher. || Le médecin| me voit| une fois|3,4 par mois.",
  "dir jouj 9eTrat f l3in, SSba7 w l3chiya. || Mets| deux| gouttes| dans| l’œil,| matin| et| soir.",
- "neSS 7ebba f llil, w Safi. || Un demi-| comprimé| le| soir,| et| c’est tout."],
+ "neSS 7ebba f llil, w Safi. ||0,1 Un demi-comprimé|2 le| soir,| et| c’est tout."],
  "5oud ddwa jouj_merrat l nhar. || Prends| le médicament| deux fois| par| jour.","« Par jour » se dit f nnhar, avec f et l’article.",
  "« Deux jours » se dit youmayn, et « deux fois » jouj merrat ou merrtayn. Les deux s’entendent.",[
  ('vocabulaire',"koul jouj merrat","koul va avec la durée : koul tmen swaye3. Pour le nombre de fois : jouj merrat f nnhar."),
