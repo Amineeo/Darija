@@ -563,9 +563,9 @@
       "choix": [
         {
           "phrase": {
-            "arabe": "عطيني فرصة، عندي فكرة أخرى!",
-            "latin": "3Tini fourSa, 3endi fikra 5ra!",
-            "francais": "Donne-moi une chance, j’ai une autre idée !",
+            "arabe": "عطيني فرصة! الفكرة هي نبيع أتاي ل السيّاح.",
+            "latin": "3Tini fourSa! lfikra hiya nbi3 atay l ssouyya7.",
+            "francais": "Donne-moi une chance ! L’idée, c’est de vendre du thé aux touristes.",
             "audio": null,
             "segments": [
               {
@@ -602,47 +602,105 @@
                 ]
               },
               {
-                "arabe": "عندي",
-                "latin": "3endi",
-                "mot_id": "a1-02-3endi",
-                "nature": "expression",
+                "arabe": "الفكرة",
+                "latin": "lfikra",
+                "mot_id": "a1-15-fikra",
+                "nature": "nom",
                 "parties": [
                   {
-                    "arabe": "عند",
-                    "latin": "3end",
-                    "role": "radical"
+                    "arabe": "ال",
+                    "latin": "l",
+                    "nature": "article",
+                    "role": "article"
                   },
                   {
-                    "arabe": "ي",
-                    "latin": "i",
-                    "role": "pronom"
+                    "arabe": "فكرة",
+                    "latin": "fikra",
+                    "role": "radical"
                   }
                 ],
-                "glose": "j’ai",
+                "glose": "l’idée",
                 "francais_indices": [
                   3,
                   4
                 ]
               },
               {
-                "arabe": "فكرة",
-                "latin": "fikra",
-                "mot_id": "a1-15-fikra",
-                "nature": "nom",
-                "glose": "idée",
-                "francais_indices": [
-                  7
-                ]
-              },
-              {
-                "arabe": "أخرى",
-                "latin": "5ra",
-                "mot_id": "a2-17-ou5ra",
-                "nature": "adjectif",
-                "glose": "autre, forme courte",
+                "arabe": "هي",
+                "latin": "hiya",
+                "mot_id": "a1-01-hiya",
+                "nature": "pronom",
+                "glose": "elle",
                 "francais_indices": [
                   5,
                   6
+                ]
+              },
+              {
+                "arabe": "نبيع",
+                "latin": "nbi3",
+                "mot_id": "a2-19-ba3",
+                "nature": "verbe",
+                "parties": [
+                  {
+                    "arabe": "ن",
+                    "latin": "n",
+                    "role": "prefixe"
+                  },
+                  {
+                    "arabe": "بيع",
+                    "latin": "bi3",
+                    "role": "radical"
+                  }
+                ],
+                "glose": "vendre, avec « je »",
+                "francais_indices": [
+                  7,
+                  8
+                ]
+              },
+              {
+                "arabe": "أتاي",
+                "latin": "atay",
+                "mot_id": "a1-03-atay",
+                "nature": "nom",
+                "glose": "thé",
+                "francais_indices": [
+                  9,
+                  10
+                ]
+              },
+              {
+                "arabe": "ل",
+                "latin": "l",
+                "mot_id": null,
+                "nature": "preposition",
+                "glose": "à",
+                "francais_indices": [
+                  11
+                ]
+              },
+              {
+                "arabe": "السيّاح",
+                "latin": "ssouyya7",
+                "mot_id": "b2-63-souyya7",
+                "nature": "nom",
+                "parties": [
+                  {
+                    "arabe": "ال",
+                    "latin": "s",
+                    "nature": "article",
+                    "role": "article"
+                  },
+                  {
+                    "arabe": "سيّاح",
+                    "latin": "souyya7",
+                    "role": "radical"
+                  }
+                ],
+                "glose": "les touristes",
+                "francais_indices": [
+                  12
                 ]
               }
             ]

@@ -4578,7 +4578,7 @@
     "phrase": {
       "arabe": "الخدمات ديالنا زوينين و رخاص.",
       "latin": "l5adamat dyalna zwinin w r5aS.",
-      "francais": "Nos services sont beaux et pas chers.",
+      "francais": "Nos services sont bien et pas chers.",
       "audio": null,
       "segments": [
         {
@@ -4858,7 +4858,7 @@
     "id": "b2-77-l3-ex9",
     "type": "saisie",
     "consigne": "Écrire la phrase en darija",
-    "explication": "laglas est féminin : hadi.",
+    "explication": "Devant un nom, had ne change pas : had laglas.",
     "cibles": [
       {
         "sorte": "mot",
@@ -5657,6 +5657,82 @@
         ]
       },
       {
+        "arabe": "كل ما خدمت، تعلّمت كتر.",
+        "latin": "koul ma 5demt, t3ellemt kter.",
+        "francais": "Plus j’ai travaillé, plus j’ai appris.",
+        "audio": null,
+        "segments": [
+          {
+            "arabe": "كل ما",
+            "latin": "koul ma",
+            "mot_id": null,
+            "nature": "connecteur",
+            "glose": "plus…, plus…",
+            "francais_indices": [
+              0
+            ]
+          },
+          {
+            "arabe": "خدمت",
+            "latin": "5demt",
+            "mot_id": "a1-12-5dem",
+            "nature": "verbe",
+            "parties": [
+              {
+                "arabe": "خدم",
+                "latin": "5dem",
+                "role": "radical"
+              },
+              {
+                "arabe": "ت",
+                "latin": "t",
+                "role": "suffixe"
+              }
+            ],
+            "glose": "j’ai travaillé",
+            "francais_indices": [
+              1,
+              2,
+              3
+            ]
+          },
+          {
+            "arabe": "تعلّمت",
+            "latin": "t3ellemt",
+            "mot_id": "a2-26-t3ellem",
+            "nature": "verbe",
+            "parties": [
+              {
+                "arabe": "تعلّم",
+                "latin": "t3ellem",
+                "role": "radical"
+              },
+              {
+                "arabe": "ت",
+                "latin": "t",
+                "role": "suffixe"
+              }
+            ],
+            "glose": "j’ai appris",
+            "francais_indices": [
+              5,
+              6,
+              7
+            ]
+          },
+          {
+            "arabe": "كتر",
+            "latin": "kter",
+            "mot_id": "a1-15-kter",
+            "nature": "adverbe",
+            "glose": "plus, davantage",
+            "francais_indices": [
+              4
+            ]
+          }
+        ]
+      },
+      {
         "arabe": "كل ما خدمت كتر، كل ما تعلّمت كتر.",
         "latin": "koul ma 5demt kter, koul ma t3ellemt kter.",
         "francais": "Plus j’ai travaillé, plus j’ai appris.",
@@ -5774,7 +5850,7 @@
     "review_status": "a_relire",
     "phrase": {
       "arabe": "كل ما كان الصهد، كل ما كنبيعو كتر.",
-      "latin": "koul ma kan SShed, koul ma kanbi3ou kter.",
+      "latin": "koul ma kan SSehd, koul ma kanbi3ou kter.",
       "francais": "Plus il fait chaud, plus nous vendons.",
       "audio": null,
       "segments": [
@@ -5808,10 +5884,22 @@
         },
         {
           "arabe": "الصهد",
-          "latin": "SShed",
-          "mot_id": null,
+          "latin": "SSehd",
+          "mot_id": "a1-13-sehd",
           "nature": "nom",
-          "glose": "la chaleur, la grosse chaleur",
+          "parties": [
+            {
+              "arabe": "ال",
+              "latin": "S",
+              "role": "article"
+            },
+            {
+              "arabe": "صهد",
+              "latin": "Sehd",
+              "role": "radical"
+            }
+          ],
+          "glose": "la chaleur",
           "francais_indices": [
             3
           ]
@@ -6173,6 +6261,56 @@
             "francais_indices": [
               4,
               5
+            ]
+          }
+        ]
+      },
+      {
+        "arabe": "كل ما كنربح، كنصرف كتر!",
+        "latin": "koul ma kanrbe7, kanSref kter!",
+        "francais": "Plus je gagne, plus je dépense !",
+        "audio": null,
+        "segments": [
+          {
+            "arabe": "كل ما",
+            "latin": "koul ma",
+            "mot_id": null,
+            "nature": "connecteur",
+            "glose": "plus…, plus…",
+            "francais_indices": [
+              0
+            ]
+          },
+          {
+            "arabe": "كنربح",
+            "latin": "kanrbe7",
+            "mot_id": "a2-31-rbe7",
+            "nature": "verbe",
+            "glose": "je gagne",
+            "francais_indices": [
+              1,
+              2
+            ]
+          },
+          {
+            "arabe": "كنصرف",
+            "latin": "kanSref",
+            "mot_id": null,
+            "nature": "verbe",
+            "glose": "je dépense",
+            "francais_indices": [
+              4,
+              5
+            ]
+          },
+          {
+            "arabe": "كتر",
+            "latin": "kter",
+            "mot_id": "a1-15-kter",
+            "nature": "adverbe",
+            "glose": "plus, davantage",
+            "francais_indices": [
+              3
             ]
           }
         ]
@@ -7544,6 +7682,145 @@
               }
             ],
             "glose": "son âge",
+            "francais_indices": [
+              2,
+              3,
+              4,
+              5,
+              6,
+              7
+            ]
+          },
+          {
+            "arabe": "ما",
+            "latin": "ma",
+            "mot_id": null,
+            "nature": "connecteur",
+            "glose": "de (ici, ne nie pas)",
+            "francais_indices": [
+              2,
+              3,
+              4,
+              5,
+              6,
+              7
+            ]
+          },
+          {
+            "arabe": "غامر",
+            "latin": "ghamer",
+            "mot_id": "b2-77-ghamer",
+            "nature": "verbe",
+            "glose": "il a risqué",
+            "francais_indices": [
+              2,
+              3,
+              4,
+              5,
+              6,
+              7
+            ]
+          }
+        ]
+      },
+      {
+        "arabe": "جدي ما عمرو غامر.",
+        "latin": "jeddi ma 3emrou ghamer.",
+        "francais": "Mon grand-père n’a jamais pris de risque.",
+        "audio": null,
+        "segments": [
+          {
+            "arabe": "جدي",
+            "latin": "jeddi",
+            "mot_id": "a1-02-jeddi",
+            "nature": "nom",
+            "parties": [
+              {
+                "arabe": "جد",
+                "latin": "jedd",
+                "role": "radical"
+              },
+              {
+                "arabe": "ي",
+                "latin": "i",
+                "nature": "pronom",
+                "role": "pronom"
+              }
+            ],
+            "glose": "mon grand-père",
+            "francais_indices": [
+              0,
+              1
+            ]
+          },
+          {
+            "arabe": "ما عمرو",
+            "latin": "ma 3emrou",
+            "mot_id": null,
+            "nature": "adverbe",
+            "glose": "il n’a jamais",
+            "francais_indices": [
+              2,
+              3,
+              4,
+              5,
+              6,
+              7
+            ]
+          },
+          {
+            "arabe": "غامر",
+            "latin": "ghamer",
+            "mot_id": "b2-77-ghamer",
+            "nature": "verbe",
+            "glose": "il a risqué",
+            "francais_indices": [
+              2,
+              3,
+              4,
+              5,
+              6,
+              7
+            ]
+          }
+        ]
+      },
+      {
+        "arabe": "جدي ما عمرو ما غامر.",
+        "latin": "jeddi ma 3emrou ma ghamer.",
+        "francais": "Mon grand-père n’a jamais pris de risque.",
+        "audio": null,
+        "segments": [
+          {
+            "arabe": "جدي",
+            "latin": "jeddi",
+            "mot_id": "a1-02-jeddi",
+            "nature": "nom",
+            "parties": [
+              {
+                "arabe": "جد",
+                "latin": "jedd",
+                "role": "radical"
+              },
+              {
+                "arabe": "ي",
+                "latin": "i",
+                "nature": "pronom",
+                "role": "pronom"
+              }
+            ],
+            "glose": "mon grand-père",
+            "francais_indices": [
+              0,
+              1
+            ]
+          },
+          {
+            "arabe": "ما عمرو",
+            "latin": "ma 3emrou",
+            "mot_id": null,
+            "nature": "adverbe",
+            "glose": "il n’a jamais",
             "francais_indices": [
               2,
               3,

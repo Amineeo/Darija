@@ -637,9 +637,9 @@
       "personnage": "Nadia"
     },
     {
-      "arabe": "ما بقيتش قادر ننعس أ نادية. كل ليلة، نفس التفكير.",
-      "latin": "ma b9itch 9ader nn3es a nadia. koul lila, nefs ttefkir.",
-      "francais": "Je n’arrive plus à dormir, Nadia. Chaque nuit, les mêmes pensées.",
+      "arabe": "ما بقيتش قادر ننعس أ نادية. كل ليلة كنبقا نفكّر.",
+      "latin": "ma b9itch 9ader nn3es a nadia. koul lila kanb9a nfekker.",
+      "francais": "Je n’arrive plus à dormir, Nadia. Chaque nuit, je reste à réfléchir.",
       "audio": null,
       "segments": [
         {
@@ -719,24 +719,37 @@
           ]
         },
         {
-          "arabe": "نفس",
-          "latin": "nefs",
-          "mot_id": null,
-          "nature": "adjectif",
-          "glose": "le même, la même",
+          "arabe": "كنبقا",
+          "latin": "kanb9a",
+          "mot_id": "b1-40-b9a",
+          "nature": "verbe",
+          "glose": "je reste",
           "francais_indices": [
             9,
             10
           ]
         },
         {
-          "arabe": "التفكير",
-          "latin": "ttefkir",
-          "mot_id": null,
-          "nature": "nom",
-          "glose": "le fait de penser, les pensées",
+          "arabe": "نفكّر",
+          "latin": "nfekker",
+          "mot_id": "a2-19-nfekker",
+          "nature": "verbe",
+          "parties": [
+            {
+              "arabe": "ن",
+              "latin": "n",
+              "role": "prefixe"
+            },
+            {
+              "arabe": "فكّر",
+              "latin": "fekker",
+              "role": "radical"
+            }
+          ],
+          "glose": "réfléchir, avec « je »",
           "francais_indices": [
-            11
+            11,
+            12
           ]
         }
       ],
@@ -1374,9 +1387,9 @@
       "personnage": "Mehdi"
     },
     {
-      "arabe": "ماشي بوحدك. كنعرف واحد الأخصائي مزيان. نمشي معاك، إلا بغيتي.",
-      "latin": "machi bou7dek. kan3ref wa7ed l2a5iSSa2i mezyan. nmchi m3ak, ila bghiti.",
-      "francais": "Tu n’es pas seul. Je connais un bon spécialiste. J’irai avec toi, si tu veux.",
+      "arabe": "ماشي بوحدك. كنعرف واحد الأخصائية مزيانة. نمشي معاك، إلا بغيتي.",
+      "latin": "machi bou7dek. kan3ref wa7ed l2a5iSSa2iya mezyana. nmchi m3ak, ila bghiti.",
+      "francais": "Tu n’es pas seul. Je connais une bonne spécialiste. J’irai avec toi, si tu veux.",
       "audio": null,
       "segments": [
         {
@@ -1427,21 +1440,33 @@
           ]
         },
         {
-          "arabe": "الأخصائي",
-          "latin": "l2a5iSSa2i",
+          "arabe": "الأخصائية",
+          "latin": "l2a5iSSa2iya",
           "mot_id": "b2-78-2a5issa2i",
           "nature": "nom",
-          "glose": "le spécialiste",
+          "glose": "la spécialiste",
           "francais_indices": [
             9
           ]
         },
         {
-          "arabe": "مزيان",
-          "latin": "mezyan",
+          "arabe": "مزيانة",
+          "latin": "mezyana",
           "mot_id": "a1-01-mezyan",
-          "nature": "adverbe",
-          "glose": "bien",
+          "nature": "adjectif",
+          "parties": [
+            {
+              "arabe": "مزيان",
+              "latin": "mezyan",
+              "role": "radical"
+            },
+            {
+              "arabe": "ة",
+              "latin": "a",
+              "role": "suffixe"
+            }
+          ],
+          "glose": "bonne",
           "francais_indices": [
             8
           ]
@@ -1538,17 +1563,17 @@
       "personnage": "Nadia"
     },
     {
-      "arabe": "الأخصائي؟ ولكن أنا ماشي حمق!",
-      "latin": "l2a5iSSa2i? walakin ana machi 7me9!",
-      "francais": "Un spécialiste ? Mais je ne suis pas fou !",
+      "arabe": "الأخصائية؟ ولكن أنا ماشي حمق!",
+      "latin": "l2a5iSSa2iya? walakin ana machi 7me9!",
+      "francais": "Une spécialiste ? Mais je ne suis pas fou !",
       "audio": null,
       "segments": [
         {
-          "arabe": "الأخصائي",
-          "latin": "l2a5iSSa2i",
+          "arabe": "الأخصائية",
+          "latin": "l2a5iSSa2iya",
           "mot_id": "b2-78-2a5issa2i",
           "nature": "nom",
-          "glose": "le spécialiste",
+          "glose": "la spécialiste",
           "francais_indices": [
             0,
             1

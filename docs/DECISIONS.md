@@ -809,6 +809,19 @@ Plan accepté par l'utilisateur le 27 décembre 2026.
 | Aucun film, acteur ou réalisateur réel | personnages inventés, comme dans l'unité 74 |
 | Enregistrements écartés : « mafih maytchaf », « ba3 o chra », « lwalida o lwalid… », « mnin twladna hna… », « 9dr ngad zaja… » | le son et le texte ne concordent pas, ou le sens est douteux |
 
+## Unités B2 77 et 78
+
+| Décision | Raison |
+|---|---|
+| « Tu n'es pas obligé » : `machi Darouri`, et non `ma 5aSSekch` | `ma 5aSSekch` se comprend « tu ne dois pas » ; dit à quelqu'un de fragile, ce serait un contresens |
+| `ngoulou` : le passé d'abord, le présent signalé et accepté | les deux s'entendent ; seul `ghadi` devant un passé est faux |
+| `koul ma…, koul ma…` enseigné, un seul `koul ma` avec `kter` accepté | la tournure double est attestée, l'autre s'entend |
+| `ma b9itch` avec `ka-`, le verbe sans `ka-` signalé | l'emploi avec `ka-` domine dans la source, l'autre existe |
+| Mots savants (`tawazoun`, `terfih`, `mou9awil`, `mou2assasa`…) avec une note | mots de l'arabe standard ou des médias, passés dans la conversation |
+| Le mot `7me9` (« fou ») n'apparaît que pour être démenti ; aucune phrase d'écoute ne propose de médicaments | sujet délicat |
+| Numéros d'urgence du Maroc (15 et 141) dans la note culturelle et la fiche | une unité sur la détresse doit dire qui appeler |
+| `jouj dyal d9aye9` gardé sans article | graphie déjà employée dans tout le cours |
+
 ## « Mon cahier » par unité
 
 | Décision | Raison |

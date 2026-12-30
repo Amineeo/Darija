@@ -866,17 +866,43 @@
         ]
       },
       {
-        "arabe": "كيبان ليا عيّانة شوية.",
-        "latin": "kayban liya 3eyyana chwiya.",
-        "francais": "Il me semble un peu fatiguée.",
+        "arabe": "كتباني ليا عيّانة شوية.",
+        "latin": "katbani liya 3eyyana chwiya.",
+        "francais": "Tu me sembles un peu fatiguée.",
         "audio": null,
         "segments": [
           {
-            "arabe": "كيبان ليا",
-            "latin": "kayban liya",
+            "arabe": "كتباني",
+            "latin": "katbani",
             "mot_id": null,
-            "nature": "expression",
-            "glose": "il me semble",
+            "nature": "verbe",
+            "glose": "tu sembles, à une femme",
+            "francais_indices": [
+              0,
+              1,
+              2
+            ]
+          },
+          {
+            "arabe": "ليا",
+            "latin": "liya",
+            "mot_id": "a1-14-liya",
+            "nature": "preposition",
+            "parties": [
+              {
+                "arabe": "ل",
+                "latin": "l",
+                "nature": "preposition",
+                "role": "preposition"
+              },
+              {
+                "arabe": "يا",
+                "latin": "iya",
+                "nature": "pronom",
+                "role": "pronom"
+              }
+            ],
+            "glose": "à moi, me",
             "francais_indices": [
               0,
               1,
@@ -2221,52 +2247,6 @@
             "glose": "dormir, avec « je »",
             "francais_indices": [
               5
-            ]
-          }
-        ]
-      },
-      {
-        "arabe": "ما بقيتش كننعس.",
-        "latin": "ma b9itch kann3es.",
-        "francais": "Je ne dors plus.",
-        "audio": null,
-        "segments": [
-          {
-            "arabe": "ما بقيتش",
-            "latin": "ma b9itch",
-            "mot_id": "a2-36-ma-b9itch",
-            "nature": "verbe",
-            "glose": "je ne… plus",
-            "francais_indices": [
-              0,
-              1,
-              2,
-              3
-            ]
-          },
-          {
-            "arabe": "كننعس",
-            "latin": "kann3es",
-            "mot_id": "a1-09-n3es",
-            "nature": "verbe",
-            "parties": [
-              {
-                "arabe": "كن",
-                "latin": "kan",
-                "role": "prefixe"
-              },
-              {
-                "arabe": "نعس",
-                "latin": "n3es",
-                "role": "radical"
-              }
-            ],
-            "glose": "je dors",
-            "francais_indices": [
-              0,
-              1,
-              2,
-              3
             ]
           }
         ]
@@ -3879,7 +3859,7 @@
     },
     "doute": null,
     "review_status": "a_relire",
-    "contexte": "Ton ami commence : « bSSara7a, ma labasch… », puis s’arrête et tourne sa cuillère.",
+    "contexte": "Ton ami commence : « bSSara7a, machi labas… », puis s’arrête et tourne sa cuillère.",
     "choix": [
       {
         "phrase": {
@@ -3927,17 +3907,29 @@
       },
       {
         "phrase": {
-          "arabe": "نقدر غير نسمع ليك.",
-          "latin": "n9der ghir nsme3 lik.",
-          "francais": "Je peux simplement t’écouter.",
+          "arabe": "بغيت غير نسمع ليك.",
+          "latin": "bghit ghir nsme3 lik.",
+          "francais": "Je veux juste t’écouter.",
           "audio": null,
           "segments": [
             {
-              "arabe": "نقدر",
-              "latin": "n9der",
-              "mot_id": "a1-14-n9der",
+              "arabe": "بغيت",
+              "latin": "bghit",
+              "mot_id": "a1-03-bgha",
               "nature": "verbe",
-              "glose": "je peux",
+              "parties": [
+                {
+                  "arabe": "بغي",
+                  "latin": "bghi",
+                  "role": "radical"
+                },
+                {
+                  "arabe": "ت",
+                  "latin": "t",
+                  "role": "suffixe"
+                }
+              ],
+              "glose": "je veux",
               "francais_indices": [
                 0,
                 1
@@ -4045,7 +4037,7 @@
     "id": "b2-78-l3-ex11",
     "type": "saisie",
     "consigne": "Répondre en darija",
-    "explication": "ma 5aSSekch, puis thDer.",
+    "explication": "machi Darouri, puis thDer.",
     "cibles": [
       {
         "sorte": "notion",
@@ -4062,17 +4054,32 @@
     "enonce": "Mehdi s’excuse : « sme7 liya, ma bghitch nhDer daba. » Rassure-le : « Tu n’es pas obligé de parler maintenant. »",
     "reponses": [
       {
-        "arabe": "ما خاصّكش تهضر دابا.",
-        "latin": "ma 5aSSekch thDer daba.",
+        "arabe": "ماشي ضروري تهضر دابا.",
+        "latin": "machi Darouri thDer daba.",
         "francais": "Tu n’es pas obligé de parler maintenant.",
         "audio": null,
         "segments": [
           {
-            "arabe": "ما خاصّكش",
-            "latin": "ma 5aSSekch",
-            "mot_id": "a1-16-5assni",
-            "nature": "verbe",
-            "glose": "tu ne dois pas",
+            "arabe": "ماشي",
+            "latin": "machi",
+            "mot_id": "a1-01-machi",
+            "nature": "negation",
+            "glose": "ne… pas",
+            "francais_indices": [
+              0,
+              1,
+              2,
+              3,
+              4,
+              5
+            ]
+          },
+          {
+            "arabe": "ضروري",
+            "latin": "Darouri",
+            "mot_id": "a2-23-darouri",
+            "nature": "expression",
+            "glose": "il faut absolument ; indispensable",
             "francais_indices": [
               0,
               1,
@@ -4117,8 +4124,8 @@
         ]
       },
       {
-        "arabe": "ماشي مشكل، ما خاصّكش تهضر دابا.",
-        "latin": "machi mouchkil, ma 5aSSekch thDer daba.",
+        "arabe": "ماشي مشكل، ماشي ضروري تهضر دابا.",
+        "latin": "machi mouchkil, machi Darouri thDer daba.",
         "francais": "Pas de problème, tu n’es pas obligé de parler maintenant.",
         "audio": null,
         "segments": [
@@ -4147,11 +4154,26 @@
             ]
           },
           {
-            "arabe": "ما خاصّكش",
-            "latin": "ma 5aSSekch",
-            "mot_id": "a1-16-5assni",
-            "nature": "verbe",
-            "glose": "tu ne dois pas",
+            "arabe": "ماشي",
+            "latin": "machi",
+            "mot_id": "a1-01-machi",
+            "nature": "negation",
+            "glose": "ne… pas",
+            "francais_indices": [
+              3,
+              4,
+              5,
+              6,
+              7,
+              8
+            ]
+          },
+          {
+            "arabe": "ضروري",
+            "latin": "Darouri",
+            "mot_id": "a2-23-darouri",
+            "nature": "expression",
+            "glose": "il faut absolument ; indispensable",
             "francais_indices": [
               3,
               4,
@@ -4196,17 +4218,32 @@
         ]
       },
       {
-        "arabe": "ما خاصّكش تهضر.",
-        "latin": "ma 5aSSekch thDer.",
+        "arabe": "ماشي ضروري تهضر.",
+        "latin": "machi Darouri thDer.",
         "francais": "Tu n’es pas obligé de parler.",
         "audio": null,
         "segments": [
           {
-            "arabe": "ما خاصّكش",
-            "latin": "ma 5aSSekch",
-            "mot_id": "a1-16-5assni",
-            "nature": "verbe",
-            "glose": "tu ne dois pas",
+            "arabe": "ماشي",
+            "latin": "machi",
+            "mot_id": "a1-01-machi",
+            "nature": "negation",
+            "glose": "ne… pas",
+            "francais_indices": [
+              0,
+              1,
+              2,
+              3,
+              4,
+              5
+            ]
+          },
+          {
+            "arabe": "ضروري",
+            "latin": "Darouri",
+            "mot_id": "a2-23-darouri",
+            "nature": "expression",
+            "glose": "il faut absolument ; indispensable",
             "francais_indices": [
               0,
               1,
@@ -5013,14 +5050,14 @@
     "doute": null,
     "review_status": "a_relire",
     "phrase": {
-      "arabe": "الصحّة النفسية مهمّة بحال الصحّة د الجسم.",
-      "latin": "SSi77a nnefsiya mouhimma b7al SSi77a d jjism.",
+      "arabe": "الصحّة النفسية مهمّة بحال الصحة د الجسم.",
+      "latin": "SSe77a nnefsiya mouhimma b7al SSe77a d jjism.",
       "francais": "La santé mentale est importante comme la santé du corps.",
       "audio": null,
       "segments": [
         {
           "arabe": "الصحّة النفسية",
-          "latin": "SSi77a nnefsiya",
+          "latin": "SSe77a nnefsiya",
           "mot_id": "b2-78-si77a-nefsiya",
           "nature": "expression",
           "glose": "la santé mentale",
@@ -5064,10 +5101,23 @@
           ]
         },
         {
-          "arabe": "الصحّة",
-          "latin": "SSi77a",
-          "mot_id": null,
+          "arabe": "الصحة",
+          "latin": "SSe77a",
+          "mot_id": "a1-09-se77a",
           "nature": "nom",
+          "parties": [
+            {
+              "arabe": "ال",
+              "latin": "S",
+              "nature": "article",
+              "role": "article"
+            },
+            {
+              "arabe": "صحة",
+              "latin": "Se77a",
+              "role": "radical"
+            }
+          ],
           "glose": "la santé",
           "francais_indices": [
             6,
@@ -7196,29 +7246,36 @@
       },
       {
         "phrase": {
-          "arabe": "ما بقيتش قادر.",
-          "latin": "ma b9itch 9ader.",
-          "francais": "Je n’en peux plus.",
+          "arabe": "الروتين كيعيّي.",
+          "latin": "rroutin kay3eyyi.",
+          "francais": "La routine fatigue.",
           "audio": null,
           "segments": [
             {
-              "arabe": "ما بقيتش قادر",
-              "latin": "ma b9itch 9ader",
-              "mot_id": "b2-78-ma-b9itch-9ader",
-              "nature": "expression",
-              "glose": "je n’arrive plus à ; je n’en peux plus",
+              "arabe": "الروتين",
+              "latin": "rroutin",
+              "mot_id": "b2-78-routin",
+              "nature": "nom",
+              "glose": "la routine",
               "francais_indices": [
                 0,
-                1,
-                2,
-                3,
-                4
+                1
+              ]
+            },
+            {
+              "arabe": "كيعيّي",
+              "latin": "kay3eyyi",
+              "mot_id": "b2-78-kay3eyyi",
+              "nature": "adjectif",
+              "glose": "fatigant, épuisant",
+              "francais_indices": [
+                2
               ]
             }
           ]
         },
         "correcte": false,
-        "explication": "Lui non plus. C’est pour ça qu’il part."
+        "explication": "Justement : il la laisse au bureau."
       }
     ]
   },
@@ -7242,6 +7299,128 @@
     "review_status": "a_relire",
     "enonce": "Le soir, on te demande : « kifach daz nharek? » Réponds : « Ma journée a été calme. »",
     "reponses": [
+      {
+        "arabe": "داز نهاري مكالمي.",
+        "latin": "daz nhari mkalmi.",
+        "francais": "Ma journée s’est passée calmement.",
+        "audio": null,
+        "segments": [
+          {
+            "arabe": "داز",
+            "latin": "daz",
+            "mot_id": "a2-22-daz",
+            "nature": "verbe",
+            "parties": [
+              {
+                "arabe": "داز",
+                "latin": "daz",
+                "role": "radical"
+              }
+            ],
+            "glose": "il est passé",
+            "francais_indices": [
+              2,
+              3,
+              4
+            ]
+          },
+          {
+            "arabe": "نهاري",
+            "latin": "nhari",
+            "mot_id": "a1-06-nhar",
+            "nature": "nom",
+            "parties": [
+              {
+                "arabe": "نهار",
+                "latin": "nhar",
+                "role": "radical"
+              },
+              {
+                "arabe": "ي",
+                "latin": "i",
+                "nature": "pronom",
+                "role": "pronom"
+              }
+            ],
+            "glose": "ma journée",
+            "francais_indices": [
+              0,
+              1
+            ]
+          },
+          {
+            "arabe": "مكالمي",
+            "latin": "mkalmi",
+            "mot_id": "b2-78-mkalmi",
+            "nature": "adjectif",
+            "glose": "calme",
+            "francais_indices": [
+              5
+            ]
+          }
+        ]
+      },
+      {
+        "arabe": "نهاري داز مكالمي.",
+        "latin": "nhari daz mkalmi.",
+        "francais": "Ma journée s’est passée calmement.",
+        "audio": null,
+        "segments": [
+          {
+            "arabe": "نهاري",
+            "latin": "nhari",
+            "mot_id": "a1-06-nhar",
+            "nature": "nom",
+            "parties": [
+              {
+                "arabe": "نهار",
+                "latin": "nhar",
+                "role": "radical"
+              },
+              {
+                "arabe": "ي",
+                "latin": "i",
+                "nature": "pronom",
+                "role": "pronom"
+              }
+            ],
+            "glose": "ma journée",
+            "francais_indices": [
+              0,
+              1
+            ]
+          },
+          {
+            "arabe": "داز",
+            "latin": "daz",
+            "mot_id": "a2-22-daz",
+            "nature": "verbe",
+            "parties": [
+              {
+                "arabe": "داز",
+                "latin": "daz",
+                "role": "radical"
+              }
+            ],
+            "glose": "il est passé",
+            "francais_indices": [
+              2,
+              3,
+              4
+            ]
+          },
+          {
+            "arabe": "مكالمي",
+            "latin": "mkalmi",
+            "mot_id": "b2-78-mkalmi",
+            "nature": "adjectif",
+            "glose": "calme",
+            "francais_indices": [
+              5
+            ]
+          }
+        ]
+      },
       {
         "arabe": "كان نهاري مكالمي.",
         "latin": "kan nhari mkalmi.",

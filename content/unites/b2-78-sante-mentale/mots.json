@@ -2,8 +2,9 @@
   {
     "id": "b2-78-si77a-nefsiya",
     "arabe": "الصحّة النفسية",
-    "latin": "SSi77a nnefsiya",
+    "latin": "SSe77a nnefsiya",
     "variantes_latin": [
+      "ssi77a nnefsiya",
       "sseha nnafsiya",
       "si7a nafsiya",
       "ssi7a nefsiya"
@@ -20,14 +21,14 @@
     "theme": "sante",
     "niveau": "B2",
     "exemple": {
-      "arabe": "الصحّة النفسية مهمّة بحال الصحّة د الجسم.",
-      "latin": "SSi77a nnefsiya mouhimma b7al SSi77a d jjism.",
+      "arabe": "الصحّة النفسية مهمّة بحال الصحة د الجسم.",
+      "latin": "SSe77a nnefsiya mouhimma b7al SSe77a d jjism.",
       "francais": "La santé mentale est importante comme la santé du corps.",
       "audio": null,
       "segments": [
         {
           "arabe": "الصحّة النفسية",
-          "latin": "SSi77a nnefsiya",
+          "latin": "SSe77a nnefsiya",
           "mot_id": "b2-78-si77a-nefsiya",
           "nature": "expression",
           "glose": "la santé mentale",
@@ -71,10 +72,23 @@
           ]
         },
         {
-          "arabe": "الصحّة",
-          "latin": "SSi77a",
-          "mot_id": null,
+          "arabe": "الصحة",
+          "latin": "SSe77a",
+          "mot_id": "a1-09-se77a",
           "nature": "nom",
+          "parties": [
+            {
+              "arabe": "ال",
+              "latin": "S",
+              "nature": "article",
+              "role": "article"
+            },
+            {
+              "arabe": "صحة",
+              "latin": "Se77a",
+              "role": "radical"
+            }
+          ],
           "glose": "la santé",
           "francais_indices": [
             6,
@@ -121,12 +135,12 @@
       "region": null,
       "registre": "soutenu",
       "arabe_standard": null,
-      "usage": "On en parle de plus en plus, à la radio comme en famille."
+      "usage": "Expression soignée. On en parle de plus en plus, à la radio comme en famille."
     },
     "emprunt": null,
     "source": {
-      "type": "doda",
-      "ref": "sentences.csv:3831"
+      "type": "modele",
+      "ref": null
     },
     "doute": null,
     "review_status": "a_relire"
@@ -294,7 +308,10 @@
           "mot_id": null,
           "nature": "preposition",
           "glose": "avec, de",
-          "francais_indices": []
+          "francais_indices": [
+            2,
+            3
+          ]
         },
         {
           "arabe": "شوية",
@@ -365,75 +382,32 @@
     "theme": "sante",
     "niveau": "B2",
     "exemple": {
-      "arabe": "هادشي طلع ليا ف الأعصاب.",
-      "latin": "hadchi Tle3 liya f l2a3Sab.",
-      "francais": "Ça me porte sur les nerfs.",
-      "audio": null,
+      "arabe": "ما تخويش فيّا الأعصاب ديالك!",
+      "latin": "ma t5wich fiyya l2a3Sab dyalek!",
+      "francais": "Ne passe pas tes nerfs sur moi !",
+      "audio": "b2-78/ecoute-7.mp3",
       "segments": [
         {
-          "arabe": "هادشي",
-          "latin": "hadchi",
-          "mot_id": "a1-04-hadchi",
-          "nature": "pronom",
-          "glose": "ça, tout ça",
-          "francais_indices": [
-            0
-          ]
-        },
-        {
-          "arabe": "طلع",
-          "latin": "Tle3",
-          "mot_id": "a1-16-tle3",
+          "arabe": "ما تخويش",
+          "latin": "ma t5wich",
+          "mot_id": "b1-56-5wa",
           "nature": "verbe",
-          "glose": "monte",
+          "glose": "ne vide pas",
           "francais_indices": [
+            0,
             1,
-            2,
-            3,
-            4,
-            5
+            2
           ]
         },
         {
-          "arabe": "ليا",
-          "latin": "liya",
-          "mot_id": "a1-14-liya",
+          "arabe": "فيّا",
+          "latin": "fiyya",
+          "mot_id": null,
           "nature": "preposition",
-          "parties": [
-            {
-              "arabe": "ل",
-              "latin": "l",
-              "nature": "preposition",
-              "role": "preposition"
-            },
-            {
-              "arabe": "يا",
-              "latin": "iya",
-              "nature": "pronom",
-              "role": "pronom"
-            }
-          ],
-          "glose": "à moi, me",
+          "glose": "sur moi, en moi",
           "francais_indices": [
-            1,
-            2,
-            3,
-            4,
-            5
-          ]
-        },
-        {
-          "arabe": "ف",
-          "latin": "f",
-          "mot_id": "a1-01-f",
-          "nature": "preposition",
-          "glose": "dans",
-          "francais_indices": [
-            1,
-            2,
-            3,
-            4,
-            5
+            5,
+            6
           ]
         },
         {
@@ -443,11 +417,29 @@
           "nature": "nom",
           "glose": "les nerfs",
           "francais_indices": [
-            1,
-            2,
-            3,
-            4,
-            5
+            4
+          ]
+        },
+        {
+          "arabe": "ديالك",
+          "latin": "dyalek",
+          "mot_id": "a1-02-dyal",
+          "nature": "pronom",
+          "parties": [
+            {
+              "arabe": "ديال",
+              "latin": "dyal",
+              "role": "radical"
+            },
+            {
+              "arabe": "ك",
+              "latin": "ek",
+              "role": "pronom"
+            }
+          ],
+          "glose": "à toi : ton, ta",
+          "francais_indices": [
+            3
           ]
         }
       ]
@@ -673,8 +665,7 @@
     "latin": "ttawazoun",
     "variantes_latin": [
       "tawazon",
-      "tawazun",
-      "lmouwazana"
+      "tawazun"
     ],
     "francais": [
       "équilibre"
@@ -808,7 +799,7 @@
       "region": null,
       "registre": "soutenu",
       "arabe_standard": null,
-      "usage": null
+      "usage": "Mot de l’arabe standard, courant à la radio ou chez le psychologue."
     },
     "emprunt": null,
     "source": {
@@ -1537,7 +1528,7 @@
       "region": null,
       "registre": "familier",
       "arabe_standard": null,
-      "usage": "Du français « calmer ». Au féminin : mkalmiya."
+      "usage": "Du français « calmer ». Au féminin : mkalmya."
     },
     "emprunt": null,
     "source": {
@@ -2053,7 +2044,7 @@
       "region": null,
       "registre": "soutenu",
       "arabe_standard": null,
-      "usage": null
+      "usage": "Mot des médias. Entre amis, on dit plutôt nfewwej."
     },
     "emprunt": null,
     "source": {

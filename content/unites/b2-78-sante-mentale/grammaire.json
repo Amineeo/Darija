@@ -4,7 +4,7 @@
     "notion_id": "notion-remarquer-tact",
     "regle": [
       "Pour dire avec douceur ce que l’on voit : bayn 3lik, puis l’adjectif. bayn 3lik 3eyyan, « tu as l’air fatigué ».",
-      "3lik change avec la personne : bayn 3lih, bayn 3liha, bayn 3likoum. L’adjectif s’accorde.",
+      "3lik change avec la personne : bayn 3lih, bayn 3liha, bayn 3likoum. L’adjectif s’accorde. On entend aussi bayn fik.",
       "On adoucit avec chwiya et had l2iyyam, puis on demande : wach koulchi mezyan ?"
     ],
     "schema": {
@@ -495,9 +495,9 @@
         "review_status": "a_relire"
       },
       {
-        "arabe": "واخا ڭلتي لاباس، باين عليك لا.",
-        "latin": "wa5a gelti labas, bayn 3lik la.",
-        "francais": "Même si tu dis que ça va, on voit que non.",
+        "arabe": "واخا ڭلتي لاباس، باين عليك عيّان بزاف.",
+        "latin": "wa5a gelti labas, bayn 3lik 3eyyan bezzaf.",
+        "francais": "Même si tu dis que ça va, tu as l’air très fatigué.",
         "audio": null,
         "segments": [
           {
@@ -554,7 +554,9 @@
             "glose": "visible",
             "francais_indices": [
               7,
-              8
+              8,
+              9,
+              10
             ]
           },
           {
@@ -579,18 +581,29 @@
             "glose": "sur toi ; ici : toi",
             "francais_indices": [
               7,
-              8
+              8,
+              9,
+              10
             ]
           },
           {
-            "arabe": "لا",
-            "latin": "la",
-            "mot_id": null,
-            "nature": "adverbe",
-            "glose": "non",
+            "arabe": "عيّان",
+            "latin": "3eyyan",
+            "mot_id": "a1-09-3eyyan",
+            "nature": "adjectif",
+            "glose": "fatigué",
             "francais_indices": [
-              9,
-              10
+              12
+            ]
+          },
+          {
+            "arabe": "بزاف",
+            "latin": "bezzaf",
+            "mot_id": "a1-03-bezzaf",
+            "nature": "adverbe",
+            "glose": "beaucoup, très",
+            "francais_indices": [
+              11
             ]
           }
         ],
@@ -952,9 +965,9 @@
         "review_status": "a_relire"
       },
       {
-        "arabe": "هاد الأيّام ما نتاش هو هاداك.",
-        "latin": "had l2iyyam ma ntach houwa hadak.",
-        "francais": "Ces jours-ci, tu n’es pas comme d’habitude.",
+        "arabe": "هاد الأيّام ما بقيتيش هو هاداك.",
+        "latin": "had l2iyyam ma b9itich houwa hadak.",
+        "francais": "Ces jours-ci, tu n’es plus comme d’habitude.",
         "audio": null,
         "segments": [
           {
@@ -969,11 +982,11 @@
             ]
           },
           {
-            "arabe": "ما نتاش",
-            "latin": "ma ntach",
-            "mot_id": null,
-            "nature": "negation",
-            "glose": "tu n’es pas",
+            "arabe": "ما بقيتيش",
+            "latin": "ma b9itich",
+            "mot_id": "a2-36-ma-b9itch",
+            "nature": "verbe",
+            "glose": "tu ne… plus",
             "francais_indices": [
               2,
               3,
@@ -1170,7 +1183,7 @@
     "id": "b2-78-fiche-ne-plus-arriver",
     "notion_id": "notion-ne-plus-arriver",
     "regle": [
-      "Pour ce qui n’est plus vrai : ma b9itch, puis le verbe avec ka-. ma b9itch kann3es, « je ne dors plus ».",
+      "Pour ce qui n’est plus vrai : ma b9itch, puis le verbe avec ka-. ma b9itch kann3es, « je ne dors plus ». C’est la forme la plus courante ; tu entendras parfois le verbe sans ka-.",
       "Pour ce que l’on n’arrive plus à faire : ma b9itch 9ader, puis le verbe sans ka-. ma b9itch 9ader nn3es.",
       "b9a suit la personne : ma b9ach (il), ma b9atch (elle), ma b9inach (nous). Une femme dit 9adra."
     ],
@@ -2076,33 +2089,34 @@
     ],
     "contre_exemple": {
       "incorrect": {
-        "arabe": "ما بقيتش ننعس.",
-        "latin": "ma b9itch nn3es.",
-        "francais": "Je ne reste pas dormir.",
+        "arabe": "ما بقيتش قادر كننعس.",
+        "latin": "ma b9itch 9ader kann3es.",
+        "francais": "Je n’arrive plus à dormir.",
         "audio": null,
         "segments": [
           {
-            "arabe": "ما بقيتش",
-            "latin": "ma b9itch",
-            "mot_id": "a2-36-ma-b9itch",
-            "nature": "verbe",
-            "glose": "je ne… plus",
+            "arabe": "ما بقيتش قادر",
+            "latin": "ma b9itch 9ader",
+            "mot_id": "b2-78-ma-b9itch-9ader",
+            "nature": "expression",
+            "glose": "je n’arrive plus à ; je n’en peux plus",
             "francais_indices": [
               0,
               1,
               2,
-              3
+              3,
+              4
             ]
           },
           {
-            "arabe": "ننعس",
-            "latin": "nn3es",
+            "arabe": "كننعس",
+            "latin": "kann3es",
             "mot_id": "a1-09-n3es",
             "nature": "verbe",
             "parties": [
               {
-                "arabe": "ن",
-                "latin": "n",
+                "arabe": "كن",
+                "latin": "kan",
                 "role": "prefixe"
               },
               {
@@ -2111,21 +2125,21 @@
                 "role": "radical"
               }
             ],
-            "glose": "dormir, avec « je »",
+            "glose": "je dors",
             "francais_indices": [
-              4
+              5
             ]
           }
         ]
       },
-      "explication": "Sans 9ader, le verbe garde ka- : ma b9itch kann3es. Avec 9ader : ma b9itch 9ader nn3es."
+      "explication": "Après 9ader, pas de ka- : ma b9itch 9ader nn3es. Sans 9ader : ma b9itch kann3es."
     },
     "exception": "Ne pas confondre avec ma b9ach 3endi, « je n’ai plus de… », qui parle d’une chose et non d’une action.",
     "erreurs_probables": [
       {
         "nature": "temps",
-        "erreur": "ma b9itch nn3es",
-        "explication": "ka- sans 9ader : ma b9itch kann3es."
+        "erreur": "ma b9itch 9ader kann3es",
+        "explication": "Pas de ka- après 9ader : ma b9itch 9ader nn3es."
       },
       {
         "nature": "accord",
@@ -2150,7 +2164,7 @@
     "notion_id": "notion-proposer-aide",
     "regle": [
       "Pour offrir son aide sans forcer : ila bghiti, puis le verbe sans ka-. ila bghiti thDer, ana hna.",
-      "On laisse la porte ouverte : ma 5aSSekch tjawebni daba, « tu n’es pas obligé de me répondre maintenant ».",
+      "On laisse la porte ouverte : machi Darouri tjawebni daba, « tu n’es pas obligé de me répondre maintenant ».",
       "On propose un geste précis : nmchi m3ak, ila bghiti, plutôt qu’un ordre."
     ],
     "schema": {
@@ -2608,17 +2622,32 @@
         "review_status": "a_relire"
       },
       {
-        "arabe": "ما خاصّكش تجاوبني دابا.",
-        "latin": "ma 5aSSekch tjawebni daba.",
+        "arabe": "ماشي ضروري تجاوبني دابا.",
+        "latin": "machi Darouri tjawebni daba.",
         "francais": "Tu n’es pas obligé de me répondre maintenant.",
         "audio": null,
         "segments": [
           {
-            "arabe": "ما خاصّكش",
-            "latin": "ma 5aSSekch",
-            "mot_id": "a1-16-5assni",
-            "nature": "verbe",
-            "glose": "tu ne dois pas",
+            "arabe": "ماشي",
+            "latin": "machi",
+            "mot_id": "a1-01-machi",
+            "nature": "negation",
+            "glose": "ne… pas",
+            "francais_indices": [
+              0,
+              1,
+              2,
+              3,
+              4,
+              5
+            ]
+          },
+          {
+            "arabe": "ضروري",
+            "latin": "Darouri",
+            "mot_id": "a2-23-darouri",
+            "nature": "expression",
+            "glose": "il faut absolument ; indispensable",
             "francais_indices": [
               0,
               1,
@@ -2763,17 +2792,29 @@
         "review_status": "a_relire"
       },
       {
-        "arabe": "نقدر غير نسمع ليك.",
-        "latin": "n9der ghir nsme3 lik.",
-        "francais": "Je peux simplement t’écouter.",
+        "arabe": "بغيت غير نسمع ليك.",
+        "latin": "bghit ghir nsme3 lik.",
+        "francais": "Je veux juste t’écouter.",
         "audio": null,
         "segments": [
           {
-            "arabe": "نقدر",
-            "latin": "n9der",
-            "mot_id": "a1-14-n9der",
+            "arabe": "بغيت",
+            "latin": "bghit",
+            "mot_id": "a1-03-bgha",
             "nature": "verbe",
-            "glose": "je peux",
+            "parties": [
+              {
+                "arabe": "بغي",
+                "latin": "bghi",
+                "role": "radical"
+              },
+              {
+                "arabe": "ت",
+                "latin": "t",
+                "role": "suffixe"
+              }
+            ],
+            "glose": "je veux",
             "francais_indices": [
               0,
               1
@@ -2847,8 +2888,8 @@
         "review_status": "a_relire"
       },
       {
-        "arabe": "جبت ليك الحريرة، و ما خاصّكش تهضر.",
-        "latin": "jebt lik l7rira, w ma 5aSSekch thDer.",
+        "arabe": "جبت ليك الحريرة، و ماشي ضروري تهضر.",
+        "latin": "jebt lik l7rira, w machi Darouri thDer.",
         "francais": "Je t’ai apporté de la harira, et tu n’es pas obligé de parler.",
         "audio": null,
         "segments": [
@@ -2939,11 +2980,26 @@
             ]
           },
           {
-            "arabe": "ما خاصّكش",
-            "latin": "ma 5aSSekch",
-            "mot_id": "a1-16-5assni",
-            "nature": "verbe",
-            "glose": "tu ne dois pas",
+            "arabe": "ماشي",
+            "latin": "machi",
+            "mot_id": "a1-01-machi",
+            "nature": "negation",
+            "glose": "ne… pas",
+            "francais_indices": [
+              8,
+              9,
+              10,
+              11,
+              12,
+              13
+            ]
+          },
+          {
+            "arabe": "ضروري",
+            "latin": "Darouri",
+            "mot_id": "a2-23-darouri",
+            "nature": "expression",
+            "glose": "il faut absolument ; indispensable",
             "francais_indices": [
               8,
               9,
@@ -3425,7 +3481,7 @@
       },
       "explication": "Après bghiti, pas de ka- : ila bghiti thDer."
     },
-    "exception": "5aSSek tmchi 3end Tbib est un ordre. Avec quelqu’un de fragile, préfère nmchi m3ak ila bghiti. En cas de danger, n’attends pas : appelle les secours, et reste.",
+    "exception": "5aSSek tmchi 3end Tbib est un ordre. Avec quelqu’un de fragile, préfère nmchi m3ak ila bghiti. En cas de danger, n’attends pas : appelle les secours (au Maroc, le 15 ou le 141), et reste.",
     "erreurs_probables": [
       {
         "nature": "temps",
@@ -3434,8 +3490,8 @@
       },
       {
         "nature": "negation",
-        "erreur": "5aSSek ma thDerch, pour « tu n’es pas obligé »",
-        "explication": "« Tu n’es pas obligé » : ma 5aSSekch thDer."
+        "erreur": "ma 5aSSekch thDer, pour « tu n’es pas obligé »",
+        "explication": "ma 5aSSekch thDer veut dire « tu ne dois pas parler ». « Tu n’es pas obligé » : machi Darouri thDer."
       },
       {
         "nature": "vocabulaire",

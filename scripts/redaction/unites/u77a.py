@@ -21,6 +21,9 @@ l9erD ; القرض ; nom ; 9erd ; - ; l’emprunt
 nrejje3_lflous ; نرجّع الفلوس ; expression ; nrejje3-lflous ; - ; rendre l’argent, avec « je »
 nrejj3ou_lflous ; نرجّعو الفلوس ; expression ; nrejje3-lflous ; - ; rendre l’argent, avec « nous »
 rejje3_lflous ; رجّع الفلوس ; expression ; nrejje3-lflous ; - ; rends l’argent
+rejj3i_lflous ; رجّعي الفلوس ; expression ; nrejje3-lflous ; - ; rends l’argent (à une femme)
+n9eSou ; نقصو ; verbe ; - ; - ; ils ont diminué
+katdoub ; كتدوب ; verbe ; - ; - ; elle fond
 rejje3t_lflous ; رجّعت الفلوس ; expression ; nrejje3-lflous ; - ; j’ai rendu l’argent
 rejj3at_lflous ; رجّعات الفلوس ; expression ; nrejje3-lflous ; - ; elle a rendu l’argent
 trejje3_lflous ; ترجّع الفلوس ; expression ; nrejje3-lflous ; - ; rendre l’argent, avec « tu »
@@ -54,9 +57,7 @@ lklyan_dima_3endou_l7e99 ; الكليان ديما عندو الحقّ ; express
 koul_ma ; كل ما ; connecteur ; - ; - ; plus…, plus…
 ngoulou ; نڭولو ; verbe ; b1-38-gal ; ngoul.نڭول.r+ou.و.s ; disons
 ma_ngoulouch ; ما نڭولوش ; verbe ; b1-38-gal ; - ; ne disons pas
-SShed ; الصهد ; nom ; - ; - ; la chaleur, la grosse chaleur
 dabet ; دابت ; verbe ; - ; dab.داب.r+et.ت.s ; elle a fondu
-kaddoub ; كادّوب ; verbe ; - ; - ; elle fond
 3Tiwna ; عطيونا ; verbe ; a2-32-3ta ; 3Tiw.عطيو.r+na.نا.o ; donnez-nous
 b3na ; بعنا ; verbe ; a2-19-ba3 ; b3.بع.r+na.نا.s ; nous avons vendu
 blaSthoum ; بلاصتهم ; nom ; - ; blaSt.بلاصت.r+houm.هم.o ; leur place
@@ -139,7 +140,7 @@ u.verbe('ghamer','ghamer','غامر',['prendre un risque, risquer'],('b1-47-medi
  "ghadi_nghamer, w nchouf. || Je vais prendre le risque,| et| je verrai.",
  "had lmoustatmir ma_kayghamerch. || Cet| investisseur| ne prend pas de risques.",
  "ghamerna, w rbe7na. || Nous avons pris un risque,| et| nous avons gagné."])
-u.verbe('stetmer','stetmer','ستتمر',['investir (dans, avec f)'],('a2-23-medecin',1,0),([('sta3mel','stetmer'),('sta3ml','stetmr')],[('ستعمل','ستتمر')]),conj(['investis','investis','investit','investissons','investissez','investissent'],'investi','investir'),'regulier','sentences.csv:16940','La source donne stetmert et nstetmer ; les autres formes suivent le modèle de sta3mel.',[
+u.verbe('stetmer','stetmer','ستتمر',['investir (dans, avec f)'],('a2-23-medecin',1,0),([('sta3mel','stetmer'),('sta3ml','stetmr')],[('ستعمل','ستتمر')]),conj(['investis','investis','investit','investissons','investissez','investissent'],'investi','investir'),'regulier','conjug_past.csv:450','Conjugaison donnée par la source : conjug_past.csv, conjug_present.csv et imperatives.csv.',[
  "bghit nstetmer f had lmechrou3. || Je veux| investir| dans| ce| projet.",
  "ch7al ghadi_tstetmer? || Combien| vas-tu investir ?",
  "lalla kenza stetmrat f jouj dyal lma7ellat. ||0,1 Madame Kenza| a investi| dans| deux|5,6 boutiques.",

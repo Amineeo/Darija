@@ -5,7 +5,7 @@
     "regle": [
       "Pour présenter un projet : lfikra hiya, puis le verbe sans ka-. lfikra hiya nbi3ou laglas, « l’idée est de vendre des glaces ».",
       "Le verbe porte la personne : lfikra hiya n7ell (que j’ouvre), lfikra hiya n7ellou (que nous ouvrions).",
-      "Pour convaincre, on oppose deux noms : lmouchkil houwa SShed, w l7ell houwa laglas."
+      "Pour convaincre, on oppose deux noms : lmouchkil houwa SSehd, w l7ell houwa laglas."
     ],
     "schema": {
       "arabe": "الفكرة هي نبيعو لاڭلاص ف الصحرا.",
@@ -238,7 +238,7 @@
       },
       {
         "arabe": "المشكل هو الصهد، و الحل هو لاڭلاص.",
-        "latin": "lmouchkil houwa SShed, w l7ell houwa laglas.",
+        "latin": "lmouchkil houwa SSehd, w l7ell houwa laglas.",
         "francais": "Le problème, c’est la chaleur, et la solution, c’est la glace.",
         "audio": null,
         "segments": [
@@ -278,10 +278,22 @@
           },
           {
             "arabe": "الصهد",
-            "latin": "SShed",
-            "mot_id": null,
+            "latin": "SSehd",
+            "mot_id": "a1-13-sehd",
             "nature": "nom",
-            "glose": "la chaleur, la grosse chaleur",
+            "parties": [
+              {
+                "arabe": "ال",
+                "latin": "S",
+                "role": "article"
+              },
+              {
+                "arabe": "صهد",
+                "latin": "Sehd",
+                "role": "radical"
+              }
+            ],
+            "glose": "la chaleur",
             "francais_indices": [
               4,
               5
@@ -746,9 +758,9 @@
         "review_status": "a_relire"
       },
       {
-        "arabe": "الفكرة هي نسربيو الناس ف بلاصتهم.",
-        "latin": "lfikra hiya nserbiw nnas f blaSthoum.",
-        "francais": "L’idée, c’est de servir les gens à leur place.",
+        "arabe": "الفكرة هي نسربيو الناس فين ما كانو.",
+        "latin": "lfikra hiya nserbiw nnas fin ma kanou.",
+        "francais": "L’idée, c’est de servir les gens où qu’ils soient.",
         "audio": null,
         "segments": [
           {
@@ -833,37 +845,46 @@
             ]
           },
           {
-            "arabe": "ف",
-            "latin": "f",
-            "mot_id": "a1-01-f",
-            "nature": "preposition",
-            "glose": "dans",
+            "arabe": "فين",
+            "latin": "fin",
+            "mot_id": "a1-02-fin",
+            "nature": "interrogatif",
+            "glose": "où",
             "francais_indices": [
               8
             ]
           },
           {
-            "arabe": "بلاصتهم",
-            "latin": "blaSthoum",
+            "arabe": "ما",
+            "latin": "ma",
             "mot_id": null,
-            "nature": "nom",
+            "nature": "connecteur",
+            "glose": "de (ici, ne nie pas)",
+            "francais_indices": [
+              9
+            ]
+          },
+          {
+            "arabe": "كانو",
+            "latin": "kanou",
+            "mot_id": "a1-02-kan",
+            "nature": "verbe",
             "parties": [
               {
-                "latin": "blaSt",
-                "arabe": "بلاصت",
+                "arabe": "كان",
+                "latin": "kan",
                 "role": "radical"
               },
               {
-                "latin": "houm",
-                "arabe": "هم",
-                "role": "pronom",
-                "nature": "pronom"
+                "arabe": "و",
+                "latin": "ou",
+                "role": "suffixe"
               }
             ],
-            "glose": "leur place",
+            "glose": "ils étaient",
             "francais_indices": [
-              9,
-              10
+              10,
+              11
             ]
           }
         ],
@@ -1444,7 +1465,7 @@
     "notion_id": "notion-disons-que",
     "regle": [
       "Pour poser une hypothèse de calcul : ngoulou, « disons ». ngoulou jaw mya dyal lklyan, « disons qu’il vient cent clients ».",
-      "Après ngoulou, le verbe est au passé, ou il n’y a pas de verbe : ngoulou laglas b 3echra dyal drahem.",
+      "Après ngoulou, le verbe est le plus souvent au passé. On peut aussi se passer de verbe : ngoulou laglas b 3echra dyal drahem. Le présent s’entend aussi : ngoulou kayjiw mya.",
       "On enchaîne avec la question : ch7al ghadi nrbe7ou ?"
     ],
     "schema": {
@@ -2136,9 +2157,9 @@
         "review_status": "a_relire"
       },
       {
-        "arabe": "نڭولو خسرنا ف العام اللوّل: ما عليهش.",
-        "latin": "ngoulou 5serna f l3am llewwel: ma 3lihch.",
-        "francais": "Disons que nous perdons de l’argent la première année : ce n’est pas grave.",
+        "arabe": "نڭولو خسرنا ف اللوّل: ما عليهش.",
+        "latin": "ngoulou 5serna f llewwel: ma 3lihch.",
+        "francais": "Disons que nous perdons de l’argent au début : ce n’est pas grave.",
         "audio": null,
         "segments": [
           {
@@ -2189,29 +2210,6 @@
             ]
           },
           {
-            "arabe": "العام",
-            "latin": "l3am",
-            "mot_id": "a2-20-3am-jay",
-            "nature": "nom",
-            "parties": [
-              {
-                "arabe": "ال",
-                "latin": "l",
-                "nature": "article",
-                "role": "article"
-              },
-              {
-                "arabe": "عام",
-                "latin": "3am",
-                "role": "radical"
-              }
-            ],
-            "glose": "l’année",
-            "francais_indices": [
-              9
-            ]
-          },
-          {
             "arabe": "اللوّل",
             "latin": "llewwel",
             "mot_id": "a1-10-lewwel",
@@ -2240,11 +2238,11 @@
             "nature": "expression",
             "glose": "ce n’est pas grave",
             "francais_indices": [
+              9,
               10,
               11,
               12,
-              13,
-              14
+              13
             ]
           }
         ],
@@ -2530,7 +2528,7 @@
       },
       {
         "arabe": "نڭولو بدا الصهد ف مارس.",
-        "latin": "ngoulou bda SShed f mars.",
+        "latin": "ngoulou bda SSehd f mars.",
         "francais": "Disons que la chaleur commence en mars.",
         "audio": null,
         "segments": [
@@ -2568,10 +2566,22 @@
           },
           {
             "arabe": "الصهد",
-            "latin": "SShed",
-            "mot_id": null,
+            "latin": "SSehd",
+            "mot_id": "a1-13-sehd",
             "nature": "nom",
-            "glose": "la chaleur, la grosse chaleur",
+            "parties": [
+              {
+                "arabe": "ال",
+                "latin": "S",
+                "role": "article"
+              },
+              {
+                "arabe": "صهد",
+                "latin": "Sehd",
+                "role": "radical"
+              }
+            ],
+            "glose": "la chaleur",
             "francais_indices": [
               1,
               2,
@@ -2815,7 +2825,7 @@
       {
         "nature": "temps",
         "erreur": "ngoulou ghadi jaw…",
-        "explication": "Pas de ghadi après ngoulou : ngoulou jaw."
+        "explication": "ghadi ne se met jamais devant un verbe au passé : ngoulou jaw."
       },
       {
         "nature": "personne",
@@ -2835,12 +2845,12 @@
     "notion_id": "notion-plus-plus",
     "regle": [
       "Deux choses qui augmentent ensemble : koul ma…, koul ma…, « plus…, plus… ».",
-      "Chaque partie a son verbe : koul ma kan SShed, koul ma kanbi3ou kter.",
+      "Chaque partie a son verbe : koul ma kan SSehd, koul ma kanbi3ou kter. On entend aussi un seul koul ma, au début, avec kter à la fin.",
       "Avec un adjectif, on met kan : koul ma kan ttaman r5iS, koul ma kayjiw nnas."
     ],
     "schema": {
       "arabe": "كل ما كان الصهد، كل ما كنبيعو كتر.",
-      "latin": "koul ma kan SShed, koul ma kanbi3ou kter.",
+      "latin": "koul ma kan SSehd, koul ma kanbi3ou kter.",
       "francais": "Plus il fait chaud, plus nous vendons.",
       "audio": null,
       "segments": [
@@ -2874,10 +2884,22 @@
         },
         {
           "arabe": "الصهد",
-          "latin": "SShed",
-          "mot_id": null,
+          "latin": "SSehd",
+          "mot_id": "a1-13-sehd",
           "nature": "nom",
-          "glose": "la chaleur, la grosse chaleur",
+          "parties": [
+            {
+              "arabe": "ال",
+              "latin": "S",
+              "role": "article"
+            },
+            {
+              "arabe": "صهد",
+              "latin": "Sehd",
+              "role": "radical"
+            }
+          ],
+          "glose": "la chaleur",
           "francais_indices": [
             3
           ]
@@ -2919,7 +2941,7 @@
     "phrases": [
       {
         "arabe": "كل ما كان الصهد، كل ما كنبيعو كتر.",
-        "latin": "koul ma kan SShed, koul ma kanbi3ou kter.",
+        "latin": "koul ma kan SSehd, koul ma kanbi3ou kter.",
         "francais": "Plus il fait chaud, plus nous vendons.",
         "audio": null,
         "segments": [
@@ -2953,10 +2975,22 @@
           },
           {
             "arabe": "الصهد",
-            "latin": "SShed",
-            "mot_id": null,
+            "latin": "SSehd",
+            "mot_id": "a1-13-sehd",
             "nature": "nom",
-            "glose": "la chaleur, la grosse chaleur",
+            "parties": [
+              {
+                "arabe": "ال",
+                "latin": "S",
+                "role": "article"
+              },
+              {
+                "arabe": "صهد",
+                "latin": "Sehd",
+                "role": "radical"
+              }
+            ],
+            "glose": "la chaleur",
             "francais_indices": [
               3
             ]
@@ -3137,8 +3171,8 @@
         "review_status": "a_relire"
       },
       {
-        "arabe": "كل ما كادّوب لاڭلاص، كل ما كيزرب الجمل!",
-        "latin": "koul ma kaddoub laglas, koul ma kayzreb jjmel!",
+        "arabe": "كل ما كتدوب لاڭلاص، كل ما كيزرب الجمل!",
+        "latin": "koul ma katdoub laglas, koul ma kayzreb jjmel!",
         "francais": "Plus la glace fond, plus le chameau se dépêche !",
         "audio": null,
         "segments": [
@@ -3153,8 +3187,8 @@
             ]
           },
           {
-            "arabe": "كادّوب",
-            "latin": "kaddoub",
+            "arabe": "كتدوب",
+            "latin": "katdoub",
             "mot_id": null,
             "nature": "verbe",
             "glose": "elle fond",
@@ -4001,8 +4035,8 @@
         "review_status": "a_relire"
       },
       {
-        "arabe": "كل ما طلع التمن، كل ما نقص الكليان.",
-        "latin": "koul ma Tle3 ttaman, koul ma n9eS lklyan.",
+        "arabe": "كل ما طلع التمن، كل ما نقصو الكليان.",
+        "latin": "koul ma Tle3 ttaman, koul ma n9eSou lklyan.",
         "francais": "Plus le prix est monté, plus les clients ont diminué.",
         "audio": null,
         "segments": [
@@ -4061,11 +4095,11 @@
             ]
           },
           {
-            "arabe": "نقص",
-            "latin": "n9eS",
+            "arabe": "نقصو",
+            "latin": "n9eSou",
             "mot_id": null,
             "nature": "verbe",
-            "glose": "il a diminué",
+            "glose": "ils ont diminué",
             "francais_indices": [
               8,
               9
@@ -4095,7 +4129,7 @@
     "contre_exemple": {
       "incorrect": {
         "arabe": "كتر كان الصهد، كتر كنبيعو.",
-        "latin": "kter kan SShed, kter kanbi3ou.",
+        "latin": "kter kan SSehd, kter kanbi3ou.",
         "francais": "Plus il fait chaud, plus nous vendons.",
         "audio": null,
         "segments": [
@@ -4129,10 +4163,22 @@
           },
           {
             "arabe": "الصهد",
-            "latin": "SShed",
-            "mot_id": null,
+            "latin": "SSehd",
+            "mot_id": "a1-13-sehd",
             "nature": "nom",
-            "glose": "la chaleur, la grosse chaleur",
+            "parties": [
+              {
+                "arabe": "ال",
+                "latin": "S",
+                "role": "article"
+              },
+              {
+                "arabe": "صهد",
+                "latin": "Sehd",
+                "role": "radical"
+              }
+            ],
+            "glose": "la chaleur",
             "francais_indices": [
               3
             ]
@@ -4162,7 +4208,7 @@
       },
       "explication": "« Plus…, plus… » : koul ma…, koul ma…, et non kter en tête."
     },
-    "exception": "Pour une seule évolution, garde kayzid : SShed kayzid koul nhar, « il fait de plus en plus chaud chaque jour ».",
+    "exception": "Pour une seule évolution, garde kayzid : SSehd kayzid koul nhar, « il fait de plus en plus chaud chaque jour ».",
     "erreurs_probables": [
       {
         "nature": "vocabulaire",
@@ -4171,13 +4217,13 @@
       },
       {
         "nature": "ordre",
-        "erreur": "kan koul ma SShed",
-        "explication": "koul ma ouvre chaque partie : koul ma kan SShed."
+        "erreur": "kan koul ma SSehd",
+        "explication": "koul ma ouvre chaque partie : koul ma kan SSehd."
       },
       {
         "nature": "vocabulaire",
-        "erreur": "koul ma kanbi3ou, tout seul",
-        "explication": "Il faut les deux parties : koul ma…, koul ma…"
+        "erreur": "koul ma kan SSehd, sans suite",
+        "explication": "La phrase attend sa deuxième partie : koul ma kanbi3ou kter."
       }
     ],
     "source": {

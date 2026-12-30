@@ -2,6 +2,9 @@ from comp import *
 u=Unite('b2-78-sante-mentale',('b2-78',)); u.theme='sante'
 N=u.nom
 u.defs('''
+katbani ; كتباني ; verbe ; - ; - ; tu sembles, à une femme
+ma_kanmchich ; ما كنمشيش ; verbe ; a1-05-mcha ; - ; je ne vais pas
+lghalTa ; الغالطة ; adjectif ; b1-42-ghalet ; - ; la mauvaise, l’erronée
 ma_mchit ; ما مشيت ; verbe ; a1-05-mcha ; - ; que je ne suis pas allé
 mstressi ; مستريسي ; adjectif ; mstressi ; - ; stressé
 mstressya ; مستريسية ; adjectif ; mstressi ; - ; stressée
@@ -30,7 +33,7 @@ kat3eyyi ; كتعيّي ; adjectif ; kay3eyyi ; - ; fatigante, épuisante
 l7ouzn ; الحزن ; nom ; 7ouzn ; - ; la tristesse
 7ouzn ; حزن ; nom ; 7ouzn ; - ; une tristesse
 mkalmi ; مكالمي ; adjectif ; mkalmi ; - ; calme
-mkalmiya ; مكالمية ; adjectif ; mkalmi ; - ; calme, au féminin
+mkalmya ; مكالمية ; adjectif ; mkalmi ; - ; calme, au féminin
 kay3ebber ; كيعبّر ; verbe ; kay3ebber ; - ; il exprime
 kat3ebber ; كتعبّر ; verbe ; kay3ebber ; - ; tu exprimes
 kat3ebber ; كتعبّر ; verbe ; kay3ebber ; - ; elle exprime
@@ -46,16 +49,14 @@ tterfih ; الترفيه ; nom ; terfih ; - ; la détente, la distraction
 l2a5iSSa2i ; الأخصائي ; nom ; 2a5issa2i ; - ; le spécialiste
 2a5iSSa2iya ; أخصائية ; nom ; 2a5issa2i ; - ; une spécialiste
 l2a5iSSa2iya ; الأخصائية ; nom ; 2a5issa2i ; - ; la spécialiste
-SSi77a_nnefsiya ; الصحّة النفسية ; expression ; si77a-nefsiya ; - ; la santé mentale
+SSe77a_nnefsiya ; الصحّة النفسية ; expression ; si77a-nefsiya ; - ; la santé mentale
 machi_bou7dek ; ماشي بوحدك ; expression ; machi-bou7dek ; - ; tu n’es pas seul
 mehdi ; مهدي ; nom ; - ; - ; Mehdi
 3gez ; عڭز ; nom ; b1-50-3gezt ; - ; de la paresse
 7zina ; حزينة ; adjectif ; b1-43-7zin ; - ; triste, au féminin
-SSi77a ; الصحّة ; nom ; - ; - ; la santé
 bSSara7a ; بالصراحة ; adverbe ; a2-19-sara7a ; - ; franchement
 bayn ; باين ; adjectif ; b1-51-bayn ; - ; visible
 blaStek ; بلاصتك ; nom ; - ; blaSt.بلاصت.r+ek.ك.o ; ta place
-iyyam ; أيّام ; nom ; - ; - ; jours
 kanfehmek ; كنفهمك ; verbe ; a2-29-fhem ; kanfehm.كنفهم.r+ek.ك.o ; je te comprends
 kay3awen ; كيعاون ; verbe ; a2-25-3awen ; - ; il aide
 kay3ya ; كيعيا ; verbe ; - ; - ; il se fatigue
@@ -117,9 +118,9 @@ u.verbe('fewwej','fewwej','فوّج',['souffler, se changer les idées'],('b1-53
 u.verbe('tfehhem','tfehhem','تفهّم',['comprendre (quelqu’un), se montrer compréhensif'],('a2-26-projets',0,0),([('3ellem','fehhem'),('3ellm','fehhm')],[('علّم','فهّم')]),conj(['comprends','comprends','comprend','comprenons','comprenez','comprennent'],'compris','comprendre'),'regulier','sentences.csv:3689','La source donne kantf88em ; les autres formes suivent le modèle de t3ellem.',[
  "kantfehhem lmouchkil dyalek. ||0 Je comprends|2 ton |1problème.",
  "Sa7bi tfehhem l7ala dyali. || Mon ami| a compris|3 ma |2situation.",
- "lmoudira tfehhmat, w 3Tatni jouj iyyam. || La directrice| s’est montrée compréhensive,| et| elle m’a donné| deux| jours.",
+ "lmoudira tfehhmat, w 3Tatni youmayn. || La directrice| s’est montrée compréhensive,| et| elle m’a donné| deux jours.",
  "bghitek ttfehhem, machi t7ell lmouchkil. || Je veux que tu| comprennes,| pas| que tu résolves| le problème.",
  "ma_tfehhemch 3lach kanbki. || Il n’a pas compris| pourquoi| je pleure.",
  "lwalidin dyali kaytfehhmou. ||1 Mes |0parents| sont compréhensifs.",
- "tfehhmou, rah 3eyyana. || Soyez compréhensifs,|1,2 elle est fatiguée.",
+ "tfehhmou, raha 3eyyana. || Soyez compréhensifs,|1,2 elle est fatiguée.",
  "ghadi_ntfehhem ila ma_jitich. || Je comprendrai| si| tu ne viens pas."])
