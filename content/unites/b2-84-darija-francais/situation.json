@@ -1,0 +1,1195 @@
+{
+  "id": "b2-84-situation",
+  "titre": "Une tente au téléphone",
+  "mission": "Tu appelles le campement de Hammou pour réserver. Hammou est sorti. C’est sa mère, l’Hajja, qui décroche. Elle ne parle pas français.",
+  "depart": "debut",
+  "noeuds": [
+    {
+      "id": "debut",
+      "personnage": "L’Hajja",
+      "replique": {
+        "arabe": "ألو؟ شكون معايا؟",
+        "latin": "alou? chkoun m3aya?",
+        "francais": "Allô ? Qui est à l’appareil ?",
+        "audio": null,
+        "segments": [
+          {
+            "arabe": "ألو",
+            "latin": "alou",
+            "mot_id": "a1-14-alou",
+            "nature": "expression",
+            "glose": "allô",
+            "francais_indices": [
+              0
+            ]
+          },
+          {
+            "arabe": "شكون",
+            "latin": "chkoun",
+            "mot_id": "a1-01-chkoun",
+            "nature": "interrogatif",
+            "glose": "qui",
+            "francais_indices": [
+              1
+            ]
+          },
+          {
+            "arabe": "معايا",
+            "latin": "m3aya",
+            "mot_id": "a1-02-m3a",
+            "nature": "preposition",
+            "parties": [
+              {
+                "arabe": "معا",
+                "latin": "m3a",
+                "nature": "preposition",
+                "role": "radical"
+              },
+              {
+                "arabe": "يا",
+                "latin": "ya",
+                "nature": "pronom",
+                "role": "pronom"
+              }
+            ],
+            "glose": "avec moi",
+            "francais_indices": [
+              2,
+              3,
+              4,
+              5
+            ]
+          }
+        ]
+      },
+      "choix": [
+        {
+          "phrase": {
+            "arabe": "سلام! بغيت نريزيرڤي واحد الخيمة.",
+            "latin": "salam! bghit nrizervi wa7ed l5ima.",
+            "francais": "Bonjour ! Je voudrais réserver une tente.",
+            "audio": null,
+            "segments": [
+              {
+                "arabe": "سلام",
+                "latin": "salam",
+                "mot_id": "a1-01-salam",
+                "nature": "expression",
+                "glose": "salut",
+                "francais_indices": [
+                  0
+                ]
+              },
+              {
+                "arabe": "بغيت",
+                "latin": "bghit",
+                "mot_id": "a1-03-bgha",
+                "nature": "verbe",
+                "parties": [
+                  {
+                    "arabe": "بغي",
+                    "latin": "bghi",
+                    "role": "radical"
+                  },
+                  {
+                    "arabe": "ت",
+                    "latin": "t",
+                    "role": "suffixe"
+                  }
+                ],
+                "glose": "je veux",
+                "francais_indices": [
+                  1,
+                  2
+                ]
+              },
+              {
+                "arabe": "نريزيرڤي",
+                "latin": "nrizervi",
+                "mot_id": "b2-84-rizerva",
+                "nature": "verbe",
+                "glose": "réserver, avec « je »",
+                "francais_indices": [
+                  3
+                ]
+              },
+              {
+                "arabe": "واحد",
+                "latin": "wa7ed",
+                "mot_id": "a1-14-wa7ed",
+                "nature": "nombre",
+                "glose": "un",
+                "francais_indices": [
+                  4,
+                  5
+                ]
+              },
+              {
+                "arabe": "الخيمة",
+                "latin": "l5ima",
+                "mot_id": "a2-20-5ima",
+                "nature": "nom",
+                "parties": [
+                  {
+                    "arabe": "ال",
+                    "latin": "l",
+                    "role": "article"
+                  },
+                  {
+                    "arabe": "خيمة",
+                    "latin": "5ima",
+                    "role": "radical"
+                  }
+                ],
+                "glose": "la tente",
+                "francais_indices": [
+                  4,
+                  5
+                ]
+              }
+            ]
+          },
+          "suivant": "mot"
+        },
+        {
+          "phrase": {
+            "arabe": "سلام، أ الحاجة! بغيت الخيمة، نهار السبت.",
+            "latin": "salam, a l7ajja! bghit l5ima, nhar ssebt.",
+            "francais": "Bonjour, Hajja ! Je voudrais la tente, samedi.",
+            "audio": null,
+            "segments": [
+              {
+                "arabe": "سلام",
+                "latin": "salam",
+                "mot_id": "a1-01-salam",
+                "nature": "expression",
+                "glose": "salut",
+                "francais_indices": [
+                  0
+                ]
+              },
+              {
+                "arabe": "أ",
+                "latin": "a",
+                "mot_id": null,
+                "nature": "expression",
+                "glose": "ô, pour appeler",
+                "francais_indices": [
+                  1
+                ]
+              },
+              {
+                "arabe": "الحاجة",
+                "latin": "l7ajja",
+                "mot_id": "b1-48-l7ajj",
+                "nature": "nom",
+                "parties": [
+                  {
+                    "arabe": "ال",
+                    "latin": "l",
+                    "nature": "article",
+                    "role": "article"
+                  },
+                  {
+                    "arabe": "حاج",
+                    "latin": "7ajj",
+                    "role": "radical"
+                  },
+                  {
+                    "arabe": "ة",
+                    "latin": "a",
+                    "role": "suffixe"
+                  }
+                ],
+                "glose": "el-Hajja, titre",
+                "francais_indices": [
+                  1
+                ]
+              },
+              {
+                "arabe": "بغيت",
+                "latin": "bghit",
+                "mot_id": "a1-03-bgha",
+                "nature": "verbe",
+                "parties": [
+                  {
+                    "arabe": "بغي",
+                    "latin": "bghi",
+                    "role": "radical"
+                  },
+                  {
+                    "arabe": "ت",
+                    "latin": "t",
+                    "role": "suffixe"
+                  }
+                ],
+                "glose": "je veux",
+                "francais_indices": [
+                  2,
+                  3
+                ]
+              },
+              {
+                "arabe": "الخيمة",
+                "latin": "l5ima",
+                "mot_id": "a2-20-5ima",
+                "nature": "nom",
+                "parties": [
+                  {
+                    "arabe": "ال",
+                    "latin": "l",
+                    "role": "article"
+                  },
+                  {
+                    "arabe": "خيمة",
+                    "latin": "5ima",
+                    "role": "radical"
+                  }
+                ],
+                "glose": "la tente",
+                "francais_indices": [
+                  4,
+                  5
+                ]
+              },
+              {
+                "arabe": "نهار السبت",
+                "latin": "nhar ssebt",
+                "mot_id": "a1-06-sebt",
+                "nature": "expression",
+                "glose": "samedi",
+                "francais_indices": [
+                  6
+                ]
+              }
+            ]
+          },
+          "suivant": "date"
+        }
+      ],
+      "fin": null
+    },
+    {
+      "id": "mot",
+      "personnage": "L’Hajja",
+      "replique": {
+        "arabe": "شنو؟ « نريزيرڤي »؟ شنو هي هاد الكلمة، أ ولدي؟",
+        "latin": "chnou? « nrizervi »? chnou hiya had lkelma, a weldi?",
+        "francais": "Quoi ? « nrizervi » ? Qu’est-ce que c’est que ce mot, mon fils ?",
+        "audio": null,
+        "segments": [
+          {
+            "arabe": "شنو",
+            "latin": "chnou",
+            "mot_id": "a1-01-chnou",
+            "nature": "interrogatif",
+            "glose": "quoi",
+            "francais_indices": [
+              0
+            ]
+          },
+          {
+            "arabe": "نريزيرڤي",
+            "latin": "nrizervi",
+            "mot_id": "b2-84-rizerva",
+            "nature": "verbe",
+            "glose": "réserver, avec « je »",
+            "francais_indices": [
+              1
+            ]
+          },
+          {
+            "arabe": "شنو",
+            "latin": "chnou",
+            "mot_id": "a1-01-chnou",
+            "nature": "interrogatif",
+            "glose": "quoi",
+            "francais_indices": [
+              2,
+              3,
+              4
+            ]
+          },
+          {
+            "arabe": "هي",
+            "latin": "hiya",
+            "mot_id": "a1-01-hiya",
+            "nature": "pronom",
+            "glose": "elle",
+            "francais_indices": [
+              5,
+              6
+            ]
+          },
+          {
+            "arabe": "هاد",
+            "latin": "had",
+            "mot_id": null,
+            "nature": "pronom",
+            "glose": "ce, cette",
+            "francais_indices": [
+              7,
+              8
+            ]
+          },
+          {
+            "arabe": "الكلمة",
+            "latin": "lkelma",
+            "mot_id": "a2-29-kelma",
+            "nature": "nom",
+            "parties": [
+              {
+                "arabe": "ال",
+                "latin": "l",
+                "role": "article"
+              },
+              {
+                "arabe": "كلمة",
+                "latin": "kelma",
+                "role": "radical"
+              }
+            ],
+            "glose": "le mot",
+            "francais_indices": [
+              9
+            ]
+          },
+          {
+            "arabe": "أ",
+            "latin": "a",
+            "mot_id": null,
+            "nature": "expression",
+            "glose": "ô, pour appeler",
+            "francais_indices": [
+              10,
+              11
+            ]
+          },
+          {
+            "arabe": "ولدي",
+            "latin": "weldi",
+            "mot_id": "a1-02-weld",
+            "nature": "nom",
+            "parties": [
+              {
+                "arabe": "ولد",
+                "latin": "weld",
+                "role": "radical"
+              },
+              {
+                "arabe": "ي",
+                "latin": "i",
+                "nature": "pronom",
+                "role": "pronom"
+              }
+            ],
+            "glose": "mon fils",
+            "francais_indices": [
+              10,
+              11
+            ]
+          }
+        ]
+      },
+      "choix": [
+        {
+          "phrase": {
+            "arabe": "يعني: خلّي ليا واحد الخيمة، عافاك.",
+            "latin": "ya3ni: 5elli liya wa7ed l5ima, 3afak.",
+            "francais": "C’est-à-dire : gardez-moi une tente, s’il vous plaît.",
+            "audio": null,
+            "segments": [
+              {
+                "arabe": "يعني",
+                "latin": "ya3ni",
+                "mot_id": "b1-39-ya3ni",
+                "nature": "connecteur",
+                "glose": "c’est-à-dire, autrement dit",
+                "francais_indices": [
+                  0,
+                  1
+                ]
+              },
+              {
+                "arabe": "خلّي",
+                "latin": "5elli",
+                "mot_id": "a1-14-5elli",
+                "nature": "verbe",
+                "glose": "laisse",
+                "francais_indices": [
+                  2
+                ]
+              },
+              {
+                "arabe": "ليا",
+                "latin": "liya",
+                "mot_id": "a1-14-liya",
+                "nature": "preposition",
+                "parties": [
+                  {
+                    "arabe": "ل",
+                    "latin": "l",
+                    "nature": "preposition",
+                    "role": "preposition"
+                  },
+                  {
+                    "arabe": "يا",
+                    "latin": "iya",
+                    "nature": "pronom",
+                    "role": "pronom"
+                  }
+                ],
+                "glose": "à moi, me",
+                "francais_indices": [
+                  2
+                ]
+              },
+              {
+                "arabe": "واحد",
+                "latin": "wa7ed",
+                "mot_id": "a1-14-wa7ed",
+                "nature": "nombre",
+                "glose": "un",
+                "francais_indices": [
+                  3,
+                  4
+                ]
+              },
+              {
+                "arabe": "الخيمة",
+                "latin": "l5ima",
+                "mot_id": "a2-20-5ima",
+                "nature": "nom",
+                "parties": [
+                  {
+                    "arabe": "ال",
+                    "latin": "l",
+                    "role": "article"
+                  },
+                  {
+                    "arabe": "خيمة",
+                    "latin": "5ima",
+                    "role": "radical"
+                  }
+                ],
+                "glose": "la tente",
+                "francais_indices": [
+                  3,
+                  4
+                ]
+              },
+              {
+                "arabe": "عافاك",
+                "latin": "3afak",
+                "mot_id": "a1-03-3afak",
+                "nature": "expression",
+                "glose": "s’il te plaît",
+                "francais_indices": [
+                  5,
+                  6,
+                  7,
+                  8
+                ]
+              }
+            ]
+          },
+          "suivant": "date"
+        },
+        {
+          "phrase": {
+            "arabe": "ريزيرڤاسيون! ريزيرڤاسيون!",
+            "latin": "rizervasyoun! rizervasyoun!",
+            "francais": "Réservation ! Réservation !",
+            "audio": null,
+            "segments": [
+              {
+                "arabe": "ريزيرڤاسيون",
+                "latin": "rizervasyoun",
+                "mot_id": "b2-84-rizervasyoun",
+                "nature": "nom",
+                "glose": "une réservation",
+                "francais_indices": [
+                  0
+                ]
+              },
+              {
+                "arabe": "ريزيرڤاسيون",
+                "latin": "rizervasyoun",
+                "mot_id": "b2-84-rizervasyoun",
+                "nature": "nom",
+                "glose": "une réservation",
+                "francais_indices": [
+                  1
+                ]
+              }
+            ]
+          },
+          "suivant": "fache"
+        }
+      ],
+      "fin": null
+    },
+    {
+      "id": "fache",
+      "personnage": "L’Hajja",
+      "replique": {
+        "arabe": "ما تغوّتش! أنا كنهضر الدارجة، و نتا كتهضر الفرنساوية!",
+        "latin": "ma tghewwetch! ana kanhDer ddarija, w nta kathDer lfransawiya!",
+        "francais": "Ne crie pas ! Moi, je parle darija, et toi, tu parles français !",
+        "audio": null,
+        "segments": [
+          {
+            "arabe": "ما تغوّتش",
+            "latin": "ma tghewwetch",
+            "mot_id": "b1-38-kanghewwet",
+            "nature": "verbe",
+            "glose": "ne crie pas",
+            "francais_indices": [
+              0,
+              1,
+              2
+            ]
+          },
+          {
+            "arabe": "أنا",
+            "latin": "ana",
+            "mot_id": "a1-01-ana",
+            "nature": "pronom",
+            "glose": "moi, je",
+            "francais_indices": [
+              3
+            ]
+          },
+          {
+            "arabe": "كنهضر",
+            "latin": "kanhDer",
+            "mot_id": "a1-01-hder",
+            "nature": "verbe",
+            "parties": [
+              {
+                "arabe": "كن",
+                "latin": "kan",
+                "role": "prefixe"
+              },
+              {
+                "arabe": "هضر",
+                "latin": "hDer",
+                "role": "radical"
+              }
+            ],
+            "glose": "je parle",
+            "francais_indices": [
+              4,
+              5
+            ]
+          },
+          {
+            "arabe": "الدارجة",
+            "latin": "ddarija",
+            "mot_id": "a1-01-darija",
+            "nature": "nom",
+            "parties": [
+              {
+                "arabe": "ال",
+                "latin": "d",
+                "role": "article"
+              },
+              {
+                "arabe": "دارجة",
+                "latin": "darija",
+                "role": "radical"
+              }
+            ],
+            "glose": "la darija",
+            "francais_indices": [
+              6
+            ]
+          },
+          {
+            "arabe": "و",
+            "latin": "w",
+            "mot_id": "a1-01-w",
+            "nature": "connecteur",
+            "glose": "et",
+            "francais_indices": [
+              7
+            ]
+          },
+          {
+            "arabe": "نتا",
+            "latin": "nta",
+            "mot_id": "a1-01-nta",
+            "nature": "pronom",
+            "glose": "toi, à un homme",
+            "francais_indices": [
+              8
+            ]
+          },
+          {
+            "arabe": "كتهضر",
+            "latin": "kathDer",
+            "mot_id": "a1-01-hder",
+            "nature": "verbe",
+            "parties": [
+              {
+                "arabe": "كت",
+                "latin": "kat",
+                "role": "prefixe"
+              },
+              {
+                "arabe": "هضر",
+                "latin": "hDer",
+                "role": "radical"
+              }
+            ],
+            "glose": "tu parles",
+            "francais_indices": [
+              9,
+              10
+            ]
+          },
+          {
+            "arabe": "الفرنساوية",
+            "latin": "lfransawiya",
+            "mot_id": null,
+            "nature": "nom",
+            "glose": "le français",
+            "francais_indices": [
+              11
+            ]
+          }
+        ]
+      },
+      "choix": [
+        {
+          "phrase": {
+            "arabe": "سمحي ليا، أ الحاجة. بغيت غير الخيمة، نهار السبت.",
+            "latin": "sme7i liya, a l7ajja. bghit ghir l5ima, nhar ssebt.",
+            "francais": "Pardon, Hajja. Je voudrais seulement la tente, samedi.",
+            "audio": null,
+            "segments": [
+              {
+                "arabe": "سمحي ليا",
+                "latin": "sme7i liya",
+                "mot_id": null,
+                "nature": "expression",
+                "glose": "pardon, à une femme",
+                "francais_indices": [
+                  0
+                ]
+              },
+              {
+                "arabe": "أ",
+                "latin": "a",
+                "mot_id": null,
+                "nature": "expression",
+                "glose": "ô, pour appeler",
+                "francais_indices": [
+                  1
+                ]
+              },
+              {
+                "arabe": "الحاجة",
+                "latin": "l7ajja",
+                "mot_id": "b1-48-l7ajj",
+                "nature": "nom",
+                "parties": [
+                  {
+                    "arabe": "ال",
+                    "latin": "l",
+                    "nature": "article",
+                    "role": "article"
+                  },
+                  {
+                    "arabe": "حاج",
+                    "latin": "7ajj",
+                    "role": "radical"
+                  },
+                  {
+                    "arabe": "ة",
+                    "latin": "a",
+                    "role": "suffixe"
+                  }
+                ],
+                "glose": "el-Hajja, titre",
+                "francais_indices": [
+                  1
+                ]
+              },
+              {
+                "arabe": "بغيت",
+                "latin": "bghit",
+                "mot_id": "a1-03-bgha",
+                "nature": "verbe",
+                "parties": [
+                  {
+                    "arabe": "بغي",
+                    "latin": "bghi",
+                    "role": "radical"
+                  },
+                  {
+                    "arabe": "ت",
+                    "latin": "t",
+                    "role": "suffixe"
+                  }
+                ],
+                "glose": "je veux",
+                "francais_indices": [
+                  2,
+                  3
+                ]
+              },
+              {
+                "arabe": "غير",
+                "latin": "ghir",
+                "mot_id": "a1-04-ghir",
+                "nature": "adverbe",
+                "glose": "seulement",
+                "francais_indices": [
+                  4
+                ]
+              },
+              {
+                "arabe": "الخيمة",
+                "latin": "l5ima",
+                "mot_id": "a2-20-5ima",
+                "nature": "nom",
+                "parties": [
+                  {
+                    "arabe": "ال",
+                    "latin": "l",
+                    "role": "article"
+                  },
+                  {
+                    "arabe": "خيمة",
+                    "latin": "5ima",
+                    "role": "radical"
+                  }
+                ],
+                "glose": "la tente",
+                "francais_indices": [
+                  5,
+                  6
+                ]
+              },
+              {
+                "arabe": "نهار السبت",
+                "latin": "nhar ssebt",
+                "mot_id": "a1-06-sebt",
+                "nature": "expression",
+                "glose": "samedi",
+                "francais_indices": [
+                  7
+                ]
+              }
+            ]
+          },
+          "suivant": "date"
+        },
+        {
+          "phrase": {
+            "arabe": "واخا، بسلامة.",
+            "latin": "wa5a, bslama.",
+            "francais": "Bon, au revoir.",
+            "audio": null,
+            "segments": [
+              {
+                "arabe": "واخا",
+                "latin": "wa5a",
+                "mot_id": "a1-03-wa5a",
+                "nature": "expression",
+                "glose": "d’accord",
+                "francais_indices": [
+                  0
+                ]
+              },
+              {
+                "arabe": "بسلامة",
+                "latin": "bslama",
+                "mot_id": "a1-01-bslama",
+                "nature": "expression",
+                "glose": "au revoir",
+                "francais_indices": [
+                  1,
+                  2
+                ]
+              }
+            ]
+          },
+          "suivant": "fin-froid"
+        }
+      ],
+      "fin": null
+    },
+    {
+      "id": "date",
+      "personnage": "L’Hajja",
+      "replique": {
+        "arabe": "فهمت! نهار السبت. شحال نتوما؟",
+        "latin": "fhemt! nhar ssebt. ch7al ntouma?",
+        "francais": "J’ai compris ! Samedi. Combien êtes-vous ?",
+        "audio": null,
+        "segments": [
+          {
+            "arabe": "فهمت",
+            "latin": "fhemt",
+            "mot_id": "a2-29-fhem",
+            "nature": "verbe",
+            "parties": [
+              {
+                "arabe": "فهم",
+                "latin": "fhem",
+                "role": "radical"
+              },
+              {
+                "arabe": "ت",
+                "latin": "t",
+                "role": "suffixe"
+              }
+            ],
+            "glose": "j’ai compris",
+            "francais_indices": [
+              0,
+              1,
+              2
+            ]
+          },
+          {
+            "arabe": "نهار السبت",
+            "latin": "nhar ssebt",
+            "mot_id": "a1-06-sebt",
+            "nature": "expression",
+            "glose": "samedi",
+            "francais_indices": [
+              3
+            ]
+          },
+          {
+            "arabe": "شحال",
+            "latin": "ch7al",
+            "mot_id": "a1-03-ch7al",
+            "nature": "interrogatif",
+            "glose": "combien",
+            "francais_indices": [
+              4
+            ]
+          },
+          {
+            "arabe": "نتوما",
+            "latin": "ntouma",
+            "mot_id": null,
+            "nature": "pronom",
+            "glose": "vous",
+            "francais_indices": [
+              5
+            ]
+          }
+        ]
+      },
+      "choix": [
+        {
+          "phrase": {
+            "arabe": "حنا ب جوج.",
+            "latin": "7na b jouj.",
+            "francais": "Nous sommes deux.",
+            "audio": null,
+            "segments": [
+              {
+                "arabe": "حنا",
+                "latin": "7na",
+                "mot_id": null,
+                "nature": "pronom",
+                "glose": "nous",
+                "francais_indices": [
+                  0,
+                  1
+                ]
+              },
+              {
+                "arabe": "ب",
+                "latin": "b",
+                "mot_id": null,
+                "nature": "preposition",
+                "glose": "avec, de",
+                "francais_indices": [
+                  2
+                ]
+              },
+              {
+                "arabe": "جوج",
+                "latin": "jouj",
+                "mot_id": "a1-04-jouj",
+                "nature": "nombre",
+                "glose": "deux",
+                "francais_indices": [
+                  2
+                ]
+              }
+            ]
+          },
+          "suivant": "fin-ami"
+        },
+        {
+          "phrase": {
+            "arabe": "ربعة: جوج كبار و جوج دراري.",
+            "latin": "reb3a: jouj kbar w jouj drari.",
+            "francais": "Quatre : deux adultes et deux enfants.",
+            "audio": null,
+            "segments": [
+              {
+                "arabe": "ربعة",
+                "latin": "reb3a",
+                "mot_id": "a1-04-reb3a",
+                "nature": "nombre",
+                "glose": "quatre",
+                "francais_indices": [
+                  0
+                ]
+              },
+              {
+                "arabe": "جوج",
+                "latin": "jouj",
+                "mot_id": "a1-04-jouj",
+                "nature": "nombre",
+                "glose": "deux",
+                "francais_indices": [
+                  1
+                ]
+              },
+              {
+                "arabe": "كبار",
+                "latin": "kbar",
+                "mot_id": "a1-02-kbir",
+                "nature": "adjectif",
+                "glose": "grands",
+                "francais_indices": [
+                  2
+                ]
+              },
+              {
+                "arabe": "و",
+                "latin": "w",
+                "mot_id": "a1-01-w",
+                "nature": "connecteur",
+                "glose": "et",
+                "francais_indices": [
+                  3
+                ]
+              },
+              {
+                "arabe": "جوج",
+                "latin": "jouj",
+                "mot_id": "a1-04-jouj",
+                "nature": "nombre",
+                "glose": "deux",
+                "francais_indices": [
+                  4
+                ]
+              },
+              {
+                "arabe": "دراري",
+                "latin": "drari",
+                "mot_id": "a2-22-drari",
+                "nature": "nom",
+                "glose": "enfants, garçons",
+                "francais_indices": [
+                  5
+                ]
+              }
+            ]
+          },
+          "suivant": "fin-ami"
+        }
+      ],
+      "fin": null
+    },
+    {
+      "id": "fin-ami",
+      "personnage": "L’Hajja",
+      "replique": {
+        "arabe": "أوكي! ديجا كتبتها. و سورتو ما تتعطّلوش: كاين سكسو!",
+        "latin": "ouki! dija ktebtha. w sourtou ma tt3eTTlouch: kayn seksou!",
+        "francais": "Ok ! C’est déjà noté. Et surtout, ne soyez pas en retard : il y a du couscous !",
+        "audio": null,
+        "segments": [
+          {
+            "arabe": "أوكي",
+            "latin": "ouki",
+            "mot_id": "b2-84-ouki",
+            "nature": "expression",
+            "glose": "d’accord",
+            "francais_indices": [
+              0
+            ]
+          },
+          {
+            "arabe": "ديجا",
+            "latin": "dija",
+            "mot_id": "b2-84-dija",
+            "nature": "adverbe",
+            "glose": "déjà",
+            "francais_indices": [
+              1,
+              2,
+              3
+            ]
+          },
+          {
+            "arabe": "كتبتها",
+            "latin": "ktebtha",
+            "mot_id": "a2-28-kteb",
+            "nature": "verbe",
+            "parties": [
+              {
+                "latin": "ktebt",
+                "arabe": "كتبت",
+                "role": "radical"
+              },
+              {
+                "latin": "ha",
+                "arabe": "ها",
+                "role": "pronom",
+                "nature": "pronom"
+              }
+            ],
+            "glose": "je l’ai notée",
+            "francais_indices": [
+              4
+            ]
+          },
+          {
+            "arabe": "و",
+            "latin": "w",
+            "mot_id": "a1-01-w",
+            "nature": "connecteur",
+            "glose": "et",
+            "francais_indices": [
+              5
+            ]
+          },
+          {
+            "arabe": "سورتو",
+            "latin": "sourtou",
+            "mot_id": "b2-84-sourtou",
+            "nature": "adverbe",
+            "glose": "surtout",
+            "francais_indices": [
+              6
+            ]
+          },
+          {
+            "arabe": "ما تتعطّلوش",
+            "latin": "ma tt3eTTlouch",
+            "mot_id": null,
+            "nature": "verbe",
+            "glose": "ne soyez pas en retard",
+            "francais_indices": [
+              7,
+              8,
+              9,
+              10,
+              11
+            ]
+          },
+          {
+            "arabe": "كاين",
+            "latin": "kayn",
+            "mot_id": "a1-07-kayn",
+            "nature": "expression",
+            "glose": "il y a",
+            "francais_indices": [
+              12,
+              13,
+              14
+            ]
+          },
+          {
+            "arabe": "سكسو",
+            "latin": "seksou",
+            "mot_id": "a1-08-seksou",
+            "nature": "nom",
+            "glose": "couscous",
+            "francais_indices": [
+              15,
+              16
+            ]
+          }
+        ]
+      },
+      "choix": [],
+      "fin": {
+        "type": "reussie",
+        "explication": "Le mot français n’est pas passé, l’idée si. Et l’Hajja a gagné deux mots de plus que toi."
+      }
+    },
+    {
+      "id": "fin-froid",
+      "personnage": "L’Hajja",
+      "replique": {
+        "arabe": "بسلامة، أ ولدي.",
+        "latin": "bslama, a weldi.",
+        "francais": "Au revoir, mon fils.",
+        "audio": null,
+        "segments": [
+          {
+            "arabe": "بسلامة",
+            "latin": "bslama",
+            "mot_id": "a1-01-bslama",
+            "nature": "expression",
+            "glose": "au revoir",
+            "francais_indices": [
+              0,
+              1
+            ]
+          },
+          {
+            "arabe": "أ",
+            "latin": "a",
+            "mot_id": null,
+            "nature": "expression",
+            "glose": "ô, pour appeler",
+            "francais_indices": [
+              2,
+              3
+            ]
+          },
+          {
+            "arabe": "ولدي",
+            "latin": "weldi",
+            "mot_id": "a1-02-weld",
+            "nature": "nom",
+            "parties": [
+              {
+                "arabe": "ولد",
+                "latin": "weld",
+                "role": "radical"
+              },
+              {
+                "arabe": "ي",
+                "latin": "i",
+                "nature": "pronom",
+                "role": "pronom"
+              }
+            ],
+            "glose": "mon fils",
+            "francais_indices": [
+              2,
+              3
+            ]
+          }
+        ]
+      },
+      "choix": [],
+      "fin": {
+        "type": "maladroite",
+        "explication": "Répéter le même mot plus fort n’a jamais traduit personne. La prochaine fois : ya3ni, et une phrase toute simple."
+      }
+    }
+  ],
+  "source": {
+    "type": "modele",
+    "ref": null
+  },
+  "doute": null,
+  "review_status": "a_relire"
+}

@@ -1,0 +1,7004 @@
+[
+  {
+    "id": "b2-84-l1-ex1",
+    "type": "qcm",
+    "consigne": "Choisir la bonne traduction",
+    "explication": "3endi : j’ai ; jdid : nouveau.",
+    "cibles": [
+      {
+        "sorte": "mot",
+        "id": "b2-84-lprouji"
+      }
+    ],
+    "erreur_visee": "vocabulaire",
+    "source": {
+      "type": "modele",
+      "ref": null
+    },
+    "doute": null,
+    "review_status": "a_relire",
+    "phrase": {
+      "arabe": "عندي پروجي جديد.",
+      "latin": "3endi prouji jdid.",
+      "francais": "J’ai un nouveau projet.",
+      "audio": null,
+      "segments": [
+        {
+          "arabe": "عندي",
+          "latin": "3endi",
+          "mot_id": "a1-02-3endi",
+          "nature": "expression",
+          "parties": [
+            {
+              "arabe": "عند",
+              "latin": "3end",
+              "role": "radical"
+            },
+            {
+              "arabe": "ي",
+              "latin": "i",
+              "role": "pronom"
+            }
+          ],
+          "glose": "j’ai",
+          "francais_indices": [
+            0,
+            1
+          ]
+        },
+        {
+          "arabe": "پروجي",
+          "latin": "prouji",
+          "mot_id": "b2-84-lprouji",
+          "nature": "nom",
+          "glose": "un projet",
+          "francais_indices": [
+            4
+          ]
+        },
+        {
+          "arabe": "جديد",
+          "latin": "jdid",
+          "mot_id": "a1-07-jdid",
+          "nature": "adjectif",
+          "glose": "neuf, nouveau",
+          "francais_indices": [
+            2,
+            3
+          ]
+        }
+      ]
+    },
+    "choix": [
+      "J’ai un nouveau projet.",
+      "Mon projet est terminé.",
+      "Je cherche un nouveau travail."
+    ],
+    "bonne": 0
+  },
+  {
+    "id": "b2-84-l1-ex2",
+    "type": "trou",
+    "consigne": "Compléter : le projet",
+    "explication": "Il devait finir en mars. On n’a pas dit de quelle année.",
+    "cibles": [
+      {
+        "sorte": "mot",
+        "id": "b2-84-lprouji"
+      }
+    ],
+    "erreur_visee": "vocabulaire",
+    "source": {
+      "type": "modele",
+      "ref": null
+    },
+    "doute": null,
+    "review_status": "a_relire",
+    "phrase": {
+      "arabe": "هاد الپروجي كيستريسيني.",
+      "latin": "had lprouji kaystressini.",
+      "francais": "Ce projet me stresse.",
+      "audio": null,
+      "segments": [
+        {
+          "arabe": "هاد",
+          "latin": "had",
+          "mot_id": null,
+          "nature": "pronom",
+          "glose": "ce, cette",
+          "francais_indices": [
+            0
+          ]
+        },
+        {
+          "arabe": "الپروجي",
+          "latin": "lprouji",
+          "mot_id": "b2-84-lprouji",
+          "nature": "nom",
+          "glose": "le projet",
+          "francais_indices": [
+            1
+          ]
+        },
+        {
+          "arabe": "كيستريسيني",
+          "latin": "kaystressini",
+          "mot_id": "b2-84-stressa",
+          "nature": "verbe",
+          "parties": [
+            {
+              "latin": "kaystressi",
+              "arabe": "كيستريسي",
+              "role": "radical"
+            },
+            {
+              "latin": "ni",
+              "arabe": "ني",
+              "role": "pronom",
+              "nature": "pronom"
+            }
+          ],
+          "glose": "il me stresse",
+          "francais_indices": [
+            2,
+            3
+          ]
+        }
+      ]
+    },
+    "segment": 1,
+    "distracteurs": [
+      {
+        "arabe": "الفورما",
+        "latin": "lfourma"
+      },
+      {
+        "arabe": "الشاف",
+        "latin": "chchef"
+      }
+    ]
+  },
+  {
+    "id": "b2-84-l1-ex3",
+    "type": "transformation",
+    "consigne": "Même phrase, avec « mon projet »",
+    "explication": "Le nom d’abord, puis dyali.",
+    "cibles": [
+      {
+        "sorte": "notion",
+        "id": "notion-mot-emprunte"
+      }
+    ],
+    "erreur_visee": "ordre",
+    "source": {
+      "type": "modele",
+      "ref": null
+    },
+    "doute": null,
+    "review_status": "a_relire",
+    "depart": {
+      "arabe": "الپروجي جديد.",
+      "latin": "lprouji jdid.",
+      "francais": "Le projet est nouveau.",
+      "audio": null,
+      "segments": [
+        {
+          "arabe": "الپروجي",
+          "latin": "lprouji",
+          "mot_id": "b2-84-lprouji",
+          "nature": "nom",
+          "glose": "le projet",
+          "francais_indices": [
+            0,
+            1
+          ]
+        },
+        {
+          "arabe": "جديد",
+          "latin": "jdid",
+          "mot_id": "a1-07-jdid",
+          "nature": "adjectif",
+          "glose": "neuf, nouveau",
+          "francais_indices": [
+            2,
+            3
+          ]
+        }
+      ]
+    },
+    "reponses": [
+      {
+        "arabe": "الپروجي ديالي جديد.",
+        "latin": "lprouji dyali jdid.",
+        "francais": "Mon projet est nouveau.",
+        "audio": null,
+        "segments": [
+          {
+            "arabe": "الپروجي",
+            "latin": "lprouji",
+            "mot_id": "b2-84-lprouji",
+            "nature": "nom",
+            "glose": "le projet",
+            "francais_indices": [
+              1
+            ]
+          },
+          {
+            "arabe": "ديالي",
+            "latin": "dyali",
+            "mot_id": "a1-02-dyal",
+            "nature": "pronom",
+            "parties": [
+              {
+                "arabe": "ديال",
+                "latin": "dyal",
+                "role": "radical"
+              },
+              {
+                "arabe": "ي",
+                "latin": "i",
+                "role": "pronom"
+              }
+            ],
+            "glose": "à moi : mon, ma",
+            "francais_indices": [
+              0
+            ]
+          },
+          {
+            "arabe": "جديد",
+            "latin": "jdid",
+            "mot_id": "a1-07-jdid",
+            "nature": "adjectif",
+            "glose": "neuf, nouveau",
+            "francais_indices": [
+              2,
+              3
+            ]
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "b2-84-l1-ex4",
+    "type": "ordre",
+    "consigne": "Remettre les mots dans l’ordre",
+    "explication": "Ce, projet, à moi.",
+    "cibles": [
+      {
+        "sorte": "notion",
+        "id": "notion-mot-emprunte"
+      }
+    ],
+    "erreur_visee": "ordre",
+    "source": {
+      "type": "modele",
+      "ref": null
+    },
+    "doute": null,
+    "review_status": "a_relire",
+    "phrase": {
+      "arabe": "هاد الپروجي ديالي.",
+      "latin": "had lprouji dyali.",
+      "francais": "Ce projet est à moi.",
+      "audio": null,
+      "segments": [
+        {
+          "arabe": "هاد",
+          "latin": "had",
+          "mot_id": null,
+          "nature": "pronom",
+          "glose": "ce, cette",
+          "francais_indices": [
+            0
+          ]
+        },
+        {
+          "arabe": "الپروجي",
+          "latin": "lprouji",
+          "mot_id": "b2-84-lprouji",
+          "nature": "nom",
+          "glose": "le projet",
+          "francais_indices": [
+            1
+          ]
+        },
+        {
+          "arabe": "ديالي",
+          "latin": "dyali",
+          "mot_id": "a1-02-dyal",
+          "nature": "pronom",
+          "parties": [
+            {
+              "arabe": "ديال",
+              "latin": "dyal",
+              "role": "radical"
+            },
+            {
+              "arabe": "ي",
+              "latin": "i",
+              "role": "pronom"
+            }
+          ],
+          "glose": "à moi : mon, ma",
+          "francais_indices": [
+            2,
+            3,
+            4
+          ]
+        }
+      ]
+    },
+    "autres_ordres": []
+  },
+  {
+    "id": "b2-84-l1-ex5",
+    "type": "association",
+    "consigne": "Relier chaque mot à son sens",
+    "explication": "Lundi, neuf heures, salle de réunion.",
+    "cibles": [
+      {
+        "sorte": "mot",
+        "id": "b2-84-lprouji"
+      },
+      {
+        "sorte": "mot",
+        "id": "b2-84-chef"
+      },
+      {
+        "sorte": "mot",
+        "id": "b2-84-stres"
+      },
+      {
+        "sorte": "mot",
+        "id": "b2-84-ouki"
+      },
+      {
+        "sorte": "mot",
+        "id": "b2-84-dounk"
+      }
+    ],
+    "erreur_visee": "vocabulaire",
+    "source": {
+      "type": "modele",
+      "ref": null
+    },
+    "doute": null,
+    "review_status": "a_relire",
+    "paires": [
+      {
+        "mot_id": "b2-84-lprouji",
+        "francais": "projet"
+      },
+      {
+        "mot_id": "b2-84-chef",
+        "francais": "chef"
+      },
+      {
+        "mot_id": "b2-84-stres",
+        "francais": "stress"
+      },
+      {
+        "mot_id": "b2-84-ouki",
+        "francais": "d’accord"
+      },
+      {
+        "mot_id": "b2-84-dounk",
+        "francais": "donc"
+      }
+    ]
+  },
+  {
+    "id": "b2-84-l1-ex6",
+    "type": "trou",
+    "consigne": "Compléter : le stress",
+    "explication": "Il arrive sans rendez-vous, surtout le dimanche soir.",
+    "cibles": [
+      {
+        "sorte": "mot",
+        "id": "b2-84-stres"
+      }
+    ],
+    "erreur_visee": "vocabulaire",
+    "source": {
+      "type": "modele",
+      "ref": null
+    },
+    "doute": null,
+    "review_status": "a_relire",
+    "phrase": {
+      "arabe": "الپروجي جديد، و السترس قديم.",
+      "latin": "lprouji jdid, w sstres 9dim.",
+      "francais": "Le projet est nouveau, et le stress est ancien.",
+      "audio": null,
+      "segments": [
+        {
+          "arabe": "الپروجي",
+          "latin": "lprouji",
+          "mot_id": "b2-84-lprouji",
+          "nature": "nom",
+          "glose": "le projet",
+          "francais_indices": [
+            0,
+            1
+          ]
+        },
+        {
+          "arabe": "جديد",
+          "latin": "jdid",
+          "mot_id": "a1-07-jdid",
+          "nature": "adjectif",
+          "glose": "neuf, nouveau",
+          "francais_indices": [
+            2,
+            3
+          ]
+        },
+        {
+          "arabe": "و",
+          "latin": "w",
+          "mot_id": "a1-01-w",
+          "nature": "connecteur",
+          "glose": "et",
+          "francais_indices": [
+            4
+          ]
+        },
+        {
+          "arabe": "السترس",
+          "latin": "sstres",
+          "mot_id": "b2-84-stres",
+          "nature": "nom",
+          "glose": "le stress",
+          "francais_indices": [
+            5,
+            6
+          ]
+        },
+        {
+          "arabe": "قديم",
+          "latin": "9dim",
+          "mot_id": "a1-07-9dim",
+          "nature": "adjectif",
+          "glose": "vieux, ancien",
+          "francais_indices": [
+            7,
+            8
+          ]
+        }
+      ]
+    },
+    "segment": 3,
+    "distracteurs": [
+      {
+        "arabe": "الشاف",
+        "latin": "chchef"
+      },
+      {
+        "arabe": "أوكي",
+        "latin": "ouki"
+      }
+    ]
+  },
+  {
+    "id": "b2-84-l1-ex7",
+    "type": "trou",
+    "consigne": "Compléter : donc",
+    "explication": "Le mot qui réveille toute la table.",
+    "cibles": [
+      {
+        "sorte": "mot",
+        "id": "b2-84-dounk"
+      }
+    ],
+    "erreur_visee": "vocabulaire",
+    "source": {
+      "type": "modele",
+      "ref": null
+    },
+    "doute": null,
+    "review_status": "a_relire",
+    "phrase": {
+      "arabe": "دونك، نبداو دابا.",
+      "latin": "dounk, nebdaw daba.",
+      "francais": "Donc, nous commençons maintenant.",
+      "audio": null,
+      "segments": [
+        {
+          "arabe": "دونك",
+          "latin": "dounk",
+          "mot_id": "b2-84-dounk",
+          "nature": "connecteur",
+          "glose": "donc",
+          "francais_indices": [
+            0
+          ]
+        },
+        {
+          "arabe": "نبداو",
+          "latin": "nebdaw",
+          "mot_id": "a1-12-kanbda",
+          "nature": "verbe",
+          "parties": [
+            {
+              "arabe": "ن",
+              "latin": "ne",
+              "role": "prefixe"
+            },
+            {
+              "arabe": "بدا",
+              "latin": "bda",
+              "role": "radical"
+            },
+            {
+              "arabe": "و",
+              "latin": "w",
+              "role": "suffixe"
+            }
+          ],
+          "glose": "commencer, avec « nous »",
+          "francais_indices": [
+            1,
+            2
+          ]
+        },
+        {
+          "arabe": "دابا",
+          "latin": "daba",
+          "mot_id": "a1-02-daba",
+          "nature": "adverbe",
+          "glose": "maintenant",
+          "francais_indices": [
+            3
+          ]
+        }
+      ]
+    },
+    "segment": 0,
+    "distracteurs": [
+      {
+        "arabe": "الشاف",
+        "latin": "chchef"
+      },
+      {
+        "arabe": "الپروجي",
+        "latin": "lprouji"
+      }
+    ]
+  },
+  {
+    "id": "b2-84-l1-ex8",
+    "type": "saisie",
+    "consigne": "Écrire la phrase en darija",
+    "explication": "3endi, prouji, puis jdid.",
+    "cibles": [
+      {
+        "sorte": "mot",
+        "id": "b2-84-lprouji"
+      }
+    ],
+    "erreur_visee": "vocabulaire",
+    "source": {
+      "type": "modele",
+      "ref": null
+    },
+    "doute": null,
+    "review_status": "a_relire",
+    "enonce": "Le cahier est neuf, le café est chaud, et tu n’as encore rien raté. Annonce : « J’ai un nouveau projet. »",
+    "reponses": [
+      {
+        "arabe": "عندي پروجي جديد.",
+        "latin": "3endi prouji jdid.",
+        "francais": "J’ai un nouveau projet.",
+        "audio": null,
+        "segments": [
+          {
+            "arabe": "عندي",
+            "latin": "3endi",
+            "mot_id": "a1-02-3endi",
+            "nature": "expression",
+            "parties": [
+              {
+                "arabe": "عند",
+                "latin": "3end",
+                "role": "radical"
+              },
+              {
+                "arabe": "ي",
+                "latin": "i",
+                "role": "pronom"
+              }
+            ],
+            "glose": "j’ai",
+            "francais_indices": [
+              0,
+              1
+            ]
+          },
+          {
+            "arabe": "پروجي",
+            "latin": "prouji",
+            "mot_id": "b2-84-lprouji",
+            "nature": "nom",
+            "glose": "un projet",
+            "francais_indices": [
+              4
+            ]
+          },
+          {
+            "arabe": "جديد",
+            "latin": "jdid",
+            "mot_id": "a1-07-jdid",
+            "nature": "adjectif",
+            "glose": "neuf, nouveau",
+            "francais_indices": [
+              2,
+              3
+            ]
+          }
+        ]
+      },
+      {
+        "arabe": "عندي واحد الپروجي جديد.",
+        "latin": "3endi wa7ed lprouji jdid.",
+        "francais": "J’ai un nouveau projet.",
+        "audio": null,
+        "segments": [
+          {
+            "arabe": "عندي",
+            "latin": "3endi",
+            "mot_id": "a1-02-3endi",
+            "nature": "expression",
+            "parties": [
+              {
+                "arabe": "عند",
+                "latin": "3end",
+                "role": "radical"
+              },
+              {
+                "arabe": "ي",
+                "latin": "i",
+                "role": "pronom"
+              }
+            ],
+            "glose": "j’ai",
+            "francais_indices": [
+              0,
+              1
+            ]
+          },
+          {
+            "arabe": "واحد",
+            "latin": "wa7ed",
+            "mot_id": "a1-14-wa7ed",
+            "nature": "nombre",
+            "glose": "un",
+            "francais_indices": [
+              2
+            ]
+          },
+          {
+            "arabe": "الپروجي",
+            "latin": "lprouji",
+            "mot_id": "b2-84-lprouji",
+            "nature": "nom",
+            "glose": "le projet",
+            "francais_indices": [
+              4
+            ]
+          },
+          {
+            "arabe": "جديد",
+            "latin": "jdid",
+            "mot_id": "a1-07-jdid",
+            "nature": "adjectif",
+            "glose": "neuf, nouveau",
+            "francais_indices": [
+              3
+            ]
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "b2-84-l1-ex9",
+    "type": "saisie",
+    "consigne": "Écrire la phrase en darija",
+    "explication": "wa5a ou ouki, puis a chef.",
+    "cibles": [
+      {
+        "sorte": "mot",
+        "id": "b2-84-chef"
+      }
+    ],
+    "erreur_visee": "vocabulaire",
+    "source": {
+      "type": "modele",
+      "ref": null
+    },
+    "doute": null,
+    "review_status": "a_relire",
+    "enonce": "Ta cheffe d’équipe veut le rapport avant midi. Il est onze heures cinquante. Réponds : « D’accord, chef ! »",
+    "reponses": [
+      {
+        "arabe": "واخا، أ شاف!",
+        "latin": "wa5a, a chef!",
+        "francais": "D’accord, chef !",
+        "audio": "b2-84/ecoute-6.mp3",
+        "segments": [
+          {
+            "arabe": "واخا",
+            "latin": "wa5a",
+            "mot_id": "a1-03-wa5a",
+            "nature": "expression",
+            "glose": "d’accord",
+            "francais_indices": [
+              0,
+              1
+            ]
+          },
+          {
+            "arabe": "أ",
+            "latin": "a",
+            "mot_id": null,
+            "nature": "expression",
+            "glose": "ô, pour appeler",
+            "francais_indices": [
+              2
+            ]
+          },
+          {
+            "arabe": "شاف",
+            "latin": "chef",
+            "mot_id": "b2-84-chef",
+            "nature": "nom",
+            "glose": "chef",
+            "francais_indices": [
+              2
+            ]
+          }
+        ]
+      },
+      {
+        "arabe": "أوكي، أ شاف!",
+        "latin": "ouki, a chef!",
+        "francais": "D’accord, chef !",
+        "audio": null,
+        "segments": [
+          {
+            "arabe": "أوكي",
+            "latin": "ouki",
+            "mot_id": "b2-84-ouki",
+            "nature": "expression",
+            "glose": "d’accord",
+            "francais_indices": [
+              0,
+              1
+            ]
+          },
+          {
+            "arabe": "أ",
+            "latin": "a",
+            "mot_id": null,
+            "nature": "expression",
+            "glose": "ô, pour appeler",
+            "francais_indices": [
+              2
+            ]
+          },
+          {
+            "arabe": "شاف",
+            "latin": "chef",
+            "mot_id": "b2-84-chef",
+            "nature": "nom",
+            "glose": "chef",
+            "francais_indices": [
+              2
+            ]
+          }
+        ]
+      },
+      {
+        "arabe": "واخا أ شاف!",
+        "latin": "wa5a a chef!",
+        "francais": "D’accord, chef !",
+        "audio": "b2-84/ecoute-6.mp3",
+        "segments": [
+          {
+            "arabe": "واخا",
+            "latin": "wa5a",
+            "mot_id": "a1-03-wa5a",
+            "nature": "expression",
+            "glose": "d’accord",
+            "francais_indices": [
+              0,
+              1
+            ]
+          },
+          {
+            "arabe": "أ",
+            "latin": "a",
+            "mot_id": null,
+            "nature": "expression",
+            "glose": "ô, pour appeler",
+            "francais_indices": [
+              2
+            ]
+          },
+          {
+            "arabe": "شاف",
+            "latin": "chef",
+            "mot_id": "b2-84-chef",
+            "nature": "nom",
+            "glose": "chef",
+            "francais_indices": [
+              2
+            ]
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "b2-84-l1-ex10",
+    "type": "replique",
+    "consigne": "Choisir la bonne réponse",
+    "explication": "Accepter une heure, entre collègues.",
+    "cibles": [
+      {
+        "sorte": "mot",
+        "id": "b2-84-ouki"
+      }
+    ],
+    "erreur_visee": "vocabulaire",
+    "source": {
+      "type": "modele",
+      "ref": null
+    },
+    "doute": null,
+    "review_status": "a_relire",
+    "contexte": "Salma écrit au groupe : « ljtima3 ghedda m3a ttes3oud. Safi? » Tout le monde attend ta réponse.",
+    "choix": [
+      {
+        "phrase": {
+          "arabe": "أوكي، غدا مع التسعود.",
+          "latin": "ouki, ghedda m3a ttes3oud.",
+          "francais": "Ok, demain à neuf heures.",
+          "audio": null,
+          "segments": [
+            {
+              "arabe": "أوكي",
+              "latin": "ouki",
+              "mot_id": "b2-84-ouki",
+              "nature": "expression",
+              "glose": "d’accord",
+              "francais_indices": [
+                0
+              ]
+            },
+            {
+              "arabe": "غدا",
+              "latin": "ghedda",
+              "mot_id": "a1-06-ghedda",
+              "nature": "adverbe",
+              "glose": "demain",
+              "francais_indices": [
+                1
+              ]
+            },
+            {
+              "arabe": "مع",
+              "latin": "m3a",
+              "mot_id": "a1-02-m3a",
+              "nature": "preposition",
+              "glose": "avec",
+              "francais_indices": [
+                2
+              ]
+            },
+            {
+              "arabe": "التسعود",
+              "latin": "ttes3oud",
+              "mot_id": "a1-04-tes3oud",
+              "nature": "nombre",
+              "parties": [
+                {
+                  "arabe": "ال",
+                  "latin": "t",
+                  "role": "article"
+                },
+                {
+                  "arabe": "تسعود",
+                  "latin": "tes3oud",
+                  "role": "radical"
+                }
+              ],
+              "glose": "neuf heures",
+              "francais_indices": [
+                3,
+                4
+              ]
+            }
+          ]
+        },
+        "correcte": true,
+        "explication": "Oui. Court, clair, et l’heure est confirmée."
+      },
+      {
+        "phrase": {
+          "arabe": "السترس قديم.",
+          "latin": "sstres 9dim.",
+          "francais": "Le stress est ancien.",
+          "audio": null,
+          "segments": [
+            {
+              "arabe": "السترس",
+              "latin": "sstres",
+              "mot_id": "b2-84-stres",
+              "nature": "nom",
+              "glose": "le stress",
+              "francais_indices": [
+                0,
+                1
+              ]
+            },
+            {
+              "arabe": "قديم",
+              "latin": "9dim",
+              "mot_id": "a1-07-9dim",
+              "nature": "adjectif",
+              "glose": "vieux, ancien",
+              "francais_indices": [
+                2,
+                3
+              ]
+            }
+          ]
+        },
+        "correcte": false,
+        "explication": "Sans doute. Mais viens-tu à neuf heures ?"
+      },
+      {
+        "phrase": {
+          "arabe": "هاد الپروجي ديالي.",
+          "latin": "had lprouji dyali.",
+          "francais": "Ce projet est à moi.",
+          "audio": null,
+          "segments": [
+            {
+              "arabe": "هاد",
+              "latin": "had",
+              "mot_id": null,
+              "nature": "pronom",
+              "glose": "ce, cette",
+              "francais_indices": [
+                0
+              ]
+            },
+            {
+              "arabe": "الپروجي",
+              "latin": "lprouji",
+              "mot_id": "b2-84-lprouji",
+              "nature": "nom",
+              "glose": "le projet",
+              "francais_indices": [
+                1
+              ]
+            },
+            {
+              "arabe": "ديالي",
+              "latin": "dyali",
+              "mot_id": "a1-02-dyal",
+              "nature": "pronom",
+              "parties": [
+                {
+                  "arabe": "ديال",
+                  "latin": "dyal",
+                  "role": "radical"
+                },
+                {
+                  "arabe": "ي",
+                  "latin": "i",
+                  "role": "pronom"
+                }
+              ],
+              "glose": "à moi : mon, ma",
+              "francais_indices": [
+                2,
+                3,
+                4
+              ]
+            }
+          ]
+        },
+        "correcte": false,
+        "explication": "Personne ne te le prend. On demandait l’heure."
+      }
+    ]
+  },
+  {
+    "id": "b2-84-l1-ex11",
+    "type": "saisie",
+    "consigne": "Répondre en darija",
+    "explication": "fiha, bezzaf, d, puis sstres.",
+    "cibles": [
+      {
+        "sorte": "mot",
+        "id": "b2-84-stres"
+      }
+    ],
+    "erreur_visee": "vocabulaire",
+    "source": {
+      "type": "modele",
+      "ref": null
+    },
+    "doute": null,
+    "review_status": "a_relire",
+    "enonce": "On te demande : « kif had l5edma? » Réponds : « Il y a beaucoup de stress. »",
+    "reponses": [
+      {
+        "arabe": "فيها بزاف د السترس.",
+        "latin": "fiha bezzaf d sstres.",
+        "francais": "Il y a beaucoup de stress.",
+        "audio": null,
+        "segments": [
+          {
+            "arabe": "فيها",
+            "latin": "fiha",
+            "mot_id": "a2-22-fih",
+            "nature": "preposition",
+            "parties": [
+              {
+                "arabe": "في",
+                "latin": "fi",
+                "nature": "preposition",
+                "role": "radical"
+              },
+              {
+                "arabe": "ها",
+                "latin": "ha",
+                "nature": "pronom",
+                "role": "pronom"
+              }
+            ],
+            "glose": "dedans ; dans elle",
+            "francais_indices": [
+              0,
+              1,
+              2
+            ]
+          },
+          {
+            "arabe": "بزاف",
+            "latin": "bezzaf",
+            "mot_id": "a1-03-bezzaf",
+            "nature": "adverbe",
+            "glose": "beaucoup, très",
+            "francais_indices": [
+              3
+            ]
+          },
+          {
+            "arabe": "د",
+            "latin": "d",
+            "mot_id": "a1-02-dyal",
+            "nature": "preposition",
+            "glose": "de : forme courte de dyal",
+            "francais_indices": [
+              4
+            ]
+          },
+          {
+            "arabe": "السترس",
+            "latin": "sstres",
+            "mot_id": "b2-84-stres",
+            "nature": "nom",
+            "glose": "le stress",
+            "francais_indices": [
+              5
+            ]
+          }
+        ]
+      },
+      {
+        "arabe": "فيها بزاف ديال السترس.",
+        "latin": "fiha bezzaf dyal sstres.",
+        "francais": "Il y a beaucoup de stress.",
+        "audio": null,
+        "segments": [
+          {
+            "arabe": "فيها",
+            "latin": "fiha",
+            "mot_id": "a2-22-fih",
+            "nature": "preposition",
+            "parties": [
+              {
+                "arabe": "في",
+                "latin": "fi",
+                "nature": "preposition",
+                "role": "radical"
+              },
+              {
+                "arabe": "ها",
+                "latin": "ha",
+                "nature": "pronom",
+                "role": "pronom"
+              }
+            ],
+            "glose": "dedans ; dans elle",
+            "francais_indices": [
+              0,
+              1,
+              2
+            ]
+          },
+          {
+            "arabe": "بزاف",
+            "latin": "bezzaf",
+            "mot_id": "a1-03-bezzaf",
+            "nature": "adverbe",
+            "glose": "beaucoup, très",
+            "francais_indices": [
+              3
+            ]
+          },
+          {
+            "arabe": "ديال",
+            "latin": "dyal",
+            "mot_id": "a1-02-dyal",
+            "nature": "preposition",
+            "glose": "de",
+            "francais_indices": [
+              4
+            ]
+          },
+          {
+            "arabe": "السترس",
+            "latin": "sstres",
+            "mot_id": "b2-84-stres",
+            "nature": "nom",
+            "glose": "le stress",
+            "francais_indices": [
+              5
+            ]
+          }
+        ]
+      },
+      {
+        "arabe": "كاين بزاف د السترس.",
+        "latin": "kayn bezzaf d sstres.",
+        "francais": "Il y a beaucoup de stress.",
+        "audio": null,
+        "segments": [
+          {
+            "arabe": "كاين",
+            "latin": "kayn",
+            "mot_id": "a1-07-kayn",
+            "nature": "expression",
+            "glose": "il y a",
+            "francais_indices": [
+              0,
+              1,
+              2
+            ]
+          },
+          {
+            "arabe": "بزاف",
+            "latin": "bezzaf",
+            "mot_id": "a1-03-bezzaf",
+            "nature": "adverbe",
+            "glose": "beaucoup, très",
+            "francais_indices": [
+              3
+            ]
+          },
+          {
+            "arabe": "د",
+            "latin": "d",
+            "mot_id": "a1-02-dyal",
+            "nature": "preposition",
+            "glose": "de : forme courte de dyal",
+            "francais_indices": [
+              4
+            ]
+          },
+          {
+            "arabe": "السترس",
+            "latin": "sstres",
+            "mot_id": "b2-84-stres",
+            "nature": "nom",
+            "glose": "le stress",
+            "francais_indices": [
+              5
+            ]
+          }
+        ]
+      },
+      {
+        "arabe": "فيها السترس بزاف.",
+        "latin": "fiha sstres bezzaf.",
+        "francais": "Il y a beaucoup de stress.",
+        "audio": null,
+        "segments": [
+          {
+            "arabe": "فيها",
+            "latin": "fiha",
+            "mot_id": "a2-22-fih",
+            "nature": "preposition",
+            "parties": [
+              {
+                "arabe": "في",
+                "latin": "fi",
+                "nature": "preposition",
+                "role": "radical"
+              },
+              {
+                "arabe": "ها",
+                "latin": "ha",
+                "nature": "pronom",
+                "role": "pronom"
+              }
+            ],
+            "glose": "dedans ; dans elle",
+            "francais_indices": [
+              0,
+              1,
+              2
+            ]
+          },
+          {
+            "arabe": "السترس",
+            "latin": "sstres",
+            "mot_id": "b2-84-stres",
+            "nature": "nom",
+            "glose": "le stress",
+            "francais_indices": [
+              4,
+              5
+            ]
+          },
+          {
+            "arabe": "بزاف",
+            "latin": "bezzaf",
+            "mot_id": "a1-03-bezzaf",
+            "nature": "adverbe",
+            "glose": "beaucoup, très",
+            "francais_indices": [
+              3
+            ]
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "b2-84-l2-ex1",
+    "type": "qcm",
+    "consigne": "Choisir la bonne traduction",
+    "explication": "wejjedt : j’ai préparé.",
+    "cibles": [
+      {
+        "sorte": "mot",
+        "id": "b2-84-prizantasyoun"
+      }
+    ],
+    "erreur_visee": "vocabulaire",
+    "source": {
+      "type": "modele",
+      "ref": null
+    },
+    "doute": null,
+    "review_status": "a_relire",
+    "phrase": {
+      "arabe": "وجّدت الپريزانطاسيون.",
+      "latin": "wejjedt lprizantasyoun.",
+      "francais": "J’ai préparé la présentation.",
+      "audio": null,
+      "segments": [
+        {
+          "arabe": "وجّدت",
+          "latin": "wejjedt",
+          "mot_id": "a2-20-wejjed",
+          "nature": "verbe",
+          "parties": [
+            {
+              "arabe": "وجّد",
+              "latin": "wejjed",
+              "role": "radical"
+            },
+            {
+              "arabe": "ت",
+              "latin": "t",
+              "role": "suffixe"
+            }
+          ],
+          "glose": "j’ai préparé",
+          "francais_indices": [
+            0,
+            1,
+            2
+          ]
+        },
+        {
+          "arabe": "الپريزانطاسيون",
+          "latin": "lprizantasyoun",
+          "mot_id": "b2-84-prizantasyoun",
+          "nature": "nom",
+          "glose": "la présentation",
+          "francais_indices": [
+            3,
+            4
+          ]
+        }
+      ]
+    },
+    "choix": [
+      "Je déteste les présentations.",
+      "J’ai préparé la présentation.",
+      "La présentation est annulée."
+    ],
+    "bonne": 1
+  },
+  {
+    "id": "b2-84-l2-ex2",
+    "type": "trou",
+    "consigne": "Compléter : déjà",
+    "explication": "Ta tante s’avance avec le plat. Trop tard, ou presque.",
+    "cibles": [
+      {
+        "sorte": "mot",
+        "id": "b2-84-dija"
+      }
+    ],
+    "erreur_visee": "vocabulaire",
+    "source": {
+      "type": "modele",
+      "ref": null
+    },
+    "doute": null,
+    "review_status": "a_relire",
+    "phrase": {
+      "arabe": "ديجا كليت، شكرا.",
+      "latin": "dija klit, choukran.",
+      "francais": "J’ai déjà mangé, merci.",
+      "audio": null,
+      "segments": [
+        {
+          "arabe": "ديجا",
+          "latin": "dija",
+          "mot_id": "b2-84-dija",
+          "nature": "adverbe",
+          "glose": "déjà",
+          "francais_indices": [
+            2
+          ]
+        },
+        {
+          "arabe": "كليت",
+          "latin": "klit",
+          "mot_id": "a1-04-kla",
+          "nature": "verbe",
+          "glose": "j’ai mangé",
+          "francais_indices": [
+            0,
+            1,
+            3
+          ]
+        },
+        {
+          "arabe": "شكرا",
+          "latin": "choukran",
+          "mot_id": "a1-01-choukran",
+          "nature": "expression",
+          "glose": "merci",
+          "francais_indices": [
+            4
+          ]
+        }
+      ]
+    },
+    "segment": 0,
+    "distracteurs": [
+      {
+        "arabe": "سلايد",
+        "latin": "slayd"
+      },
+      {
+        "arabe": "الپريزانطاسيون",
+        "latin": "lprizantasyoun"
+      }
+    ]
+  },
+  {
+    "id": "b2-84-l2-ex3",
+    "type": "conjugaison",
+    "consigne": "Conjuguer « stresser » au présent, avec « je »",
+    "explication": "kan- au début, et -i à la fin.",
+    "cibles": [
+      {
+        "sorte": "conjugaison",
+        "id": "b2-84-stressa",
+        "temps": "present"
+      }
+    ],
+    "erreur_visee": "temps",
+    "source": {
+      "type": "modele",
+      "ref": null
+    },
+    "doute": null,
+    "review_status": "a_relire",
+    "verbe_id": "b2-84-stressa",
+    "temps": "present",
+    "personne": "1s",
+    "polarite": "affirmatif",
+    "phrase": {
+      "arabe": "كنستريسي قبل الاجتماع.",
+      "latin": "kanstressi 9bel ljtima3.",
+      "francais": "Je stresse avant la réunion.",
+      "audio": null,
+      "segments": [
+        {
+          "arabe": "كنستريسي",
+          "latin": "kanstressi",
+          "mot_id": "b2-84-stressa",
+          "nature": "verbe",
+          "glose": "je stresse",
+          "francais_indices": [
+            0,
+            1
+          ]
+        },
+        {
+          "arabe": "قبل",
+          "latin": "9bel",
+          "mot_id": "a1-12-9bel",
+          "nature": "preposition",
+          "glose": "avant",
+          "francais_indices": [
+            2
+          ]
+        },
+        {
+          "arabe": "الاجتماع",
+          "latin": "ljtima3",
+          "mot_id": "a2-28-jtima3",
+          "nature": "nom",
+          "parties": [
+            {
+              "arabe": "ال",
+              "latin": "l",
+              "nature": "article",
+              "role": "article"
+            },
+            {
+              "arabe": "اجتماع",
+              "latin": "jtima3",
+              "role": "radical"
+            }
+          ],
+          "glose": "la réunion",
+          "francais_indices": [
+            3,
+            4
+          ]
+        }
+      ]
+    }
+  },
+  {
+    "id": "b2-84-l2-ex4",
+    "type": "ordre",
+    "consigne": "Remettre les mots dans l’ordre",
+    "explication": "déjà vient en tête, puis le verbe, puis la chose.",
+    "cibles": [
+      {
+        "sorte": "mot",
+        "id": "b2-84-dija"
+      }
+    ],
+    "erreur_visee": "ordre",
+    "source": {
+      "type": "modele",
+      "ref": null
+    },
+    "doute": null,
+    "review_status": "a_relire",
+    "phrase": {
+      "arabe": "ديجا وجّدت الپريزانطاسيون.",
+      "latin": "dija wejjedt lprizantasyoun.",
+      "francais": "J’ai déjà préparé la présentation.",
+      "audio": null,
+      "segments": [
+        {
+          "arabe": "ديجا",
+          "latin": "dija",
+          "mot_id": "b2-84-dija",
+          "nature": "adverbe",
+          "glose": "déjà",
+          "francais_indices": [
+            2
+          ]
+        },
+        {
+          "arabe": "وجّدت",
+          "latin": "wejjedt",
+          "mot_id": "a2-20-wejjed",
+          "nature": "verbe",
+          "parties": [
+            {
+              "arabe": "وجّد",
+              "latin": "wejjed",
+              "role": "radical"
+            },
+            {
+              "arabe": "ت",
+              "latin": "t",
+              "role": "suffixe"
+            }
+          ],
+          "glose": "j’ai préparé",
+          "francais_indices": [
+            0,
+            1,
+            3
+          ]
+        },
+        {
+          "arabe": "الپريزانطاسيون",
+          "latin": "lprizantasyoun",
+          "mot_id": "b2-84-prizantasyoun",
+          "nature": "nom",
+          "glose": "la présentation",
+          "francais_indices": [
+            4,
+            5
+          ]
+        }
+      ]
+    },
+    "autres_ordres": [
+      [
+        1,
+        0,
+        2
+      ],
+      [
+        1,
+        2,
+        0
+      ]
+    ]
+  },
+  {
+    "id": "b2-84-l2-ex5",
+    "type": "association",
+    "consigne": "Relier chaque mot à son sens",
+    "explication": "Trente diapositives. Dont une utile.",
+    "cibles": [
+      {
+        "sorte": "mot",
+        "id": "b2-84-prizantasyoun"
+      },
+      {
+        "sorte": "mot",
+        "id": "b2-84-slayd"
+      },
+      {
+        "sorte": "mot",
+        "id": "b2-84-dija"
+      },
+      {
+        "sorte": "mot",
+        "id": "b2-84-stres"
+      },
+      {
+        "sorte": "mot",
+        "id": "b2-84-lprouji"
+      }
+    ],
+    "erreur_visee": "vocabulaire",
+    "source": {
+      "type": "modele",
+      "ref": null
+    },
+    "doute": null,
+    "review_status": "a_relire",
+    "paires": [
+      {
+        "mot_id": "b2-84-prizantasyoun",
+        "francais": "présentation"
+      },
+      {
+        "mot_id": "b2-84-slayd",
+        "francais": "diapositive"
+      },
+      {
+        "mot_id": "b2-84-dija",
+        "francais": "déjà"
+      },
+      {
+        "mot_id": "b2-84-stres",
+        "francais": "stress"
+      },
+      {
+        "mot_id": "b2-84-lprouji",
+        "francais": "projet"
+      }
+    ]
+  },
+  {
+    "id": "b2-84-l2-ex6",
+    "type": "trou",
+    "consigne": "Compléter : les diapositives",
+    "explication": "La douzième contient une photo de chat. Personne ne sait pourquoi.",
+    "cibles": [
+      {
+        "sorte": "mot",
+        "id": "b2-84-slayd"
+      }
+    ],
+    "erreur_visee": "vocabulaire",
+    "source": {
+      "type": "modele",
+      "ref": null
+    },
+    "doute": null,
+    "review_status": "a_relire",
+    "phrase": {
+      "arabe": "شكون اللي وجّد السلايد؟",
+      "latin": "chkoun lli wejjed sslayd?",
+      "francais": "Qui a préparé les diapositives ?",
+      "audio": null,
+      "segments": [
+        {
+          "arabe": "شكون",
+          "latin": "chkoun",
+          "mot_id": "a1-01-chkoun",
+          "nature": "interrogatif",
+          "glose": "qui",
+          "francais_indices": [
+            0
+          ]
+        },
+        {
+          "arabe": "اللي",
+          "latin": "lli",
+          "mot_id": null,
+          "nature": "connecteur",
+          "glose": "qui, que",
+          "francais_indices": [
+            1,
+            2
+          ]
+        },
+        {
+          "arabe": "وجّد",
+          "latin": "wejjed",
+          "mot_id": "a2-20-wejjed",
+          "nature": "verbe",
+          "parties": [
+            {
+              "arabe": "وجّد",
+              "latin": "wejjed",
+              "role": "radical"
+            }
+          ],
+          "glose": "préparer, ordre",
+          "francais_indices": [
+            1,
+            2
+          ]
+        },
+        {
+          "arabe": "السلايد",
+          "latin": "sslayd",
+          "mot_id": "b2-84-slayd",
+          "nature": "nom",
+          "glose": "la diapositive",
+          "francais_indices": [
+            3,
+            4
+          ]
+        }
+      ]
+    },
+    "segment": 3,
+    "distracteurs": [
+      {
+        "arabe": "السترس",
+        "latin": "sstres"
+      },
+      {
+        "arabe": "ديجا",
+        "latin": "dija"
+      }
+    ]
+  },
+  {
+    "id": "b2-84-l2-ex7",
+    "type": "transformation",
+    "consigne": "Même phrase, au passé",
+    "explication": "Au passé, avec « je », la fin est -it.",
+    "cibles": [
+      {
+        "sorte": "mot",
+        "id": "b2-84-stressa"
+      }
+    ],
+    "erreur_visee": "temps",
+    "source": {
+      "type": "modele",
+      "ref": null
+    },
+    "doute": null,
+    "review_status": "a_relire",
+    "depart": {
+      "arabe": "كنستريسي بزاف.",
+      "latin": "kanstressi bezzaf.",
+      "francais": "Je stresse beaucoup.",
+      "audio": null,
+      "segments": [
+        {
+          "arabe": "كنستريسي",
+          "latin": "kanstressi",
+          "mot_id": "b2-84-stressa",
+          "nature": "verbe",
+          "glose": "je stresse",
+          "francais_indices": [
+            0,
+            1
+          ]
+        },
+        {
+          "arabe": "بزاف",
+          "latin": "bezzaf",
+          "mot_id": "a1-03-bezzaf",
+          "nature": "adverbe",
+          "glose": "beaucoup, très",
+          "francais_indices": [
+            2
+          ]
+        }
+      ]
+    },
+    "reponses": [
+      {
+        "arabe": "ستريسيت بزاف.",
+        "latin": "stressit bezzaf.",
+        "francais": "J’ai stressé beaucoup.",
+        "audio": null,
+        "segments": [
+          {
+            "arabe": "ستريسيت",
+            "latin": "stressit",
+            "mot_id": "b2-84-stressa",
+            "nature": "verbe",
+            "glose": "j’ai stressé",
+            "francais_indices": [
+              0,
+              1,
+              2
+            ]
+          },
+          {
+            "arabe": "بزاف",
+            "latin": "bezzaf",
+            "mot_id": "a1-03-bezzaf",
+            "nature": "adverbe",
+            "glose": "beaucoup, très",
+            "francais_indices": [
+              3
+            ]
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "b2-84-l2-ex8",
+    "type": "saisie",
+    "consigne": "Écrire la phrase en darija",
+    "explication": "dija, klit, puis choukran.",
+    "cibles": [
+      {
+        "sorte": "mot",
+        "id": "b2-84-dija"
+      }
+    ],
+    "erreur_visee": "vocabulaire",
+    "source": {
+      "type": "modele",
+      "ref": null
+    },
+    "doute": null,
+    "review_status": "a_relire",
+    "enonce": "Troisième maison, troisième couscous. La cuillère s’approche. Tente ta chance : « J’ai déjà mangé, merci. »",
+    "reponses": [
+      {
+        "arabe": "ديجا كليت، شكرا.",
+        "latin": "dija klit, choukran.",
+        "francais": "J’ai déjà mangé, merci.",
+        "audio": null,
+        "segments": [
+          {
+            "arabe": "ديجا",
+            "latin": "dija",
+            "mot_id": "b2-84-dija",
+            "nature": "adverbe",
+            "glose": "déjà",
+            "francais_indices": [
+              2
+            ]
+          },
+          {
+            "arabe": "كليت",
+            "latin": "klit",
+            "mot_id": "a1-04-kla",
+            "nature": "verbe",
+            "glose": "j’ai mangé",
+            "francais_indices": [
+              0,
+              1,
+              3
+            ]
+          },
+          {
+            "arabe": "شكرا",
+            "latin": "choukran",
+            "mot_id": "a1-01-choukran",
+            "nature": "expression",
+            "glose": "merci",
+            "francais_indices": [
+              4
+            ]
+          }
+        ]
+      },
+      {
+        "arabe": "كليت ديجا، شكرا.",
+        "latin": "klit dija, choukran.",
+        "francais": "J’ai mangé déjà, merci.",
+        "audio": null,
+        "segments": [
+          {
+            "arabe": "كليت",
+            "latin": "klit",
+            "mot_id": "a1-04-kla",
+            "nature": "verbe",
+            "glose": "j’ai mangé",
+            "francais_indices": [
+              0,
+              1,
+              2
+            ]
+          },
+          {
+            "arabe": "ديجا",
+            "latin": "dija",
+            "mot_id": "b2-84-dija",
+            "nature": "adverbe",
+            "glose": "déjà",
+            "francais_indices": [
+              3
+            ]
+          },
+          {
+            "arabe": "شكرا",
+            "latin": "choukran",
+            "mot_id": "a1-01-choukran",
+            "nature": "expression",
+            "glose": "merci",
+            "francais_indices": [
+              4
+            ]
+          }
+        ]
+      },
+      {
+        "arabe": "شكرا، ديجا كليت.",
+        "latin": "choukran, dija klit.",
+        "francais": "Merci, j’ai déjà mangé.",
+        "audio": null,
+        "segments": [
+          {
+            "arabe": "شكرا",
+            "latin": "choukran",
+            "mot_id": "a1-01-choukran",
+            "nature": "expression",
+            "glose": "merci",
+            "francais_indices": [
+              0
+            ]
+          },
+          {
+            "arabe": "ديجا",
+            "latin": "dija",
+            "mot_id": "b2-84-dija",
+            "nature": "adverbe",
+            "glose": "déjà",
+            "francais_indices": [
+              3
+            ]
+          },
+          {
+            "arabe": "كليت",
+            "latin": "klit",
+            "mot_id": "a1-04-kla",
+            "nature": "verbe",
+            "glose": "j’ai mangé",
+            "francais_indices": [
+              1,
+              2,
+              4
+            ]
+          }
+        ]
+      },
+      {
+        "arabe": "أنا ديجا كليت، شكرا.",
+        "latin": "ana dija klit, choukran.",
+        "francais": "Moi, j’ai déjà mangé, merci.",
+        "audio": null,
+        "segments": [
+          {
+            "arabe": "أنا",
+            "latin": "ana",
+            "mot_id": "a1-01-ana",
+            "nature": "pronom",
+            "glose": "moi, je",
+            "francais_indices": [
+              0
+            ]
+          },
+          {
+            "arabe": "ديجا",
+            "latin": "dija",
+            "mot_id": "b2-84-dija",
+            "nature": "adverbe",
+            "glose": "déjà",
+            "francais_indices": [
+              3
+            ]
+          },
+          {
+            "arabe": "كليت",
+            "latin": "klit",
+            "mot_id": "a1-04-kla",
+            "nature": "verbe",
+            "glose": "j’ai mangé",
+            "francais_indices": [
+              1,
+              2,
+              4
+            ]
+          },
+          {
+            "arabe": "شكرا",
+            "latin": "choukran",
+            "mot_id": "a1-01-choukran",
+            "nature": "expression",
+            "glose": "merci",
+            "francais_indices": [
+              5
+            ]
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "b2-84-l2-ex9",
+    "type": "saisie",
+    "consigne": "Écrire la phrase en darija",
+    "explication": "had, lprouji, puis kaystressini.",
+    "cibles": [
+      {
+        "sorte": "mot",
+        "id": "b2-84-stressa"
+      }
+    ],
+    "erreur_visee": "personne",
+    "source": {
+      "type": "modele",
+      "ref": null
+    },
+    "doute": null,
+    "review_status": "a_relire",
+    "enonce": "Trois heures du matin. Tu comptes les diapositives au lieu des moutons. Avoue : « Ce projet me stresse. »",
+    "reponses": [
+      {
+        "arabe": "هاد الپروجي كيستريسيني.",
+        "latin": "had lprouji kaystressini.",
+        "francais": "Ce projet me stresse.",
+        "audio": null,
+        "segments": [
+          {
+            "arabe": "هاد",
+            "latin": "had",
+            "mot_id": null,
+            "nature": "pronom",
+            "glose": "ce, cette",
+            "francais_indices": [
+              0
+            ]
+          },
+          {
+            "arabe": "الپروجي",
+            "latin": "lprouji",
+            "mot_id": "b2-84-lprouji",
+            "nature": "nom",
+            "glose": "le projet",
+            "francais_indices": [
+              1
+            ]
+          },
+          {
+            "arabe": "كيستريسيني",
+            "latin": "kaystressini",
+            "mot_id": "b2-84-stressa",
+            "nature": "verbe",
+            "parties": [
+              {
+                "latin": "kaystressi",
+                "arabe": "كيستريسي",
+                "role": "radical"
+              },
+              {
+                "latin": "ni",
+                "arabe": "ني",
+                "role": "pronom",
+                "nature": "pronom"
+              }
+            ],
+            "glose": "il me stresse",
+            "francais_indices": [
+              2,
+              3
+            ]
+          }
+        ]
+      },
+      {
+        "arabe": "هاد الپروجي كيستريسيني بزاف.",
+        "latin": "had lprouji kaystressini bezzaf.",
+        "francais": "Ce projet me stresse beaucoup.",
+        "audio": null,
+        "segments": [
+          {
+            "arabe": "هاد",
+            "latin": "had",
+            "mot_id": null,
+            "nature": "pronom",
+            "glose": "ce, cette",
+            "francais_indices": [
+              0
+            ]
+          },
+          {
+            "arabe": "الپروجي",
+            "latin": "lprouji",
+            "mot_id": "b2-84-lprouji",
+            "nature": "nom",
+            "glose": "le projet",
+            "francais_indices": [
+              1
+            ]
+          },
+          {
+            "arabe": "كيستريسيني",
+            "latin": "kaystressini",
+            "mot_id": "b2-84-stressa",
+            "nature": "verbe",
+            "parties": [
+              {
+                "latin": "kaystressi",
+                "arabe": "كيستريسي",
+                "role": "radical"
+              },
+              {
+                "latin": "ni",
+                "arabe": "ني",
+                "role": "pronom",
+                "nature": "pronom"
+              }
+            ],
+            "glose": "il me stresse",
+            "francais_indices": [
+              2,
+              3
+            ]
+          },
+          {
+            "arabe": "بزاف",
+            "latin": "bezzaf",
+            "mot_id": "a1-03-bezzaf",
+            "nature": "adverbe",
+            "glose": "beaucoup, très",
+            "francais_indices": [
+              4
+            ]
+          }
+        ]
+      },
+      {
+        "arabe": "كيستريسيني هاد الپروجي.",
+        "latin": "kaystressini had lprouji.",
+        "francais": "Il me stresse, ce projet.",
+        "audio": null,
+        "segments": [
+          {
+            "arabe": "كيستريسيني",
+            "latin": "kaystressini",
+            "mot_id": "b2-84-stressa",
+            "nature": "verbe",
+            "parties": [
+              {
+                "latin": "kaystressi",
+                "arabe": "كيستريسي",
+                "role": "radical"
+              },
+              {
+                "latin": "ni",
+                "arabe": "ني",
+                "role": "pronom",
+                "nature": "pronom"
+              }
+            ],
+            "glose": "il me stresse",
+            "francais_indices": [
+              0,
+              1,
+              2
+            ]
+          },
+          {
+            "arabe": "هاد",
+            "latin": "had",
+            "mot_id": null,
+            "nature": "pronom",
+            "glose": "ce, cette",
+            "francais_indices": [
+              3
+            ]
+          },
+          {
+            "arabe": "الپروجي",
+            "latin": "lprouji",
+            "mot_id": "b2-84-lprouji",
+            "nature": "nom",
+            "glose": "le projet",
+            "francais_indices": [
+              4
+            ]
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "b2-84-l2-ex10",
+    "type": "replique",
+    "consigne": "Choisir la bonne réponse",
+    "explication": "Calmer quelqu’un avant une présentation.",
+    "cibles": [
+      {
+        "sorte": "mot",
+        "id": "b2-84-stressa"
+      }
+    ],
+    "erreur_visee": "vocabulaire",
+    "source": {
+      "type": "modele",
+      "ref": null
+    },
+    "doute": null,
+    "review_status": "a_relire",
+    "contexte": "Ta collègue relit ses notes pour la neuvième fois. Elles sont à l’envers. Elle souffle : « kanstressi bezzaf! »",
+    "choix": [
+      {
+        "phrase": {
+          "arabe": "السلايد ديالك ناقصين.",
+          "latin": "sslayd dyalek na9Sin.",
+          "francais": "Tes diapositives sont incomplètes.",
+          "audio": null,
+          "segments": [
+            {
+              "arabe": "السلايد",
+              "latin": "sslayd",
+              "mot_id": "b2-84-slayd",
+              "nature": "nom",
+              "glose": "la diapositive",
+              "francais_indices": [
+                1
+              ]
+            },
+            {
+              "arabe": "ديالك",
+              "latin": "dyalek",
+              "mot_id": "a1-02-dyal",
+              "nature": "pronom",
+              "parties": [
+                {
+                  "arabe": "ديال",
+                  "latin": "dyal",
+                  "role": "radical"
+                },
+                {
+                  "arabe": "ك",
+                  "latin": "ek",
+                  "role": "pronom"
+                }
+              ],
+              "glose": "à toi : ton, ta",
+              "francais_indices": [
+                0
+              ]
+            },
+            {
+              "arabe": "ناقصين",
+              "latin": "na9Sin",
+              "mot_id": null,
+              "nature": "adjectif",
+              "glose": "incomplets",
+              "francais_indices": [
+                2,
+                3
+              ]
+            }
+          ]
+        },
+        "correcte": false,
+        "explication": "Elle vient de lâcher ses feuilles."
+      },
+      {
+        "phrase": {
+          "arabe": "ما تستريسيش، ديجا وجّدتي كولشي!",
+          "latin": "ma tstressich, dija wejjedti koulchi!",
+          "francais": "Ne stresse pas, tu as déjà préparé tout !",
+          "audio": null,
+          "segments": [
+            {
+              "arabe": "ما تستريسيش",
+              "latin": "ma tstressich",
+              "mot_id": "b2-84-stressa",
+              "nature": "verbe",
+              "glose": "ne pas stresser, avec « elle »",
+              "francais_indices": [
+                0,
+                1,
+                2
+              ]
+            },
+            {
+              "arabe": "ديجا",
+              "latin": "dija",
+              "mot_id": "b2-84-dija",
+              "nature": "adverbe",
+              "glose": "déjà",
+              "francais_indices": [
+                5
+              ]
+            },
+            {
+              "arabe": "وجّدتي",
+              "latin": "wejjedti",
+              "mot_id": "a2-20-wejjed",
+              "nature": "verbe",
+              "parties": [
+                {
+                  "arabe": "وجّد",
+                  "latin": "wejjed",
+                  "role": "radical"
+                },
+                {
+                  "arabe": "تي",
+                  "latin": "ti",
+                  "role": "suffixe"
+                }
+              ],
+              "glose": "tu as préparé",
+              "francais_indices": [
+                3,
+                4,
+                6
+              ]
+            },
+            {
+              "arabe": "كولشي",
+              "latin": "koulchi",
+              "mot_id": "a1-07-koulchi",
+              "nature": "pronom",
+              "glose": "tout",
+              "francais_indices": [
+                7
+              ]
+            }
+          ]
+        },
+        "correcte": true,
+        "explication": "Oui. Elle respire, et remet ses notes à l’endroit."
+      },
+      {
+        "phrase": {
+          "arabe": "شكون اللي وجّد السلايد؟",
+          "latin": "chkoun lli wejjed sslayd?",
+          "francais": "Qui a préparé les diapositives ?",
+          "audio": null,
+          "segments": [
+            {
+              "arabe": "شكون",
+              "latin": "chkoun",
+              "mot_id": "a1-01-chkoun",
+              "nature": "interrogatif",
+              "glose": "qui",
+              "francais_indices": [
+                0
+              ]
+            },
+            {
+              "arabe": "اللي",
+              "latin": "lli",
+              "mot_id": null,
+              "nature": "connecteur",
+              "glose": "qui, que",
+              "francais_indices": [
+                1,
+                2
+              ]
+            },
+            {
+              "arabe": "وجّد",
+              "latin": "wejjed",
+              "mot_id": "a2-20-wejjed",
+              "nature": "verbe",
+              "parties": [
+                {
+                  "arabe": "وجّد",
+                  "latin": "wejjed",
+                  "role": "radical"
+                }
+              ],
+              "glose": "préparer, ordre",
+              "francais_indices": [
+                1,
+                2
+              ]
+            },
+            {
+              "arabe": "السلايد",
+              "latin": "sslayd",
+              "mot_id": "b2-84-slayd",
+              "nature": "nom",
+              "glose": "la diapositive",
+              "francais_indices": [
+                3,
+                4
+              ]
+            }
+          ]
+        },
+        "correcte": false,
+        "explication": "C’est elle. Ce n’est pas le moment."
+      }
+    ]
+  },
+  {
+    "id": "b2-84-l2-ex11",
+    "type": "saisie",
+    "consigne": "Répondre en darija",
+    "explication": "iyeh, dija, wejjedt, puis lprizantasyoun ou -ha.",
+    "cibles": [
+      {
+        "sorte": "mot",
+        "id": "b2-84-prizantasyoun"
+      }
+    ],
+    "erreur_visee": "vocabulaire",
+    "source": {
+      "type": "modele",
+      "ref": null
+    },
+    "doute": null,
+    "review_status": "a_relire",
+    "enonce": "Le directeur demande : « wach wejjedti lprizantasyoun? » Réponds : « Oui, j’ai déjà préparé la présentation. »",
+    "reponses": [
+      {
+        "arabe": "إيه، ديجا وجّدت الپريزانطاسيون.",
+        "latin": "iyeh, dija wejjedt lprizantasyoun.",
+        "francais": "Oui, j’ai déjà préparé la présentation.",
+        "audio": null,
+        "segments": [
+          {
+            "arabe": "إيه",
+            "latin": "iyeh",
+            "mot_id": "a1-01-iyeh",
+            "nature": "expression",
+            "glose": "oui",
+            "francais_indices": [
+              0
+            ]
+          },
+          {
+            "arabe": "ديجا",
+            "latin": "dija",
+            "mot_id": "b2-84-dija",
+            "nature": "adverbe",
+            "glose": "déjà",
+            "francais_indices": [
+              3
+            ]
+          },
+          {
+            "arabe": "وجّدت",
+            "latin": "wejjedt",
+            "mot_id": "a2-20-wejjed",
+            "nature": "verbe",
+            "parties": [
+              {
+                "arabe": "وجّد",
+                "latin": "wejjed",
+                "role": "radical"
+              },
+              {
+                "arabe": "ت",
+                "latin": "t",
+                "role": "suffixe"
+              }
+            ],
+            "glose": "j’ai préparé",
+            "francais_indices": [
+              1,
+              2,
+              4
+            ]
+          },
+          {
+            "arabe": "الپريزانطاسيون",
+            "latin": "lprizantasyoun",
+            "mot_id": "b2-84-prizantasyoun",
+            "nature": "nom",
+            "glose": "la présentation",
+            "francais_indices": [
+              5,
+              6
+            ]
+          }
+        ]
+      },
+      {
+        "arabe": "إيه، ديجا وجّدتها.",
+        "latin": "iyeh, dija wejjedtha.",
+        "francais": "Oui, je l’ai déjà préparée.",
+        "audio": null,
+        "segments": [
+          {
+            "arabe": "إيه",
+            "latin": "iyeh",
+            "mot_id": "a1-01-iyeh",
+            "nature": "expression",
+            "glose": "oui",
+            "francais_indices": [
+              0
+            ]
+          },
+          {
+            "arabe": "ديجا",
+            "latin": "dija",
+            "mot_id": "b2-84-dija",
+            "nature": "adverbe",
+            "glose": "déjà",
+            "francais_indices": [
+              4
+            ]
+          },
+          {
+            "arabe": "وجّدتها",
+            "latin": "wejjedtha",
+            "mot_id": null,
+            "nature": "verbe",
+            "parties": [
+              {
+                "latin": "wejjedt",
+                "arabe": "وجّدت",
+                "role": "radical"
+              },
+              {
+                "latin": "ha",
+                "arabe": "ها",
+                "role": "pronom",
+                "nature": "pronom"
+              }
+            ],
+            "glose": "je l’ai préparée",
+            "francais_indices": [
+              1,
+              2,
+              3,
+              5
+            ]
+          }
+        ]
+      },
+      {
+        "arabe": "إيه، وجّدتها.",
+        "latin": "iyeh, wejjedtha.",
+        "francais": "Oui, je l’ai préparée.",
+        "audio": null,
+        "segments": [
+          {
+            "arabe": "إيه",
+            "latin": "iyeh",
+            "mot_id": "a1-01-iyeh",
+            "nature": "expression",
+            "glose": "oui",
+            "francais_indices": [
+              0
+            ]
+          },
+          {
+            "arabe": "وجّدتها",
+            "latin": "wejjedtha",
+            "mot_id": null,
+            "nature": "verbe",
+            "parties": [
+              {
+                "latin": "wejjedt",
+                "arabe": "وجّدت",
+                "role": "radical"
+              },
+              {
+                "latin": "ha",
+                "arabe": "ها",
+                "role": "pronom",
+                "nature": "pronom"
+              }
+            ],
+            "glose": "je l’ai préparée",
+            "francais_indices": [
+              1,
+              2,
+              3,
+              4
+            ]
+          }
+        ]
+      },
+      {
+        "arabe": "إيه، وجّدت الپريزانطاسيون.",
+        "latin": "iyeh, wejjedt lprizantasyoun.",
+        "francais": "Oui, j’ai préparé la présentation.",
+        "audio": null,
+        "segments": [
+          {
+            "arabe": "إيه",
+            "latin": "iyeh",
+            "mot_id": "a1-01-iyeh",
+            "nature": "expression",
+            "glose": "oui",
+            "francais_indices": [
+              0
+            ]
+          },
+          {
+            "arabe": "وجّدت",
+            "latin": "wejjedt",
+            "mot_id": "a2-20-wejjed",
+            "nature": "verbe",
+            "parties": [
+              {
+                "arabe": "وجّد",
+                "latin": "wejjed",
+                "role": "radical"
+              },
+              {
+                "arabe": "ت",
+                "latin": "t",
+                "role": "suffixe"
+              }
+            ],
+            "glose": "j’ai préparé",
+            "francais_indices": [
+              1,
+              2,
+              3
+            ]
+          },
+          {
+            "arabe": "الپريزانطاسيون",
+            "latin": "lprizantasyoun",
+            "mot_id": "b2-84-prizantasyoun",
+            "nature": "nom",
+            "glose": "la présentation",
+            "francais_indices": [
+              4,
+              5
+            ]
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "b2-84-l3-ex1",
+    "type": "qcm",
+    "consigne": "Choisir la bonne traduction",
+    "explication": "bghit nrizervi : je voudrais réserver.",
+    "cibles": [
+      {
+        "sorte": "mot",
+        "id": "b2-84-rizerva"
+      }
+    ],
+    "erreur_visee": "vocabulaire",
+    "source": {
+      "type": "modele",
+      "ref": null
+    },
+    "doute": null,
+    "review_status": "a_relire",
+    "phrase": {
+      "arabe": "بغيت نريزيرڤي طابلة.",
+      "latin": "bghit nrizervi Tabla.",
+      "francais": "Je voudrais réserver une table.",
+      "audio": null,
+      "segments": [
+        {
+          "arabe": "بغيت",
+          "latin": "bghit",
+          "mot_id": "a1-03-bgha",
+          "nature": "verbe",
+          "parties": [
+            {
+              "arabe": "بغي",
+              "latin": "bghi",
+              "role": "radical"
+            },
+            {
+              "arabe": "ت",
+              "latin": "t",
+              "role": "suffixe"
+            }
+          ],
+          "glose": "je veux",
+          "francais_indices": [
+            0,
+            1
+          ]
+        },
+        {
+          "arabe": "نريزيرڤي",
+          "latin": "nrizervi",
+          "mot_id": "b2-84-rizerva",
+          "nature": "verbe",
+          "glose": "réserver, avec « je »",
+          "francais_indices": [
+            2
+          ]
+        },
+        {
+          "arabe": "طابلة",
+          "latin": "Tabla",
+          "mot_id": "a1-07-tabla",
+          "nature": "nom",
+          "glose": "table",
+          "francais_indices": [
+            3,
+            4
+          ]
+        }
+      ]
+    },
+    "choix": [
+      "J’ai renversé la table.",
+      "Il n’y a plus de table.",
+      "Je voudrais réserver une table."
+    ],
+    "bonne": 2
+  },
+  {
+    "id": "b2-84-l3-ex2",
+    "type": "trou",
+    "consigne": "Compléter : une réservation",
+    "explication": "Sans elle, le serveur sourit et montre la porte.",
+    "cibles": [
+      {
+        "sorte": "mot",
+        "id": "b2-84-rizervasyoun"
+      }
+    ],
+    "erreur_visee": "vocabulaire",
+    "source": {
+      "type": "modele",
+      "ref": null
+    },
+    "doute": null,
+    "review_status": "a_relire",
+    "phrase": {
+      "arabe": "عندي ريزيرڤاسيون ل جوج.",
+      "latin": "3endi rizervasyoun l jouj.",
+      "francais": "J’ai une réservation pour deux.",
+      "audio": null,
+      "segments": [
+        {
+          "arabe": "عندي",
+          "latin": "3endi",
+          "mot_id": "a1-02-3endi",
+          "nature": "expression",
+          "parties": [
+            {
+              "arabe": "عند",
+              "latin": "3end",
+              "role": "radical"
+            },
+            {
+              "arabe": "ي",
+              "latin": "i",
+              "role": "pronom"
+            }
+          ],
+          "glose": "j’ai",
+          "francais_indices": [
+            0,
+            1
+          ]
+        },
+        {
+          "arabe": "ريزيرڤاسيون",
+          "latin": "rizervasyoun",
+          "mot_id": "b2-84-rizervasyoun",
+          "nature": "nom",
+          "glose": "une réservation",
+          "francais_indices": [
+            2,
+            3
+          ]
+        },
+        {
+          "arabe": "ل",
+          "latin": "l",
+          "mot_id": null,
+          "nature": "preposition",
+          "glose": "à",
+          "francais_indices": [
+            4
+          ]
+        },
+        {
+          "arabe": "جوج",
+          "latin": "jouj",
+          "mot_id": "a1-04-jouj",
+          "nature": "nombre",
+          "glose": "deux",
+          "francais_indices": [
+            5
+          ]
+        }
+      ]
+    },
+    "segment": 1,
+    "distracteurs": [
+      {
+        "arabe": "نورمالمو",
+        "latin": "nourmalmou"
+      },
+      {
+        "arabe": "سلايد",
+        "latin": "slayd"
+      }
+    ]
+  },
+  {
+    "id": "b2-84-l3-ex3",
+    "type": "conjugaison",
+    "consigne": "Conjuguer « réserver » au passé, avec « je »",
+    "explication": "Au passé, avec « je » : -it.",
+    "cibles": [
+      {
+        "sorte": "conjugaison",
+        "id": "b2-84-rizerva",
+        "temps": "passe"
+      }
+    ],
+    "erreur_visee": "temps",
+    "source": {
+      "type": "modele",
+      "ref": null
+    },
+    "doute": null,
+    "review_status": "a_relire",
+    "verbe_id": "b2-84-rizerva",
+    "temps": "passe",
+    "personne": "1s",
+    "polarite": "affirmatif",
+    "phrase": {
+      "arabe": "ريزيرڤيت ف الأنترنيت.",
+      "latin": "rizervit f l2antirnit.",
+      "francais": "J’ai réservé sur Internet.",
+      "audio": null,
+      "segments": [
+        {
+          "arabe": "ريزيرڤيت",
+          "latin": "rizervit",
+          "mot_id": "b2-84-rizerva",
+          "nature": "verbe",
+          "glose": "j’ai réservé",
+          "francais_indices": [
+            0,
+            1,
+            2
+          ]
+        },
+        {
+          "arabe": "ف",
+          "latin": "f",
+          "mot_id": "a1-01-f",
+          "nature": "preposition",
+          "glose": "dans",
+          "francais_indices": [
+            3
+          ]
+        },
+        {
+          "arabe": "الأنترنيت",
+          "latin": "l2antirnit",
+          "mot_id": null,
+          "nature": "nom",
+          "glose": "Internet",
+          "francais_indices": [
+            4
+          ]
+        }
+      ]
+    }
+  },
+  {
+    "id": "b2-84-l3-ex4",
+    "type": "ordre",
+    "consigne": "Remettre les mots dans l’ordre",
+    "explication": "Le futur, puis deux, puis places.",
+    "cibles": [
+      {
+        "sorte": "notion",
+        "id": "notion-verbe-emprunte"
+      }
+    ],
+    "erreur_visee": "ordre",
+    "source": {
+      "type": "modele",
+      "ref": null
+    },
+    "doute": null,
+    "review_status": "a_relire",
+    "phrase": {
+      "arabe": "غادي نريزيرڤي جوج بلايص.",
+      "latin": "ghadi nrizervi jouj blayS.",
+      "francais": "Je vais réserver deux places.",
+      "audio": null,
+      "segments": [
+        {
+          "arabe": "غادي",
+          "latin": "ghadi",
+          "mot_id": null,
+          "nature": "verbe",
+          "glose": "marque le futur",
+          "francais_indices": [
+            0,
+            1,
+            2
+          ]
+        },
+        {
+          "arabe": "نريزيرڤي",
+          "latin": "nrizervi",
+          "mot_id": "b2-84-rizerva",
+          "nature": "verbe",
+          "glose": "réserver, avec « je »",
+          "francais_indices": [
+            0,
+            1,
+            2
+          ]
+        },
+        {
+          "arabe": "جوج",
+          "latin": "jouj",
+          "mot_id": "a1-04-jouj",
+          "nature": "nombre",
+          "glose": "deux",
+          "francais_indices": [
+            3
+          ]
+        },
+        {
+          "arabe": "بلايص",
+          "latin": "blayS",
+          "mot_id": null,
+          "nature": "nom",
+          "glose": "endroits",
+          "francais_indices": [
+            4
+          ]
+        }
+      ]
+    },
+    "autres_ordres": []
+  },
+  {
+    "id": "b2-84-l3-ex5",
+    "type": "association",
+    "consigne": "Relier chaque mot à son sens",
+    "explication": "Au téléphone avec un restaurant complet.",
+    "cibles": [
+      {
+        "sorte": "mot",
+        "id": "b2-84-rizervasyoun"
+      },
+      {
+        "sorte": "mot",
+        "id": "b2-84-nourmalmou"
+      },
+      {
+        "sorte": "mot",
+        "id": "b2-84-ouki"
+      },
+      {
+        "sorte": "mot",
+        "id": "b2-84-dija"
+      },
+      {
+        "sorte": "mot",
+        "id": "b2-84-chef"
+      }
+    ],
+    "erreur_visee": "vocabulaire",
+    "source": {
+      "type": "modele",
+      "ref": null
+    },
+    "doute": null,
+    "review_status": "a_relire",
+    "paires": [
+      {
+        "mot_id": "b2-84-rizervasyoun",
+        "francais": "réservation"
+      },
+      {
+        "mot_id": "b2-84-nourmalmou",
+        "francais": "normalement"
+      },
+      {
+        "mot_id": "b2-84-ouki",
+        "francais": "d’accord"
+      },
+      {
+        "mot_id": "b2-84-dija",
+        "francais": "déjà"
+      },
+      {
+        "mot_id": "b2-84-chef",
+        "francais": "chef"
+      }
+    ]
+  },
+  {
+    "id": "b2-84-l3-ex6",
+    "type": "trou",
+    "consigne": "Compléter : normalement",
+    "explication": "Le mot qui promet beaucoup et ne garantit rien.",
+    "cibles": [
+      {
+        "sorte": "mot",
+        "id": "b2-84-nourmalmou"
+      }
+    ],
+    "erreur_visee": "vocabulaire",
+    "source": {
+      "type": "modele",
+      "ref": null
+    },
+    "doute": null,
+    "review_status": "a_relire",
+    "phrase": {
+      "arabe": "نورمالمو، كيجي ف التسعود.",
+      "latin": "nourmalmou, kayji f ttes3oud.",
+      "francais": "Normalement, il vient à neuf heures.",
+      "audio": null,
+      "segments": [
+        {
+          "arabe": "نورمالمو",
+          "latin": "nourmalmou",
+          "mot_id": "b2-84-nourmalmou",
+          "nature": "adverbe",
+          "glose": "normalement",
+          "francais_indices": [
+            0
+          ]
+        },
+        {
+          "arabe": "كيجي",
+          "latin": "kayji",
+          "mot_id": "a1-05-ja",
+          "nature": "verbe",
+          "parties": [
+            {
+              "arabe": "كي",
+              "latin": "kay",
+              "role": "prefixe"
+            },
+            {
+              "arabe": "جي",
+              "latin": "ji",
+              "role": "radical"
+            }
+          ],
+          "glose": "il vient",
+          "francais_indices": [
+            1,
+            2
+          ]
+        },
+        {
+          "arabe": "ف",
+          "latin": "f",
+          "mot_id": "a1-01-f",
+          "nature": "preposition",
+          "glose": "dans",
+          "francais_indices": [
+            3
+          ]
+        },
+        {
+          "arabe": "التسعود",
+          "latin": "ttes3oud",
+          "mot_id": "a1-04-tes3oud",
+          "nature": "nombre",
+          "parties": [
+            {
+              "arabe": "ال",
+              "latin": "t",
+              "role": "article"
+            },
+            {
+              "arabe": "تسعود",
+              "latin": "tes3oud",
+              "role": "radical"
+            }
+          ],
+          "glose": "neuf heures",
+          "francais_indices": [
+            4,
+            5
+          ]
+        }
+      ]
+    },
+    "segment": 0,
+    "distracteurs": [
+      {
+        "arabe": "ريزيرڤاسيون",
+        "latin": "rizervasyoun"
+      },
+      {
+        "arabe": "ديجا",
+        "latin": "dija"
+      }
+    ]
+  },
+  {
+    "id": "b2-84-l3-ex7",
+    "type": "transformation",
+    "consigne": "Même phrase, à la forme négative",
+    "explication": "ma devant le verbe, -ch à la fin.",
+    "cibles": [
+      {
+        "sorte": "mot",
+        "id": "b2-84-rizerva"
+      }
+    ],
+    "erreur_visee": "negation",
+    "source": {
+      "type": "modele",
+      "ref": null
+    },
+    "doute": null,
+    "review_status": "a_relire",
+    "depart": {
+      "arabe": "ريزيرڤينا ف الأنترنيت.",
+      "latin": "rizervina f l2antirnit.",
+      "francais": "Nous avons réservé sur Internet.",
+      "audio": null,
+      "segments": [
+        {
+          "arabe": "ريزيرڤينا",
+          "latin": "rizervina",
+          "mot_id": "b2-84-rizerva",
+          "nature": "verbe",
+          "glose": "nous avons réservé",
+          "francais_indices": [
+            0,
+            1,
+            2
+          ]
+        },
+        {
+          "arabe": "ف",
+          "latin": "f",
+          "mot_id": "a1-01-f",
+          "nature": "preposition",
+          "glose": "dans",
+          "francais_indices": [
+            3
+          ]
+        },
+        {
+          "arabe": "الأنترنيت",
+          "latin": "l2antirnit",
+          "mot_id": null,
+          "nature": "nom",
+          "glose": "Internet",
+          "francais_indices": [
+            4
+          ]
+        }
+      ]
+    },
+    "reponses": [
+      {
+        "arabe": "ما ريزيرڤيناش ف الأنترنيت.",
+        "latin": "ma rizervinach f l2antirnit.",
+        "francais": "Nous n’avons pas réservé sur Internet.",
+        "audio": null,
+        "segments": [
+          {
+            "arabe": "ما ريزيرڤيناش",
+            "latin": "ma rizervinach",
+            "mot_id": "b2-84-rizerva",
+            "nature": "verbe",
+            "glose": "nous n’avons pas réservé",
+            "francais_indices": [
+              0,
+              1,
+              2,
+              3,
+              4
+            ]
+          },
+          {
+            "arabe": "ف",
+            "latin": "f",
+            "mot_id": "a1-01-f",
+            "nature": "preposition",
+            "glose": "dans",
+            "francais_indices": [
+              5
+            ]
+          },
+          {
+            "arabe": "الأنترنيت",
+            "latin": "l2antirnit",
+            "mot_id": null,
+            "nature": "nom",
+            "glose": "Internet",
+            "francais_indices": [
+              6
+            ]
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "b2-84-l3-ex8",
+    "type": "saisie",
+    "consigne": "Écrire la phrase en darija",
+    "explication": "bghit, nrizervi, puis Tabla.",
+    "cibles": [
+      {
+        "sorte": "mot",
+        "id": "b2-84-rizerva"
+      }
+    ],
+    "erreur_visee": "vocabulaire",
+    "source": {
+      "type": "modele",
+      "ref": null
+    },
+    "doute": null,
+    "review_status": "a_relire",
+    "enonce": "C’est son anniversaire, et le meilleur restaurant de la ville a douze chaises. Appelle vite : « Je voudrais réserver une table. »",
+    "reponses": [
+      {
+        "arabe": "بغيت نريزيرڤي طابلة.",
+        "latin": "bghit nrizervi Tabla.",
+        "francais": "Je voudrais réserver une table.",
+        "audio": null,
+        "segments": [
+          {
+            "arabe": "بغيت",
+            "latin": "bghit",
+            "mot_id": "a1-03-bgha",
+            "nature": "verbe",
+            "parties": [
+              {
+                "arabe": "بغي",
+                "latin": "bghi",
+                "role": "radical"
+              },
+              {
+                "arabe": "ت",
+                "latin": "t",
+                "role": "suffixe"
+              }
+            ],
+            "glose": "je veux",
+            "francais_indices": [
+              0,
+              1
+            ]
+          },
+          {
+            "arabe": "نريزيرڤي",
+            "latin": "nrizervi",
+            "mot_id": "b2-84-rizerva",
+            "nature": "verbe",
+            "glose": "réserver, avec « je »",
+            "francais_indices": [
+              2
+            ]
+          },
+          {
+            "arabe": "طابلة",
+            "latin": "Tabla",
+            "mot_id": "a1-07-tabla",
+            "nature": "nom",
+            "glose": "table",
+            "francais_indices": [
+              3,
+              4
+            ]
+          }
+        ]
+      },
+      {
+        "arabe": "بغيت نريزيرڤي واحد الطابلة.",
+        "latin": "bghit nrizervi wa7ed TTabla.",
+        "francais": "Je voudrais réserver une table.",
+        "audio": null,
+        "segments": [
+          {
+            "arabe": "بغيت",
+            "latin": "bghit",
+            "mot_id": "a1-03-bgha",
+            "nature": "verbe",
+            "parties": [
+              {
+                "arabe": "بغي",
+                "latin": "bghi",
+                "role": "radical"
+              },
+              {
+                "arabe": "ت",
+                "latin": "t",
+                "role": "suffixe"
+              }
+            ],
+            "glose": "je veux",
+            "francais_indices": [
+              0,
+              1
+            ]
+          },
+          {
+            "arabe": "نريزيرڤي",
+            "latin": "nrizervi",
+            "mot_id": "b2-84-rizerva",
+            "nature": "verbe",
+            "glose": "réserver, avec « je »",
+            "francais_indices": [
+              2
+            ]
+          },
+          {
+            "arabe": "واحد",
+            "latin": "wa7ed",
+            "mot_id": "a1-14-wa7ed",
+            "nature": "nombre",
+            "glose": "un",
+            "francais_indices": [
+              3,
+              4
+            ]
+          },
+          {
+            "arabe": "الطابلة",
+            "latin": "TTabla",
+            "mot_id": "a1-07-tabla",
+            "nature": "nom",
+            "parties": [
+              {
+                "arabe": "ال",
+                "latin": "T",
+                "role": "article"
+              },
+              {
+                "arabe": "طابلة",
+                "latin": "Tabla",
+                "role": "radical"
+              }
+            ],
+            "glose": "la table",
+            "francais_indices": [
+              3,
+              4
+            ]
+          }
+        ]
+      },
+      {
+        "arabe": "بغيت نريزيرڤي طابلة، عافاك.",
+        "latin": "bghit nrizervi Tabla, 3afak.",
+        "francais": "Je voudrais réserver une table, s’il vous plaît.",
+        "audio": null,
+        "segments": [
+          {
+            "arabe": "بغيت",
+            "latin": "bghit",
+            "mot_id": "a1-03-bgha",
+            "nature": "verbe",
+            "parties": [
+              {
+                "arabe": "بغي",
+                "latin": "bghi",
+                "role": "radical"
+              },
+              {
+                "arabe": "ت",
+                "latin": "t",
+                "role": "suffixe"
+              }
+            ],
+            "glose": "je veux",
+            "francais_indices": [
+              0,
+              1
+            ]
+          },
+          {
+            "arabe": "نريزيرڤي",
+            "latin": "nrizervi",
+            "mot_id": "b2-84-rizerva",
+            "nature": "verbe",
+            "glose": "réserver, avec « je »",
+            "francais_indices": [
+              2
+            ]
+          },
+          {
+            "arabe": "طابلة",
+            "latin": "Tabla",
+            "mot_id": "a1-07-tabla",
+            "nature": "nom",
+            "glose": "table",
+            "francais_indices": [
+              3,
+              4
+            ]
+          },
+          {
+            "arabe": "عافاك",
+            "latin": "3afak",
+            "mot_id": "a1-03-3afak",
+            "nature": "expression",
+            "glose": "s’il te plaît",
+            "francais_indices": [
+              5,
+              6,
+              7,
+              8
+            ]
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "b2-84-l3-ex9",
+    "type": "saisie",
+    "consigne": "Écrire la phrase en darija",
+    "explication": "nourmalmou, kayji, f, puis ttes3oud.",
+    "cibles": [
+      {
+        "sorte": "mot",
+        "id": "b2-84-nourmalmou"
+      }
+    ],
+    "erreur_visee": "vocabulaire",
+    "source": {
+      "type": "modele",
+      "ref": null
+    },
+    "doute": null,
+    "review_status": "a_relire",
+    "enonce": "Le guide n’est pas là. Il est neuf heures vingt, et les touristes te regardent. Reste vague : « Normalement, il vient à neuf heures. »",
+    "reponses": [
+      {
+        "arabe": "نورمالمو، كيجي ف التسعود.",
+        "latin": "nourmalmou, kayji f ttes3oud.",
+        "francais": "Normalement, il vient à neuf heures.",
+        "audio": null,
+        "segments": [
+          {
+            "arabe": "نورمالمو",
+            "latin": "nourmalmou",
+            "mot_id": "b2-84-nourmalmou",
+            "nature": "adverbe",
+            "glose": "normalement",
+            "francais_indices": [
+              0
+            ]
+          },
+          {
+            "arabe": "كيجي",
+            "latin": "kayji",
+            "mot_id": "a1-05-ja",
+            "nature": "verbe",
+            "parties": [
+              {
+                "arabe": "كي",
+                "latin": "kay",
+                "role": "prefixe"
+              },
+              {
+                "arabe": "جي",
+                "latin": "ji",
+                "role": "radical"
+              }
+            ],
+            "glose": "il vient",
+            "francais_indices": [
+              1,
+              2
+            ]
+          },
+          {
+            "arabe": "ف",
+            "latin": "f",
+            "mot_id": "a1-01-f",
+            "nature": "preposition",
+            "glose": "dans",
+            "francais_indices": [
+              3
+            ]
+          },
+          {
+            "arabe": "التسعود",
+            "latin": "ttes3oud",
+            "mot_id": "a1-04-tes3oud",
+            "nature": "nombre",
+            "parties": [
+              {
+                "arabe": "ال",
+                "latin": "t",
+                "role": "article"
+              },
+              {
+                "arabe": "تسعود",
+                "latin": "tes3oud",
+                "role": "radical"
+              }
+            ],
+            "glose": "neuf heures",
+            "francais_indices": [
+              4,
+              5
+            ]
+          }
+        ]
+      },
+      {
+        "arabe": "نورمالمو كيجي مع التسعود.",
+        "latin": "nourmalmou kayji m3a ttes3oud.",
+        "francais": "Normalement, il vient vers neuf heures.",
+        "audio": null,
+        "segments": [
+          {
+            "arabe": "نورمالمو",
+            "latin": "nourmalmou",
+            "mot_id": "b2-84-nourmalmou",
+            "nature": "adverbe",
+            "glose": "normalement",
+            "francais_indices": [
+              0
+            ]
+          },
+          {
+            "arabe": "كيجي",
+            "latin": "kayji",
+            "mot_id": "a1-05-ja",
+            "nature": "verbe",
+            "parties": [
+              {
+                "arabe": "كي",
+                "latin": "kay",
+                "role": "prefixe"
+              },
+              {
+                "arabe": "جي",
+                "latin": "ji",
+                "role": "radical"
+              }
+            ],
+            "glose": "il vient",
+            "francais_indices": [
+              1,
+              2
+            ]
+          },
+          {
+            "arabe": "مع",
+            "latin": "m3a",
+            "mot_id": "a1-02-m3a",
+            "nature": "preposition",
+            "glose": "avec",
+            "francais_indices": [
+              3
+            ]
+          },
+          {
+            "arabe": "التسعود",
+            "latin": "ttes3oud",
+            "mot_id": "a1-04-tes3oud",
+            "nature": "nombre",
+            "parties": [
+              {
+                "arabe": "ال",
+                "latin": "t",
+                "role": "article"
+              },
+              {
+                "arabe": "تسعود",
+                "latin": "tes3oud",
+                "role": "radical"
+              }
+            ],
+            "glose": "neuf heures",
+            "francais_indices": [
+              4,
+              5
+            ]
+          }
+        ]
+      },
+      {
+        "arabe": "نورمالمو، كيجي مع التسعود.",
+        "latin": "nourmalmou, kayji m3a ttes3oud.",
+        "francais": "Normalement, il vient vers neuf heures.",
+        "audio": null,
+        "segments": [
+          {
+            "arabe": "نورمالمو",
+            "latin": "nourmalmou",
+            "mot_id": "b2-84-nourmalmou",
+            "nature": "adverbe",
+            "glose": "normalement",
+            "francais_indices": [
+              0
+            ]
+          },
+          {
+            "arabe": "كيجي",
+            "latin": "kayji",
+            "mot_id": "a1-05-ja",
+            "nature": "verbe",
+            "parties": [
+              {
+                "arabe": "كي",
+                "latin": "kay",
+                "role": "prefixe"
+              },
+              {
+                "arabe": "جي",
+                "latin": "ji",
+                "role": "radical"
+              }
+            ],
+            "glose": "il vient",
+            "francais_indices": [
+              1,
+              2
+            ]
+          },
+          {
+            "arabe": "مع",
+            "latin": "m3a",
+            "mot_id": "a1-02-m3a",
+            "nature": "preposition",
+            "glose": "avec",
+            "francais_indices": [
+              3
+            ]
+          },
+          {
+            "arabe": "التسعود",
+            "latin": "ttes3oud",
+            "mot_id": "a1-04-tes3oud",
+            "nature": "nombre",
+            "parties": [
+              {
+                "arabe": "ال",
+                "latin": "t",
+                "role": "article"
+              },
+              {
+                "arabe": "تسعود",
+                "latin": "tes3oud",
+                "role": "radical"
+              }
+            ],
+            "glose": "neuf heures",
+            "francais_indices": [
+              4,
+              5
+            ]
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "b2-84-l3-ex10",
+    "type": "replique",
+    "consigne": "Choisir la bonne réponse",
+    "explication": "Répondre à l’accueil d’un hôtel.",
+    "cibles": [
+      {
+        "sorte": "mot",
+        "id": "b2-84-rizervasyoun"
+      }
+    ],
+    "erreur_visee": "vocabulaire",
+    "source": {
+      "type": "modele",
+      "ref": null
+    },
+    "doute": null,
+    "review_status": "a_relire",
+    "contexte": "Hôtel plein, hall bondé, et ta valise sur le pied de quelqu’un. Le réceptionniste demande : « wach 3endek rizervasyoun? »",
+    "choix": [
+      {
+        "phrase": {
+          "arabe": "نورمالمو، كنستريسي.",
+          "latin": "nourmalmou, kanstressi.",
+          "francais": "Normalement, je stresse.",
+          "audio": null,
+          "segments": [
+            {
+              "arabe": "نورمالمو",
+              "latin": "nourmalmou",
+              "mot_id": "b2-84-nourmalmou",
+              "nature": "adverbe",
+              "glose": "normalement",
+              "francais_indices": [
+                0
+              ]
+            },
+            {
+              "arabe": "كنستريسي",
+              "latin": "kanstressi",
+              "mot_id": "b2-84-stressa",
+              "nature": "verbe",
+              "glose": "je stresse",
+              "francais_indices": [
+                1,
+                2
+              ]
+            }
+          ]
+        },
+        "correcte": false,
+        "explication": "Cela se voit. Il attend toujours un nom."
+      },
+      {
+        "phrase": {
+          "arabe": "إيه، ريزيرڤيت ف الأنترنيت.",
+          "latin": "iyeh, rizervit f l2antirnit.",
+          "francais": "Oui, j’ai réservé sur Internet.",
+          "audio": null,
+          "segments": [
+            {
+              "arabe": "إيه",
+              "latin": "iyeh",
+              "mot_id": "a1-01-iyeh",
+              "nature": "expression",
+              "glose": "oui",
+              "francais_indices": [
+                0
+              ]
+            },
+            {
+              "arabe": "ريزيرڤيت",
+              "latin": "rizervit",
+              "mot_id": "b2-84-rizerva",
+              "nature": "verbe",
+              "glose": "j’ai réservé",
+              "francais_indices": [
+                1,
+                2,
+                3
+              ]
+            },
+            {
+              "arabe": "ف",
+              "latin": "f",
+              "mot_id": "a1-01-f",
+              "nature": "preposition",
+              "glose": "dans",
+              "francais_indices": [
+                4
+              ]
+            },
+            {
+              "arabe": "الأنترنيت",
+              "latin": "l2antirnit",
+              "mot_id": null,
+              "nature": "nom",
+              "glose": "Internet",
+              "francais_indices": [
+                5
+              ]
+            }
+          ]
+        },
+        "correcte": true,
+        "explication": "Oui. Il tape sur son clavier, et ta clé apparaît."
+      },
+      {
+        "phrase": {
+          "arabe": "إيه، كنريزيرڤي.",
+          "latin": "iyeh, kanrizervi.",
+          "francais": "Oui, je réserve.",
+          "audio": null,
+          "segments": [
+            {
+              "arabe": "إيه",
+              "latin": "iyeh",
+              "mot_id": "a1-01-iyeh",
+              "nature": "expression",
+              "glose": "oui",
+              "francais_indices": [
+                0
+              ]
+            },
+            {
+              "arabe": "كنريزيرڤي",
+              "latin": "kanrizervi",
+              "mot_id": "b2-84-rizerva",
+              "nature": "verbe",
+              "glose": "je réserve",
+              "francais_indices": [
+                1,
+                2
+              ]
+            }
+          ]
+        },
+        "correcte": false,
+        "explication": "En ce moment même ? Il te fallait le passé : rizervit."
+      }
+    ]
+  },
+  {
+    "id": "b2-84-l3-ex11",
+    "type": "saisie",
+    "consigne": "Répondre en darija",
+    "explication": "lla, ma rizervitch.",
+    "cibles": [
+      {
+        "sorte": "mot",
+        "id": "b2-84-rizerva"
+      }
+    ],
+    "erreur_visee": "personne",
+    "source": {
+      "type": "modele",
+      "ref": null
+    },
+    "doute": null,
+    "review_status": "a_relire",
+    "enonce": "À l’entrée du restaurant, on te demande : « wach rizerviti? » Tu avais oublié. Réponds : « Non, je n’ai pas réservé. »",
+    "reponses": [
+      {
+        "arabe": "لا، ما ريزيرڤيتش.",
+        "latin": "lla, ma rizervitch.",
+        "francais": "Non, je n’ai pas réservé.",
+        "audio": null,
+        "segments": [
+          {
+            "arabe": "لا",
+            "latin": "lla",
+            "mot_id": "a1-01-lla",
+            "nature": "expression",
+            "glose": "non",
+            "francais_indices": [
+              0
+            ]
+          },
+          {
+            "arabe": "ما ريزيرڤيتش",
+            "latin": "ma rizervitch",
+            "mot_id": "b2-84-rizerva",
+            "nature": "verbe",
+            "glose": "je n’ai pas réservé",
+            "francais_indices": [
+              1,
+              2,
+              3,
+              4,
+              5
+            ]
+          }
+        ]
+      },
+      {
+        "arabe": "لا، سمح ليا، ما ريزيرڤيتش.",
+        "latin": "lla, sme7 liya, ma rizervitch.",
+        "francais": "Non, pardon, je n’ai pas réservé.",
+        "audio": null,
+        "segments": [
+          {
+            "arabe": "لا",
+            "latin": "lla",
+            "mot_id": "a1-01-lla",
+            "nature": "expression",
+            "glose": "non",
+            "francais_indices": [
+              0
+            ]
+          },
+          {
+            "arabe": "سمح ليا",
+            "latin": "sme7 liya",
+            "mot_id": null,
+            "nature": "expression",
+            "glose": "pardon, à un homme",
+            "francais_indices": [
+              1
+            ]
+          },
+          {
+            "arabe": "ما ريزيرڤيتش",
+            "latin": "ma rizervitch",
+            "mot_id": "b2-84-rizerva",
+            "nature": "verbe",
+            "glose": "je n’ai pas réservé",
+            "francais_indices": [
+              2,
+              3,
+              4,
+              5,
+              6
+            ]
+          }
+        ]
+      },
+      {
+        "arabe": "لا، ما عنديش ريزيرڤاسيون.",
+        "latin": "lla, ma 3endich rizervasyoun.",
+        "francais": "Non, je n’ai pas de réservation.",
+        "audio": null,
+        "segments": [
+          {
+            "arabe": "لا",
+            "latin": "lla",
+            "mot_id": "a1-01-lla",
+            "nature": "expression",
+            "glose": "non",
+            "francais_indices": [
+              0
+            ]
+          },
+          {
+            "arabe": "ما عنديش",
+            "latin": "ma 3endich",
+            "mot_id": "a1-02-3endi",
+            "nature": "negation",
+            "glose": "je n’ai pas",
+            "francais_indices": [
+              1,
+              2,
+              3,
+              4
+            ]
+          },
+          {
+            "arabe": "ريزيرڤاسيون",
+            "latin": "rizervasyoun",
+            "mot_id": "b2-84-rizervasyoun",
+            "nature": "nom",
+            "glose": "une réservation",
+            "francais_indices": [
+              5,
+              6
+            ]
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "b2-84-l4-ex1",
+    "type": "qcm",
+    "consigne": "Choisir la bonne traduction",
+    "explication": "weSlatni : je l’ai reçue ; l3ers : le mariage.",
+    "cibles": [
+      {
+        "sorte": "mot",
+        "id": "b2-84-lanvitasyoun"
+      }
+    ],
+    "erreur_visee": "vocabulaire",
+    "source": {
+      "type": "modele",
+      "ref": null
+    },
+    "doute": null,
+    "review_status": "a_relire",
+    "phrase": {
+      "arabe": "وصلاتني لانڤيتاسيون ديال العرس.",
+      "latin": "weSlatni lanvitasyoun dyal l3ers.",
+      "francais": "J’ai reçu l’invitation au mariage.",
+      "audio": null,
+      "segments": [
+        {
+          "arabe": "وصلاتني",
+          "latin": "weSlatni",
+          "mot_id": null,
+          "nature": "verbe",
+          "parties": [
+            {
+              "latin": "weSlat",
+              "arabe": "وصلات",
+              "role": "radical"
+            },
+            {
+              "latin": "ni",
+              "arabe": "ني",
+              "role": "pronom",
+              "nature": "pronom"
+            }
+          ],
+          "glose": "elle m’est arrivée : je l’ai reçue",
+          "francais_indices": [
+            0,
+            1,
+            2
+          ]
+        },
+        {
+          "arabe": "لانڤيتاسيون",
+          "latin": "lanvitasyoun",
+          "mot_id": "b2-84-lanvitasyoun",
+          "nature": "nom",
+          "glose": "l’invitation, le carton d’invitation",
+          "francais_indices": [
+            3,
+            4
+          ]
+        },
+        {
+          "arabe": "ديال",
+          "latin": "dyal",
+          "mot_id": "a1-02-dyal",
+          "nature": "preposition",
+          "glose": "de",
+          "francais_indices": [
+            5
+          ]
+        },
+        {
+          "arabe": "العرس",
+          "latin": "l3ers",
+          "mot_id": "a2-18-3ers",
+          "nature": "nom",
+          "parties": [
+            {
+              "arabe": "ال",
+              "latin": "l",
+              "nature": "article",
+              "role": "article"
+            },
+            {
+              "arabe": "عرس",
+              "latin": "3ers",
+              "role": "radical"
+            }
+          ],
+          "glose": "le mariage",
+          "francais_indices": [
+            6
+          ]
+        }
+      ]
+    },
+    "choix": [
+      "J’ai reçu l’invitation au mariage.",
+      "Je n’irai pas au mariage.",
+      "Le mariage est reporté."
+    ],
+    "bonne": 0
+  },
+  {
+    "id": "b2-84-l4-ex2",
+    "type": "trou",
+    "consigne": "Compléter : le rayon",
+    "explication": "Tu cherches du lait. Tu as déjà trouvé trois sortes de chaussettes.",
+    "cibles": [
+      {
+        "sorte": "mot",
+        "id": "b2-84-rriyoun"
+      }
+    ],
+    "erreur_visee": "vocabulaire",
+    "source": {
+      "type": "modele",
+      "ref": null
+    },
+    "doute": null,
+    "review_status": "a_relire",
+    "phrase": {
+      "arabe": "فين جا الريون ديال الحليب؟",
+      "latin": "fin ja rriyoun dyal l7lib?",
+      "francais": "Où se trouve le rayon du lait ?",
+      "audio": null,
+      "segments": [
+        {
+          "arabe": "فين",
+          "latin": "fin",
+          "mot_id": "a1-02-fin",
+          "nature": "interrogatif",
+          "glose": "où",
+          "francais_indices": [
+            0,
+            1,
+            2
+          ]
+        },
+        {
+          "arabe": "جا",
+          "latin": "ja",
+          "mot_id": "a1-10-fin-ja",
+          "nature": "verbe",
+          "glose": "il se trouve",
+          "francais_indices": [
+            0,
+            1,
+            2
+          ]
+        },
+        {
+          "arabe": "الريون",
+          "latin": "rriyoun",
+          "mot_id": "b2-84-rriyoun",
+          "nature": "nom",
+          "glose": "le rayon (du magasin)",
+          "francais_indices": [
+            3,
+            4
+          ]
+        },
+        {
+          "arabe": "ديال",
+          "latin": "dyal",
+          "mot_id": "a1-02-dyal",
+          "nature": "preposition",
+          "glose": "de",
+          "francais_indices": [
+            5
+          ]
+        },
+        {
+          "arabe": "الحليب",
+          "latin": "l7lib",
+          "mot_id": "a1-03-7lib",
+          "nature": "nom",
+          "parties": [
+            {
+              "arabe": "ال",
+              "latin": "l",
+              "role": "article"
+            },
+            {
+              "arabe": "حليب",
+              "latin": "7lib",
+              "role": "radical"
+            }
+          ],
+          "glose": "le lait",
+          "francais_indices": [
+            6
+          ]
+        }
+      ]
+    },
+    "segment": 2,
+    "distracteurs": [
+      {
+        "arabe": "لانڤيتاسيون",
+        "latin": "lanvitasyoun"
+      },
+      {
+        "arabe": "السوپيرمارشي",
+        "latin": "ssoupirmarchi"
+      }
+    ]
+  },
+  {
+    "id": "b2-84-l4-ex3",
+    "type": "transformation",
+    "consigne": "Même phrase, avec « notre »",
+    "explication": "L’article reste, dyalna vient après le nom.",
+    "cibles": [
+      {
+        "sorte": "notion",
+        "id": "notion-mot-emprunte"
+      }
+    ],
+    "erreur_visee": "ordre",
+    "source": {
+      "type": "modele",
+      "ref": null
+    },
+    "doute": null,
+    "review_status": "a_relire",
+    "depart": {
+      "arabe": "لانڤيتاسيون زوينة.",
+      "latin": "lanvitasyoun zwina.",
+      "francais": "L’invitation est belle.",
+      "audio": null,
+      "segments": [
+        {
+          "arabe": "لانڤيتاسيون",
+          "latin": "lanvitasyoun",
+          "mot_id": "b2-84-lanvitasyoun",
+          "nature": "nom",
+          "glose": "l’invitation, le carton d’invitation",
+          "francais_indices": [
+            0,
+            1
+          ]
+        },
+        {
+          "arabe": "زوينة",
+          "latin": "zwina",
+          "mot_id": "a1-11-zwin",
+          "nature": "adjectif",
+          "parties": [
+            {
+              "arabe": "زوين",
+              "latin": "zwin",
+              "role": "radical"
+            },
+            {
+              "arabe": "ة",
+              "latin": "a",
+              "role": "suffixe"
+            }
+          ],
+          "glose": "belle",
+          "francais_indices": [
+            2,
+            3
+          ]
+        }
+      ]
+    },
+    "reponses": [
+      {
+        "arabe": "لانڤيتاسيون ديالنا زوينة.",
+        "latin": "lanvitasyoun dyalna zwina.",
+        "francais": "Notre invitation est belle.",
+        "audio": null,
+        "segments": [
+          {
+            "arabe": "لانڤيتاسيون",
+            "latin": "lanvitasyoun",
+            "mot_id": "b2-84-lanvitasyoun",
+            "nature": "nom",
+            "glose": "l’invitation, le carton d’invitation",
+            "francais_indices": [
+              1
+            ]
+          },
+          {
+            "arabe": "ديالنا",
+            "latin": "dyalna",
+            "mot_id": "a1-02-dyal",
+            "nature": "pronom",
+            "glose": "notre, nos, à nous",
+            "francais_indices": [
+              0
+            ]
+          },
+          {
+            "arabe": "زوينة",
+            "latin": "zwina",
+            "mot_id": "a1-11-zwin",
+            "nature": "adjectif",
+            "parties": [
+              {
+                "arabe": "زوين",
+                "latin": "zwin",
+                "role": "radical"
+              },
+              {
+                "arabe": "ة",
+                "latin": "a",
+                "role": "suffixe"
+              }
+            ],
+            "glose": "belle",
+            "francais_indices": [
+              2,
+              3
+            ]
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "b2-84-l4-ex4",
+    "type": "ordre",
+    "consigne": "Remettre les mots dans l’ordre",
+    "explication": "Il y a, un supermarché, près.",
+    "cibles": [
+      {
+        "sorte": "mot",
+        "id": "b2-84-soupirmarchi"
+      }
+    ],
+    "erreur_visee": "ordre",
+    "source": {
+      "type": "modele",
+      "ref": null
+    },
+    "doute": null,
+    "review_status": "a_relire",
+    "phrase": {
+      "arabe": "كاين سوپيرمارشي قريب.",
+      "latin": "kayn soupirmarchi 9rib.",
+      "francais": "Il y a un supermarché tout près.",
+      "audio": null,
+      "segments": [
+        {
+          "arabe": "كاين",
+          "latin": "kayn",
+          "mot_id": "a1-07-kayn",
+          "nature": "expression",
+          "glose": "il y a",
+          "francais_indices": [
+            0,
+            1,
+            2
+          ]
+        },
+        {
+          "arabe": "سوپيرمارشي",
+          "latin": "soupirmarchi",
+          "mot_id": "b2-84-soupirmarchi",
+          "nature": "nom",
+          "glose": "supermarché",
+          "francais_indices": [
+            3,
+            4
+          ]
+        },
+        {
+          "arabe": "قريب",
+          "latin": "9rib",
+          "mot_id": "a1-05-9rib",
+          "nature": "adverbe",
+          "glose": "bientôt, presque",
+          "francais_indices": [
+            5,
+            6
+          ]
+        }
+      ]
+    },
+    "autres_ordres": []
+  },
+  {
+    "id": "b2-84-l4-ex5",
+    "type": "association",
+    "consigne": "Relier chaque mot à son sens",
+    "explication": "La liste de courses d’un futur marié.",
+    "cibles": [
+      {
+        "sorte": "mot",
+        "id": "b2-84-lanvitasyoun"
+      },
+      {
+        "sorte": "mot",
+        "id": "b2-84-rriyoun"
+      },
+      {
+        "sorte": "mot",
+        "id": "b2-84-soupirmarchi"
+      },
+      {
+        "sorte": "mot",
+        "id": "b2-84-rizervasyoun"
+      },
+      {
+        "sorte": "mot",
+        "id": "b2-84-nourmalmou"
+      }
+    ],
+    "erreur_visee": "vocabulaire",
+    "source": {
+      "type": "modele",
+      "ref": null
+    },
+    "doute": null,
+    "review_status": "a_relire",
+    "paires": [
+      {
+        "mot_id": "b2-84-lanvitasyoun",
+        "francais": "invitation"
+      },
+      {
+        "mot_id": "b2-84-rriyoun",
+        "francais": "rayon"
+      },
+      {
+        "mot_id": "b2-84-soupirmarchi",
+        "francais": "supermarché"
+      },
+      {
+        "mot_id": "b2-84-rizervasyoun",
+        "francais": "réservation"
+      },
+      {
+        "mot_id": "b2-84-nourmalmou",
+        "francais": "normalement"
+      }
+    ]
+  },
+  {
+    "id": "b2-84-l4-ex6",
+    "type": "trou",
+    "consigne": "Compléter : un supermarché",
+    "explication": "On y entre pour du pain, on en sort avec une lampe.",
+    "cibles": [
+      {
+        "sorte": "mot",
+        "id": "b2-84-soupirmarchi"
+      }
+    ],
+    "erreur_visee": "vocabulaire",
+    "source": {
+      "type": "modele",
+      "ref": null
+    },
+    "doute": null,
+    "review_status": "a_relire",
+    "phrase": {
+      "arabe": "هاد السوپيرمارشي كبير بزاف.",
+      "latin": "had ssoupirmarchi kbir bezzaf.",
+      "francais": "Ce supermarché est très grand.",
+      "audio": null,
+      "segments": [
+        {
+          "arabe": "هاد",
+          "latin": "had",
+          "mot_id": null,
+          "nature": "pronom",
+          "glose": "ce, cette",
+          "francais_indices": [
+            0
+          ]
+        },
+        {
+          "arabe": "السوپيرمارشي",
+          "latin": "ssoupirmarchi",
+          "mot_id": "b2-84-soupirmarchi",
+          "nature": "nom",
+          "glose": "le supermarché",
+          "francais_indices": [
+            1
+          ]
+        },
+        {
+          "arabe": "كبير",
+          "latin": "kbir",
+          "mot_id": "a1-02-kbir",
+          "nature": "adjectif",
+          "glose": "grand, âgé",
+          "francais_indices": [
+            4
+          ]
+        },
+        {
+          "arabe": "بزاف",
+          "latin": "bezzaf",
+          "mot_id": "a1-03-bezzaf",
+          "nature": "adverbe",
+          "glose": "beaucoup, très",
+          "francais_indices": [
+            2,
+            3
+          ]
+        }
+      ]
+    },
+    "segment": 1,
+    "distracteurs": [
+      {
+        "arabe": "الريون",
+        "latin": "rriyoun"
+      },
+      {
+        "arabe": "لانڤيتاسيون",
+        "latin": "lanvitasyoun"
+      }
+    ]
+  },
+  {
+    "id": "b2-84-l4-ex7",
+    "type": "trou",
+    "consigne": "Compléter : l’invitation",
+    "explication": "Papier doré, écriture penchée, et ton nom mal écrit.",
+    "cibles": [
+      {
+        "sorte": "mot",
+        "id": "b2-84-lanvitasyoun"
+      }
+    ],
+    "erreur_visee": "vocabulaire",
+    "source": {
+      "type": "modele",
+      "ref": null
+    },
+    "doute": null,
+    "review_status": "a_relire",
+    "phrase": {
+      "arabe": "لانڤيتاسيون ديالهم ما وصلاتنيش.",
+      "latin": "lanvitasyoun dyalhoum ma weSlatnich.",
+      "francais": "Leur invitation ne m’est pas arrivée.",
+      "audio": null,
+      "segments": [
+        {
+          "arabe": "لانڤيتاسيون",
+          "latin": "lanvitasyoun",
+          "mot_id": "b2-84-lanvitasyoun",
+          "nature": "nom",
+          "glose": "l’invitation, le carton d’invitation",
+          "francais_indices": [
+            1
+          ]
+        },
+        {
+          "arabe": "ديالهم",
+          "latin": "dyalhoum",
+          "mot_id": "a1-02-dyal",
+          "nature": "pronom",
+          "parties": [
+            {
+              "arabe": "ديال",
+              "latin": "dyal",
+              "role": "radical"
+            },
+            {
+              "arabe": "هم",
+              "latin": "houm",
+              "nature": "pronom",
+              "role": "pronom"
+            }
+          ],
+          "glose": "à eux : leur",
+          "francais_indices": [
+            0
+          ]
+        },
+        {
+          "arabe": "ما وصلاتنيش",
+          "latin": "ma weSlatnich",
+          "mot_id": null,
+          "nature": "verbe",
+          "glose": "elle ne m’est pas arrivée",
+          "francais_indices": [
+            2,
+            3,
+            4,
+            5,
+            6
+          ]
+        }
+      ]
+    },
+    "segment": 0,
+    "distracteurs": [
+      {
+        "arabe": "الريون",
+        "latin": "rriyoun"
+      },
+      {
+        "arabe": "السوپيرمارشي",
+        "latin": "ssoupirmarchi"
+      }
+    ]
+  },
+  {
+    "id": "b2-84-l4-ex8",
+    "type": "saisie",
+    "consigne": "Écrire la phrase en darija",
+    "explication": "fin ja, rriyoun, dyal, puis l7lib.",
+    "cibles": [
+      {
+        "sorte": "mot",
+        "id": "b2-84-rriyoun"
+      }
+    ],
+    "erreur_visee": "vocabulaire",
+    "source": {
+      "type": "modele",
+      "ref": null
+    },
+    "doute": null,
+    "review_status": "a_relire",
+    "enonce": "Ce magasin a un plan, comme un musée. Demande à un vendeur : « Où se trouve le rayon du lait ? » (où se trouve : fin ja)",
+    "reponses": [
+      {
+        "arabe": "فين جا الريون ديال الحليب؟",
+        "latin": "fin ja rriyoun dyal l7lib?",
+        "francais": "Où se trouve le rayon du lait ?",
+        "audio": null,
+        "segments": [
+          {
+            "arabe": "فين",
+            "latin": "fin",
+            "mot_id": "a1-02-fin",
+            "nature": "interrogatif",
+            "glose": "où",
+            "francais_indices": [
+              0,
+              1,
+              2
+            ]
+          },
+          {
+            "arabe": "جا",
+            "latin": "ja",
+            "mot_id": "a1-10-fin-ja",
+            "nature": "verbe",
+            "glose": "il se trouve",
+            "francais_indices": [
+              0,
+              1,
+              2
+            ]
+          },
+          {
+            "arabe": "الريون",
+            "latin": "rriyoun",
+            "mot_id": "b2-84-rriyoun",
+            "nature": "nom",
+            "glose": "le rayon (du magasin)",
+            "francais_indices": [
+              3,
+              4
+            ]
+          },
+          {
+            "arabe": "ديال",
+            "latin": "dyal",
+            "mot_id": "a1-02-dyal",
+            "nature": "preposition",
+            "glose": "de",
+            "francais_indices": [
+              5
+            ]
+          },
+          {
+            "arabe": "الحليب",
+            "latin": "l7lib",
+            "mot_id": "a1-03-7lib",
+            "nature": "nom",
+            "parties": [
+              {
+                "arabe": "ال",
+                "latin": "l",
+                "role": "article"
+              },
+              {
+                "arabe": "حليب",
+                "latin": "7lib",
+                "role": "radical"
+              }
+            ],
+            "glose": "le lait",
+            "francais_indices": [
+              6
+            ]
+          }
+        ]
+      },
+      {
+        "arabe": "فين جا الريون د الحليب؟",
+        "latin": "fin ja rriyoun d l7lib?",
+        "francais": "Où se trouve le rayon du lait ?",
+        "audio": null,
+        "segments": [
+          {
+            "arabe": "فين",
+            "latin": "fin",
+            "mot_id": "a1-02-fin",
+            "nature": "interrogatif",
+            "glose": "où",
+            "francais_indices": [
+              0,
+              1,
+              2
+            ]
+          },
+          {
+            "arabe": "جا",
+            "latin": "ja",
+            "mot_id": "a1-10-fin-ja",
+            "nature": "verbe",
+            "glose": "il se trouve",
+            "francais_indices": [
+              0,
+              1,
+              2
+            ]
+          },
+          {
+            "arabe": "الريون",
+            "latin": "rriyoun",
+            "mot_id": "b2-84-rriyoun",
+            "nature": "nom",
+            "glose": "le rayon (du magasin)",
+            "francais_indices": [
+              3,
+              4
+            ]
+          },
+          {
+            "arabe": "د",
+            "latin": "d",
+            "mot_id": "a1-02-dyal",
+            "nature": "preposition",
+            "glose": "de : forme courte de dyal",
+            "francais_indices": [
+              5
+            ]
+          },
+          {
+            "arabe": "الحليب",
+            "latin": "l7lib",
+            "mot_id": "a1-03-7lib",
+            "nature": "nom",
+            "parties": [
+              {
+                "arabe": "ال",
+                "latin": "l",
+                "role": "article"
+              },
+              {
+                "arabe": "حليب",
+                "latin": "7lib",
+                "role": "radical"
+              }
+            ],
+            "glose": "le lait",
+            "francais_indices": [
+              6
+            ]
+          }
+        ]
+      },
+      {
+        "arabe": "فين كاين الريون ديال الحليب؟",
+        "latin": "fin kayn rriyoun dyal l7lib?",
+        "francais": "Où se trouve le rayon du lait ?",
+        "audio": null,
+        "segments": [
+          {
+            "arabe": "فين",
+            "latin": "fin",
+            "mot_id": "a1-02-fin",
+            "nature": "interrogatif",
+            "glose": "où",
+            "francais_indices": [
+              0
+            ]
+          },
+          {
+            "arabe": "كاين",
+            "latin": "kayn",
+            "mot_id": "a1-07-kayn",
+            "nature": "expression",
+            "glose": "il y a",
+            "francais_indices": [
+              1,
+              2
+            ]
+          },
+          {
+            "arabe": "الريون",
+            "latin": "rriyoun",
+            "mot_id": "b2-84-rriyoun",
+            "nature": "nom",
+            "glose": "le rayon (du magasin)",
+            "francais_indices": [
+              3,
+              4
+            ]
+          },
+          {
+            "arabe": "ديال",
+            "latin": "dyal",
+            "mot_id": "a1-02-dyal",
+            "nature": "preposition",
+            "glose": "de",
+            "francais_indices": [
+              5
+            ]
+          },
+          {
+            "arabe": "الحليب",
+            "latin": "l7lib",
+            "mot_id": "a1-03-7lib",
+            "nature": "nom",
+            "parties": [
+              {
+                "arabe": "ال",
+                "latin": "l",
+                "role": "article"
+              },
+              {
+                "arabe": "حليب",
+                "latin": "7lib",
+                "role": "radical"
+              }
+            ],
+            "glose": "le lait",
+            "francais_indices": [
+              6
+            ]
+          }
+        ]
+      },
+      {
+        "arabe": "فين كاين الريون د الحليب؟",
+        "latin": "fin kayn rriyoun d l7lib?",
+        "francais": "Où se trouve le rayon du lait ?",
+        "audio": null,
+        "segments": [
+          {
+            "arabe": "فين",
+            "latin": "fin",
+            "mot_id": "a1-02-fin",
+            "nature": "interrogatif",
+            "glose": "où",
+            "francais_indices": [
+              0
+            ]
+          },
+          {
+            "arabe": "كاين",
+            "latin": "kayn",
+            "mot_id": "a1-07-kayn",
+            "nature": "expression",
+            "glose": "il y a",
+            "francais_indices": [
+              1,
+              2
+            ]
+          },
+          {
+            "arabe": "الريون",
+            "latin": "rriyoun",
+            "mot_id": "b2-84-rriyoun",
+            "nature": "nom",
+            "glose": "le rayon (du magasin)",
+            "francais_indices": [
+              3,
+              4
+            ]
+          },
+          {
+            "arabe": "د",
+            "latin": "d",
+            "mot_id": "a1-02-dyal",
+            "nature": "preposition",
+            "glose": "de : forme courte de dyal",
+            "francais_indices": [
+              5
+            ]
+          },
+          {
+            "arabe": "الحليب",
+            "latin": "l7lib",
+            "mot_id": "a1-03-7lib",
+            "nature": "nom",
+            "parties": [
+              {
+                "arabe": "ال",
+                "latin": "l",
+                "role": "article"
+              },
+              {
+                "arabe": "حليب",
+                "latin": "7lib",
+                "role": "radical"
+              }
+            ],
+            "glose": "le lait",
+            "francais_indices": [
+              6
+            ]
+          }
+        ]
+      },
+      {
+        "arabe": "فين الريون ديال الحليب؟",
+        "latin": "fin rriyoun dyal l7lib?",
+        "francais": "Où est le rayon du lait ?",
+        "audio": null,
+        "segments": [
+          {
+            "arabe": "فين",
+            "latin": "fin",
+            "mot_id": "a1-02-fin",
+            "nature": "interrogatif",
+            "glose": "où",
+            "francais_indices": [
+              0,
+              1
+            ]
+          },
+          {
+            "arabe": "الريون",
+            "latin": "rriyoun",
+            "mot_id": "b2-84-rriyoun",
+            "nature": "nom",
+            "glose": "le rayon (du magasin)",
+            "francais_indices": [
+              2,
+              3
+            ]
+          },
+          {
+            "arabe": "ديال",
+            "latin": "dyal",
+            "mot_id": "a1-02-dyal",
+            "nature": "preposition",
+            "glose": "de",
+            "francais_indices": [
+              4
+            ]
+          },
+          {
+            "arabe": "الحليب",
+            "latin": "l7lib",
+            "mot_id": "a1-03-7lib",
+            "nature": "nom",
+            "parties": [
+              {
+                "arabe": "ال",
+                "latin": "l",
+                "role": "article"
+              },
+              {
+                "arabe": "حليب",
+                "latin": "7lib",
+                "role": "radical"
+              }
+            ],
+            "glose": "le lait",
+            "francais_indices": [
+              5
+            ]
+          }
+        ]
+      },
+      {
+        "arabe": "فين الريون د الحليب؟",
+        "latin": "fin rriyoun d l7lib?",
+        "francais": "Où est le rayon du lait ?",
+        "audio": null,
+        "segments": [
+          {
+            "arabe": "فين",
+            "latin": "fin",
+            "mot_id": "a1-02-fin",
+            "nature": "interrogatif",
+            "glose": "où",
+            "francais_indices": [
+              0,
+              1
+            ]
+          },
+          {
+            "arabe": "الريون",
+            "latin": "rriyoun",
+            "mot_id": "b2-84-rriyoun",
+            "nature": "nom",
+            "glose": "le rayon (du magasin)",
+            "francais_indices": [
+              2,
+              3
+            ]
+          },
+          {
+            "arabe": "د",
+            "latin": "d",
+            "mot_id": "a1-02-dyal",
+            "nature": "preposition",
+            "glose": "de : forme courte de dyal",
+            "francais_indices": [
+              4
+            ]
+          },
+          {
+            "arabe": "الحليب",
+            "latin": "l7lib",
+            "mot_id": "a1-03-7lib",
+            "nature": "nom",
+            "parties": [
+              {
+                "arabe": "ال",
+                "latin": "l",
+                "role": "article"
+              },
+              {
+                "arabe": "حليب",
+                "latin": "7lib",
+                "role": "radical"
+              }
+            ],
+            "glose": "le lait",
+            "francais_indices": [
+              5
+            ]
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "b2-84-l4-ex9",
+    "type": "saisie",
+    "consigne": "Écrire la phrase en darija",
+    "explication": "kif kaygoulou, le mot, b ddarija.",
+    "cibles": [
+      {
+        "sorte": "notion",
+        "id": "notion-alternance"
+      }
+    ],
+    "erreur_visee": "vocabulaire",
+    "source": {
+      "type": "modele",
+      "ref": null
+    },
+    "doute": null,
+    "review_status": "a_relire",
+    "enonce": "Le mot est là, sur le bout de la langue, mais en français. Demande à Sara : « Comment dit-on « rayon » en darija ? »",
+    "reponses": [
+      {
+        "arabe": "كيف كيڭولو « الريون » ب الدارجة؟",
+        "latin": "kif kaygoulou « rriyoun » b ddarija?",
+        "francais": "Comment dit-on « rayon » en darija ?",
+        "audio": null,
+        "segments": [
+          {
+            "arabe": "كيف كيڭولو",
+            "latin": "kif kaygoulou",
+            "mot_id": "b1-60-kif-kaygoulou",
+            "nature": "expression",
+            "glose": "comme on dit",
+            "francais_indices": [
+              0,
+              1
+            ]
+          },
+          {
+            "arabe": "الريون",
+            "latin": "rriyoun",
+            "mot_id": "b2-84-rriyoun",
+            "nature": "nom",
+            "glose": "le rayon (du magasin)",
+            "francais_indices": [
+              2
+            ]
+          },
+          {
+            "arabe": "ب",
+            "latin": "b",
+            "mot_id": null,
+            "nature": "preposition",
+            "glose": "avec, de",
+            "francais_indices": [
+              3
+            ]
+          },
+          {
+            "arabe": "الدارجة",
+            "latin": "ddarija",
+            "mot_id": "a1-01-darija",
+            "nature": "nom",
+            "parties": [
+              {
+                "arabe": "ال",
+                "latin": "d",
+                "role": "article"
+              },
+              {
+                "arabe": "دارجة",
+                "latin": "darija",
+                "role": "radical"
+              }
+            ],
+            "glose": "la darija",
+            "francais_indices": [
+              4
+            ]
+          }
+        ]
+      },
+      {
+        "arabe": "كيفاش كيڭولو « الريون » ب الدارجة؟",
+        "latin": "kifach kaygoulou « rriyoun » b ddarija?",
+        "francais": "Comment dit-on « rayon » en darija ?",
+        "audio": null,
+        "segments": [
+          {
+            "arabe": "كيفاش",
+            "latin": "kifach",
+            "mot_id": "a1-10-kifach",
+            "nature": "interrogatif",
+            "glose": "comment",
+            "francais_indices": [
+              0
+            ]
+          },
+          {
+            "arabe": "كيڭولو",
+            "latin": "kaygoulou",
+            "mot_id": "b1-38-gal",
+            "nature": "verbe",
+            "glose": "ils disent",
+            "francais_indices": [
+              1
+            ]
+          },
+          {
+            "arabe": "الريون",
+            "latin": "rriyoun",
+            "mot_id": "b2-84-rriyoun",
+            "nature": "nom",
+            "glose": "le rayon (du magasin)",
+            "francais_indices": [
+              2
+            ]
+          },
+          {
+            "arabe": "ب",
+            "latin": "b",
+            "mot_id": null,
+            "nature": "preposition",
+            "glose": "avec, de",
+            "francais_indices": [
+              3
+            ]
+          },
+          {
+            "arabe": "الدارجة",
+            "latin": "ddarija",
+            "mot_id": "a1-01-darija",
+            "nature": "nom",
+            "parties": [
+              {
+                "arabe": "ال",
+                "latin": "d",
+                "role": "article"
+              },
+              {
+                "arabe": "دارجة",
+                "latin": "darija",
+                "role": "radical"
+              }
+            ],
+            "glose": "la darija",
+            "francais_indices": [
+              4
+            ]
+          }
+        ]
+      },
+      {
+        "arabe": "كيف كيڭولو ب الدارجة « الريون »؟",
+        "latin": "kif kaygoulou b ddarija « rriyoun »?",
+        "francais": "Comment dit-on en darija « rayon » ?",
+        "audio": null,
+        "segments": [
+          {
+            "arabe": "كيف كيڭولو",
+            "latin": "kif kaygoulou",
+            "mot_id": "b1-60-kif-kaygoulou",
+            "nature": "expression",
+            "glose": "comme on dit",
+            "francais_indices": [
+              0,
+              1
+            ]
+          },
+          {
+            "arabe": "ب",
+            "latin": "b",
+            "mot_id": null,
+            "nature": "preposition",
+            "glose": "avec, de",
+            "francais_indices": [
+              2
+            ]
+          },
+          {
+            "arabe": "الدارجة",
+            "latin": "ddarija",
+            "mot_id": "a1-01-darija",
+            "nature": "nom",
+            "parties": [
+              {
+                "arabe": "ال",
+                "latin": "d",
+                "role": "article"
+              },
+              {
+                "arabe": "دارجة",
+                "latin": "darija",
+                "role": "radical"
+              }
+            ],
+            "glose": "la darija",
+            "francais_indices": [
+              3
+            ]
+          },
+          {
+            "arabe": "الريون",
+            "latin": "rriyoun",
+            "mot_id": "b2-84-rriyoun",
+            "nature": "nom",
+            "glose": "le rayon (du magasin)",
+            "francais_indices": [
+              4
+            ]
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "b2-84-l4-ex10",
+    "type": "replique",
+    "consigne": "Choisir la bonne réponse",
+    "explication": "Expliquer un mot français à quelqu’un.",
+    "cibles": [
+      {
+        "sorte": "notion",
+        "id": "notion-alternance"
+      }
+    ],
+    "erreur_visee": "vocabulaire",
+    "source": {
+      "type": "modele",
+      "ref": null
+    },
+    "doute": null,
+    "review_status": "a_relire",
+    "contexte": "Tu dis à la vieille dame du marché que tu vas au « soupirmarchi ». Elle plisse les yeux : « chnou houwa? »",
+    "choix": [
+      {
+        "phrase": {
+          "arabe": "سوپيرمارشي! سوپيرمارشي!",
+          "latin": "soupirmarchi! soupirmarchi!",
+          "francais": "Supermarché ! Supermarché !",
+          "audio": null,
+          "segments": [
+            {
+              "arabe": "سوپيرمارشي",
+              "latin": "soupirmarchi",
+              "mot_id": "b2-84-soupirmarchi",
+              "nature": "nom",
+              "glose": "supermarché",
+              "francais_indices": [
+                0
+              ]
+            },
+            {
+              "arabe": "سوپيرمارشي",
+              "latin": "soupirmarchi",
+              "mot_id": "b2-84-soupirmarchi",
+              "nature": "nom",
+              "glose": "supermarché",
+              "francais_indices": [
+                1
+              ]
+            }
+          ]
+        },
+        "correcte": false,
+        "explication": "Plus fort n’est pas plus clair. Et maintenant, tout le souk regarde."
+      },
+      {
+        "phrase": {
+          "arabe": "السوپيرمارشي فيه الريونات.",
+          "latin": "ssoupirmarchi fih rriyounat.",
+          "francais": "Le supermarché, il y a des rayons.",
+          "audio": null,
+          "segments": [
+            {
+              "arabe": "السوپيرمارشي",
+              "latin": "ssoupirmarchi",
+              "mot_id": "b2-84-soupirmarchi",
+              "nature": "nom",
+              "glose": "le supermarché",
+              "francais_indices": [
+                0,
+                1
+              ]
+            },
+            {
+              "arabe": "فيه",
+              "latin": "fih",
+              "mot_id": "a2-22-fih",
+              "nature": "preposition",
+              "parties": [
+                {
+                  "arabe": "في",
+                  "latin": "fi",
+                  "nature": "preposition",
+                  "role": "radical"
+                },
+                {
+                  "arabe": "ه",
+                  "latin": "h",
+                  "nature": "pronom",
+                  "role": "pronom"
+                }
+              ],
+              "glose": "dedans ; dans lui",
+              "francais_indices": [
+                2,
+                3,
+                4
+              ]
+            },
+            {
+              "arabe": "الريونات",
+              "latin": "rriyounat",
+              "mot_id": "b2-84-rriyoun",
+              "nature": "nom",
+              "glose": "les rayons (du magasin)",
+              "francais_indices": [
+                5,
+                6
+              ]
+            }
+          ]
+        },
+        "correcte": false,
+        "explication": "Un mot français pour en expliquer un autre : elle plisse les yeux deux fois plus."
+      },
+      {
+        "phrase": {
+          "arabe": "سوپيرمارشي، يعني حانوت كبير بزاف.",
+          "latin": "soupirmarchi, ya3ni 7anout kbir bezzaf.",
+          "francais": "Un supermarché, c’est-à-dire une épicerie très grande.",
+          "audio": null,
+          "segments": [
+            {
+              "arabe": "سوپيرمارشي",
+              "latin": "soupirmarchi",
+              "mot_id": "b2-84-soupirmarchi",
+              "nature": "nom",
+              "glose": "supermarché",
+              "francais_indices": [
+                0,
+                1
+              ]
+            },
+            {
+              "arabe": "يعني",
+              "latin": "ya3ni",
+              "mot_id": "b1-39-ya3ni",
+              "nature": "connecteur",
+              "glose": "c’est-à-dire, autrement dit",
+              "francais_indices": [
+                2,
+                3
+              ]
+            },
+            {
+              "arabe": "حانوت",
+              "latin": "7anout",
+              "mot_id": "a1-05-7anout",
+              "nature": "nom",
+              "glose": "boutique, épicerie",
+              "francais_indices": [
+                4,
+                5
+              ]
+            },
+            {
+              "arabe": "كبير",
+              "latin": "kbir",
+              "mot_id": "a1-02-kbir",
+              "nature": "adjectif",
+              "glose": "grand, âgé",
+              "francais_indices": [
+                7
+              ]
+            },
+            {
+              "arabe": "بزاف",
+              "latin": "bezzaf",
+              "mot_id": "a1-03-bezzaf",
+              "nature": "adverbe",
+              "glose": "beaucoup, très",
+              "francais_indices": [
+                6
+              ]
+            }
+          ]
+        },
+        "correcte": true,
+        "explication": "Oui. ya3ni, puis des mots simples. Elle hoche la tête : le sien est plus joli."
+      }
+    ]
+  },
+  {
+    "id": "b2-84-l4-ex11",
+    "type": "saisie",
+    "consigne": "Répondre en darija",
+    "explication": "iyeh, kayn, soupirmarchi, puis 9rib.",
+    "cibles": [
+      {
+        "sorte": "mot",
+        "id": "b2-84-soupirmarchi"
+      }
+    ],
+    "erreur_visee": "vocabulaire",
+    "source": {
+      "type": "modele",
+      "ref": null
+    },
+    "doute": null,
+    "review_status": "a_relire",
+    "enonce": "Un voisin tout neuf te demande : « wach kayn chi soupirmarchi hna? » Réponds : « Oui, il y a un supermarché tout près. »",
+    "reponses": [
+      {
+        "arabe": "إيه، كاين سوپيرمارشي قريب.",
+        "latin": "iyeh, kayn soupirmarchi 9rib.",
+        "francais": "Oui, il y a un supermarché tout près.",
+        "audio": null,
+        "segments": [
+          {
+            "arabe": "إيه",
+            "latin": "iyeh",
+            "mot_id": "a1-01-iyeh",
+            "nature": "expression",
+            "glose": "oui",
+            "francais_indices": [
+              0
+            ]
+          },
+          {
+            "arabe": "كاين",
+            "latin": "kayn",
+            "mot_id": "a1-07-kayn",
+            "nature": "expression",
+            "glose": "il y a",
+            "francais_indices": [
+              1,
+              2,
+              3
+            ]
+          },
+          {
+            "arabe": "سوپيرمارشي",
+            "latin": "soupirmarchi",
+            "mot_id": "b2-84-soupirmarchi",
+            "nature": "nom",
+            "glose": "supermarché",
+            "francais_indices": [
+              4,
+              5
+            ]
+          },
+          {
+            "arabe": "قريب",
+            "latin": "9rib",
+            "mot_id": "a1-05-9rib",
+            "nature": "adverbe",
+            "glose": "bientôt, presque",
+            "francais_indices": [
+              6,
+              7
+            ]
+          }
+        ]
+      },
+      {
+        "arabe": "إيه، كاين واحد السوپيرمارشي قريب.",
+        "latin": "iyeh, kayn wa7ed ssoupirmarchi 9rib.",
+        "francais": "Oui, il y a un supermarché tout près.",
+        "audio": null,
+        "segments": [
+          {
+            "arabe": "إيه",
+            "latin": "iyeh",
+            "mot_id": "a1-01-iyeh",
+            "nature": "expression",
+            "glose": "oui",
+            "francais_indices": [
+              0
+            ]
+          },
+          {
+            "arabe": "كاين",
+            "latin": "kayn",
+            "mot_id": "a1-07-kayn",
+            "nature": "expression",
+            "glose": "il y a",
+            "francais_indices": [
+              1,
+              2,
+              3
+            ]
+          },
+          {
+            "arabe": "واحد",
+            "latin": "wa7ed",
+            "mot_id": "a1-14-wa7ed",
+            "nature": "nombre",
+            "glose": "un",
+            "francais_indices": [
+              4,
+              5
+            ]
+          },
+          {
+            "arabe": "السوپيرمارشي",
+            "latin": "ssoupirmarchi",
+            "mot_id": "b2-84-soupirmarchi",
+            "nature": "nom",
+            "glose": "le supermarché",
+            "francais_indices": [
+              4,
+              5
+            ]
+          },
+          {
+            "arabe": "قريب",
+            "latin": "9rib",
+            "mot_id": "a1-05-9rib",
+            "nature": "adverbe",
+            "glose": "bientôt, presque",
+            "francais_indices": [
+              6,
+              7
+            ]
+          }
+        ]
+      },
+      {
+        "arabe": "إيه، كاين سوپيرمارشي قريب من هنا.",
+        "latin": "iyeh, kayn soupirmarchi 9rib men hna.",
+        "francais": "Oui, il y a un supermarché tout près d’ici.",
+        "audio": null,
+        "segments": [
+          {
+            "arabe": "إيه",
+            "latin": "iyeh",
+            "mot_id": "a1-01-iyeh",
+            "nature": "expression",
+            "glose": "oui",
+            "francais_indices": [
+              0
+            ]
+          },
+          {
+            "arabe": "كاين",
+            "latin": "kayn",
+            "mot_id": "a1-07-kayn",
+            "nature": "expression",
+            "glose": "il y a",
+            "francais_indices": [
+              1,
+              2,
+              3
+            ]
+          },
+          {
+            "arabe": "سوپيرمارشي",
+            "latin": "soupirmarchi",
+            "mot_id": "b2-84-soupirmarchi",
+            "nature": "nom",
+            "glose": "supermarché",
+            "francais_indices": [
+              4,
+              5
+            ]
+          },
+          {
+            "arabe": "قريب",
+            "latin": "9rib",
+            "mot_id": "a1-05-9rib",
+            "nature": "adverbe",
+            "glose": "bientôt, presque",
+            "francais_indices": [
+              6,
+              7
+            ]
+          },
+          {
+            "arabe": "من",
+            "latin": "men",
+            "mot_id": "a1-01-men",
+            "nature": "preposition",
+            "glose": "de",
+            "francais_indices": [
+              8
+            ]
+          },
+          {
+            "arabe": "هنا",
+            "latin": "hna",
+            "mot_id": "a1-01-hna",
+            "nature": "adverbe",
+            "glose": "ici",
+            "francais_indices": [
+              9
+            ]
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "b2-84-l5-ex1",
+    "type": "qcm",
+    "consigne": "Choisir la bonne traduction",
+    "explication": "nsit : j’ai oublié ; f ddar : à la maison.",
+    "cibles": [
+      {
+        "sorte": "mot",
+        "id": "b2-84-pourtabl"
+      }
+    ],
+    "erreur_visee": "vocabulaire",
+    "source": {
+      "type": "modele",
+      "ref": null
+    },
+    "doute": null,
+    "review_status": "a_relire",
+    "phrase": {
+      "arabe": "نسيت الپورطابل ف الدار.",
+      "latin": "nsit lpourtabl f ddar.",
+      "francais": "J’ai oublié le portable à la maison.",
+      "audio": null,
+      "segments": [
+        {
+          "arabe": "نسيت",
+          "latin": "nsit",
+          "mot_id": "a2-35-nsa",
+          "nature": "verbe",
+          "glose": "j’ai oublié",
+          "francais_indices": [
+            0,
+            1,
+            2
+          ]
+        },
+        {
+          "arabe": "الپورطابل",
+          "latin": "lpourtabl",
+          "mot_id": "b2-84-pourtabl",
+          "nature": "nom",
+          "glose": "le portable",
+          "francais_indices": [
+            3,
+            4
+          ]
+        },
+        {
+          "arabe": "ف",
+          "latin": "f",
+          "mot_id": "a1-01-f",
+          "nature": "preposition",
+          "glose": "dans",
+          "francais_indices": [
+            5
+          ]
+        },
+        {
+          "arabe": "الدار",
+          "latin": "ddar",
+          "mot_id": "a1-02-ddar",
+          "nature": "nom",
+          "parties": [
+            {
+              "arabe": "ال",
+              "latin": "d",
+              "role": "article"
+            },
+            {
+              "arabe": "دار",
+              "latin": "dar",
+              "role": "radical"
+            }
+          ],
+          "glose": "la maison",
+          "francais_indices": [
+            6,
+            7
+          ]
+        }
+      ]
+    },
+    "choix": [
+      "J’ai perdu la clé de la maison.",
+      "J’ai oublié le portable à la maison.",
+      "Le portable ne marche pas à la maison."
+    ],
+    "bonne": 1
+  },
+  {
+    "id": "b2-84-l5-ex2",
+    "type": "trou",
+    "consigne": "Compléter : attention",
+    "explication": "Se dit toujours une seconde trop tard.",
+    "cibles": [
+      {
+        "sorte": "mot",
+        "id": "b2-84-atansyoun"
+      }
+    ],
+    "erreur_visee": "vocabulaire",
+    "source": {
+      "type": "modele",
+      "ref": null
+    },
+    "doute": null,
+    "review_status": "a_relire",
+    "phrase": {
+      "arabe": "أطونسيون، الما سخون!",
+      "latin": "atansyoun, lma s5oun!",
+      "francais": "Attention, l’eau est chaude !",
+      "audio": null,
+      "segments": [
+        {
+          "arabe": "أطونسيون",
+          "latin": "atansyoun",
+          "mot_id": "b2-84-atansyoun",
+          "nature": "expression",
+          "glose": "attention",
+          "francais_indices": [
+            0
+          ]
+        },
+        {
+          "arabe": "الما",
+          "latin": "lma",
+          "mot_id": "a1-03-lma",
+          "nature": "nom",
+          "parties": [
+            {
+              "arabe": "ال",
+              "latin": "l",
+              "role": "article"
+            },
+            {
+              "arabe": "ما",
+              "latin": "ma",
+              "role": "radical"
+            }
+          ],
+          "glose": "l’eau, de l’eau",
+          "francais_indices": [
+            1,
+            2
+          ]
+        },
+        {
+          "arabe": "سخون",
+          "latin": "s5oun",
+          "mot_id": "a1-03-s5oun",
+          "nature": "adjectif",
+          "glose": "chaud",
+          "francais_indices": [
+            3,
+            4
+          ]
+        }
+      ]
+    },
+    "segment": 0,
+    "distracteurs": [
+      {
+        "arabe": "سورتو",
+        "latin": "sourtou"
+      },
+      {
+        "arabe": "الفورما",
+        "latin": "lfourma"
+      }
+    ]
+  },
+  {
+    "id": "b2-84-l5-ex3",
+    "type": "trou",
+    "consigne": "Compléter : surtout",
+    "explication": "Il aime la mer. Un peu moins quand elle est pleine de monde.",
+    "cibles": [
+      {
+        "sorte": "mot",
+        "id": "b2-84-sourtou"
+      }
+    ],
+    "erreur_visee": "vocabulaire",
+    "source": {
+      "type": "modele",
+      "ref": null
+    },
+    "doute": null,
+    "review_status": "a_relire",
+    "phrase": {
+      "arabe": "كنبغي البحر، سورتو ف الصباح.",
+      "latin": "kanbghi lb7er, sourtou f SSba7.",
+      "francais": "J’aime la mer, surtout le matin.",
+      "audio": null,
+      "segments": [
+        {
+          "arabe": "كنبغي",
+          "latin": "kanbghi",
+          "mot_id": "a1-03-bgha",
+          "nature": "verbe",
+          "parties": [
+            {
+              "arabe": "كن",
+              "latin": "kan",
+              "role": "prefixe"
+            },
+            {
+              "arabe": "بغي",
+              "latin": "bghi",
+              "role": "radical"
+            }
+          ],
+          "glose": "j’aime",
+          "francais_indices": [
+            0,
+            1
+          ]
+        },
+        {
+          "arabe": "البحر",
+          "latin": "lb7er",
+          "mot_id": "a1-05-b7er",
+          "nature": "nom",
+          "parties": [
+            {
+              "arabe": "ال",
+              "latin": "l",
+              "role": "article"
+            },
+            {
+              "arabe": "بحر",
+              "latin": "b7er",
+              "role": "radical"
+            }
+          ],
+          "glose": "la mer, la plage",
+          "francais_indices": [
+            2,
+            3
+          ]
+        },
+        {
+          "arabe": "سورتو",
+          "latin": "sourtou",
+          "mot_id": "b2-84-sourtou",
+          "nature": "adverbe",
+          "glose": "surtout",
+          "francais_indices": [
+            4
+          ]
+        },
+        {
+          "arabe": "ف",
+          "latin": "f",
+          "mot_id": "a1-01-f",
+          "nature": "preposition",
+          "glose": "dans",
+          "francais_indices": [
+            5
+          ]
+        },
+        {
+          "arabe": "الصباح",
+          "latin": "SSba7",
+          "mot_id": "a1-06-sba7",
+          "nature": "nom",
+          "parties": [
+            {
+              "arabe": "ال",
+              "latin": "S",
+              "role": "article"
+            },
+            {
+              "arabe": "صباح",
+              "latin": "Sba7",
+              "role": "radical"
+            }
+          ],
+          "glose": "le matin",
+          "francais_indices": [
+            6
+          ]
+        }
+      ]
+    },
+    "segment": 2,
+    "distracteurs": [
+      {
+        "arabe": "أطونسيون",
+        "latin": "atansyoun"
+      },
+      {
+        "arabe": "الدونتيست",
+        "latin": "ddantist"
+      }
+    ]
+  },
+  {
+    "id": "b2-84-l5-ex4",
+    "type": "ordre",
+    "consigne": "Remettre les mots dans l’ordre",
+    "explication": "Aujourd’hui d’abord, puis moi, puis mon état.",
+    "cibles": [
+      {
+        "sorte": "mot",
+        "id": "b2-84-lfourma"
+      }
+    ],
+    "erreur_visee": "ordre",
+    "source": {
+      "type": "modele",
+      "ref": null
+    },
+    "doute": null,
+    "review_status": "a_relire",
+    "phrase": {
+      "arabe": "اليوم أنا ف الفورما!",
+      "latin": "lyoum ana f lfourma!",
+      "francais": "Aujourd’hui, je suis en forme !",
+      "audio": null,
+      "segments": [
+        {
+          "arabe": "اليوم",
+          "latin": "lyoum",
+          "mot_id": "a1-06-lyoum",
+          "nature": "adverbe",
+          "glose": "aujourd’hui",
+          "francais_indices": [
+            0
+          ]
+        },
+        {
+          "arabe": "أنا",
+          "latin": "ana",
+          "mot_id": "a1-01-ana",
+          "nature": "pronom",
+          "glose": "moi, je",
+          "francais_indices": [
+            1,
+            2
+          ]
+        },
+        {
+          "arabe": "ف",
+          "latin": "f",
+          "mot_id": "a1-01-f",
+          "nature": "preposition",
+          "glose": "dans",
+          "francais_indices": [
+            3
+          ]
+        },
+        {
+          "arabe": "الفورما",
+          "latin": "lfourma",
+          "mot_id": "b2-84-lfourma",
+          "nature": "nom",
+          "glose": "la forme (physique)",
+          "francais_indices": [
+            4
+          ]
+        }
+      ]
+    },
+    "autres_ordres": [
+      [
+        1,
+        2,
+        3,
+        0
+      ],
+      [
+        1,
+        0,
+        2,
+        3
+      ]
+    ]
+  },
+  {
+    "id": "b2-84-l5-ex5",
+    "type": "association",
+    "consigne": "Relier chaque mot à son sens",
+    "explication": "Conseils d’une mère, dans l’ordre du départ.",
+    "cibles": [
+      {
+        "sorte": "mot",
+        "id": "b2-84-atansyoun"
+      },
+      {
+        "sorte": "mot",
+        "id": "b2-84-sourtou"
+      },
+      {
+        "sorte": "mot",
+        "id": "b2-84-lfourma"
+      },
+      {
+        "sorte": "mot",
+        "id": "b2-84-pourtabl"
+      },
+      {
+        "sorte": "mot",
+        "id": "b2-84-dantist"
+      }
+    ],
+    "erreur_visee": "vocabulaire",
+    "source": {
+      "type": "modele",
+      "ref": null
+    },
+    "doute": null,
+    "review_status": "a_relire",
+    "paires": [
+      {
+        "mot_id": "b2-84-atansyoun",
+        "francais": "attention"
+      },
+      {
+        "mot_id": "b2-84-sourtou",
+        "francais": "surtout"
+      },
+      {
+        "mot_id": "b2-84-lfourma",
+        "francais": "forme (physique)"
+      },
+      {
+        "mot_id": "b2-84-pourtabl",
+        "francais": "portable"
+      },
+      {
+        "mot_id": "b2-84-dantist",
+        "francais": "dentiste"
+      }
+    ]
+  },
+  {
+    "id": "b2-84-l5-ex6",
+    "type": "trou",
+    "consigne": "Compléter : le dentiste",
+    "explication": "Il pose des questions pendant que tu as la bouche ouverte.",
+    "cibles": [
+      {
+        "sorte": "mot",
+        "id": "b2-84-dantist"
+      }
+    ],
+    "erreur_visee": "vocabulaire",
+    "source": {
+      "type": "modele",
+      "ref": null
+    },
+    "doute": null,
+    "review_status": "a_relire",
+    "phrase": {
+      "arabe": "عندي رانديفو عند الدونتيست.",
+      "latin": "3endi randivou 3end ddantist.",
+      "francais": "J’ai rendez-vous chez le dentiste.",
+      "audio": null,
+      "segments": [
+        {
+          "arabe": "عندي",
+          "latin": "3endi",
+          "mot_id": "a1-02-3endi",
+          "nature": "expression",
+          "parties": [
+            {
+              "arabe": "عند",
+              "latin": "3end",
+              "role": "radical"
+            },
+            {
+              "arabe": "ي",
+              "latin": "i",
+              "role": "pronom"
+            }
+          ],
+          "glose": "j’ai",
+          "francais_indices": [
+            0,
+            1
+          ]
+        },
+        {
+          "arabe": "رانديفو",
+          "latin": "randivou",
+          "mot_id": "a1-06-randivou",
+          "nature": "nom",
+          "glose": "rendez-vous",
+          "francais_indices": [
+            2
+          ]
+        },
+        {
+          "arabe": "عند",
+          "latin": "3end",
+          "mot_id": null,
+          "nature": "preposition",
+          "glose": "chez",
+          "francais_indices": [
+            3
+          ]
+        },
+        {
+          "arabe": "الدونتيست",
+          "latin": "ddantist",
+          "mot_id": "b2-84-dantist",
+          "nature": "nom",
+          "glose": "le dentiste",
+          "francais_indices": [
+            4,
+            5
+          ]
+        }
+      ]
+    },
+    "segment": 3,
+    "distracteurs": [
+      {
+        "arabe": "الپورطابل",
+        "latin": "lpourtabl"
+      },
+      {
+        "arabe": "الفورما",
+        "latin": "lfourma"
+      }
+    ]
+  },
+  {
+    "id": "b2-84-l5-ex7",
+    "type": "trou",
+    "consigne": "Compléter : la forme",
+    "explication": "Dix kilomètres ce matin. Demain, on verra.",
+    "cibles": [
+      {
+        "sorte": "mot",
+        "id": "b2-84-lfourma"
+      }
+    ],
+    "erreur_visee": "vocabulaire",
+    "source": {
+      "type": "modele",
+      "ref": null
+    },
+    "doute": null,
+    "review_status": "a_relire",
+    "phrase": {
+      "arabe": "اليوم أنا ف الفورما!",
+      "latin": "lyoum ana f lfourma!",
+      "francais": "Aujourd’hui, je suis en forme !",
+      "audio": null,
+      "segments": [
+        {
+          "arabe": "اليوم",
+          "latin": "lyoum",
+          "mot_id": "a1-06-lyoum",
+          "nature": "adverbe",
+          "glose": "aujourd’hui",
+          "francais_indices": [
+            0
+          ]
+        },
+        {
+          "arabe": "أنا",
+          "latin": "ana",
+          "mot_id": "a1-01-ana",
+          "nature": "pronom",
+          "glose": "moi, je",
+          "francais_indices": [
+            1,
+            2
+          ]
+        },
+        {
+          "arabe": "ف",
+          "latin": "f",
+          "mot_id": "a1-01-f",
+          "nature": "preposition",
+          "glose": "dans",
+          "francais_indices": [
+            3
+          ]
+        },
+        {
+          "arabe": "الفورما",
+          "latin": "lfourma",
+          "mot_id": "b2-84-lfourma",
+          "nature": "nom",
+          "glose": "la forme (physique)",
+          "francais_indices": [
+            4
+          ]
+        }
+      ]
+    },
+    "segment": 3,
+    "distracteurs": [
+      {
+        "arabe": "الپورطابل",
+        "latin": "lpourtabl"
+      },
+      {
+        "arabe": "الدونتيست",
+        "latin": "ddantist"
+      }
+    ]
+  },
+  {
+    "id": "b2-84-l5-ex8",
+    "type": "saisie",
+    "consigne": "Écrire la phrase en darija",
+    "explication": "nsit, lpourtabl, f, puis ddar.",
+    "cibles": [
+      {
+        "sorte": "mot",
+        "id": "b2-84-pourtabl"
+      }
+    ],
+    "erreur_visee": "vocabulaire",
+    "source": {
+      "type": "modele",
+      "ref": null
+    },
+    "doute": null,
+    "review_status": "a_relire",
+    "enonce": "Tu fouilles la poche gauche, la droite, le sac, puis ton âme. Avoue à ton ami : « J’ai oublié le portable à la maison. »",
+    "reponses": [
+      {
+        "arabe": "نسيت الپورطابل ف الدار.",
+        "latin": "nsit lpourtabl f ddar.",
+        "francais": "J’ai oublié le portable à la maison.",
+        "audio": null,
+        "segments": [
+          {
+            "arabe": "نسيت",
+            "latin": "nsit",
+            "mot_id": "a2-35-nsa",
+            "nature": "verbe",
+            "glose": "j’ai oublié",
+            "francais_indices": [
+              0,
+              1,
+              2
+            ]
+          },
+          {
+            "arabe": "الپورطابل",
+            "latin": "lpourtabl",
+            "mot_id": "b2-84-pourtabl",
+            "nature": "nom",
+            "glose": "le portable",
+            "francais_indices": [
+              3,
+              4
+            ]
+          },
+          {
+            "arabe": "ف",
+            "latin": "f",
+            "mot_id": "a1-01-f",
+            "nature": "preposition",
+            "glose": "dans",
+            "francais_indices": [
+              5
+            ]
+          },
+          {
+            "arabe": "الدار",
+            "latin": "ddar",
+            "mot_id": "a1-02-ddar",
+            "nature": "nom",
+            "parties": [
+              {
+                "arabe": "ال",
+                "latin": "d",
+                "role": "article"
+              },
+              {
+                "arabe": "دار",
+                "latin": "dar",
+                "role": "radical"
+              }
+            ],
+            "glose": "la maison",
+            "francais_indices": [
+              6,
+              7
+            ]
+          }
+        ]
+      },
+      {
+        "arabe": "نسيت الپورطابل ديالي ف الدار.",
+        "latin": "nsit lpourtabl dyali f ddar.",
+        "francais": "J’ai oublié mon portable à la maison.",
+        "audio": null,
+        "segments": [
+          {
+            "arabe": "نسيت",
+            "latin": "nsit",
+            "mot_id": "a2-35-nsa",
+            "nature": "verbe",
+            "glose": "j’ai oublié",
+            "francais_indices": [
+              0,
+              1,
+              2
+            ]
+          },
+          {
+            "arabe": "الپورطابل",
+            "latin": "lpourtabl",
+            "mot_id": "b2-84-pourtabl",
+            "nature": "nom",
+            "glose": "le portable",
+            "francais_indices": [
+              4
+            ]
+          },
+          {
+            "arabe": "ديالي",
+            "latin": "dyali",
+            "mot_id": "a1-02-dyal",
+            "nature": "pronom",
+            "parties": [
+              {
+                "arabe": "ديال",
+                "latin": "dyal",
+                "role": "radical"
+              },
+              {
+                "arabe": "ي",
+                "latin": "i",
+                "role": "pronom"
+              }
+            ],
+            "glose": "à moi : mon, ma",
+            "francais_indices": [
+              3
+            ]
+          },
+          {
+            "arabe": "ف",
+            "latin": "f",
+            "mot_id": "a1-01-f",
+            "nature": "preposition",
+            "glose": "dans",
+            "francais_indices": [
+              5
+            ]
+          },
+          {
+            "arabe": "الدار",
+            "latin": "ddar",
+            "mot_id": "a1-02-ddar",
+            "nature": "nom",
+            "parties": [
+              {
+                "arabe": "ال",
+                "latin": "d",
+                "role": "article"
+              },
+              {
+                "arabe": "دار",
+                "latin": "dar",
+                "role": "radical"
+              }
+            ],
+            "glose": "la maison",
+            "francais_indices": [
+              6,
+              7
+            ]
+          }
+        ]
+      },
+      {
+        "arabe": "نسيت التيليفون ف الدار.",
+        "latin": "nsit ttilifoun f ddar.",
+        "francais": "J’ai oublié le téléphone à la maison.",
+        "audio": null,
+        "segments": [
+          {
+            "arabe": "نسيت",
+            "latin": "nsit",
+            "mot_id": "a2-35-nsa",
+            "nature": "verbe",
+            "glose": "j’ai oublié",
+            "francais_indices": [
+              0,
+              1,
+              2
+            ]
+          },
+          {
+            "arabe": "التيليفون",
+            "latin": "ttilifoun",
+            "mot_id": "a1-14-tilifoun",
+            "nature": "nom",
+            "parties": [
+              {
+                "arabe": "ال",
+                "latin": "t",
+                "role": "article"
+              },
+              {
+                "arabe": "تيليفون",
+                "latin": "tilifoun",
+                "role": "radical"
+              }
+            ],
+            "glose": "le téléphone",
+            "francais_indices": [
+              3,
+              4
+            ]
+          },
+          {
+            "arabe": "ف",
+            "latin": "f",
+            "mot_id": "a1-01-f",
+            "nature": "preposition",
+            "glose": "dans",
+            "francais_indices": [
+              5
+            ]
+          },
+          {
+            "arabe": "الدار",
+            "latin": "ddar",
+            "mot_id": "a1-02-ddar",
+            "nature": "nom",
+            "parties": [
+              {
+                "arabe": "ال",
+                "latin": "d",
+                "role": "article"
+              },
+              {
+                "arabe": "دار",
+                "latin": "dar",
+                "role": "radical"
+              }
+            ],
+            "glose": "la maison",
+            "francais_indices": [
+              6,
+              7
+            ]
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "b2-84-l5-ex9",
+    "type": "saisie",
+    "consigne": "Écrire la phrase en darija",
+    "explication": "atansyoun (ou redd lbal), lma, puis s5oun.",
+    "cibles": [
+      {
+        "sorte": "mot",
+        "id": "b2-84-atansyoun"
+      }
+    ],
+    "erreur_visee": "vocabulaire",
+    "source": {
+      "type": "modele",
+      "ref": null
+    },
+    "doute": null,
+    "review_status": "a_relire",
+    "enonce": "Ton invité tend la main vers la bouilloire avec une belle confiance. Crie : « Attention, l’eau est chaude ! »",
+    "reponses": [
+      {
+        "arabe": "أطونسيون، الما سخون!",
+        "latin": "atansyoun, lma s5oun!",
+        "francais": "Attention, l’eau est chaude !",
+        "audio": null,
+        "segments": [
+          {
+            "arabe": "أطونسيون",
+            "latin": "atansyoun",
+            "mot_id": "b2-84-atansyoun",
+            "nature": "expression",
+            "glose": "attention",
+            "francais_indices": [
+              0
+            ]
+          },
+          {
+            "arabe": "الما",
+            "latin": "lma",
+            "mot_id": "a1-03-lma",
+            "nature": "nom",
+            "parties": [
+              {
+                "arabe": "ال",
+                "latin": "l",
+                "role": "article"
+              },
+              {
+                "arabe": "ما",
+                "latin": "ma",
+                "role": "radical"
+              }
+            ],
+            "glose": "l’eau, de l’eau",
+            "francais_indices": [
+              1,
+              2
+            ]
+          },
+          {
+            "arabe": "سخون",
+            "latin": "s5oun",
+            "mot_id": "a1-03-s5oun",
+            "nature": "adjectif",
+            "glose": "chaud",
+            "francais_indices": [
+              3,
+              4
+            ]
+          }
+        ]
+      },
+      {
+        "arabe": "ردّ البال، الما سخون!",
+        "latin": "redd lbal, lma s5oun!",
+        "francais": "Attention, l’eau est chaude !",
+        "audio": null,
+        "segments": [
+          {
+            "arabe": "ردّ البال",
+            "latin": "redd lbal",
+            "mot_id": "a2-23-redd-lbal",
+            "nature": "expression",
+            "glose": "fais attention",
+            "francais_indices": [
+              0
+            ]
+          },
+          {
+            "arabe": "الما",
+            "latin": "lma",
+            "mot_id": "a1-03-lma",
+            "nature": "nom",
+            "parties": [
+              {
+                "arabe": "ال",
+                "latin": "l",
+                "role": "article"
+              },
+              {
+                "arabe": "ما",
+                "latin": "ma",
+                "role": "radical"
+              }
+            ],
+            "glose": "l’eau, de l’eau",
+            "francais_indices": [
+              1,
+              2
+            ]
+          },
+          {
+            "arabe": "سخون",
+            "latin": "s5oun",
+            "mot_id": "a1-03-s5oun",
+            "nature": "adjectif",
+            "glose": "chaud",
+            "francais_indices": [
+              3,
+              4
+            ]
+          }
+        ]
+      },
+      {
+        "arabe": "أطونسيون، راه الما سخون!",
+        "latin": "atansyoun, rah lma s5oun!",
+        "francais": "Attention, l’eau est chaude !",
+        "audio": null,
+        "segments": [
+          {
+            "arabe": "أطونسيون",
+            "latin": "atansyoun",
+            "mot_id": "b2-84-atansyoun",
+            "nature": "expression",
+            "glose": "attention",
+            "francais_indices": [
+              0
+            ]
+          },
+          {
+            "arabe": "راه",
+            "latin": "rah",
+            "mot_id": "a2-22-rah",
+            "nature": "autre",
+            "glose": "il est (bien) là",
+            "francais_indices": []
+          },
+          {
+            "arabe": "الما",
+            "latin": "lma",
+            "mot_id": "a1-03-lma",
+            "nature": "nom",
+            "parties": [
+              {
+                "arabe": "ال",
+                "latin": "l",
+                "role": "article"
+              },
+              {
+                "arabe": "ما",
+                "latin": "ma",
+                "role": "radical"
+              }
+            ],
+            "glose": "l’eau, de l’eau",
+            "francais_indices": [
+              1,
+              2
+            ]
+          },
+          {
+            "arabe": "سخون",
+            "latin": "s5oun",
+            "mot_id": "a1-03-s5oun",
+            "nature": "adjectif",
+            "glose": "chaud",
+            "francais_indices": [
+              3,
+              4
+            ]
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "b2-84-l5-ex10",
+    "type": "replique",
+    "consigne": "Choisir la bonne réponse",
+    "explication": "Expliquer pourquoi l’on s’en va.",
+    "cibles": [
+      {
+        "sorte": "mot",
+        "id": "b2-84-dantist"
+      }
+    ],
+    "erreur_visee": "vocabulaire",
+    "source": {
+      "type": "modele",
+      "ref": null
+    },
+    "doute": null,
+    "review_status": "a_relire",
+    "contexte": "Réunion passionnante. Tu te lèves à dix heures moins le quart, la main sur la joue. Le chef te regarde.",
+    "choix": [
+      {
+        "phrase": {
+          "arabe": "سمح ليا، عندي رانديفو عند الدونتيست.",
+          "latin": "sme7 liya, 3endi randivou 3end ddantist.",
+          "francais": "Pardon, j’ai rendez-vous chez le dentiste.",
+          "audio": null,
+          "segments": [
+            {
+              "arabe": "سمح ليا",
+              "latin": "sme7 liya",
+              "mot_id": null,
+              "nature": "expression",
+              "glose": "pardon, à un homme",
+              "francais_indices": [
+                0
+              ]
+            },
+            {
+              "arabe": "عندي",
+              "latin": "3endi",
+              "mot_id": "a1-02-3endi",
+              "nature": "expression",
+              "parties": [
+                {
+                  "arabe": "عند",
+                  "latin": "3end",
+                  "role": "radical"
+                },
+                {
+                  "arabe": "ي",
+                  "latin": "i",
+                  "role": "pronom"
+                }
+              ],
+              "glose": "j’ai",
+              "francais_indices": [
+                1,
+                2
+              ]
+            },
+            {
+              "arabe": "رانديفو",
+              "latin": "randivou",
+              "mot_id": "a1-06-randivou",
+              "nature": "nom",
+              "glose": "rendez-vous",
+              "francais_indices": [
+                3
+              ]
+            },
+            {
+              "arabe": "عند",
+              "latin": "3end",
+              "mot_id": null,
+              "nature": "preposition",
+              "glose": "chez",
+              "francais_indices": [
+                4
+              ]
+            },
+            {
+              "arabe": "الدونتيست",
+              "latin": "ddantist",
+              "mot_id": "b2-84-dantist",
+              "nature": "nom",
+              "glose": "le dentiste",
+              "francais_indices": [
+                5,
+                6
+              ]
+            }
+          ]
+        },
+        "correcte": true,
+        "explication": "Oui. Il touche sa propre joue, et te laisse partir."
+      },
+      {
+        "phrase": {
+          "arabe": "اليوم أنا ف الفورما!",
+          "latin": "lyoum ana f lfourma!",
+          "francais": "Aujourd’hui, je suis en forme !",
+          "audio": null,
+          "segments": [
+            {
+              "arabe": "اليوم",
+              "latin": "lyoum",
+              "mot_id": "a1-06-lyoum",
+              "nature": "adverbe",
+              "glose": "aujourd’hui",
+              "francais_indices": [
+                0
+              ]
+            },
+            {
+              "arabe": "أنا",
+              "latin": "ana",
+              "mot_id": "a1-01-ana",
+              "nature": "pronom",
+              "glose": "moi, je",
+              "francais_indices": [
+                1,
+                2
+              ]
+            },
+            {
+              "arabe": "ف",
+              "latin": "f",
+              "mot_id": "a1-01-f",
+              "nature": "preposition",
+              "glose": "dans",
+              "francais_indices": [
+                3
+              ]
+            },
+            {
+              "arabe": "الفورما",
+              "latin": "lfourma",
+              "mot_id": "b2-84-lfourma",
+              "nature": "nom",
+              "glose": "la forme (physique)",
+              "francais_indices": [
+                4
+              ]
+            }
+          ]
+        },
+        "correcte": false,
+        "explication": "Alors rassieds-toi : il reste vingt diapositives."
+      },
+      {
+        "phrase": {
+          "arabe": "نسيت الپورطابل عند الدونتيست.",
+          "latin": "nsit lpourtabl 3end ddantist.",
+          "francais": "J’ai oublié le portable chez le dentiste.",
+          "audio": null,
+          "segments": [
+            {
+              "arabe": "نسيت",
+              "latin": "nsit",
+              "mot_id": "a2-35-nsa",
+              "nature": "verbe",
+              "glose": "j’ai oublié",
+              "francais_indices": [
+                0,
+                1,
+                2
+              ]
+            },
+            {
+              "arabe": "الپورطابل",
+              "latin": "lpourtabl",
+              "mot_id": "b2-84-pourtabl",
+              "nature": "nom",
+              "glose": "le portable",
+              "francais_indices": [
+                3,
+                4
+              ]
+            },
+            {
+              "arabe": "عند",
+              "latin": "3end",
+              "mot_id": null,
+              "nature": "preposition",
+              "glose": "chez",
+              "francais_indices": [
+                5
+              ]
+            },
+            {
+              "arabe": "الدونتيست",
+              "latin": "ddantist",
+              "mot_id": "b2-84-dantist",
+              "nature": "nom",
+              "glose": "le dentiste",
+              "francais_indices": [
+                6,
+                7
+              ]
+            }
+          ]
+        },
+        "correcte": false,
+        "explication": "Possible. Mais on comprend que tu y es déjà allé."
+      }
+    ]
+  },
+  {
+    "id": "b2-84-l5-ex11",
+    "type": "saisie",
+    "consigne": "Répondre en darija",
+    "explication": "lyoum, ana, f, puis lfourma.",
+    "cibles": [
+      {
+        "sorte": "mot",
+        "id": "b2-84-lfourma"
+      }
+    ],
+    "erreur_visee": "vocabulaire",
+    "source": {
+      "type": "modele",
+      "ref": null
+    },
+    "doute": null,
+    "review_status": "a_relire",
+    "enonce": "Ton voisin te croise dans l’escalier, quatre marches à la fois : « labas 3lik? » Réponds : « Aujourd’hui, je suis en forme ! »",
+    "reponses": [
+      {
+        "arabe": "اليوم أنا ف الفورما!",
+        "latin": "lyoum ana f lfourma!",
+        "francais": "Aujourd’hui, je suis en forme !",
+        "audio": null,
+        "segments": [
+          {
+            "arabe": "اليوم",
+            "latin": "lyoum",
+            "mot_id": "a1-06-lyoum",
+            "nature": "adverbe",
+            "glose": "aujourd’hui",
+            "francais_indices": [
+              0
+            ]
+          },
+          {
+            "arabe": "أنا",
+            "latin": "ana",
+            "mot_id": "a1-01-ana",
+            "nature": "pronom",
+            "glose": "moi, je",
+            "francais_indices": [
+              1,
+              2
+            ]
+          },
+          {
+            "arabe": "ف",
+            "latin": "f",
+            "mot_id": "a1-01-f",
+            "nature": "preposition",
+            "glose": "dans",
+            "francais_indices": [
+              3
+            ]
+          },
+          {
+            "arabe": "الفورما",
+            "latin": "lfourma",
+            "mot_id": "b2-84-lfourma",
+            "nature": "nom",
+            "glose": "la forme (physique)",
+            "francais_indices": [
+              4
+            ]
+          }
+        ]
+      },
+      {
+        "arabe": "أنا ف الفورما اليوم!",
+        "latin": "ana f lfourma lyoum!",
+        "francais": "Je suis en forme aujourd’hui !",
+        "audio": null,
+        "segments": [
+          {
+            "arabe": "أنا",
+            "latin": "ana",
+            "mot_id": "a1-01-ana",
+            "nature": "pronom",
+            "glose": "moi, je",
+            "francais_indices": [
+              0,
+              1
+            ]
+          },
+          {
+            "arabe": "ف",
+            "latin": "f",
+            "mot_id": "a1-01-f",
+            "nature": "preposition",
+            "glose": "dans",
+            "francais_indices": [
+              2
+            ]
+          },
+          {
+            "arabe": "الفورما",
+            "latin": "lfourma",
+            "mot_id": "b2-84-lfourma",
+            "nature": "nom",
+            "glose": "la forme (physique)",
+            "francais_indices": [
+              3
+            ]
+          },
+          {
+            "arabe": "اليوم",
+            "latin": "lyoum",
+            "mot_id": "a1-06-lyoum",
+            "nature": "adverbe",
+            "glose": "aujourd’hui",
+            "francais_indices": [
+              4
+            ]
+          }
+        ]
+      },
+      {
+        "arabe": "لاباس! اليوم أنا ف الفورما!",
+        "latin": "labas! lyoum ana f lfourma!",
+        "francais": "Ça va ! Aujourd’hui, je suis en forme !",
+        "audio": null,
+        "segments": [
+          {
+            "arabe": "لاباس",
+            "latin": "labas",
+            "mot_id": "a1-01-labas",
+            "nature": "expression",
+            "glose": "ça va",
+            "francais_indices": [
+              0,
+              1
+            ]
+          },
+          {
+            "arabe": "اليوم",
+            "latin": "lyoum",
+            "mot_id": "a1-06-lyoum",
+            "nature": "adverbe",
+            "glose": "aujourd’hui",
+            "francais_indices": [
+              2
+            ]
+          },
+          {
+            "arabe": "أنا",
+            "latin": "ana",
+            "mot_id": "a1-01-ana",
+            "nature": "pronom",
+            "glose": "moi, je",
+            "francais_indices": [
+              3,
+              4
+            ]
+          },
+          {
+            "arabe": "ف",
+            "latin": "f",
+            "mot_id": "a1-01-f",
+            "nature": "preposition",
+            "glose": "dans",
+            "francais_indices": [
+              5
+            ]
+          },
+          {
+            "arabe": "الفورما",
+            "latin": "lfourma",
+            "mot_id": "b2-84-lfourma",
+            "nature": "nom",
+            "glose": "la forme (physique)",
+            "francais_indices": [
+              6
+            ]
+          }
+        ]
+      }
+    ]
+  }
+]

@@ -1,0 +1,22 @@
+from u83a import *
+M=u.mot
+D='sentences.csv:'
+M('menti9a','المنطقة','lmenTi9a','mantiqa,menti9a,mente9a,lmanti9a',['région, coin'],'nom',"had lmenTi9a zwina bezzaf. || Cette| région| est|3 très|2 belle.",D+'5187','f',note="Une région, ou simplement un coin que l’on connaît.")
+M('chamal','الشمال','chchamal','chamal,chmal,shamal',['nord'],'nom',"Tanja f chchamal. || Tanger| est au| nord.",D+'2465','m',note="Les gens du Nord : nas chchamal.",assoc='a2-20-blad')
+M('janoub','الجنوب','ljanoub','janoub,jnoub,janub',['sud'],'nom',"7na men ljanoub. || Nous,| nous sommes du| Sud.",D+'1988','m')
+M('char9','الشرق','chchar9','char9,cher9,char9',['est (la direction)'],'nom',"wejda f chchar9. || Oujda| est à| l’est.",None,'m',note="L’ouest : lgherb. La région d’Oujda s’appelle chchar9 ou l’Oriental.")
+M('merrakchi','مراكشي','merrakchi','marrakchi,merakchi,mrakchi',['marrakchi, de Marrakech'],'adjectif',"ana merrakchi. || Je suis| marrakchi.".replace("|| Je suis| marrakchi","|| Moi,| je suis marrakchi"),D+'2184',note="Au féminin : merrakchiya. Au pluriel : mrakcha.")
+M('nout9','النطق','nnouT9','nout9,not9,not9a,noT9',['prononciation'],'nom',"3ndek nouT9 zwin. || Tu as| une prononciation| jolie.".replace("3ndek","3endek").replace("|| Tu as| une prononciation| jolie","|| Tu as|2 une jolie|1 prononciation"),D+'9939','m',note="Du verbe nTe9, « prononcer ».")
+M('klam','الكلام','lklam','klam,lklam,kalam',['paroles, façon de parler'],'nom',"klamek zwin. || Tes paroles| sont belles.",D+'4381','m',note="Le mot kelma, « un mot », est de la même famille.",assoc='a2-29-kelma')
+M('zwiwen','زويون','zwiwen','zwiwn,zwiwna,zouiwen',['mignon, tout joli'],'adjectif',"dak lmouch zwiwen. || Ce| chat| est mignon.",D+'1053',note="Diminutif de zwin. Au féminin : zwiwna.",registre='familier',assoc='a1-11-zwin')
+M('wah','واه','wah','wah,oueh,ouah',['oui (dans l’Est)'],'expression',"wah, ana men wejda. || Oui,| je| suis d’|3 Oujda.".replace("|| Oui,| je| suis d’|3 Oujda","|| Oui,| moi,| je suis d’|3 Oujda"),None,note="Oujda et sa région. Ailleurs : iyeh. À Casablanca, wah! sert plutôt à s’étonner.",assoc='a1-01-iyeh')
+M('mli7','مليح','mli7','mlih,mli7a,mleh',['bon, bien (dans l’Est)'],'adjectif',"had latay mli7. || Ce| thé| est bon.".replace("latay","atay"),None,note="Oujda et sa région. Ailleurs : mezyan. Au féminin : mli7a.",assoc='a1-01-mezyan')
+M('win','وين','win','ouin,wayn,ween',['où (dans l’Est)'],'interrogatif',"win lma7eTTa? || Où est| la gare ?",None,note="Oujda et sa région. Ailleurs : fin.",assoc='a1-02-fin')
+M('ta3','تاع','ta3','nta3,mta3,taa3',['de (comme dyal)'],'preposition',"hada lktab ta3 baba. || C’est| le livre| de| mon père.",D+'2822',note="Surtout dans l’Est, et parfois ailleurs. On dit aussi nta3. À moi : ta3i.",assoc='a1-02-dyal')
+M('3ayel','العايل','l3ayel','3ayel,3ayl,aayel,l3ayl',['garçon (dans le Nord)'],'nom',"l3ayel kayl3eb f zzen9a. || Le garçon| joue| dans| la rue.",None,'m',note="Tanger, Tétouan et leur région. Ailleurs : weld. Une fille : 3ayla.",assoc='a1-02-weld')
+M('ntina','نتينا','ntina','ntina,ntiya,entina',['toi (dans le Nord)'],'pronom',"w ntina, mnin nta? || Et| toi,| d’où| es-tu ?",None,note="Dans le Nord, se dit à un homme comme à une femme. Ailleurs : nta, nti.",assoc='a1-01-nta')
+M('tamazight','تامازيغت','tamazight','tamazighte,amazigh,tmazight',['langue amazighe'],'nom',"jeddi kayhDer tamazight. || Mon grand-père| parle| amazighe.",None,'f',note="C’est une langue, pas un accent. Dans le Souss : tachel7it. Dans le Rif : tarifit.")
+M('3arbiya','العربية','l3arbiya','3arbiya,arabiya,l3erbiya',['arabe (la langue)'],'nom',"kan9ra l3arbiya f lktab. || J’apprends| l’arabe| dans| le livre.",D+'7342','f',note="Le mot désigne souvent l’arabe standard, celui de l’école. La langue de la rue : ddarija.",assoc='a1-01-darija')
+M('bra','البرا','lbra','bra,lbra,bria',['lettre, courrier'],'nom',"ktebt bra l jeddati. || J’ai écrit| une lettre| à| ma grand-mère.",D+'1289','f',note="Mot simple, de tous les jours. Plus soigné : risala.",assoc='b1-56-risala')
+M('ghis','الغيس','lghis','ghis,4is,ghays',['boue'],'nom',"SSebbaT 3amer b lghis. || Les chaussures| sont pleines| de| boue.",D+'9050','m',note="On dit aussi TTin. Un même objet a souvent plusieurs noms.")
+M('tfernisa','التفرنيسة','ttfernisa','tfernisa,tefrnisa,tfarnisa',['sourire'],'nom',"3endha tfernisa zwina. || Elle a|2 un beau|1 sourire.",D+'10872','f',note="Mot familier. Plus soigné : btisama.",registre='familier',assoc='b1-51-btisama')

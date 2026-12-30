@@ -1,0 +1,106 @@
+from u84b import *
+F=u.fiche
+F('mot-emprunte',["Un nom français prend l’article de la darija : lprouji, rriyoun, lfourma. Le son du début commande, comme d’habitude.","Ensuite, tout suit : had lprouji, « ce projet » ; lprouji dyali, « mon projet » ; lprouji jdid, « le projet est nouveau ».","Le pluriel est souvent en -at : lprizantasyounat, rriyounat."],
+ "had lprouji dyali. || Ce| projet| est à moi.",
+ "Le français change le mot (« mon projet », « ces projets »). En darija, le mot emprunté ne bouge presque pas : ce sont les petits mots autour qui travaillent.",[
+ "had lprouji dyali. || Ce| projet| est à moi.",
+ "lprizantasyoun dyalek kanet zwina. ||1 Ta|0 présentation| était| belle.",
+ "fin ja rriyoun dyal l5oubz? ||0,1 Où se trouve| le rayon| du| pain ?",
+ "3endna bezzaf d rrizervasyounat. || Nous avons| beaucoup| de| réservations.",
+ "had ssoupirmarchi kbir bezzaf. || Ce| supermarché| est|3 très|2 grand.".replace("| est|3 très|2 grand","|3 est très|2 grand"),
+ "lprouji jdid, w sstres 9dim. || Le projet| est nouveau,| et| le stress| est ancien.",
+ "ddantist dyali Drif. ||1 Mon|0 dentiste| est gentil.",
+ "kanbeddel lpourtabl dyali koul 3amayn. || Je change|2 mon|1 portable| tous les| deux ans.",
+ "lanvitasyoun dyalhoum ma_weSlatnich. ||1 Leur|0 invitation| ne m’est pas arrivée.",
+ "chkoun lli wejjed sslayd? || Qui|1,2 a préparé| les diapositives ?",
+ "rriyounat f had ssoupirmarchi bezzaf. || Les rayons,| dans| ce| supermarché,| sont nombreux.",
+ "lfourma mezyana, walakin rrejlin 3eyyanin! || La forme| est bonne,| mais| les jambes| sont fatiguées !"],
+ "mon prouji. || Mon| projet.".replace("mon prouji. || Mon| projet","dyali lprouji. || Mon| projet"),"Le possesseur vient après : lprouji dyali.",
+ "On entend aussi l’article français collé au mot : lanvitasyoun, « l’invitation », sans rien ajouter devant.",[
+ ('ordre',"dyali lprouji","Le nom d’abord : lprouji dyali."),
+ ('accord',"lprizantasyoun zwin","Le mot reste féminin : lprizantasyoun zwina."),
+ ('vocabulaire',"le prouji","L’article est darija : lprouji.")])
+F('verbe-emprunte',["Un verbe français finit en -a au passé, avec « il » : rizerva, « il a réservé ». stressa, « il a stressé ».","Aux autres formes du passé et au présent, -i : rizervit, « j’ai réservé », kanrizervi, « je réserve ».","Le reste est de la darija : kan-, ghadi, ma… ch. ghadi nrizervi, ma kanrizervich."],
+ "rizervit Tabla. || J’ai réservé| une table.",
+ "Le français a trois groupes et mille exceptions. La darija prend le verbe et lui donne la même forme que nsa, nsit : « oublier ».",[
+ "rizervit Tabla. || J’ai réservé| une table.",
+ "salma rizervat ttran. || Salma| a réservé| le train.",
+ "wach katstressi f ljtima3? || Est-ce que| tu stresses| en| réunion ?",
+ "kancharji ttilifoun koul lila. || Je charge| le téléphone| chaque| nuit.",
+ "ma_kanrizervich 9bel SSif. || Je ne réserve pas| avant| l’été.",
+ "ghadi nsini l3e9d ghedda. ||0,1 Je vais signer| le contrat| demain.",
+ "lpisi tblouka! || L’ordinateur| s’est bloqué !",
+ "ana mrizervi, chouf mezyan! || Moi,| j’ai réservé,| regarde| bien !",
+ "5aSSna nrizerviw bach nkounou mhennyin. || Il faut que| nous réservions| pour| être| tranquilles.",
+ "had lmoudir kaystressi nnas. || Ce| directeur| stresse| les gens.",
+ "sinaw w mchaw. || Ils ont signé| et| sont partis.",
+ "ma_stressitch… ghir ma_n3estch! || Je n’ai pas stressé…| simplement,| je n’ai pas dormi !"],
+ "ana kanreserver. || Moi,| je réserve.".replace("kanreserver","kanrizerva"),"Au présent, la fin est -i : kanrizervi.",
+ "La même recette marche pour beaucoup de verbes, mais pas pour tous : écoute avant d’inventer.",[
+ ('temps',"kanrizerva","Le -a est pour le passé, avec « il » : kanrizervi au présent."),
+ ('personne',"ana rizerva","« J’ai réservé » : rizervit."),
+ ('negation',"ne rizervitch pas","ma devant, -ch à la fin : ma rizervitch.")])
+F('alternance',["On change de langue entre deux morceaux de phrase, sans pause : dounk, nebdaw daba. Les petits mots du français (dounk, dija, nourmalmou) se glissent au bord.","Si l’autre ne suit pas, ajoute ya3ni et le mot en darija : lpourtabl, ya3ni ttilifoun.","S’il te manque un mot, demande : kif kaygoulou… b ddarija? Avec une personne âgée ou à la campagne, choisis d’abord la darija."],
+ "dounk, nebdaw daba. || Donc,| nous commençons| maintenant.",
+ "Pour un francophone, le piège est de s’arrêter au premier mot français et de ne plus revenir. La règle d’or : le verbe reste en darija.",[
+ "dounk, nebdaw daba. || Donc,| nous commençons| maintenant.",
+ "dija chreb 9ahwtou. ||1 Il a|0 déjà|1 bu|2 son café.",
+ "ouki, wa5a, Safi: koulchi b7al b7al! || Ok,| d’accord,| entendu :| tout|4,5 est pareil !",
+ "nourmalmou, ljtima3 m3a l3echra. || Normalement,| la réunion| est à| dix heures.",
+ "atansyoun, ya3ni redd_lbal! || Attention,| c’est-à-dire| fais attention !",
+ "kif_kaygoulou « rriyoun » b ddarija? || Comment dit-on| « rayon »| en| darija ?",
+ "l7ajja, lprouji ya3ni l5edma jdida. || Hajja,| le projet,| c’est-à-dire|4 le nouveau|3 travail.",
+ "m3a jeddati, kanhDer ghir b ddarija. || Avec| ma grand-mère,| je parle| seulement| en| darija.",
+ "dija rizervit, sourtou ma_t9elle9ch! ||1 J’ai|0 déjà|1 réservé,|2 surtout|3 ne t’inquiète pas !",
+ "f lbirou, kan5elleT ddarija w lfransawiya. || Au| bureau,| je mélange| la darija| et| le français.",
+ "3Tini lpourtabl… ya3ni ttilifoun. || Donne-moi| le portable…| c’est-à-dire| le téléphone.",
+ "dounk, chkoun lli ghadi y5elleS? || Donc,| qui|2,3,4 va payer ?"],
+ "dija ana dija klit. || J’ai déjà mangé.","Un seul « déjà » suffit : dija klit.",
+ "Mélanger n’est pas une faute : au bureau, beaucoup de gens le font. Mais savoir tout dire en darija reste une politesse, et une fierté.",[
+ ('vocabulaire',"dija klit déjà","dija suffit, une seule fois."),
+ ('ordre',"klit dija ana, pour « j’ai déjà mangé »","Le plus courant : dija klit."),
+ ('vocabulaire',"garder rriyoun avec quelqu’un qui ne comprend pas","Ajoute ya3ni et explique : ya3ni lblaSa dyal l5oubz.")])
+u.dialogue("Une présentation dans le désert","Merzouga, sous la grande tente. Salma arrive de Casablanca avec un ordinateur et une idée : organiser le campement de Hammou. La mère de Hammou, l’Hajja, a fait du thé. Elle écoute.",[
+ "Salma : ouki, nebdaw! lyoum 3endna jtima3 3la lprouji jdid. || Ok,| on commence !| Aujourd’hui,| nous avons| une réunion| sur|7 le nouveau|6 projet.",
+ "l’Hajja : lprouji? chnou houwa lprouji, a benti? || Le projet ?| Qu’est-ce que| c’est,| « lprouji »,|4,5 ma fille ?",
+ "Sara : lprouji, ya3ni lblan. || Le projet,| c’est-à-dire| le plan.",
+ "l’Hajja : w chnou houwa lblan? || Et| qu’est-ce que| c’est,| « lblan » ?",
+ "Salma : dounk… dija wejjedt lprizantasyoun. fiha tlatin slayd! || Donc…|2 j’ai|1 déjà|2 préparé| la présentation.| Il y a| trente| diapositives !",
+ "l’Hajja : slayd? wach bnin? || Des slides ?| Est-ce que| c’est bon ?",
+ "Sara : lla, a l7ajja! slayd, ya3ni tSwira. || Non,|1,2 Hajja !| Un slide,| c’est-à-dire| une image.",
+ "Hammou : bchwiya, a chef! hadchi kaystressi mmi. || Doucement,|1,2 chef !| Ça| stresse| ma mère.",
+ "Salma : sme7ou_liya. nourmalmou, nnas kayrizerviw f l2antirnit. || Pardon.| Normalement,| les gens| réservent| sur| Internet.",
+ "l’Hajja : 3lach? hna, lli ja kayd5el! || Pourquoi ?| Ici,| celui qui| vient| entre !",
+ "Salma : w ila jaw myat wa7ed? 5aSSna rrizervasyoun! || Et| si|2 -|3,4 cent personnes|2 viennent ?|5 Il nous faut| la réservation !".replace("|2 -|3,4 cent","|3,4 cent"),
+ "l’Hajja : myat wa7ed? mezyan! ghadi nTiyyeb seksou! ||0,1 Cent personnes ?| Bien !|3,4 Je vais préparer| un couscous !",
+ "Sara : a salma, goulha b ddarija. ||0,1 Salma,| dis-le| en| darija.",
+ "Salma : wa5a. a l7ajja, nnas kay3eyyTou 9bel_ma yjiw. || D’accord.|1,2 Hajja,| les gens| appellent| avant de| venir.",
+ "l’Hajja : aah, fhemt! hadi machi rizervasyoun. hadi lanvitasyoun! || Aah,| j’ai compris !| Ça,| ce n’est pas| une réservation.| C’est| une invitation !",
+ "Hammou : a mmi! mnin jbedti had lkelma? ||0,1 Maman !| D’où| as-tu sorti| ce| mot ?",
+ "l’Hajja : men l3ers dyalek, a weldi! kanet mektouba b lfransawiya! || De|2 ton|1 mariage,|3,4 mon fils !| C’était| écrit| en| français !",
+ "Salma : atansyoun, a l7ajja! sourtou ma_tensaych lpourtabl! || Attention,|1,2 Hajja !| Surtout,| n’oublie pas| le portable !",
+ "l’Hajja : lpourtabl? dija f SSak, a benti! || Le portable ?| Il est déjà| dans| le sac,|4,5 ma fille !",
+ "Sara : sme3tou? l7ajja galt « dija »! || Vous avez entendu ?| L’Hajja| a dit| « déjà » !",
+ "l’Hajja : nourmalmou! ghedda, lprizantasyoun 3liya… w seksou 3likoum! || Normalement !| Demain,| la présentation,| c’est moi…| et| le couscous,| c’est vous !"],[
+ ("Que croit l’Hajja en entendant « slayd » ?",["Que c’est quelque chose à manger","Que c’est une tente","Que c’est un invité"],0,"slayd? wach bnin?"),
+ ("Comment Salma explique-t-elle la réservation ?",["Les gens paient sur Internet","Les gens appellent avant de venir","Les gens apportent un carton"],1,"nnas kay3eyyTou 9bel_ma yjiw".replace("9bel_ma","9bel ma")),
+ ("Qui fera le couscous demain ?",["L’Hajja","Hammou, tout seul","Les autres"],2,"w seksou 3likoum!")])
+u.texte("Un jour sans français",[
+ "kamal gal l Sa7bou: « lyoum, ghadi nhDer ghir b ddarija. bla lfransawiya! » || Kamal| a dit| à| son ami :| « Aujourd’hui,|5,6 je vais parler| seulement| en| darija.| Sans| français ! »",
+ "f ssoupirmarchi, sewwel: « 3afak, fin ja rri… lblaSa dyal l7lib? » || Au| supermarché,| il a demandé :| « S’il vous plaît,|4,5 où se trouve| le ra…| l’endroit| du| lait ? »",
+ "lbent galt lih: « 7da lblaSa dyal lfermaj, a sidi. » || La fille|1 lui a dit :|3 « À côté de| l’endroit| du| fromage,|7,8 monsieur. »".replace("|1 lui a dit","|1,2 lui a dit"),
+ "men_be3d, ttilifoun Souna{a_sonné#verbe-}. kan ddantist: « fin nta? 3endek randivou m3a l3echra! » || Ensuite,| le téléphone| a sonné.| C’était| le dentiste :| « Où| es-tu ?| Tu as| rendez-vous| à| dix heures ! »",
+ "kamal nsa koulchi: « ouki, ouki, a douktour! dija f TTri9! » || Kamal| a oublié| tout :| « Ok,| ok,|5,6 docteur !| Déjà| en| route ! »",
+ "Sa7bou galha b DDe7k: « dija f TTri9… w ddarija, fin b9at? » || Son ami| l’a dit| en| riant :| « Déjà| en| route…| et| la darija,| où| est-elle restée ? »"],[
+ ("Que veut faire Kamal, ce jour-là ?",["Parler seulement en darija","Apprendre le français","Changer de dentiste"],0,"ghadi nhDer ghir b ddarija"),
+ ("Quel mot français retient-il à temps, au supermarché ?",["fromage","rayon","lait"],1,"fin ja rri… lblaSa dyal l7lib?"),
+ ("Qui lui fait oublier sa promesse ?",["Son ami","La fille du magasin","Le dentiste"],2,"kan ddantist: « fin nta? »")])
+u.situation("Une tente au téléphone","Tu appelles le campement de Hammou pour réserver. Hammou est sorti. C’est sa mère, l’Hajja, qui décroche. Elle ne parle pas français.","L’Hajja",[
+ ('debut',"alou? chkoun m3aya? || Allô ?| Qui| est à l’appareil ?",[("salam! bghit nrizervi wa7ed l5ima. || Bonjour !| Je voudrais| réserver|3,4 une tente.",'mot'),("salam, a l7ajja! bghit l5ima, nhar_ssebt. || Bonjour,|1,2 Hajja !| Je voudrais| la tente,| samedi.",'date')],None),
+ ('mot',"chnou? « nrizervi »? chnou hiya had lkelma, a weldi? || Quoi ?| « nrizervi » ?| Qu’est-ce que| c’est| que ce| mot,|6,7 mon fils ?",[("ya3ni: 5elli liya wa7ed l5ima, 3afak. || C’est-à-dire :| gardez|2 -moi|3,4 une tente,| s’il vous plaît.",'date'),("rizervasyoun! rizervasyoun! || Réservation !| Réservation !",'fache')],None),
+ ('fache',"ma_tghewwetch! ana kanhDer ddarija, w nta kathDer lfransawiya! || Ne crie pas !| Moi,| je parle| darija,| et| toi,| tu parles| français !",[("sme7i_liya, a l7ajja. bghit ghir l5ima, nhar_ssebt. || Pardon,|1,2 Hajja.| Je voudrais| seulement| la tente,| samedi.",'date'),("wa5a, bslama. || Bon,| au revoir.",'fin-froid')],None),
+ ('date',"fhemt! nhar_ssebt. ch7al ntouma? || J’ai compris !| Samedi.| Combien| êtes-vous ?",[("7na b jouj. || Nous sommes| -| deux.".replace("| -| deux","|1,2 deux"),'fin-ami'),("reb3a: jouj kbar w jouj drari. || Quatre :| deux| adultes| et| deux| enfants.",'fin-ami')],None),
+ ('fin-ami',"ouki! dija ktebtha. w sourtou ma_tt3eTTlouch: kayn seksou! || Ok !| C’est déjà| noté.| Et| surtout,| ne soyez pas en retard :| il y a| du couscous !",[],('reussie',"Le mot français n’est pas passé, l’idée si. Et l’Hajja a gagné deux mots de plus que toi.")),
+ ('fin-froid',"bslama, a weldi. || Au revoir,|1,2 mon fils.",[],('maladroite',"Répéter le même mot plus fort n’a jamais traduit personne. La prochaine fois : ya3ni, et une phrase toute simple."))])
+u.unite([('Salma',"vient de Casablanca pour le projet"),('Hammou',"tient le campement de Merzouga"),('L’Hajja',"sa mère, ne parle pas français"),('Sara',"l’apprenante, sert d’interprète")],"Deux langues dans la même phrase",
+ "À Casablanca ou à Rabat, on commence souvent une phrase dans une langue pour la finir dans l’autre. Au bureau, à l’université, chez le médecin, les mots techniques viennent du français, et de plus en plus de l’anglais. Dans le Nord, ce sont plutôt des mots espagnols. Cela dépend beaucoup des gens, de leur école et de leur ville : tout le monde ne parle pas français, et certains n’aiment pas qu’on le suppose. Commence donc en darija. Si l’autre glisse un mot français, tu peux le suivre. Et si l’on te répond en français pour t’aider, souris : « b ddarija, 3afak, kant3ellem! »")
