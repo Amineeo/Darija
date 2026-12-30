@@ -243,7 +243,7 @@
   - relues une fois par `relecteur-darija`, puis corrigées ; 14,83 % de mots sans enregistrement (342 sur 2 306) : la limite reste proche ;
   - bulles des unités 45, 47, 52, 55 et 56 où un identifiant technique suivait la traduction (« mets de côté@… ») : corrigées ;
   - Parcours 85 et 86, puis parcours de suivi avec 86 unités : aucun défaut mesuré ; écrans contrôlés en clair et en sombre.
-- Unités B2 87 (l'exposé oral) et 88 (la reformulation), écrites le 30 décembre 2026, en attente de l'accord de l'utilisateur pour la fusion :
+- Unités B2 87 (l'exposé oral) et 88 (la reformulation), écrites le 30 décembre 2026 et fusionnées le même jour, avec l'accord de l'utilisateur :
   - chacune : 3 fiches, 5 leçons, 55 exercices, dialogue, texte, mise en situation ; 26 et 27 enregistrements réels, comparés à leur texte par transcription automatique ;
   - relues une fois par `relecteur-darija`, puis corrigées ; 14,74 % de mots sans enregistrement (345 sur 2 340) : la limite reste proche ;
   - `moula7aDa` (unité 65) écrit maintenant مولاحظة, comme `la7eD` لاحظ ;
