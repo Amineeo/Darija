@@ -83,7 +83,7 @@ for r,t in [
 (2575,"had lmeS3ad kay5esser{il_tombe_en_panne} bezzaf_dyal_lmerrat. || Cet| ascenseur| tombe en panne| souvent."),
 (1848,"5oud ssella. || Prends| le panier."),
 (1851,"ghadi na5oud ssella ila kanet 3amra! ||0,1 Je vais prendre| le panier| s’|4 il est|5 plein !"),
-(5950,"chi_7aja 7elwa{sucrée}, w chi_7aja mlewwna ghadi_tkoun mezyana. || Quelque chose| de sucré,| et| quelque chose| de coloré,| ce serait| bien."),
+(5950,"chi_7aja 7elwa{sucrée#adjectif-}, w chi_7aja mlewwna ghadi_tkoun mezyana. || Quelque chose| de sucré,| et| quelque chose| de coloré,| ce serait| bien."),
 (6289,"rah 2aSli bezzaf. || C’est|2 très|1 original."),
 (3519,"fikra mezyana, 2aSliya, ghadi nstamt3ou biha. ||1 Une bonne|0 idée,| originale,|3,4,5 nous allons en profiter."),
 (4532,"wach saferti l bouldan b3ida bach tchouf{voir,_avec_«_tu_»} 2anwa3 nadira bezzaf w tsme3 liha? || Est-ce que| tu as voyagé| dans| des pays| lointains| pour| voir| des espèces|9 très|8 rares| et|11,12 les écouter ?"),

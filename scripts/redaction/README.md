@@ -17,7 +17,7 @@ Ils transforment des fichiers courts en JSON complet (arabe, mot à mot, parties
 8. `python3 scripts/redaction/vider.py b1-47-medias > fichier` : texte à donner à `relecteur-darija`.
 9. `npm run verifier`, puis les parcours, une unité à la fois, sans toucher au contenu pendant ce temps. `planche.py` assemble les captures.
 
-`transcrire.py` compare un enregistrement à son texte ; il demande `torch` et `transformers`. Si l'hôte Xet de Hugging Face est bloqué, lancer avec `HF_HUB_DISABLE_XET=1`.
+`formes.py '<regex>'` : formes déjà employées et leur glose. `erreurs.py u81c` : formes inconnues d'un module en cours d'écriture. `sons.py <rangs>`, puis `transcrire.py <rangs>`, lancé depuis `scripts/redaction` : comparer un enregistrement à son texte ; il demande `torch` et `transformers`. Si l'hôte Xet de Hugging Face est bloqué, lancer avec `HF_HUB_DISABLE_XET=1`.
 
 ## Écrire une phrase
 `"latin || français"`. Le français est coupé par `|`, dans l'ordre des mots darija. Un numéro (à partir de 0) relie un morceau à d'autres mots : `|2,3 me rappelle`, `|-` pour aucun.
@@ -29,4 +29,4 @@ Ils transforment des fichiers courts en JSON complet (arabe, mot à mot, parties
 - Lettres permises : voir la translittération dans `docs/SPEC.md` ; ni `o`, ni `u` seul, ni گ (écrire ڭ).
 - Pas de `{…}` dans les textes libres (explications, choix) : il resterait visible.
 - « J'observe » n'affiche que sa consigne et les phrases citées, pas le dialogue : la consigne doit porter sur ces phrases.
-- Un parcours dure environ 13 minutes : le lancer en arrière-plan, sans limite de 10 minutes.
+- Un parcours dure environ 25 minutes avec 82 unités, et s'allonge avec le contenu : le lancer en arrière-plan, sans limite de 10 minutes.

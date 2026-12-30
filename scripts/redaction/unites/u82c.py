@@ -89,7 +89,7 @@ u.texte("La théière du grand-père",[
  "lm3ellem driss kaySne3 lberrad men nn7as. || Maître| Driss| fabrique| des théières| en| cuivre.",
  "wa7ed_nnhar, jab lih chi rajel berrad 9dim dyal jeddou. gal lih: « bghit wa7ed b7alou, b_ddi99a! » || Un jour,|3,4 un homme|2 lui|1 a apporté|5,6 une vieille théière|7 de|8 son grand-père.|9,10 Il lui a dit :| « J’en veux| une| comme elle,| exactement ! »",
  "lm3ellem 5dem telt_simanat. nefs chchkel, nefs nne9ch. || Le maître| a travaillé| trois semaines.| La même| forme,| les mêmes| gravures.",
- "rrajel fre7. dar{il_a_mis} atay f lberrad… w atay 5rej{est_sorti} 3la serwalou! || L’homme| était content.| Il a mis| le thé| dans| la théière…| et| le thé| est sorti| sur| son pantalon !",
+ "rrajel fre7. dar{il_a_mis#verbe-} atay f lberrad… w atay 5rej{est_sorti} 3la serwalou! || L’homme| était content.| Il a mis| le thé| dans| la théière…| et| le thé| est sorti| sur| son pantalon !",
  "« lberrad fih te9ba! » « Tab3an! berrad jeddek 7tta{aussi#adverbe-} houwa fih te9ba. gelti liya: b7alou, b_ddi99a! » || « La théière| a| un trou ! »| « Bien sûr !| La théière| de ton grand-père|6,7 aussi| a| un trou.|10,11 Tu m’as dit :| comme elle,| exactement ! »",
  "daba, lberrad f SSaloun. fih lwerd. || Maintenant,| la théière| est au| salon.| Dedans, il y a| des fleurs."],[
  ("Que demande l’homme au maître ?",["De réparer la vieille théière","D’en vendre une neuve","D’en fabriquer une pareille"],2,"bghit wa7ed b7alou, b ddi99a!"),
