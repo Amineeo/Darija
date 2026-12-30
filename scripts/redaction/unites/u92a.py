@@ -81,7 +81,7 @@ u.verbe('tfekker','tfekker','تفكّر',['se souvenir, se rappeler'],Tm,([('t3e
  "wach kattfekkrou lyoum llewel? || Est-ce que| vous vous souvenez du| jour|2 premier ?".replace("| vous vous souvenez du| jour|2 premier ?","| vous vous souvenez du|3 premier|2 jour ?")])
 u.verbe('ferre7','ferre7','فرّح',['faire plaisir à, rendre heureux'],Dm,([('3eyyeT','ferre7'),('3eyyT','ferr7')],[('عيّط','فرّح')]),conj(['fais plaisir','fais plaisir','fait plaisir','faisons plaisir','faites plaisir','font plaisir'],'fait plaisir','faire plaisir'),'regulier','sentences.csv:8334','La source donne « ferre7ni » et « kayferre7 » ; les autres formes suivent le modèle de 3eyyeT.',[
  "hadchi kayferre7! || Ça| fait plaisir !",
- "ferre7tini bezzaf, choukran. || Tu m’as fait plaisir,| beaucoup,| merci.",
+ "ferre7ti wladi bezzaf, choukran! || Tu as fait|2 très|0 plaisir|1 à mes enfants,|3 merci !",
  "chnou kayferre7 wladek? || Qu’est-ce qui| fait plaisir| à tes enfants ?",
  "ghadi nferre7 mama b had ttSwira. ||0,1 Je vais faire plaisir|2 à ma mère|3 avec|4 cette|5 photo.",
  "ferr7ou jeddi b mousi9a 9dima. || Ils ont fait plaisir| à mon grand-père| avec| de la musique| ancienne.",

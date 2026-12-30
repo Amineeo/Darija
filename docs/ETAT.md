@@ -253,6 +253,10 @@
   - relues une fois par `relecteur-darija`, puis corrigées ; 14,84 % de mots sans enregistrement (352 sur 2 372) : la limite reste proche ;
   - unité 89 : quatre enregistrements où l'on n'entendait pas clairement le « t » de ta- ont été remplacés ou retirés ; les autres exemples en ta- suivent la source, sans certitude à l'oreille pour chacun ;
   - Parcours 89 et 90, puis parcours de suivi avec 90 unités : aucun défaut mesuré ; écrans contrôlés en clair et en sombre.
+- Unités B2 91 (le projet personnel) et 92 (bilan B2), les deux dernières du parcours, écrites le 30 décembre 2026, en attente de l'accord de l'utilisateur pour la fusion :
+  - chacune : 3 fiches, 5 leçons, 55 exercices, dialogue, texte, mise en situation ; @N91 et @N92 enregistrements réels, comparés à leur texte par transcription automatique ;
+  - relues une fois par `relecteur-darija`, puis corrigées ; @PCT ;
+  - unité 90 : la traduction d'une écoute est corrigée (« ensemble », et non « entre nous ») ;
 - Recherche accélérée le 29 décembre 2026, après la fusion des unités 69 et 70 : le test qui cherche tous les mots a dépassé 30 secondes sur le serveur (31,2), et « Vérifier » a échoué sur `main` ; la publication, elle, a réussi. `src/domaine/recherche.ts` écarte d'abord les fiches en une seule lecture et s'arrête aux phrases affichées ; 3 849 recherches comparées avant et après, toutes identiques ; le test passe de 19,5 à 8 secondes ici. Fusionné le 29 décembre 2026, avec l'accord de l'utilisateur.
 - Consignes « J'observe » des unités 1 à 48 comparées une à une aux phrases affichées, le 28 décembre 2026 : 23 réécrites, dans les unités 20, 23, 26, 28, 29, 30, 33, 34, 42 et 48 ; elles demandaient une chose absente de l'écran, souvent tirée du dialogue. Fusionné le 28 décembre 2026, avec l'accord de l'utilisateur.
 - Tirage des questions allégé le 28 décembre 2026 : le test « questions sans double réponse » dépassait de nouveau 30 secondes. `tirer`, dans `src/domaine/epreuves.ts`, sort les phrases une à une au lieu de mélanger toute la liste ; même hasard, mais pas les mêmes questions qu'avant pour une graine donnée (deux tests ajoutés). La suite de tests passe de 132 à 54 secondes. Fusionné le 28 décembre 2026, avec l'accord de l'utilisateur.
@@ -264,7 +268,7 @@
 - « Mon cahier » découpé par unité le 28 décembre 2026, fusionné le 29 avec l'accord de l'utilisateur : une section repliable par unité dans Règles, Verbes et Mots, toutes fermées à l'ouverture sauf s'il n'y en a qu'une ; environ 4 500 pixels de haut au lieu de 108 000 à 340 000. Fermée, une section s'imprime en entier (texte des PDF comparé avant et après, rien de perdu) et la recherche du navigateur l'ouvre (essayé dans Chromium seulement). L'écran « Chercher » n'a pas changé. Rangement dans `src/domaine/cahier.ts`, composant `Depliant`, tests dans `tests/cahier.test.tsx`.
 
 ## Reste
-- Phase 9 seulement si l'utilisateur la demande. Contenu suivant : le niveau B2, à partir de `b2-91`, pas encore demandé ; accord avant chaque fusion.
+- Phase 9 seulement si l'utilisateur la demande. Les 92 unités du parcours sont écrites ; accord avant chaque fusion.
 - Plan accepté le 26 décembre 2026, deux unités à la fois, accord avant chaque fusion : 13 « Le temps qu'il fait » (sortir, tomber), 14 « Le téléphone » (appeler, envoyer), 15 « Goûts et envies » (préférer, jouer), 16 « Bilan A1 » (monter, arriver ; une vingtaine de mots nouveaux, trajet Chefchaouen-Casablanca).
 - Textes sans enregistrement : `docs/AUDIO_MANQUANT.md`. Surtout les dialogues, les textes et les phrases de leçon.
 

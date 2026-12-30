@@ -51,7 +51,7 @@ F('se-quitter',["Remercie : choukran, men 9elbi, « merci, de tout cœur ».","I
  "dir rasek b7ala_f_darkoum. ||0,1 Fais|2 comme chez toi.",
  "ma_tensanach! || Ne nous oublie pas !",
  "tmett3i b 7yatek, a benti! || Profite| de| ta vie,|3,4 ma fille !",
- "ferre7tini bezzaf. || Tu m’as fait plaisir,| beaucoup.",
+ "ferre7ti l7ajja bezzaf. || Tu as fait|2 très|0 plaisir|1 à l’Hajja.",
  "SSada9a mouhimma f l7ayat. || L’amitié| est importante| dans| la vie.",
  "ila jiti l fransa, aji_zourni. || Si| tu viens| en| France,| viens me voir.",
  "Tri9_ssalama, w thellay_f_rasek! || Bonne route,| et| prends soin de toi !"],

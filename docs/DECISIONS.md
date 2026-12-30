@@ -898,6 +898,15 @@ Plan accepté par l'utilisateur le 27 décembre 2026.
 | `l7e9 3la` = rejoindre quelqu'un ; `l7e9` + chose = attraper à temps | emplois de la source |
 | « Chacun son tour » : `koul wa7ed b noubtou`, avec `w noubtou` et `b nnouba` en note | tour courant ; formule sans source écrite |
 
+## Unités B2 91 et 92
+
+| Décision | Raison |
+|---|---|
+| `ba9i 3a9el` enseigné au sens « tu te souviens ? » et « il se souvient encore » | la source l'emploie ainsi ; féminin et pluriel en note |
+| `fekkertini` traduit au présent, « tu me fais penser » | la darija met le passé, le français le présent |
+| `7eDD sa3id`, `f l9arib l3ajil`, `sa3a sa3ida` signalés comme soignés | formules proches de l'arabe standard, avec leur équivalent courant |
+| Dernière réplique : un débutant dit « ana jmel » | reprise de la première erreur de Sara ; elle est expliquée dans le même dialogue |
+
 ## « Mon cahier » par unité
 
 | Décision | Raison |
