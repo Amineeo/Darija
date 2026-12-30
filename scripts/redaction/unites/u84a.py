@@ -4,15 +4,15 @@ u.defs('''
 dija ; ديجا ; adverbe ; dija ; - ; déjà
 dounk ; دونك ; connecteur ; dounk ; - ; donc
 ouki ; أوكي ; expression ; ouki ; - ; d’accord
-atansyoun ; أطونسيون ; expression ; atansyoun ; - ; attention
+atansyoun ; أتانسيون ; expression ; atansyoun ; - ; attention
 chef ; شاف ; nom ; chef ; - ; chef
 chchef ; الشاف ; nom ; chef ; - ; le chef
 lprouji ; الپروجي ; nom ; lprouji ; - ; le projet
 prouji ; پروجي ; nom ; lprouji ; - ; un projet
 lproujiyat ; الپروجيات ; nom ; lprouji ; - ; les projets
-lprizantasyoun ; الپريزانطاسيون ; nom ; prizantasyoun ; - ; la présentation
-prizantasyoun ; پريزانطاسيون ; nom ; prizantasyoun ; - ; une présentation
-lprizantasyounat ; الپريزانطاسيونات ; nom ; prizantasyoun ; - ; les présentations
+lprizantasyoun ; الپريزانتاسيون ; nom ; prizantasyoun ; - ; la présentation
+prizantasyoun ; پريزانتاسيون ; nom ; prizantasyoun ; - ; une présentation
+lprizantasyounat ; الپريزانتاسيونات ; nom ; prizantasyoun ; - ; les présentations
 rrizervasyoun ; الريزيرڤاسيون ; nom ; rizervasyoun ; - ; la réservation
 rizervasyoun ; ريزيرڤاسيون ; nom ; rizervasyoun ; - ; une réservation
 rrizervasyounat ; الريزيرڤاسيونات ; nom ; rizervasyoun ; - ; les réservations
@@ -25,12 +25,14 @@ riyoun ; ريون ; nom ; rriyoun ; - ; un rayon (du magasin)
 rriyounat ; الريونات ; nom ; rriyoun ; - ; les rayons (du magasin)
 soupirmarchi ; سوپيرمارشي ; nom ; soupirmarchi ; - ; supermarché
 ssoupirmarchi ; السوپيرمارشي ; nom ; soupirmarchi ; - ; le supermarché
-lpourtabl ; الپورطابل ; nom ; pourtabl ; - ; le portable
-pourtabl ; پورطابل ; nom ; pourtabl ; - ; un portable
-dantist ; دونتيست ; nom ; dantist ; - ; dentiste
-ddantist ; الدونتيست ; nom ; dantist ; - ; le dentiste
+lpourtabl ; الپورتابل ; nom ; pourtabl ; - ; le portable
+pourtabl ; پورتابل ; nom ; pourtabl ; - ; un portable
+dantist ; دانتيست ; nom ; dantist ; - ; dentiste
+ddantist ; الدانتيست ; nom ; dantist ; - ; le dentiste
 slayd ; سلايد ; nom ; slayd ; - ; une diapositive
 sslayd ; السلايد ; nom ; slayd ; - ; la diapositive
+mstressini ; مستريسيني ; adjectif ; a2-28-mstressi ; mstressi.مستريسي.r+ni.ني.o ; qui me stresse
+kayDe7k ; كيضحك ; verbe ; - ; - ; il rit
 nourmalmou ; نورمالمو ; adverbe ; nourmalmou ; - ; normalement
 sourtou ; سورتو ; adverbe ; sourtou ; - ; surtout
 nrizerviwha ; نريزيرڤيوها ; verbe ; rizerva ; nrizerviw.نريزيرڤيو.r+ha.ها.o ; la réserver, avec « nous »
@@ -94,12 +96,12 @@ u.verbe('rizerva','rizerva','ريزيرڤا',['réserver'],Z,([('sini','rizervi'
  "ghadi nrizervi jouj blayS{places}. ||0,1 Je vais réserver| deux| places.",
  "mama rizervat l5ima lkbira. || Ma mère| a réservé|3 la grande|2 tente.",
  "rizervi daba, 7sen lik! || Réserve| maintenant,|2,3 ça vaut mieux !"])
-u.verbe('stressa','stressa','ستريسا',['stresser'],Z,([('sini','stressi'),('sina','stressa')],[('سين','ستريس')]),conj(['stresse','stresses','stresse','stressons','stressez','stressent'],'stressé','stresser'),'defectueux','sentences.csv:11678','Formes d’après le modèle de sina. S’emploie seul, ou avec un complément : kaystressini, « il me stresse ».',[
+u.verbe('stressa','stressa','ستريسا',['stresser'],Z,([('sini','stressi'),('sina','stressa')],[('سين','ستريس')]),conj(['stresse','stresses','stresse','stressons','stressez','stressent'],'stressé','stresser'),'defectueux','sentences.csv:11678','Formes d’après le modèle de sina. Pour l’état du moment, on dit plutôt : ana mstressi, au féminin mstressiya. Le verbe s’emploie seul, ou avec un complément : kaystressini, « il me stresse ».',[
  "kanstressi 9bel ljtima3. || Je stresse| avant| la réunion.",
  "3lach katstressi? || Pourquoi| tu stresses ?",
  "ma_tstressich{ne_stresse_pas}, 3endna lwe9t. || Ne stresse pas,| nous avons| le temps.",
  "had lprouji kaystressini. || Ce| projet| me stresse.",
- "stressit bezzaf lbare7. || J’ai stressé| beaucoup| hier.",
+ "stressit bezzaf lbare7. ||0 J’ai|1 beaucoup|0 stressé|2 hier.",
  "nnas kaystressiw f lmaTar. || Les gens| stressent| à| l’aéroport.",
  "mmi ma_katstressich ga3{du_tout#adverbe-}. || Ma mère| ne stresse| jamais.".replace("| ne stresse| jamais","|1 ne stresse|2 pas du tout"),
  "stressina, w f l5er, koulchi daz mezyan. || Nous avons stressé,| et|2,3 finalement,| tout| s’est passé| bien.".replace("| tout| s’est passé| bien","| tout| s’est| bien|5 passé").replace("| s’est| bien|5 passé","|5 s’est|6 bien|5 passé")])

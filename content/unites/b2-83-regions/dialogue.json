@@ -141,8 +141,8 @@
       "personnage": "Zineb"
     },
     {
-      "arabe": "و أنا وجدي، من الشرق. غير الجمل لي بقا!",
-      "latin": "w ana wejdi, men chchar9. ghir jjmel li b9a!",
+      "arabe": "و أنا وجدي، من الشرق. ما بقا ناقص غير الجمل!",
+      "latin": "w ana wejdi, men chchar9. ma b9a na9eS ghir jjmel!",
       "francais": "Et moi, je suis oujdi, de l’Est. Il ne manque plus que le chameau !",
       "audio": null,
       "segments": [
@@ -200,16 +200,38 @@
           ]
         },
         {
+          "arabe": "ما بقا",
+          "latin": "ma b9a",
+          "mot_id": "b1-40-b9a",
+          "nature": "verbe",
+          "glose": "il ne reste",
+          "francais_indices": [
+            8,
+            9,
+            10,
+            11
+          ]
+        },
+        {
+          "arabe": "ناقص",
+          "latin": "na9eS",
+          "mot_id": null,
+          "nature": "adjectif",
+          "glose": "incomplet, qui manque",
+          "francais_indices": [
+            8,
+            9,
+            10,
+            11
+          ]
+        },
+        {
           "arabe": "غير",
           "latin": "ghir",
           "mot_id": "a1-04-ghir",
           "nature": "adverbe",
           "glose": "seulement",
           "francais_indices": [
-            8,
-            9,
-            10,
-            11,
             12
           ]
         },
@@ -223,22 +245,6 @@
             13,
             14
           ]
-        },
-        {
-          "arabe": "لي",
-          "latin": "li",
-          "mot_id": null,
-          "nature": "connecteur",
-          "glose": "que",
-          "francais_indices": []
-        },
-        {
-          "arabe": "بقا",
-          "latin": "b9a",
-          "mot_id": "a2-18-b9it",
-          "nature": "verbe",
-          "glose": "il a continué à",
-          "francais_indices": []
         }
       ],
       "id": "b2-83-dialogue-r3",
@@ -746,9 +752,9 @@
       "personnage": "Sara"
     },
     {
-      "arabe": "تسنّاو… فين الجمل تاعي؟",
-      "latin": "tsennaw… fin jjmel ta3i?",
-      "francais": "Attendez… où est mon chameau?",
+      "arabe": "تسنّاو… فين الجمل ديالي؟",
+      "latin": "tsennaw… fin jjmel dyali?",
+      "francais": "Attendez… où est mon chameau ?",
       "audio": null,
       "segments": [
         {
@@ -783,24 +789,23 @@
           ]
         },
         {
-          "arabe": "تاعي",
-          "latin": "ta3i",
-          "mot_id": "b2-83-ta3",
+          "arabe": "ديالي",
+          "latin": "dyali",
+          "mot_id": "a1-02-dyal",
           "nature": "pronom",
           "parties": [
             {
-              "latin": "ta3",
-              "arabe": "تاع",
+              "arabe": "ديال",
+              "latin": "dyal",
               "role": "radical"
             },
             {
-              "latin": "i",
               "arabe": "ي",
-              "role": "pronom",
-              "nature": "pronom"
+              "latin": "i",
+              "role": "pronom"
             }
           ],
-          "glose": "à moi (comme dyali)",
+          "glose": "à moi : mon, ma",
           "francais_indices": [
             3
           ]
@@ -1121,8 +1126,8 @@
       "personnage": "7amou"
     },
     {
-      "arabe": "واه! جمل مليح، كان كياكل الصبّاط ديالي!",
-      "latin": "wah! jmel mli7, kan kayakoul SSebbaT dyali!",
+      "arabe": "واه! جمل مليح، كان كياكل الصبّاط تاعي!",
+      "latin": "wah! jmel mli7, kan kayakoul SSebbaT ta3i!",
       "francais": "Oui ! Un chameau bien, il mangeait mes chaussures !",
       "audio": null,
       "segments": [
@@ -1209,23 +1214,24 @@
           ]
         },
         {
-          "arabe": "ديالي",
-          "latin": "dyali",
-          "mot_id": "a1-02-dyal",
+          "arabe": "تاعي",
+          "latin": "ta3i",
+          "mot_id": "b2-83-ta3",
           "nature": "pronom",
           "parties": [
             {
-              "arabe": "ديال",
-              "latin": "dyal",
+              "latin": "ta3",
+              "arabe": "تاع",
               "role": "radical"
             },
             {
-              "arabe": "ي",
               "latin": "i",
-              "role": "pronom"
+              "arabe": "ي",
+              "role": "pronom",
+              "nature": "pronom"
             }
           ],
-          "glose": "à moi : mon, ma",
+          "glose": "à moi (comme dyali)",
           "francais_indices": [
             6
           ]

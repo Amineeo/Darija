@@ -3,7 +3,7 @@
     "id": "b2-83-fiche-gens-dune-ville",
     "notion_id": "notion-gens-dune-ville",
     "regle": [
-      "Pour dire d’où l’on est : le nom de la ville, avec -i à la fin. merrakchi, Tanjawi, fassi, wejdi.",
+      "Pour dire d’où l’on est, le mot finit en -i : merrakchi, fassi, wejdi. Parfois en -awi : Tanjawi, biDawi. Retiens la forme entière : le nom de la ville peut changer un peu.",
       "Au féminin : -iya. hiya Tanjawiya, « elle est tangéroise ».",
       "Le pluriel change de forme : mrakcha, « des Marrakchis ». On peut toujours dire nas merrakch, « les gens de Marrakech »."
     ],
@@ -37,7 +37,7 @@
         }
       ]
     },
-    "contraste_francais": "Le français a mille terminaisons : parisien, lillois, niçois. La darija n’en a qu’une, -i.",
+    "contraste_francais": "Le français a mille terminaisons : parisien, lillois, niçois. La darija va au plus simple : -i, ou -awi.",
     "phrases": [
       {
         "arabe": "أنا مراكشي.",
@@ -371,9 +371,9 @@
         "review_status": "a_relire"
       },
       {
-        "arabe": "هاد أتاي صحراوي: حارّ و حلو.",
-        "latin": "had atay Se7rawi: 7arr w 7lou.",
-        "francais": "Ce thé est sahraoui : fort et sucré.",
+        "arabe": "هاد أتاي صحراوي: مرّ و حلو.",
+        "latin": "had atay Se7rawi: merr w 7lou.",
+        "francais": "Ce thé est sahraoui : amer et sucré.",
         "audio": null,
         "segments": [
           {
@@ -408,11 +408,11 @@
             ]
           },
           {
-            "arabe": "حارّ",
-            "latin": "7arr",
-            "mot_id": "a1-08-7arr",
+            "arabe": "مرّ",
+            "latin": "merr",
+            "mot_id": null,
             "nature": "adjectif",
-            "glose": "fort",
+            "glose": "amer",
             "francais_indices": [
               4
             ]
@@ -679,8 +679,8 @@
         "review_status": "a_relire"
       },
       {
-        "arabe": "ناس مرّاكش كيڭولو النكت ل كل واحد.",
-        "latin": "nas merrakch kaygoulou nnoukat l koul wa7ed.",
+        "arabe": "ناس مرّاكش كيڭولو النكت ل الناس كاملين.",
+        "latin": "nas merrakch kaygoulou nnoukat l nnas kamlin.",
         "francais": "Les gens de Marrakech racontent les blagues à tout le monde.",
         "audio": null,
         "segments": [
@@ -738,11 +738,23 @@
             ]
           },
           {
-            "arabe": "كل",
-            "latin": "koul",
-            "mot_id": null,
-            "nature": "adjectif",
-            "glose": "chaque",
+            "arabe": "الناس",
+            "latin": "nnas",
+            "mot_id": "a1-16-nas",
+            "nature": "nom",
+            "parties": [
+              {
+                "arabe": "ال",
+                "latin": "n",
+                "role": "article"
+              },
+              {
+                "arabe": "ناس",
+                "latin": "nas",
+                "role": "radical"
+              }
+            ],
+            "glose": "les gens",
             "francais_indices": [
               8,
               9,
@@ -750,11 +762,11 @@
             ]
           },
           {
-            "arabe": "واحد",
-            "latin": "wa7ed",
-            "mot_id": "a1-14-wa7ed",
-            "nature": "nombre",
-            "glose": "un",
+            "arabe": "كاملين",
+            "latin": "kamlin",
+            "mot_id": null,
+            "nature": "adjectif",
+            "glose": "tous, entiers",
             "francais_indices": []
           }
         ],
@@ -1477,7 +1489,7 @@
       {
         "arabe": "أش تنڭول ليك؟",
         "latin": "ach tangoul lik?",
-        "francais": "Que te dirais-je ?",
+        "francais": "Qu’est-ce que je te dis ?",
         "audio": null,
         "segments": [
           {
@@ -1487,7 +1499,9 @@
             "nature": "interrogatif",
             "glose": "quoi",
             "francais_indices": [
-              0
+              0,
+              1,
+              2
             ]
           },
           {
@@ -1497,8 +1511,8 @@
             "nature": "verbe",
             "glose": "je dis (kangoul, avec t)",
             "francais_indices": [
-              1,
-              2
+              3,
+              5
             ]
           },
           {
@@ -1522,8 +1536,7 @@
             ],
             "glose": "à toi, te",
             "francais_indices": [
-              1,
-              2
+              4
             ]
           }
         ],
@@ -1703,9 +1716,9 @@
         "review_status": "a_relire"
       },
       {
-        "arabe": "قهوة هي قهوة ف كل بلاصة!",
-        "latin": "9ahwa hiya 9ahwa f koul blaSa!",
-        "francais": "Un café, c’est un café, à chaque endroit !",
+        "arabe": "قهوة هي قهوة، ف فاس و ف كازا!",
+        "latin": "9ahwa hiya 9ahwa, f fas w f kaza!",
+        "francais": "Un café, c’est un café, à Fès et à Casablanca !",
         "audio": null,
         "segments": [
           {
@@ -1752,23 +1765,43 @@
             ]
           },
           {
-            "arabe": "كل",
-            "latin": "koul",
+            "arabe": "فاس",
+            "latin": "fas",
             "mot_id": null,
-            "nature": "adjectif",
-            "glose": "chaque",
+            "nature": "nom",
+            "glose": "Fès",
             "francais_indices": [
               7
             ]
           },
           {
-            "arabe": "بلاصة",
-            "latin": "blaSa",
-            "mot_id": "a1-05-blasa",
-            "nature": "nom",
-            "glose": "place, endroit",
+            "arabe": "و",
+            "latin": "w",
+            "mot_id": "a1-01-w",
+            "nature": "connecteur",
+            "glose": "et",
             "francais_indices": [
               8
+            ]
+          },
+          {
+            "arabe": "ف",
+            "latin": "f",
+            "mot_id": "a1-01-f",
+            "nature": "preposition",
+            "glose": "dans",
+            "francais_indices": [
+              9
+            ]
+          },
+          {
+            "arabe": "كازا",
+            "latin": "kaza",
+            "mot_id": "a1-16-kaza",
+            "nature": "nom",
+            "glose": "Casablanca",
+            "francais_indices": [
+              10
             ]
           }
         ],
@@ -2061,8 +2094,8 @@
     ],
     "contre_exemple": {
       "incorrect": {
-        "arabe": "أنا كنتنهضر بشوية.",
-        "latin": "ana kantanhDer bchwiya.",
+        "arabe": "أنا كنتنهضر ب شوية.",
+        "latin": "ana kantanhDer b chwiya.",
         "francais": "Moi, je parle doucement.",
         "audio": null,
         "segments": [
@@ -2088,11 +2121,21 @@
             ]
           },
           {
-            "arabe": "بشوية",
-            "latin": "bchwiya",
-            "mot_id": "a1-05-bchwiya",
+            "arabe": "ب",
+            "latin": "b",
+            "mot_id": null,
+            "nature": "preposition",
+            "glose": "avec, de",
+            "francais_indices": [
+              3
+            ]
+          },
+          {
+            "arabe": "شوية",
+            "latin": "chwiya",
+            "mot_id": "a1-01-chwiya",
             "nature": "adverbe",
-            "glose": "doucement",
+            "glose": "un peu",
             "francais_indices": [
               3
             ]
@@ -2101,7 +2144,7 @@
       },
       "explication": "kan- ou tan-, jamais les deux : kanhDer, ou tanhDer."
     },
-    "exception": "9elb et 9ahwa gardent leur 9 à Casablanca : seuls certains mots passent à g.",
+    "exception": "9elb et 9ahwa gardent d’habitude leur 9 à Casablanca : seuls certains mots passent à g.",
     "erreurs_probables": [
       {
         "nature": "affixe",

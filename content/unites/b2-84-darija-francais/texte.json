@@ -494,9 +494,9 @@
       "review_status": "a_relire"
     },
     {
-      "arabe": "من بعد، التيليفون صونا. كان الدونتيست: « فين نتا؟ عندك رانديفو مع العشرة! »",
+      "arabe": "من بعد، التيليفون صونا. كان الدانتيست: « فين نتا؟ عندك رانديفو مع العشرة! »",
       "latin": "men be3d, ttilifoun Souna. kan ddantist: « fin nta? 3endek randivou m3a l3echra! »",
-      "francais": "Ensuite, le téléphone a sonné. C’était le dentiste : « Où es-tu ? Tu as rendez-vous à dix heures ! »",
+      "francais": "Ensuite, le téléphone a sonné. C’était le dentiste : « Où es-tu ? Tu as rendez-vous vers dix heures ! »",
       "audio": null,
       "segments": [
         {
@@ -562,7 +562,7 @@
           ]
         },
         {
-          "arabe": "الدونتيست",
+          "arabe": "الدانتيست",
           "latin": "ddantist",
           "mot_id": "b2-84-dantist",
           "nature": "nom",
@@ -670,7 +670,7 @@
     {
       "arabe": "كمال نسا كولشي: « أوكي، أوكي، أ دكتور! ديجا ف الطريق! »",
       "latin": "kamal nsa koulchi: « ouki, ouki, a douktour! dija f TTri9! »",
-      "francais": "Kamal a oublié tout : « Ok, ok, docteur ! Déjà en route ! »",
+      "francais": "Kamal a tout oublié : « Ok, ok, docteur ! Déjà en route ! »",
       "audio": null,
       "segments": [
         {
@@ -691,7 +691,7 @@
           "glose": "il a oublié",
           "francais_indices": [
             1,
-            2
+            3
           ]
         },
         {
@@ -701,7 +701,7 @@
           "nature": "pronom",
           "glose": "tout",
           "francais_indices": [
-            3
+            2
           ]
         },
         {
@@ -796,9 +796,9 @@
       "review_status": "a_relire"
     },
     {
-      "arabe": "صاحبو ڭالها ب الضحك: « ديجا ف الطريق… و الدارجة، فين بقات؟ »",
-      "latin": "Sa7bou galha b DDe7k: « dija f TTri9… w ddarija, fin b9at? »",
-      "francais": "Son ami l’a dit en riant : « Déjà en route… et la darija, où est-elle restée ? »",
+      "arabe": "صاحبو ڭال ليه و هو كيضحك: « ديجا ف الطريق… و الدارجة، فين بقات؟ »",
+      "latin": "Sa7bou gal lih w houwa kayDe7k: « dija f TTri9… w ddarija, fin b9at? »",
+      "francais": "Son ami lui a dit en riant : « Déjà en route… et la darija, où est-elle restée ? »",
       "audio": null,
       "segments": [
         {
@@ -826,24 +826,11 @@
           ]
         },
         {
-          "arabe": "ڭالها",
-          "latin": "galha",
-          "mot_id": "b1-38-gal",
-          "nature": "verbe",
-          "parties": [
-            {
-              "arabe": "ڭال",
-              "latin": "gal",
-              "role": "radical"
-            },
-            {
-              "arabe": "ها",
-              "latin": "ha",
-              "nature": "pronom",
-              "role": "pronom"
-            }
-          ],
-          "glose": "il l’a dite",
+          "arabe": "ڭال ليه",
+          "latin": "gal lih",
+          "mot_id": null,
+          "nature": "expression",
+          "glose": "il lui a dit",
           "francais_indices": [
             2,
             3,
@@ -851,35 +838,35 @@
           ]
         },
         {
-          "arabe": "ب",
-          "latin": "b",
-          "mot_id": null,
-          "nature": "preposition",
-          "glose": "avec, de",
+          "arabe": "و",
+          "latin": "w",
+          "mot_id": "a1-01-w",
+          "nature": "connecteur",
+          "glose": "et",
           "francais_indices": [
-            5
+            5,
+            6
           ]
         },
         {
-          "arabe": "الضحك",
-          "latin": "DDe7k",
-          "mot_id": "b1-51-de7k",
-          "nature": "nom",
-          "parties": [
-            {
-              "arabe": "ال",
-              "latin": "D",
-              "nature": "article",
-              "role": "article"
-            },
-            {
-              "arabe": "ضحك",
-              "latin": "De7k",
-              "role": "radical"
-            }
-          ],
-          "glose": "le rire",
+          "arabe": "هو",
+          "latin": "houwa",
+          "mot_id": "a1-01-houwa",
+          "nature": "pronom",
+          "glose": "lui, il",
           "francais_indices": [
+            5,
+            6
+          ]
+        },
+        {
+          "arabe": "كيضحك",
+          "latin": "kayDe7k",
+          "mot_id": null,
+          "nature": "verbe",
+          "glose": "il rit",
+          "francais_indices": [
+            5,
             6
           ]
         },

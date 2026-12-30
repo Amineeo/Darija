@@ -47,6 +47,7 @@ Tanjawi ; طنجاوي ; adjectif ; - ; - ; tangérois, de Tanger
 Tanjawiya ; طنجاوية ; adjectif ; - ; - ; tangéroise
 wejdi ; وجدي ; adjectif ; - ; - ; oujdi, d’Oujda
 wejdiya ; وجدية ; adjectif ; - ; - ; oujdie
+dderri ; الدرّي ; nom ; - ; - ; le garçon, le gamin
 fassi ; فاسي ; adjectif ; - ; - ; fassi, de Fès
 fassiya ; فاسية ; adjectif ; - ; - ; fassie
 biDawi ; بيضاوي ; adjectif ; - ; - ; casablancais
@@ -115,7 +116,7 @@ u.verbe('nte9','nTe9','نطق',['prononcer'],('a1-12-journee',1,0),([('5dem','nT
  "nTe9t smiytek mezyan? || J’ai prononcé| ton nom| bien ?",
  "ma_kannTe9ch l3in{la_lettre_3in} mezyan. || Je ne prononce pas| le « 3in »| bien.",
  "ghadi nnTe9ha b chwiya. ||0 Je vais|1 la prononcer|2,3 doucement.",
- "zineb nTe9 had lkelma bl9af. || Zineb| a prononcé| ce| mot| avec un « 9 ».",
+ "zineb neT9at had lkelma bl9af. || Zineb| a prononcé| ce| mot| avec un « 9 ».",
  "neT9ou{prononcez} m3aya: s7ab! || Prononcez| avec moi :| nuages !",
  "nTe9 smiyti, 3afak! || Prononce| mon nom,| s’il te plaît !"])
 u.verbe('tkellem','tkellem','تكلّم',['parler'],('a2-26-projets',0,0),([('t3ellem','tkellem'),('t3ellm','tkellm'),('3ellem','kellem'),('3ellm','kellm')],[('تعلّم','تكلّم')]),conj(['parle','parles','parle','parlons','parlez','parlent'],'parlé','parler'),'regulier',None,'Formes d’après le modèle de t3ellem. Compris partout ; au quotidien, on dit surtout hDer ou dwa.',[

@@ -1,19 +1,19 @@
 from u83b import *
 F=u.fiche
-F('gens-dune-ville',["Pour dire d’où l’on est : le nom de la ville, avec -i à la fin. merrakchi, Tanjawi, fassi, wejdi.","Au féminin : -iya. hiya Tanjawiya, « elle est tangéroise ».","Le pluriel change de forme : mrakcha, « des Marrakchis ». On peut toujours dire nas merrakch, « les gens de Marrakech »."],
+F('gens-dune-ville',["Pour dire d’où l’on est, le mot finit en -i : merrakchi, fassi, wejdi. Parfois en -awi : Tanjawi, biDawi. Retiens la forme entière : le nom de la ville peut changer un peu.","Au féminin : -iya. hiya Tanjawiya, « elle est tangéroise ».","Le pluriel change de forme : mrakcha, « des Marrakchis ». On peut toujours dire nas merrakch, « les gens de Marrakech »."],
  "ana merrakchi. || Moi,| je suis marrakchi.",
- "Le français a mille terminaisons : parisien, lillois, niçois. La darija n’en a qu’une, -i.",[
+ "Le français a mille terminaisons : parisien, lillois, niçois. La darija va au plus simple : -i, ou -awi.",[
  "ana merrakchi. || Moi,| je suis marrakchi.",
  "zineb Tanjawiya. || Zineb| est tangéroise.",
  "yassin wejdi, men chchar9. || Yassine| est oujdi,| de| l’Est.",
  "jeddi fassi w jeddati merrakchiya. || Mon grand-père| est fassi| et| ma grand-mère| est marrakchie.",
  "wach nta biDawi? || Est-ce que| tu| es casablancais ?",
  "bghit Tajin merrakchi! || Je veux| un tajine| marrakchi !",
- "had atay Se7rawi: 7arr{fort} w 7lou. || Ce| thé| est sahraoui :| fort| et| sucré.",
+ "had atay Se7rawi: merr w 7lou. || Ce| thé| est sahraoui :| amer| et| sucré.",
  "lmrakcha kayDe7kou bezzaf. || Les Marrakchis| rient| beaucoup.",
  "mrati fassiya. klamha 7lou. || Ma femme| est fassie.| Ses paroles| sont douces.",
  "ana machi Tanjawi, walakin kan3ich f Tanja. || Moi,| je ne suis pas| tangérois,| mais| je vis| à| Tanger.",
- "nas merrakch kaygoulou nnoukat l koul wa7ed. || Les gens| de Marrakech| racontent| les blagues| à| tout| le monde.".replace("| à| tout| le monde","| à| tout le monde"),
+ "nas merrakch kaygoulou nnoukat l nnas kamlin. || Les gens| de Marrakech| racontent| les blagues| à| tout| le monde.".replace("| à| tout| le monde","| à| tout le monde"),
  "jjmel Se7rawi, w ana Se7rawi, w kanbghiw rremla bjouj! || Le chameau| est du désert,| et| moi,| je suis du désert,| et| nous aimons| le sable| tous les deux !"],
  "hiya Tanjawi. || Elle| est tangérois.","Au féminin, ajoute -ya : hiya Tanjawiya.",
  "Pour Casablanca, on entend biDawi, et aussi kazawi.",[
@@ -28,15 +28,15 @@ F('un-son-change',["À Casablanca, on dit gal, « il a dit ». À Fès et dans l
  "f fas, bezzaf d nnas kay9oulou « 9al ». || À| Fès,| beaucoup| de| gens| disent| « 9al ».",
  "ana tanhDer b ddarija. || Moi,| je parle| en| darija.",
  "tanchouf 5ouya koul nhar. || Je vois| mon frère| chaque| jour.",
- "ach tangoul lik? || Qu’est-ce que|1 je|2 te|1 dis ?".replace("|| Qu’est-ce que|1 je|2 te|1 dis","|| Que|1,2 te dirais-je"),
+ "ach tangoul lik? || Qu’est-ce que|1 je|2 te|1 dis ?".replace("|| Qu’est-ce que|1 je|2 te|1 dis","|| Qu’est-ce que|1 je|2 te|1 dis"),
  "« kanhDer », « tanhDer »: bjouj S7a7. || « kanhDer »,| « tanhDer » :| les deux| sont justes.",
  "chchamal kay9oul 9al, w kaza katgoul{elle_dit} gal. || Le Nord| dit| « 9al »,| et| Casablanca| dit| « gal ».",
- "9ahwa hiya 9ahwa f koul blaSa! || Un café,| c’est| un café,| à| chaque| endroit !",
+ "9ahwa hiya 9ahwa, f fas w f kaza! || Un café,| c’est| un café,| à| Fès| et| à| Casablanca !",
  "9alou liya: ntina machi men hna. ||0 Ils|1 m’|0 ont dit :| toi,|3 tu n’es pas| d’| ici.".replace("||0 Ils|1 m’|0 ont dit","||0,1 Ils m’ont dit"),
  "melli kanzreb, tanhDer b7al 5ti. || Quand| je me presse,| je parle| comme| ma sœur.",
  "9al liya « 9erreb{approche} »… w ana hrebt! ||0,1 Il m’a dit| « approche »…| et| moi,| je me suis enfui !"],
- "ana kantanhDer bchwiya. || Moi,| je parle| doucement.","kan- ou tan-, jamais les deux : kanhDer, ou tanhDer.",
- "9elb et 9ahwa gardent leur 9 à Casablanca : seuls certains mots passent à g.",[
+ "ana kantanhDer b chwiya. || Moi,| je parle|2,3 doucement.","kan- ou tan-, jamais les deux : kanhDer, ou tanhDer.",
+ "9elb et 9ahwa gardent d’habitude leur 9 à Casablanca : seuls certains mots passent à g.",[
  ('affixe',"kantanhDer","Un seul début : kanhDer ou tanhDer."),
  ('vocabulaire',"9al et gal, deux verbes","C’est le même verbe, « dire »."),
  ('personne',"9alt lih, pour « il lui a dit »","9al : il a dit. 9alt : elle a dit.")])
@@ -63,18 +63,18 @@ F('on-dit-la-bas',["Pour situer un mot : f, la ville, puis kaygoulou. f wejda, k
 u.dialogue("Quatre accents et un chameau","Merzouga, au pied des dunes. Hammou est guide, Zineb vient de Tanger, Yassine d’Oujda. Sara, elle, a appris la darija à Lyon, dans un cahier. Elle croyait la comprendre.",[
  "7amou : azoul! mer7ba bikoum f merzouga! mnin jitou? || Bonjour !| Bienvenue|2 à vous|3 à| Merzouga !| D’où| venez-vous ?".replace("| Bienvenue|2 à vous|3 à| Merzouga","| Bienvenue à vous| à| Merzouga").replace("mer7ba bikoum","mer7ba_bikoum"),
  "Zineb : ana Tanjawiya, men chchamal! || Moi,| je suis tangéroise,| du| Nord !",
- "Yassine : w ana wejdi, men chchar9. ghir jjmel li b9a! || Et| moi,| je suis oujdi,| de| l’Est.| Il ne manque plus que| le chameau !",
+ "Yassine : w ana wejdi, men chchar9. ma_b9a na9eS ghir jjmel! || Et| moi,| je suis oujdi,| de| l’Est.|5,6 Il ne manque plus|7 que|8 le chameau !",
  "Sara : w ana men fransa. nas lyoun, ma_3endhoumch jjmel! || Et| moi,| je suis de| France.| Les gens de| Lyon| n’ont pas de| chameaux !",
  "Sara : chnou lfer9 bin gal w 9al? || Quelle est| la différence| entre| « gal »| et| « 9al » ?",
  "7amou : walou! hna kangoulou gal. f fas, kay9oulou 9al. || Aucune !| Ici,| nous disons| « gal ».| À| Fès,| on dit| « 9al ».",
  "Zineb : 7tta{aussi#adverbe-} 7na! w nnouT9 dyalna 7sen! ||0,1 Nous aussi !| Et|4 notre|3 prononciation| est meilleure !",
  "Sara : klamkoum zwiwen. walakin kannTe9 b7al lktab! || Votre façon de parler| est mignonne.| Mais| moi, je prononce| comme| un livre !",
- "7amou : tsennaw… fin jjmel ta3i? || Attendez…| où est| le chameau|3 -?".replace("| où est| le chameau|3 -","| où est|3 mon|2 chameau"),
+ "7amou : tsennaw… fin jjmel dyali? || Attendez…| où est|3 mon|2 chameau ?",
  "Yassine : win rah? kan hna! ||0,1 Où est-il ?| Il était| ici !".replace("win rah","win_rah").replace("||0,1 Où est-il ?","|| Où est-il ?"),
  "Sara : win? chnou hiya win? || « win » ?| Qu’est-ce que| c’est,| « win » ?",
  "Yassine : f wejda, win hiya fin. w iyeh hiya wah. || À| Oujda,| « win »,| c’est| « fin ».| Et| « iyeh »,| c’est| « wah ».",
  "7amou : wach cheftih? iyeh wella wah? || Est-ce que| tu l’as vu ?| Iyeh| ou| wah ?",
- "Yassine : wah! jmel mli7, kan kayakoul SSebbaT dyali! || Oui !| Un chameau| bien,|3,4 il mangeait|6 mes|5 chaussures !",
+ "Yassine : wah! jmel mli7, kan kayakoul SSebbaT ta3i! || Oui !| Un chameau| bien,|3,4 il mangeait|6 mes|5 chaussures !",
  "Zineb : choufou! m3a dak l3ayel! || Regardez !| Avec| ce| garçon !",
  "Sara : l3ayel? 3la chkoun kathDer{elle_parle}? || L3ayel ?| De| qui| parle-t-elle ?".replace("L3ayel ?","Le « 3ayel » ?"),
  "Zineb : lweld! a l3ayel, ntina! aji l hna! || Le garçon !|1,2 Petit !| Toi !| Viens| par| ici !",
@@ -91,16 +91,16 @@ u.texte("Qui est Ntina ?",[
  "men_be3d, rajel 3eyyeT{il_a_appelé}: « a l3ayel! jib lih atay! » || Ensuite,| un homme| a appelé :| « Hé,| petit !| Apporte|6 -|7 du thé ! »".replace("| Apporte|6 -|7 du thé","|5,6 Apporte-lui|7 du thé"),
  "7amid gal: « ana machi 3ayel! 3endi 5emsin 3am! » || Hamid| a dit :| « Moi,| je ne suis pas| un petit garçon !| J’ai| cinquante| ans ! »",
  "f l3chiya, hDer m3a mratou: « hna, ga3 nnas kay3erfou chi wa7da smiytha ntina. » || Le| soir,| il a parlé| avec| sa femme :| « Ici,| tous| les gens| connaissent| une certaine| -| nommée| Ntina. »".replace("| une certaine| -| nommée| Ntina","|9,10 quelqu’un| qui s’appelle| Ntina"),
- "9alt lih: « w ntina, fhemtiha? » 9al: « ntina 7tta{aussi#adverbe-} ntina? » ||0,1 Elle lui a dit :| « Et| toi,| tu l’as comprise ? »| Il a dit :| « Toi|7 aussi,|8 ntina ? »"],[
+ "galt_lih: « w ntina, fhemtiha? » gal: « ntina 7tta{aussi#adverbe-} ntina? » || Elle lui a dit :| « Et| toi,| tu l’as comprise ? »| Il a dit :| « Toi| aussi,| ntina ? »"],[
  ("Pourquoi Hamid regarde-t-il derrière lui ?",["Il a entendu un bruit","Il croit que ntina est quelqu’un","Il cherche sa femme"],1,"« ntina, chnou bghiti? » 7amid chaf mourah"),
  ("Qui est le « 3ayel » qui doit apporter le thé ?",["Le serveur","Hamid","Le fils de Hamid"],0,"a l3ayel! jib lih atay!"),
- ("Que découvre-t-on à la fin ?",["Hamid parle comme à Tanger","Sa femme est tangéroise","Sa femme dit ntina, elle aussi"],2,"9alt lih: « w ntina, fhemtiha? »")])
+ ("Que découvre-t-on à la fin ?",["Hamid parle comme à Tanger","Sa femme est tangéroise","Sa femme dit ntina, elle aussi"],2,"galt lih: « w ntina, fhemtiha? »")])
 u.situation("La gare d’Oujda","Oujda, six heures du matin. Tu cherches ton hôtel. Miloud, assis devant la gare, veut t’aider. Il a son accent, tu as le tien.","Miloud",[
  ('debut',"SSba7 l5ir! win ghadi, a weldi? ||0,1 Bonjour !| Où| vas-tu,|4,5 mon fils ?",[("ghadi l louTil. w chnou hiya win? || Je vais| à| l’hôtel.| Et| qu’est-ce que| c’est,| « win » ?",'mot'),("ma_fhemtch. hDer b ddarija, 3afak! || Je n’ai pas compris.| Parlez| en| darija,| s’il vous plaît !",'fache')],None),
  ('fache',"w hadi chnou hiya? hadi darija! ddarija ta3na! || Et| ça,| qu’est-ce que| c’est ?| C’est| de la darija !| La darija| à nous !".replace("|| Et| ça,| qu’est-ce que| c’est","|| Et| ça,| qu’est-ce que| c’est").replace("| La darija| à nous","|7 Notre|6 darija"),[("3endek l7e99, sme7_liya. kifach katgoulou « fin » hna? || Tu as raison,| pardon.| Comment| dites-vous| « fin »| ici ?".replace("3endek l7e99","3endek_l7e99"),'mot'),("wa5a, bslama. || Bon,| au revoir.",'fin-froid')],None),
  ('mot',"win hiya fin! w hna kangoulou wah, w mli7. mnin nta? || « win »,| c’est| « fin » !| Et| ici,| nous disons| wah,| et| mli7.| D’où| es-tu ?",[("ana men fransa. kant3ellem ddarija. || Moi,| je suis de| France.| J’apprends| la darija.",'prononciation'),("men kaza. w nta, wejdi? || De| Casablanca.| Et| vous,| oujdi ?",'prononciation')],None),
- ('prononciation',"wah! louTil 7da ljame3. klamek mli7, w nouT9 zwin! || Oui !| L’hôtel| est à côté de| la mosquée.| Tes paroles| sont bien,| et|8 une jolie|7 prononciation !",[("wah! choukran bezzaf, a 3emmi! || Oui !| Merci| beaucoup,|3,4 mon oncle !",'fin-ami'),("choukran! wejda mli7a! || Merci !| Oujda| est belle !",'fin-ami')],None),
- ('fin-ami',"gal « wah »! daba nta wejdi! aji tchreb{boire,_avec_«_tu_»} atay ta3na! || Il a dit| « wah » !| Maintenant,| tu| es oujdi !| Viens| boire|8 notre|7 thé !",[],('reussie',"Miloud raconte ton « wah » à toute la gare. Le chauffeur de taxi t’appelle déjà le wejdi de Lyon.")),
+ ('prononciation',"wah! louTil 7da ljame3. klamek mli7, w nouT9 zwin! || Oui !| L’hôtel| est à côté de| la mosquée.| Tes paroles| sont bien,| et|8 une jolie|7 prononciation !",[("wah! choukran bezzaf, a 3emmi! || Oui !| Merci| beaucoup,|3,4 mon oncle !",'fin-ami'),("choukran! wejda mli7a! || Merci !| Oujda,| c’est bien !",'fin-ami')],None),
+ ('fin-ami',"gal « wah »! daba nta wejdi! aji tchreb{boire,_avec_«_tu_»} atay ta3na! || Il a dit| « wah » !| Maintenant,| tu| es oujdi !| Viens| boire|8 notre|7 thé !",[],('reussie',"Miloud raconte ton « wah » à toute la gare. Le chauffeur de taxi t’appelle déjà le wejdi.")),
  ('fin-froid',"bslama. || Au revoir.",[],('maladroite',"Son accent n’était pas une autre langue. La prochaine fois, demande comment on dit ici : c’est la meilleure façon d’être adopté."))])
 u.unite([('Sara',"l’apprenante, a appris la darija à Lyon"),('Hammou',"guide amazighe à Merzouga"),('Zineb',"vient de Tanger"),('Yassine',"vient d’Oujda")],"Une darija, des darijas",
  "Ce cours enseigne la darija de Casablanca et de Rabat, comprise partout grâce à la télévision et aux chansons. Mais chaque région garde ses mots et sa musique : le Nord, Fès, l’Oriental, Marrakech, le Sud. On en rit beaucoup, avec affection. Le Sahara a aussi le hassani, et beaucoup de Marocains parlent d’abord l’amazighe : une langue à part entière, officielle depuis 2011, avec son alphabet, le tifinagh. Devant un mot inconnu, ne pense pas à une faute. Demande : kifach katgoulou hadchi hna?")

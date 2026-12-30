@@ -846,6 +846,20 @@ Plan accepté par l'utilisateur le 27 décembre 2026.
 | Genre de `SSouf` non affirmé | aucune source ne le tranche |
 | Textes d'écoute 3166, 3636, 4553 repris d'après le son | la version arabe de la source s'en écartait ou l'on avait coupé la phrase |
 
+## Unités B2 83 et 84
+
+| Décision | Raison |
+|---|---|
+| Chaque forme régionale porte sa région et son équivalent de Casablanca-Rabat | on apprend à la reconnaître, pas à la mélanger |
+| `win`, `wah`, `mli7` : « surtout dans l'Est » | on les entend aussi ailleurs, aucune source ne trace la limite |
+| `merrakchi`, `Tanjawi`… : retenir la forme entière | la terminaison varie, -i ou -awi |
+| `tamazight` présentée comme une langue, jamais comme un accent | c'est une langue à part entière |
+| Aucun enregistrement pour `zwiwen` | le seul trouvé ne s'accorde pas |
+| Emprunts écrits comme on les entend, ت en arabe pour un t ordinaire | cohérence entre les deux écritures |
+| `rizerva`, `stressa` conjugués comme `sina` | même modèle déjà enseigné : -a, -i |
+| `ana mstressi` conseillé pour l'état du moment | plus courant que `kanstressi` |
+| Écoutes 146, 1053, 3426, 7493 et 11411 écartées | son différent du mot visé |
+
 ## « Mon cahier » par unité
 
 | Décision | Raison |
