@@ -1,0 +1,1215 @@
+{
+  "id": "b2-82-situation",
+  "titre": "L’atelier de Driss",
+  "mission": "Chez Driss, bijoutier, tu cherches des boucles d’oreilles pour ta mère. Intéresse-toi à son travail avant de parler d’argent.",
+  "depart": "debut",
+  "noeuds": [
+    {
+      "id": "debut",
+      "personnage": "Driss",
+      "replique": {
+        "arabe": "مرحبا! كولشي هنا مصاوب باليدّين.",
+        "latin": "mer7ba! koulchi hna mSaweb b liddin.",
+        "francais": "Bienvenue ! Tout ici est fait à la main.",
+        "audio": null,
+        "segments": [
+          {
+            "arabe": "مرحبا",
+            "latin": "mer7ba",
+            "mot_id": null,
+            "nature": "expression",
+            "glose": "bienvenue",
+            "francais_indices": [
+              0
+            ]
+          },
+          {
+            "arabe": "كولشي",
+            "latin": "koulchi",
+            "mot_id": "a1-07-koulchi",
+            "nature": "pronom",
+            "glose": "tout",
+            "francais_indices": [
+              1
+            ]
+          },
+          {
+            "arabe": "هنا",
+            "latin": "hna",
+            "mot_id": "a1-01-hna",
+            "nature": "adverbe",
+            "glose": "ici",
+            "francais_indices": [
+              2
+            ]
+          },
+          {
+            "arabe": "مصاوب",
+            "latin": "mSaweb",
+            "mot_id": "b2-82-msaweb",
+            "nature": "adjectif",
+            "glose": "fait, fabriqué",
+            "francais_indices": [
+              3,
+              4
+            ]
+          },
+          {
+            "arabe": "باليدّين",
+            "latin": "b liddin",
+            "mot_id": "b1-48-b-liddin",
+            "nature": "expression",
+            "glose": "à la main",
+            "francais_indices": [
+              5,
+              6,
+              7
+            ]
+          }
+        ]
+      },
+      "choix": [
+        {
+          "phrase": {
+            "arabe": "بغيت شي حلقات يكونو صغار.",
+            "latin": "bghit chi 7ala9at ykounou Sghar.",
+            "francais": "Je veux des boucles d’oreilles qui soient petites.",
+            "audio": null,
+            "segments": [
+              {
+                "arabe": "بغيت",
+                "latin": "bghit",
+                "mot_id": "a1-03-bgha",
+                "nature": "verbe",
+                "parties": [
+                  {
+                    "arabe": "بغي",
+                    "latin": "bghi",
+                    "role": "radical"
+                  },
+                  {
+                    "arabe": "ت",
+                    "latin": "t",
+                    "role": "suffixe"
+                  }
+                ],
+                "glose": "je veux",
+                "francais_indices": [
+                  0,
+                  1
+                ]
+              },
+              {
+                "arabe": "شي",
+                "latin": "chi",
+                "mot_id": null,
+                "nature": "article",
+                "glose": "un certain, du",
+                "francais_indices": [
+                  2
+                ]
+              },
+              {
+                "arabe": "حلقات",
+                "latin": "7ala9at",
+                "mot_id": "b2-82-7ala9at",
+                "nature": "nom",
+                "glose": "des boucles d’oreilles",
+                "francais_indices": [
+                  3,
+                  4,
+                  5
+                ]
+              },
+              {
+                "arabe": "يكونو",
+                "latin": "ykounou",
+                "mot_id": null,
+                "nature": "verbe",
+                "parties": [
+                  {
+                    "arabe": "ي",
+                    "latin": "y",
+                    "role": "prefixe"
+                  },
+                  {
+                    "arabe": "كون",
+                    "latin": "koun",
+                    "role": "radical"
+                  },
+                  {
+                    "arabe": "و",
+                    "latin": "ou",
+                    "role": "suffixe"
+                  }
+                ],
+                "glose": "être, avec « ils »",
+                "francais_indices": [
+                  6,
+                  7
+                ]
+              },
+              {
+                "arabe": "صغار",
+                "latin": "Sghar",
+                "mot_id": "a1-02-sghir",
+                "nature": "adjectif",
+                "glose": "petits",
+                "francais_indices": [
+                  8
+                ]
+              }
+            ]
+          },
+          "suivant": "matiere"
+        },
+        {
+          "phrase": {
+            "arabe": "غالي! ف السوق كاين ب عشرة ديال الدراهم.",
+            "latin": "ghali! f ssou9 kayn b 3echra dyal ddrahem.",
+            "francais": "C’est cher ! Au marché, il y en a à dix dirhams.",
+            "audio": null,
+            "segments": [
+              {
+                "arabe": "غالي",
+                "latin": "ghali",
+                "mot_id": "a1-04-ghali",
+                "nature": "adjectif",
+                "glose": "cher",
+                "francais_indices": [
+                  0,
+                  1,
+                  2
+                ]
+              },
+              {
+                "arabe": "ف",
+                "latin": "f",
+                "mot_id": "a1-01-f",
+                "nature": "preposition",
+                "glose": "dans",
+                "francais_indices": [
+                  3
+                ]
+              },
+              {
+                "arabe": "السوق",
+                "latin": "ssou9",
+                "mot_id": "a1-04-sou9",
+                "nature": "nom",
+                "parties": [
+                  {
+                    "arabe": "ال",
+                    "latin": "s",
+                    "role": "article"
+                  },
+                  {
+                    "arabe": "سوق",
+                    "latin": "sou9",
+                    "role": "radical"
+                  }
+                ],
+                "glose": "le souk",
+                "francais_indices": [
+                  4
+                ]
+              },
+              {
+                "arabe": "كاين",
+                "latin": "kayn",
+                "mot_id": "a1-07-kayn",
+                "nature": "expression",
+                "glose": "il y a",
+                "francais_indices": [
+                  5,
+                  6,
+                  7,
+                  8
+                ]
+              },
+              {
+                "arabe": "ب",
+                "latin": "b",
+                "mot_id": null,
+                "nature": "preposition",
+                "glose": "avec, de",
+                "francais_indices": [
+                  9
+                ]
+              },
+              {
+                "arabe": "عشرة",
+                "latin": "3echra",
+                "mot_id": "a1-04-3echra",
+                "nature": "nombre",
+                "glose": "dix",
+                "francais_indices": [
+                  10
+                ]
+              },
+              {
+                "arabe": "ديال",
+                "latin": "dyal",
+                "mot_id": "a1-02-dyal",
+                "nature": "preposition",
+                "glose": "de",
+                "francais_indices": [
+                  10
+                ]
+              },
+              {
+                "arabe": "الدراهم",
+                "latin": "ddrahem",
+                "mot_id": "a1-03-derhem",
+                "nature": "nom",
+                "parties": [
+                  {
+                    "arabe": "ال",
+                    "latin": "d",
+                    "nature": "article",
+                    "role": "article"
+                  },
+                  {
+                    "arabe": "دراهم",
+                    "latin": "drahem",
+                    "role": "radical"
+                  }
+                ],
+                "glose": "les dirhams",
+                "francais_indices": [
+                  11
+                ]
+              }
+            ]
+          },
+          "suivant": "fache"
+        }
+      ],
+      "fin": null
+    },
+    {
+      "id": "fache",
+      "personnage": "Driss",
+      "replique": {
+        "arabe": "ب عشرة؟ هادوك مصاوبين من الپلاستيك!",
+        "latin": "b 3echra? hadouk mSawbin men lblaSTik!",
+        "francais": "À dix ? Ceux-là sont faits en plastique !",
+        "audio": null,
+        "segments": [
+          {
+            "arabe": "ب",
+            "latin": "b",
+            "mot_id": null,
+            "nature": "preposition",
+            "glose": "avec, de",
+            "francais_indices": [
+              0
+            ]
+          },
+          {
+            "arabe": "عشرة",
+            "latin": "3echra",
+            "mot_id": "a1-04-3echra",
+            "nature": "nombre",
+            "glose": "dix",
+            "francais_indices": [
+              1
+            ]
+          },
+          {
+            "arabe": "هادوك",
+            "latin": "hadouk",
+            "mot_id": "a2-19-hadak",
+            "nature": "pronom",
+            "glose": "ceux-là, celles-là",
+            "francais_indices": [
+              2
+            ]
+          },
+          {
+            "arabe": "مصاوبين",
+            "latin": "mSawbin",
+            "mot_id": "b2-82-msaweb",
+            "nature": "adjectif",
+            "glose": "faits, fabriqués",
+            "francais_indices": [
+              3,
+              4
+            ]
+          },
+          {
+            "arabe": "من",
+            "latin": "men",
+            "mot_id": "a1-01-men",
+            "nature": "preposition",
+            "glose": "de",
+            "francais_indices": [
+              5
+            ]
+          },
+          {
+            "arabe": "الپلاستيك",
+            "latin": "lblaSTik",
+            "mot_id": "b1-54-plastik",
+            "nature": "nom",
+            "glose": "le plastique",
+            "francais_indices": [
+              6
+            ]
+          }
+        ]
+      },
+      "choix": [
+        {
+          "phrase": {
+            "arabe": "عندك الحقّ، سمح ليا. مناش مصاوبين هادو؟",
+            "latin": "3endek l7e99, sme7 liya. mnach mSawbin hadou?",
+            "francais": "Tu as raison, pardon. En quoi sont faits ceux-ci ?",
+            "audio": null,
+            "segments": [
+              {
+                "arabe": "عندك",
+                "latin": "3endek",
+                "mot_id": "a1-02-3endi",
+                "nature": "expression",
+                "parties": [
+                  {
+                    "arabe": "عند",
+                    "latin": "3end",
+                    "role": "radical"
+                  },
+                  {
+                    "arabe": "ك",
+                    "latin": "ek",
+                    "role": "pronom"
+                  }
+                ],
+                "glose": "tu as",
+                "francais_indices": [
+                  0,
+                  1,
+                  2
+                ]
+              },
+              {
+                "arabe": "الحقّ",
+                "latin": "l7e99",
+                "mot_id": null,
+                "nature": "nom",
+                "glose": "la raison, le droit",
+                "francais_indices": [
+                  0,
+                  1,
+                  2
+                ]
+              },
+              {
+                "arabe": "سمح ليا",
+                "latin": "sme7 liya",
+                "mot_id": null,
+                "nature": "expression",
+                "glose": "pardon, à un homme",
+                "francais_indices": [
+                  3
+                ]
+              },
+              {
+                "arabe": "مناش",
+                "latin": "mnach",
+                "mot_id": null,
+                "nature": "interrogatif",
+                "glose": "de quoi, en quoi",
+                "francais_indices": [
+                  4,
+                  5
+                ]
+              },
+              {
+                "arabe": "مصاوبين",
+                "latin": "mSawbin",
+                "mot_id": "b2-82-msaweb",
+                "nature": "adjectif",
+                "glose": "faits, fabriqués",
+                "francais_indices": [
+                  6,
+                  7
+                ]
+              },
+              {
+                "arabe": "هادو",
+                "latin": "hadou",
+                "mot_id": "a2-21-hadou",
+                "nature": "pronom",
+                "glose": "ceux-ci, celles-ci ; ce sont",
+                "francais_indices": [
+                  8
+                ]
+              }
+            ]
+          },
+          "suivant": "matiere"
+        },
+        {
+          "phrase": {
+            "arabe": "واخا، بسلامة.",
+            "latin": "wa5a, bslama.",
+            "francais": "Bon, au revoir.",
+            "audio": null,
+            "segments": [
+              {
+                "arabe": "واخا",
+                "latin": "wa5a",
+                "mot_id": "a1-03-wa5a",
+                "nature": "expression",
+                "glose": "d’accord",
+                "francais_indices": [
+                  0
+                ]
+              },
+              {
+                "arabe": "بسلامة",
+                "latin": "bslama",
+                "mot_id": "a1-01-bslama",
+                "nature": "expression",
+                "glose": "au revoir",
+                "francais_indices": [
+                  1,
+                  2
+                ]
+              }
+            ]
+          },
+          "suivant": "fin-froid"
+        }
+      ],
+      "fin": null
+    },
+    {
+      "id": "matiere",
+      "personnage": "Driss",
+      "replique": {
+        "arabe": "هادو من النقرة. أنا اللي صنعتهم.",
+        "latin": "hadou men nne9ra. ana lli Sne3thoum.",
+        "francais": "Ceux-ci sont en argent. C’est moi qui les ai fabriqués.",
+        "audio": null,
+        "segments": [
+          {
+            "arabe": "هادو",
+            "latin": "hadou",
+            "mot_id": "a2-21-hadou",
+            "nature": "pronom",
+            "glose": "ceux-ci, celles-ci ; ce sont",
+            "francais_indices": [
+              0
+            ]
+          },
+          {
+            "arabe": "من",
+            "latin": "men",
+            "mot_id": "a1-01-men",
+            "nature": "preposition",
+            "glose": "de",
+            "francais_indices": [
+              1,
+              2
+            ]
+          },
+          {
+            "arabe": "النقرة",
+            "latin": "nne9ra",
+            "mot_id": "a2-19-ne9ra",
+            "nature": "nom",
+            "parties": [
+              {
+                "arabe": "ال",
+                "latin": "n",
+                "role": "article"
+              },
+              {
+                "arabe": "نقرة",
+                "latin": "ne9ra",
+                "role": "radical"
+              }
+            ],
+            "glose": "l’argent (le métal)",
+            "francais_indices": [
+              3
+            ]
+          },
+          {
+            "arabe": "أنا",
+            "latin": "ana",
+            "mot_id": "a1-01-ana",
+            "nature": "pronom",
+            "glose": "moi, je",
+            "francais_indices": [
+              4,
+              5,
+              6,
+              7
+            ]
+          },
+          {
+            "arabe": "اللي",
+            "latin": "lli",
+            "mot_id": null,
+            "nature": "connecteur",
+            "glose": "qui, que",
+            "francais_indices": [
+              4,
+              5,
+              6,
+              7
+            ]
+          },
+          {
+            "arabe": "صنعتهم",
+            "latin": "Sne3thoum",
+            "mot_id": "b2-82-sne3",
+            "nature": "verbe",
+            "parties": [
+              {
+                "latin": "Sne3t",
+                "arabe": "صنعت",
+                "role": "radical"
+              },
+              {
+                "latin": "houm",
+                "arabe": "هم",
+                "role": "pronom",
+                "nature": "pronom"
+              }
+            ],
+            "glose": "je les ai fabriqués",
+            "francais_indices": [
+              8,
+              9,
+              10
+            ]
+          }
+        ]
+      },
+      "choix": [
+        {
+          "phrase": {
+            "arabe": "ورّيني كيفاش كتصنعهم!",
+            "latin": "werrini kifach katSne3houm!",
+            "francais": "Montre-moi comment tu les fabriques !",
+            "audio": null,
+            "segments": [
+              {
+                "arabe": "ورّيني",
+                "latin": "werrini",
+                "mot_id": "a1-10-werrini",
+                "nature": "verbe",
+                "glose": "montre-moi",
+                "francais_indices": [
+                  0
+                ]
+              },
+              {
+                "arabe": "كيفاش",
+                "latin": "kifach",
+                "mot_id": "a1-10-kifach",
+                "nature": "interrogatif",
+                "glose": "comment",
+                "francais_indices": [
+                  1
+                ]
+              },
+              {
+                "arabe": "كتصنعهم",
+                "latin": "katSne3houm",
+                "mot_id": "b2-82-sne3",
+                "nature": "verbe",
+                "parties": [
+                  {
+                    "latin": "katSne3",
+                    "arabe": "كتصنع",
+                    "role": "radical"
+                  },
+                  {
+                    "latin": "houm",
+                    "arabe": "هم",
+                    "role": "pronom",
+                    "nature": "pronom"
+                  }
+                ],
+                "glose": "tu les fabriques",
+                "francais_indices": [
+                  2,
+                  3,
+                  4
+                ]
+              }
+            ]
+          },
+          "suivant": "metier"
+        },
+        {
+          "phrase": {
+            "arabe": "و شكون علّمك؟",
+            "latin": "w chkoun 3ellmek?",
+            "francais": "Et qui t’a appris ?",
+            "audio": null,
+            "segments": [
+              {
+                "arabe": "و",
+                "latin": "w",
+                "mot_id": "a1-01-w",
+                "nature": "connecteur",
+                "glose": "et",
+                "francais_indices": [
+                  0
+                ]
+              },
+              {
+                "arabe": "شكون",
+                "latin": "chkoun",
+                "mot_id": "a1-01-chkoun",
+                "nature": "interrogatif",
+                "glose": "qui",
+                "francais_indices": [
+                  1
+                ]
+              },
+              {
+                "arabe": "علّمك",
+                "latin": "3ellmek",
+                "mot_id": "b1-53-3ellem",
+                "nature": "verbe",
+                "parties": [
+                  {
+                    "arabe": "علّم",
+                    "latin": "3ellm",
+                    "role": "radical"
+                  },
+                  {
+                    "arabe": "ك",
+                    "latin": "ek",
+                    "nature": "pronom",
+                    "role": "pronom"
+                  }
+                ],
+                "glose": "il t’a appris",
+                "francais_indices": [
+                  2,
+                  3,
+                  4
+                ]
+              }
+            ]
+          },
+          "suivant": "metier"
+        }
+      ],
+      "fin": null
+    },
+    {
+      "id": "metier",
+      "personnage": "Driss",
+      "replique": {
+        "arabe": "بابا علّمني. بديت متعلّم، و عندي تمن سنين. شوف: ب شوية، بالدقّة…",
+        "latin": "baba 3ellemni. bdit met3ellem, w 3endi tmen snin. chouf: b chwiya, b ddi99a…",
+        "francais": "Mon père m’a appris. J’ai commencé apprenti, et j’avais huit ans. Regarde : doucement, avec précision…",
+        "audio": null,
+        "segments": [
+          {
+            "arabe": "بابا",
+            "latin": "baba",
+            "mot_id": "a1-02-baba",
+            "nature": "nom",
+            "glose": "mon père",
+            "francais_indices": [
+              0,
+              1
+            ]
+          },
+          {
+            "arabe": "علّمني",
+            "latin": "3ellemni",
+            "mot_id": "b1-53-3ellem",
+            "nature": "verbe",
+            "parties": [
+              {
+                "arabe": "علّم",
+                "latin": "3ellem",
+                "role": "radical"
+              },
+              {
+                "arabe": "ني",
+                "latin": "ni",
+                "nature": "pronom",
+                "role": "pronom"
+              }
+            ],
+            "glose": "il m’a appris",
+            "francais_indices": [
+              2,
+              3,
+              4
+            ]
+          },
+          {
+            "arabe": "بديت",
+            "latin": "bdit",
+            "mot_id": "a1-12-kanbda",
+            "nature": "verbe",
+            "parties": [
+              {
+                "arabe": "بدي",
+                "latin": "bdi",
+                "role": "radical"
+              },
+              {
+                "arabe": "ت",
+                "latin": "t",
+                "role": "suffixe"
+              }
+            ],
+            "glose": "j’ai commencé",
+            "francais_indices": [
+              5,
+              6,
+              7
+            ]
+          },
+          {
+            "arabe": "متعلّم",
+            "latin": "met3ellem",
+            "mot_id": "b2-82-met3ellem",
+            "nature": "nom",
+            "glose": "un apprenti",
+            "francais_indices": [
+              8
+            ]
+          },
+          {
+            "arabe": "و",
+            "latin": "w",
+            "mot_id": "a1-01-w",
+            "nature": "connecteur",
+            "glose": "et",
+            "francais_indices": [
+              9
+            ]
+          },
+          {
+            "arabe": "عندي",
+            "latin": "3endi",
+            "mot_id": "a1-02-3endi",
+            "nature": "expression",
+            "parties": [
+              {
+                "arabe": "عند",
+                "latin": "3end",
+                "role": "radical"
+              },
+              {
+                "arabe": "ي",
+                "latin": "i",
+                "role": "pronom"
+              }
+            ],
+            "glose": "j’ai",
+            "francais_indices": [
+              10,
+              11
+            ]
+          },
+          {
+            "arabe": "تمن سنين",
+            "latin": "tmen snin",
+            "mot_id": null,
+            "nature": "nombre",
+            "glose": "huit ans",
+            "francais_indices": [
+              12,
+              13
+            ]
+          },
+          {
+            "arabe": "شوف",
+            "latin": "chouf",
+            "mot_id": "a1-02-chaf",
+            "nature": "verbe",
+            "parties": [
+              {
+                "arabe": "شوف",
+                "latin": "chouf",
+                "role": "radical"
+              }
+            ],
+            "glose": "regarde",
+            "francais_indices": [
+              14
+            ]
+          },
+          {
+            "arabe": "ب",
+            "latin": "b",
+            "mot_id": null,
+            "nature": "preposition",
+            "glose": "avec, de",
+            "francais_indices": [
+              15
+            ]
+          },
+          {
+            "arabe": "شوية",
+            "latin": "chwiya",
+            "mot_id": "a1-01-chwiya",
+            "nature": "adverbe",
+            "glose": "un peu",
+            "francais_indices": [
+              15
+            ]
+          },
+          {
+            "arabe": "بالدقّة",
+            "latin": "b ddi99a",
+            "mot_id": "b2-82-di99a",
+            "nature": "adverbe",
+            "glose": "avec précision, exactement",
+            "francais_indices": [
+              16,
+              17
+            ]
+          }
+        ]
+      },
+      "choix": [
+        {
+          "phrase": {
+            "arabe": "هادا فنّ! بغيت هادو.",
+            "latin": "hada fenn! bghit hadou.",
+            "francais": "C’est de l’art ! Je veux ceux-ci.",
+            "audio": null,
+            "segments": [
+              {
+                "arabe": "هادا",
+                "latin": "hada",
+                "mot_id": "a1-02-hada",
+                "nature": "pronom",
+                "glose": "celui-ci, c’est",
+                "francais_indices": [
+                  0,
+                  1
+                ]
+              },
+              {
+                "arabe": "فنّ",
+                "latin": "fenn",
+                "mot_id": "b2-82-fenn",
+                "nature": "nom",
+                "glose": "un art",
+                "francais_indices": [
+                  2,
+                  3,
+                  4
+                ]
+              },
+              {
+                "arabe": "بغيت",
+                "latin": "bghit",
+                "mot_id": "a1-03-bgha",
+                "nature": "verbe",
+                "parties": [
+                  {
+                    "arabe": "بغي",
+                    "latin": "bghi",
+                    "role": "radical"
+                  },
+                  {
+                    "arabe": "ت",
+                    "latin": "t",
+                    "role": "suffixe"
+                  }
+                ],
+                "glose": "je veux",
+                "francais_indices": [
+                  5,
+                  6
+                ]
+              },
+              {
+                "arabe": "هادو",
+                "latin": "hadou",
+                "mot_id": "a2-21-hadou",
+                "nature": "pronom",
+                "glose": "ceux-ci, celles-ci ; ce sont",
+                "francais_indices": [
+                  7
+                ]
+              }
+            ]
+          },
+          "suivant": "fin-ami"
+        },
+        {
+          "phrase": {
+            "arabe": "زوينين بزاف. ناخد هادو ل ماما.",
+            "latin": "zwinin bezzaf. na5oud hadou l mama.",
+            "francais": "Ils sont très beaux. Je prends ceux-ci pour ma mère.",
+            "audio": null,
+            "segments": [
+              {
+                "arabe": "زوينين",
+                "latin": "zwinin",
+                "mot_id": "a1-11-zwin",
+                "nature": "adjectif",
+                "parties": [
+                  {
+                    "arabe": "زوين",
+                    "latin": "zwin",
+                    "role": "radical"
+                  },
+                  {
+                    "arabe": "ين",
+                    "latin": "in",
+                    "role": "suffixe"
+                  }
+                ],
+                "glose": "beaux, jolis",
+                "francais_indices": [
+                  0,
+                  1,
+                  3
+                ]
+              },
+              {
+                "arabe": "بزاف",
+                "latin": "bezzaf",
+                "mot_id": "a1-03-bezzaf",
+                "nature": "adverbe",
+                "glose": "beaucoup, très",
+                "francais_indices": [
+                  2
+                ]
+              },
+              {
+                "arabe": "ناخد",
+                "latin": "na5oud",
+                "mot_id": "a1-09-5da",
+                "nature": "verbe",
+                "parties": [
+                  {
+                    "arabe": "ن",
+                    "latin": "n",
+                    "role": "prefixe"
+                  },
+                  {
+                    "arabe": "اخد",
+                    "latin": "a5oud",
+                    "role": "radical"
+                  }
+                ],
+                "glose": "prendre, avec « je »",
+                "francais_indices": [
+                  4,
+                  5
+                ]
+              },
+              {
+                "arabe": "هادو",
+                "latin": "hadou",
+                "mot_id": "a2-21-hadou",
+                "nature": "pronom",
+                "glose": "ceux-ci, celles-ci ; ce sont",
+                "francais_indices": [
+                  6
+                ]
+              },
+              {
+                "arabe": "ل",
+                "latin": "l",
+                "mot_id": null,
+                "nature": "preposition",
+                "glose": "à",
+                "francais_indices": [
+                  7
+                ]
+              },
+              {
+                "arabe": "ماما",
+                "latin": "mama",
+                "mot_id": "a1-02-mama",
+                "nature": "nom",
+                "glose": "ma mère",
+                "francais_indices": [
+                  8,
+                  9
+                ]
+              }
+            ]
+          },
+          "suivant": "fin-ami"
+        }
+      ],
+      "fin": null
+    },
+    {
+      "id": "fin-ami",
+      "personnage": "Driss",
+      "replique": {
+        "arabe": "مبروك! و هاد البراصلي هدية. صنعو المتعلّم، معوّج شوية!",
+        "latin": "mebrouk! w had lbraSli hdiya. Sne3ou lmet3ellem, m3ewwej chwiya!",
+        "francais": "Félicitations ! Et ce bracelet est un cadeau. L’apprenti l’a fait, un peu tordu !",
+        "audio": null,
+        "segments": [
+          {
+            "arabe": "مبروك",
+            "latin": "mebrouk",
+            "mot_id": "a2-19-mebrouk",
+            "nature": "expression",
+            "glose": "félicitations",
+            "francais_indices": [
+              0
+            ]
+          },
+          {
+            "arabe": "و",
+            "latin": "w",
+            "mot_id": "a1-01-w",
+            "nature": "connecteur",
+            "glose": "et",
+            "francais_indices": [
+              1
+            ]
+          },
+          {
+            "arabe": "هاد",
+            "latin": "had",
+            "mot_id": null,
+            "nature": "pronom",
+            "glose": "ce, cette",
+            "francais_indices": [
+              2
+            ]
+          },
+          {
+            "arabe": "البراصلي",
+            "latin": "lbraSli",
+            "mot_id": "b2-82-brasli",
+            "nature": "nom",
+            "glose": "le bracelet",
+            "francais_indices": [
+              3
+            ]
+          },
+          {
+            "arabe": "هدية",
+            "latin": "hdiya",
+            "mot_id": "a2-32-hdiya",
+            "nature": "nom",
+            "glose": "cadeau",
+            "francais_indices": [
+              4,
+              5,
+              6
+            ]
+          },
+          {
+            "arabe": "صنعو",
+            "latin": "Sne3ou",
+            "mot_id": "b2-82-sne3",
+            "nature": "verbe",
+            "parties": [
+              {
+                "latin": "Sne3",
+                "arabe": "صنع",
+                "role": "radical"
+              },
+              {
+                "latin": "ou",
+                "arabe": "و",
+                "role": "pronom",
+                "nature": "pronom"
+              }
+            ],
+            "glose": "il l’a fabriqué",
+            "francais_indices": [
+              9,
+              10,
+              11
+            ]
+          },
+          {
+            "arabe": "المتعلّم",
+            "latin": "lmet3ellem",
+            "mot_id": "b2-82-met3ellem",
+            "nature": "nom",
+            "glose": "l’apprenti",
+            "francais_indices": [
+              7,
+              8
+            ]
+          },
+          {
+            "arabe": "معوّج",
+            "latin": "m3ewwej",
+            "mot_id": "b1-57-m3ewwej",
+            "nature": "adjectif",
+            "glose": "tordu",
+            "francais_indices": [
+              12,
+              13,
+              14
+            ]
+          },
+          {
+            "arabe": "شوية",
+            "latin": "chwiya",
+            "mot_id": "a1-01-chwiya",
+            "nature": "adverbe",
+            "glose": "un peu",
+            "francais_indices": [
+              12,
+              13,
+              14
+            ]
+          }
+        ]
+      },
+      "choix": [],
+      "fin": {
+        "type": "reussie",
+        "explication": "Driss emballe les boucles dans du papier journal, comme un trésor. Le bracelet tordu, lui, ne quittera plus ton poignet."
+      }
+    },
+    {
+      "id": "fin-froid",
+      "personnage": "Driss",
+      "replique": {
+        "arabe": "بسلامة.",
+        "latin": "bslama.",
+        "francais": "Au revoir.",
+        "audio": "a1-01/bslama.mp3",
+        "segments": [
+          {
+            "arabe": "بسلامة",
+            "latin": "bslama",
+            "mot_id": "a1-01-bslama",
+            "nature": "expression",
+            "glose": "au revoir",
+            "francais_indices": [
+              0,
+              1
+            ]
+          }
+        ]
+      },
+      "choix": [],
+      "fin": {
+        "type": "maladroite",
+        "explication": "Il reprend sa pince sans lever les yeux. La prochaine fois, demande d’abord comment c’est fait : le prix se comprend mieux."
+      }
+    }
+  ],
+  "source": {
+    "type": "modele",
+    "ref": null
+  },
+  "doute": null,
+  "review_status": "a_relire"
+}

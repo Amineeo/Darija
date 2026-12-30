@@ -1,0 +1,106 @@
+from u81b import *
+F=u.fiche
+F('c-est-la-saison',["Pour dire « c’est le moment de » : hada we9t, puis un nom. hada we9t l7Sad, « c’est le moment de la moisson ».","Quand la chose est déjà nommée : hada we9tou (masculin), hadi we9tha (féminin). l3neb, hada we9tou.","Pour dire non : machi we9tou, « ce n’est pas la saison »."],
+ "l3neb, hada we9tou. || Le raisin,|1,2 c’est la saison.",
+ "Le français dit « c’est la saison ». La darija dit « c’est son moment ».",[
+ "hada we9t l7Sad. || C’est| le moment de| la moisson.",
+ "l3neb, hada we9tou. || Le raisin,|1,2 c’est la saison.",
+ "ddella7, hada machi we9tou. || Les pastèques,|1,2,3 ce n’est pas la saison.",
+ "jjelbana, hadi we9tha. || Les petits pois,|1,2 c’est la saison.",
+ "lfelfla, hadi machi we9tha. || Les poivrons,|1,2,3 ce n’est pas la saison.",
+ "wach hada we9t zzerri3a? || Est-ce que| c’est| le moment des| semences ?",
+ "hada machi we9t nn3as, lmousem bda! ||0,1 Ce n’est pas| le moment de| dormir,| la saison| a commencé !",
+ "f l5rif, hada we9t ttmer. || En| automne,| c’est| la saison des| dattes.",
+ "hada we9t l5edma, men_be3d ngelsou. || C’est| le moment du| travail,| après| nous nous assiérons.",
+ "lmechmach ja{il_est_arrivé} we9tou. || Les abricots,|2 leur saison|1 est arrivée.",
+ "fat we9t zzer3, chnou ndirou daba? ||0 C’est passé,| le moment des| semailles,| que| faire| maintenant ?",
+ "hada we9t atay! 7tta{même#adverbe-} lbegra 3erfat. || C’est| le moment du| thé !| Même| la vache| l’a su."],
+ "jjelbana, hada we9tou. || Les petits pois,|1,2 c’est la saison.","jjelbana est féminin : hadi we9tha.",
+ "Avec un verbe, on dit : hada lwe9t bach nzer3ou, « c’est le moment de semer ».",[
+ ('accord',"jjelbana, hada we9tou","jjelbana est féminin : hadi we9tha."),
+ ('negation',"ma hada we9tou","On nie avec machi : hada machi we9tou."),
+ ('ordre',"we9t hada l7Sad","hada d’abord, puis we9t, puis la chose.")])
+F('attendre-que',["Pour dire « attendre que » : kantsenna, puis la chose, puis le verbe court. kantsennaw chchta tTi7, « nous attendons que la pluie tombe ».","Le verbe s’accorde avec la chose : chchta tTi7, lgme7 yTib.","Même modèle avec « je veux que » : bghit chchta tTi7."],
+ "kantsennaw chchta tTi7. || Nous attendons que| la pluie| tombe.",
+ "Le français ajoute « que ». En darija, rien : la chose suit directement kantsennaw.",[
+ "kantsennaw chchta tTi7. || Nous attendons que| la pluie| tombe.",
+ "kantsennaw lgme7 yTib. || Nous attendons que| le blé| mûrisse.",
+ "kantsenna lma yji. || J’attends que| l’eau| arrive.",
+ "bghit had chchejra tekber. ||0 Je veux que| cet| arbre| grandisse.",
+ "tsenna l7al ybred, w s9i. || Attends que| le temps| se rafraîchisse,| et| arrose.",
+ "kantsennaw noubtna tji. || Nous attendons que| notre tour| vienne.",
+ "bghina ddrari yt3ellmou lfila7a. || Nous voulons que| les enfants| apprennent| l’agriculture.",
+ "ma_bghinach lbger yd5el l jjelbana. || Nous ne voulons pas que| les vaches| entrent| dans| les petits pois.",
+ "lbger kaytsenna lbab yt7ell. || Les vaches| attendent que| la porte| s’ouvre.",
+ "wach katsennaw lmousem ysali? || Est-ce que| vous attendez que| la saison| finisse ?",
+ "bghit l3neb yTib 9bel l3id. || Je veux que| le raisin| mûrisse| avant| la fête.",
+ "l7mar kaytsennani nn3es, bach yakoul l3neb! || L’âne| attend que| je dorme| pour| manger| le raisin !"],
+ "kantsennaw belli chchta tTi7. || Nous attendons| que| la pluie| tombe.","belli sert après « je pense », « il a dit ». Après kantsennaw, rien : kantsennaw chchta tTi7.",
+ "On entend aussi 7tta au milieu : kantsenna 7tta tTi7 chchta, « j’attends jusqu’à ce que la pluie tombe ».",[
+ ('vocabulaire',"kantsennaw belli chchta…","Pas de belli : la chose suit directement."),
+ ('temps',"kantsennaw chchta katTi7","Le verbe court, sans kat- : tTi7."),
+ ('accord',"kantsennaw chchta yTi7","chchta est féminin : tTi7.")])
+F('a-force-de',["Pour dire « à force de » ou « tellement il y a de » : men ktert, puis un nom. men ktert SSehd, « à force de chaleur ».","Avec un verbe, ajoute ma : men ktert ma s9a, « à force d’arroser ».","La conséquence suit, sans mot de liaison : men ktert ma s9a, lma Tle3 l ddar."],
+ "men_ktert SSehd, l5ouDra yebsat. || À force de| chaleur,| les légumes| ont séché.",
+ "« À force de » annonce souvent un exploit en français. men ktert annonce surtout un excès.",[
+ "men_ktert SSehd, l5ouDra yebsat. || À force de| chaleur,| les légumes| ont séché.",
+ "men_ktert chchta, TTri9 mesdouda. || Tellement il y a de| pluie,| la route| est bloquée.",
+ "men_ktert l3ya, n3est f jjnan. || À force de| fatigue,| j’ai dormi| dans| le verger.",
+ "men_ktert ma s9a, lma d5el{est_entré_(l’eau_est_au_masculin)} l ddar! || À force d’|1,2 arroser,| l’eau| est entrée| dans| la maison !",
+ "men_ktert lghella, ma_l9inach fin n7eTTouha. || Tellement il y a de| récolte,| nous n’avons pas trouvé| où| la mettre.",
+ "men_ktert ttrab, ma_kanchouf walou. || Tellement il y a de| poussière,|2,3 je ne vois rien.",
+ "men_ktert ma tsennina chchta, nsina lmDell! || À force d’|1,2 attendre| la pluie,| nous avons oublié| le parapluie !",
+ "men_ktert SSda3, lbger ma_n3esch. || À force de| bruit,| les vaches| n’ont pas dormi.",
+ "men_ktert ma kla l3neb, l7mar mriD. || À force de|1,2 manger| du raisin,| l’âne| est malade.",
+ "men_ktert lmachakil, ba3 lbger. || À force de| problèmes,| il a vendu| les vaches.",
+ "men_ktert ma hezzit zzerri3a, Dehri kayDerrni. || À force de|1,2 porter| les graines,|4,5 j’ai mal au dos.",
+ "men_ktert l7elwa, nne7l tbe3ni{m’ont_suivi_(accord_au_singulier)} l ddar! || À force de| gâteaux,| les abeilles| m’ont suivi| jusqu’à| la maison !"],
+ "men_ktert s9a, lma d5el{est_entré_(l’eau_est_au_masculin)} l ddar. || À force d’|1 il a arrosé,| l’eau| est entrée| dans| la maison.","Devant un verbe, ajoute ma : men ktert ma s9a.",
+ "On entend aussi b ktert. Le sens est le même.",[
+ ('vocabulaire',"men ktert s9a","Devant un verbe : men ktert ma…"),
+ ('vocabulaire',"bezzaf SSehd, l5ouDra yebsat","bezzaf dit la quantité. Pour la cause : men ktert."),
+ ('ordre',"SSehd men ktert","men ktert d’abord, puis la cause.")])
+u.dialogue("La vache et la météo","Kenza vit à Casablanca. Elle passe une semaine chez son oncle Moha, agriculteur près de Ouarzazate, avec un sac à dos et une excellente application météo. L’oncle Moha, lui, a une vache.",[
+ "Kenza : SSba7 l5ir a 3emmi mou7a! chnou kaddir? ||0,1 Bonjour,|2,3,4 oncle Moha !| Qu’est-ce que| tu fais ?",
+ "Moha : kans9i jjnan. sahla: kantsenna lma yji. || J’arrose| le verger.| C’est facile :| j’attends que| l’eau| arrive.",
+ "Kenza : w fin lma? ssa9ya 5awya! || Et| où est| l’eau ?| La rigole| est vide !",
+ "Moha : noubti f larb3a{quatre_heures}. hna, koul_wa7ed w noubtou. || Mon tour| est à| quatre heures.| Ici,| chacun|- a|5 son tour.".replace("|- a|5 son tour","|4,5 à|6 son tour"),
+ "Kenza : w lgme7? wach hada we9t l7Sad? || Et| le blé ?| Est-ce que| c’est| le moment de| la moisson ?",
+ "Moha : mazal. kantsennaw lgme7 yTib. simana ou5ra, w n7eSdou. || Pas encore.| Nous attendons que| le blé| mûrisse.|5 Encore|4 une semaine,| et| nous moissonnons.",
+ "Kenza : mezyan! tilifouni kaygoul: lyoum, ma_kaynach chchta. || Parfait !| Mon téléphone| dit :| aujourd’hui,| il n’y a pas de| pluie.",
+ "Moha : lbegra galet chi_7aja ou5ra. || La vache| a dit| quelque chose| d’autre.",
+ "Kenza : lbegra?! || La vache ?!",
+ "Moha : choufiha: galsa te7t chchejra. hada we9t njme3 l7wayej. || Regarde-la :| elle est assise| sous| l’arbre.| C’est| le moment de| ramasser| le linge.",
+ "Idir : salam! cheftou{vous_avez_vu} lfelfla dyali? byou, men jjnan l ssou9! || Bonjour !| Vous avez vu|3 mes |2poivrons ?| Bio,| du| verger| au| marché !",
+ "Kenza : byou? w had l9er3a lli f yeddek? || Bio ?| Et| cette| bouteille| que tu as|5 à|6 la main ?",
+ "Idir : hadi? hadi… rri7a dyal mrati! || Ça ?| C’est…| le parfum| de| ma femme !",
+ "Moha : men_ktert rri7a, nne7l hreb l jjnan dyali! || À force de| parfum,| les abeilles| se sont enfuies| vers|6 mon |5verger !",
+ "Idir : wa5a, 3endek l7e99. men ghedda, ghir lma w ttrab! || D’accord,|1,2 tu as raison.| Dès| demain,| seulement| de l’eau| et| de la terre !",
+ "Kenza : 3emmi… chi_7aja barda Ta7et 3la rasi! || Mon oncle…| quelque chose| de froid| est tombé| sur| ma tête !",
+ "Moha : smiytha chchta. tilifounek ma_galhach lik? || Elle s’appelle| la pluie.| Ton téléphone| ne l’a pas dit|4 à toi ?".replace("| ne l’a pas dit|4 à toi","|4 ne te|3 l’a pas dit"),
+ "Kenza : tilifouni ma_b9ach kayhDer. chreb{il_a_bu} lma! || Mon téléphone| ne|2 parle| plus.| Il a bu| l’eau !".replace("| ne|2 parle| plus.| Il a bu| l’eau","| ne|2 parle|1 plus.|3 Il a bu|4 l’eau"),
+ "Moha : w lbegra? || Et| la vache ?",
+ "Kenza : te7t chchejra, nachfa. kanDenn belli kat5dem 7sen menni. || Sous| l’arbre,| bien sèche.| Je pense| qu’| elle travaille| mieux| que moi.",
+ "Moha : yallah nd5lou, atay wajed. w gouli liha choukran! || Allez,| rentrons,| le thé| est prêt.| Et| dis|6 -|7 merci|6 à la vache !".replace("|6 -|7 merci|6 à la vache","|7 merci|6 lui").replace("| dis|7 merci|6 lui","| dis|6 -lui|7 merci")],[
+ ("Que dit le téléphone de Kenza ?",["Qu’il va faire froid","Qu’il ne va pas pleuvoir","Que le blé est mûr"],1,"tilifouni kaygoul: lyoum, ma kaynach chchta."),
+ ("Pourquoi les abeilles sont-elles chez Moha ?",["À cause du parfum d’Idir","Pour l’eau de la rigole","Parce qu’il pleut"],0,"men ktert rri7a, nne7l hreb l jjnan dyali!"),
+ ("Où la vache s’est-elle assise ?",["Dans la maison","Au soleil","Sous l’arbre"],2,"choufiha: galsa te7t chchejra.")])
+u.texte("Les pastèques d’Idir",[
+ "f jjnan dyal idir, koul lila katmchi chi della7a. || Dans| le verger| d’| Idir,| chaque| nuit,| disparaît| une| pastèque.",
+ "idir ma_n3esch telt_iyam. men_ktert l3ya, n3es{il_s’est_endormi} 7da l7mar. || Idir| n’a pas dormi| de trois jours.| À force de| fatigue,| il s’est endormi| à côté de| l’âne.",
+ "men_be3d, jatou fikra. kteb f wa7ed lwer9a: « wa7da men had ddella7 fiha ssemm! » || Ensuite,|1,2 il a eu une idée.| Il a écrit| sur|5,6 une feuille :| « L’une| de| ces| pastèques| contient| du poison ! »",
+ "f SSba7, 7seb ddella7: 7tta_wa7da ma_mchat. fre7 bezzaf. ||0,1 Le matin,| il a compté| les pastèques :| aucune| n’avait disparu.| Il était|7 très|6 content.".replace("| Il était|7 très|6 content","|6 Il s’est réjoui,|7 beaucoup"),
+ "walakin te7t lwer9a dyalou, l9a wa7ed lwer9a ou5ra: « daba jouj! » || Mais| sous|3 sa |2feuille,| il a trouvé|5,6,7 une autre feuille :| « Maintenant,| deux ! »",
+ "daba, 7tta_wa7ed ma_kayakoul ddella7. ghir l7mar, w mazal labas 3lih! || Maintenant,| personne| ne mange| les pastèques.| Seulement| l’âne,| et|8,9 il va|7 toujours bien !".replace("|8,9 il va|7 toujours bien","|7 il va toujours|8,9 bien")],[
+ ("Pourquoi Idir ne dort-il plus ?",["Il fait trop chaud","L’âne fait du bruit","Ses pastèques disparaissent"],2,"koul lila katmchi chi della7a."),
+ ("Qu’écrit Idir sur sa feuille ?",["Que les pastèques sont gratuites","Que l’une d’elles est empoisonnée","Que l’âne est méchant"],1,"wa7da men had ddella7 fiha ssemm!"),
+ ("Que découvre-t-il le matin ?",["Une réponse","Un voleur endormi","Un verger vide"],0,"l9a wa7ed lwer9a ou5ra: daba jouj!")])
+u.situation("Des poivrons trop beaux","Au marché, Idir vend des poivrons « bio », tous pareils et brillants comme des voitures neuves. Tu en veux un kilo, et la vérité. Sans le vexer.","Idir",[
+ ('debut',"mer7ba! lfelfla byou, men jjnan dyali! || Bienvenue !| Des poivrons| bio,| de|5 mon |4verger !",[("zwina bezzaf! wach nta lli zre3tiha? ||0 Ils sont|1 très|0 beaux !|2,3,4 Est-ce toi qui|5 les as plantés ?",'fier'),("hadchi machi byou. nta keddab! ||0 Ce|1 n’est pas|2 bio.|3 Tu es|4 un menteur !",'fache')],None),
+ ('fache',"ana keddab? 3endi 3echrin 3am f lfila7a! || Moi,| un menteur ?| J’ai| vingt| ans| dans| l’agriculture !",[("sme7_liya. werrini kifach katzre3ha. || Pardon.| Montre-moi| comment| tu les plantes.",'fier'),("wa5a, bslama. || Bon,| au revoir.",'fin-froid')],None),
+ ('fier',"ah, ana! kans9iha koul nhar. walakin… kayn chwiya d ddwa{le_produit_(pour_les_plantes)}. || Oui,| c’est moi !| Je les arrose| chaque| jour.| Mais…| il y a| un peu| de| produit.",[("w nne7l, a idir? || Et| les abeilles,|2,3 Idir ?",'verite'),("wa5a. w chnou lli byou bSSe7? || D’accord.| Et| qu’est-ce| qui| est bio| pour de vrai ?",'verite')],None),
+ ('verite',"3endek l7e99. jjelbana hiya lli byou. w hadi we9tha! ||0,1 Tu as raison.| Les petits pois,|3,4 eux,| sont bio.| Et|7,8 c’est la saison !",[("mezyan! 3Tini kilou dyal jjelbana. || Parfait !| Donne-moi| un kilo| de| petits pois.",'fin-ami'),("na5oud jjelbana lyoum. w lfelfla, melli tkoun byou! || Je prends| les petits pois| aujourd’hui.| Et| les poivrons,| quand| ils seront| bio !",'fin-ami')],None),
+ ('fin-ami',"mer7ba! w had lfelfla, hdiya. ghselha mezyan! || Avec plaisir !| Et| ce| poivron,| c’est cadeau.| Lave-le| bien !",[],('reussie',"Idir retourne sa pancarte. Au dos, il écrit : « presque bio ». C’est un début.")),
+ ('fin-froid',"bslama. || Au revoir.",[],('maladroite',"Il range ses poivrons par taille, vexé. La prochaine fois, commence par un compliment et une question."))])
+u.unite([('Kenza',"citadine, croit son téléphone"),('Moha',"agriculteur, croit sa vache"),('Idir',"vend du bio, ou presque")],"L’eau, chacun son tour",
+ "Dans les oasis du Sud marocain, on cultive sur trois étages : en haut les palmiers, au milieu les arbres fruitiers, en bas le blé, l’orge et les légumes. L’ombre du dessus protège ce qui pousse dessous. L’eau arrive par des rigoles de terre, les séguias, et se partage par tours : quand vient le tien, tu ouvres le passage vers ton champ, parfois en pleine nuit. Demander « c’est ton tour quand ? » est donc une vraie conversation de voisins. Et rater son tour, une vraie bêtise.")

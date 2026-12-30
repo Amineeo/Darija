@@ -1,0 +1,1216 @@
+{
+  "id": "b2-81-situation",
+  "titre": "Des poivrons trop beaux",
+  "mission": "Au marché, Idir vend des poivrons « bio », tous pareils et brillants comme des voitures neuves. Tu en veux un kilo, et la vérité. Sans le vexer.",
+  "depart": "debut",
+  "noeuds": [
+    {
+      "id": "debut",
+      "personnage": "Idir",
+      "replique": {
+        "arabe": "مرحبا! الفلفلة بيو، من الجنان ديالي!",
+        "latin": "mer7ba! lfelfla byou, men jjnan dyali!",
+        "francais": "Bienvenue ! Des poivrons bio, de mon verger !",
+        "audio": null,
+        "segments": [
+          {
+            "arabe": "مرحبا",
+            "latin": "mer7ba",
+            "mot_id": null,
+            "nature": "expression",
+            "glose": "bienvenue",
+            "francais_indices": [
+              0
+            ]
+          },
+          {
+            "arabe": "الفلفلة",
+            "latin": "lfelfla",
+            "mot_id": "b2-81-felfla",
+            "nature": "nom",
+            "glose": "le poivron",
+            "francais_indices": [
+              1,
+              2
+            ]
+          },
+          {
+            "arabe": "بيو",
+            "latin": "byou",
+            "mot_id": "b2-81-bio",
+            "nature": "adjectif",
+            "glose": "bio",
+            "francais_indices": [
+              3
+            ]
+          },
+          {
+            "arabe": "من",
+            "latin": "men",
+            "mot_id": "a1-01-men",
+            "nature": "preposition",
+            "glose": "de",
+            "francais_indices": [
+              4
+            ]
+          },
+          {
+            "arabe": "الجنان",
+            "latin": "jjnan",
+            "mot_id": "b2-81-jnan",
+            "nature": "nom",
+            "glose": "le verger",
+            "francais_indices": [
+              6
+            ]
+          },
+          {
+            "arabe": "ديالي",
+            "latin": "dyali",
+            "mot_id": "a1-02-dyal",
+            "nature": "pronom",
+            "parties": [
+              {
+                "arabe": "ديال",
+                "latin": "dyal",
+                "role": "radical"
+              },
+              {
+                "arabe": "ي",
+                "latin": "i",
+                "role": "pronom"
+              }
+            ],
+            "glose": "à moi : mon, ma",
+            "francais_indices": [
+              5
+            ]
+          }
+        ]
+      },
+      "choix": [
+        {
+          "phrase": {
+            "arabe": "زوينة بزاف! واش نتا اللي زرعتيها؟",
+            "latin": "zwina bezzaf! wach nta lli zre3tiha?",
+            "francais": "Ils sont très beaux ! Est-ce toi qui les as plantés ?",
+            "audio": null,
+            "segments": [
+              {
+                "arabe": "زوينة",
+                "latin": "zwina",
+                "mot_id": "a1-11-zwin",
+                "nature": "adjectif",
+                "parties": [
+                  {
+                    "arabe": "زوين",
+                    "latin": "zwin",
+                    "role": "radical"
+                  },
+                  {
+                    "arabe": "ة",
+                    "latin": "a",
+                    "role": "suffixe"
+                  }
+                ],
+                "glose": "belle",
+                "francais_indices": [
+                  0,
+                  1,
+                  3
+                ]
+              },
+              {
+                "arabe": "بزاف",
+                "latin": "bezzaf",
+                "mot_id": "a1-03-bezzaf",
+                "nature": "adverbe",
+                "glose": "beaucoup, très",
+                "francais_indices": [
+                  2
+                ]
+              },
+              {
+                "arabe": "واش",
+                "latin": "wach",
+                "mot_id": "a1-01-wach",
+                "nature": "interrogatif",
+                "glose": "est-ce que",
+                "francais_indices": [
+                  4,
+                  5,
+                  6
+                ]
+              },
+              {
+                "arabe": "نتا",
+                "latin": "nta",
+                "mot_id": "a1-01-nta",
+                "nature": "pronom",
+                "glose": "toi, à un homme",
+                "francais_indices": [
+                  4,
+                  5,
+                  6
+                ]
+              },
+              {
+                "arabe": "اللي",
+                "latin": "lli",
+                "mot_id": null,
+                "nature": "connecteur",
+                "glose": "qui, que",
+                "francais_indices": [
+                  4,
+                  5,
+                  6
+                ]
+              },
+              {
+                "arabe": "زرعتيها",
+                "latin": "zre3tiha",
+                "mot_id": "b1-54-zre3",
+                "nature": "verbe",
+                "parties": [
+                  {
+                    "latin": "zre3ti",
+                    "arabe": "زرعتي",
+                    "role": "radical"
+                  },
+                  {
+                    "latin": "ha",
+                    "arabe": "ها",
+                    "role": "pronom",
+                    "nature": "pronom"
+                  }
+                ],
+                "glose": "tu les as plantés (mot à mot : tu l’as plantée)",
+                "francais_indices": [
+                  7,
+                  8,
+                  9
+                ]
+              }
+            ]
+          },
+          "suivant": "fier"
+        },
+        {
+          "phrase": {
+            "arabe": "هادشي ماشي بيو. نتا كدّاب!",
+            "latin": "hadchi machi byou. nta keddab!",
+            "francais": "Ce n’est pas bio. Tu es un menteur !",
+            "audio": null,
+            "segments": [
+              {
+                "arabe": "هادشي",
+                "latin": "hadchi",
+                "mot_id": "a1-04-hadchi",
+                "nature": "pronom",
+                "glose": "ça, tout ça",
+                "francais_indices": [
+                  0
+                ]
+              },
+              {
+                "arabe": "ماشي",
+                "latin": "machi",
+                "mot_id": "a1-01-machi",
+                "nature": "negation",
+                "glose": "ne… pas",
+                "francais_indices": [
+                  1,
+                  2,
+                  3
+                ]
+              },
+              {
+                "arabe": "بيو",
+                "latin": "byou",
+                "mot_id": "b2-81-bio",
+                "nature": "adjectif",
+                "glose": "bio",
+                "francais_indices": [
+                  4
+                ]
+              },
+              {
+                "arabe": "نتا",
+                "latin": "nta",
+                "mot_id": "a1-01-nta",
+                "nature": "pronom",
+                "glose": "toi, à un homme",
+                "francais_indices": [
+                  5,
+                  6
+                ]
+              },
+              {
+                "arabe": "كدّاب",
+                "latin": "keddab",
+                "mot_id": "b1-42-keddab",
+                "nature": "adjectif",
+                "glose": "menteur",
+                "francais_indices": [
+                  7,
+                  8
+                ]
+              }
+            ]
+          },
+          "suivant": "fache"
+        }
+      ],
+      "fin": null
+    },
+    {
+      "id": "fache",
+      "personnage": "Idir",
+      "replique": {
+        "arabe": "أنا كدّاب؟ عندي عشرين عام ف الفلاحة!",
+        "latin": "ana keddab? 3endi 3echrin 3am f lfila7a!",
+        "francais": "Moi, un menteur ? J’ai vingt ans dans l’agriculture !",
+        "audio": null,
+        "segments": [
+          {
+            "arabe": "أنا",
+            "latin": "ana",
+            "mot_id": "a1-01-ana",
+            "nature": "pronom",
+            "glose": "moi, je",
+            "francais_indices": [
+              0
+            ]
+          },
+          {
+            "arabe": "كدّاب",
+            "latin": "keddab",
+            "mot_id": "b1-42-keddab",
+            "nature": "adjectif",
+            "glose": "menteur",
+            "francais_indices": [
+              1,
+              2
+            ]
+          },
+          {
+            "arabe": "عندي",
+            "latin": "3endi",
+            "mot_id": "a1-02-3endi",
+            "nature": "expression",
+            "parties": [
+              {
+                "arabe": "عند",
+                "latin": "3end",
+                "role": "radical"
+              },
+              {
+                "arabe": "ي",
+                "latin": "i",
+                "role": "pronom"
+              }
+            ],
+            "glose": "j’ai",
+            "francais_indices": [
+              3,
+              4
+            ]
+          },
+          {
+            "arabe": "عشرين",
+            "latin": "3echrin",
+            "mot_id": "a1-04-3echrin",
+            "nature": "nombre",
+            "glose": "vingt",
+            "francais_indices": [
+              5
+            ]
+          },
+          {
+            "arabe": "عام",
+            "latin": "3am",
+            "mot_id": "a2-20-3am-jay",
+            "nature": "nom",
+            "glose": "an, année",
+            "francais_indices": [
+              6
+            ]
+          },
+          {
+            "arabe": "ف",
+            "latin": "f",
+            "mot_id": "a1-01-f",
+            "nature": "preposition",
+            "glose": "dans",
+            "francais_indices": [
+              7
+            ]
+          },
+          {
+            "arabe": "الفلاحة",
+            "latin": "lfila7a",
+            "mot_id": "b2-81-fila7a",
+            "nature": "nom",
+            "glose": "l’agriculture",
+            "francais_indices": [
+              8,
+              9
+            ]
+          }
+        ]
+      },
+      "choix": [
+        {
+          "phrase": {
+            "arabe": "سمح ليا. ورّيني كيفاش كتزرعها.",
+            "latin": "sme7 liya. werrini kifach katzre3ha.",
+            "francais": "Pardon. Montre-moi comment tu les plantes.",
+            "audio": null,
+            "segments": [
+              {
+                "arabe": "سمح ليا",
+                "latin": "sme7 liya",
+                "mot_id": null,
+                "nature": "expression",
+                "glose": "pardon, à un homme",
+                "francais_indices": [
+                  0
+                ]
+              },
+              {
+                "arabe": "ورّيني",
+                "latin": "werrini",
+                "mot_id": "a1-10-werrini",
+                "nature": "verbe",
+                "glose": "montre-moi",
+                "francais_indices": [
+                  1
+                ]
+              },
+              {
+                "arabe": "كيفاش",
+                "latin": "kifach",
+                "mot_id": "a1-10-kifach",
+                "nature": "interrogatif",
+                "glose": "comment",
+                "francais_indices": [
+                  2
+                ]
+              },
+              {
+                "arabe": "كتزرعها",
+                "latin": "katzre3ha",
+                "mot_id": "b1-54-zre3",
+                "nature": "verbe",
+                "parties": [
+                  {
+                    "latin": "katzre3",
+                    "arabe": "كتزرع",
+                    "role": "radical"
+                  },
+                  {
+                    "latin": "ha",
+                    "arabe": "ها",
+                    "role": "pronom",
+                    "nature": "pronom"
+                  }
+                ],
+                "glose": "tu les plantes (mot à mot : tu la plantes)",
+                "francais_indices": [
+                  3,
+                  4,
+                  5
+                ]
+              }
+            ]
+          },
+          "suivant": "fier"
+        },
+        {
+          "phrase": {
+            "arabe": "واخا، بسلامة.",
+            "latin": "wa5a, bslama.",
+            "francais": "Bon, au revoir.",
+            "audio": null,
+            "segments": [
+              {
+                "arabe": "واخا",
+                "latin": "wa5a",
+                "mot_id": "a1-03-wa5a",
+                "nature": "expression",
+                "glose": "d’accord",
+                "francais_indices": [
+                  0
+                ]
+              },
+              {
+                "arabe": "بسلامة",
+                "latin": "bslama",
+                "mot_id": "a1-01-bslama",
+                "nature": "expression",
+                "glose": "au revoir",
+                "francais_indices": [
+                  1,
+                  2
+                ]
+              }
+            ]
+          },
+          "suivant": "fin-froid"
+        }
+      ],
+      "fin": null
+    },
+    {
+      "id": "fier",
+      "personnage": "Idir",
+      "replique": {
+        "arabe": "أه، أنا! كنسقيها كل نهار. ولكن… كاين شوية د الدوا.",
+        "latin": "ah, ana! kans9iha koul nhar. walakin… kayn chwiya d ddwa.",
+        "francais": "Oui, c’est moi ! Je les arrose chaque jour. Mais… il y a un peu de produit.",
+        "audio": null,
+        "segments": [
+          {
+            "arabe": "أه",
+            "latin": "ah",
+            "mot_id": null,
+            "nature": "expression",
+            "glose": "ah",
+            "francais_indices": [
+              0
+            ]
+          },
+          {
+            "arabe": "أنا",
+            "latin": "ana",
+            "mot_id": "a1-01-ana",
+            "nature": "pronom",
+            "glose": "moi, je",
+            "francais_indices": [
+              1,
+              2,
+              3
+            ]
+          },
+          {
+            "arabe": "كنسقيها",
+            "latin": "kans9iha",
+            "mot_id": "b2-81-s9a",
+            "nature": "verbe",
+            "parties": [
+              {
+                "latin": "kans9i",
+                "arabe": "كنسقي",
+                "role": "radical"
+              },
+              {
+                "latin": "ha",
+                "arabe": "ها",
+                "role": "pronom",
+                "nature": "pronom"
+              }
+            ],
+            "glose": "je les arrose (mot à mot : je l’arrose)",
+            "francais_indices": [
+              4,
+              5,
+              6
+            ]
+          },
+          {
+            "arabe": "كل",
+            "latin": "koul",
+            "mot_id": null,
+            "nature": "adjectif",
+            "glose": "chaque",
+            "francais_indices": [
+              7
+            ]
+          },
+          {
+            "arabe": "نهار",
+            "latin": "nhar",
+            "mot_id": "a1-06-nhar",
+            "nature": "nom",
+            "glose": "jour",
+            "francais_indices": [
+              8
+            ]
+          },
+          {
+            "arabe": "ولكن",
+            "latin": "walakin",
+            "mot_id": "a1-02-walakin",
+            "nature": "connecteur",
+            "glose": "mais",
+            "francais_indices": [
+              9
+            ]
+          },
+          {
+            "arabe": "كاين",
+            "latin": "kayn",
+            "mot_id": "a1-07-kayn",
+            "nature": "expression",
+            "glose": "il y a",
+            "francais_indices": [
+              10,
+              11,
+              12
+            ]
+          },
+          {
+            "arabe": "شوية",
+            "latin": "chwiya",
+            "mot_id": "a1-01-chwiya",
+            "nature": "adverbe",
+            "glose": "un peu",
+            "francais_indices": [
+              13,
+              14
+            ]
+          },
+          {
+            "arabe": "د",
+            "latin": "d",
+            "mot_id": "a1-02-dyal",
+            "nature": "preposition",
+            "glose": "de : forme courte de dyal",
+            "francais_indices": [
+              15
+            ]
+          },
+          {
+            "arabe": "الدوا",
+            "latin": "ddwa",
+            "mot_id": "a1-09-dwa",
+            "nature": "nom",
+            "parties": [
+              {
+                "arabe": "ال",
+                "latin": "d",
+                "role": "article"
+              },
+              {
+                "arabe": "دوا",
+                "latin": "dwa",
+                "role": "radical"
+              }
+            ],
+            "glose": "le produit (pour les plantes)",
+            "francais_indices": [
+              16
+            ]
+          }
+        ]
+      },
+      "choix": [
+        {
+          "phrase": {
+            "arabe": "و النحل، أ إيدير؟",
+            "latin": "w nne7l, a idir?",
+            "francais": "Et les abeilles, Idir ?",
+            "audio": null,
+            "segments": [
+              {
+                "arabe": "و",
+                "latin": "w",
+                "mot_id": "a1-01-w",
+                "nature": "connecteur",
+                "glose": "et",
+                "francais_indices": [
+                  0
+                ]
+              },
+              {
+                "arabe": "النحل",
+                "latin": "nne7l",
+                "mot_id": "a2-34-ne7la",
+                "nature": "nom",
+                "parties": [
+                  {
+                    "arabe": "ال",
+                    "latin": "n",
+                    "nature": "article",
+                    "role": "article"
+                  },
+                  {
+                    "arabe": "نحل",
+                    "latin": "ne7l",
+                    "role": "radical"
+                  }
+                ],
+                "glose": "les abeilles",
+                "francais_indices": [
+                  1,
+                  2
+                ]
+              },
+              {
+                "arabe": "أ",
+                "latin": "a",
+                "mot_id": null,
+                "nature": "expression",
+                "glose": "ô, pour appeler",
+                "francais_indices": [
+                  3
+                ]
+              },
+              {
+                "arabe": "إيدير",
+                "latin": "idir",
+                "mot_id": null,
+                "nature": "nom",
+                "glose": "Idir",
+                "francais_indices": [
+                  3
+                ]
+              }
+            ]
+          },
+          "suivant": "verite"
+        },
+        {
+          "phrase": {
+            "arabe": "واخا. و شنو اللي بيو بصّح؟",
+            "latin": "wa5a. w chnou lli byou bSSe7?",
+            "francais": "D’accord. Et qu’est-ce qui est bio pour de vrai ?",
+            "audio": null,
+            "segments": [
+              {
+                "arabe": "واخا",
+                "latin": "wa5a",
+                "mot_id": "a1-03-wa5a",
+                "nature": "expression",
+                "glose": "d’accord",
+                "francais_indices": [
+                  0,
+                  1
+                ]
+              },
+              {
+                "arabe": "و",
+                "latin": "w",
+                "mot_id": "a1-01-w",
+                "nature": "connecteur",
+                "glose": "et",
+                "francais_indices": [
+                  2
+                ]
+              },
+              {
+                "arabe": "شنو",
+                "latin": "chnou",
+                "mot_id": "a1-01-chnou",
+                "nature": "interrogatif",
+                "glose": "quoi",
+                "francais_indices": [
+                  3,
+                  4
+                ]
+              },
+              {
+                "arabe": "اللي",
+                "latin": "lli",
+                "mot_id": null,
+                "nature": "connecteur",
+                "glose": "qui, que",
+                "francais_indices": [
+                  5
+                ]
+              },
+              {
+                "arabe": "بيو",
+                "latin": "byou",
+                "mot_id": "b2-81-bio",
+                "nature": "adjectif",
+                "glose": "bio",
+                "francais_indices": [
+                  6,
+                  7
+                ]
+              },
+              {
+                "arabe": "بصّح",
+                "latin": "bSSe7",
+                "mot_id": "a1-15-bsse7",
+                "nature": "adverbe",
+                "glose": "vraiment, c’est vrai",
+                "francais_indices": [
+                  8,
+                  9,
+                  10
+                ]
+              }
+            ]
+          },
+          "suivant": "verite"
+        }
+      ],
+      "fin": null
+    },
+    {
+      "id": "verite",
+      "personnage": "Idir",
+      "replique": {
+        "arabe": "عندك الحقّ. الجلبانة هي اللي بيو. و هادي وقتها!",
+        "latin": "3endek l7e99. jjelbana hiya lli byou. w hadi we9tha!",
+        "francais": "Tu as raison. Les petits pois, eux, sont bio. Et c’est la saison !",
+        "audio": null,
+        "segments": [
+          {
+            "arabe": "عندك",
+            "latin": "3endek",
+            "mot_id": "a1-02-3endi",
+            "nature": "expression",
+            "parties": [
+              {
+                "arabe": "عند",
+                "latin": "3end",
+                "role": "radical"
+              },
+              {
+                "arabe": "ك",
+                "latin": "ek",
+                "role": "pronom"
+              }
+            ],
+            "glose": "tu as",
+            "francais_indices": [
+              0,
+              1,
+              2
+            ]
+          },
+          {
+            "arabe": "الحقّ",
+            "latin": "l7e99",
+            "mot_id": null,
+            "nature": "nom",
+            "glose": "la raison, le droit",
+            "francais_indices": [
+              0,
+              1,
+              2
+            ]
+          },
+          {
+            "arabe": "الجلبانة",
+            "latin": "jjelbana",
+            "mot_id": "b2-81-jelbana",
+            "nature": "nom",
+            "glose": "les petits pois",
+            "francais_indices": [
+              3,
+              4,
+              5
+            ]
+          },
+          {
+            "arabe": "هي",
+            "latin": "hiya",
+            "mot_id": "a1-01-hiya",
+            "nature": "pronom",
+            "glose": "elle",
+            "francais_indices": [
+              6
+            ]
+          },
+          {
+            "arabe": "اللي",
+            "latin": "lli",
+            "mot_id": null,
+            "nature": "connecteur",
+            "glose": "qui, que",
+            "francais_indices": [
+              6
+            ]
+          },
+          {
+            "arabe": "بيو",
+            "latin": "byou",
+            "mot_id": "b2-81-bio",
+            "nature": "adjectif",
+            "glose": "bio",
+            "francais_indices": [
+              7,
+              8
+            ]
+          },
+          {
+            "arabe": "و",
+            "latin": "w",
+            "mot_id": "a1-01-w",
+            "nature": "connecteur",
+            "glose": "et",
+            "francais_indices": [
+              9
+            ]
+          },
+          {
+            "arabe": "هادي",
+            "latin": "hadi",
+            "mot_id": "a1-02-hadi",
+            "nature": "pronom",
+            "glose": "celle-ci, c’est",
+            "francais_indices": [
+              10,
+              11,
+              12,
+              13
+            ]
+          },
+          {
+            "arabe": "وقتها",
+            "latin": "we9tha",
+            "mot_id": null,
+            "nature": "nom",
+            "parties": [
+              {
+                "latin": "we9t",
+                "arabe": "وقت",
+                "role": "radical"
+              },
+              {
+                "latin": "ha",
+                "arabe": "ها",
+                "role": "pronom",
+                "nature": "pronom"
+              }
+            ],
+            "glose": "son moment (au féminin)",
+            "francais_indices": [
+              10,
+              11,
+              12,
+              13
+            ]
+          }
+        ]
+      },
+      "choix": [
+        {
+          "phrase": {
+            "arabe": "مزيان! عطيني كيلو ديال الجلبانة.",
+            "latin": "mezyan! 3Tini kilou dyal jjelbana.",
+            "francais": "Parfait ! Donne-moi un kilo de petits pois.",
+            "audio": null,
+            "segments": [
+              {
+                "arabe": "مزيان",
+                "latin": "mezyan",
+                "mot_id": "a1-01-mezyan",
+                "nature": "adverbe",
+                "glose": "bien",
+                "francais_indices": [
+                  0
+                ]
+              },
+              {
+                "arabe": "عطيني",
+                "latin": "3Tini",
+                "mot_id": "a1-04-3tini",
+                "nature": "verbe",
+                "parties": [
+                  {
+                    "arabe": "عطي",
+                    "latin": "3Ti",
+                    "role": "radical"
+                  },
+                  {
+                    "arabe": "ني",
+                    "latin": "ni",
+                    "role": "suffixe"
+                  }
+                ],
+                "glose": "donne-moi",
+                "francais_indices": [
+                  1
+                ]
+              },
+              {
+                "arabe": "كيلو",
+                "latin": "kilou",
+                "mot_id": "a1-04-kilo",
+                "nature": "nom",
+                "glose": "kilo, kilos",
+                "francais_indices": [
+                  2,
+                  3
+                ]
+              },
+              {
+                "arabe": "ديال",
+                "latin": "dyal",
+                "mot_id": "a1-02-dyal",
+                "nature": "preposition",
+                "glose": "de",
+                "francais_indices": [
+                  4
+                ]
+              },
+              {
+                "arabe": "الجلبانة",
+                "latin": "jjelbana",
+                "mot_id": "b2-81-jelbana",
+                "nature": "nom",
+                "glose": "les petits pois",
+                "francais_indices": [
+                  5,
+                  6
+                ]
+              }
+            ]
+          },
+          "suivant": "fin-ami"
+        },
+        {
+          "phrase": {
+            "arabe": "ناخد الجلبانة اليوم. و الفلفلة، ملّي تكون بيو!",
+            "latin": "na5oud jjelbana lyoum. w lfelfla, melli tkoun byou!",
+            "francais": "Je prends les petits pois aujourd’hui. Et les poivrons, quand ils seront bio !",
+            "audio": null,
+            "segments": [
+              {
+                "arabe": "ناخد",
+                "latin": "na5oud",
+                "mot_id": "a1-09-5da",
+                "nature": "verbe",
+                "parties": [
+                  {
+                    "arabe": "ن",
+                    "latin": "n",
+                    "role": "prefixe"
+                  },
+                  {
+                    "arabe": "اخد",
+                    "latin": "a5oud",
+                    "role": "radical"
+                  }
+                ],
+                "glose": "prendre, avec « je »",
+                "francais_indices": [
+                  0,
+                  1
+                ]
+              },
+              {
+                "arabe": "الجلبانة",
+                "latin": "jjelbana",
+                "mot_id": "b2-81-jelbana",
+                "nature": "nom",
+                "glose": "les petits pois",
+                "francais_indices": [
+                  2,
+                  3,
+                  4
+                ]
+              },
+              {
+                "arabe": "اليوم",
+                "latin": "lyoum",
+                "mot_id": "a1-06-lyoum",
+                "nature": "adverbe",
+                "glose": "aujourd’hui",
+                "francais_indices": [
+                  5
+                ]
+              },
+              {
+                "arabe": "و",
+                "latin": "w",
+                "mot_id": "a1-01-w",
+                "nature": "connecteur",
+                "glose": "et",
+                "francais_indices": [
+                  6
+                ]
+              },
+              {
+                "arabe": "الفلفلة",
+                "latin": "lfelfla",
+                "mot_id": "b2-81-felfla",
+                "nature": "nom",
+                "glose": "le poivron",
+                "francais_indices": [
+                  7,
+                  8
+                ]
+              },
+              {
+                "arabe": "ملّي",
+                "latin": "melli",
+                "mot_id": "a2-26-melli",
+                "nature": "connecteur",
+                "glose": "quand, une fois que",
+                "francais_indices": [
+                  9
+                ]
+              },
+              {
+                "arabe": "تكون",
+                "latin": "tkoun",
+                "mot_id": "a1-02-kan",
+                "nature": "verbe",
+                "glose": "être, avec « elle »",
+                "francais_indices": [
+                  10,
+                  11
+                ]
+              },
+              {
+                "arabe": "بيو",
+                "latin": "byou",
+                "mot_id": "b2-81-bio",
+                "nature": "adjectif",
+                "glose": "bio",
+                "francais_indices": [
+                  12
+                ]
+              }
+            ]
+          },
+          "suivant": "fin-ami"
+        }
+      ],
+      "fin": null
+    },
+    {
+      "id": "fin-ami",
+      "personnage": "Idir",
+      "replique": {
+        "arabe": "مرحبا! و هاد الفلفلة، هدية. غسلها مزيان!",
+        "latin": "mer7ba! w had lfelfla, hdiya. ghselha mezyan!",
+        "francais": "Avec plaisir ! Et ce poivron, c’est cadeau. Lave-le bien !",
+        "audio": null,
+        "segments": [
+          {
+            "arabe": "مرحبا",
+            "latin": "mer7ba",
+            "mot_id": null,
+            "nature": "expression",
+            "glose": "bienvenue",
+            "francais_indices": [
+              0,
+              1
+            ]
+          },
+          {
+            "arabe": "و",
+            "latin": "w",
+            "mot_id": "a1-01-w",
+            "nature": "connecteur",
+            "glose": "et",
+            "francais_indices": [
+              2
+            ]
+          },
+          {
+            "arabe": "هاد",
+            "latin": "had",
+            "mot_id": null,
+            "nature": "pronom",
+            "glose": "ce, cette",
+            "francais_indices": [
+              3
+            ]
+          },
+          {
+            "arabe": "الفلفلة",
+            "latin": "lfelfla",
+            "mot_id": "b2-81-felfla",
+            "nature": "nom",
+            "glose": "le poivron",
+            "francais_indices": [
+              4
+            ]
+          },
+          {
+            "arabe": "هدية",
+            "latin": "hdiya",
+            "mot_id": "a2-32-hdiya",
+            "nature": "nom",
+            "glose": "cadeau",
+            "francais_indices": [
+              5,
+              6,
+              7
+            ]
+          },
+          {
+            "arabe": "غسلها",
+            "latin": "ghselha",
+            "mot_id": null,
+            "nature": "verbe",
+            "parties": [
+              {
+                "latin": "ghsel",
+                "arabe": "غسل",
+                "role": "radical"
+              },
+              {
+                "latin": "ha",
+                "arabe": "ها",
+                "role": "pronom",
+                "nature": "pronom"
+              }
+            ],
+            "glose": "lave-le (mot à mot : lave-la)",
+            "francais_indices": [
+              8
+            ]
+          },
+          {
+            "arabe": "مزيان",
+            "latin": "mezyan",
+            "mot_id": "a1-01-mezyan",
+            "nature": "adverbe",
+            "glose": "bien",
+            "francais_indices": [
+              9
+            ]
+          }
+        ]
+      },
+      "choix": [],
+      "fin": {
+        "type": "reussie",
+        "explication": "Idir retourne sa pancarte. Au dos, il écrit : « presque bio ». C’est un début."
+      }
+    },
+    {
+      "id": "fin-froid",
+      "personnage": "Idir",
+      "replique": {
+        "arabe": "بسلامة.",
+        "latin": "bslama.",
+        "francais": "Au revoir.",
+        "audio": "a1-01/bslama.mp3",
+        "segments": [
+          {
+            "arabe": "بسلامة",
+            "latin": "bslama",
+            "mot_id": "a1-01-bslama",
+            "nature": "expression",
+            "glose": "au revoir",
+            "francais_indices": [
+              0,
+              1
+            ]
+          }
+        ]
+      },
+      "choix": [],
+      "fin": {
+        "type": "maladroite",
+        "explication": "Il range ses poivrons par taille, vexé. La prochaine fois, commence par un compliment et une question."
+      }
+    }
+  ],
+  "source": {
+    "type": "modele",
+    "ref": null
+  },
+  "doute": null,
+  "review_status": "a_relire"
+}

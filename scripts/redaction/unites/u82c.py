@@ -1,0 +1,106 @@
+from u82b import *
+F=u.fiche
+F('fait-en',["Pour dire la matière : mSaweb men, « fait en ». Il s’accorde : mSaweb, mSawba, mSawbin.","Plus court, avec dyal : siniya dyal nn7as, « un plateau en cuivre ».","Pour demander : mnach mSaweb had… ? « en quoi est fait ce… ? » Pour la façon : b liddin, « à la main »."],
+ "lbirou mSaweb men l5cheb. || Le bureau| est fait| en| bois.",
+ "Le français dit « en bois ». La darija dit « de bois » : men l5cheb.",[
+ "lbirou mSaweb men l5cheb. || Le bureau| est fait| en| bois.",
+ "mnach mSawba had zzerbiya? || En quoi| est fait| ce| tapis ?",
+ "had zzerbiya mSawba men SSouf. || Ce| tapis| est fait| en| laine.",
+ "siniya dyal nn7as t9ila. || Un plateau| en| cuivre| est lourd.",
+ "had lkisan mSawbin men TTin. || Ces| verres| sont faits| en| argile.",
+ "koulchi mSaweb b_liddin. || Tout| est fait| à la main.",
+ "had SSebbaT machi mSaweb men jjeld. || Ces| chaussures| ne sont pas| faites| en| cuir.",
+ "l7ala9at mSawbin men nne9ra. || Les boucles d’oreilles| sont faites| en| argent.",
+ "bghit sella dyal l9eSb, machi dyal lblaSTik. || Je veux| un panier| en| roseau,| pas| en| plastique.",
+ "wach hadi mSawba b_liddin wella b lmakina? || Est-ce que| celle-ci| est faite| à la main| ou| à| la machine ?",
+ "l9eSba kamla mSawba men TTin. || La casbah| entière| est faite| en| terre.",
+ "had l7elwa mSawba men l3sel. sme7_liya, klitha kamla! || Ce| gâteau| est fait| avec| du miel.| Pardon,| je l’ai mangé| en entier !"],
+ "had zzerbiya mSaweb men SSouf. || Ce| tapis| est fait| en| laine.","zzerbiya est féminin : mSawba men SSouf.",
+ "mSnou3 men se dit aussi, un peu plus soigné.",[
+ ('accord',"had zzerbiya mSaweb men…","zzerbiya est féminin : mSawba."),
+ ('vocabulaire',"mSaweb f l5cheb","La matière vient après men, ou dyal."),
+ ('ordre',"had zzerbiya mnach?","La question vient d’abord : mnach mSawba…")])
+F('montrer-comment',["Pour demander à voir : werrini kifach, puis le verbe au présent. werrini kifach katnsej, « montre-moi comment tu tisses ».","Pour apprendre à faire soi-même : kifach et le verbe court. 3ellemni kifach nnsej, « apprends-moi à tisser ».","À une femme : werrini kifach katnesji, 3ellmini kifach nnsej."],
+ "werrini kifach katnsej. || Montre-moi| comment| tu tisses.",
+ "Le français dit « apprends-moi à tisser ». La darija dit « apprends-moi comment je tisse ».",[
+ "werrini kifach katnsej. || Montre-moi| comment| tu tisses.",
+ "3ellemni kifach nnsej. || Apprends-moi| comment| tisser.",
+ "bghit nchouf kifach katSne3 lberrad. || Je veux| voir| comment| tu fabriques| la théière.",
+ "werritou kifach yched lm9eSS. || Je lui ai montré| comment| tenir| les ciseaux.",
+ "ma_3reftch kifach katdir hadchi! || Je ne sais pas| comment| tu fais| ça !",
+ "lm3ellem kaywerri l lmet3ellem kifach y5dem. || Le maître| montre| à| l’apprenti| comment| travailler.",
+ "chouf kifach kayne9ch nn7as. || Regarde| comment| il grave| le cuivre.",
+ "jeddi 3ellemni{il_m’a_appris} kifach nSne3 sella. || Mon grand-père| m’a appris| comment| fabriquer| un panier.",
+ "wach t9der twerrini kifach katSaweb TTin? || Est-ce que|1,2 tu peux me montrer| comment| tu travailles| l’argile ?",
+ "a lalla yamna, werrini kifach katnesji! ||0,1,2 Lalla Yamna,| montre-moi| comment| tu tisses !",
+ "ma_werritinich kifach n7ell had SSendou9. || Tu ne m’as pas montré| comment| ouvrir| ce| coffre.",
+ "nabil kaywerri lina kifach ma_5aSSnach ndirou! || Nabil| nous |2montre| comment| il ne faut pas| faire !".replace("|| Nabil| nous |2montre| comment| il ne faut pas| faire","|| Nabil|2 nous|1 montre|3 comment|4 il ne faut pas|5 faire")],
+ "3ellemni kifach kannsej. || Apprends-moi| comment| je tisse.","Pour apprendre à faire, le verbe court : kifach nnsej.",
+ "Quand on sait déjà faire, on dit kan3ref nnsej, sans kifach.",[
+ ('temps',"3ellemni kifach kannsej","Pour « apprendre à » : le verbe court, nnsej."),
+ ('vocabulaire',"werrini ch7al katnsej","ch7al : combien. « Comment » : kifach."),
+ ('personne',"werrini kifach kannsej, pour voir quelqu’un","C’est l’autre qui tisse : katnsej.")])
+F('qui-soit',["Pour décrire ce que l’on cherche, sans l’avoir trouvé : la chose, puis ykoun ou tkoun. bghit chi zerbiya tkoun Sghira, « je veux un tapis qui soit petit ».","Pas de lli : la chose n’existe pas encore. tkoun au féminin, ykoun au masculin, ykounou au pluriel.","Si on montre une chose précise, lli revient : bghit zzerbiya lli f l7iT."],
+ "bghit chi zerbiya tkoun Sghira. || Je veux| un| tapis| qui soit| petit.",
+ "Le français change de mode : « qui soit ». La darija enlève lli et garde le verbe court.",[
+ "bghit chi zerbiya tkoun Sghira. || Je veux| un| tapis| qui soit| petit.",
+ "bghit chi braSli ykoun r9i9{fin}. || Je veux| un| bracelet| qui soit| fin.",
+ "kan9elleb 3la chi sella tkoun kbira. ||0,1 Je cherche| un| panier| qui soit| grand.",
+ "bghina chi_7aja tkoun 2aSliya. || Nous voulons| quelque chose| qui soit| authentique.",
+ "bghit chi hdiya tkoun mSawba b_liddin. || Je veux| un| cadeau| qui soit| fait| à la main.",
+ "kan9elleb 3la chi m3ellem ySle7 liya lbab. ||0,1 Je cherche| un| artisan| qui répare|5 -|6 ma porte.".replace("| qui répare|5 -|6 ma porte","|5 qui me|4 répare|6 la porte"),
+ "wach 3endek chi 7ala9at ykounou Sghar? || Est-ce que| tu as| des| boucles d’oreilles| qui soient| petites ?",
+ "bghit chi Tabla tkoun mdewwra. || Je veux| une| table| qui soit| ronde.",
+ "bghat chi keswa tkoun mlewwna. || Elle veut| une| robe| qui soit| colorée.",
+ "5aSSni chi met3ellem ykoun Sebbar. || Il me faut| un| apprenti| qui soit| patient.",
+ "kan9elleb 3la chi taSmim ma_ykounch 3end ga3 nnas. ||0,1 Je cherche| un| modèle| qui ne soit pas| chez| tout| le monde.",
+ "bghit chi koursi ykoun mouri7, w ma_ykounch dyal lmouch! || Je veux| une| chaise| qui soit| confortable,| et| qui ne soit pas| au| chat !"],
+ "bghit chi zerbiya lli tkoun Sghira. || Je veux| un| tapis|3,4 qui soit|5 petit.","La chose reste à trouver : pas de lli. bghit chi zerbiya tkoun Sghira.",
+ "Avec un simple adjectif, on peut aussi dire : bghit zerbiya Sghira, « je veux un petit tapis ».",[
+ ('vocabulaire',"bghit chi zerbiya lli tkoun…","On retire lli quand la chose reste à trouver."),
+ ('accord',"chi zerbiya ykoun Sghir","zerbiya est féminin : tkoun Sghira."),
+ ('temps',"chi zerbiya katkoun Sghira","Le verbe court, sans kat- : tkoun.")])
+u.dialogue("Le palmier à quatre pattes","Un atelier de tissage, près de Ouarzazate. Adam cherche un cadeau pour sa mère. Lalla Yamna tisse depuis quarante ans. Son apprenti Nabil, depuis deux semaines. Cela se voit.",[
+ "Adam : salam a lalla yamna! wach moumkin nchouf kifach katnesji? || Bonjour,|1,2,3 lalla Yamna !| Est-ce que| je peux| voir| comment| tu tisses ?",
+ "Yamna : mer7ba! chouf, walakin yeddik f jibek! || Bienvenue !| Regarde,| mais| les mains| dans| les poches !",
+ "Adam : mnach mSawba had zzerbiya? || En quoi| est fait| ce| tapis ?",
+ "Yamna : men SSouf. w koulchi mSaweb b_liddin. || En| laine.| Et| tout| est fait| à la main.",
+ "Adam : ch7al 5aSSek bach tkemmli zerbiya? || Combien de temps| te faut-il| pour| finir| un tapis ?",
+ "Yamna : telt_chhour. hada nabil, lmet3ellem dyali. m3ah, setta! || Trois mois.| Voici| Nabil,|4 mon|3 apprenti.|5 Avec lui,|6 six !",
+ "Nabil : ana moubtadi2! lbare7, 9eTTe3t l5iT b lm9eSS… w ssemTa dyali! || Je| suis débutant !| Hier,| j’ai coupé| le fil| avec| les ciseaux…| et|9 ma|8 ceinture !",
+ "Yamna : lm9eSS maDi. nabil, mazal! || Les ciseaux| sont affûtés.| Nabil,| pas encore !",
+ "Adam : w had chchkel lmdewwer, chnou kay3ni? || Et| cette| forme| ronde,|4,5 que veut-elle dire ?",
+ "Yamna : hada lbir. w hada, TTri9 dyal ddar. koul zerbiya fiha 9iSSa. || Ça,| c’est le puits.| Et| ça,| le chemin| de| la maison.|7,8 Dans chaque tapis,|9 il y a|10 une histoire.",
+ "Adam : w hada? wach hada l7mar? || Et| ça ?| Est-ce que| c’est| l’âne ?",
+ "Nabil : hadi ana lli nsejtha. bghit ndir ne5la… || Ça,|1,2 c’est moi qui|3 l’ai tissé.| Je voulais| faire| un palmier…",
+ "Yamna : ne5la b reb3a dyal rrejlin! taSmim nadir! || Un palmier| à| quatre|3 -| pattes !| Un modèle| rare !".replace("| quatre|3 -| pattes","|2,3 quatre|4 pattes"),
+ "Adam : bghit chi zerbiya tkoun Sghira w mlewwna, l mama. || Je veux| un| tapis| qui soit| petit| et| coloré,| pour| ma mère.",
+ "Yamna : hadi! 7eTT yeddek hna. chouf ch7al reTba! || Celui-ci !| Pose| ta main| ici.| Vois| comme| il est doux !",
+ "Adam : ah, zwina bezzaf! w hadik ssella, 7tta{aussi#adverbe-} hiya mSawba hna? || Oh,|2 très|1 beau !| Et| ce| panier,|6 lui aussi,|7 -| est fait| ici ?".replace("|6 lui aussi,|7 -| est fait| ici","|6,7 lui aussi,|8 est fait|9 ici"),
+ "Nabil : la, ssella dyali. fiha lghda! || Non,|2 mon|1 panier.| Dedans,| le déjeuner !".replace("|2 mon|1 panier","|1 le panier|2 est à moi").replace("| Dedans,| le déjeuner","|3 Dedans, il y a|4 le déjeuner"),
+ "Adam : ghir… hna kayna chi ghelTa, yak? || Seulement…| ici,| il y a| une| erreur,| non ?",
+ "Yamna : hadi machi ghelTa. hadi bach t3ref belli 2aSliya. lmakina ma_katghleTch! || Ça,| ce n’est pas| une erreur.| C’est| pour| que tu saches| qu’| il est authentique.| La machine| ne se trompe pas !",
+ "Nabil : 2idan ana, koulchi dyali 2aSli! || Alors| moi,|3 chez moi,|2 tout| est authentique !".replace("|3 chez moi,|2 tout","|2,3 tout ce que je fais"),
+ "Adam : na5oud hadi… w nne5la dyal nabil, 7tta{aussi#adverbe-} hiya! || Je prends| celui-ci…| et| le palmier| de| Nabil,|6,7 aussi !"],[
+ ("En quoi est fait le tapis ?",["En laine","En coton","En plastique"],0,"men SSouf. w koulchi mSaweb b liddin."),
+ ("Que voulait tisser Nabil ?",["Un âne","Un puits","Un palmier"],2,"bghit ndir ne5la…"),
+ ("Pourquoi y a-t-il une erreur dans le tapis ?",["Nabil l’a tissé la nuit","Pour montrer qu’il est authentique","La machine était en panne"],1,"hadi bach t3ref belli 2aSliya.")])
+u.texte("La théière du grand-père",[
+ "lm3ellem driss kaySne3 lberrad men nn7as. || Maître| Driss| fabrique| des théières| en| cuivre.",
+ "wa7ed_nnhar, jab lih chi rajel berrad 9dim dyal jeddou. gal lih: « bghit wa7ed b7alou, b_ddi99a! » || Un jour,|3,4 un homme|2 lui|1 a apporté|5,6 une vieille théière|7 de|8 son grand-père.|9,10 Il lui a dit :| « J’en veux| une| comme elle,| exactement ! »",
+ "lm3ellem 5dem telt_simanat. nefs chchkel, nefs nne9ch. || Le maître| a travaillé| trois semaines.| La même| forme,| les mêmes| gravures.",
+ "rrajel fre7. dar{il_a_mis} atay f lberrad… w atay 5rej{est_sorti} 3la serwalou! || L’homme| était content.| Il a mis| le thé| dans| la théière…| et| le thé| est sorti| sur| son pantalon !",
+ "« lberrad fih te9ba! » « Tab3an! berrad jeddek 7tta{aussi#adverbe-} houwa fih te9ba. gelti liya: b7alou, b_ddi99a! » || « La théière| a| un trou ! »| « Bien sûr !| La théière| de ton grand-père|6,7 aussi| a| un trou.|10,11 Tu m’as dit :| comme elle,| exactement ! »",
+ "daba, lberrad f SSaloun. fih lwerd. || Maintenant,| la théière| est au| salon.| Dedans, il y a| des fleurs."],[
+ ("Que demande l’homme au maître ?",["De réparer la vieille théière","D’en vendre une neuve","D’en fabriquer une pareille"],2,"bghit wa7ed b7alou, b ddi99a!"),
+ ("Pourquoi le thé coule-t-il sur le pantalon ?",["L’homme a tremblé","La théière a un trou","Le thé était trop chaud"],1,"lberrad fih te9ba!"),
+ ("À quoi sert la théière, à la fin ?",["De vase","De lampe","De cadeau"],0,"fih lwerd.")])
+u.situation("L’atelier de Driss","Chez Driss, bijoutier, tu cherches des boucles d’oreilles pour ta mère. Intéresse-toi à son travail avant de parler d’argent.","Driss",[
+ ('debut',"mer7ba! koulchi hna mSaweb b_liddin. || Bienvenue !| Tout| ici| est fait| à la main.",[("bghit chi 7ala9at ykounou Sghar. || Je veux| des| boucles d’oreilles| qui soient| petites.",'matiere'),("ghali! f ssou9 kayn b 3echra dyal ddrahem. ||0 C’est cher !| Au| marché,| il y en a| à|5,6 dix| dirhams.",'fache')],None),
+ ('fache',"b 3echra? hadouk mSawbin men lblaSTik! || À| dix ?| Ceux-là| sont faits| en| plastique !",[("3endek l7e99, sme7_liya. mnach mSawbin hadou? ||0,1 Tu as raison,| pardon.| En quoi| sont faits| ceux-ci ?",'matiere'),("wa5a, bslama. || Bon,| au revoir.",'fin-froid')],None),
+ ('matiere',"hadou men nne9ra. ana lli Sne3thoum. || Ceux-ci| sont en| argent.|3,4 C’est moi qui|5 les ai fabriqués.",[("werrini kifach katSne3houm! || Montre-moi| comment| tu les fabriques !",'metier'),("w chkoun 3ellmek? || Et| qui| t’a appris ?",'metier')],None),
+ ('metier',"baba 3ellemni{il_m’a_appris}. bdit met3ellem, w 3endi tmen_snin. chouf: b chwiya, b_ddi99a… || Mon père| m’a appris.| J’ai commencé| apprenti,| et| j’avais| huit ans.| Regarde :|8,9 doucement,| avec précision…",[("hada fenn! bghit hadou. || C’est| de l’art !| Je veux| ceux-ci.",'fin-ami'),("zwinin bezzaf. na5oud hadou l mama. ||0 Ils sont|1 très|0 beaux.| Je prends| ceux-ci| pour| ma mère.",'fin-ami')],None),
+ ('fin-ami',"mebrouk! w had lbraSli hdiya. Sne3ha lmet3ellem, m3ewwej chwiya! || Félicitations !| Et| ce| bracelet| est un cadeau.|6 L’apprenti|5 l’a fait,|7,8 un peu tordu !".replace("Sne3ha","Sne3ou").replace("|6 L’apprenti|5 l’a fait","|6 L’apprenti|5 l’a fait"),[],('reussie',"Driss emballe les boucles dans du papier journal, comme un trésor. Le bracelet tordu, lui, ne quittera plus ton poignet.")),
+ ('fin-froid',"bslama. || Au revoir.",[],('maladroite',"Il reprend sa pince sans lever les yeux. La prochaine fois, demande d’abord comment c’est fait : le prix se comprend mieux."))])
+u.unite([('Adam',"l’apprenant, cherche un cadeau pour sa mère"),('Lalla Yamna',"tisse depuis quarante ans"),('Nabil',"apprenti, invente des animaux sans le vouloir")],"Le maître et l’apprenti",
+ "Autour de Ouarzazate, et surtout de Taznakht, beaucoup de femmes tissent des tapis de laine, souvent réunies en coopératives. Les motifs changent d’un village à l’autre, et d’une tisseuse à l’autre : demande ce qu’ils racontent, on te répondra peut-être par une histoire. Dans les métiers d’artisan, on apprend longtemps auprès d’un maître, le m3ellem. Ce titre se mérite et se dit avec respect. Avant de discuter un prix, demande combien de jours de travail il contient. La conversation change aussitôt.")
