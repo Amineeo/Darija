@@ -253,7 +253,7 @@
   - relues une fois par `relecteur-darija`, puis corrigées ; 14,84 % de mots sans enregistrement (352 sur 2 372) : la limite reste proche ;
   - unité 89 : quatre enregistrements où l'on n'entendait pas clairement le « t » de ta- ont été remplacés ou retirés ; les autres exemples en ta- suivent la source, sans certitude à l'oreille pour chacun ;
   - Parcours 89 et 90, puis parcours de suivi avec 90 unités : aucun défaut mesuré ; écrans contrôlés en clair et en sombre.
-- Unités B2 91 (le projet personnel) et 92 (bilan B2), les deux dernières du parcours, écrites le 30 décembre 2026, en attente de l'accord de l'utilisateur pour la fusion :
+- Unités B2 91 (le projet personnel) et 92 (bilan B2), les deux dernières du parcours, écrites le 30 décembre 2026 et fusionnées le même jour, avec l'accord de l'utilisateur :
   - chacune : 3 fiches, 5 leçons, 55 exercices, dialogue, texte, mise en situation ; 25 et 26 enregistrements réels, comparés à leur texte par transcription automatique ;
   - relues une fois par `relecteur-darija`, puis corrigées ; 14,73 % de mots sans enregistrement (354 sur 2 404) ;
   - unité 90 : la traduction d'une écoute est corrigée (« ensemble », et non « entre nous ») ;
