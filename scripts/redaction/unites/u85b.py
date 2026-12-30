@@ -1,0 +1,22 @@
+from u85a import *
+M=u.mot
+D='sentences.csv:'
+fam=dict(registre='familier')
+M('sat','صاط','sat','sat,saat,ssat',['pote, mec'],'nom',"kidayer, a sat? || Comment ça va,|1,2 mon pote ?",D+'10941','m',note="Entre garçons du même âge, toujours avec a. Un adulte peut mal le prendre.",assoc='a1-01-sa7eb',**fam)
+M('mberre3','مبرّع','mberre3','mbere3,mbra3,mbarra3',['impeccable, super'],'adjectif',"ana mberre3, choukran. || Je vais| super,| merci.",D+'2508',note="Au féminin : mberr3a.",assoc='a1-15-wa3er',**fam)
+M('zga','زڭا','zga','zga,zgua',['calme-toi, arrête'],'expression',"zga, a sat! || Calme-toi,|1,2 mon pote !",D+'1187',note="Un peu brusque : seulement entre amis. Plus doux : thedden.",assoc='b1-41-thedden',**fam)
+M('ghzal','غزال','ghzal','ghzal,ghazal,ghzala',['magnifique'],'adjectif',"had chchklaT ghzal! || Ce| chocolat| est magnifique !",D+'517',note="Mot à mot : « gazelle ». Au féminin : ghzala. Se dit d’une personne, d’une voiture, d’un plat.",assoc='a1-11-zwin',**fam)
+M('dirikt','ديريكت','dirikt','direct,direkt,dirict',['direct, franchement'],'adverbe',"bach_njik_dirikt, lfilm 5ayeb. || Pour te parler franchement,| le film| est mauvais.",D+'5668',note="Du français. bach njik dirikt : « pour te parler franchement ». On dit aussi nichan.",assoc='a1-05-nichan',**fam)
+M('lebsa','لبسة','lebsa','lebssa,lbsa,labsa',['tenue, look'],'nom',"jatni ghzala had llebsa. || Je la trouve| magnifique,| cette| tenue.",D+'12423','f',note="Les vêtements en général : 7wayej.",assoc='a1-11-7wayej')
+M('lamoud','لاموض','lamoud','lamode,la mode,moud',['mode'],'nom',"hadi hiya lamoud. || C’est|1 ça,|2 la mode.".replace("|| C’est|1 ça,|2 la mode","||1 C’est|0 ça,|2 la mode"),D+'12014','f',note="Du français, avec son article collé, comme lanvitasyoun.",assoc='b2-84-lanvitasyoun')
+M('mbouges','مبوڭص','mbougeS','mbogs,mbouges,mbogess',['stylé, classe'],'adjectif',"had SSebbaT mbougeS. || Ces| chaussures| sont stylées.",D+'2520',note="Au féminin : mbougSa ; au pluriel : mbougSin.",assoc='bougous',**fam)
+M('bougous','بوڭوس','bougous','bogos,beau gosse,bogosse',['beau gosse'],'adjectif',"houwa bougous. || Il est| beau gosse.",D+'8951',note="Du français « beau gosse ». Pour une femme : ghzala.",assoc='mbouges',**fam)
+M('ch3er','الشعر','chch3er','ch3ar,cha3r,che3r',['cheveux'],'nom',"che3rek zwin! || Tes cheveux| sont beaux !",D+'7275','m',note="Au singulier en darija : che3ri Twil, « j’ai les cheveux longs ».",assoc='a1-09-ras')
+M('tserkila','تسركيلة','tserkila','tsrkila,tserkila,sarkila',['tour, virée'],'nom',"yallah nDerbou tserkila! || Allez,| on fait| un tour !",D+'874','f',note="Toujours sans but. En darija de tout le monde : dwira.",assoc='a2-36-dwira',**fam)
+M('tlila','طليلة','Tlila','tlila,telila,tlilla',['coup d’œil'],'nom',"nDreb Tlila 3la lmisaj. || Je jette| un coup d’œil| au| message.",D+'1170','f',note="Avec le verbe Dreb : nDreb Tlila, « je jette un coup d’œil ».",**fam)
+M('mebli','مبلي','mebli','mbli,mebli,mabli',['accro'],'adjectif',"ana mebli b lkoura. || Je suis| accro| au| foot.",D+'7919',note="Avec b. Au féminin : mebliya. Se dit aussi d’une vraie dépendance.")
+M('msetti','مسطّي','mseTTi','msati,msseti,mesti',['dingue, fou'],'adjectif',"lmaTch kan mseTTi! || Le match| était| dingue !",D+'4198',note="Pour une chose, c’est un compliment. Pour une personne, cela peut blesser.",assoc='b1-51-7me9',**fam)
+M('kay7emme9','كيحمّق','kay7emme9','kay7ma9,kayhemme9,kay7ama9',['c’est dingue, c’est à tomber'],'expression',"hadchi kay7emme9! || C’est| dingue !",D+'2586',note="Mot à mot : « ça rend fou ». Au féminin : kat7emme9.",assoc='msetti',**fam)
+M('msa7eb','مصاحب','mSa7eb','msa7eb,msaheb,msa7ab',['en couple'],'adjectif',"rayan mSa7eb m3a hind. || Rayan| est en couple| avec| Hind.",D+'9482',note="À deux : mSa7bin. Selon la phrase, peut vouloir dire simplement « amis ». Reste discret : tout le monde n’en parle pas devant la famille.",assoc='a1-01-sa7eb')
+M('lwachm','الوشم','lwachm','lwachm,louchm,lwechm',['tatouage'],'nom',"3endha wachm Sghir f yeddha. || Elle a|2 un petit|1 tatouage|3 sur|4 la main.",D+'4306','m',note="Le tatouage de henné, lui, s’appelle simplement l7enna.",assoc='a2-25-7enna')
+M('ttanammour','التنمّر','ttanammour','tanamor,tnmour,tanammur',['harcèlement'],'nom',"ttanammour machi De7k. || Le harcèlement,| ce n’est pas| de la rigolade.",D+'5462','m',note="Mot récent, venu de l’école et des réseaux.",assoc='b1-56-risala')

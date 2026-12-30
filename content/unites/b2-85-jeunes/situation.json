@@ -1,0 +1,809 @@
+{
+  "id": "b2-85-situation",
+  "titre": "Des chaussures qui parlent",
+  "mission": "Rayan sort de la tente avec des chaussures neuves. Elles sont vertes, elles brillent, et elles font du bruit. Il te demande ton avis.",
+  "depart": "debut",
+  "noeuds": [
+    {
+      "id": "debut",
+      "personnage": "Rayan",
+      "replique": {
+        "arabe": "أ صاط! كيجاك هاد الصبّاط؟",
+        "latin": "a sat! kijak had SSebbaT?",
+        "francais": "Mon pote ! Comment tu trouves ces chaussures ?",
+        "audio": null,
+        "segments": [
+          {
+            "arabe": "أ",
+            "latin": "a",
+            "mot_id": null,
+            "nature": "expression",
+            "glose": "ô, pour appeler",
+            "francais_indices": [
+              0,
+              1
+            ]
+          },
+          {
+            "arabe": "صاط",
+            "latin": "sat",
+            "mot_id": "b2-85-sat",
+            "nature": "nom",
+            "glose": "pote, mec",
+            "francais_indices": [
+              0,
+              1
+            ]
+          },
+          {
+            "arabe": "كيجاك",
+            "latin": "kijak",
+            "mot_id": "a1-05-ja",
+            "nature": "verbe",
+            "parties": [
+              {
+                "latin": "kija",
+                "arabe": "كيجا",
+                "role": "radical"
+              },
+              {
+                "latin": "k",
+                "arabe": "ك",
+                "role": "pronom",
+                "nature": "pronom"
+              }
+            ],
+            "glose": "comment tu trouves (une chose au masculin)",
+            "francais_indices": [
+              2,
+              3,
+              4
+            ]
+          },
+          {
+            "arabe": "هاد",
+            "latin": "had",
+            "mot_id": null,
+            "nature": "pronom",
+            "glose": "ce, cette",
+            "francais_indices": [
+              5
+            ]
+          },
+          {
+            "arabe": "الصبّاط",
+            "latin": "SSebbaT",
+            "mot_id": "a1-11-sebbat",
+            "nature": "nom",
+            "glose": "les chaussures",
+            "francais_indices": [
+              6
+            ]
+          }
+        ]
+      },
+      "choix": [
+        {
+          "phrase": {
+            "arabe": "جاني مبوڭص! بشحال شريتيه؟",
+            "latin": "jani mbougeS! bch7al chritih?",
+            "francais": "Je les trouve stylées ! Combien les as-tu achetées ?",
+            "audio": null,
+            "segments": [
+              {
+                "arabe": "جاني",
+                "latin": "jani",
+                "mot_id": "a1-05-ja",
+                "nature": "verbe",
+                "parties": [
+                  {
+                    "latin": "ja",
+                    "arabe": "جا",
+                    "role": "radical"
+                  },
+                  {
+                    "latin": "ni",
+                    "arabe": "ني",
+                    "role": "pronom",
+                    "nature": "pronom"
+                  }
+                ],
+                "glose": "il m’est venu : je le trouve",
+                "francais_indices": [
+                  0,
+                  1,
+                  2
+                ]
+              },
+              {
+                "arabe": "مبوڭص",
+                "latin": "mbougeS",
+                "mot_id": "b2-85-mbouges",
+                "nature": "adjectif",
+                "glose": "stylé, classe",
+                "francais_indices": [
+                  3
+                ]
+              },
+              {
+                "arabe": "بشحال",
+                "latin": "bch7al",
+                "mot_id": "a1-04-bch7al",
+                "nature": "interrogatif",
+                "parties": [
+                  {
+                    "arabe": "ب",
+                    "latin": "b",
+                    "role": "preposition"
+                  },
+                  {
+                    "arabe": "شحال",
+                    "latin": "ch7al",
+                    "role": "radical"
+                  }
+                ],
+                "glose": "à combien",
+                "francais_indices": [
+                  4
+                ]
+              },
+              {
+                "arabe": "شريتيه",
+                "latin": "chritih",
+                "mot_id": "a1-04-chra",
+                "nature": "verbe",
+                "parties": [
+                  {
+                    "latin": "chriti",
+                    "arabe": "شريتي",
+                    "role": "radical"
+                  },
+                  {
+                    "latin": "h",
+                    "arabe": "ه",
+                    "role": "pronom",
+                    "nature": "pronom"
+                  }
+                ],
+                "glose": "tu l’as acheté",
+                "francais_indices": [
+                  5,
+                  6,
+                  7
+                ]
+              }
+            ]
+          },
+          "suivant": "prix"
+        },
+        {
+          "phrase": {
+            "arabe": "هادا ديال جدّك؟",
+            "latin": "hada dyal jeddek?",
+            "francais": "Elles sont à ton grand-père ?",
+            "audio": null,
+            "segments": [
+              {
+                "arabe": "هادا",
+                "latin": "hada",
+                "mot_id": "a1-02-hada",
+                "nature": "pronom",
+                "glose": "celui-ci, c’est",
+                "francais_indices": [
+                  0,
+                  1
+                ]
+              },
+              {
+                "arabe": "ديال",
+                "latin": "dyal",
+                "mot_id": "a1-02-dyal",
+                "nature": "preposition",
+                "glose": "de",
+                "francais_indices": [
+                  2
+                ]
+              },
+              {
+                "arabe": "جدّك",
+                "latin": "jeddek",
+                "mot_id": "a1-02-jeddi",
+                "nature": "nom",
+                "parties": [
+                  {
+                    "arabe": "جدّ",
+                    "latin": "jedd",
+                    "role": "radical"
+                  },
+                  {
+                    "arabe": "ك",
+                    "latin": "ek",
+                    "nature": "pronom",
+                    "role": "pronom"
+                  }
+                ],
+                "glose": "ton grand-père",
+                "francais_indices": [
+                  3,
+                  4
+                ]
+              }
+            ]
+          },
+          "suivant": "fache"
+        }
+      ],
+      "fin": null
+    },
+    {
+      "id": "fache",
+      "personnage": "Rayan",
+      "replique": {
+        "arabe": "زڭا! هادي هي لاموض!",
+        "latin": "zga! hadi hiya lamoud!",
+        "francais": "Oh, ça va ! C’est ça, la mode !",
+        "audio": null,
+        "segments": [
+          {
+            "arabe": "زڭا",
+            "latin": "zga",
+            "mot_id": "b2-85-zga",
+            "nature": "expression",
+            "glose": "calme-toi, arrête",
+            "francais_indices": [
+              0,
+              1,
+              2
+            ]
+          },
+          {
+            "arabe": "هادي",
+            "latin": "hadi",
+            "mot_id": "a1-02-hadi",
+            "nature": "pronom",
+            "glose": "celle-ci, c’est",
+            "francais_indices": [
+              5
+            ]
+          },
+          {
+            "arabe": "هي",
+            "latin": "hiya",
+            "mot_id": "a1-01-hiya",
+            "nature": "pronom",
+            "glose": "elle",
+            "francais_indices": [
+              3,
+              4
+            ]
+          },
+          {
+            "arabe": "لاموض",
+            "latin": "lamoud",
+            "mot_id": "b2-85-lamoud",
+            "nature": "nom",
+            "glose": "la mode",
+            "francais_indices": [
+              6,
+              7
+            ]
+          }
+        ]
+      },
+      "choix": [
+        {
+          "phrase": {
+            "arabe": "سمح ليا، أ صاط! شفتو مزيان: غزال!",
+            "latin": "sme7 liya, a sat! cheftou mezyan: ghzal!",
+            "francais": "Pardon, mon pote ! Je les ai bien regardées : magnifiques !",
+            "audio": null,
+            "segments": [
+              {
+                "arabe": "سمح ليا",
+                "latin": "sme7 liya",
+                "mot_id": null,
+                "nature": "expression",
+                "glose": "pardon, à un homme",
+                "francais_indices": [
+                  0
+                ]
+              },
+              {
+                "arabe": "أ",
+                "latin": "a",
+                "mot_id": null,
+                "nature": "expression",
+                "glose": "ô, pour appeler",
+                "francais_indices": [
+                  1,
+                  2
+                ]
+              },
+              {
+                "arabe": "صاط",
+                "latin": "sat",
+                "mot_id": "b2-85-sat",
+                "nature": "nom",
+                "glose": "pote, mec",
+                "francais_indices": [
+                  1,
+                  2
+                ]
+              },
+              {
+                "arabe": "شفتو",
+                "latin": "cheftou",
+                "mot_id": "a1-02-chaf",
+                "nature": "verbe",
+                "parties": [
+                  {
+                    "arabe": "شف",
+                    "latin": "chef",
+                    "role": "radical"
+                  },
+                  {
+                    "arabe": "ت",
+                    "latin": "t",
+                    "role": "suffixe"
+                  },
+                  {
+                    "arabe": "و",
+                    "latin": "ou",
+                    "nature": "pronom",
+                    "role": "pronom"
+                  }
+                ],
+                "glose": "je l’ai vu",
+                "francais_indices": [
+                  3,
+                  4,
+                  5,
+                  7
+                ]
+              },
+              {
+                "arabe": "مزيان",
+                "latin": "mezyan",
+                "mot_id": "a1-01-mezyan",
+                "nature": "adverbe",
+                "glose": "bien",
+                "francais_indices": [
+                  6
+                ]
+              },
+              {
+                "arabe": "غزال",
+                "latin": "ghzal",
+                "mot_id": "b2-85-ghzal",
+                "nature": "adjectif",
+                "glose": "magnifique",
+                "francais_indices": [
+                  8
+                ]
+              }
+            ]
+          },
+          "suivant": "prix"
+        },
+        {
+          "phrase": {
+            "arabe": "لاموض ديال إينا عام؟",
+            "latin": "lamoud dyal ina 3am?",
+            "francais": "La mode de quelle année ?",
+            "audio": null,
+            "segments": [
+              {
+                "arabe": "لاموض",
+                "latin": "lamoud",
+                "mot_id": "b2-85-lamoud",
+                "nature": "nom",
+                "glose": "la mode",
+                "francais_indices": [
+                  0,
+                  1
+                ]
+              },
+              {
+                "arabe": "ديال",
+                "latin": "dyal",
+                "mot_id": "a1-02-dyal",
+                "nature": "preposition",
+                "glose": "de",
+                "francais_indices": [
+                  2
+                ]
+              },
+              {
+                "arabe": "إينا",
+                "latin": "ina",
+                "mot_id": "a1-15-ina",
+                "nature": "interrogatif",
+                "glose": "quel, quelle",
+                "francais_indices": [
+                  3
+                ]
+              },
+              {
+                "arabe": "عام",
+                "latin": "3am",
+                "mot_id": "a2-20-3am-jay",
+                "nature": "nom",
+                "glose": "an, année",
+                "francais_indices": [
+                  4
+                ]
+              }
+            ]
+          },
+          "suivant": "fin-froid"
+        }
+      ],
+      "fin": null
+    },
+    {
+      "id": "prix",
+      "personnage": "Rayan",
+      "replique": {
+        "arabe": "ربع ميّة درهم. جاني غزال، ياك؟",
+        "latin": "reb3mya derhem. jani ghzal, yak?",
+        "francais": "Quatre cents dirhams. Je les trouve magnifiques, pas toi ?",
+        "audio": null,
+        "segments": [
+          {
+            "arabe": "ربع ميّة",
+            "latin": "reb3mya",
+            "mot_id": "a2-19-mya",
+            "nature": "nombre",
+            "glose": "quatre cents",
+            "francais_indices": [
+              0,
+              1
+            ]
+          },
+          {
+            "arabe": "درهم",
+            "latin": "derhem",
+            "mot_id": "a1-03-derhem",
+            "nature": "nom",
+            "glose": "dirham",
+            "francais_indices": [
+              2
+            ]
+          },
+          {
+            "arabe": "جاني",
+            "latin": "jani",
+            "mot_id": "a1-05-ja",
+            "nature": "verbe",
+            "parties": [
+              {
+                "latin": "ja",
+                "arabe": "جا",
+                "role": "radical"
+              },
+              {
+                "latin": "ni",
+                "arabe": "ني",
+                "role": "pronom",
+                "nature": "pronom"
+              }
+            ],
+            "glose": "il m’est venu : je le trouve",
+            "francais_indices": [
+              3,
+              4,
+              5
+            ]
+          },
+          {
+            "arabe": "غزال",
+            "latin": "ghzal",
+            "mot_id": "b2-85-ghzal",
+            "nature": "adjectif",
+            "glose": "magnifique",
+            "francais_indices": [
+              6
+            ]
+          },
+          {
+            "arabe": "ياك",
+            "latin": "yak",
+            "mot_id": "a2-36-yak",
+            "nature": "expression",
+            "glose": "n’est-ce pas",
+            "francais_indices": [
+              7,
+              8
+            ]
+          }
+        ]
+      },
+      "choix": [
+        {
+          "phrase": {
+            "arabe": "كيحمّق! يلاه نضربو تسركيلة.",
+            "latin": "kay7emme9! yallah nDerbou tserkila.",
+            "francais": "Elles sont à tomber ! Allez, on fait un tour.",
+            "audio": null,
+            "segments": [
+              {
+                "arabe": "كيحمّق",
+                "latin": "kay7emme9",
+                "mot_id": "b2-85-kay7emme9",
+                "nature": "verbe",
+                "glose": "il rend fou : c’est dingue, c’est à tomber",
+                "francais_indices": [
+                  0,
+                  1,
+                  2,
+                  3
+                ]
+              },
+              {
+                "arabe": "يلاه",
+                "latin": "yallah",
+                "mot_id": "a1-13-yallah",
+                "nature": "expression",
+                "glose": "allons-y, allez",
+                "francais_indices": [
+                  4
+                ]
+              },
+              {
+                "arabe": "نضربو",
+                "latin": "nDerbou",
+                "mot_id": "b1-57-dreb",
+                "nature": "verbe",
+                "glose": "faire (un tour), jeter (un œil), avec « nous »",
+                "francais_indices": [
+                  5,
+                  6
+                ]
+              },
+              {
+                "arabe": "تسركيلة",
+                "latin": "tserkila",
+                "mot_id": "b2-85-tserkila",
+                "nature": "nom",
+                "glose": "un tour, une virée",
+                "francais_indices": [
+                  7,
+                  8
+                ]
+              }
+            ]
+          },
+          "suivant": "fin-ami"
+        },
+        {
+          "phrase": {
+            "arabe": "باش نجيك ديريكت: غالي، ولكن مبوڭص.",
+            "latin": "bach njik dirikt: ghali, walakin mbougeS.",
+            "francais": "Pour te parler franchement : c’est cher, mais stylé.",
+            "audio": null,
+            "segments": [
+              {
+                "arabe": "باش نجيك ديريكت",
+                "latin": "bach njik dirikt",
+                "mot_id": "b2-85-dirikt",
+                "nature": "expression",
+                "glose": "pour te parler franchement",
+                "francais_indices": [
+                  0,
+                  1,
+                  2,
+                  3
+                ]
+              },
+              {
+                "arabe": "غالي",
+                "latin": "ghali",
+                "mot_id": "a1-04-ghali",
+                "nature": "adjectif",
+                "glose": "cher",
+                "francais_indices": [
+                  4,
+                  5,
+                  6
+                ]
+              },
+              {
+                "arabe": "ولكن",
+                "latin": "walakin",
+                "mot_id": "a1-02-walakin",
+                "nature": "connecteur",
+                "glose": "mais",
+                "francais_indices": [
+                  7
+                ]
+              },
+              {
+                "arabe": "مبوڭص",
+                "latin": "mbougeS",
+                "mot_id": "b2-85-mbouges",
+                "nature": "adjectif",
+                "glose": "stylé, classe",
+                "francais_indices": [
+                  8
+                ]
+              }
+            ]
+          },
+          "suivant": "fin-ami"
+        }
+      ],
+      "fin": null
+    },
+    {
+      "id": "fin-ami",
+      "personnage": "Rayan",
+      "replique": {
+        "arabe": "يلاه! ولكن بشوية على الرملة: جديد!",
+        "latin": "yallah! walakin bchwiya 3la rremla: jdid!",
+        "francais": "Allez ! Mais doucement sur le sable : elles sont neuves !",
+        "audio": null,
+        "segments": [
+          {
+            "arabe": "يلاه",
+            "latin": "yallah",
+            "mot_id": "a1-13-yallah",
+            "nature": "expression",
+            "glose": "allons-y, allez",
+            "francais_indices": [
+              0
+            ]
+          },
+          {
+            "arabe": "ولكن",
+            "latin": "walakin",
+            "mot_id": "a1-02-walakin",
+            "nature": "connecteur",
+            "glose": "mais",
+            "francais_indices": [
+              1
+            ]
+          },
+          {
+            "arabe": "بشوية",
+            "latin": "bchwiya",
+            "mot_id": "a1-05-bchwiya",
+            "nature": "adverbe",
+            "glose": "doucement",
+            "francais_indices": [
+              2
+            ]
+          },
+          {
+            "arabe": "على",
+            "latin": "3la",
+            "mot_id": "a1-05-3la",
+            "nature": "preposition",
+            "glose": "sur, à",
+            "francais_indices": [
+              3
+            ]
+          },
+          {
+            "arabe": "الرملة",
+            "latin": "rremla",
+            "mot_id": "b1-54-remla",
+            "nature": "nom",
+            "parties": [
+              {
+                "arabe": "ال",
+                "latin": "r",
+                "nature": "article",
+                "role": "article"
+              },
+              {
+                "arabe": "رملة",
+                "latin": "remla",
+                "role": "radical"
+              }
+            ],
+            "glose": "le sable",
+            "francais_indices": [
+              4,
+              5
+            ]
+          },
+          {
+            "arabe": "جديد",
+            "latin": "jdid",
+            "mot_id": "a1-07-jdid",
+            "nature": "adjectif",
+            "glose": "neuf, nouveau",
+            "francais_indices": [
+              6,
+              7,
+              8
+            ]
+          }
+        ]
+      },
+      "choix": [],
+      "fin": {
+        "type": "reussie",
+        "explication": "Rayan traverse la dune sur la pointe des pieds. Tu as dit ton avis avec ses mots, et gagné une promenade."
+      }
+    },
+    {
+      "id": "fin-froid",
+      "personnage": "Rayan",
+      "replique": {
+        "arabe": "واخا، أ جدي. بسلامة.",
+        "latin": "wa5a, a jeddi. bslama.",
+        "francais": "D’accord, grand-père. Au revoir.",
+        "audio": null,
+        "segments": [
+          {
+            "arabe": "واخا",
+            "latin": "wa5a",
+            "mot_id": "a1-03-wa5a",
+            "nature": "expression",
+            "glose": "d’accord",
+            "francais_indices": [
+              0,
+              1
+            ]
+          },
+          {
+            "arabe": "أ",
+            "latin": "a",
+            "mot_id": null,
+            "nature": "expression",
+            "glose": "ô, pour appeler",
+            "francais_indices": [
+              2
+            ]
+          },
+          {
+            "arabe": "جدي",
+            "latin": "jeddi",
+            "mot_id": "a1-02-jeddi",
+            "nature": "nom",
+            "parties": [
+              {
+                "arabe": "جد",
+                "latin": "jedd",
+                "role": "radical"
+              },
+              {
+                "arabe": "ي",
+                "latin": "i",
+                "nature": "pronom",
+                "role": "pronom"
+              }
+            ],
+            "glose": "mon grand-père",
+            "francais_indices": [
+              2
+            ]
+          },
+          {
+            "arabe": "بسلامة",
+            "latin": "bslama",
+            "mot_id": "a1-01-bslama",
+            "nature": "expression",
+            "glose": "au revoir",
+            "francais_indices": [
+              3,
+              4
+            ]
+          }
+        ]
+      },
+      "choix": [],
+      "fin": {
+        "type": "maladroite",
+        "explication": "Te voilà grand-père en une phrase. La prochaine fois, commence par jani, puis dis le reste avec le sourire."
+      }
+    }
+  ],
+  "source": {
+    "type": "modele",
+    "ref": null
+  },
+  "doute": null,
+  "review_status": "a_relire"
+}

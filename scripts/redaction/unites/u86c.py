@@ -1,0 +1,105 @@
+from u86b import *
+F=u.fiche
+F('je-croyais',["S7ab liya… veut dire « je croyais que… », et c’était faux. On entend aussi 7sab liya et kan kay7sab liya.","C’est la fin qui dit la personne : S7ab liya, « je » ; S7ab lik, « tu » ; S7ab lih, « il » ; S7ab liha, « elle ».","L’idée fausse suit tout de suite, sans « que ». Puis sa3a ou walakin annonce la vérité."],
+ "S7ab_liya nta ji3an. || Je croyais que| tu| avais faim.",
+ "En français, « je croyais » peut être vrai ou faux. En darija, S7ab liya dit presque toujours que l’on s’est trompé. Pour un avis sérieux, garde kanDenn.",[
+ "S7ab_liya nta ji3an. || Je croyais que| tu| avais faim.",
+ "S7ab_liya mchiti. || Je croyais que| tu étais parti.",
+ "S7ab_liya lyoum l7edd. || Je croyais qu’| aujourd’hui, c’était| dimanche.",
+ "S7ab_lih ana meghribi. || Il croyait que| j’étais| marocain.",
+ "S7ab_lina lbab mesdoud. sa3a{en_fait#connecteur-}, kan meftou7! || Nous croyions que| la porte| était fermée.| En fait,| elle était| ouverte !",
+ "S7ab_liha kanDe7kou 3liha. || Elle croyait que| nous nous moquions| d’elle.",
+ "S7ab_liya l7wayej r5aS. sa3a{en_fait#connecteur-}, ghalyin bezzaf! || Je croyais que| les vêtements| étaient bon marché.| En fait,|5 ils sont très|4 chers !",
+ "wach S7ab_lik ana lmoudir? || Est-ce que| tu croyais que| j’étais| le directeur ?",
+ "S7ab_lihoum bghina nmchiw. || Ils croyaient que| nous voulions| partir.",
+ "S7ab_liya had TTebSil dyalek. || Je croyais que| cette| assiette| était à toi.",
+ "S7ab_liya salina, walakin hadi ghir lbdaya. || Je croyais que| nous avions fini,| mais| c’est| seulement| le début.",
+ "kanDenn belli 3endek l7e99. || Je pense| que| tu as| raison."],
+ "ana S7ab mchiti. || Je| croyais que| tu étais parti.".replace("ana S7ab mchiti","ana S7ab{(forme_fausse)#verbe-=سحاب} mchiti"),"C’est la fin qui porte la personne : S7ab liya mchiti.",
+ "Dis-le avec un sourire : S7ab liya reconnaît ton erreur, et l’autre n’a plus à se défendre.",[
+ ('affixe',"ana S7ab mchiti","Il manque liya : S7ab liya mchiti."),
+ ('personne',"S7ab liya, pour « il croyait »","« Il » : S7ab lih."),
+ ('vocabulaire',"S7ab liya, pour un avis sérieux","Si tu le penses encore : kanDenn belli…")])
+F('corriger-sens',["Pour dire qu’on t’a mal compris : fhemtini ghalaT. Avec ghir devant, c’est plus doux.","Écarte d’abord la mauvaise idée, puis donne la bonne : ma 9Sedtch…, 9Sedt…. Ou bien : machi hadchi lli 9Sedt.","Propose ensuite d’éclaircir : 5ellini nweDDe7 lik."],
+ "machi hadchi lli 9Sedt. || Ce n’est pas| ce| que| je voulais dire.",
+ "« Vouloir dire » est un seul verbe en darija : 9Sed. Ne traduis pas mot à mot avec bghit ngoul, qui annonce plutôt ce que tu vas dire.",[
+ "machi hadchi lli 9Sedt. || Ce n’est pas| ce| que| je voulais dire.",
+ "ghir fhemtini_ghalaT. || C’est juste que| tu m’as mal compris.",
+ "5ellini nweDDe7 lik. || Laisse-moi|1 clarifier les choses|2 pour toi.",
+ "lla, 9Sedt lberrad, machi l7ajja! || Non,| je parlais de| la théière,| pas de| l’Hajja !",
+ "ma_9Sedtch nD7ek 3lik. || Je ne voulais pas| me moquer| de toi.",
+ "chnou 9Sedti b had lkelma? || Que| voulais-tu dire| par| ce| mot ?",
+ "sme7_liya, ma_kountch 9aSed. || Pardon,| je ne l’ai pas| fait exprès.",
+ "hadchi ghir mouchkil dyal llougha. ||0,1 C’est juste| un problème| de| langue.",
+ "l5aTa2 dyali, machi dyalek. ||1 C’est ma|0 faute,| pas| la tienne.",
+ "wa9ila fhemtek_ghalaT. 3awed liya, 3afak. || Je crois que| je t’ai mal compris.| Répète|3 -moi ça,| s’il te plaît.".replace("|3 -moi ça","|3 pour moi"),
+ "ma_ta5oudch_hadchi_b_Tari9a_ghalaT. || Ne le prends pas mal.",
+ "daba koulchi waDe7! || Maintenant,| tout| est clair !"],
+ "ana machi 9Sedt hadchi. || Je| n’ai pas| voulu dire| ça.","Un verbe se nie avec ma… ch : ma 9Sedtch hadchi.",
+ "Devant un nom ou hadchi, machi est juste : machi hadchi lli 9Sedt. C’est devant le verbe qu’il faut ma… ch.",[
+ ('negation',"ana machi 9Sedt","Devant un verbe : ma 9Sedtch."),
+ ('personne',"fhemti ghalaT, pour « tu m’as mal compris »","Il manque -ni, « me » : fhemtini ghalaT."),
+ ('vocabulaire',"bel3ani, pour « par erreur »","bel3ani veut dire « exprès ». Par erreur : b lghalaT.")])
+F('quand-on-dit',["Pour expliquer une phrase : melli kaygoulou…, « quand on dit… », puis kay9eSdou…, « on veut dire… ».","Pour expliquer un geste ou une habitude : hadchi kay3ni…, ou ya3ni…. Pour comparer : 3endna…, « chez nous », 3endkoum…, « chez vous ».","Ajoute ghaliban ou be3D lmerrat : une habitude n’est pas une loi, et personne ne parle pour tout un pays."],
+ "3endna, hadchi Tabi3i. || Chez nous,| c’est| normal.",
+ "Le français dit « on ». La darija dit « ils », avec kaygoulou et kay9eSdou, ou « nous », avec 3endna.",[
+ "3endna, hadchi Tabi3i. || Chez nous,| c’est| normal.",
+ "melli kaygoulou « nchallah », be3D_lmerrat kay9eSdou « yemken ». || Quand| on dit| « nchallah »,| parfois,| on veut dire| « peut-être ».",
+ "3endkoum, chnou kat3ni had l2ichara? || Chez vous,| que| signifie| ce| geste ?",
+ "3endna, lbousa ghir salam. || Chez nous,| la bise,| c’est juste| un bonjour.",
+ "ghaliban, TTebSil l5awi kay3ni « zid liya ». || Le plus souvent,| l’assiette| vide| signifie|4,5 « ressers-moi ».",
+ "yeddou 3la 9elbou, ya3ni « choukran ». || Sa main| sur| son cœur,| c’est-à-dire| « merci ».",
+ "3endna, kan7eyydou SSebbaT 9eddam lbab. || Chez nous,| nous enlevons| les chaussures| devant| la porte.",
+ "koul blad w l3ada dyalha. || Chaque| pays| a|4 ses|3 habitudes.",
+ "machi koulchi b7al b7al. || Tout le monde|0 n’est pas| pareil.".replace("|| Tout le monde|0 n’est pas| pareil","||1 Tout le monde|0 n’est pas|2,3 pareil"),
+ "melli galt « lla », kanet 7echmana. || Quand| elle a dit| « non »,| elle était| gênée.",
+ "f fransa, hadi choufa 3adiya. || En| France,| c’est| un regard| ordinaire.",
+ "chnou kay3ni hadchi 3endkoum? || Que| signifie| cela| chez vous ?"],
+ "chnou kay9Sedou? || Que| veulent-ils dire ?","Devant -ou, la voyelle change de place : kay9eSdou.",
+ "La question est souvent plus utile que l’explication : chnou kay3ni hadchi 3endkoum? Les gens aiment raconter leurs habitudes.",[
+ ('radical',"kay9Sedou","La voyelle passe après le 9 : kay9eSdou."),
+ ('vocabulaire',"koul lmgharba…, tous les Marocains…","Nuance : ghaliban, be3D lmerrat."),
+ ('personne',"3endna, pour « chez vous »","« Chez vous » : 3endkoum.")])
+u.dialogue("Le bol sans fond","Merzouga, un soir de janvier. Lucas, un ami français de Sara, dîne pour la première fois chez Hammou. L’Hajja a préparé une harira. Lucas veut être très poli. L’Hajja aussi.",[
+ "l’Hajja : mer7ba_bik, a weldi! gles, gles! || Bienvenue,|1,2 mon fils !| Assieds-toi,| assieds-toi !",
+ "Lucas : salam! chnou hadchi? ri7a zwina! || Bonjour !| Qu’est-ce que| c’est ?|4 Quelle bonne|3 odeur !",
+ "l’Hajja : hadi 7rira. koul{mange@a1-04-kla}, koul{mange@a1-04-kla}! || C’est| de la harira.| Mange,| mange !",
+ "Sara : a louka! hadi zzlafa rrab3a! mazal ji3an? ||0,1 Lucas !| C’est|4 ton quatrième|3 bol !| Tu as encore| faim ?",
+ "Lucas : lla! ana 3amer 7tta l hna! || Non !| Je| suis plein| jusqu’|4,5 ici !",
+ "Sara : iwa 3lach katkemmel? || Alors| pourquoi| tu finis ?",
+ "Lucas : 3endna, TTebSil l5awi 7tiram! || Chez nous,| l’assiette| vide,| c’est du respect !",
+ "Sara : w hna, ghaliban, kay3ni « zid liya »! || Et| ici,| le plus souvent,| ça veut dire|4,5 « ressers-moi » !",
+ "l’Hajja : meskin, mazal ji3an! hak, a weldi! || Le pauvre,| il a encore| faim !| Tiens,|4,5 mon fils !",
+ "Lucas : lla, lla, choukran! || Non,| non,| merci !",
+ "l’Hajja : 7left_3lik! koul{mange@a1-04-kla}! || J’insiste !| Mange !",
+ "Hammou : malkoum? 3lach louka Sfer? || Qu’avez-vous ?| Pourquoi| Lucas| est-il jaune ?",
+ "Sara : a l7ajja, fhemtih_ghalaT. houwa chb3an! ||0,1 Hajja,| tu l’as mal compris.| Il| n’a plus faim !",
+ "l’Hajja : chb3an? S7ab_liya ji3an! || Plus faim ?| Je croyais qu’| il avait faim !",
+ "Lucas : w ana S7ab_liya 5aSSni nkemmel koulchi! || Et| moi,| je croyais que| je devais| finir| tout !".replace("| finir| tout !","|5 tout|4 finir !"),
+ "l’Hajja : lla, a weldi! 5elli chwiya, w goul « l7emdoullah ». || Non,|1,2 mon fils !| Laisses-en| un peu,| et| dis| « l7emdoullah ».",
+ "Lucas : l7emdoullah! l7emdoullah! l7emdoullah! || Dieu merci !| Dieu merci !| Dieu merci !",
+ "Hammou : fhemna! ma_yb9ach_fik_l7al, a mmi. || On a compris !| Ne sois pas vexée,|2,3 maman.",
+ "l’Hajja : lla, hadchi louTf mennou. kla reb3a bach nkoun fer7ana! || Non,| c’est| gentil| de sa part.| Il en a mangé| quatre| pour que| je sois| contente !",
+ "Hammou : daba, lmouhim: jibi TTajin! || Maintenant,| l’essentiel :| apporte| le tajine !",
+ "Lucas : TTajin? S7ab_liya salina! || Le tajine ?| Je croyais qu’| on avait fini !"],[
+ ("Pourquoi Lucas finit-il chaque bol ?",["Il a très faim","Chez lui, une assiette vide est une politesse","Il a parié avec Sara"],1,"3endna, TTebSil l5awi 7tiram!"),
+ ("Que comprend l’Hajja en voyant le bol vide ?",["Que Lucas a encore faim","Que Lucas n’aime pas la harira","Que Lucas veut partir"],0,"meskin, mazal ji3an!"),
+ ("Quel conseil l’Hajja donne-t-elle ?",["Manger plus vite","Refuser dès le début","Laisser un peu et dire l7emdoullah"],2,"5elli chwiya, w goul « l7emdoullah ».")])
+u.texte("Labas ?",[
+ "mark saken f fas. koul SSba7, l5ebbaz kaysewwlou: « labas? kidayra l3a2ila? w SSe77a? » || Marc| habite| à| Fès.| Chaque| matin,| le boulanger| lui demande :| « Ça va ?| Comment va| la famille ?| Et| la santé ? »",
+ "nhar_llewwel, mark jaweb 3la koulchi: rrekba, lkelb, w mouchkil dyal lwifi. || Le premier jour,| Marc| a répondu| à| tout :| le genou,| le chien| et| un problème| de| wifi.",
+ "mourah, 3echra d_nnas kaytsennaw l5oubz. || Derrière lui,| dix| personnes| attendaient| le pain.",
+ "men_be3d, jarou weDDe7 lih: « hadi t7iya, machi sou2al. goul ghir: labas, l7emdoullah. » || Ensuite,| son voisin| a clarifié les choses|3 pour lui :| « C’est| une salutation,| pas| une question.| Dis| seulement :| ça va,| Dieu merci. »",
+ "nhar_ttani, l5ebbaz sewwlou: « labas? » mark gal: « labas, l7emdoullah! » || Le deuxième jour,| le boulanger| lui a demandé :| « Ça va ? »| Marc| a dit :| « Ça va,| Dieu merci ! »",
+ "l5ebbaz chaf fih choufa ghriba: « w rrekba? w lkelb? S7ab_liya 7na S7ab! » || Le boulanger|1,2 l’a regardé|3 d’un air| étrange :| « Et| le genou ?| Et| le chien ?| Je croyais que| nous étions| amis ! »"],[
+ ("Que fait Marc le premier jour ?",["Il répond à tout, en détail","Il ne répond pas","Il change de boulangerie"],0,"mark jaweb 3la koulchi"),
+ ("Comment le voisin explique-t-il « labas? » ?",["C’est une vraie question","C’est une salutation","C’est une plaisanterie"],1,"hadi t7iya, machi sou2al."),
+ ("Pourquoi le boulanger est-il déçu à la fin ?",["Marc a oublié de payer","Marc parle trop","Il voulait vraiment des nouvelles"],2,"w rrekba? w lkelb?")])
+u.situation("La théière","Tu bois le thé chez l’Hajja. Pour être aimable, tu as dit que sa théière était belle. Elle se lève, l’essuie et te la tend.","L’Hajja",[
+ ('debut',"3ejbek lberrad? 5oudou, a weldi! dyalek! || La théière|0 te plaît ?| Prends-la,|3,4 mon fils !| Elle est à toi !".replace("|| La théière|0 te plaît","||1 La théière|0 te plaît"),[("lla, a l7ajja! fhemtini_ghalaT: 9Sedt ghir belli zwin. || Non,|1,2 Hajja !| Tu m’as mal compris :| je voulais| juste| dire qu’| elle est belle.",'explique'),("choukran! w zzerbiya, 7tta hiya zwina! || Merci !| Et| le tapis,| lui aussi|5 est beau !".replace("| lui aussi|5 est beau","|3,4 lui aussi|5 est beau"),'fache')],None),
+ ('fache',"zzerbiya? w ddar, bghitiha 7tta hiya? || Le tapis ?| Et| la maison,| tu la veux|4,5 aussi ?",[("sme7i_liya! hadchi ghir b_lghalaT. ma_bghit walou! || Pardon !| C’était| juste| par erreur.|4 Je ne veux|5 rien !",'explique'),("iyeh, ila moumkin. || Oui,| si| c’est possible.",'fin-froid')],None),
+ ('explique',"fhemt! walakin 7left_3lik: 5oud chi_7aja! || J’ai compris !| Mais| j’insiste :| prends| quelque chose !",[("wa5a: kas dyal atay, w ana fer7an! || D’accord :| un verre| de| thé,| et| je| suis content !",'fin-ami'),("choukran, hadchi louTf mennek. ghir lweSfa dyal atay! || Merci,| c’est| gentil| de ta part.| Juste| la recette| du| thé !",'fin-ami')],None),
+ ('fin-ami',"ghir hadchi? mer7ba! nta daba weldi! || C’est| tout ?| Avec plaisir !| Tu es| maintenant| mon fils !".replace("|| C’est| tout ?","||0 Juste|1 ça ?"),[],('reussie',"Personne n’est vexé, la théière reste chez elle, et toi, tu reviendras.")),
+ ('fin-froid',"ya_laTif! || Oh là là !",[],('maladroite',"Elle offrait par politesse, et attendait un refus tout aussi poli. La prochaine fois, refuse en souriant, puis remercie."))])
+u.unite([('Lucas',"ami français de Sara, trop poli"),('L’Hajja',"trop polie, elle aussi"),('Hammou',"son fils, arrive avec le tajine"),('Sara',"l’apprenante, explique l’un à l’autre")],"Deux politesses qui se croisent",
+ "Beaucoup de malentendus viennent de deux personnes polies qui ne suivent pas la même règle. À table, l’hôte insiste souvent, et refuser une fois ne suffit pas toujours : on remercie, la main sur le cœur, et on dit l7emdoullah ou chbe3t, « je n’ai plus faim ». Un compliment sur un objet peut amener l’hôte à te l’offrir : c’est un geste, pas forcément un cadeau à emporter. « Labas ? » est d’abord un salut, et nchallah peut vouloir dire « oui », « j’espère » ou « on verra ». Tout cela change selon les familles, les villes et les âges. Dans le doute, demande : « chnou kay3ni hadchi 3endkoum? »")
