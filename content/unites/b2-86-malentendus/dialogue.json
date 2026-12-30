@@ -212,9 +212,9 @@
         {
           "arabe": "كل",
           "latin": "koul",
-          "mot_id": null,
-          "nature": "adjectif",
-          "glose": "mange@a1-04-kla",
+          "mot_id": "a1-04-kla",
+          "nature": "verbe",
+          "glose": "mange",
           "francais_indices": [
             5
           ]
@@ -222,9 +222,9 @@
         {
           "arabe": "كل",
           "latin": "koul",
-          "mot_id": null,
-          "nature": "adjectif",
-          "glose": "mange@a1-04-kla",
+          "mot_id": "a1-04-kla",
+          "nature": "verbe",
+          "glose": "mange",
           "francais_indices": [
             6
           ]
@@ -381,9 +381,9 @@
         {
           "arabe": "حتى",
           "latin": "7tta",
-          "mot_id": "a1-03-7tta",
-          "nature": "adverbe",
-          "glose": "aussi",
+          "mot_id": null,
+          "nature": "preposition",
+          "glose": "jusqu’à",
           "francais_indices": [
             4
           ]
@@ -474,21 +474,23 @@
         {
           "arabe": "عندنا",
           "latin": "3endna",
-          "mot_id": "a1-02-3endi",
-          "nature": "expression",
+          "mot_id": "a2-25-3endna",
+          "nature": "preposition",
           "parties": [
             {
-              "arabe": "عند",
               "latin": "3end",
-              "role": "radical"
+              "arabe": "عند",
+              "role": "preposition",
+              "nature": "preposition"
             },
             {
-              "arabe": "نا",
               "latin": "na",
-              "role": "pronom"
+              "arabe": "نا",
+              "role": "pronom",
+              "nature": "pronom"
             }
           ],
-          "glose": "nous avons",
+          "glose": "chez nous",
           "francais_indices": [
             0,
             1
@@ -551,8 +553,8 @@
       "personnage": "Lucas"
     },
     {
-      "arabe": "و هنا، غالبا، كيعني « زيد ليا »!",
-      "latin": "w hna, ghaliban, kay3ni « zid liya »!",
+      "arabe": "و هنا، غالبا، كيعني « زيدني »!",
+      "latin": "w hna, ghaliban, kay3ni « zidni »!",
       "francais": "Et ici, le plus souvent, ça veut dire « ressers-moi » !",
       "audio": null,
       "segments": [
@@ -581,7 +583,7 @@
           "latin": "ghaliban",
           "mot_id": "b1-40-ghaliban",
           "nature": "adverbe",
-          "glose": "probablement",
+          "glose": "le plus souvent",
           "francais_indices": [
             2,
             3,
@@ -613,35 +615,24 @@
           ]
         },
         {
-          "arabe": "زيد",
-          "latin": "zid",
+          "arabe": "زيدني",
+          "latin": "zidni",
           "mot_id": "a2-17-zid",
           "nature": "verbe",
-          "glose": "ajoute",
-          "francais_indices": [
-            8
-          ]
-        },
-        {
-          "arabe": "ليا",
-          "latin": "liya",
-          "mot_id": "a1-14-liya",
-          "nature": "preposition",
           "parties": [
             {
-              "arabe": "ل",
-              "latin": "l",
-              "nature": "preposition",
-              "role": "preposition"
+              "arabe": "زيد",
+              "latin": "zid",
+              "role": "radical"
             },
             {
-              "arabe": "يا",
-              "latin": "iya",
+              "arabe": "ني",
+              "latin": "ni",
               "nature": "pronom",
               "role": "pronom"
             }
           ],
-          "glose": "à moi, me",
+          "glose": "donne-moi encore",
           "francais_indices": [
             8
           ]
@@ -816,9 +807,9 @@
         {
           "arabe": "كل",
           "latin": "koul",
-          "mot_id": null,
-          "nature": "adjectif",
-          "glose": "mange@a1-04-kla",
+          "mot_id": "a1-04-kla",
+          "nature": "verbe",
+          "glose": "mange",
           "francais_indices": [
             2
           ]
@@ -997,7 +988,7 @@
     },
     {
       "arabe": "شبعان؟ سحاب ليا جيعان!",
-      "latin": "chb3an? S7ab liya ji3an!",
+      "latin": "chb3an? s7ab liya ji3an!",
       "francais": "Plus faim ? Je croyais qu’il avait faim !",
       "audio": null,
       "segments": [
@@ -1014,7 +1005,7 @@
         },
         {
           "arabe": "سحاب ليا",
-          "latin": "S7ab liya",
+          "latin": "s7ab liya",
           "mot_id": "b2-86-s7ab-liya",
           "nature": "expression",
           "glose": "je croyais (à tort)",
@@ -1048,7 +1039,7 @@
     },
     {
       "arabe": "و أنا سحاب ليا خاصّني نكمّل كولشي!",
-      "latin": "w ana S7ab liya 5aSSni nkemmel koulchi!",
+      "latin": "w ana s7ab liya 5aSSni nkemmel koulchi!",
       "francais": "Et moi, je croyais que je devais tout finir !",
       "audio": null,
       "segments": [
@@ -1074,7 +1065,7 @@
         },
         {
           "arabe": "سحاب ليا",
-          "latin": "S7ab liya",
+          "latin": "s7ab liya",
           "mot_id": "b2-86-s7ab-liya",
           "nature": "expression",
           "glose": "je croyais (à tort)",
@@ -1373,9 +1364,9 @@
       "personnage": "Hammou"
     },
     {
-      "arabe": "لا، هادشي لطف منّو. كلا ربعة باش نكون فرحانة!",
-      "latin": "lla, hadchi louTf mennou. kla reb3a bach nkoun fer7ana!",
-      "francais": "Non, c’est gentil de sa part. Il en a mangé quatre pour que je sois contente !",
+      "arabe": "لا، هو ضريف! كلا ربعة باش نكون فرحانة!",
+      "latin": "lla, houwa Drif! kla reb3a bach nkoun fer7ana!",
+      "francais": "Non, il est gentil ! Il en a mangé quatre pour que je sois contente !",
       "audio": null,
       "segments": [
         {
@@ -1389,49 +1380,24 @@
           ]
         },
         {
-          "arabe": "هادشي",
-          "latin": "hadchi",
-          "mot_id": "a1-04-hadchi",
+          "arabe": "هو",
+          "latin": "houwa",
+          "mot_id": "a1-01-houwa",
           "nature": "pronom",
-          "glose": "ça, tout ça",
+          "glose": "lui, il",
           "francais_indices": [
             1,
             2
           ]
         },
         {
-          "arabe": "لطف",
-          "latin": "louTf",
-          "mot_id": "b2-86-loutf",
-          "nature": "nom",
-          "glose": "de la gentillesse",
+          "arabe": "ضريف",
+          "latin": "Drif",
+          "mot_id": "b1-37-drif",
+          "nature": "adjectif",
+          "glose": "gentil",
           "francais_indices": [
             3
-          ]
-        },
-        {
-          "arabe": "منّو",
-          "latin": "mennou",
-          "mot_id": "a1-01-men",
-          "nature": "preposition",
-          "parties": [
-            {
-              "arabe": "منّ",
-              "latin": "menn",
-              "role": "radical"
-            },
-            {
-              "arabe": "و",
-              "latin": "ou",
-              "nature": "pronom",
-              "role": "pronom"
-            }
-          ],
-          "glose": "de lui, en",
-          "francais_indices": [
-            4,
-            5,
-            6
           ]
         },
         {
@@ -1441,10 +1407,10 @@
           "nature": "verbe",
           "glose": "il a mangé",
           "francais_indices": [
-            7,
-            8,
-            9,
-            10
+            4,
+            5,
+            6,
+            7
           ]
         },
         {
@@ -1454,7 +1420,7 @@
           "nature": "nombre",
           "glose": "quatre",
           "francais_indices": [
-            11
+            8
           ]
         },
         {
@@ -1464,8 +1430,8 @@
           "nature": "connecteur",
           "glose": "pour, afin de",
           "francais_indices": [
-            12,
-            13
+            9,
+            10
           ]
         },
         {
@@ -1475,8 +1441,8 @@
           "nature": "verbe",
           "glose": "être, forme courte, avec « je »",
           "francais_indices": [
-            14,
-            15
+            11,
+            12
           ]
         },
         {
@@ -1498,7 +1464,7 @@
           ],
           "glose": "contente",
           "francais_indices": [
-            16
+            13
           ]
         }
       ],
@@ -1541,22 +1507,9 @@
         {
           "arabe": "جيبي",
           "latin": "jibi",
-          "mot_id": "a2-35-jib",
-          "nature": "nom",
-          "parties": [
-            {
-              "arabe": "جيب",
-              "latin": "jib",
-              "role": "radical"
-            },
-            {
-              "arabe": "ي",
-              "latin": "i",
-              "nature": "pronom",
-              "role": "pronom"
-            }
-          ],
-          "glose": "ma poche",
+          "mot_id": "a2-17-jab",
+          "nature": "verbe",
+          "glose": "apporte, à une femme",
           "francais_indices": [
             3
           ]
@@ -1596,7 +1549,7 @@
     },
     {
       "arabe": "الطاجين؟ سحاب ليا سالينا!",
-      "latin": "TTajin? S7ab liya salina!",
+      "latin": "TTajin? s7ab liya salina!",
       "francais": "Le tajine ? Je croyais qu’on avait fini !",
       "audio": null,
       "segments": [
@@ -1625,7 +1578,7 @@
         },
         {
           "arabe": "سحاب ليا",
-          "latin": "S7ab liya",
+          "latin": "s7ab liya",
           "mot_id": "b2-86-s7ab-liya",
           "nature": "expression",
           "glose": "je croyais (à tort)",

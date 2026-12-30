@@ -63,7 +63,7 @@ u.lecon(4,"Carte ou espèces ?","payer, changer de l’argent et parler de ma pa
 E(5,'qcm',C,'kanjme3-lflous','vocabulaire',"kanjme3 lflous : mot à mot « je ramasse l’argent ».",p="kanjme3_lflous bach nsafer. || J’économise| pour| voyager.",c=["Je dépense tout en voyage.","J’ai besoin d’argent pour voyager.","J’économise pour voyager."],b=2)
 E(5,'trou',"Compléter : partageons",'n9esmou','personne',"yallah, puis la forme de « nous » : n9esmou.",p="yallah n9esmou l7sab! || Allez,| partageons| l’addition !",s=1,d=['9semna','n7seb'])
 E(5,'transformation',"Passer à « il ne reste plus »",'n:reste','negation',"ba9i devient ma b9ach.",p="ba9i_3endna lkach. || Il nous reste| des espèces.",r=["ma_b9ach 3endna lkach. || 0,1Nous n’avons plus| d’espèces."])
-E(5,'ordre',O,'n:reste','ordre',"ila introduit la condition. jme3, à un homme : « mets de côté ».",p="ila ba9i_3endek lflous, jme3{mets_de_côté@kanjme3-lflous} chwiya. || S’|il te reste| de l’argent,|3 mets-en |4un peu |3de côté.",o=[[3,4,0,1,2]])
+E(5,'ordre',O,'n:reste','ordre',"ila introduit la condition. jme3, à un homme : « mets de côté ».",p="ila ba9i_3endek lflous, jme3{mets_de_côté} chwiya. || S’|il te reste| de l’argent,|3 mets-en |4un peu |3de côté.",o=[[3,4,0,1,2]])
 E(5,'trou',"Compléter : la dette",'din','vocabulaire',"ddin : l’argent que l’on doit.",p="mazal ma_5elleSch ddin. || 0,1Il n’a pas encore payé| la dette.",s=2,d=['ttaman','SSerf'])
 E(5,'association',"Relier chaque mot à son sens",'fa9ir kantberre3 din n9esmou kanjme3-lflous','vocabulaire',"kantberre3 b lflous : tu donnes de l’argent à ceux qui en ont besoin.",a=[('fa9ir','pauvre'),('kantberre3','je fais un don'),('din','dette'),('n9esmou','partager (avec « nous »)'),('kanjme3-lflous','j’économise, je mets de l’argent de côté')])
 E(5,'conjugaison',"Conjuguer « rendre » au futur, avec « nous »",'redd/futur','personne',"« Nous » : ghadi nreddou.",v=('redd','futur','1p','affirmatif'),p="ghadi_nreddou lkridi had l3am. || Nous allons rembourser| le crédit| cette| année.")
@@ -148,11 +148,11 @@ for r,t in [
 (2462,"kayswa 3echrin derhem l ssa3a. || Ça coûte| vingt| dirhams|3,4 de l’heure."),
 (2330,"fin n9der nSerref ddoular? || Où| puis-je| changer| des dollars ?"),
 (8114,"houwa fa9ir. || Il| est pauvre."),
-(12529,"n9der n5elleS b lkarTa{la_carte@lakart-bounkir}? || Je peux| payer| par| carte ?"),
+(12529,"n9der n5elleS b lkarTa{la_carte}? || Je peux| payer| par| carte ?"),
 (1272,"wach kat9bel lakart_bounkir? || Est-ce que| tu acceptes| la carte bancaire ?"),
 (1293,"sme7 lina, ma_kan9eblouch lakart_bounkir. || 0Excuse|1-nous,| nous n’acceptons pas| la carte bancaire."),
 (2353,"wach kat9eblou ddoular? || Est-ce que| vous acceptez| les dollars ?"),
-(12536,"wach n9der n9essem ttaman, neSS n5ellSouh b lkarTa{la_carte@lakart-bounkir} w neSS la5our kach? || Est-ce que| je peux| partager| le prix :| la moitié| payée| par| carte,| et|10 l’autre |9moitié|11 en espèces ?"),
+(12536,"wach n9der n9essem ttaman, neSS n5ellSouh b lkarTa{la_carte} w neSS la5our kach? || Est-ce que| je peux| partager| le prix :| la moitié| payée| par| carte,| et|10 l’autre |9moitié|11 en espèces ?"),
 (7434,"wach dayrin ta5fiD? || Est-ce que| vous faites| une remise ?"),
 (2534,"3afak 7seb liya hadchi. || S’il te plaît,|1 compte|2-moi| ça."),
 (1297,"kay7esbou mitayn w settin derhem l nnhar. || Ils comptent| deux cent|2,3 soixante| dirhams|5,6 par jour."),

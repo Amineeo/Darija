@@ -5,7 +5,7 @@
     {
       "arabe": "جدّات ريان جاها ميساج: « أ جدّة، الماكلة ديالك كتحمّق! أنا مبلي بيها! »",
       "latin": "jeddat rayan jaha misaj: « a jedda, lmakla dyalek kat7emme9! ana mebli biha! »",
-      "francais": "La grand-mère de Rayan a reçu un message : « Mamie, ta cuisine est à tomber ! Je suis accro à elle ! »",
+      "francais": "La grand-mère de Rayan a reçu un message : « Mamie, ta cuisine est à tomber ! J’en suis accro ! »",
       "audio": null,
       "segments": [
         {
@@ -149,7 +149,8 @@
           "glose": "moi, je",
           "francais_indices": [
             14,
-            15
+            15,
+            16
           ]
         },
         {
@@ -159,7 +160,7 @@
           "nature": "adjectif",
           "glose": "accro",
           "francais_indices": [
-            16
+            17
           ]
         },
         {
@@ -169,8 +170,9 @@
           "nature": "preposition",
           "glose": "avec elle",
           "francais_indices": [
-            17,
-            18
+            14,
+            15,
+            16
           ]
         }
       ],
@@ -488,17 +490,30 @@
       "review_status": "a_relire"
     },
     {
-      "arabe": "جدّة بكات: « ضرب شي واحد! و شكون هادي، المسطّية؟ »",
-      "latin": "jedda bkat: « Dreb chi wa7ed! w chkoun hadi, lmseTTiya? »",
-      "francais": "La grand-mère a pleuré : « Il a frappé quelqu’un ! Et qui est-ce, la folle ? »",
+      "arabe": "جدّاتو بكات: « ضرب شي واحد! و شكون هادي، المسطّية؟ »",
+      "latin": "jeddatou bkat: « Dreb chi wa7ed! w chkoun hadi, lmseTTiya? »",
+      "francais": "Sa grand-mère a pleuré : « Il a frappé quelqu’un ! Et qui est-ce, la folle ? »",
       "audio": null,
       "segments": [
         {
-          "arabe": "جدّة",
-          "latin": "jedda",
-          "mot_id": "b1-37-jedda",
+          "arabe": "جدّاتو",
+          "latin": "jeddatou",
+          "mot_id": null,
           "nature": "nom",
-          "glose": "grand-mère",
+          "parties": [
+            {
+              "arabe": "جدّات",
+              "latin": "jeddat",
+              "role": "radical"
+            },
+            {
+              "arabe": "و",
+              "latin": "ou",
+              "nature": "pronom",
+              "role": "pronom"
+            }
+          ],
+          "glose": "sa grand-mère",
           "francais_indices": [
             0,
             1
@@ -836,7 +851,7 @@
       "review_status": "a_relire"
     },
     {
-      "arabe": "جدّاتو ڭالت ليه: « زڭا، أ صاط، و كل! »",
+      "arabe": "جدّاتو ڭالت ليه: « زڭا، أ سات، و كل! »",
       "latin": "jeddatou galt lih: « zga, a sat, w koul! »",
       "francais": "Sa grand-mère lui a dit : « Calme-toi, mon pote, et mange ! »",
       "audio": null,
@@ -925,7 +940,7 @@
           ]
         },
         {
-          "arabe": "صاط",
+          "arabe": "سات",
           "latin": "sat",
           "mot_id": "b2-85-sat",
           "nature": "nom",
@@ -948,9 +963,9 @@
         {
           "arabe": "كل",
           "latin": "koul",
-          "mot_id": null,
-          "nature": "adjectif",
-          "glose": "mange@a1-04-kla",
+          "mot_id": "a1-04-kla",
+          "nature": "verbe",
+          "glose": "mange",
           "francais_indices": [
             9
           ]

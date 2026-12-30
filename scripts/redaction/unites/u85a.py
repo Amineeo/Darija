@@ -1,20 +1,20 @@
 from comp import *
 u=Unite('b2-85-jeunes',('b2-85',)); u.theme='conversation'
 u.defs('''
-sat ; صاط ; nom ; sat ; - ; pote, mec
+sat ; سات ; nom ; sat ; - ; pote, mec
 bougous ; بوڭوس ; adjectif ; bougous ; - ; beau gosse
 mbougeS ; مبوڭص ; adjectif ; mbouges ; - ; stylé, classe
 mbougSa ; مبوڭصة ; adjectif ; mbouges ; - ; stylée, classe
 mbougSin ; مبوڭصين ; adjectif ; mbouges ; - ; stylés, classe
 lebsa ; لبسة ; nom ; lebsa ; - ; une tenue
 llebsa ; اللبسة ; nom ; lebsa ; l.ال.a+lebsa.لبسة.r ; la tenue
-lamoud ; لاموض ; nom ; lamoud ; - ; la mode
+lamoud ; لامود ; nom ; lamoud ; - ; la mode
 mebli ; مبلي ; adjectif ; mebli ; - ; accro
 mebliya ; مبلية ; adjectif ; mebli ; - ; accro, au féminin
 mseTTi ; مسطّي ; adjectif ; msetti ; - ; dingue, fou
 mseTTiya ; مسطّية ; adjectif ; msetti ; - ; dingue, folle
 lmseTTiya ; المسطّية ; adjectif ; msetti ; l.ال.a+mseTTiya.مسطّية.r ; la folle
-msaTya ; مساطية ; adjectif ; msetti ; - ; dingues, fous
+msaTya ; مساطية ; adjectif ; msetti ; - ; folle, de folie
 zga ; زڭا ; expression ; zga ; - ; calme-toi, arrête
 mberre3 ; مبرّع ; adjectif ; mberre3 ; - ; impeccable, super
 mberr3a ; مبرّعة ; adjectif ; mberre3 ; - ; impeccable, super, au féminin
@@ -57,6 +57,8 @@ kanDerbou ; كنضربو ; verbe ; b1-57-dreb ; - ; nous frappons ; avec tserkil
 nDerbou ; نضربو ; verbe ; b1-57-dreb ; - ; faire (un tour), jeter (un œil), avec « nous »
 nDreb ; نضرب ; verbe ; b1-57-dreb ; - ; faire (un tour), jeter (un œil), avec « je »
 nDrebou ; نضربو ; verbe ; - ; - ; (forme fausse)
+Dreb_Tlila ; ضرب طليلة ; expression ; b1-57-dreb ; - ; jette un coup d’œil
+ma_ttberhechch ; ما تتبرهشش ; verbe ; tberhech ; - ; ne fais pas l’idiot
 rayan ; ريان ; nom ; - ; - ; Rayan
 inas ; إيناس ; nom ; - ; - ; Inas
 hind ; هند ; nom ; - ; - ; Hind
@@ -64,11 +66,12 @@ ay5elli ; أيخلّي ; verbe ; b2-74-5ella ; - ; il fera que
 lbougous ; البوڭوس ; adjectif ; bougous ; - ; le beau gosse
 ma_mSa7binch ; ما مصاحبينش ; adjectif ; msa7eb ; - ; pas en couple
 ttserkila ; التسركيلة ; nom ; tserkila ; - ; le tour, la virée
-7amou ; حمّو ; nom ; - ; - ; Hammou
+7ammou ; حمّو ; nom ; - ; - ; Hammou
 sara ; سارة ; nom ; - ; - ; Sara
 De7k ; ضحك ; nom ; b1-51-de7k ; - ; de la rigolade
 chritih ; شريتيه ; verbe ; a1-04-chra ; chriti.شريتي.r+h.ه.o ; tu l’as acheté
 malkoum ; مالكم ; expression ; a1-09-malek ; mal.مال.r+koum.كم.o ; qu’avez-vous
+bach_njik_nichan ; باش نجيك نيشان ; expression ; - ; - ; pour te parler franchement
 llil_kamel ; الليل كامل ; expression ; - ; - ; toute la nuit
 m9eTTe3 ; مقطّع ; adjectif ; - ; - ; déchiré
 jibih ; جيبيه ; verbe ; a2-17-jab ; jibi.جيبي.r+h.ه.o ; apporte-le, à une femme
@@ -98,7 +101,7 @@ u.verbe('tserkel','tserkel','تسركل',['se balader, traîner'],T,quad('serkel
  "tserkelna f lmdina 7tta l llil. || Nous avons traîné| en| ville| jusqu’|4,5 au soir.",
  "kaytserkel bou7dou. || Il se balade| tout seul.",
  "fin tserkelti lbare7? || Où| as-tu traîné| hier ?",
- "drari kaytserklou 7da lb7er. || Les jeunes| se baladent| au bord de| la mer.",
+ "ddrari kaytserklou 7da lb7er. || Les jeunes| se baladent| au bord de| la mer.",
  "ma_kantserkelch f chchta. || Je ne me balade pas| sous| la pluie.",
  "ghadi ntserklou ghedda. ||0,1 Nous allons nous balader| demain.",
  "yallah ntserklou! || Allez,| on va se balader !"])
@@ -107,7 +110,7 @@ u.verbe('tberhech','tberhech','تبرهش',['faire l’idiot, faire le gamin'],T
  "baraka! ma_ttberhechch! || Ça suffit !| Ne fais pas l’idiot !",
  "tberhechna w D7ekna. || Nous avons fait les idiots| et| nous avons ri.",
  "3lach kattberhech f l9ism? || Pourquoi| fais-tu l’idiot| en| classe ?",
- "drari kaytberhchou llil_kamel. || Les gamins| font les idiots| toute la nuit.",
+ "ddrari kaytberhchou llil_kamel. || Les gamins| font les idiots| toute la nuit.",
  "3endou 5emsin 3am w mazal kaytberhech! || Il a| cinquante| ans| et| il fait| encore| l’idiot !".replace("| il fait| encore| l’idiot","|5 il fait|4 encore|5 l’idiot"),
  "tberhecht, sme7_liya. || J’ai fait l’idiot,| pardon.",
  "ma_ghadich ntberhech lyoum. ||0,1 Je ne vais pas faire l’idiot| aujourd’hui."])

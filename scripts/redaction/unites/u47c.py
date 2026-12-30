@@ -73,7 +73,7 @@ u.dialogue("De la neige à Marrakech","Au bureau, à Marrakech, un matin de gran
  "Adam : choufi nnas: koulhoum labsin nDaDer d chchemch! || Regarde| les gens :| tous| portent| des lunettes| de| soleil !",
  "Nadia : 3endek_l7e99! w chkoun ncher hadchi? || Tu as raison !| Et| qui| a publié| ça ?",
  "Adam : ma_3reftch. hadi ghir 2icha3a, bach yDe77kou nnas. || Je ne sais pas.| C’est| seulement| une rumeur,| pour| faire rire| les gens.",
- "Nadia : wili! ana charektha m3a koulchi{tout le monde@a1-07-koulchi#pronom}, 7tta{même@a1-03-7tta#adverbe} m3a lmoudira! || Oh là là !| Moi,| je l’ai partagée| avec| tout le monde,| même| avec| la directrice !",
+ "Nadia : wili! ana charektha m3a koulchi{tout le monde#pronom@a1-07-koulchi}, 7tta{même#adverbe@a1-03-7tta} m3a lmoudira! || Oh là là !| Moi,| je l’ai partagée| avec| tout le monde,| même| avec| la directrice !",
  "Adam : mse7iha daba! || Efface-la| maintenant !",
  "Nadia : fat_l7al. lmoudira 3ell9at 3liha. || C’est trop tard.| La directrice|3 l’|2a commentée.",
  "Adam : 5ewweftini! w chnou ketbat? || Tu m’as fait peur !| Et| qu’|a-t-elle écrit ?",

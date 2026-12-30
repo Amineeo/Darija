@@ -88,7 +88,7 @@ u.texte("Une heure de marche",[
  "ssi brahim mriD_b_ssekkar, w TTanSyou dyalou dima Tal3a. ||0,1 Si Brahim| est diabétique,| et|5 sa |4tension| est toujours| élevée.",
  "TTbib gal_lih yne99eS men l7elwa, w ytmechcha sa3a koul_nhar. || Le médecin| lui a dit| de réduire|3,4 les gâteaux,| et| de marcher| une heure| chaque jour.",
  "w gal_lih ma_yb9ach yekmi. || Et| il lui a dit| de ne plus| fumer.",
- "men_be3d{après#preposition} chher, ssi brahim rje3{il_est_retourné@a2-18-rje3} 3end TTbib. || Après| un mois,|2,3 Si Brahim| est retourné| chez| le médecin.",
+ "men_be3d{après#preposition} chher, ssi brahim rje3{il_est_retourné#verbe@a2-18-rje3} 3end TTbib. || Après| un mois,|2,3 Si Brahim| est retourné| chez| le médecin.",
  "D3af, w TTanSyou dyalou t7essnat. TTbib fre7 bezzaf. || Il avait maigri,| et|3 sa |2tension| s’était améliorée.| Le médecin| était|7 très |6content.",
  "« tbarkellah 3lik! fin katmechcha? » || « Bravo|1 à toi !| Où| marches-tu ? »",
  "« 7da lb7er, a douktour. sa3a koul_nhar, 3la rejliya. » || « Au bord de| la mer,|2,3 docteur.| Une heure| chaque jour,|6,7 à pied. »",

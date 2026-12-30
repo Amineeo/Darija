@@ -860,6 +860,19 @@ Plan accepté par l'utilisateur le 27 décembre 2026.
 | `ana mstressi` conseillé pour l'état du moment | plus courant que `kanstressi` |
 | Écoutes 146, 1053, 3426, 7493 et 11411 écartées | son différent du mot visé |
 
+## Unités B2 85 et 86
+
+| Décision | Raison |
+|---|---|
+| Chaque mot de jeunes a son équivalent neutre et la personne à qui ne pas le dire | l'apprenant est un adulte : comprendre d'abord |
+| Aucun mot grossier ; la note culturelle prévient qu'il en existe | usage risqué pour un débutant |
+| `sat` écrit سات, `lamoud` écrit لامود | graphies de la source, une lettre pour un son dans les deux écritures |
+| `s7ab liya` sans majuscule, سحاب ; `S7ab` (amis) garde صحاب | la source hésite ; deux mots distincts pour l'apprenant |
+| `mseTTi` : « souvent » un compliment pour une chose | « une époque folle » s'entend aussi au sens négatif |
+| `lbousa` : note sur son second sens, « baiser » | c'est justement un malentendu possible |
+| Habitudes présentées avec `ghaliban`, `be3D lmerrat` | des tendances, pas des lois |
+| Écoute 962 écartée ; 758 et 1160 écrites `s7abni`, `kays7abni` | le texte suit ce que l'on entend |
+
 ## « Mon cahier » par unité
 
 | Décision | Raison |

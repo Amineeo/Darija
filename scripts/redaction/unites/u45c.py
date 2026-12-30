@@ -53,7 +53,7 @@ F('reste',["Ce qui reste : ba9i, puis 3endi, 3endek, 3endna. ba9i 3endna mitayn 
  "ma_b9ach 3endi kridi. || 0,1Je n’ai plus| de crédit.",
  "ba9i_3endi alf derhem f lkount. || Il me reste| mille| dirhams| sur| le compte.",
  "ma_b9ach lwe9t. || Il ne reste plus| de temps.",
- "ila ba9i_3endek lflous, jme3{mets_de_côté@kanjme3-lflous} chwiya. || S’|il te reste| de l’argent,|3 mets-en |4un peu |3de côté.",
+ "ila ba9i_3endek lflous, jme3{mets_de_côté} chwiya. || S’|il te reste| de l’argent,|3 mets-en |4un peu |3de côté.",
  "ba9i_3endna mitayn derhem, w chchher Twil! || Il nous reste| deux cents| dirhams,| et| le mois| est long !"],
  "ma_b9ach 3endi walou. || 0,1Il ne me reste| rien.","Avec walou, on enlève -ch : ma b9a 3endi walou.",
  "On entend aussi ma b9atch avec un mot féminin : ma b9atch lblaSa, « il n’y a plus de place ». De même, ba9i devient parfois ba9ya devant un mot féminin.",[

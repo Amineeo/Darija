@@ -1,6 +1,6 @@
 from u85b import *
 F=u.fiche
-F('ki-jak',["ki, collé au verbe, veut dire « comment » : kidayer, « comment vas-tu » ; kidazt, « comment s’est passée ».","Pour demander un avis : kijak pour une chose au masculin, kijatek pour une chose au féminin, kijawek au pluriel.","On répond avec jani, jatni, jawni : jani zwin, « je le trouve beau » ; jatni zwina, « je la trouve belle »."],
+F('ki-jak',["ki, collé au mot qui suit, veut dire « comment » : kidayer, « comment vas-tu » ; kidazt, « comment s’est passée ».","Pour demander un avis : kijak pour une chose au masculin, kijatek pour une chose au féminin, kijawek au pluriel.","On répond avec jani, jatni, jawni : jani zwin, « je le trouve beau » ; jatni zwina, « je la trouve belle »."],
  "kijak had SSebbaT? || Comment tu trouves| ces| chaussures ?",
  "En français, c’est moi qui trouve la chose belle. En darija, c’est la chose qui « me vient » belle : le verbe s’accorde avec elle, pas avec moi.",[
  "kijak had SSebbaT? || Comment tu trouves| ces| chaussures ?",
@@ -16,7 +16,7 @@ F('ki-jak',["ki, collé au verbe, veut dire « comment » : kidayer, « comment 
  "lfilm ma_janich zwin. || Le film,| je ne l’ai pas trouvé| bien.",
  "kijatkoum lamoud dyal had l3am? || Comment vous trouvez| la mode| de| cette| année ?"],
  "kijak llebsa? || Comment tu trouves| la tenue ?","La tenue est au féminin : kijatek llebsa?",
- "Avec un habit, tu connais déjà ja m3ak, « il te va bien ». Ici, il manque m3a : jani zwin parle de ton avis, pas de la taille.",[
+ "Avec un habit, tu connais déjà ja m3ak, « il te va bien ». Ici, sans m3a et avec zwin, jani donne ton avis. Avec kbir ou Sghir, il parle de la taille : jani kbir, « il est trop grand pour moi ».",[
  ('accord',"kijak llebsa","Une chose au féminin : kijatek."),
  ('personne',"jak zwin, pour « je le trouve beau »","Pour « je » : jani zwin."),
  ('accord',"chch3er jawni zwinin","Les cheveux sont au singulier : jani zwin.")])
@@ -33,14 +33,14 @@ F('dreb-nom',["Dreb veut dire « frapper ». Devant certains noms, il ne frappe 
  "ghadi nDreb Tlila 3la l7anout. ||0,1 Je vais jeter| un coup d’œil| à| la boutique.",
  "yallah ntserklou f lmdina! || Allez,| on se balade| en| ville !",
  "sara Derbat Tlila, w chrat koulchi! || Sara| a jeté| un coup d’œil,| et| a| tout| acheté !".replace("| a| tout| acheté","|4 a|5 tout|4 acheté"),
- "Dreb Tlila 3liya 9bel_ma t5rej. || Passe| une tête| chez moi| avant de| sortir.",
+ "Dreb{fais} Tlila 3liya 9bel_ma t5rej. || Passe| une tête| chez moi| avant de| sortir.",
  "ghir Tlila, w nrej3ou! || Juste| un coup d’œil,| et| nous rentrons !"],
  "yallah nDrebou tserkila. || Allez,| on fait| un tour.","Devant -ou, la voyelle change de place : nDerbou.",
- "Dreb 3la quelqu’un, sans Tlila ni tserkila, redevient une dispute. Garde le nom.",[
+ "Suivi d’une personne, Dreb veut bien dire frapper : Dreb chi wa7ed, « il a frappé quelqu’un ». Garde le nom.",[
  ('radical',"nDrebou","La voyelle passe après le D : nDerbou."),
  ('vocabulaire',"Dreb tserkila, compris « il a frappé »","Devant tserkila ou Tlila : « il a fait », « il a jeté »."),
  ('personne',"ana Dreb tserkila","« J’ai fait un tour » : Drebt tserkila.")])
-F('jeune-neutre',["Un même sens a souvent deux habits. Entre amis : hadchi mberre3. Avec tout le monde : hadchi mezyan bezzaf.","a sat, zga et bougous restent entre jeunes du même âge. À un aîné, dis plutôt thedden, « calme-toi », et 3afak.","mseTTi et kay7emme9 sont des compliments pour une chose. Dit d’une personne, mseTTi peut blesser."],
+F('jeune-neutre',["Un même sens a souvent deux habits. Entre amis : hadchi mberre3. Avec tout le monde : hadchi mezyan bezzaf.","a sat, zga et bougous restent entre jeunes du même âge. À un aîné, dis plutôt thedden, « calme-toi », et 3afak.","mseTTi et kay7emme9 sont souvent des compliments pour une chose. Dit d’une personne, mseTTi peut blesser."],
  "hadchi mberre3! || C’est| impeccable !",
  "C’est comme « grave stylé » : tout le monde le comprend, mais pas à un entretien d’embauche. La langue neutre passe partout ; l’autre se mérite.",[
  "hadchi mberre3! || C’est| impeccable !",
@@ -71,27 +71,27 @@ u.dialogue("L’oncle Hammou se met à la mode","Merzouga, à la tombée de la n
  "Sara : mbougeS? chnou kat3ni? || « mbougeS » ?| Qu’est-ce que| ça veut dire ?",
  "Rayan : ya3ni zwin bezzaf. w bougous, ya3ni rajel zwin. || C’est-à-dire|2 très|1 beau.| Et| « bougous »,| c’est-à-dire| un homme| beau.",
  "Hammou : ya3ni b7ali! || C’est-à-dire| comme moi !",
- "Inas : a 5ali, 7tta chch3er dyalek mbougeS! ||0,1 Mon oncle,| même|4 tes|3 cheveux| sont stylés !",
+ "Inas : a 5ali, 7tta{même,_aussi} chch3er dyalek mbougeS! ||0,1 Mon oncle,| même|4 tes|3 cheveux| sont stylés !",
  "Hammou : yallah, a drari! nDerbou tserkila f rremla! || Allez,|1,2 les jeunes !| On fait| un tour| dans| le sable !",
  "Rayan : daba? ana mebli b ttilifoun, w hna ma_kaynch rrizou! || Maintenant ?| Moi,| je suis accro| au| téléphone,| et| ici,| il n’y a pas de| réseau !",
  "Hammou : zga, a sat! chouf ssma. || Calme-toi,|1,2 mon pote !| Regarde| le ciel.",
  "Rayan : wayli! hadchi mseTTi! || Oh là là !| C’est| dingue !",
  "Inas : bach_njik_dirikt, hadchi 7sen men ttilifoun. || Pour te parler franchement,| c’est| mieux| que| le téléphone.",
  "Hammou : a sat! aji l hna! ||0,1 Mon pote !| Viens|3,4 ici !",
- "Sara : a 7amou, kat3eyyeT l jjmel « a sat »? ||0,1 Hammou,| tu appelles|4 le chameau|5,6 « mon pote » ?",
- "Hammou : iyeh! hadi 3echrin 3am w 7na mSa7bin! || Oui !| Ça fait| vingt| ans| que| nous sommes| ensemble !",
+ "Sara : a 7ammou, kat3eyyeT l jjmel « a sat »? ||0,1 Hammou,| tu appelles|4 le chameau|5,6 « mon pote » ?",
+ "Hammou : iyeh! hadi{ça_fait_(une_durée)} 3echrin 3am w 7na mSa7bin{ensemble_:_amis,_ou_en_couple}! || Oui !| Ça fait| vingt| ans| que| nous sommes| ensemble !",
  "Rayan : mSa7bin? lla, a 5ali! m3a jjmel, goul « S7ab »! || En couple ?| Non,|2,3 mon oncle !| Avec| le chameau,| dis| « amis » !",
  "Hammou : zga, a sat… jjmel kaysme3na! || Calme-toi,|1,2 mon pote…| Le chameau| nous entend !"],[
  ("Que propose Hammou pour le pantalon d’Inas ?",["De l’acheter","De le recoudre","De le laver"],1,"jibih, n5eyyTou lik!"),
  ("Qu’est-ce qui fait oublier son téléphone à Rayan ?",["Le ciel","Le repas","Le match"],0,"zga, a sat! chouf ssma."),
  ("Pourquoi Rayan corrige-t-il son oncle à la fin ?",["Il a oublié le nom du chameau","Il parle trop fort","Il a dit que le chameau et lui étaient en couple"],2,"m3a jjmel, goul « S7ab »!")])
 u.texte("Le message de Rayan",[
- "jeddat rayan jaha misaj: « a jedda, lmakla dyalek kat7emme9! ana mebli biha! » || La grand-mère| de Rayan| a reçu| un message :|4,5 « Mamie,|7 ta|6 cuisine| est à tomber !| Je suis| accro|11 à elle ! »".replace("|11 à elle","| à elle").replace("|7 ta|6 cuisine| est","|7 ta|6 cuisine|8 est").replace("| Je suis| accro| à elle","|9 Je suis|10 accro|11 à elle"),
+ "jeddat rayan jaha misaj: « a jedda, lmakla dyalek kat7emme9! ana mebli biha! » || La grand-mère| de Rayan| a reçu| un message :|4,5 « Mamie,|7 ta|6 cuisine| est à tomber !| Je suis| accro|11 à elle ! »".replace("|11 à elle","| à elle").replace("|7 ta|6 cuisine| est","|7 ta|6 cuisine|8 est").replace("| Je suis| accro| à elle","|9,11 J’en suis|10 accro"),
  "hiya 3eyyTat l bentha: « rayan mriD! lmakla dyali 7emm9atou! » || Elle| a appelé|3 sa fille :| « Rayan| est malade !|7 Ma|6 cuisine|8 l’a rendu fou ! »",
  "men_be3d, jaha misaj a5our: « lbare7, Drebt tserkila m3a S7abi. kanet mseTTiya! » || Ensuite,| elle a reçu| un message| de plus :| « Hier,| j’ai fait| un tour| avec| mes copains.| C’était| dingue ! »".replace("| un message| de plus","|3 un autre|2 message").replace("| « Hier","|4 « Hier"),
- "jedda bkat: « Dreb chi_wa7ed! w chkoun hadi, lmseTTiya? » || La grand-mère| a pleuré :| « Il a frappé| quelqu’un !| Et| qui| est-ce,| la folle ? »",
+ "jeddatou bkat: « Dreb chi_wa7ed! w chkoun hadi, lmseTTiya? » || Sa grand-mère| a pleuré :| « Il a frappé| quelqu’un !| Et| qui| est-ce,| la folle ? »",
  "f l3chiya, rayan l9a f lbab jeddatou, bentha w TTbib. gal: « malkoum? ana mberre3! » || Le| soir,| Rayan| a trouvé| à| la porte| sa grand-mère,| la fille de celle-ci| et| le médecin.| Il a dit :| « Qu’avez-vous ?| Je vais| très bien ! »".replace("jeddatou, bentha w","jeddatou, mmou w").replace("la fille de celle-ci","sa mère"),
- "jeddatou galt lih: « zga, a sat, w koul{mange@a1-04-kla}! » || Sa grand-mère|1,2 lui a dit :| « Calme-toi,|4,5 mon pote,| et| mange ! »"],[
+ "jeddatou galt lih: « zga, a sat, w koul{mange#verbe@a1-04-kla}! » || Sa grand-mère|1,2 lui a dit :| « Calme-toi,|4,5 mon pote,| et| mange ! »"],[
  ("Que dit vraiment le premier message ?",["Que la cuisine est délicieuse","Que Rayan est malade","Que Rayan ne veut plus manger"],0,"lmakla dyalek kat7emme9!"),
  ("Pourquoi la grand-mère pleure-t-elle ?",["Rayan a perdu le match","Elle prend « Drebt » au pied de la lettre","Le médecin est inquiet"],1,"Dreb chi wa7ed!"),
  ("Que montre la dernière phrase ?",["Elle est fâchée pour de bon","Elle n’a rien compris","Elle a appris les mots de son petit-fils"],2,"zga, a sat, w koul!")])
