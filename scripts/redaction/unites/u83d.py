@@ -90,7 +90,7 @@ for r,t in [
 (7342,"ma_kanhDerch bl3arbiya. || Je ne parle pas| arabe."),
 (9050,"lbouT dyalou kanou mgheTTyin b lghis. ||1 Ses|0 bottes| étaient| couvertes| de| boue."),
 (10872,"tfernisa. || Un sourire."),
-(2822,"ghaykoun bni{un_bâtiment#nom-} jdid nchoufouh, ttamatil, 2atar, lma3ariD ta3 lfenn. || Il y aura| un bâtiment| neuf| à voir,| les statues,| des monuments,| les expositions| d’| art."),
+(2822,"ghaykoun bni{un_bâtiment#nom-} jdid nchoufouh, ttamatil, 2atar{des_monuments}, lma3ariD ta3 lfenn. || Il y aura| un bâtiment| neuf| à voir,| les statues,| des monuments,| les expositions| d’| art."),
 (7784,"bghit nmchi l SSe7ra. || Je veux| aller| au| désert."),
 (570,"wach ana tanhDer m3a ssi 5alid? || Est-ce que| je| parle| avec| Monsieur| Khalid ?"),
 (8533,"chnou 9al? || Qu’est-ce qu’| il a dit ?"),
@@ -99,6 +99,6 @@ for r,t in [
 (12154,"chnahouma lloughat lli kaydwiw bihoum f had leblad? || Quelles sont| les langues| que|3,4 l’on parle| dans| ce| pays ?"),
 (12280,"ma_kaybanch lik ch7al ghriba had llougha? ||0,1 Tu ne trouves pas| que cette langue est|3 étrange| cette| langue ?".replace("| que cette langue est|3 étrange| cette| langue","|2 combien|3 est étrange|4 cette|5 langue")),
 (7246,"kayn lfer9. || Il y a| une différence."),
-(4045,"kif kan9oulou, zzaboun dima 3endou_l7e99{il_a_raison@a2-35-3endek-l7e99}. || Comme| on dit,| le client|4 a|3 toujours|4 raison."),
+(4045,"kif kan9oulou, zzaboun dima 3endou_l7e99{il_a_raison#expression@a2-35-3endek-l7e99}. || Comme| on dit,| le client|4 a|3 toujours|4 raison."),
 (2790,"n9der ngadd zzaj tahouwa, ila bghiti. || Je peux| fabriquer| du verre| aussi,| si| tu veux."),
 ]: ec(r,t)

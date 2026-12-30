@@ -87,19 +87,19 @@ y9ellebni ; يقلّبني ; verbe ; - ; - ; m’examiner
 Z=('b2-66-contrat',0,0)
 u.verbe('rizerva','rizerva','ريزيرڤا',['réserver'],Z,([('sini','rizervi'),('sina','rizerva')],[('سين','ريزيرڤ')]),conj(['réserve','réserves','réserve','réservons','réservez','réservent'],'réservé','réserver'),'defectueux','sentences.csv:12702','Formes d’après le modèle de sina. Le mot plus arabe est 7jez.',[
  "bghit nrizervi Tabla. ||0 Je voudrais|1 réserver|2 une table.",
- "wach rizerviti llouTil? || Est-ce que| tu as réservé| l’hôtel ?",
+ "wach rizerviti louTil? || Est-ce que| tu as réservé| l’hôtel ?",
  "rizervit f l2antirnit. || J’ai réservé| sur| Internet.",
  "koul 3am, kanrizerviw nefs lblaSa. || Chaque| année,| nous réservons| la même| place.",
  "ma_rizervinach, w koulchi 3amer. || Nous n’avons pas réservé,| et| tout| est plein.",
- "ghadi nrizervi jouj blayS. ||0,1 Je vais réserver| deux| places.",
+ "ghadi nrizervi jouj blayS{places}. ||0,1 Je vais réserver| deux| places.",
  "mama rizervat l5ima lkbira. || Ma mère| a réservé|3 la grande|2 tente.",
  "rizervi daba, 7sen lik! || Réserve| maintenant,|2,3 ça vaut mieux !"])
 u.verbe('stressa','stressa','ستريسا',['stresser'],Z,([('sini','stressi'),('sina','stressa')],[('سين','ستريس')]),conj(['stresse','stresses','stresse','stressons','stressez','stressent'],'stressé','stresser'),'defectueux','sentences.csv:11678','Formes d’après le modèle de sina. S’emploie seul, ou avec un complément : kaystressini, « il me stresse ».',[
  "kanstressi 9bel ljtima3. || Je stresse| avant| la réunion.",
  "3lach katstressi? || Pourquoi| tu stresses ?",
- "ma_tstressich, 3endna lwe9t. || Ne stresse pas,| nous avons| le temps.",
+ "ma_tstressich{ne_stresse_pas}, 3endna lwe9t. || Ne stresse pas,| nous avons| le temps.",
  "had lprouji kaystressini. || Ce| projet| me stresse.",
  "stressit bezzaf lbare7. || J’ai stressé| beaucoup| hier.",
  "nnas kaystressiw f lmaTar. || Les gens| stressent| à| l’aéroport.",
- "mmi ma_katstressich ga3. || Ma mère| ne stresse| jamais.".replace("| ne stresse| jamais","|1 ne stresse|2 pas du tout"),
+ "mmi ma_katstressich ga3{du_tout#adverbe-}. || Ma mère| ne stresse| jamais.".replace("| ne stresse| jamais","|1 ne stresse|2 pas du tout"),
  "stressina, w f l5er, koulchi daz mezyan. || Nous avons stressé,| et|2,3 finalement,| tout| s’est passé| bien.".replace("| tout| s’est passé| bien","| tout| s’est| bien|5 passé").replace("| s’est| bien|5 passé","|5 s’est|6 bien|5 passé")])

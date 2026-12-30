@@ -10933,7 +10933,7 @@ Liste produite par `npm run audio:import` : ne pas la modifier à la main. Chaqu
 - `b2-84-texte-p-5` : kamal nsa koulchi: « ouki, ouki, a douktour! dija f TTri9! » (Kamal a oublié tout : « Ok, ok, docteur ! Déjà en route ! »)
 - `b2-84-texte-p-6` : Sa7bou galha b DDe7k: « dija f TTri9… w ddarija, fin b9at? » (Son ami l’a dit en riant : « Déjà en route… et la darija, où est-elle restée ? »)
 - `b2-84-rizerva-p-1` : bghit nrizervi Tabla. (Je voudrais réserver une table.)
-- `b2-84-rizerva-p-2` : wach rizerviti llouTil? (Est-ce que tu as réservé l’hôtel ?)
+- `b2-84-rizerva-p-2` : wach rizerviti louTil? (Est-ce que tu as réservé l’hôtel ?)
 - `b2-84-rizerva-p-3` : rizervit f l2antirnit. (J’ai réservé sur Internet.)
 - `b2-84-rizerva-p-4` : koul 3am, kanrizerviw nefs lblaSa. (Chaque année, nous réservons la même place.)
 - `b2-84-rizerva-p-5` : ma rizervinach, w koulchi 3amer. (Nous n’avons pas réservé, et tout est plein.)

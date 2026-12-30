@@ -252,7 +252,11 @@ describe('carte des notions', () => {
     expect(c.find((n) => n.notion.id === 'notion-koun-irreel')).toMatchObject({ etat: 'bloquee', unite_id: 'b2-65-convaincre' });
     expect(c.find((n) => n.notion.id === 'notion-discours-rapporte')).toMatchObject({ etat: 'bloquee', unite_id: 'b2-67-actualite' });
     expect(c.find((n) => n.notion.id === 'notion-registres')).toMatchObject({ etat: 'bloquee', unite_id: 'b2-69-registres' });
-    expect(c.find((n) => n.notion.id === 'notion-alternance')).toMatchObject({ etat: 'avenir' });
+    expect(c.find((n) => n.notion.id === 'notion-alternance')).toMatchObject({ etat: 'bloquee', unite_id: 'b2-84-darija-francais' });
+    // Toutes les notions ont maintenant leur fiche : sans la sienne, une notion reste « à venir ».
+    const fiches = new Map([...contenu.fiches].filter(([id]) => id !== 'notion-alternance'));
+    const sansFiche = carteNotions({ ...contenu, fiches }, avancement([]), new Map());
+    expect(sansFiche.find((n) => n.notion.id === 'notion-alternance')).toMatchObject({ etat: 'avenir' });
     expect(c.some((n) => n.etat === 'etudiee')).toBe(false);
   });
   it('le bilan de l’unité 1 remplit ses prérequis et ouvre ceux de l’unité 2', async () => {

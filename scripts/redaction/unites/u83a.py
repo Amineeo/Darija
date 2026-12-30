@@ -113,10 +113,10 @@ u.verbe('nte9','nTe9','نطق',['prononcer'],('a1-12-journee',1,0),([('5dem','nT
  "kifach katnTe9 had lkelma? || Comment| tu prononces| ce| mot ?",
  "jeddi kaynTe9 rra b7al lfransis. || Mon grand-père| prononce| le « r »| comme| les Français.",
  "nTe9t smiytek mezyan? || J’ai prononcé| ton nom| bien ?",
- "ma_kannTe9ch l3in mezyan. || Je ne prononce pas| le « 3in »| bien.",
+ "ma_kannTe9ch l3in{la_lettre_3in} mezyan. || Je ne prononce pas| le « 3in »| bien.",
  "ghadi nnTe9ha b chwiya. ||0 Je vais|1 la prononcer|2,3 doucement.",
  "zineb nTe9 had lkelma bl9af. || Zineb| a prononcé| ce| mot| avec un « 9 ».",
- "neT9ou m3aya: s7ab! || Prononcez| avec moi :| nuages !",
+ "neT9ou{prononcez} m3aya: s7ab! || Prononcez| avec moi :| nuages !",
  "nTe9 smiyti, 3afak! || Prononce| mon nom,| s’il te plaît !"])
 u.verbe('tkellem','tkellem','تكلّم',['parler'],('a2-26-projets',0,0),([('t3ellem','tkellem'),('t3ellm','tkellm'),('3ellem','kellem'),('3ellm','kellm')],[('تعلّم','تكلّم')]),conj(['parle','parles','parle','parlons','parlez','parlent'],'parlé','parler'),'regulier',None,'Formes d’après le modèle de t3ellem. Compris partout ; au quotidien, on dit surtout hDer ou dwa.',[
  "baba kaytkellem tamazight. || Mon père| parle| amazighe.",
@@ -126,4 +126,4 @@ u.verbe('tkellem','tkellem','تكلّم',['parler'],('a2-26-projets',0,0),([('t3
  "nas ljanoub kaytkellmou b chwiya. || Les gens| du Sud| parlent|3,4 doucement.",
  "ghadi ntkellem m3a lmoudir. ||0,1 Je vais parler| avec| le directeur.",
  "5alti tkellmat sa3tayn! || Ma tante| a parlé| deux heures !",
- "tkellmou b_ddarija, 3afakoum! || Parlez| en darija,| s’il vous plaît !"])
+ "tkellmou{parlez} b_ddarija, 3afakoum! || Parlez| en darija,| s’il vous plaît !"])
