@@ -125,7 +125,7 @@
         {
           "arabe": "حتى",
           "latin": "7tta",
-          "mot_id": "a1-03-7tta",
+          "mot_id": null,
           "nature": "adverbe",
           "glose": "aussi",
           "francais_indices": [
@@ -618,9 +618,9 @@
         {
           "arabe": "حتى",
           "latin": "7tta",
-          "mot_id": "a1-03-7tta",
-          "nature": "adverbe",
-          "glose": "aussi",
+          "mot_id": null,
+          "nature": "connecteur",
+          "glose": "jusqu’à ce que",
           "francais_indices": [
             9
           ]
@@ -1134,8 +1134,8 @@
       "personnage": "Karim"
     },
     {
-      "arabe": "الخدمة؟ فيها المشّ!",
-      "latin": "l5edma? fiha lmouch!",
+      "arabe": "الخدمة؟ فيها واحد المشّ!",
+      "latin": "l5edma? fiha wa7ed lmouch!",
       "francais": "Le travail ? Il y a dedans un chat !",
       "audio": null,
       "segments": [
@@ -1187,6 +1187,17 @@
             3,
             4,
             5
+          ]
+        },
+        {
+          "arabe": "واحد",
+          "latin": "wa7ed",
+          "mot_id": "a1-14-wa7ed",
+          "nature": "nombre",
+          "glose": "un",
+          "francais_indices": [
+            6,
+            7
           ]
         },
         {
@@ -1404,9 +1415,9 @@
         {
           "arabe": "حتى",
           "latin": "7tta",
-          "mot_id": "a1-03-7tta",
-          "nature": "adverbe",
-          "glose": "aussi",
+          "mot_id": null,
+          "nature": "connecteur",
+          "glose": "jusqu’à ce que",
           "francais_indices": [
             6
           ]
@@ -1502,21 +1513,27 @@
         {
           "arabe": "درتو",
           "latin": "dertou",
-          "mot_id": "a1-01-dar",
+          "mot_id": null,
           "nature": "verbe",
           "parties": [
             {
-              "arabe": "در",
               "latin": "der",
+              "arabe": "در",
               "role": "radical"
             },
             {
-              "arabe": "تو",
-              "latin": "tou",
+              "latin": "t",
+              "arabe": "ت",
               "role": "suffixe"
+            },
+            {
+              "latin": "ou",
+              "arabe": "و",
+              "role": "pronom",
+              "nature": "pronom"
             }
           ],
-          "glose": "vous avez fait",
+          "glose": "je l’ai mis",
           "francais_indices": [
             6,
             7,
@@ -1656,8 +1673,8 @@
       "personnage": "Karim"
     },
     {
-      "arabe": "خالتي، شوف عينيه: مربّعين!",
-      "latin": "5alti, chouf 3inih: mrebb3in!",
+      "arabe": "خالتي، شوفي عينيه: مربّعين!",
+      "latin": "5alti, choufi 3inih: mrebb3in!",
       "francais": "Tata, regarde ses yeux : ils sont carrés !",
       "audio": null,
       "segments": [
@@ -1685,18 +1702,11 @@
           ]
         },
         {
-          "arabe": "شوف",
-          "latin": "chouf",
+          "arabe": "شوفي",
+          "latin": "choufi",
           "mot_id": "a1-02-chaf",
           "nature": "verbe",
-          "parties": [
-            {
-              "arabe": "شوف",
-              "latin": "chouf",
-              "role": "radical"
-            }
-          ],
-          "glose": "regarde",
+          "glose": "regarde, à une femme",
           "francais_indices": [
             1
           ]

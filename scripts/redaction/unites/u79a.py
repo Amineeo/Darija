@@ -46,7 +46,7 @@ lmeska ; المسكة ; nom ; meska ; - ; le chewing-gum
 meska ; مسكة ; nom ; meska ; - ; du chewing-gum
 ma_kountich ; ما كنتيش ; verbe ; a1-02-kan ; - ; tu n’es pas (avec ila)
 kay39lou ; كيعقلو ; verbe ; - ; - ; ils se souviennent
-katSerref ; كتصرّف ; verbe ; tserref ; - ; elle se comporte
+kattSerref ; كتتصرّف ; verbe ; tserref ; - ; elle se comporte
 l3a9el ; العقل ; nom ; - ; - ; la sagesse, le calme
 walidihoum ; واليديهم ; nom ; b1-49-walidin ; walidi.واليدي.r+houm.هم.o ; leurs parents
 ye7tajou ; يحتاجو ; verbe ; a2-33-kan7taj ; - ; avoir besoin de, avec « ils »
@@ -68,6 +68,14 @@ katwa3edni ; كتواعدني ; verbe ; wa3ed ; katwa3ed.كتواعد.r+ni.ني.
 t3a9bou ; تعاقبو ; verbe ; b1-53-kan3a9eb ; t3a9b.تعاقب.r+ou.و.o ; le punir
 kanchoufou ; كنشوفو ; verbe ; a1-02-chaf ; - ; nous regardons
 nnou9aT ; النقط ; nom ; - ; - ; les notes
+7tta ; حتى ; connecteur ; - ; - ; jusqu’à ce que
+kanfeTrou ; كنفطرو ; verbe ; - ; - ; nous prenons le petit déjeuner
+dertou ; درتو ; verbe ; - ; der.در.r+t.ت.s+ou.و.o ; je l’ai mis
+wa3dou ; واعدو ; verbe ; wa3ed ; wa3d.واعد.r+ou.و.o ; promets-lui
+Sber ; صبر ; verbe ; - ; - ; patiente
+le3b ; لعب ; nom ; a1-15-l3eb ; - ; un jeu
+l3e9l ; العقل ; nom ; - ; - ; la sagesse, le calme
+choufi ; شوفي ; verbe ; a1-02-chaf ; - ; regarde, à une femme
 yl3bou ; يلعبو ; verbe ; a1-15-l3eb ; - ; jouer, avec « ils »
 taklou ; تاكلو ; verbe ; - ; - ; manger, avec « vous »
 y5el3ou ; يخلعو ; verbe ; - ; - ; effrayer, avec « ils »
@@ -147,7 +155,7 @@ def reflechi(pres):
     return g
 u.verbe('wa3ed','wa3ed','واعد',['promettre (à quelqu’un, sans préposition)'],('b1-47-medias',0,0),([('charek','wa3ed'),('chark','wa3d')],[('شارك','واعد')]),conj(['promets','promets','promet','promettons','promettez','promettent'],'promis','promettre'),'regulier',None,'La source donne kanwa3dek et katwa3ed ; les autres formes suivent le modèle de charek.',[
  "wa3edt wladi b lb7er. || J’ai promis| à mes enfants|2 -|3 la mer.".replace("|2 -|3 la mer","|2,3 la mer"),
- "ma_twa3edch, ila ma_kountich met2ekked. || Ne promets pas,| si| tu n’es pas| sûr.",
+ "ma_twa3edch{ne_promets_pas}, ila ma_kountich met2ekked. || Ne promets pas,| si| tu n’es pas| sûr.",
  "karim wa3ed bentou b lle3b. || Karim| a promis| à sa fille|3,4 de jouer.",
  "wach katwa3ed? || Est-ce que| tu promets ?",
  "3emmi wa3edni b kadou. || Mon oncle| m’a promis|2,3 un cadeau.",
@@ -156,10 +164,10 @@ u.verbe('wa3ed','wa3ed','واعد',['promettre (à quelqu’un, sans prépositio
  "lwalidin kaywa3dou, w ddrari kay39lou. || Les parents| promettent,| et| les enfants| se souviennent."])
 u.verbe('tserref','tSerref','تصرّف',['se comporter, agir'],('a2-26-projets',0,0),([('t3ellem','tSerref'),('t3ellm','tSerrf')],[('تعلّم','تصرّف')]),reflechi(['me comporte','te comportes','se comporte','nous comportons','vous comportez','se comportent']),'regulier','sentences.csv:3790','La source donne tSerref ; les autres formes suivent le modèle de t3ellem.',[
  "weldi tSerref mezyan 3end jeddou. || Mon fils| s’est bien|2 comporté|3 chez|4 son grand-père.".replace("|| Mon fils| s’est bien|2 comporté","|| Mon fils|1 s’est|2 bien|1 comporté"),
- "kifach katSerref lina f lmdrasa? || Comment|2 Lina|1 se comporte-t-elle|3 à|4 l’école ?",
- "tSerref b l3a9el a weldi! || Comporte-toi|1,2 sagement,|3,4 mon fils !",
+ "kifach kattSerref lina f lmdrasa? || Comment|2 Lina|1 se comporte-t-elle|3 à|4 l’école ?",
+ "tSerref{comporte-toi} b l3e9l a weldi! || Comporte-toi|1,2 sagement,|3,4 mon fils !",
  "ddrari kaytSerrfou b7al walidihoum. || Les enfants| se comportent| comme| leurs parents.",
  "ma_3reftch kifach ntSerref m3ah. || Je ne sais pas| comment| me comporter| avec lui.",
  "f ddar kaytSerref mezyan, berra la. || À| la maison,| il se comporte| bien,| dehors| non.",
  "tSerrefna mezyan m3a ljiran. ||0 Nous nous sommes|1 bien|0 comportés|2 avec|3 les voisins.",
- "5aSSna ntSerrfou b l3a9el. || Il nous faut| agir| avec| calme."])
+ "5aSSna ntSerrfou b l3e9l. || Il nous faut| agir| avec| calme."])

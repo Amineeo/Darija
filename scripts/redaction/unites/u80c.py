@@ -14,7 +14,7 @@ F('ici-il-y-avait',["Pour montrer ce qui n’existe plus : hna fin kan. hna fin 
  "machi hna_fin kanet lmdrasa. || Ce n’est pas| ici qu’|était| l’école.",
  "hna_fin kan jeddi kaybi3 l5ouDra. || C’est ici que|1,3 vendait|2 mon grand-père|4 des légumes.".replace("|1,3 vendait|2 mon grand-père|4 des légumes","|2 mon grand-père|1,3 vendait|4 des légumes"),
  "hna_fin kan lbab, w hna_fin kan l7iT. || C’est ici qu’|était| la porte,| et| c’est ici qu’|était| le mur.",
- "hna_fin kan l5edma dyali. daba, l9ahwa dyali! || C’est ici qu’|était|3 mon |2travail.| Maintenant,|6 c’est mon |5café !"],
+ "hna_fin kanet l5edma dyali. daba, l9ahwa dyali! || C’est ici qu’|était|3 mon |2travail.| Maintenant,|6 c’est mon |5café !"],
  "hna_fin kan ssinima. || C’est ici qu’|était| le cinéma.","ssinima est féminin : hna fin kanet ssinima.",
  "Pour ce qui existe toujours, sans kan : hna fin kansken, « c’est ici que j’habite ».",[
  ('accord',"hna fin kan ssinima","ssinima est féminin : kanet."),
@@ -31,16 +31,16 @@ F('comme-si',["Pour comparer avec une chose irréelle : b7al ila, « comme si »
  "kan7ess b7al_ila rje3t Sghir. || Je me sens| comme si| j’étais redevenu| petit.",
  "had l7ay jdid, b7al_ila machi f lmeghrib. || Ce| quartier| est neuf,| comme si|4 on n’était pas|5 au|6 Maroc.",
  "kaychouf fiyya b7al_ila ma_3refnich. ||0,1 Il me regarde| comme s’| il ne m’avait pas reconnu.",
- "lmdina mDewwya, b7al_ila nhar. || La ville| est éclairée| comme s’| il faisait jour.",
+ "lmdina mDewwya, b7al_ila 7na f nnhar. || La ville| est éclairée| comme si| nous étions|4,5 en plein jour.",
  "9albou 3la lparking b7al_ila fih ddheb!".replace("9albou 3la","kay9elleb 3la")+" ||0,1 Il cherche| le parking| comme s’| il y avait dedans| de l’or !",
- "tferrejna f ttraks b7al_ila film. ||0,1 Nous avons regardé| la pelleteuse| comme si| c’était un film.",
+ "tferrejna f ttraks b7al_ila kanchoufou film. ||0,1 Nous avons regardé| la pelleteuse| comme si| nous regardions| un film.",
  "kayDe7kou, b7al_ila golt chi noukta!".replace("golt","gelt")+" || Ils rient,| comme si| j’avais dit| une| blague !"],
  "b7al 3aychin f chanTi. || Comme si| nous vivions| dans| un chantier.","Devant toute une phrase, ajoute ila : b7al ila 3aychin f chanTi.",
  "On entend aussi b7ala, plus rapide, avec le même sens.",[
  ('vocabulaire',"b7al 3aychin…","Devant une phrase : b7al ila."),
  ('ordre',"ila b7al 3aychin…","b7al d’abord, ila ensuite."),
  ('vocabulaire',"b7al ila chanTi, pour « comme un chantier »","Devant un simple nom, b7al suffit.")])
-F('tellement-que',["Pour dire « tellement que » : l daraja anna, puis toute une phrase. kbira l daraja anna…, « si grande que… ».","L’adjectif vient avant, sans « tellement » : kbira, ghali, bezzaf. On peut dire aussi l daraja, sans anna.","Plus simple, avec 7tta : bezzaf 7tta…, « tellement que… »."],
+F('tellement-que',["Pour dire « tellement que » : l daraja anna, puis toute une phrase. kbira l daraja anna…, « si grande que… ».","L’adjectif vient avant, sans « tellement » : kbira l daraja anna. On peut dire aussi l daraja, sans anna.","Plus simple, avec 7tta : bezzaf 7tta…, « tellement que… »."],
  "lmdina tbeddlat l_daraja_anna ma_3reftch darna. || La ville| a changé| au point que| je n’ai pas reconnu| notre maison.",
  "« Tellement » se place avant l’adjectif en français. En darija, tout se dit après.",[
  "lmdina tbeddlat l_daraja_anna ma_3reftch darna. || La ville| a changé| au point que| je n’ai pas reconnu| notre maison.",
@@ -52,17 +52,17 @@ F('tellement-que',["Pour dire « tellement que » : l daraja anna, puis toute un
  "zze7am bezzaf 7tta mchit 3la_rejliya. ||1 Il y a tellement d’|0 embouteillages| que| j’y suis allé| à pied.",
  "ttraks kbir l_daraja_anna ma_d5elch l zzen9a. || La pelleteuse| est grande| au point qu’|3 elle n’est pas entrée| dans| la rue.",
  "ddar Sghira l_daraja_anna lmouch kay5rej bach nd5el! || La maison| est petite| au point que| le chat| sort| pour que| j’entre !",
- "ghali l_daraja_anna D7ekt. || C’était cher| au point que| j’ai ri.",
+ "kan ghali l_daraja_anna D7ekt. ||0,1 C’était cher| au point que| j’ai ri.",
  "l7adi9a zwina l_daraja_anna nsit l5edma. || Le jardin| est beau| au point que| j’ai oublié| le travail.",
  "tferrejna bezzaf 7tta bred atay. ||0 Nous avons|1 tellement|0 regardé| que|4 le thé|3 a refroidi."],
  "bezzaf kbira l_daraja_anna kantlef. || Très| grande| au point que| je me perds.","Pas de bezzaf devant l’adjectif : kbira l daraja anna kantlef.",
  "anna vient de l’arabe standard. Avec des amis, 7tta sonne plus naturel.",[
  ('ordre',"bezzaf kbira l daraja…","L’adjectif seul : kbira l daraja anna…"),
  ('vocabulaire',"kbira bach kantlef","« Pour que » : bach. « Au point que » : l daraja anna."),
- ('registre' if False else 'vocabulaire',"l daraja belli","Après l daraja : anna, ou rien.")])
+ ('registre' if False else 'vocabulaire',"kbira 3lach kantlef","« Pourquoi » : 3lach. « Au point que » : l daraja anna, ou 7tta.")])
 u.dialogue("Perdue chez elle","Ouarzazate. Zineb étudie l’architecture loin d’ici. Elle revient dans son quartier après cinq ans, et se perd à trois rues de chez elle. Ba Lahcen, le doyen, est assis sur sa chaise. Il connaît le chemin. Enfin, l’ancien.",[
  "Zineb : salam a ba_l7sen! tleft f 7oumti! || Bonjour,|1,2 ba Lahcen !| Je me suis perdue| dans| mon quartier !",
- "Ba Lahcen : sahla a benti: sir nichan 7tta l ssinima, w dour 3la limen. || C’est facile,|1,2 ma fille :| va| tout droit|5,6 jusqu’au| cinéma,| et| tourne|10,11 à droite.",
+ "Ba Lahcen : sahla a benti: sir nichan 7tta{jusque#preposition-} l ssinima, w dour 3la limen. || C’est facile,|1,2 ma fille :| va| tout droit|5,6 jusqu’au| cinéma,| et| tourne|10,11 à droite.",
  "Zineb : fin ssinima? || Où est| le cinéma ?",
  "Ba Lahcen : hna_fin kanet ssinima. hedmouha hadi 3amayn. || C’est ici qu’|était| le cinéma.| Ils l’ont démoli| il y a| deux ans.",
  "Zineb : w nne5la lkbira? || Et|2 le grand|1 palmier ?",
@@ -78,7 +78,7 @@ u.dialogue("Perdue chez elle","Ouarzazate. Zineb étudie l’architecture loin d
  "Omar : la! men lma3alim dyal l7ay. ghadi_tkoun mat7af Sghir. || Non !| Elle fait partie des| monuments| du| quartier.| Ce sera|7 un petit|6 musée.",
  "Ba Lahcen : mat7af! w chkoun ghadi ychre7 l nnas? || Un musée !| Et| qui|3,4 va expliquer| aux| gens ?",
  "Omar : nta a ba_l7sen! kat3ref koul 7jra hna. || Toi,|1,2 ba Lahcen !| Tu connais| chaque| pierre| ici.",
- "Zineb : kat3ref 7tta ssinima lli ma_b9atch! || Tu connais| même| le cinéma| qui| n’existe plus !",
+ "Zineb : kat3ref 7tta{même#adverbe-} ssinima lli ma_b9atch! || Tu connais| même| le cinéma| qui| n’existe plus !",
  "Ba Lahcen : ana? wa5a… walakin bla traks f sseb3a! || Moi ?| D’accord…| mais| sans| pelleteuse| à| sept heures !",
  "Zineb : kathDer b7al_ila nta lmoudir! || Tu parles| comme si| c’était toi,| le directeur !",
  "Ba Lahcen : yallah nweSSlek. sir nichan… hna_fin kan l7emmam… || Allez,| je t’accompagne.| Va| tout droit…| c’est ici qu’|était| le hammam…"],[
@@ -99,7 +99,7 @@ u.situation("L’ancien marché","Chez Hassan, l’épicier, une affiche annonce
  ('debut',"chefti? ghadi yhedmou ssou9 l9dim! l7emdoullah! || Tu as vu ?|1,2 On va démolir|4 l’ancien|3 marché !| Dieu merci !",[("w chnou ghadi ybniw f_blaStou? || Et| qu’est-ce qu’|2,3 on va construire| à sa place ?",'projet'),("7ram 3likoum! ma_katfhem walou! || C’est honteux !|2,3 Tu n’y comprends rien !".replace("|| C’est honteux !|2,3 Tu","||0,1 C’est honteux !|2,3 Tu"),'fache')],None),
  ('fache',"ma_kanfhemch? ana 3ayech hna, a Sa7bi. || Je ne comprends pas ?| Moi,| je vis| ici,|4,5 mon ami.",[("3endek l7e99, sme7_liya. chnou ghadi ybniw? ||0,1 Tu as raison,| pardon.| Qu’est-ce qu’|4,5 on va construire ?",'projet'),("wa5a, bslama. || Bon,| au revoir.",'fin-froid')],None),
  ('projet',"3imara kbira, b parking. ssou9 wella 5erba! ||1 Un grand|0 immeuble,| avec| un parking.| Le marché| est devenu| une ruine !",[("bSSe7, 5aSSou yttSle7. walakin hna_fin kan jeddi kaybi3. || C’est vrai,| il faut| le réparer.| Mais| c’est ici que|6 mon grand-père|5,7 vendait.",'souvenir'),("w lpark? ddrari fin ghadi yl3bou? || Et| le parc ?| Les enfants,| où|4,5 vont-ils jouer ?",'souvenir')],None),
- ('souvenir',"hmm… hadchi bSSe7. 7tta ana kebrt hna. || Hmm…| c’est| vrai.|3,4 Moi aussi,| j’ai grandi| ici.".replace("kebrt","kbert").replace("hmm… ","").replace("|| Hmm…| c’est| vrai.|3,4 Moi aussi,| j’ai grandi| ici","|| C’est| vrai.|2,3 Moi aussi,| j’ai grandi| ici"),[("nhDrou m3a lmejles: ySle7ou ssou9, w ybniw parking b3id. || Parlons| au| conseil :| qu’ils réparent| le marché,| et| qu’ils construisent| le parking| plus loin.",'fin-ami'),("yallah nSewwrou ssou9 9bel_ma yhedmouh. || Allez,| photographions| le marché| avant qu’| ils ne le démolissent.",'fin-ami')],None),
+ ('souvenir',"hmm… hadchi bSSe7. 7tta{aussi#adverbe-} ana kebrt hna. || Hmm…| c’est| vrai.|3,4 Moi aussi,| j’ai grandi| ici.".replace("kebrt","kbert").replace("hmm… ","").replace("|| Hmm…| c’est| vrai.|3,4 Moi aussi,| j’ai grandi| ici","|| C’est| vrai.|2,3 Moi aussi,| j’ai grandi| ici"),[("nhDrou m3a lmejles: ySle7ou ssou9, w ybniw parking b3id. || Parlons| au| conseil :| qu’ils réparent| le marché,| et| qu’ils construisent| le parking| plus loin.",'fin-ami'),("yallah nSewwrou ssou9 9bel_ma yhedmouh. || Allez,| photographions| le marché| avant qu’| ils ne le démolissent.",'fin-ami')],None),
  ('fin-ami',"fikra mezyana! gles, nchrebou atay. ||1 Bonne |0idée !| Assieds-toi,|3 nous allons boire| un thé.",[],('reussie',"Hassan retourne l’affiche et note au dos : « 1. Les photos. 2. Le conseil. » Puis il ajoute : « 3. Du sucre. »")),
  ('fin-froid',"bslama. || Au revoir.",[],('maladroite',"Il retourne à sa caisse. Il vit ici : la prochaine fois, commence par lui demander ce qu’il en pense."))])
 u.unite([('Zineb',"étudie l’architecture, se perd dans sa rue"),('Ba Lahcen',"connaît tous les chemins, surtout les anciens"),('Omar',"chef de chantier, finit dans deux semaines")],"Une ville de terre et de repères",

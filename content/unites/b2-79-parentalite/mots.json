@@ -20,8 +20,8 @@
     "theme": "famille",
     "niveau": "B2",
     "exemple": {
-      "arabe": "الأطفال يحتاجو يلعبو كل نهار.",
-      "latin": "l2aTfal ye7tajou yl3bou koul nhar.",
+      "arabe": "الأطفال كيحتاجو يلعبو كل نهار.",
+      "latin": "l2aTfal kay7tajou yl3bou koul nhar.",
       "francais": "Les enfants ont besoin de jouer chaque jour.",
       "audio": null,
       "segments": [
@@ -37,11 +37,11 @@
           ]
         },
         {
-          "arabe": "يحتاجو",
-          "latin": "ye7tajou",
+          "arabe": "كيحتاجو",
+          "latin": "kay7tajou",
           "mot_id": "a2-33-kan7taj",
           "nature": "verbe",
-          "glose": "avoir besoin de, avec « ils »",
+          "glose": "ils ont besoin de",
           "francais_indices": [
             2,
             3
@@ -291,8 +291,8 @@
           "arabe": "مزيان",
           "latin": "mezyan",
           "mot_id": "a1-01-mezyan",
-          "nature": "adverbe",
-          "glose": "bien",
+          "nature": "adjectif",
+          "glose": "bon",
           "francais_indices": [
             7,
             8
@@ -336,8 +336,8 @@
     "theme": "famille",
     "niveau": "B2",
     "exemple": {
-      "arabe": "بدّل ليكوش ل بيبي، عافاك.",
-      "latin": "beddel likouch l bebe, 3afak.",
+      "arabe": "بدّل ليكوش ل البيبي، عافاك.",
+      "latin": "beddel likouch l lbebe, 3afak.",
       "francais": "Change la couche du bébé, s’il te plaît.",
       "audio": null,
       "segments": [
@@ -353,7 +353,7 @@
               "role": "radical"
             }
           ],
-          "glose": "il a changé",
+          "glose": "change",
           "francais_indices": [
             0
           ]
@@ -381,11 +381,11 @@
           ]
         },
         {
-          "arabe": "بيبي",
-          "latin": "bebe",
+          "arabe": "البيبي",
+          "latin": "lbebe",
           "mot_id": null,
           "nature": "nom",
-          "glose": "un bébé",
+          "glose": "le bébé",
           "francais_indices": [
             3,
             4
@@ -717,7 +717,7 @@
       "region": null,
       "registre": "familier",
       "arabe_standard": null,
-      "usage": "Attention, une seule lettre change tout : kayherr, « il chatouille »."
+      "usage": "Avec « moi » : kayherrni. Au passé : herr."
     },
     "emprunt": null,
     "source": {
@@ -921,7 +921,7 @@
       "region": null,
       "registre": "courant",
       "arabe_standard": null,
-      "usage": "Au féminin : mrebb3a. Au pluriel : mrebb3in."
+      "usage": "Au pluriel : mrebb3in. Les « yeux carrés » sont une plaisanterie, comme en français."
     },
     "emprunt": null,
     "source": {
@@ -1019,7 +1019,7 @@
       "region": null,
       "registre": "soutenu",
       "arabe_standard": null,
-      "usage": "Le mot de la télévision. Beaucoup de familles disent simplement les noms des héros."
+      "usage": "Expression de l’arabe standard, celle de la télévision."
     },
     "emprunt": null,
     "source": {
@@ -1047,8 +1047,8 @@
     "theme": "famille",
     "niveau": "B2",
     "exemple": {
-      "arabe": "مسموح ليك تلفازة، غير ساعة.",
-      "latin": "mesmou7 lik telfaza, ghir sa3a.",
+      "arabe": "مسموح ليك التلفازة، غير ساعة.",
+      "latin": "mesmou7 lik ttelfaza, ghir sa3a.",
       "francais": "Tu as droit à la télévision, seulement une heure.",
       "audio": null,
       "segments": [
@@ -1091,11 +1091,23 @@
           ]
         },
         {
-          "arabe": "تلفازة",
-          "latin": "telfaza",
+          "arabe": "التلفازة",
+          "latin": "ttelfaza",
           "mot_id": "a1-12-telfaza",
           "nature": "nom",
-          "glose": "télévision",
+          "parties": [
+            {
+              "arabe": "ال",
+              "latin": "t",
+              "role": "article"
+            },
+            {
+              "arabe": "تلفازة",
+              "latin": "telfaza",
+              "role": "radical"
+            }
+          ],
+          "glose": "la télévision",
           "francais_indices": [
             3,
             4,
@@ -1225,7 +1237,7 @@
       "region": null,
       "registre": "soutenu",
       "arabe_standard": null,
-      "usage": "Au féminin : fa5oura. On entend aussi mefte5er."
+      "usage": "Mot venu de l’arabe standard. Au féminin : fa5oura."
     },
     "emprunt": null,
     "source": {
@@ -1386,34 +1398,17 @@
     "theme": "famille",
     "niveau": "B2",
     "exemple": {
-      "arabe": "كنفطرو مع بعضياتنا كل حدّ.",
-      "latin": "kanfeTrou m3a b3Diyatna koul 7edd.",
-      "francais": "Nous prenons le petit déjeuner ensemble chaque dimanche.",
+      "arabe": "كنفطرو مع بعضياتنا نهار الحد.",
+      "latin": "kanfeTrou m3a b3Diyatna nhar l7edd.",
+      "francais": "Nous prenons le petit déjeuner ensemble le dimanche.",
       "audio": null,
       "segments": [
         {
           "arabe": "كنفطرو",
           "latin": "kanfeTrou",
-          "mot_id": "a1-08-fter",
+          "mot_id": null,
           "nature": "verbe",
-          "parties": [
-            {
-              "arabe": "كن",
-              "latin": "kan",
-              "role": "prefixe"
-            },
-            {
-              "arabe": "فطر",
-              "latin": "feTr",
-              "role": "radical"
-            },
-            {
-              "arabe": "و",
-              "latin": "ou",
-              "role": "suffixe"
-            }
-          ],
-          "glose": "ici : nous rompons le jeûne",
+          "glose": "nous prenons le petit déjeuner",
           "francais_indices": [
             0,
             1,
@@ -1433,22 +1428,13 @@
           ]
         },
         {
-          "arabe": "كل",
-          "latin": "koul",
-          "mot_id": null,
-          "nature": "adjectif",
-          "glose": "chaque",
+          "arabe": "نهار الحد",
+          "latin": "nhar l7edd",
+          "mot_id": "a1-06-7edd",
+          "nature": "expression",
+          "glose": "dimanche",
           "francais_indices": [
-            6
-          ]
-        },
-        {
-          "arabe": "حدّ",
-          "latin": "7edd",
-          "mot_id": null,
-          "nature": "pronom",
-          "glose": "personne",
-          "francais_indices": [
+            6,
             7
           ]
         }
@@ -2075,7 +2061,7 @@
         {
           "arabe": "حتى",
           "latin": "7tta",
-          "mot_id": "a1-03-7tta",
+          "mot_id": null,
           "nature": "adverbe",
           "glose": "aussi",
           "francais_indices": [

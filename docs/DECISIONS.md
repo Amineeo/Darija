@@ -822,6 +822,17 @@ Plan accepté par l'utilisateur le 27 décembre 2026.
 | Numéros d'urgence du Maroc (15 et 141) dans la note culturelle et la fiche | une unité sur la détresse doit dire qui appeler |
 | `jouj dyal d9aye9` gardé sans article | graphie déjà employée dans tout le cours |
 
+## Unités B2 79 et 80
+
+| Décision | Raison |
+|---|---|
+| `Sghir 3la` pour « trop petit pour » ; `Sghir bezzaf 3la` n'est pas donné pour une faute | la source le contient |
+| « Tu as droit à » : `mesmou7 lik` et l'article (`ttelfaza`) | cohérent avec `ttilifoun`, `lmeska` |
+| `7tta` relu selon la phrase : « jusqu'à ce que », « au point que », « même », « aussi » | une seule glose pour tous contredisait la règle enseignée |
+| `l daraja anna` enseigné avec une note, `bezzaf 7tta` à côté | `anna` vient de l'arabe standard ; `7tta` est plus naturel entre amis |
+| `b7al` devant un nom, `b7al ila` devant une phrase entière | les deux exemples qui faisaient l'inverse ont été récrits |
+| `traks`, `lpark`, `lfilaj` écrits sans `x`, `c` seul ni `v` | translittération du cours ; les graphies françaises sont acceptées en réponse |
+
 ## « Mon cahier » par unité
 
 | Décision | Raison |

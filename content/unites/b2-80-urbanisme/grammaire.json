@@ -258,21 +258,9 @@
           {
             "arabe": "الحمّام",
             "latin": "l7emmam",
-            "mot_id": "a1-07-7emmam",
+            "mot_id": null,
             "nature": "nom",
-            "parties": [
-              {
-                "arabe": "ال",
-                "latin": "l",
-                "role": "article"
-              },
-              {
-                "arabe": "حمّام",
-                "latin": "7emmam",
-                "role": "radical"
-              }
-            ],
-            "glose": "la salle de bains",
+            "glose": "le hammam",
             "francais_indices": [
               5,
               6
@@ -1027,8 +1015,8 @@
         "review_status": "a_relire"
       },
       {
-        "arabe": "هنا فين كان الخدمة ديالي. دابا، القهوة ديالي!",
-        "latin": "hna fin kan l5edma dyali. daba, l9ahwa dyali!",
+        "arabe": "هنا فين كانت الخدمة ديالي. دابا، القهوة ديالي!",
+        "latin": "hna fin kanet l5edma dyali. daba, l9ahwa dyali!",
         "francais": "C’est ici qu’était mon travail. Maintenant, c’est mon café !",
         "audio": null,
         "segments": [
@@ -1046,18 +1034,11 @@
             ]
           },
           {
-            "arabe": "كان",
-            "latin": "kan",
+            "arabe": "كانت",
+            "latin": "kanet",
             "mot_id": "a1-02-kan",
             "nature": "verbe",
-            "parties": [
-              {
-                "arabe": "كان",
-                "latin": "kan",
-                "role": "radical"
-              }
-            ],
-            "glose": "il était",
+            "glose": "elle était",
             "francais_indices": [
               4
             ]
@@ -1690,9 +1671,9 @@
           {
             "arabe": "سكن",
             "latin": "sken",
-            "mot_id": "a1-07-sken",
+            "mot_id": null,
             "nature": "verbe",
-            "glose": "habite",
+            "glose": "il a habité",
             "francais_indices": [
               7,
               8,
@@ -1780,21 +1761,9 @@
           {
             "arabe": "رجعت",
             "latin": "rje3t",
-            "mot_id": "a2-18-rje3",
+            "mot_id": null,
             "nature": "verbe",
-            "parties": [
-              {
-                "arabe": "رجع",
-                "latin": "rje3",
-                "role": "radical"
-              },
-              {
-                "arabe": "ت",
-                "latin": "t",
-                "role": "suffixe"
-              }
-            ],
-            "glose": "je suis rentré",
+            "glose": "je suis redevenu",
             "francais_indices": [
               5,
               6,
@@ -2019,9 +1988,9 @@
         "review_status": "a_relire"
       },
       {
-        "arabe": "المدينة مضوّية، بحال إلا نهار.",
-        "latin": "lmdina mDewwya, b7al ila nhar.",
-        "francais": "La ville est éclairée comme s’il faisait jour.",
+        "arabe": "المدينة مضوّية، بحال إلا حنا ف النهار.",
+        "latin": "lmdina mDewwya, b7al ila 7na f nnhar.",
+        "francais": "La ville est éclairée comme si nous étions en plein jour.",
         "audio": null,
         "segments": [
           {
@@ -2070,15 +2039,38 @@
             ]
           },
           {
-            "arabe": "نهار",
-            "latin": "nhar",
-            "mot_id": "a1-06-nhar",
-            "nature": "nom",
-            "glose": "jour",
+            "arabe": "حنا",
+            "latin": "7na",
+            "mot_id": null,
+            "nature": "pronom",
+            "glose": "nous",
             "francais_indices": [
               6,
-              7,
-              8
+              7
+            ]
+          },
+          {
+            "arabe": "ف",
+            "latin": "f",
+            "mot_id": "a1-01-f",
+            "nature": "preposition",
+            "glose": "dans",
+            "francais_indices": [
+              8,
+              9,
+              10
+            ]
+          },
+          {
+            "arabe": "النهار",
+            "latin": "nnhar",
+            "mot_id": null,
+            "nature": "nom",
+            "glose": "le jour",
+            "francais_indices": [
+              8,
+              9,
+              10
             ]
           }
         ],
@@ -2226,9 +2218,9 @@
         "review_status": "a_relire"
       },
       {
-        "arabe": "تفرّجنا ف التراكس بحال إلا فيلم.",
-        "latin": "tferrejna f ttraks b7al ila film.",
-        "francais": "Nous avons regardé la pelleteuse comme si c’était un film.",
+        "arabe": "تفرّجنا ف التراكس بحال إلا كنشوفو فيلم.",
+        "latin": "tferrejna f ttraks b7al ila kanchoufou film.",
+        "francais": "Nous avons regardé la pelleteuse comme si nous regardions un film.",
         "audio": null,
         "segments": [
           {
@@ -2290,14 +2282,23 @@
             ]
           },
           {
+            "arabe": "كنشوفو",
+            "latin": "kanchoufou",
+            "mot_id": "a1-02-chaf",
+            "nature": "verbe",
+            "glose": "nous regardons",
+            "francais_indices": [
+              7,
+              8
+            ]
+          },
+          {
             "arabe": "فيلم",
             "latin": "film",
             "mot_id": "a1-15-film",
             "nature": "nom",
             "glose": "film",
             "francais_indices": [
-              7,
-              8,
               9,
               10
             ]
@@ -2477,7 +2478,7 @@
     "notion_id": "notion-tellement-que",
     "regle": [
       "Pour dire « tellement que » : l daraja anna, puis toute une phrase. kbira l daraja anna…, « si grande que… ».",
-      "L’adjectif vient avant, sans « tellement » : kbira, ghali, bezzaf. On peut dire aussi l daraja, sans anna.",
+      "L’adjectif vient avant, sans « tellement » : kbira l daraja anna. On peut dire aussi l daraja, sans anna.",
       "Plus simple, avec 7tta : bezzaf 7tta…, « tellement que… »."
     ],
     "schema": {
@@ -2535,9 +2536,9 @@
         {
           "arabe": "ما عرفتش",
           "latin": "ma 3reftch",
-          "mot_id": "a1-10-3ref",
+          "mot_id": null,
           "nature": "verbe",
-          "glose": "je ne sais pas, je ne connais pas",
+          "glose": "je n’ai pas reconnu",
           "francais_indices": [
             7,
             8,
@@ -2629,9 +2630,9 @@
           {
             "arabe": "ما عرفتش",
             "latin": "ma 3reftch",
-            "mot_id": "a1-10-3ref",
+            "mot_id": null,
             "nature": "verbe",
-            "glose": "je ne sais pas, je ne connais pas",
+            "glose": "je n’ai pas reconnu",
             "francais_indices": [
               7,
               8,
@@ -2920,9 +2921,9 @@
           {
             "arabe": "حتى",
             "latin": "7tta",
-            "mot_id": "a1-03-7tta",
-            "nature": "adverbe",
-            "glose": "aussi",
+            "mot_id": null,
+            "nature": "connecteur",
+            "glose": "au point que",
             "francais_indices": [
               6
             ]
@@ -2950,7 +2951,7 @@
         "review_status": "a_relire"
       },
       {
-        "arabe": "الكرا غلى لدرجة أنّ بزاف د الناس مشاو.",
+        "arabe": "الكرا غلا لدرجة أنّ بزاف د الناس مشاو.",
         "latin": "lkra ghla l daraja anna bezzaf d nnas mchaw.",
         "francais": "Le loyer a augmenté au point que beaucoup de gens sont partis.",
         "audio": null,
@@ -2979,11 +2980,11 @@
             ]
           },
           {
-            "arabe": "غلى",
+            "arabe": "غلا",
             "latin": "ghla",
-            "mot_id": "a1-04-ghali",
-            "nature": "adjectif",
-            "glose": "plus cher (que), invariable",
+            "mot_id": null,
+            "nature": "verbe",
+            "glose": "il a augmenté",
             "francais_indices": [
               2,
               3
@@ -3046,9 +3047,9 @@
           {
             "arabe": "مشاو",
             "latin": "mchaw",
-            "mot_id": "a1-05-mcha",
+            "mot_id": null,
             "nature": "verbe",
-            "glose": "ils sont allés",
+            "glose": "ils sont partis",
             "francais_indices": [
               10,
               11
@@ -3084,8 +3085,8 @@
             "arabe": "هاني",
             "latin": "hani",
             "mot_id": null,
-            "nature": "expression",
-            "glose": "me voici",
+            "nature": "adjectif",
+            "glose": "calme",
             "francais_indices": [
               2,
               3
@@ -3129,9 +3130,9 @@
           {
             "arabe": "الساعة",
             "latin": "ssa3a",
-            "mot_id": "a1-06-sa3a",
+            "mot_id": null,
             "nature": "nom",
-            "glose": "l’heure",
+            "glose": "la montre, l’horloge",
             "francais_indices": [
               9,
               10
@@ -3179,9 +3180,9 @@
           {
             "arabe": "حتى",
             "latin": "7tta",
-            "mot_id": "a1-03-7tta",
-            "nature": "adverbe",
-            "glose": "aussi",
+            "mot_id": null,
+            "nature": "connecteur",
+            "glose": "au point que",
             "francais_indices": [
               6
             ]
@@ -3469,11 +3470,30 @@
         "review_status": "a_relire"
       },
       {
-        "arabe": "غالي لدرجة أنّ ضحكت.",
-        "latin": "ghali l daraja anna D7ekt.",
+        "arabe": "كان غالي لدرجة أنّ ضحكت.",
+        "latin": "kan ghali l daraja anna D7ekt.",
         "francais": "C’était cher au point que j’ai ri.",
         "audio": null,
         "segments": [
+          {
+            "arabe": "كان",
+            "latin": "kan",
+            "mot_id": "a1-02-kan",
+            "nature": "verbe",
+            "parties": [
+              {
+                "arabe": "كان",
+                "latin": "kan",
+                "role": "radical"
+              }
+            ],
+            "glose": "il était",
+            "francais_indices": [
+              0,
+              1,
+              2
+            ]
+          },
           {
             "arabe": "غالي",
             "latin": "ghali",
@@ -3658,9 +3678,9 @@
           {
             "arabe": "حتى",
             "latin": "7tta",
-            "mot_id": "a1-03-7tta",
-            "nature": "adverbe",
-            "glose": "aussi",
+            "mot_id": null,
+            "nature": "connecteur",
+            "glose": "au point que",
             "francais_indices": [
               4
             ]
@@ -3778,8 +3798,8 @@
       },
       {
         "nature": "vocabulaire",
-        "erreur": "l daraja belli",
-        "explication": "Après l daraja : anna, ou rien."
+        "erreur": "kbira 3lach kantlef",
+        "explication": "« Pourquoi » : 3lach. « Au point que » : l daraja anna, ou 7tta."
       }
     ],
     "source": {

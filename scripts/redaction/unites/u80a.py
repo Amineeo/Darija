@@ -40,7 +40,7 @@ tta25ir ; التأخير ; nom ; ta25ir ; - ; le retard
 ta25irat ; تأخيرات ; nom ; ta25ir ; - ; des retards
 lhaDaba ; الهضبة ; nom ; hadaba ; - ; la colline, le plateau
 haDaba ; هضبة ; nom ; hadaba ; - ; une colline, un plateau
-ba_l7sen ; با الحسن ; nom ; - ; - ; ba Lahcen
+ba_l7sen ; با لحسن ; nom ; - ; - ; ba Lahcen
 hna_fin ; هنا فين ; adverbe ; - ; - ; c’est ici que
 l_daraja_anna ; لدرجة أنّ ; connecteur ; - ; - ; au point que
 bnaw ; بناو ; verbe ; bna ; - ; ils ont construit
@@ -52,7 +52,7 @@ kantlef ; كنتلف ; verbe ; - ; - ; je me perds
 7oumti ; حومتي ; nom ; a1-07-7ouma ; 7oumt.حومت.r+i.ي.o ; mon quartier
 3ali ; عالي ; adjectif ; - ; - ; haut
 3alya ; عالية ; adjectif ; - ; - ; haute
-katbeddel ; كتبدّل ; verbe ; b1-37-tbeddel ; - ; elle change
+katbeddel ; كتبدّل ; verbe ; b1-37-tbeddel ; - ; tu changes
 tbeddlat ; تبدّلات ; verbe ; b1-37-tbeddel ; - ; elle a changé
 tteSwira ; التصويرة ; nom ; - ; - ; la photo
 TTerbouch ; الطربوش ; nom ; b1-49-terbouch ; - ; le tarbouche
@@ -108,6 +108,26 @@ Tri9 ; طريق ; nom ; - ; - ; une route
 SSougan ; الصوڭان ; nom ; - ; - ; la conduite
 kanchoufha ; كنشوفها ; verbe ; a1-02-chaf ; kanchouf.كنشوف.r+ha.ها.o ; je la vois
 ma_nbehertch ; ما نبهرتش ; verbe ; - ; - ; je n’ai pas été impressionné
+wella ; ولّا ; verbe ; a2-36-wella ; - ; est devenu
+7tta ; حتى ; connecteur ; - ; - ; au point que
+ghla ; غلا ; verbe ; - ; - ; il a augmenté
+hani ; هاني ; adjectif ; - ; - ; calme
+ja ; جا ; verbe ; - ; - ; il est venu
+kemmel ; كمّل ; verbe ; - ; - ; il a fini
+hadi ; هادي ; adverbe ; - ; - ; il y a, cela fait
+9rib ; قريب ; adjectif ; - ; - ; près, proche
+9riba ; قريبة ; adjectif ; - ; - ; près, proche, au féminin
+katban ; كتبان ; verbe ; - ; - ; on la voit
+l7emmam ; الحمّام ; nom ; - ; - ; le hammam
+ssa3a ; الساعة ; nom ; - ; - ; la montre, l’horloge
+sken ; سكن ; verbe ; - ; - ; il a habité
+bghaw ; بغاو ; verbe ; - ; - ; ils ont voulu
+kat9ra ; كتقرا ; verbe ; - ; - ; elle étudie
+ma_3reftch ; ما عرفتش ; verbe ; - ; - ; je n’ai pas reconnu
+rje3t ; رجعت ; verbe ; - ; - ; je suis redevenu
+mchaw ; مشاو ; verbe ; - ; - ; ils sont partis
+9derti ; قدرتي ; verbe ; - ; - ; tu peux (avec ila)
+nnhar ; النهار ; nom ; - ; - ; le jour
 l5ir ; الخير ; nom ; - ; - ; le bien
 9belna ; قبلنا ; preposition ; - ; 9bel.قبل.r+na.نا.o ; avant nous
 hedmti ; هدمتي ; verbe ; hdem ; - ; tu as démoli
@@ -121,19 +141,19 @@ kayfiyye9na ; كيفيّقنا ; verbe ; - ; kayfiyye9.كيفيّق.r+na.نا.o 
 ''')
 u.verbe('bna','bna','بنا',['construire, bâtir'],('b1-51-humour',0,0),([('bk','bn')],[('بك','بن')]),conj(['construis','construis','construit','construisons','construisez','construisent'],'construit','construire'),'defectueux','sentences.csv:3212','La source donne nbniw ; les autres formes suivent le modèle de bka.',[
  "jeddi bna had ddar b yeddih. || Mon grand-père| a construit| cette| maison| de| ses mains.",
- "chnou kaybniw 7da lmdrasa? || Qu’est-ce que| l’on construit| à côté de| l’école ?".replace("| l’on construit","| ils construisent"),
+ "chnou kaybniw 7da lmdrasa? || Qu’est-ce qu’| ils construisent| à côté de| l’école ?".replace("| l’on construit","| ils construisent"),
  "ghadi ybniw parking. ||0,1 Ils vont construire| un parking.",
  "bnina hna, 7it lblaSa zwina. || Nous avons construit| ici,| parce que| l’endroit| est beau.",
  "ma_bnaw walou f had l7ay. || Ils n’ont| rien| construit| dans| ce| quartier.".replace("|| Ils n’ont| rien| construit| dans| ce| quartier","||0 Ils n’ont|1 rien|0 construit|2 dans|3 ce|4 quartier"),
  "bghit nbni chi 7aja Sghira. || Je veux| construire|2,3 quelque chose|4 de petit.",
  "nti lli bniti had l7iT? ||0,1 C’est toi qui| as construit| ce| mur ?",
  "bni b l7jer, machi b ssima! || Construis| en| pierre,| pas| en| ciment !"])
-u.verbe('hdem','hdem','هدم',['démolir'],('a1-12-journee',1,0),([('5dem','hdem'),('5edm','hedm'),('5dm','hdm')],[('خدم','هدم')]),conj(['démolis','démolis','démolit','démolissons','démolissez','démolissent'],'démoli','démolir'),'regulier',None,'Formes d’après le modèle de 5dem.',[
+u.verbe('hdem','hdem','هدم',['démolir'],('a1-12-journee',1,0),([('5dem','hdem'),('5edm','hedm'),('5dm','hdm')],[('خدم','هدم')]),conj(['démolis','démolis','démolit','démolissons','démolissez','démolissent'],'démoli','démolir'),'regulier',None,'Formes d’après le modèle de 5dem. On entend aussi riyyeb.',[
  "hedmou ssinima l9dima. || Ils ont démoli|2 l’ancien|1 cinéma.",
  "ttraks hdem l7iT f d9i9a. || La pelleteuse| a démoli| le mur| en| une minute.",
  "ma_thedmouch had l9eSba! || Ne démolissez pas| cette| casbah !",
  "ghadi yhedmou l5erba nhar ttnin. ||0,1 Ils vont démolir| la ruine|3,4 lundi.",
  "3lach katehdem ddar? mazal mezyana! || Pourquoi| démolis-tu| la maison ?| Elle est encore| bien !".replace("katehdem","kathdem"),
  "hdemna l7iT, w d5lat chchemch. || Nous avons démoli| le mur,| et|4 le soleil|3 est entré.",
- "baba ma_bghach yhdem ddar jeddi. || Mon père| ne veut pas| démolir| la maison| de mon grand-père.",
+ "baba ma_bghach yhdem dar jeddi. || Mon père| ne veut pas| démolir| la maison| de mon grand-père.",
  "sahel thdem, S3ib tbni. || Il est facile| de démolir,| difficile| de construire."])

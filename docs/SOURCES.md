@@ -34,7 +34,7 @@ Unité 1 : quand `source.type` vaut `doda`, la référence donne la ligne d'orig
 - https://huggingface.co/datasets/atlasia/DODa-audio-dataset (« Moroccan Darija Speech Dataset », AtlasIA, 2025). Accès par compte, conditions acceptées par l'utilisateur.
 - Licence **MIT**, lue à la source le 26 décembre 2026. Les textes viennent de DODa : la règle CC BY-NC 4.0 reste appliquée.
 - 12 743 phrases, 9 h 46, sept voix (quatre femmes, trois hommes), 16 kHz. Crédits : Mahmoud Bidry, Youssef Zaidoune, communauté AtlasIA. Attribution dans « Moi › À propos ».
-- Utilisé : 3353 enregistrements. `scripts/audio/doda.json` donne le rang de chacun ; dans `ecoute.json`, `source.ref` vaut `train <rang>`. Volume réglé, silences coupés, MP3 mono.
+- Utilisé : 3422 enregistrements. `scripts/audio/doda.json` donne le rang de chacun ; dans `ecoute.json`, `source.ref` vaut `train <rang>`. Volume réglé, silences coupés, MP3 mono.
 - Refaire l'extraction : télécharger les `.parquet` dans `sources/doda-audio/`, puis `python3 -I scripts/audio/extraire-doda.py <dossier>` et `npm run audio:import -- <dossier>`.
 - **Personne n'a écouté ces extraits.** Ils ont été comparés à une transcription automatique (`ychafiqui/whisper-small-darija`, puis `medium` pour les doutes) : 5 écartés pour cela, 5 autres pour leur sens ou leur forme. Unités 9 et 10 : 64 gardés, 6 écartés pour un doute ou un texte ambigu.
 
