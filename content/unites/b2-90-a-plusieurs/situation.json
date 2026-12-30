@@ -1,0 +1,1163 @@
+{
+  "id": "b2-90-situation",
+  "titre": "La table des sept",
+  "mission": "Un café, sept amis, une seule table. Ils parlent tous en même temps de vacances. Tu connais Omar, et lui te connaît. Il reste une chaise. Tu t’assieds, et tu attends un silence. Il n’y en a pas.",
+  "depart": "debut",
+  "noeuds": [
+    {
+      "id": "debut",
+      "personnage": "Omar",
+      "replique": {
+        "arabe": "…و أنا ڭلت ليهم: البحر! الآخرين ڭالو: الجبل!",
+        "latin": "…w ana goult lihoum: lb7er! la5rin galou: jjbel!",
+        "francais": "…Et moi, je leur ai dit : la mer ! Les autres ont dit : la montagne !",
+        "audio": null,
+        "segments": [
+          {
+            "arabe": "و",
+            "latin": "w",
+            "mot_id": "a1-01-w",
+            "nature": "connecteur",
+            "glose": "et",
+            "francais_indices": [
+              0
+            ]
+          },
+          {
+            "arabe": "أنا",
+            "latin": "ana",
+            "mot_id": "a1-01-ana",
+            "nature": "pronom",
+            "glose": "moi, je",
+            "francais_indices": [
+              1
+            ]
+          },
+          {
+            "arabe": "ڭلت",
+            "latin": "goult",
+            "mot_id": "b1-38-gal",
+            "nature": "verbe",
+            "glose": "j’ai dit",
+            "francais_indices": [
+              2,
+              3,
+              4,
+              5
+            ]
+          },
+          {
+            "arabe": "ليهم",
+            "latin": "lihoum",
+            "mot_id": null,
+            "nature": "preposition",
+            "parties": [
+              {
+                "arabe": "لي",
+                "latin": "li",
+                "nature": "preposition",
+                "role": "preposition"
+              },
+              {
+                "arabe": "هم",
+                "latin": "houm",
+                "nature": "pronom",
+                "role": "pronom"
+              }
+            ],
+            "glose": "à eux, leur",
+            "francais_indices": [
+              2,
+              3,
+              4,
+              5
+            ]
+          },
+          {
+            "arabe": "البحر",
+            "latin": "lb7er",
+            "mot_id": "a1-05-b7er",
+            "nature": "nom",
+            "parties": [
+              {
+                "arabe": "ال",
+                "latin": "l",
+                "role": "article"
+              },
+              {
+                "arabe": "بحر",
+                "latin": "b7er",
+                "role": "radical"
+              }
+            ],
+            "glose": "la mer, la plage",
+            "francais_indices": [
+              6,
+              7
+            ]
+          },
+          {
+            "arabe": "الآخرين",
+            "latin": "la5rin",
+            "mot_id": "b2-90-la5rin",
+            "nature": "nom",
+            "glose": "les autres",
+            "francais_indices": [
+              8,
+              9
+            ]
+          },
+          {
+            "arabe": "ڭالو",
+            "latin": "galou",
+            "mot_id": "a1-14-goul",
+            "nature": "verbe",
+            "glose": "ils ont dit ; ici : on dit",
+            "francais_indices": [
+              10,
+              11
+            ]
+          },
+          {
+            "arabe": "الجبل",
+            "latin": "jjbel",
+            "mot_id": "a1-13-jbel",
+            "nature": "nom",
+            "parties": [
+              {
+                "arabe": "ال",
+                "latin": "j",
+                "role": "article"
+              },
+              {
+                "arabe": "جبل",
+                "latin": "jbel",
+                "role": "radical"
+              }
+            ],
+            "glose": "la montagne",
+            "francais_indices": [
+              12,
+              13
+            ]
+          }
+        ]
+      },
+      "choix": [
+        {
+          "phrase": {
+            "arabe": "بلا ما نقاطعكم، واش نقدر نزيد شي حاجة؟",
+            "latin": "bla ma n9aTe3koum, wach n9der nzid chi 7aja?",
+            "francais": "Sans vouloir vous couper, est-ce que je peux ajouter quelque chose ?",
+            "audio": null,
+            "segments": [
+              {
+                "arabe": "بلا ما نقاطعكم",
+                "latin": "bla ma n9aTe3koum",
+                "mot_id": "b2-90-bla-ma-n9ate3koum",
+                "nature": "expression",
+                "glose": "sans vouloir vous couper",
+                "francais_indices": [
+                  0,
+                  1,
+                  2,
+                  3
+                ]
+              },
+              {
+                "arabe": "واش",
+                "latin": "wach",
+                "mot_id": "a1-01-wach",
+                "nature": "interrogatif",
+                "glose": "est-ce que",
+                "francais_indices": [
+                  4,
+                  5
+                ]
+              },
+              {
+                "arabe": "نقدر نزيد شي حاجة",
+                "latin": "n9der nzid chi 7aja",
+                "mot_id": "b2-90-n9der-nzid",
+                "nature": "expression",
+                "glose": "je peux ajouter quelque chose",
+                "francais_indices": [
+                  6,
+                  7,
+                  8,
+                  9,
+                  10
+                ]
+              }
+            ]
+          },
+          "suivant": "parole"
+        },
+        {
+          "phrase": {
+            "arabe": "حتّى أنا كنبغي البحر!",
+            "latin": "7tta ana kanbghi lb7er!",
+            "francais": "Moi aussi, j’aime la mer !",
+            "audio": null,
+            "segments": [
+              {
+                "arabe": "حتّى أنا",
+                "latin": "7tta ana",
+                "mot_id": "b2-90-7tta-ana",
+                "nature": "expression",
+                "glose": "moi aussi",
+                "francais_indices": [
+                  0,
+                  1
+                ]
+              },
+              {
+                "arabe": "كنبغي",
+                "latin": "kanbghi",
+                "mot_id": "a1-03-bgha",
+                "nature": "verbe",
+                "parties": [
+                  {
+                    "arabe": "كن",
+                    "latin": "kan",
+                    "role": "prefixe"
+                  },
+                  {
+                    "arabe": "بغي",
+                    "latin": "bghi",
+                    "role": "radical"
+                  }
+                ],
+                "glose": "j’aime",
+                "francais_indices": [
+                  2,
+                  3
+                ]
+              },
+              {
+                "arabe": "البحر",
+                "latin": "lb7er",
+                "mot_id": "a1-05-b7er",
+                "nature": "nom",
+                "parties": [
+                  {
+                    "arabe": "ال",
+                    "latin": "l",
+                    "role": "article"
+                  },
+                  {
+                    "arabe": "بحر",
+                    "latin": "b7er",
+                    "role": "radical"
+                  }
+                ],
+                "glose": "la mer, la plage",
+                "francais_indices": [
+                  4,
+                  5
+                ]
+              }
+            ]
+          },
+          "suivant": "camp"
+        }
+      ],
+      "fin": null
+    },
+    {
+      "id": "camp",
+      "personnage": "Omar",
+      "replique": {
+        "arabe": "سمعتو؟ حتّى هو! دابا حنا جوج. و نتا، فين بغيتي تمشي؟",
+        "latin": "sme3tou? 7tta houwa! daba 7na jouj. w nta, fin bghiti tmchi?",
+        "francais": "Vous avez entendu ? Lui aussi ! Maintenant, nous sommes deux. Et toi, où veux-tu aller ?",
+        "audio": null,
+        "segments": [
+          {
+            "arabe": "سمعتو",
+            "latin": "sme3tou",
+            "mot_id": "a2-21-sme3t",
+            "nature": "verbe",
+            "parties": [
+              {
+                "arabe": "سمع",
+                "latin": "sme3",
+                "role": "radical"
+              },
+              {
+                "arabe": "ت",
+                "latin": "t",
+                "role": "suffixe"
+              },
+              {
+                "arabe": "و",
+                "latin": "ou",
+                "nature": "pronom",
+                "role": "pronom"
+              }
+            ],
+            "glose": "je l’ai entendu",
+            "francais_indices": [
+              0,
+              1,
+              2
+            ]
+          },
+          {
+            "arabe": "حتّى هو",
+            "latin": "7tta houwa",
+            "mot_id": "b2-90-7tta-ana",
+            "nature": "expression",
+            "glose": "lui aussi",
+            "francais_indices": [
+              3,
+              4
+            ]
+          },
+          {
+            "arabe": "دابا",
+            "latin": "daba",
+            "mot_id": "a1-02-daba",
+            "nature": "adverbe",
+            "glose": "maintenant",
+            "francais_indices": [
+              5
+            ]
+          },
+          {
+            "arabe": "حنا",
+            "latin": "7na",
+            "mot_id": null,
+            "nature": "pronom",
+            "glose": "nous",
+            "francais_indices": [
+              6,
+              7
+            ]
+          },
+          {
+            "arabe": "جوج",
+            "latin": "jouj",
+            "mot_id": "a1-04-jouj",
+            "nature": "nombre",
+            "glose": "deux",
+            "francais_indices": [
+              8
+            ]
+          },
+          {
+            "arabe": "و",
+            "latin": "w",
+            "mot_id": "a1-01-w",
+            "nature": "connecteur",
+            "glose": "et",
+            "francais_indices": [
+              9
+            ]
+          },
+          {
+            "arabe": "نتا",
+            "latin": "nta",
+            "mot_id": "a1-01-nta",
+            "nature": "pronom",
+            "glose": "toi, à un homme",
+            "francais_indices": [
+              10
+            ]
+          },
+          {
+            "arabe": "فين",
+            "latin": "fin",
+            "mot_id": "a1-02-fin",
+            "nature": "interrogatif",
+            "glose": "où",
+            "francais_indices": [
+              11
+            ]
+          },
+          {
+            "arabe": "بغيتي",
+            "latin": "bghiti",
+            "mot_id": "a1-03-bgha",
+            "nature": "verbe",
+            "parties": [
+              {
+                "arabe": "بغي",
+                "latin": "bghi",
+                "role": "radical"
+              },
+              {
+                "arabe": "تي",
+                "latin": "ti",
+                "role": "suffixe"
+              }
+            ],
+            "glose": "tu veux",
+            "francais_indices": [
+              12
+            ]
+          },
+          {
+            "arabe": "تمشي",
+            "latin": "tmchi",
+            "mot_id": "a1-05-mcha",
+            "nature": "verbe",
+            "parties": [
+              {
+                "arabe": "ت",
+                "latin": "t",
+                "role": "prefixe"
+              },
+              {
+                "arabe": "مشي",
+                "latin": "mchi",
+                "role": "radical"
+              }
+            ],
+            "glose": "aller, avec « tu »",
+            "francais_indices": [
+              13
+            ]
+          }
+        ]
+      },
+      "choix": [
+        {
+          "phrase": {
+            "arabe": "سمعت بلّي الصويرة زوينة، و ما فيهاش الزحام.",
+            "latin": "sme3t belli SSwira zwina, w ma fihach zz7am.",
+            "francais": "On m’a dit que Essaouira est belle, et qu’il n’y a pas de foule.",
+            "audio": null,
+            "segments": [
+              {
+                "arabe": "سمعت بلّي",
+                "latin": "sme3t belli",
+                "mot_id": "b2-90-sme3t-belli",
+                "nature": "expression",
+                "glose": "on m’a dit que, j’ai entendu dire que",
+                "francais_indices": [
+                  0,
+                  1,
+                  2,
+                  3,
+                  4
+                ]
+              },
+              {
+                "arabe": "الصويرة",
+                "latin": "SSwira",
+                "mot_id": null,
+                "nature": "nom",
+                "glose": "Essaouira",
+                "francais_indices": [
+                  5
+                ]
+              },
+              {
+                "arabe": "زوينة",
+                "latin": "zwina",
+                "mot_id": "a1-11-zwin",
+                "nature": "adjectif",
+                "parties": [
+                  {
+                    "arabe": "زوين",
+                    "latin": "zwin",
+                    "role": "radical"
+                  },
+                  {
+                    "arabe": "ة",
+                    "latin": "a",
+                    "role": "suffixe"
+                  }
+                ],
+                "glose": "belle",
+                "francais_indices": [
+                  6,
+                  7
+                ]
+              },
+              {
+                "arabe": "و",
+                "latin": "w",
+                "mot_id": "a1-01-w",
+                "nature": "connecteur",
+                "glose": "et",
+                "francais_indices": [
+                  8
+                ]
+              },
+              {
+                "arabe": "ما فيهاش",
+                "latin": "ma fihach",
+                "mot_id": "a2-22-fih",
+                "nature": "negation",
+                "glose": "il n’y a pas dedans, pour un nom féminin",
+                "francais_indices": [
+                  9,
+                  10,
+                  11,
+                  12,
+                  13,
+                  14
+                ]
+              },
+              {
+                "arabe": "الزحام",
+                "latin": "zz7am",
+                "mot_id": "a2-22-z7am",
+                "nature": "nom",
+                "parties": [
+                  {
+                    "arabe": "ال",
+                    "latin": "z",
+                    "nature": "article",
+                    "role": "article"
+                  },
+                  {
+                    "arabe": "زحام",
+                    "latin": "z7am",
+                    "role": "radical"
+                  }
+                ],
+                "glose": "la foule, les embouteillages",
+                "francais_indices": [
+                  15,
+                  16
+                ]
+              }
+            ]
+          },
+          "suivant": "fin-bonne"
+        },
+        {
+          "phrase": {
+            "arabe": "ما عرفت… ڭولو نتوما.",
+            "latin": "ma 3reft… goulou ntouma.",
+            "francais": "Je ne sais pas… dites, vous.",
+            "audio": null,
+            "segments": [
+              {
+                "arabe": "ما عرفت",
+                "latin": "ma 3reft",
+                "mot_id": "a1-10-3ref",
+                "nature": "verbe",
+                "glose": "je ne connais (aucun)",
+                "francais_indices": [
+                  0,
+                  1,
+                  2,
+                  3
+                ]
+              },
+              {
+                "arabe": "ڭولو",
+                "latin": "goulou",
+                "mot_id": "b1-38-gal",
+                "nature": "verbe",
+                "parties": [
+                  {
+                    "arabe": "ڭول",
+                    "latin": "goul",
+                    "role": "radical"
+                  },
+                  {
+                    "arabe": "و",
+                    "latin": "ou",
+                    "role": "suffixe"
+                  }
+                ],
+                "glose": "dites",
+                "francais_indices": [
+                  4
+                ]
+              },
+              {
+                "arabe": "نتوما",
+                "latin": "ntouma",
+                "mot_id": "b2-90-ntouma",
+                "nature": "pronom",
+                "glose": "vous, à plusieurs personnes",
+                "francais_indices": [
+                  5
+                ]
+              }
+            ]
+          },
+          "suivant": "fin-silence"
+        }
+      ],
+      "fin": null
+    },
+    {
+      "id": "parole",
+      "personnage": "Omar",
+      "replique": {
+        "arabe": "سكوت، أ الجماعة! نوبتو! ڭول لينا، حنا كنسمعو.",
+        "latin": "skout, a jjma3a! noubtou! goul lina, 7na kansme3ou.",
+        "francais": "Silence, la compagnie ! C’est son tour ! Dis-nous, nous, nous écoutons.",
+        "audio": null,
+        "segments": [
+          {
+            "arabe": "سكوت",
+            "latin": "skout",
+            "mot_id": "b1-61-skout",
+            "nature": "expression",
+            "glose": "silence !",
+            "francais_indices": [
+              0
+            ]
+          },
+          {
+            "arabe": "أ",
+            "latin": "a",
+            "mot_id": null,
+            "nature": "expression",
+            "glose": "ô, pour appeler",
+            "francais_indices": [
+              1,
+              2
+            ]
+          },
+          {
+            "arabe": "الجماعة",
+            "latin": "jjma3a",
+            "mot_id": "b2-90-jma3a",
+            "nature": "nom",
+            "parties": [
+              {
+                "latin": "j",
+                "arabe": "ال",
+                "role": "article",
+                "nature": "article"
+              },
+              {
+                "latin": "jma3a",
+                "arabe": "جماعة",
+                "role": "radical"
+              }
+            ],
+            "glose": "la bande, le groupe d’amis",
+            "francais_indices": [
+              1,
+              2
+            ]
+          },
+          {
+            "arabe": "نوبتو",
+            "latin": "noubtou",
+            "mot_id": "a2-33-nouba",
+            "nature": "nom",
+            "parties": [
+              {
+                "arabe": "نوبت",
+                "latin": "noubt",
+                "role": "radical"
+              },
+              {
+                "arabe": "و",
+                "latin": "ou",
+                "nature": "pronom",
+                "role": "pronom"
+              }
+            ],
+            "glose": "son tour, à lui",
+            "francais_indices": [
+              3,
+              4,
+              5,
+              6
+            ]
+          },
+          {
+            "arabe": "ڭول لينا",
+            "latin": "goul lina",
+            "mot_id": "b2-90-goul-liya",
+            "nature": "expression",
+            "glose": "dis-nous",
+            "francais_indices": [
+              7
+            ]
+          },
+          {
+            "arabe": "حنا",
+            "latin": "7na",
+            "mot_id": null,
+            "nature": "pronom",
+            "glose": "nous",
+            "francais_indices": [
+              8
+            ]
+          },
+          {
+            "arabe": "كنسمعو",
+            "latin": "kansme3ou",
+            "mot_id": "a2-30-sme3",
+            "nature": "verbe",
+            "glose": "nous écoutons",
+            "francais_indices": [
+              9,
+              10
+            ]
+          }
+        ]
+      },
+      "choix": [
+        {
+          "phrase": {
+            "arabe": "نقدرو نمشيو ل الصويرة: كاين البحر، و البرد ديال الجبل!",
+            "latin": "n9edrou nmchiw l SSwira: kayn lb7er, w lberd dyal jjbel!",
+            "francais": "Nous pouvons aller à Essaouira : il y a la mer, et le froid de la montagne !",
+            "audio": null,
+            "segments": [
+              {
+                "arabe": "نقدرو",
+                "latin": "n9edrou",
+                "mot_id": "b1-40-9der",
+                "nature": "verbe",
+                "glose": "pouvoir, avec « nous »",
+                "francais_indices": [
+                  0,
+                  1
+                ]
+              },
+              {
+                "arabe": "نمشيو",
+                "latin": "nmchiw",
+                "mot_id": "a1-05-mcha",
+                "nature": "verbe",
+                "glose": "aller, avec « nous »",
+                "francais_indices": [
+                  2
+                ]
+              },
+              {
+                "arabe": "ل",
+                "latin": "l",
+                "mot_id": null,
+                "nature": "preposition",
+                "glose": "à",
+                "francais_indices": [
+                  3
+                ]
+              },
+              {
+                "arabe": "الصويرة",
+                "latin": "SSwira",
+                "mot_id": null,
+                "nature": "nom",
+                "glose": "Essaouira",
+                "francais_indices": [
+                  4
+                ]
+              },
+              {
+                "arabe": "كاين",
+                "latin": "kayn",
+                "mot_id": "a1-07-kayn",
+                "nature": "expression",
+                "glose": "il y a",
+                "francais_indices": [
+                  5,
+                  6,
+                  7
+                ]
+              },
+              {
+                "arabe": "البحر",
+                "latin": "lb7er",
+                "mot_id": "a1-05-b7er",
+                "nature": "nom",
+                "parties": [
+                  {
+                    "arabe": "ال",
+                    "latin": "l",
+                    "role": "article"
+                  },
+                  {
+                    "arabe": "بحر",
+                    "latin": "b7er",
+                    "role": "radical"
+                  }
+                ],
+                "glose": "la mer, la plage",
+                "francais_indices": [
+                  8,
+                  9
+                ]
+              },
+              {
+                "arabe": "و",
+                "latin": "w",
+                "mot_id": "a1-01-w",
+                "nature": "connecteur",
+                "glose": "et",
+                "francais_indices": [
+                  10
+                ]
+              },
+              {
+                "arabe": "البرد",
+                "latin": "lberd",
+                "mot_id": "a1-09-berd",
+                "nature": "nom",
+                "parties": [
+                  {
+                    "arabe": "ال",
+                    "latin": "l",
+                    "role": "article"
+                  },
+                  {
+                    "arabe": "برد",
+                    "latin": "berd",
+                    "role": "radical"
+                  }
+                ],
+                "glose": "le froid",
+                "francais_indices": [
+                  11,
+                  12
+                ]
+              },
+              {
+                "arabe": "ديال",
+                "latin": "dyal",
+                "mot_id": "a1-02-dyal",
+                "nature": "preposition",
+                "glose": "de",
+                "francais_indices": [
+                  13
+                ]
+              },
+              {
+                "arabe": "الجبل",
+                "latin": "jjbel",
+                "mot_id": "a1-13-jbel",
+                "nature": "nom",
+                "parties": [
+                  {
+                    "arabe": "ال",
+                    "latin": "j",
+                    "role": "article"
+                  },
+                  {
+                    "arabe": "جبل",
+                    "latin": "jbel",
+                    "role": "radical"
+                  }
+                ],
+                "glose": "la montagne",
+                "francais_indices": [
+                  14,
+                  15
+                ]
+              }
+            ]
+          },
+          "suivant": "fin-bonne"
+        },
+        {
+          "phrase": {
+            "arabe": "والو، نسيت.",
+            "latin": "walou, nsit.",
+            "francais": "Rien, j’ai oublié.",
+            "audio": null,
+            "segments": [
+              {
+                "arabe": "والو",
+                "latin": "walou",
+                "mot_id": "a1-15-walou",
+                "nature": "pronom",
+                "glose": "rien",
+                "francais_indices": [
+                  0
+                ]
+              },
+              {
+                "arabe": "نسيت",
+                "latin": "nsit",
+                "mot_id": "a2-35-nsa",
+                "nature": "verbe",
+                "glose": "j’ai oublié",
+                "francais_indices": [
+                  1,
+                  2,
+                  3
+                ]
+              }
+            ]
+          },
+          "suivant": "fin-silence"
+        }
+      ],
+      "fin": null
+    },
+    {
+      "id": "fin-bonne",
+      "personnage": "Omar",
+      "replique": {
+        "arabe": "زوينة هاد الفكرة! واش متّافقين كاملين؟ يلاه، الصويرة!",
+        "latin": "zwina had lfikra! wach mttaf9in kamlin? yallah, SSwira!",
+        "francais": "Bonne, cette idée ! Est-ce que nous sommes d’accord tous ? Allons-y, Essaouira !",
+        "audio": null,
+        "segments": [
+          {
+            "arabe": "زوينة",
+            "latin": "zwina",
+            "mot_id": "a1-11-zwin",
+            "nature": "adjectif",
+            "parties": [
+              {
+                "arabe": "زوين",
+                "latin": "zwin",
+                "role": "radical"
+              },
+              {
+                "arabe": "ة",
+                "latin": "a",
+                "role": "suffixe"
+              }
+            ],
+            "glose": "belle",
+            "francais_indices": [
+              0
+            ]
+          },
+          {
+            "arabe": "هاد",
+            "latin": "had",
+            "mot_id": null,
+            "nature": "pronom",
+            "glose": "ce, cette",
+            "francais_indices": [
+              1
+            ]
+          },
+          {
+            "arabe": "الفكرة",
+            "latin": "lfikra",
+            "mot_id": "a1-15-fikra",
+            "nature": "nom",
+            "parties": [
+              {
+                "arabe": "ال",
+                "latin": "l",
+                "nature": "article",
+                "role": "article"
+              },
+              {
+                "arabe": "فكرة",
+                "latin": "fikra",
+                "role": "radical"
+              }
+            ],
+            "glose": "l’idée",
+            "francais_indices": [
+              2
+            ]
+          },
+          {
+            "arabe": "واش",
+            "latin": "wach",
+            "mot_id": "a1-01-wach",
+            "nature": "interrogatif",
+            "glose": "est-ce que",
+            "francais_indices": [
+              3,
+              4
+            ]
+          },
+          {
+            "arabe": "متّافقين",
+            "latin": "mttaf9in",
+            "mot_id": "a2-27-mttafe9",
+            "nature": "adjectif",
+            "parties": [
+              {
+                "arabe": "متّافق",
+                "latin": "mttaf9",
+                "role": "radical"
+              },
+              {
+                "arabe": "ين",
+                "latin": "in",
+                "role": "suffixe"
+              }
+            ],
+            "glose": "d’accord, à plusieurs",
+            "francais_indices": [
+              5,
+              6,
+              7,
+              8
+            ]
+          },
+          {
+            "arabe": "كاملين",
+            "latin": "kamlin",
+            "mot_id": "b2-90-kamlin",
+            "nature": "adjectif",
+            "glose": "tous",
+            "francais_indices": [
+              9
+            ]
+          },
+          {
+            "arabe": "يلاه",
+            "latin": "yallah",
+            "mot_id": "a1-13-yallah",
+            "nature": "expression",
+            "glose": "allons-y, allez",
+            "francais_indices": [
+              10
+            ]
+          },
+          {
+            "arabe": "الصويرة",
+            "latin": "SSwira",
+            "mot_id": null,
+            "nature": "nom",
+            "glose": "Essaouira",
+            "francais_indices": [
+              11
+            ]
+          }
+        ]
+      },
+      "choix": [],
+      "fin": {
+        "type": "reussie",
+        "explication": "Sept personnes d’accord en une minute : on en parlera longtemps. Tu voyages devant."
+      }
+    },
+    {
+      "id": "fin-silence",
+      "personnage": "Omar",
+      "replique": {
+        "arabe": "ماشي مشكل. إوا، أنا ڭلت ليهم: البحر!…",
+        "latin": "machi mouchkil. iwa, ana goult lihoum: lb7er!…",
+        "francais": "Pas de problème. Donc, moi, je leur ai dit : la mer !…",
+        "audio": null,
+        "segments": [
+          {
+            "arabe": "ماشي",
+            "latin": "machi",
+            "mot_id": "a1-01-machi",
+            "nature": "negation",
+            "glose": "ne… pas",
+            "francais_indices": [
+              0,
+              1,
+              2
+            ]
+          },
+          {
+            "arabe": "مشكل",
+            "latin": "mouchkil",
+            "mot_id": "a1-14-mouchkil",
+            "nature": "nom",
+            "glose": "problème",
+            "francais_indices": [
+              0,
+              1,
+              2
+            ]
+          },
+          {
+            "arabe": "إوا",
+            "latin": "iwa",
+            "mot_id": "b1-39-iwa",
+            "nature": "expression",
+            "glose": "eh bien, alors",
+            "francais_indices": [
+              3
+            ]
+          },
+          {
+            "arabe": "أنا",
+            "latin": "ana",
+            "mot_id": "a1-01-ana",
+            "nature": "pronom",
+            "glose": "moi, je",
+            "francais_indices": [
+              4
+            ]
+          },
+          {
+            "arabe": "ڭلت",
+            "latin": "goult",
+            "mot_id": "b1-38-gal",
+            "nature": "verbe",
+            "glose": "j’ai dit",
+            "francais_indices": [
+              5,
+              6,
+              7,
+              8
+            ]
+          },
+          {
+            "arabe": "ليهم",
+            "latin": "lihoum",
+            "mot_id": null,
+            "nature": "preposition",
+            "parties": [
+              {
+                "arabe": "لي",
+                "latin": "li",
+                "nature": "preposition",
+                "role": "preposition"
+              },
+              {
+                "arabe": "هم",
+                "latin": "houm",
+                "nature": "pronom",
+                "role": "pronom"
+              }
+            ],
+            "glose": "à eux, leur",
+            "francais_indices": [
+              5,
+              6,
+              7,
+              8
+            ]
+          },
+          {
+            "arabe": "البحر",
+            "latin": "lb7er",
+            "mot_id": "a1-05-b7er",
+            "nature": "nom",
+            "parties": [
+              {
+                "arabe": "ال",
+                "latin": "l",
+                "role": "article"
+              },
+              {
+                "arabe": "بحر",
+                "latin": "b7er",
+                "role": "radical"
+              }
+            ],
+            "glose": "la mer, la plage",
+            "francais_indices": [
+              9,
+              10
+            ]
+          }
+        ]
+      },
+      "choix": [],
+      "fin": {
+        "type": "maladroite",
+        "explication": "La conversation est repartie sans toi, au début. La prochaine fois, une phrase courte suffit : sme3t belli…"
+      }
+    }
+  ],
+  "source": {
+    "type": "modele",
+    "ref": null
+  },
+  "doute": null,
+  "review_status": "a_relire"
+}

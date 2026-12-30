@@ -1,0 +1,106 @@
+from u89b import *
+F=u.fiche
+F('k-devient-t',["Au présent, beaucoup de Marocains disent ta- au lieu de ka- : tanDenn pour kanDenn, « je pense ».","Cela vaut pour toutes les personnes : tanhDer, tathDer, tayhDer. Une seule lettre change, jamais le sens.","Pour parler, garde ka-. Pour comprendre, remplace le t par un k dans ta tête : tathDer, donc kathDer."],
+ "tanDenn 3endek_SSe77. || Je pense| que tu as raison.",
+ "En français, l’accent change la musique d’un mot. En darija, il change parfois sa première lettre.",[
+ "tanDenn 3endek_SSe77. || Je pense| que tu as raison.",
+ "kanDenn w tanDenn: b7al_b7al. || « kanDenn »| et| « tanDenn » :| c’est pareil.",
+ "3lach tathDer bzzerba? || Pourquoi| parles-tu| vite ?",
+ "tayhDer m3a mou. || Il parle| avec| sa mère.",
+ "tan5dem f merrakch. || Je travaille| à| Marrakech.",
+ "tayban mezyan, had lktab. || Il a l’air|1 bien,| ce| livre.",
+ "tansme3 lb7er men hna. || J’entends| la mer| d’| ici.",
+ "tathDerou 3liya? || Vous parlez| de moi ?",
+ "tanDenn ghadi tTi7 chchta. || Je pense|1,2 qu’il va tomber|3 de la pluie.",
+ "ana tanhDer, w ntouma katDe7kou! || Moi,| je parle,| et| vous,| vous riez !",
+ "tayballiya nsit ssarout. || Il me semble que| j’ai oublié| la clé.",
+ "gal liya: « tanchouf! » walakin houwa na3es. ||0,1 Il m’a dit :| « Je regarde ! »| Mais| il| dormait."],
+ "kantanDenn 3endek_SSe77. || Je pense| que tu as raison.","ka- ou ta-, jamais les deux : kanDenn, ou tanDenn.",
+ "Le ta- s’entend dans beaucoup de régions, et dans une même famille on trouve souvent les deux. Personne ne te reprendra.",[
+ ('affixe',"kantanDenn","Un seul début : kanDenn, ou tanDenn."),
+ ('temps',"tanDenn, comme un passé","tanDenn est un présent : « je pense »."),
+ ('personne',"tathDer, pour « elle a parlé »","tathDer : « tu parles » ou « elle parle ». Elle a parlé : heDrat.")])
+F('mots-raccourcis',["À l’oral rapide, le début des petits mots tombe : ghir devient hir, 7tta devient ta.","Deux mots se collent : kayban liya devient kayballiya ou tayballiya, 3la ach devient 3layach.","ghadi devient gha-, puis se colle au verbe : ghadi nji, ghanji, « je vais venir »."],
+ "ma_kayn ta_wa7ed hna. || Il n’y a| personne| ici.",
+ "Le français fait pareil : « il y a » devient « y a », « je ne sais pas » devient « chais pas ». Tu as l’habitude, dans l’autre sens.",[
+ "ma_kayn ta_wa7ed hna. || Il n’y a| personne| ici.",
+ "hir chwiya, 3afak. || Juste| un peu,| s’il te plaît.",
+ "ma_kla ta_7aja. || Il n’a| rien|0 mangé.",
+ "3layach kathDer? || De quoi| parles-tu ?",
+ "m3ach ghatjiw? || À quelle heure| allez-vous venir ?",
+ "ghanji m3a l5emsa. || Je vais venir| vers| cinq heures.",
+ "ma_chaf ta_wa7ed f zzen9a. || Il n’a vu| personne| dans| la rue.",
+ "hir goulha! ||1 Dis-le|0 donc !",
+ "tayballiya ghadi nmchi. || Il me semble que| je vais| partir.",
+ "chnahouwa lmouchkil? || Quel est| le problème ?",
+ "ghanmchiw f7alna. || Nous allons rentrer| chez nous.",
+ "3layach katDe7kou? ta ana bghit nDe7ek! || De quoi| riez-vous ?|2 Même|3 moi,|4 je veux|5 rire !"],
+ "kayn ta_wa7ed hna. || Il y a| personne| ici.","ta wa7ed ne nie pas tout seul : ma kayn ta wa7ed.",
+ "Un mot t’échappe ? Fais-le répéter « mot à mot » : kelma b kelma. Les lettres avalées reviennent toutes.",[
+ ('negation',"kayn ta wa7ed","Avec ta wa7ed, le verbe garde ma : ma kayn ta wa7ed."),
+ ('vocabulaire',"3layach, pour « pourquoi »","« Pourquoi » : 3lach. 3layach : « de quoi »."),
+ ('temps',"ghadi ghanji","Un seul futur à la fois : ghadi nji, ou ghanji.")])
+F('mots-rallonges',["Certains petits mots s’allongent d’un -ya : hna, hnaya ; ana, anaya ; nta, ntaya ; nti, ntiya.","Le sens ne change pas. On insiste un peu, ou on parle comme à la maison.","Pour vérifier un mot, demande la version courte : « hnaya », ya3ni « hna » ?"],
+ "aji hnaya! || Viens| ici !",
+ "Le français dit « ici », puis « ici même ». La darija ajoute seulement une queue au mot.",[
+ "aji hnaya! || Viens| ici !",
+ "anaya ma_goult walou. || Moi,|1,2 je n’ai rien dit.",
+ "w ntaya, mnin nta? || Et| toi,| d’où| es-tu ?",
+ "ntiya 3refti lme3na. || Toi,| tu connais| le sens.",
+ "gles hnaya, 7daya. || Assieds-toi| ici,| à côté de moi.",
+ "wayeh, hnaya kansken. || Eh oui,| c’est ici| que j’habite.",
+ "anaya men lyoun. || Moi,| je suis de| Lyon.",
+ "« hnaya », ya3ni « hna »? || « hnaya »,| c’est-à-dire| « hna » ?",
+ "aSlan, anaya ma_bghitch. || De toute façon,| moi,| je ne veux pas.",
+ "b9ina hnaya hir 5emsa. ||0 Nous ne sommes restés|2 que|3 cinq|1 ici.",
+ "ntaya lloul, w ana mourak. || Toi| d’abord,| et| moi| derrière toi.",
+ "mnin_jit hnaya, l9it l7lib w ma_l9it l9ahwa! || Quand je suis arrivé| ici,| j’ai trouvé| le lait| et| je n’ai pas trouvé| le café !"],
+ "aji l hnaya fin ana. || Viens|1,2 ici| où| je suis.","hnaya suffit : aji hnaya.",
+ "Une grand-mère qui dit « aji hnaya, a wliydi » n’a pas un mot de plus que toi : elle a juste plus de temps.",[
+ ('accord',"ntaya, à une femme","À une femme : ntiya."),
+ ('vocabulaire',"anaya, « nous »","anaya : « moi ». « Nous » : 7na."),
+ ('ordre',"hnaya aji","Le verbe d’abord : aji hnaya.")])
+u.dialogue("L’oreille de Brahim","Merzouga, la terrasse de Hammou. Brahim affirme qu’il reconnaît tous les accents du Maroc, rien qu’à l’oreille. Sara, elle, a trois messages vocaux dans son téléphone. Elle les répète, avec l’accent. L’Hajja apporte le thé : le spectacle commence.",[
+ "Brahim : ana kan3ref koul lahja. kelma we7da, w Safi! || Moi,| je connais| chaque| accent.|4,5 Un seul mot,| et| ça suffit !",
+ "Sara : iwa, tSennet! lmisaj lloul: « tanDenn, ghanji ghedda. » || Alors,| écoute bien !|2,3 Le premier message :| « Je pense| que je vais venir| demain. »",
+ "Brahim : « tanDenn », b tt! hada men ddar_lbiDa! || « tanDenn »,| avec| un t !| Celui-là| est de| Casablanca !",
+ "Sara : lla. hada Tbib, men merrakch! || Non.| C’est| un médecin,| de| Marrakech !",
+ "Hammou : ghalTa we7da, a brahim. zidi, a sara. ||1 Une|0 erreur,|2,3 Brahim.| Continue,|5,6 Sara.",
+ "Sara : lmisaj ttani: « m3ach ghatjiw? anaya hnaya! » ||0,1 Le deuxième message :| « À quelle heure| allez-vous venir ?| Moi,| je suis ici ! »",
+ "Brahim : « hnaya »… hadi Tanjawiya! || « hnaya »…| Celle-là| est tangéroise !",
+ "L’Hajja : hadi 5ti! 3emmerha ma_chafet Tanja! || C’est| ma sœur !|2,3 Elle n’a jamais vu| Tanger !",
+ "Brahim : aSlan, SSout ma_kanch waDe7… || De toute façon,| le son| n’était pas| clair…",
+ "Hammou : jouj ghalaTat! ta_wa7ed ma_ghadi yti9 bik! || Deux| erreurs !| Personne| ne va|4,5 te croire !",
+ "Brahim : hir bdina! chnahouwa lmisaj ttalet? ||0,1 On vient de commencer !|2 Quel est|3,4 le troisième message ?",
+ "Sara : hada kayzreb bezzaf. tSennet mezyan… || Celui-là|1,2 va très vite.|3 Écoute|4 bien…",
+ "Sara : « ayeh, hir sir f7alek, ma_kayn ta_wa7ed hnaya! » || « Oui,|1,2,3 rentre donc chez toi,| il n’y a| personne| ici ! »",
+ "Brahim : wili! hada kaybla3 l7rouf kamlin! || Oh là là !| Celui-là| avale|4 toutes|3 les lettres !",
+ "Hammou : iwa, mnin houwa? || Alors,| d’où| est-il ?",
+ "Brahim : machi men hna! b3id… men wejda, wella kter! ||0,1,2 Pas d’ici !| De loin…| d’| Oujda,| ou| plus loin !",
+ "Sara : mt2ekked? 3awed tSennet, kelma_b_kelma. || Tu es sûr ?|1,2 Réécoute bien,| mot à mot.",
+ "L’Hajja : ana 3reftou, a wliydi. kayhDer hnaya koul nhar. || Moi,| je l’ai reconnu,|2,3 mon petit.| Il parle| ici|6,7 tous les jours.",
+ "Sara : a brahim… hada Soutek nta! men lbare7! ||0,1 Brahim…|2 c’est|3,4 ta voix à toi !| D’| hier !",
+ "Brahim : anaya?! mousta7il! ana ma_3endi ta lahja! || Moi ?!| Impossible !| Moi,|3,4 je n’ai aucun| accent !",
+ "Hammou : wayeh, a brahim. llahja, hir 3end nnas! || Eh oui,|1,2 Brahim.| L’accent,| c’est seulement| chez| les gens !"],[
+ ("Pourquoi Brahim croit-il que le premier vient de Casablanca ?",["Il parle de la mer","Il dit « tanDenn », avec un t","Il a un prénom de là-bas"],1,"« tanDenn », b tt! hada men ddar lbiDa!"),
+ ("Qui parle dans le deuxième message ?",["La sœur de L’Hajja","Une guide de Tanger","La mère de Sara"],0,"hadi 5ti!"),
+ ("De qui est la voix du troisième message ?",["D’un homme d’Oujda","De Hammou","De Brahim lui-même"],2,"hada Soutek nta!")])
+u.texte("fin, win, et la gare",[
+ "wa7ed rrajel men ddar_lbiDa mcha l wejda. ||0,1 Un homme| de| Casablanca| est allé| à| Oujda.",
+ "f zzen9a, sewwel wa7ed rrajel kbir: « fin lma7eTTa? » ||0,1 Dans la rue,|2 il a demandé à|3,4,5 un homme âgé :|6 « Où est|7 la gare ? »",
+ "rrajel gal lih: « win? » || L’homme|1,2 lui a dit :| « Où ? »",
+ "« lla, machi win. fin! » || « Non,| pas| « win ».| « fin » ! »",
+ "« win, wella fin? 3layach kathDer, a wliydi? » || « « win »| ou| « fin » ?| De quoi| parles-tu,|5,6 mon petit ? »",
+ "b9aw hnaya sa3a. bjouj bghaw nefs lblaSa, w ta_wa7ed ma_mcha l lma7eTTa. ||0 Ils sont restés|1 ici|2 une heure.| Tous les deux| voulaient| le même| endroit,| et| personne|9 n’est allé| à| la gare."],[
+ ("Que cherche l’homme de Casablanca ?",["Son grand-père","La gare","Un hôtel"],1,"fin lma7eTTa?"),
+ ("Pourquoi ne se comprennent-ils pas ?",["Ils disent « où » de deux façons","Le vieil homme n’entend pas bien","La gare est fermée"],0,"win, wella fin?"),
+ ("Comment finit l’histoire ?",["Ils prennent le train","Ils se fâchent","Personne ne va à la gare"],2,"ta wa7ed ma mcha l lma7eTTa.")])
+u.situation("Le taxi avale ses mots","Six heures du soir. Ton téléphone sonne : c’est le chauffeur du taxi. Il parle vite, très vite. Tu as attrapé un mot sur trois, et ce n’était pas le bon.","Le chauffeur",[
+ ('debut',"allou? ntaya fin? ana hnaya, 7da lbab! m3ach ghatji? || Allô ?| Toi,| où es-tu ?| Moi,| je suis ici,| à côté de| la porte !| À quelle heure| vas-tu venir ?",[("3afak, goulha liya kelma_b_kelma. || S’il te plaît,| dis-le|2 moi| mot à mot.",'lent'),("lla, choukran. || Non,| merci.",'part')],None),
+ ('lent',"ana. hnaya. 7da. lbab. fhemti? || Moi.| Ici.| À côté de.| La porte.| Tu as compris ?",[("wayeh! ghanji daba. || Eh oui !| Je vais venir| maintenant.",'fin-bonne'),("chnahiya lbab? || Quelle est| la porte ?",'porte')],None),
+ ('porte',"lbab lkbira, d louTil! ma_kayn ta_wa7ed hnaya hir ana. ||0 La porte,|1 la grande,|2 de|3 l’hôtel !|4 Il n’y a|5 personne|6 ici|7 sauf|8 moi.",[("Safi, cheftek! ghanji daba. || C’est bon,| je t’ai vu !| Je vais venir| maintenant.",'fin-bonne')],None),
+ ('part',"lla, choukran?! iwa, ghanmchi f7ali! || Non,| merci ?!| Alors,| je vais rentrer| chez moi !",[("lla! sme7_liya, tayballiya ma_fhemtch! || Non !| Excuse-moi,| il me semble que| je n’ai pas compris !",'lent'),("bslama! || Au revoir !",'fin-pied')],None),
+ ('fin-bonne',"yallah! w f TTri9, ghadi nhDer bchwiya. || Allons-y !| Et| sur| la route,| je vais| parler| doucement.",[],('reussie',"Il a tenu parole deux minutes. Mais maintenant, tu connais hnaya et m3ach.")),
+ ('fin-pied',"bslama, a 5ouya! || Au revoir,|1,2 mon frère !",[],('maladroite',"Il est parti, et l’hôtel est loin. La prochaine fois : goulha liya kelma b kelma."))])
+u.unite([('Sara',"imite les voix de son téléphone"),('Brahim',"se croit expert en accents"),('Hammou',"compte les erreurs"),('L’Hajja',"reconnaît tout le monde")],"Entendre à travers l’accent",
+ "Au Maroc, on change de ville et l’oreille travaille un peu : un k devient t, un mot perd son début, un autre gagne une queue. Personne n’y voit une faute. Quand quelqu’un parle trop vite, demander de répéter mot à mot n’a rien d’impoli, et déclenche souvent une petite leçon gratuite. Garde ta façon de parler, celle que tu as apprise ici : on la comprend partout. Et souviens-toi que, pour les autres, c’est toi qui as un accent. En général, il fait sourire, et il ouvre la conversation.")

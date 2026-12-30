@@ -1,0 +1,1042 @@
+{
+  "id": "b2-89-situation",
+  "titre": "Le taxi avale ses mots",
+  "mission": "Six heures du soir. Ton téléphone sonne : c’est le chauffeur du taxi. Il parle vite, très vite. Tu as attrapé un mot sur trois, et ce n’était pas le bon.",
+  "depart": "debut",
+  "noeuds": [
+    {
+      "id": "debut",
+      "personnage": "Le chauffeur",
+      "replique": {
+        "arabe": "ألو؟ نتايا فين؟ أنا هنايا، حدا الباب! معاش غتجي؟",
+        "latin": "allou? ntaya fin? ana hnaya, 7da lbab! m3ach ghatji?",
+        "francais": "Allô ? Toi, où es-tu ? Moi, je suis ici, à côté de la porte ! À quelle heure vas-tu venir ?",
+        "audio": null,
+        "segments": [
+          {
+            "arabe": "ألو",
+            "latin": "allou",
+            "mot_id": null,
+            "nature": "expression",
+            "glose": "allô",
+            "francais_indices": [
+              0
+            ]
+          },
+          {
+            "arabe": "نتايا",
+            "latin": "ntaya",
+            "mot_id": "b2-89-hnaya",
+            "nature": "pronom",
+            "glose": "toi (nta, rallongé)",
+            "francais_indices": [
+              1
+            ]
+          },
+          {
+            "arabe": "فين",
+            "latin": "fin",
+            "mot_id": "a1-02-fin",
+            "nature": "interrogatif",
+            "glose": "où",
+            "francais_indices": [
+              2,
+              3
+            ]
+          },
+          {
+            "arabe": "أنا",
+            "latin": "ana",
+            "mot_id": "a1-01-ana",
+            "nature": "pronom",
+            "glose": "moi, je",
+            "francais_indices": [
+              4
+            ]
+          },
+          {
+            "arabe": "هنايا",
+            "latin": "hnaya",
+            "mot_id": "b2-89-hnaya",
+            "nature": "adverbe",
+            "glose": "ici (hna, rallongé)",
+            "francais_indices": [
+              5,
+              6,
+              7
+            ]
+          },
+          {
+            "arabe": "حدا",
+            "latin": "7da",
+            "mot_id": "a1-05-7da",
+            "nature": "preposition",
+            "glose": "à côté de",
+            "francais_indices": [
+              8,
+              9,
+              10
+            ]
+          },
+          {
+            "arabe": "الباب",
+            "latin": "lbab",
+            "mot_id": "a1-07-bab",
+            "nature": "nom",
+            "parties": [
+              {
+                "arabe": "ال",
+                "latin": "l",
+                "role": "article"
+              },
+              {
+                "arabe": "باب",
+                "latin": "bab",
+                "role": "radical"
+              }
+            ],
+            "glose": "la porte",
+            "francais_indices": [
+              11,
+              12
+            ]
+          },
+          {
+            "arabe": "معاش",
+            "latin": "m3ach",
+            "mot_id": "b2-89-m3ach",
+            "nature": "interrogatif",
+            "glose": "à quelle heure",
+            "francais_indices": [
+              13,
+              14,
+              15
+            ]
+          },
+          {
+            "arabe": "غتجي",
+            "latin": "ghatji",
+            "mot_id": "a1-05-ja",
+            "nature": "verbe",
+            "parties": [
+              {
+                "arabe": "غت",
+                "latin": "ghat",
+                "role": "prefixe"
+              },
+              {
+                "arabe": "جي",
+                "latin": "ji",
+                "role": "radical"
+              }
+            ],
+            "glose": "tu vas venir",
+            "francais_indices": [
+              16,
+              17
+            ]
+          }
+        ]
+      },
+      "choix": [
+        {
+          "phrase": {
+            "arabe": "عافاك، ڭولها ليا كلمة بكلمة.",
+            "latin": "3afak, goulha liya kelma b kelma.",
+            "francais": "S’il te plaît, dis-le moi mot à mot.",
+            "audio": null,
+            "segments": [
+              {
+                "arabe": "عافاك",
+                "latin": "3afak",
+                "mot_id": "a1-03-3afak",
+                "nature": "expression",
+                "glose": "s’il te plaît",
+                "francais_indices": [
+                  0,
+                  1,
+                  2,
+                  3
+                ]
+              },
+              {
+                "arabe": "ڭولها",
+                "latin": "goulha",
+                "mot_id": "b1-38-gal",
+                "nature": "verbe",
+                "parties": [
+                  {
+                    "arabe": "ڭول",
+                    "latin": "goul",
+                    "role": "radical"
+                  },
+                  {
+                    "arabe": "ها",
+                    "latin": "ha",
+                    "nature": "pronom",
+                    "role": "pronom"
+                  }
+                ],
+                "glose": "dis-le",
+                "francais_indices": [
+                  4
+                ]
+              },
+              {
+                "arabe": "ليا",
+                "latin": "liya",
+                "mot_id": "a1-14-liya",
+                "nature": "preposition",
+                "parties": [
+                  {
+                    "arabe": "ل",
+                    "latin": "l",
+                    "nature": "preposition",
+                    "role": "preposition"
+                  },
+                  {
+                    "arabe": "يا",
+                    "latin": "iya",
+                    "nature": "pronom",
+                    "role": "pronom"
+                  }
+                ],
+                "glose": "à moi, me",
+                "francais_indices": [
+                  5
+                ]
+              },
+              {
+                "arabe": "كلمة بكلمة",
+                "latin": "kelma b kelma",
+                "mot_id": "b2-89-kelma-b-kelma",
+                "nature": "expression",
+                "glose": "mot à mot",
+                "francais_indices": [
+                  6,
+                  7,
+                  8
+                ]
+              }
+            ]
+          },
+          "suivant": "lent"
+        },
+        {
+          "phrase": {
+            "arabe": "لا، شكرا.",
+            "latin": "lla, choukran.",
+            "francais": "Non, merci.",
+            "audio": "a1-01/ecoute-1.mp3",
+            "segments": [
+              {
+                "arabe": "لا",
+                "latin": "lla",
+                "mot_id": "a1-01-lla",
+                "nature": "expression",
+                "glose": "non",
+                "francais_indices": [
+                  0
+                ]
+              },
+              {
+                "arabe": "شكرا",
+                "latin": "choukran",
+                "mot_id": "a1-01-choukran",
+                "nature": "expression",
+                "glose": "merci",
+                "francais_indices": [
+                  1
+                ]
+              }
+            ]
+          },
+          "suivant": "part"
+        }
+      ],
+      "fin": null
+    },
+    {
+      "id": "lent",
+      "personnage": "Le chauffeur",
+      "replique": {
+        "arabe": "أنا. هنايا. حدا. الباب. فهمتي؟",
+        "latin": "ana. hnaya. 7da. lbab. fhemti?",
+        "francais": "Moi. Ici. À côté de. La porte. Tu as compris ?",
+        "audio": null,
+        "segments": [
+          {
+            "arabe": "أنا",
+            "latin": "ana",
+            "mot_id": "a1-01-ana",
+            "nature": "pronom",
+            "glose": "moi, je",
+            "francais_indices": [
+              0
+            ]
+          },
+          {
+            "arabe": "هنايا",
+            "latin": "hnaya",
+            "mot_id": "b2-89-hnaya",
+            "nature": "adverbe",
+            "glose": "ici (hna, rallongé)",
+            "francais_indices": [
+              1
+            ]
+          },
+          {
+            "arabe": "حدا",
+            "latin": "7da",
+            "mot_id": "a1-05-7da",
+            "nature": "preposition",
+            "glose": "à côté de",
+            "francais_indices": [
+              2,
+              3,
+              4
+            ]
+          },
+          {
+            "arabe": "الباب",
+            "latin": "lbab",
+            "mot_id": "a1-07-bab",
+            "nature": "nom",
+            "parties": [
+              {
+                "arabe": "ال",
+                "latin": "l",
+                "role": "article"
+              },
+              {
+                "arabe": "باب",
+                "latin": "bab",
+                "role": "radical"
+              }
+            ],
+            "glose": "la porte",
+            "francais_indices": [
+              5,
+              6
+            ]
+          },
+          {
+            "arabe": "فهمتي",
+            "latin": "fhemti",
+            "mot_id": "a2-29-fhem",
+            "nature": "verbe",
+            "parties": [
+              {
+                "arabe": "فهم",
+                "latin": "fhem",
+                "role": "radical"
+              },
+              {
+                "arabe": "تي",
+                "latin": "ti",
+                "role": "suffixe"
+              }
+            ],
+            "glose": "tu as compris",
+            "francais_indices": [
+              7,
+              8,
+              9
+            ]
+          }
+        ]
+      },
+      "choix": [
+        {
+          "phrase": {
+            "arabe": "وايّه! غنجي دابا.",
+            "latin": "wayeh! ghanji daba.",
+            "francais": "Eh oui ! Je vais venir maintenant.",
+            "audio": null,
+            "segments": [
+              {
+                "arabe": "وايّه",
+                "latin": "wayeh",
+                "mot_id": "b2-89-wayeh",
+                "nature": "expression",
+                "glose": "eh oui, mais oui",
+                "francais_indices": [
+                  0,
+                  1
+                ]
+              },
+              {
+                "arabe": "غنجي",
+                "latin": "ghanji",
+                "mot_id": "a1-05-ja",
+                "nature": "verbe",
+                "parties": [
+                  {
+                    "latin": "gha",
+                    "arabe": "غ",
+                    "role": "prefixe"
+                  },
+                  {
+                    "latin": "nji",
+                    "arabe": "نجي",
+                    "role": "radical"
+                  }
+                ],
+                "glose": "je vais venir, avec ghadi raccourci",
+                "francais_indices": [
+                  2,
+                  3,
+                  4
+                ]
+              },
+              {
+                "arabe": "دابا",
+                "latin": "daba",
+                "mot_id": "a1-02-daba",
+                "nature": "adverbe",
+                "glose": "maintenant",
+                "francais_indices": [
+                  5
+                ]
+              }
+            ]
+          },
+          "suivant": "fin-bonne"
+        },
+        {
+          "phrase": {
+            "arabe": "شناهي الباب؟",
+            "latin": "chnahiya lbab?",
+            "francais": "Quelle est la porte ?",
+            "audio": null,
+            "segments": [
+              {
+                "arabe": "شناهي",
+                "latin": "chnahiya",
+                "mot_id": "b2-89-chnahouwa",
+                "nature": "interrogatif",
+                "glose": "quelle est",
+                "francais_indices": [
+                  0,
+                  1
+                ]
+              },
+              {
+                "arabe": "الباب",
+                "latin": "lbab",
+                "mot_id": "a1-07-bab",
+                "nature": "nom",
+                "parties": [
+                  {
+                    "arabe": "ال",
+                    "latin": "l",
+                    "role": "article"
+                  },
+                  {
+                    "arabe": "باب",
+                    "latin": "bab",
+                    "role": "radical"
+                  }
+                ],
+                "glose": "la porte",
+                "francais_indices": [
+                  2,
+                  3
+                ]
+              }
+            ]
+          },
+          "suivant": "porte"
+        }
+      ],
+      "fin": null
+    },
+    {
+      "id": "porte",
+      "personnage": "Le chauffeur",
+      "replique": {
+        "arabe": "الباب الكبيرة، د لوطيل! ما كاين تا واحد هنايا هير أنا.",
+        "latin": "lbab lkbira, d louTil! ma kayn ta wa7ed hnaya hir ana.",
+        "francais": "La porte, la grande, de l’hôtel ! Il n’y a personne ici sauf moi.",
+        "audio": null,
+        "segments": [
+          {
+            "arabe": "الباب",
+            "latin": "lbab",
+            "mot_id": "a1-07-bab",
+            "nature": "nom",
+            "parties": [
+              {
+                "arabe": "ال",
+                "latin": "l",
+                "role": "article"
+              },
+              {
+                "arabe": "باب",
+                "latin": "bab",
+                "role": "radical"
+              }
+            ],
+            "glose": "la porte",
+            "francais_indices": [
+              0,
+              1
+            ]
+          },
+          {
+            "arabe": "الكبيرة",
+            "latin": "lkbira",
+            "mot_id": "a1-02-kbir",
+            "nature": "adjectif",
+            "parties": [
+              {
+                "arabe": "ال",
+                "latin": "l",
+                "role": "article"
+              },
+              {
+                "arabe": "كبير",
+                "latin": "kbir",
+                "role": "radical"
+              },
+              {
+                "arabe": "ة",
+                "latin": "a",
+                "role": "suffixe"
+              }
+            ],
+            "glose": "grande, aînée",
+            "francais_indices": [
+              2,
+              3
+            ]
+          },
+          {
+            "arabe": "د",
+            "latin": "d",
+            "mot_id": "a1-02-dyal",
+            "nature": "preposition",
+            "glose": "de : forme courte de dyal",
+            "francais_indices": [
+              4
+            ]
+          },
+          {
+            "arabe": "لوطيل",
+            "latin": "louTil",
+            "mot_id": "a1-10-outil",
+            "nature": "nom",
+            "parties": [
+              {
+                "arabe": "ل",
+                "latin": "l",
+                "role": "article"
+              },
+              {
+                "arabe": "وطيل",
+                "latin": "ouTil",
+                "role": "radical"
+              }
+            ],
+            "glose": "l’hôtel",
+            "francais_indices": [
+              5,
+              6
+            ]
+          },
+          {
+            "arabe": "ما كاين",
+            "latin": "ma kayn",
+            "mot_id": "a1-07-kayn",
+            "nature": "verbe",
+            "glose": "il n’y a pas",
+            "francais_indices": [
+              7,
+              8,
+              9,
+              10
+            ]
+          },
+          {
+            "arabe": "تا واحد",
+            "latin": "ta wa7ed",
+            "mot_id": "b2-89-ta-wa7ed",
+            "nature": "expression",
+            "glose": "personne (7tta wa7ed, raccourci)",
+            "francais_indices": [
+              11
+            ]
+          },
+          {
+            "arabe": "هنايا",
+            "latin": "hnaya",
+            "mot_id": "b2-89-hnaya",
+            "nature": "adverbe",
+            "glose": "ici (hna, rallongé)",
+            "francais_indices": [
+              12
+            ]
+          },
+          {
+            "arabe": "هير",
+            "latin": "hir",
+            "mot_id": "b2-89-hir",
+            "nature": "adverbe",
+            "glose": "seulement (ghir, dit vite)",
+            "francais_indices": [
+              13
+            ]
+          },
+          {
+            "arabe": "أنا",
+            "latin": "ana",
+            "mot_id": "a1-01-ana",
+            "nature": "pronom",
+            "glose": "moi, je",
+            "francais_indices": [
+              14
+            ]
+          }
+        ]
+      },
+      "choix": [
+        {
+          "phrase": {
+            "arabe": "صافي، شفتك! غنجي دابا.",
+            "latin": "Safi, cheftek! ghanji daba.",
+            "francais": "C’est bon, je t’ai vu ! Je vais venir maintenant.",
+            "audio": null,
+            "segments": [
+              {
+                "arabe": "صافي",
+                "latin": "Safi",
+                "mot_id": "a1-04-safi",
+                "nature": "expression",
+                "glose": "c’est bon, d’accord",
+                "francais_indices": [
+                  0,
+                  1,
+                  2
+                ]
+              },
+              {
+                "arabe": "شفتك",
+                "latin": "cheftek",
+                "mot_id": "a1-02-chaf",
+                "nature": "verbe",
+                "parties": [
+                  {
+                    "arabe": "شف",
+                    "latin": "chef",
+                    "role": "radical"
+                  },
+                  {
+                    "arabe": "ت",
+                    "latin": "t",
+                    "role": "suffixe"
+                  },
+                  {
+                    "arabe": "ك",
+                    "latin": "ek",
+                    "nature": "pronom",
+                    "role": "pronom"
+                  }
+                ],
+                "glose": "je t’ai vu",
+                "francais_indices": [
+                  3,
+                  4,
+                  5,
+                  6
+                ]
+              },
+              {
+                "arabe": "غنجي",
+                "latin": "ghanji",
+                "mot_id": "a1-05-ja",
+                "nature": "verbe",
+                "parties": [
+                  {
+                    "latin": "gha",
+                    "arabe": "غ",
+                    "role": "prefixe"
+                  },
+                  {
+                    "latin": "nji",
+                    "arabe": "نجي",
+                    "role": "radical"
+                  }
+                ],
+                "glose": "je vais venir, avec ghadi raccourci",
+                "francais_indices": [
+                  7,
+                  8,
+                  9
+                ]
+              },
+              {
+                "arabe": "دابا",
+                "latin": "daba",
+                "mot_id": "a1-02-daba",
+                "nature": "adverbe",
+                "glose": "maintenant",
+                "francais_indices": [
+                  10
+                ]
+              }
+            ]
+          },
+          "suivant": "fin-bonne"
+        }
+      ],
+      "fin": null
+    },
+    {
+      "id": "part",
+      "personnage": "Le chauffeur",
+      "replique": {
+        "arabe": "لا، شكرا؟! إوا، غنمشي فحالي!",
+        "latin": "lla, choukran?! iwa, ghanmchi f7ali!",
+        "francais": "Non, merci ?! Alors, je vais rentrer chez moi !",
+        "audio": null,
+        "segments": [
+          {
+            "arabe": "لا",
+            "latin": "lla",
+            "mot_id": "a1-01-lla",
+            "nature": "expression",
+            "glose": "non",
+            "francais_indices": [
+              0
+            ]
+          },
+          {
+            "arabe": "شكرا",
+            "latin": "choukran",
+            "mot_id": "a1-01-choukran",
+            "nature": "expression",
+            "glose": "merci",
+            "francais_indices": [
+              1
+            ]
+          },
+          {
+            "arabe": "إوا",
+            "latin": "iwa",
+            "mot_id": "b1-39-iwa",
+            "nature": "expression",
+            "glose": "eh bien, alors",
+            "francais_indices": [
+              2
+            ]
+          },
+          {
+            "arabe": "غنمشي",
+            "latin": "ghanmchi",
+            "mot_id": "a1-05-mcha",
+            "nature": "verbe",
+            "parties": [
+              {
+                "arabe": "غ",
+                "latin": "gha",
+                "role": "prefixe"
+              },
+              {
+                "arabe": "ن",
+                "latin": "n",
+                "role": "prefixe"
+              },
+              {
+                "arabe": "مشي",
+                "latin": "mchi",
+                "role": "radical"
+              }
+            ],
+            "glose": "je vais aller, avec ghadi raccourci",
+            "francais_indices": [
+              3,
+              4,
+              5
+            ]
+          },
+          {
+            "arabe": "فحالي",
+            "latin": "f7ali",
+            "mot_id": "b2-89-f7alou",
+            "nature": "expression",
+            "glose": "chez moi",
+            "francais_indices": [
+              6,
+              7
+            ]
+          }
+        ]
+      },
+      "choix": [
+        {
+          "phrase": {
+            "arabe": "لا! سمح ليا، تيبالّيا ما فهمتش!",
+            "latin": "lla! sme7 liya, tayballiya ma fhemtch!",
+            "francais": "Non ! Excuse-moi, il me semble que je n’ai pas compris !",
+            "audio": null,
+            "segments": [
+              {
+                "arabe": "لا",
+                "latin": "lla",
+                "mot_id": "a1-01-lla",
+                "nature": "expression",
+                "glose": "non",
+                "francais_indices": [
+                  0
+                ]
+              },
+              {
+                "arabe": "سمح ليا",
+                "latin": "sme7 liya",
+                "mot_id": null,
+                "nature": "expression",
+                "glose": "pardon, à un homme",
+                "francais_indices": [
+                  1
+                ]
+              },
+              {
+                "arabe": "تيبالّيا",
+                "latin": "tayballiya",
+                "mot_id": "b2-89-tayballiya",
+                "nature": "expression",
+                "glose": "il me semble (kayban liya, dit vite)",
+                "francais_indices": [
+                  2,
+                  3,
+                  4,
+                  5
+                ]
+              },
+              {
+                "arabe": "ما فهمتش",
+                "latin": "ma fhemtch",
+                "mot_id": "a2-29-fhem",
+                "nature": "verbe",
+                "glose": "je n’ai pas compris",
+                "francais_indices": [
+                  6,
+                  7,
+                  8,
+                  9,
+                  10
+                ]
+              }
+            ]
+          },
+          "suivant": "lent"
+        },
+        {
+          "phrase": {
+            "arabe": "بسلامة!",
+            "latin": "bslama!",
+            "francais": "Au revoir !",
+            "audio": "a1-01/bslama.mp3",
+            "segments": [
+              {
+                "arabe": "بسلامة",
+                "latin": "bslama",
+                "mot_id": "a1-01-bslama",
+                "nature": "expression",
+                "glose": "au revoir",
+                "francais_indices": [
+                  0,
+                  1
+                ]
+              }
+            ]
+          },
+          "suivant": "fin-pied"
+        }
+      ],
+      "fin": null
+    },
+    {
+      "id": "fin-bonne",
+      "personnage": "Le chauffeur",
+      "replique": {
+        "arabe": "يلاه! و ف الطريق، غادي نهضر بشوية.",
+        "latin": "yallah! w f TTri9, ghadi nhDer bchwiya.",
+        "francais": "Allons-y ! Et sur la route, je vais parler doucement.",
+        "audio": null,
+        "segments": [
+          {
+            "arabe": "يلاه",
+            "latin": "yallah",
+            "mot_id": "a1-13-yallah",
+            "nature": "expression",
+            "glose": "allons-y, allez",
+            "francais_indices": [
+              0
+            ]
+          },
+          {
+            "arabe": "و",
+            "latin": "w",
+            "mot_id": "a1-01-w",
+            "nature": "connecteur",
+            "glose": "et",
+            "francais_indices": [
+              1
+            ]
+          },
+          {
+            "arabe": "ف",
+            "latin": "f",
+            "mot_id": "a1-01-f",
+            "nature": "preposition",
+            "glose": "dans",
+            "francais_indices": [
+              2
+            ]
+          },
+          {
+            "arabe": "الطريق",
+            "latin": "TTri9",
+            "mot_id": "a1-10-tri9",
+            "nature": "nom",
+            "parties": [
+              {
+                "arabe": "ال",
+                "latin": "T",
+                "role": "article"
+              },
+              {
+                "arabe": "طريق",
+                "latin": "Tri9",
+                "role": "radical"
+              }
+            ],
+            "glose": "le chemin",
+            "francais_indices": [
+              3,
+              4
+            ]
+          },
+          {
+            "arabe": "غادي",
+            "latin": "ghadi",
+            "mot_id": null,
+            "nature": "verbe",
+            "glose": "marque le futur",
+            "francais_indices": [
+              5,
+              6
+            ]
+          },
+          {
+            "arabe": "نهضر",
+            "latin": "nhDer",
+            "mot_id": "a1-01-hder",
+            "nature": "verbe",
+            "parties": [
+              {
+                "arabe": "ن",
+                "latin": "n",
+                "role": "prefixe"
+              },
+              {
+                "arabe": "هضر",
+                "latin": "hDer",
+                "role": "radical"
+              }
+            ],
+            "glose": "parler, avec « je »",
+            "francais_indices": [
+              7
+            ]
+          },
+          {
+            "arabe": "بشوية",
+            "latin": "bchwiya",
+            "mot_id": "a1-05-bchwiya",
+            "nature": "adverbe",
+            "glose": "doucement",
+            "francais_indices": [
+              8
+            ]
+          }
+        ]
+      },
+      "choix": [],
+      "fin": {
+        "type": "reussie",
+        "explication": "Il a tenu parole deux minutes. Mais maintenant, tu connais hnaya et m3ach."
+      }
+    },
+    {
+      "id": "fin-pied",
+      "personnage": "Le chauffeur",
+      "replique": {
+        "arabe": "بسلامة، أ خويا!",
+        "latin": "bslama, a 5ouya!",
+        "francais": "Au revoir, mon frère !",
+        "audio": null,
+        "segments": [
+          {
+            "arabe": "بسلامة",
+            "latin": "bslama",
+            "mot_id": "a1-01-bslama",
+            "nature": "expression",
+            "glose": "au revoir",
+            "francais_indices": [
+              0,
+              1
+            ]
+          },
+          {
+            "arabe": "أ",
+            "latin": "a",
+            "mot_id": null,
+            "nature": "expression",
+            "glose": "ô, pour appeler",
+            "francais_indices": [
+              2,
+              3
+            ]
+          },
+          {
+            "arabe": "خويا",
+            "latin": "5ouya",
+            "mot_id": "a1-02-5ouya",
+            "nature": "nom",
+            "parties": [
+              {
+                "arabe": "خو",
+                "latin": "5ou",
+                "role": "radical"
+              },
+              {
+                "arabe": "يا",
+                "latin": "ya",
+                "nature": "pronom",
+                "role": "pronom"
+              }
+            ],
+            "glose": "mon frère",
+            "francais_indices": [
+              2,
+              3
+            ]
+          }
+        ]
+      },
+      "choix": [],
+      "fin": {
+        "type": "maladroite",
+        "explication": "Il est parti, et l’hôtel est loin. La prochaine fois : goulha liya kelma b kelma."
+      }
+    }
+  ],
+  "source": {
+    "type": "modele",
+    "ref": null
+  },
+  "doute": null,
+  "review_status": "a_relire"
+}
