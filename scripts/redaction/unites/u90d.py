@@ -91,7 +91,7 @@ for r,t in [
 (2387,"3lach{de_quoi#interrogatif@a1-06-3lach} kathDerou ntouma_bjouj? || De quoi| parlez-vous,| vous deux ?"),
 (11848,"DDe7ka dyal dderri kanet histiriya. || Le rire| de| l’enfant| était| hystérique."),
 (7805,"f7ali_f7alek. || Moi, c’est pareil que toi."),
-(2745,"walakin n9edrou nkounou m3a be3Diyatna. || Mais| nous pouvons| être|3,4 entre nous."),
+(2745,"walakin n9edrou nkounou m3a be3Diyatna. || Mais| nous pouvons| être|3,4 ensemble."),
 (10061,"noubti. || Mon tour."),
 (10063,"noubtek. || Ton tour."),
 (10070,"noubtkoum. || Votre tour."),

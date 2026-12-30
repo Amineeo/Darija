@@ -1,0 +1,105 @@
+from u92b import *
+F=u.fiche
+F('changer-sujet',["Accroche-toi à un mot de l’autre : fekkertini…, « tu me fais penser… » ; bl mounasaba…, « au fait… ».","Change franchement : nbedlou lmawDou3, « changeons de sujet ».","Reviens à l’essentiel : kimma kan l7al…, « quoi qu’il en soit… » ; nrej3ou l…, « revenons à… »."],
+ "fekkertini, 5aSSni n3eyyeT l mama! || Tu me fais penser,|1,2,3,4 il faut que j’appelle maman !",
+ "Le français dit « tu me fais penser » au présent. La darija met le passé : fekkertini, « tu m’as fait penser ». C’est déjà arrivé.",[
+ "fekkertini, 5aSSni n3eyyeT l mama! || Tu me fais penser,|1,2,3,4 il faut que j’appelle maman !",
+ "bl_mounasaba, fin mcha brahim? || Au fait,| où| est allé| Brahim ?",
+ "kimma_kan_l7al, ghadi nerje3. || Quoi qu’il en soit,|1,2 je reviendrai.",
+ "nbedlou lmawDou3, 3afak. || Changeons| de sujet,| s’il te plaît.",
+ "nrej3ou{revenir,_avec_«_nous_»#verbe@a2-18-rje3} l lmawDou3 dyalna. || Revenons|1 à|3 notre|2 sujet.",
+ "hDerna f bezzaf dyal lmawaDi3. || Nous avons parlé| de|2,3 beaucoup de| sujets.",
+ "fekkertini f wa7ed nnhar f kaza. || Tu me rappelles|1,2,3 un jour|4 à| Casablanca.".replace("|| Tu me rappelles|1,2,3 un jour|4 à| Casablanca.","||0,1 Tu me rappelles|2,3 un jour|4 à|5 Casablanca."),
+ "3la jjmel: wach kla? ||0,1 À propos du chameau :| est-ce qu’|3 il a mangé ?",
+ "nsit chnou kount bghit ngoul! || J’ai oublié| ce que|2,3 je voulais| dire !",
+ "7na bdina b jjaw, w salina b ssiyasa. || Nous,| nous avons commencé| par| le temps,| et| nous avons fini| par| la politique.",
+ "wach kat9der_thDer f koulchi? || Est-ce que| tu peux parler| de| tout ?",
+ "kimma_kan_l7al, lmakla wajda! || De toute façon,| le repas| est prêt !"],
+ "fekkertini, 5aSSni kanmchi. || Tu me fais penser,| je dois| partir.","Après 5aSSni, le verbe vient sans ka- : 5aSSni nmchi.",
+ "Changer de sujet n’est pas fuir. Dans une longue soirée, on quitte une histoire, puis on y revient une heure plus tard, au même mot.",[
+ ('temps',"katfekkerni, pour « tu me fais penser »","Pour une idée qui vient de surgir : fekkertini, au passé."),
+ ('vocabulaire',"3la koul l7al","Deux formules à ne pas mélanger : 3la koul 7al, ou kimma kan l7al."),
+ ('accord',"nrej3 l lmawDou3, à plusieurs","À plusieurs, -ou : nrej3ou.")])
+F('mesurer-chemin',["Avant : f lbdaya, « au début », avec kount + kan- : ma kount kanfhem walou, « je ne comprenais rien ».","Maintenant : daba kan-, « maintenant, je… » : daba kan9der nhDer.","Entre les deux : chwiya bchwiya, « petit à petit », et mazal kan-, « je … encore »."],
+ "f lbdaya, ma_kount kanfhem walou. daba, kan9der_nhDer. || Au| début,|2,3 je ne comprenais| rien.| Maintenant,| je peux parler.",
+ "« Avant, je ne comprenais pas » décrit un état qui dure : le français prend l’imparfait, la darija prend kount, puis le présent.",[
+ "f lbdaya, ma_kount kanfhem walou. || Au| début,|2,3 je ne comprenais| rien.",
+ "daba kan9der_nhDer m3a nnas. || Maintenant,| je peux parler| avec| les gens.",
+ "mazal kanghleT, walakin ma_kan5afch. ||0,1 Je me trompe encore,|2 mais| je n’ai pas peur.",
+ "t3ellemt chwiya_bchwiya. || J’ai appris| petit à petit.",
+ "tfekkert nhar jit l lmeghrib. || Je me souviens du| jour| où je suis venu| au| Maroc.",
+ "ma_kount_kan9der_nhDer m3a 7tta_wa7ed. || Je ne pouvais parler| avec| personne.",
+ "daba, kanD7ek 3la ghelTati! || Maintenant,| je ris| de| mes erreurs !",
+ "hadi awwel_merra f_7yati kanfhem noukta! || C’est| la première fois| de ma vie| que je comprends| une blague !",
+ "wellit kanfhem 7tta l7ajja! || J’arrive maintenant à| comprendre| même| l’Hajja !",
+ "3am kamel, w lwe9t Tar! ||0,1 Une année entière,| et| le temps| a filé !",
+ "f lbdaya kan S3ib, daba sahel. || Au| début,| c’était| difficile,| maintenant,| c’est facile.",
+ "ba9i_3a9el, melli goulti: « ana jmel »? || Tu te souviens,| quand| tu as dit :| « Je suis| un chameau » ?"],
+ "f lbdaya, kanfhem walou. || Au| début,| je comprends| rien.","Pour le décor au passé, il faut kount, et la négation : ma kount kanfhem walou.",
+ "wellit kan- dit le changement en un seul verbe : wellit kanfhem, « je me suis mis à comprendre, je comprends désormais ».",[
+ ('temps',"f lbdaya, ma kanfhem walou","Au passé : ma kount kanfhem walou."),
+ ('negation',"mazal ma kanghleT","« Je me trompe encore » n’a pas de négation : mazal kanghleT."),
+ ('vocabulaire',"ma b9itch kanfhem, pour « je comprends enfin »","ma b9itch veut dire « ne… plus ». Pour le progrès : wellit kanfhem.")])
+F('se-quitter',["Remercie : choukran, men 9elbi, « merci, de tout cœur ».","Invite : aji zourni, « viens me voir » ; ma tterddedch, « n’hésite pas ».","Laisse la porte ouverte : nchallah, f l9arib l3ajil, « bientôt, j’espère » ; 7eDD sa3id, « bonne chance »."],
+ "ma_tterddedch, aji_zourna! || N’hésite pas,| viens nous voir !",
+ "Le français dit « à bientôt » et s’en va. Ici, on invite, on refuse le départ, on bénit la route. Prévois un quart d’heure.",[
+ "choukran, men_9elbi! || Merci,| de tout cœur !",
+ "ma_tterddedch, aji_zourna! || N’hésite pas,| viens nous voir !",
+ "nchallah trje3 f_l9arib_l3ajil. || J’espère que| tu reviendras| très bientôt.",
+ "7eDD_sa3id f l5edma! || Bonne chance|1 au|2 travail !",
+ "sa3a_sa3ida melli cheftek! || Quel plaisir| de| te voir !",
+ "dir rasek b7ala_f_darkoum. ||0,1 Fais|2 comme chez toi.",
+ "ma_tensanach! || Ne nous oublie pas !",
+ "tmett3i b 7yatek, a benti! || Profite| de| ta vie,|3,4 ma fille !",
+ "ferre7tini bezzaf. || Tu m’as fait plaisir,| beaucoup.",
+ "SSada9a mouhimma f l7ayat. || L’amitié| est importante| dans| la vie.",
+ "ila jiti l fransa, aji_zourni. || Si| tu viens| en| France,| viens me voir.",
+ "Tri9_ssalama, w thellay_f_rasek! || Bonne route,| et| prends soin de toi !"],
+ "aji zour ana! || Viens| voir| moi !","« Me » se colle au verbe : aji zourni.",
+ "Un « nchallah » d’adieu n’est pas un non. Ajoute une date, même vague, et l’on te croira.",[
+ ('affixe',"aji zourek, pour « viens me voir »","-ek, c’est « te ». « Me » : zourni."),
+ ('accord',"ma tterddedch, à plusieurs","À plusieurs : ma tterdddouch."),
+ ('vocabulaire',"tmetta3 7yatek","Il manque b : tmetta3 b 7yatek.")])
+u.dialogue("La dernière étoile","Merzouga, la terrasse de l’Hajja, la nuit. Demain, Sara prend l’avion. Le thé en est à son troisième verre, la conversation à son neuvième sujet. Le chameau dort, ou il écoute. Personne ne parle du départ, donc tout le monde y pense.",[
+ "L’Hajja : gelsi, a benti! diri rasek b7ala_f_darkoum. || Assieds-toi,|1,2 ma fille !|3,4 Fais|5 comme chez toi.",
+ "Sara : choukran, a l7ajja. ghedda ghadi nsafer… lwe9t_kayTir! || Merci,|1,2 l’Hajja.| Demain,|4,5 je pars…| le temps file !",
+ "Brahim : ba9a_3a9la nhar jiti? goulti liya: « ana jmel! » || Tu te souviens du| jour| où tu es venue ?|3,4 Tu m’as dit :| « Je suis| un chameau ! »",
+ "Sara : kount bghit ngoul: « bghit nchouf jmel »! ||0,1 Je voulais| dire :| « Je veux| voir| un chameau » !",
+ "Hammou : 7tta jjmel D7ek! || Même| le chameau| a ri !",
+ "Sara : awwel_merra f_7yati, jmel D7ek 3liya. || Pour la première fois| de ma vie,| un chameau| a ri| de moi.",
+ "L’Hajja : fekkertini, chkoun 3Tah l3cha? || Tu me fais penser,| qui| lui a donné| le dîner ?",
+ "Brahim : kimma_kan_l7al, houwa dima ji3an. nbedlou lmawDou3! || De toute façon,| lui,| il a toujours| faim.| Changeons| de sujet !",
+ "Hammou : iwa, a sara, chnou ghadi tdiri f fransa? || Alors,|1,2 Sara,| que|4,5 vas-tu faire|6 en| France ?",
+ "Sara : ghadi n5dem, w ghadi n3ellem ddarija l S7abi. ||0,1 Je vais travailler,|2 et|3,4 je vais enseigner|5 la darija|6 à|7 mes amis.",
+ "L’Hajja : oustada! ya_salam! w b ach ghadi tebday? || Professeure !| Magnifique !| Et|3,4 par quoi|5,6 vas-tu commencer ?",
+ "Sara : b atay. w men_be3d, b kelma we7da: salam. || Par| le thé.| Et| ensuite,| par|5,6 un seul mot :| salam.",
+ "Lucas : …salam? ana… tleft. fin… louTil? || …Salam ?| Je…| me suis perdu.| Où est…| l’hôtel ?",
+ "Brahim : chkoun hada? hada b7alek nhar jiti! || Qui| est-ce ?| Celui-là,| il est comme toi| le jour| où tu es venue !",
+ "Sara : mer7ba_bik! gles, chreb atay. mnin nta? || Bienvenue à toi !| Assieds-toi,| bois| un thé.| D’où| viens-tu ?",
+ "Lucas : men fransa. w nti… meghribiya? || De| France.| Et| toi…| tu es marocaine ?",
+ "Sara : lla, 7tta_ana men fransa! f lbdaya, ma_kount kanfhem walou. || Non,| moi aussi,| je viens de| France !| Au| début,|6,7 je ne comprenais| rien.",
+ "Lucas : w daba?! || Et| maintenant ?!",
+ "Sara : daba kan9der_nhDer. mazal kanghleT, walakin ma_kan5afch. || Maintenant,| je peux parler.|2,3 Je me trompe encore,|4 mais| je n’ai pas peur.",
+ "L’Hajja : ma_tterddedch, a weldi, hDer! || N’hésite pas,|1,2 mon fils,| parle !",
+ "Lucas : wa5a… ana… jmel! || D’accord…| je suis…| un chameau !"],[
+ ("Que voulait dire Sara, le premier jour ?",["Qu’elle voulait voir un chameau","Qu’elle avait faim","Qu’elle était perdue"],0,"kount bghit ngoul: « bghit nchouf jmel »!"),
+ ("Que fera Sara en France ?",["Elle achètera un chameau","Elle travaillera et enseignera la darija","Elle ouvrira un hôtel"],1,"ghadi n5dem, w ghadi n3ellem ddarija l S7abi."),
+ ("Qui est Lucas ?",["Le frère de Sara","Le guide de l’hôtel","Un voyageur perdu, venu de France"],2,"ana… tleft. men fransa.")])
+u.texte("Le cahier dans l’avion",[
+ "f TTiyyara, 7ellat sara ddefter dyalha. || Dans| l’avion,|3 Sara|2 a ouvert|5 son|4 cahier.",
+ "f SSef7a llewla, kanet ghir kelma we7da: « salam ». || Sur|1,2 la première page,|3 il y avait|4 seulement|5,6 un seul mot :| « salam ».".replace("|1,2 la première page,|3 il y avait|4 seulement|5,6 un seul mot :| « salam ».","|2 la première|1 page,|3 il y avait|4 seulement|5,6 un seul mot :|7 « salam »."),
+ "men_be3d, bezzaf d lketba, bezzaf d ghelTat, w chwiya d atay. || Ensuite,|1,2 beaucoup d’|3 écriture,|4,5 beaucoup d’|6 erreurs,|7 et|8,9 un peu de|10 thé.",
+ "f lle5er, b9at Sef7a we7da. ma_fiha walou. ||0,1 À la fin,|2 il restait|3,4 une page.|5 Il n’y avait|6 rien dessus.",
+ "lmra lli 7daha sewwlatha: « chnou katketbi? » || La femme| qui était| à côté d’elle| lui a demandé :| « Qu’est-ce que| tu écris ? »",
+ "sara De7kat: « ddarija dyali. w had SSef7a dyalek. kteb{écris,_ordre#verbe@a2-28-kteb}: salam! » || Sara| a ri :|3 « Ma|2 darija.| Et| cette| page| est à toi.| Écris :| salam ! »"],[
+ ("Qu’y a-t-il sur la première page du cahier ?",["Un dessin de chameau","Une adresse","Un seul mot"],2,"kanet ghir kelma we7da: « salam »."),
+ ("Que reste-t-il à la fin du cahier ?",["Une page vide","Une photo","Un billet d’avion"],0,"b9at Sef7a we7da. ma fiha walou."),
+ ("Que fait Sara de cette page ?",["Elle la déchire","Elle l’offre à sa voisine","Elle y écrit une recette"],1,"had SSef7a dyalek.")])
+u.situation("Le train de Casablanca","Un compartiment, trois heures de trajet, une vitre qui vibre. En face de toi, Si Larbi, un monsieur à chapeau, a déjà partagé ses mandarines. Il aime parler de tout, dans le désordre. À toi de le suivre jusqu’à la gare.","Si Larbi",[
+ ('debut',"lwe9t_kayTir! fin ghadi? wach l kaza? || Le temps file !| Où| vas-tu ?| Est-ce que tu vas| à| Casablanca ?",[("iyeh, ghadi nchouf S7abi. w nta? || Oui,|1,2 je vais voir|3 mes amis.| Et| toi ?",'sujet'),("iyeh. || Oui.",'froid')],None),
+ ('sujet',"zwin! fekkertini f S7abi f fransa. w ddarija dyalek zwina! fin t3ellemtiha? || C’est bien !|1,2 Tu me rappelles|3 mes amis|4 en| France.| Et|8 ta|7 darija| est belle !| Où| l’as-tu apprise ?",[("chwiya_bchwiya, m3a nnas. f lbdaya, ma_kount kanfhem walou. || Petit à petit,| avec| les gens.| Au| début,|5,6 je ne comprenais| rien.",'fin-bonne'),("nbedlou lmawDou3, 3afak. || Changeons| de sujet,| s’il te plaît.",'fin-courte')],None),
+ ('froid',"…iwa. jjaw s5oun lyoum. bl_mounasaba, wach ji3an? || …Bon.| Il fait|2 chaud|3 aujourd’hui.| Au fait,| est-ce que| tu as faim ?",[("lla, choukran. w nta, chnou katdir f kaza? || Non,| merci.| Et| toi,| que| fais-tu| à| Casablanca ?",'sujet'),("lla. || Non.",'fin-courte')],None),
+ ('fin-bonne',"tbarkellah_3lik! ha kaza. ma_tterddedch, aji_zourna f lwikand! || Bravo !| Voici| Casablanca.| N’hésite pas,| viens nous voir| ce|5 week-end !".replace("| ce|5 week-end !","|5,6 ce week-end !"),[],('reussie',"Trois heures, neuf sujets, un numéro de téléphone sur une peau de mandarine. Tu sais converser.")),
+ ('fin-courte',"wa5a. iwa, bslama… || D’accord.| Bon,| au revoir…",[],('maladroite',"Il a remis son chapeau, et les mandarines dans le sac. La prochaine fois, rends-lui sa question : w nta?"))])
+u.unite([('Sara',"part demain, sans oser le dire"),('L’Hajja',"ressert du thé pour retenir le temps"),('Brahim',"se souvient surtout des erreurs"),('Hammou',"pose les questions d’avenir"),('Lucas',"arrive au bon moment, perdu")],"La conversation continue",
+ "Au Maroc, une conversation n’a pas vraiment de fin. On la quitte au milieu, on la reprend un an plus tard, comme si l’on revenait de la cuisine. Parler darija, même avec des erreurs, ouvre des portes que le français laisse seulement entrouvertes : on t’appellera weld lblad, « enfant du pays », avec un sourire. Tu continueras à chercher tes mots, comme tout le monde. Le plus sûr moyen de ne rien perdre est simple : appelle quelqu’un, demande des nouvelles, et laisse le sujet changer tout seul.")

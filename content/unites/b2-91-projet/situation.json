@@ -1,0 +1,1016 @@
+{
+  "id": "b2-91-situation",
+  "titre": "Repeindre l’école",
+  "mission": "Samedi, huit heures. Vous devez repeindre l’école du quartier avant ce soir. Dans la cour : six pots, quatre pinceaux, et Karim, qui est venu avec un croissant. Il compte sur toi pour organiser la journée.",
+  "depart": "debut",
+  "noeuds": [
+    {
+      "id": "debut",
+      "personnage": "Karim",
+      "replique": {
+        "arabe": "أنا موجود، و مستعدّ! ولكن… منين نبداو؟",
+        "latin": "ana moujoud, w msta3edd! walakin… mnin nebdaw?",
+        "francais": "Je suis disponible, et prêt ! Mais… par où commençons-nous ?",
+        "audio": null,
+        "segments": [
+          {
+            "arabe": "أنا",
+            "latin": "ana",
+            "mot_id": "a1-01-ana",
+            "nature": "pronom",
+            "glose": "moi, je",
+            "francais_indices": [
+              0,
+              1
+            ]
+          },
+          {
+            "arabe": "موجود",
+            "latin": "moujoud",
+            "mot_id": "b2-91-moujoud",
+            "nature": "adjectif",
+            "glose": "disponible, présent",
+            "francais_indices": [
+              2
+            ]
+          },
+          {
+            "arabe": "و",
+            "latin": "w",
+            "mot_id": "a1-01-w",
+            "nature": "connecteur",
+            "glose": "et",
+            "francais_indices": [
+              3
+            ]
+          },
+          {
+            "arabe": "مستعدّ",
+            "latin": "msta3edd",
+            "mot_id": "b2-91-msta3edd",
+            "nature": "adjectif",
+            "glose": "prêt, disposé",
+            "francais_indices": [
+              4
+            ]
+          },
+          {
+            "arabe": "ولكن",
+            "latin": "walakin",
+            "mot_id": "a1-02-walakin",
+            "nature": "connecteur",
+            "glose": "mais",
+            "francais_indices": [
+              5
+            ]
+          },
+          {
+            "arabe": "منين نبداو",
+            "latin": "mnin nebdaw",
+            "mot_id": "b2-91-mnin-nbda",
+            "nature": "expression",
+            "glose": "par où commencer (nous)",
+            "francais_indices": [
+              6,
+              7,
+              8
+            ]
+          }
+        ]
+      },
+      "choix": [
+        {
+          "phrase": {
+            "arabe": "بعدا، ننضّمو الخدمة: شكون غادي يتكلّف ب الصباغة؟",
+            "latin": "b3da, nneDDmou l5edma: chkoun ghadi ytkellef b SSbagha?",
+            "francais": "D’abord, organisons le travail : qui va s’occuper de la peinture ?",
+            "audio": null,
+            "segments": [
+              {
+                "arabe": "بعدا",
+                "latin": "b3da",
+                "mot_id": "b2-91-b3da",
+                "nature": "adverbe",
+                "glose": "d’abord",
+                "francais_indices": [
+                  0,
+                  1
+                ]
+              },
+              {
+                "arabe": "ننضّمو",
+                "latin": "nneDDmou",
+                "mot_id": "b2-91-neddem",
+                "nature": "verbe",
+                "glose": "organiser, avec « nous »",
+                "francais_indices": [
+                  2
+                ]
+              },
+              {
+                "arabe": "الخدمة",
+                "latin": "l5edma",
+                "mot_id": null,
+                "nature": "nom",
+                "parties": [
+                  {
+                    "arabe": "ال",
+                    "latin": "l",
+                    "role": "article"
+                  },
+                  {
+                    "arabe": "خدمة",
+                    "latin": "5edma",
+                    "role": "radical"
+                  }
+                ],
+                "glose": "le travail",
+                "francais_indices": [
+                  3,
+                  4
+                ]
+              },
+              {
+                "arabe": "شكون",
+                "latin": "chkoun",
+                "mot_id": "a1-01-chkoun",
+                "nature": "interrogatif",
+                "glose": "qui",
+                "francais_indices": [
+                  5
+                ]
+              },
+              {
+                "arabe": "غادي",
+                "latin": "ghadi",
+                "mot_id": null,
+                "nature": "verbe",
+                "glose": "marque le futur",
+                "francais_indices": [
+                  6,
+                  7,
+                  8
+                ]
+              },
+              {
+                "arabe": "يتكلّف",
+                "latin": "ytkellef",
+                "mot_id": "b2-91-tkellef",
+                "nature": "verbe",
+                "glose": "s’occuper, avec « il »",
+                "francais_indices": [
+                  6,
+                  7,
+                  8
+                ]
+              },
+              {
+                "arabe": "ب",
+                "latin": "b",
+                "mot_id": null,
+                "nature": "preposition",
+                "glose": "avec, de",
+                "francais_indices": [
+                  9
+                ]
+              },
+              {
+                "arabe": "الصباغة",
+                "latin": "SSbagha",
+                "mot_id": "a2-27-sbagha",
+                "nature": "nom",
+                "parties": [
+                  {
+                    "arabe": "ال",
+                    "latin": "S",
+                    "role": "article"
+                  },
+                  {
+                    "arabe": "صباغة",
+                    "latin": "Sbagha",
+                    "role": "radical"
+                  }
+                ],
+                "glose": "la peinture",
+                "francais_indices": [
+                  10,
+                  11
+                ]
+              }
+            ]
+          },
+          "suivant": "plan"
+        },
+        {
+          "phrase": {
+            "arabe": "ما عرفتش. نشربو أتاي بعدا.",
+            "latin": "ma 3reftch. nchrebou atay b3da.",
+            "francais": "Je ne sais pas. Buvons un thé d’abord.",
+            "audio": null,
+            "segments": [
+              {
+                "arabe": "ما عرفتش",
+                "latin": "ma 3reftch",
+                "mot_id": "a1-10-3ref",
+                "nature": "verbe",
+                "glose": "je ne sais pas, je ne connais pas",
+                "francais_indices": [
+                  0,
+                  1,
+                  2,
+                  3
+                ]
+              },
+              {
+                "arabe": "نشربو",
+                "latin": "nchrebou",
+                "mot_id": "a1-03-chreb",
+                "nature": "verbe",
+                "glose": "boire, avec « nous »",
+                "francais_indices": [
+                  4
+                ]
+              },
+              {
+                "arabe": "أتاي",
+                "latin": "atay",
+                "mot_id": "a1-03-atay",
+                "nature": "nom",
+                "glose": "thé",
+                "francais_indices": [
+                  5,
+                  6
+                ]
+              },
+              {
+                "arabe": "بعدا",
+                "latin": "b3da",
+                "mot_id": "b2-91-b3da",
+                "nature": "adverbe",
+                "glose": "d’abord",
+                "francais_indices": [
+                  7,
+                  8
+                ]
+              }
+            ]
+          },
+          "suivant": "flou"
+        }
+      ],
+      "fin": null
+    },
+    {
+      "id": "plan",
+      "personnage": "Karim",
+      "replique": {
+        "arabe": "الصباغة؟ أنا نتكلّف ب الحيوط. و شنو الخطوة الجاية؟",
+        "latin": "SSbagha? ana ntkellef b l7youT. w chnou l5eTwa jjayya?",
+        "francais": "La peinture ? Moi, je m’occupe des murs. Et quelle est la prochaine étape ?",
+        "audio": null,
+        "segments": [
+          {
+            "arabe": "الصباغة",
+            "latin": "SSbagha",
+            "mot_id": "a2-27-sbagha",
+            "nature": "nom",
+            "parties": [
+              {
+                "arabe": "ال",
+                "latin": "S",
+                "role": "article"
+              },
+              {
+                "arabe": "صباغة",
+                "latin": "Sbagha",
+                "role": "radical"
+              }
+            ],
+            "glose": "la peinture",
+            "francais_indices": [
+              0,
+              1
+            ]
+          },
+          {
+            "arabe": "أنا",
+            "latin": "ana",
+            "mot_id": "a1-01-ana",
+            "nature": "pronom",
+            "glose": "moi, je",
+            "francais_indices": [
+              2
+            ]
+          },
+          {
+            "arabe": "نتكلّف",
+            "latin": "ntkellef",
+            "mot_id": "b2-91-tkellef",
+            "nature": "verbe",
+            "glose": "m’occuper, avec « je »",
+            "francais_indices": [
+              3,
+              4,
+              5
+            ]
+          },
+          {
+            "arabe": "ب",
+            "latin": "b",
+            "mot_id": null,
+            "nature": "preposition",
+            "glose": "avec, de",
+            "francais_indices": [
+              6
+            ]
+          },
+          {
+            "arabe": "الحيوط",
+            "latin": "l7youT",
+            "mot_id": null,
+            "nature": "nom",
+            "glose": "les murs",
+            "francais_indices": [
+              7
+            ]
+          },
+          {
+            "arabe": "و",
+            "latin": "w",
+            "mot_id": "a1-01-w",
+            "nature": "connecteur",
+            "glose": "et",
+            "francais_indices": [
+              8
+            ]
+          },
+          {
+            "arabe": "شنو",
+            "latin": "chnou",
+            "mot_id": "a1-01-chnou",
+            "nature": "interrogatif",
+            "glose": "quoi",
+            "francais_indices": [
+              9,
+              10
+            ]
+          },
+          {
+            "arabe": "الخطوة الجاية",
+            "latin": "l5eTwa jjayya",
+            "mot_id": "b2-91-l5etwa-jjayya",
+            "nature": "expression",
+            "glose": "la prochaine étape",
+            "francais_indices": [
+              11,
+              12,
+              13
+            ]
+          }
+        ]
+      },
+      "choix": [
+        {
+          "phrase": {
+            "arabe": "نعيّطو على الجيران. نخدمو كفريق!",
+            "latin": "n3eyyTou 3la ljiran. n5edmou ka fari9!",
+            "francais": "Appelons les voisins. Travaillons en équipe !",
+            "audio": null,
+            "segments": [
+              {
+                "arabe": "نعيّطو",
+                "latin": "n3eyyTou",
+                "mot_id": "a1-14-3eyyet",
+                "nature": "verbe",
+                "glose": "appeler, avec « nous »",
+                "francais_indices": [
+                  0
+                ]
+              },
+              {
+                "arabe": "على",
+                "latin": "3la",
+                "mot_id": "a1-05-3la",
+                "nature": "preposition",
+                "glose": "sur, à",
+                "francais_indices": [
+                  1,
+                  2
+                ]
+              },
+              {
+                "arabe": "الجيران",
+                "latin": "ljiran",
+                "mot_id": "a1-07-jar",
+                "nature": "nom",
+                "parties": [
+                  {
+                    "arabe": "ال",
+                    "latin": "l",
+                    "nature": "article",
+                    "role": "article"
+                  },
+                  {
+                    "arabe": "جيران",
+                    "latin": "jiran",
+                    "role": "radical"
+                  }
+                ],
+                "glose": "les voisins",
+                "francais_indices": [
+                  1,
+                  2
+                ]
+              },
+              {
+                "arabe": "نخدمو",
+                "latin": "n5edmou",
+                "mot_id": "a1-12-5dem",
+                "nature": "verbe",
+                "glose": "travailler, avec « nous »",
+                "francais_indices": [
+                  3
+                ]
+              },
+              {
+                "arabe": "كفريق",
+                "latin": "ka fari9",
+                "mot_id": "b2-91-ka-fari9",
+                "nature": "expression",
+                "glose": "en équipe",
+                "francais_indices": [
+                  4,
+                  5
+                ]
+              }
+            ]
+          },
+          "suivant": "fin-bonne"
+        },
+        {
+          "phrase": {
+            "arabe": "الخطوة الجاية؟ ننعس!",
+            "latin": "l5eTwa jjayya? nn3es!",
+            "francais": "La prochaine étape ? Je dors !",
+            "audio": null,
+            "segments": [
+              {
+                "arabe": "الخطوة الجاية",
+                "latin": "l5eTwa jjayya",
+                "mot_id": "b2-91-l5etwa-jjayya",
+                "nature": "expression",
+                "glose": "la prochaine étape",
+                "francais_indices": [
+                  0,
+                  1,
+                  2
+                ]
+              },
+              {
+                "arabe": "ننعس",
+                "latin": "nn3es",
+                "mot_id": "a1-09-n3es",
+                "nature": "verbe",
+                "parties": [
+                  {
+                    "arabe": "ن",
+                    "latin": "n",
+                    "role": "prefixe"
+                  },
+                  {
+                    "arabe": "نعس",
+                    "latin": "n3es",
+                    "role": "radical"
+                  }
+                ],
+                "glose": "dormir, avec « je »",
+                "francais_indices": [
+                  3,
+                  4
+                ]
+              }
+            ]
+          },
+          "suivant": "fin-lente"
+        }
+      ],
+      "fin": null
+    },
+    {
+      "id": "flou",
+      "personnage": "Karim",
+      "replique": {
+        "arabe": "أتاي، مزيان. ولكن الليل قريب! اللي علينا نديروه، بزاف.",
+        "latin": "atay, mezyan. walakin llil 9rib! lli 3lina ndirouh, bezzaf.",
+        "francais": "Un thé, c’est bien. Mais la nuit est proche ! Ce que nous avons à faire, c’est beaucoup.",
+        "audio": null,
+        "segments": [
+          {
+            "arabe": "أتاي",
+            "latin": "atay",
+            "mot_id": "a1-03-atay",
+            "nature": "nom",
+            "glose": "thé",
+            "francais_indices": [
+              0,
+              1
+            ]
+          },
+          {
+            "arabe": "مزيان",
+            "latin": "mezyan",
+            "mot_id": "a1-01-mezyan",
+            "nature": "adverbe",
+            "glose": "bien",
+            "francais_indices": [
+              2,
+              3,
+              4
+            ]
+          },
+          {
+            "arabe": "ولكن",
+            "latin": "walakin",
+            "mot_id": "a1-02-walakin",
+            "nature": "connecteur",
+            "glose": "mais",
+            "francais_indices": [
+              5
+            ]
+          },
+          {
+            "arabe": "الليل",
+            "latin": "llil",
+            "mot_id": "a1-06-lil",
+            "nature": "nom",
+            "parties": [
+              {
+                "arabe": "ال",
+                "latin": "l",
+                "role": "article"
+              },
+              {
+                "arabe": "ليل",
+                "latin": "lil",
+                "role": "radical"
+              }
+            ],
+            "glose": "la nuit, le soir",
+            "francais_indices": [
+              6,
+              7
+            ]
+          },
+          {
+            "arabe": "قريب",
+            "latin": "9rib",
+            "mot_id": "a1-05-9rib",
+            "nature": "adverbe",
+            "glose": "bientôt, presque",
+            "francais_indices": [
+              8,
+              9
+            ]
+          },
+          {
+            "arabe": "اللي علينا",
+            "latin": "lli 3lina",
+            "mot_id": "b2-91-lli-3lina",
+            "nature": "expression",
+            "glose": "ce que nous avons à",
+            "francais_indices": [
+              10,
+              11,
+              12,
+              13,
+              14
+            ]
+          },
+          {
+            "arabe": "نديروه",
+            "latin": "ndirouh",
+            "mot_id": null,
+            "nature": "verbe",
+            "parties": [
+              {
+                "latin": "ndirou",
+                "arabe": "نديرو",
+                "role": "radical"
+              },
+              {
+                "latin": "h",
+                "arabe": "ه",
+                "role": "pronom",
+                "nature": "pronom"
+              }
+            ],
+            "glose": "le faire, avec « nous »",
+            "francais_indices": [
+              15
+            ]
+          },
+          {
+            "arabe": "بزاف",
+            "latin": "bezzaf",
+            "mot_id": "a1-03-bezzaf",
+            "nature": "adverbe",
+            "glose": "beaucoup, très",
+            "francais_indices": [
+              16,
+              17,
+              18
+            ]
+          }
+        ]
+      },
+      "choix": [
+        {
+          "phrase": {
+            "arabe": "عندك الحقّ. أنا نتكلّف ب الباب، و نتا ب الحيوط.",
+            "latin": "3endek l7e99. ana ntkellef b lbab, w nta b l7youT.",
+            "francais": "Tu as raison. Moi, je m’occupe de la porte, et toi, des murs.",
+            "audio": null,
+            "segments": [
+              {
+                "arabe": "عندك الحقّ",
+                "latin": "3endek l7e99",
+                "mot_id": "a2-35-3endek-l7e99",
+                "nature": "expression",
+                "glose": "tu as raison",
+                "francais_indices": [
+                  0,
+                  1,
+                  2
+                ]
+              },
+              {
+                "arabe": "أنا",
+                "latin": "ana",
+                "mot_id": "a1-01-ana",
+                "nature": "pronom",
+                "glose": "moi, je",
+                "francais_indices": [
+                  3
+                ]
+              },
+              {
+                "arabe": "نتكلّف",
+                "latin": "ntkellef",
+                "mot_id": "b2-91-tkellef",
+                "nature": "verbe",
+                "glose": "m’occuper, avec « je »",
+                "francais_indices": [
+                  4,
+                  5,
+                  6
+                ]
+              },
+              {
+                "arabe": "ب",
+                "latin": "b",
+                "mot_id": null,
+                "nature": "preposition",
+                "glose": "avec, de",
+                "francais_indices": [
+                  7
+                ]
+              },
+              {
+                "arabe": "الباب",
+                "latin": "lbab",
+                "mot_id": "a1-07-bab",
+                "nature": "nom",
+                "parties": [
+                  {
+                    "arabe": "ال",
+                    "latin": "l",
+                    "role": "article"
+                  },
+                  {
+                    "arabe": "باب",
+                    "latin": "bab",
+                    "role": "radical"
+                  }
+                ],
+                "glose": "la porte",
+                "francais_indices": [
+                  8,
+                  9
+                ]
+              },
+              {
+                "arabe": "و",
+                "latin": "w",
+                "mot_id": "a1-01-w",
+                "nature": "connecteur",
+                "glose": "et",
+                "francais_indices": [
+                  10
+                ]
+              },
+              {
+                "arabe": "نتا",
+                "latin": "nta",
+                "mot_id": "a1-01-nta",
+                "nature": "pronom",
+                "glose": "toi, à un homme",
+                "francais_indices": [
+                  11
+                ]
+              },
+              {
+                "arabe": "ب",
+                "latin": "b",
+                "mot_id": null,
+                "nature": "preposition",
+                "glose": "avec, de",
+                "francais_indices": [
+                  12
+                ]
+              },
+              {
+                "arabe": "الحيوط",
+                "latin": "l7youT",
+                "mot_id": null,
+                "nature": "nom",
+                "glose": "les murs",
+                "francais_indices": [
+                  13
+                ]
+              }
+            ]
+          },
+          "suivant": "fin-bonne"
+        },
+        {
+          "phrase": {
+            "arabe": "ما تقلّقش، قرّبنا نساليو!",
+            "latin": "ma t9elle9ch, 9errebna nsaliw!",
+            "francais": "Ne t’inquiète pas, nous avons presque fini !",
+            "audio": null,
+            "segments": [
+              {
+                "arabe": "ما تقلّقش",
+                "latin": "ma t9elle9ch",
+                "mot_id": "b1-41-ma-t9elle9ch",
+                "nature": "verbe",
+                "glose": "ne t’inquiète pas",
+                "francais_indices": [
+                  0,
+                  1,
+                  2,
+                  3
+                ]
+              },
+              {
+                "arabe": "قرّبنا نساليو",
+                "latin": "9errebna nsaliw",
+                "mot_id": "b2-91-9errebt-nsali",
+                "nature": "expression",
+                "glose": "nous avons presque fini",
+                "francais_indices": [
+                  4,
+                  5,
+                  6,
+                  7
+                ]
+              }
+            ]
+          },
+          "suivant": "fin-lente"
+        }
+      ],
+      "fin": null
+    },
+    {
+      "id": "fin-bonne",
+      "personnage": "Karim",
+      "replique": {
+        "arabe": "واخا! شوف، الجيران جاو كاملين. الفضل ديالك!",
+        "latin": "wa5a! chouf, ljiran jaw kamlin. lfaDl dyalek!",
+        "francais": "D’accord ! Regarde, les voisins sont tous venus. Le mérite te revient !",
+        "audio": null,
+        "segments": [
+          {
+            "arabe": "واخا",
+            "latin": "wa5a",
+            "mot_id": "a1-03-wa5a",
+            "nature": "expression",
+            "glose": "d’accord",
+            "francais_indices": [
+              0,
+              1
+            ]
+          },
+          {
+            "arabe": "شوف",
+            "latin": "chouf",
+            "mot_id": "a1-02-chaf",
+            "nature": "verbe",
+            "parties": [
+              {
+                "arabe": "شوف",
+                "latin": "chouf",
+                "role": "radical"
+              }
+            ],
+            "glose": "regarde",
+            "francais_indices": [
+              2
+            ]
+          },
+          {
+            "arabe": "الجيران",
+            "latin": "ljiran",
+            "mot_id": "a1-07-jar",
+            "nature": "nom",
+            "parties": [
+              {
+                "arabe": "ال",
+                "latin": "l",
+                "nature": "article",
+                "role": "article"
+              },
+              {
+                "arabe": "جيران",
+                "latin": "jiran",
+                "role": "radical"
+              }
+            ],
+            "glose": "les voisins",
+            "francais_indices": [
+              3,
+              4
+            ]
+          },
+          {
+            "arabe": "جاو",
+            "latin": "jaw",
+            "mot_id": "a1-05-ja",
+            "nature": "verbe",
+            "parties": [
+              {
+                "arabe": "جا",
+                "latin": "ja",
+                "role": "radical"
+              },
+              {
+                "arabe": "و",
+                "latin": "w",
+                "role": "suffixe"
+              }
+            ],
+            "glose": "ils sont venus",
+            "francais_indices": [
+              5,
+              7
+            ]
+          },
+          {
+            "arabe": "كاملين",
+            "latin": "kamlin",
+            "mot_id": null,
+            "nature": "adjectif",
+            "glose": "tous, entiers",
+            "francais_indices": [
+              6
+            ]
+          },
+          {
+            "arabe": "الفضل",
+            "latin": "lfaDl",
+            "mot_id": "b2-91-lfadl",
+            "nature": "nom",
+            "glose": "le mérite",
+            "francais_indices": [
+              8,
+              9
+            ]
+          },
+          {
+            "arabe": "ديالك",
+            "latin": "dyalek",
+            "mot_id": "a1-02-dyal",
+            "nature": "pronom",
+            "parties": [
+              {
+                "arabe": "ديال",
+                "latin": "dyal",
+                "role": "radical"
+              },
+              {
+                "arabe": "ك",
+                "latin": "ek",
+                "role": "pronom"
+              }
+            ],
+            "glose": "à toi : ton, ta",
+            "francais_indices": [
+              10,
+              11
+            ]
+          }
+        ]
+      },
+      "choix": [],
+      "fin": {
+        "type": "reussie",
+        "explication": "À cinq heures, tout est peint, même une chaise qui ne demandait rien. Le directeur cherche le chef : c’est toi."
+      }
+    },
+    {
+      "id": "fin-lente",
+      "personnage": "Karim",
+      "replique": {
+        "arabe": "نساليو؟ ما بديناش! إوا… نهار الحد، تاني.",
+        "latin": "nsaliw? ma bdinach! iwa… nhar l7edd, tani.",
+        "francais": "Finir ? Nous n’avons pas commencé ! Bon… dimanche, encore.",
+        "audio": null,
+        "segments": [
+          {
+            "arabe": "نساليو",
+            "latin": "nsaliw",
+            "mot_id": "a1-06-sala",
+            "nature": "verbe",
+            "parties": [
+              {
+                "arabe": "ن",
+                "latin": "n",
+                "role": "prefixe"
+              },
+              {
+                "arabe": "سالي",
+                "latin": "sali",
+                "role": "radical"
+              },
+              {
+                "arabe": "و",
+                "latin": "w",
+                "role": "suffixe"
+              }
+            ],
+            "glose": "finir, avec « nous »",
+            "francais_indices": [
+              0
+            ]
+          },
+          {
+            "arabe": "ما بديناش",
+            "latin": "ma bdinach",
+            "mot_id": "b1-41-bda",
+            "nature": "verbe",
+            "glose": "nous n’avons pas commencé",
+            "francais_indices": [
+              1,
+              2,
+              3,
+              4,
+              5
+            ]
+          },
+          {
+            "arabe": "إوا",
+            "latin": "iwa",
+            "mot_id": "b1-39-iwa",
+            "nature": "expression",
+            "glose": "eh bien, alors",
+            "francais_indices": [
+              6
+            ]
+          },
+          {
+            "arabe": "نهار الحد",
+            "latin": "nhar l7edd",
+            "mot_id": "a1-06-7edd",
+            "nature": "expression",
+            "glose": "dimanche",
+            "francais_indices": [
+              7
+            ]
+          },
+          {
+            "arabe": "تاني",
+            "latin": "tani",
+            "mot_id": null,
+            "nature": "adverbe",
+            "glose": "encore, de nouveau",
+            "francais_indices": [
+              8
+            ]
+          }
+        ]
+      },
+      "choix": [],
+      "fin": {
+        "type": "maladroite",
+        "explication": "Un mur sur quatre, et du thé partout. Commence par partager le travail : ana ntkellef b…"
+      }
+    }
+  ],
+  "source": {
+    "type": "modele",
+    "ref": null
+  },
+  "doute": null,
+  "review_status": "a_relire"
+}

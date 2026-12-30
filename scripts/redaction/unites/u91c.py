@@ -1,0 +1,105 @@
+from u91b import *
+F=u.fiche
+F('lancer-projet',["Dis d’abord le but : lhadaf houwa n…, « le but est de… ».","Mets de l’ordre : b3da, « d’abord » ; l5eTwa jjayya, « la prochaine étape » ; men be3d, « ensuite ».","Si tu ne sais pas où commencer, demande-le : mnin nebda?, ou à plusieurs, mnin nebdaw?"],
+ "lhadaf houwa nddiw lktouba l lwlad. || Le but,| c’est| d’apporter| les livres| aux| enfants.",
+ "Le français dit « le but est de » plus un infinitif. La darija n’a pas d’infinitif : elle dit qui agit, nddiw, « que nous apportions ».",[
+ "lhadaf houwa nddiw lktouba l lwlad. || Le but,| c’est| d’apporter| les livres| aux| enfants.",
+ "mnin_nebdaw? || Par où commençons-nous ?",
+ "ma_3reftch mnin_nebda. || Je ne sais pas| par où commencer.",
+ "b3da, 5aSSna llista. || D’abord,| il nous faut| la liste.",
+ "l5eTwa_jjayya hiya ssou9. || La prochaine étape,| c’est| le souk.",
+ "fekkrou f l2awlawiyat! || Pensez| aux| priorités !",
+ "hadafna sahel: ktab l koul weld. || Notre but| est simple :| un livre| pour| chaque| enfant.",
+ "5aSSna nebdaw b3da b llista. ||0,1 Il nous faut commencer|2 d’abord|3 par|4 la liste.",
+ "chnou l5eTwa_jjayya? || Quelle est| la prochaine étape ?",
+ "b3da nchrebou atay, men_be3d nebdaw. || D’abord,| nous buvons| un thé,| ensuite| nous commençons.",
+ "koulchi daz kima_blanina. || Tout| s’est passé| comme nous l’avions prévu.",
+ "lhadaf houwa nn3es bekri. || Le but,| c’est| de dormir| tôt."],
+ "lhadaf houwa neDDem. || Le but,| c’est| organise.","neDDem est un ordre. Pour « d’organiser », dis qui agit : nneDDem (moi), nneDDmou (nous).",
+ "blan, « plan », vient du français ; 5ouTTa est plus soigné. Entre amis, blan suffit, surtout quand il change toutes les heures.",[
+ ('temps',"lhadaf houwa kannddiw","Après lhadaf houwa, le verbe vient sans ka- : nddiw."),
+ ('vocabulaire',"men b3da, pour « ensuite »","b3da : « d’abord ». « Ensuite » : men be3d."),
+ ('ordre',"jjayya l5eTwa","Le nom d’abord : l5eTwa jjayya.")])
+F('partager-travail',["Prends ta part : ana ntkellef b…, « je m’occupe de… ».","Cherche quelqu’un : chkoun ghadi ytkellef b…? « qui va s’occuper de… ? », chkoun moujoud?, « qui est disponible ? ».","Accepte ou refuse : ana msta3edd, « je suis prêt » ; mazal ma msta3eddch, « je ne suis pas encore prêt »."],
+ "ana ntkellef b lktouba. || Moi,| je m’occupe| des| livres.",
+ "« S’occuper de » se dit tkellef b : c’est b qui remplace « de ».",[
+ "ana ntkellef b lktouba. || Moi,| je m’occupe| des| livres.",
+ "chkoun ghadi ytkellef b lma? || Qui|1,2 va s’occuper|3 de|4 l’eau ?",
+ "chkoun moujoud ghedda? || Qui| est disponible| demain ?",
+ "ana msta3edd, yallah nebdaw! || Je suis| prêt,| allons-y,| commençons !",
+ "nta tkellef b lmakla, w ana b atay. || Toi,| occupe-toi| de| la nourriture,| et| moi,| du| thé.",
+ "wach me7tajin l chi_7aja? || Est-ce que| vous avez besoin| de| quelque chose ?",
+ "7na mtewwe3in, ma_kan5edmouch 3la lflous. || Nous,| nous sommes bénévoles,| nous ne travaillons pas| pour| l’argent.",
+ "n5edmou ka_fari9, 7sen. || Travaillons| en équipe,| c’est mieux.",
+ "lfaDl dyalkoum kamlin. || Le mérite| vous revient| à tous.",
+ "houwa ntkellef b walou! || Lui,| il ne s’occupe| de| rien !",
+ "sara mtewwe3a, w dima moujouda. || Sara| est bénévole,| et| toujours| disponible.",
+ "3endi l5edma, walakin n9der n3awnek. || J’ai| du travail,| mais| je peux| t’aider."],
+ "ana ntkellef lktouba. || Moi,| je m’occupe| les livres.","Il manque b : ana ntkellef b lktouba.",
+ "On peut aussi « prendre sur soi » : koulchi 3liya!, « tout est pour moi ! ». Phrase généreuse, et souvent regrettée.",[
+ ('vocabulaire',"ana wajed, à une réunion","« Prêt à aider » : ana msta3edd. wajed se dit surtout de ce qui est préparé."),
+ ('accord',"7na mtewwe3","À plusieurs : mtewwe3in."),
+ ('personne',"ana ytkellef b lma","« Je » : ntkellef, avec n-.")])
+F('faire-le-point',["Dis ce qui est fait : 7tal daba, « jusqu’à présent » ; salina, « nous avons fini ».","Dis ce qui approche : 9errebna nsaliw, « nous avons presque fini ».","Dis ce qui reste : lli 3lina ndirouh, « ce que nous avons à faire » ; b9at lina…, « il nous reste… »."],
+ "9errebna_nsaliw, b9at lina ghir 5eTwa. || Nous avons presque fini,| il ne reste|2 pour nous|3 qu’|4 une étape.".replace("| il ne reste|2 pour nous|3 qu’|4 une étape.","|1,2 il ne nous reste|3 qu’|4 une étape."),
+ "Pas de mot pour « presque » ici : la darija dit que l’on s’est « approché » de la fin.",[
+ "9errebna_nsaliw, b9at lina ghir 5eTwa. || Nous avons presque fini,|1,2 il ne nous reste|3 qu’|4 une étape.",
+ "7tal_daba, koulchi daz mezyan. || Jusqu’à présent,| tout|2,3 s’est bien passé.",
+ "salina llista, w ma_salinach lktouba. || Nous avons fini| la liste,| et| nous n’avons pas fini| les livres.",
+ "daba, lli_3lina ndirouh houwa llista. || Maintenant,| ce que nous avons à| faire,| c’est| la liste.",
+ "yallah, koulchi_wajed! || Allons-y,| tout est prêt !",
+ "9errebt_nsali had lktab. || J’ai presque fini| ce| livre.",
+ "wach 9errebti_tsali? || Est-ce que| tu as presque fini ?",
+ "7tal_daba, ma_ja 7tta_wa7ed. ||0 Jusqu’à présent,|2 personne|1 n’est venu.",
+ "kayban liya nsaliw had lli9a2 daba. ||0,1 Je pense|2 que nous finissons|3 cette|4 réunion|5 maintenant.",
+ "l7emdoullah, wSelna l lhadaf! || Dieu merci,| nous sommes arrivés| au| but !",
+ "wejjedna atay. l5edma, mazal! || Nous avons préparé| le thé.| Le travail,| pas encore !",
+ "lfaDl dyal sara. || Le mérite| revient à| Sara."],
+ "9errebt salit. || Je me suis approché| j’ai fini.","Après 9errebt, le verbe commence par n- : 9errebt nsali.",
+ "« koulchi wajed » peut vouloir dire « presque tout », ou « je m’y mets tout de suite ». Regarde les mains de celui qui parle.",[
+ ('temps',"9errebna salina","Après 9errebna : nsaliw, sans marque de passé."),
+ ('accord',"7tal daba, koulchi dazt","koulchi va avec « il » : daz."),
+ ('vocabulaire',"mazal daba, pour « jusqu’à présent »","« Jusqu’à présent » : 7tal daba. mazal : « encore ».")])
+u.dialogue("Une bibliothèque à quatre pattes","Merzouga, sous la tente de Hammou. Sara a une idée depuis trois semaines, et elle l’a répétée au miroir. Aujourd’hui, elle réunit l’équipe. L’équipe est venue surtout pour les gâteaux. Le chameau, dehors, écoute par la fente.",[
+ "Sara : choukran 7it jitou. 3endi wa7ed lfikra: mektaba 3la jmel! || Merci| d’|2 être venus.|3 J’ai|4,5 une idée :|6 une bibliothèque|7 sur|8 un chameau !",
+ "Hammou : 3la jmel? 3la jjmel dyali?! || Sur| un chameau ?| Sur|4 mon|3 chameau ?!",
+ "Sara : ayeh! lhadaf houwa nddiw lktouba l lwlad f koul douwar. || Oui !| Le but,| c’est| d’apporter| les livres| aux| enfants| de| chaque| village.",
+ "L’Hajja : zwina had lfikra! walakin, mnin_nebdaw? ||0,1,2 Belle idée !| Mais| par où commençons-nous ?",
+ "Sara : b3da, 5aSSna 3echrin ktab. 7tal_daba, 3endi tlata. || D’abord,| il nous faut| vingt| livres.| Jusqu’à présent,| j’en ai| trois.",
+ "Brahim : tlata! 9errebna_nsaliw! || Trois !| Nous avons presque fini !",
+ "Hammou : l2awlawiyat, a brahim! jjmel me7taj l lma, w l wa7ed yghselou. || Les priorités,|1,2 Brahim !| Le chameau| a besoin| d’|6 eau,| et| de| quelqu’un| qui le lave.",
+ "Sara : iwa, n5edmou ka_fari9. chkoun ghadi ytkellef b jjmel? || Bon,| travaillons| en équipe.| Qui|4,5 va s’occuper|6 du| chameau ?",
+ "Brahim : ana… ntkellef b TTSawer! || Moi…| je m’occupe| des| photos !",
+ "L’Hajja : TTSawer? kayddiw lfaDl b TTSawer! w l5edma? || Les photos ?| Ils prennent| le mérite| avec| les photos !| Et| le travail ?",
+ "Brahim : l5edma? mazal ma_msta3eddch. ||0 Le travail ?|1,2 Je ne suis pas encore prêt.",
+ "Hammou : moujoud, mtewwe3, w ghir gales. nta lli ghadi tghsel jjmel! || Disponible,| bénévole,| et| tout simplement| assis.| C’est toi| qui| vas| laver| le chameau !",
+ "Brahim : wa5a, wa5a… 5emsa d d9aye9. ||0,1 D’accord, d’accord…| cinq| | minutes.".replace("| cinq| | minutes.","|2,3,4 cinq minutes."),
+ "Sara : mezyan! l5eTwa_jjayya: llista. fiha koulchi: fin nmchiw, w imta. || Bien !| La prochaine étape :| la liste.| Il y a dedans| tout :| où| aller,| et| quand.",
+ "L’Hajja : w fin llista? || Et| où| est la liste ?",
+ "Sara : kanet hna, 7da lbab… || Elle était| ici,| près de| la porte…",
+ "Hammou : jjmel 3endou femm kbir… || Le chameau| a|3 une grande|2 bouche…",
+ "Sara : lla! kla_llista?! || Non !| Il a mangé la liste ?!",
+ "L’Hajja : machi mouchkil, a benti. ktebha b3da, w men_be3d nchrebou atay. ||0,1 Pas de problème,|2,3 ma fille.| Écris-la| d’abord,| et| ensuite| nous boirons| le thé.",
+ "Brahim : 3lach? daba, jjmel kay3ref lblan kamel! || Pourquoi ?| Maintenant,| le chameau| connaît|4,5 tout le plan !",
+ "Hammou : iwa houwa lmoudir. koulchi_wajed! || Alors,| c’est lui| le directeur.| Tout est prêt !"],[
+ ("Quel est le but de Sara ?",["Vendre des livres au souk","Apporter des livres aux enfants des villages","Écrire un livre sur les chameaux"],1,"lhadaf houwa nddiw lktouba l lwlad f koul douwar."),
+ ("Qui va laver le chameau ?",["Brahim","Hammou","L’Hajja"],0,"nta lli ghadi tghsel jjmel!"),
+ ("Où est passée la liste ?",["Sous le tapis","Dans la poche de Brahim","Dans le chameau"],2,"jjmel 3endou femm kbir… kla llista?!")])
+u.texte("Le lecteur du dimanche",[
+ "nhar_l7edd, wSel jjmel l ddouwar, w m3ah 3echrin ktab. || Dimanche,| le chameau| est arrivé|2 au| village,| et| avec lui| vingt| livres.".replace("| le chameau| est arrivé|2 au|","|2 le chameau|1 est arrivé|3 au|"),
+ "lwlad jaw kayjriw. koul_wa7ed 5tar ktab. || Les enfants| sont venus| en courant.| Chacun| a choisi| un livre.",
+ "wa7ed lbent galt l sara: « ana ma_kan3refch ne9ra. » ||0,1 Une fille| a dit| à| Sara :| « Moi,| je ne sais pas| lire. »",
+ "sara jawbatha: « machi mouchkil. lyoum, ghadi n9ra lik. » || Sara| lui a répondu :|2,3 « Pas de problème.| Aujourd’hui,|5,6 je vais lire|7 pour toi. »",
+ "men_be3d jouj chhour, rje3 jjmel. lbent galt: « daba, ana lli ghadi ne9ra! » || Après|1,2 deux mois,|4 le chameau|3 est revenu.| La fille| a dit :| « Maintenant,| c’est moi| qui| vais| lire ! »",
+ "9rat l jjmel. jjmel sme3 mezyan, w ma_kla 7tta ktab! || Elle a lu| au| chameau.| Le chameau| a écouté| bien,| et| il n’a mangé| aucun| livre !".replace("| Le chameau| a écouté| bien,|","| Le chameau|4 a bien|5 |".replace("|4 a bien|5 |","|4,5 a bien écouté,|"))],[
+ ("Combien de livres porte le chameau ?",["Trois","Vingt","Deux cents"],1,"m3ah 3echrin ktab."),
+ ("Pourquoi la fille ne prend-elle pas de livre ?",["Elle ne sait pas lire","Elle a peur du chameau","Elle préfère les photos"],0,"ana ma kan3refch ne9ra."),
+ ("Que se passe-t-il deux mois plus tard ?",["Le chameau a mangé les livres","Sara a oublié la fille","La fille lit au chameau"],2,"9rat l jjmel.")])
+u.situation("Repeindre l’école","Samedi, huit heures. Vous devez repeindre l’école du quartier avant ce soir. Dans la cour : six pots, quatre pinceaux, et Karim, qui est venu avec un croissant. Il compte sur toi pour organiser la journée.","Karim",[
+ ('debut',"ana moujoud, w msta3edd! walakin… mnin_nebdaw? || Je suis| disponible,| et| prêt !| Mais…| par où commençons-nous ?",[("b3da, nneDDmou l5edma: chkoun ghadi ytkellef b SSbagha? || D’abord,| organisons| le travail :| qui|4,5 va s’occuper|6 de|7 la peinture ?",'plan'),("ma_3reftch. nchrebou atay b3da. || Je ne sais pas.| Buvons| un thé| d’abord.",'flou')],None),
+ ('plan',"SSbagha? ana ntkellef b l7youT. w chnou l5eTwa_jjayya? || La peinture ?| Moi,| je m’occupe| des| murs.| Et| quelle est| la prochaine étape ?",[("n3eyyTou 3la ljiran. n5edmou ka_fari9! || Appelons|1,2 les voisins.| Travaillons| en équipe !",'fin-bonne'),("l5eTwa_jjayya? nn3es! || La prochaine étape ?| Je dors !",'fin-lente')],None),
+ ('flou',"atay, mezyan. walakin llil 9rib! lli_3lina ndirouh, bezzaf. || Un thé,| c’est bien.| Mais| la nuit| est proche !| Ce que nous avons à| faire,| c’est beaucoup.",[("3endek_l7e99. ana ntkellef b lbab, w nta b l7youT. || Tu as raison.| Moi,| je m’occupe| de| la porte,| et| toi,| des| murs.",'fin-bonne'),("ma_t9elle9ch, 9errebna_nsaliw! || Ne t’inquiète pas,| nous avons presque fini !",'fin-lente')],None),
+ ('fin-bonne',"wa5a! chouf, ljiran jaw kamlin. lfaDl dyalek! || D’accord !| Regarde,| les voisins| sont venus| tous.| Le mérite| te revient !".replace("| sont venus| tous.|","|3 sont|4 tous|3 venus.|"),[],('reussie',"À cinq heures, tout est peint, même une chaise qui ne demandait rien. Le directeur cherche le chef : c’est toi.")),
+ ('fin-lente',"nsaliw? ma_bdinach! iwa… nhar_l7edd, tani. || Finir ?| Nous n’avons pas commencé !| Bon…| dimanche,| encore.",[],('maladroite',"Un mur sur quatre, et du thé partout. Commence par partager le travail : ana ntkellef b…"))])
+u.unite([('Sara',"a une idée, et trois livres"),('Hammou',"prête son chameau, avec conditions"),('Brahim',"se charge des photos"),('L’Hajja',"pose les bonnes questions")],"À plusieurs, c’est plus léger",
+ "Dans les villages, on s’est longtemps entraidé pour les gros travaux, la moisson ou une maison à finir : on appelle cela la touiza. Chacun donne une journée, et sait qu’on lui en rendra une. Aujourd’hui, beaucoup de projets naissent dans des associations de quartier, avec des bénévoles et peu de moyens. Une réunion y commence rarement par l’ordre du jour. Elle commence par des nouvelles de la famille, puis du thé, et le travail avance quand même. Ne t’impatiente pas : la confiance se construit là.")
