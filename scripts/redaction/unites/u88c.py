@@ -1,0 +1,105 @@
+from u88b import *
+F=u.fiche
+F('decrire-objet',["Quand le mot manque, commence par chi 7aja, « quelque chose », puis décris : la forme, la matière, la taille.","Dis à quoi cela sert, avec bach, « pour » : chi 7aja bach nse55en l7lib.","Si ce n’est pas un objet, change le premier mot : chi wa7ed lli…, « quelqu’un qui… », chi blaSa lli…, « un endroit qui… »."],
+ "chi_7aja bach nse55en l7lib. || Quelque chose| pour| chauffer| le lait.",
+ "En français, on dit « le truc », « le machin ». En darija, chi 7aja fait le même travail, mais le mot est féminin : chi 7aja mdewwra, kbira, dyal l7did.",[
+ "chi_7aja bach nse55en l7lib. || Quelque chose| pour| chauffer| le lait.",
+ "chi_7aja mdewwra, dyal l7did. || Quelque chose| de rond,| en| métal.",
+ "chi wa7ed lli kaySaweb TToumoubilat. ||0,1 Quelqu’un| qui| répare| les voitures.",
+ "chi blaSa lli fiha lma. ||0,1 Un endroit| où| il y a| de l’eau.",
+ "chi_7aja lli kan7eTT 3liha rasi. || La chose| sur|3 laquelle|2 je pose|4 ma tête.".replace("|| La chose| sur|3 laquelle|2 je pose|4 ma tête","|| Quelque chose|1,3 sur quoi|2 je pose|4 ma tête"),
+ "nsit smiytha, walakin n9der nwSefha. || J’ai oublié| son nom,| mais| je peux| la décrire.",
+ "hiya kbira, w yeddha Twila. || Elle| est grande,| et| son manche| est long.",
+ "ma_3reftch smiytha b ddarija. || Je ne connais pas| son nom| en| darija.",
+ "katsta3melha f lkouzina. || On s’en sert| dans| la cuisine.",
+ "3afak, asmit_hada? || S’il te plaît,| comment ça s’appelle ?",
+ "ila w7elti, wSef! || Si| tu es bloqué,| décris !",
+ "ghadi nrsemha lik. ||0 Je vais|2 te|1 la dessiner."],
+ "chi_7aja mdewwer, dyal l7did. || Quelque chose| de rond,| en| métal.","7aja est féminin : mdewwra.",
+ "Forme, matière, usage : avec ces trois-là, un commerçant marocain retrouve n’importe quoi, et te propose souvent trois modèles.",[
+ ('accord',"chi 7aja mdewwer","7aja est féminin : chi 7aja mdewwra."),
+ ('vocabulaire',"3la nse55en l7lib","Le but se dit avec bach : bach nse55en l7lib."),
+ ('ordre',"mdewwra chi 7aja","La description vient après : chi 7aja mdewwra.")])
+F('comparer-opposer',["Compare avec une chose connue : dayer b7al…, « il ressemble à… », ou dayra b7al… pour un mot féminin.","Écarte ce que ce n’est pas : machi TTebSil, « pas l’assiette ». Puis corrige : l3ekss!, « au contraire ! ».","Montre un objet voisin : bghit chi 7aja b7al hadchi, « je veux quelque chose comme ça »."],
+ "dayra_b7al TTebSil, walakin kbira. || Elle ressemble à| l’assiette,| mais| en grand.",
+ "« Ressembler » est un verbe en français. Ici, dayer est un mot qui s’accorde comme un adjectif : dayer, dayra, dayrin.",[
+ "dayra_b7al TTebSil, walakin kbira. || Elle ressemble à| l’assiette,| mais| en grand.",
+ "dayer_b7al chi tte3leb. || Il ressemble à|1,2 un renard.",
+ "bghit chi_7aja_b7al_hadchi. || Je veux| quelque chose comme ça.",
+ "lla, l3ekss: hiya Sghira. || Non,| au contraire :| elle| est petite.",
+ "s5oun houwa l3ekss dyal bared. || « Chaud »,| c’est| le contraire| de| « froid ».",
+ "machi lma, walakin b7alou. || Ce n’est pas| l’eau,| mais| c’est pareil.",
+ "9rib l had lloun. || Proche| de| cette| couleur.",
+ "wach dayra_b7al hadi? || Est-ce qu’| elle ressemble à| celle-ci ?",
+ "ma_mt2ekkedch, walakin 9riba. || Je ne suis pas sûr,| mais| elle est proche.",
+ "hiya b7al lberrad, bla atay. || C’est| comme| la théière,| sans| thé.",
+ "lla, machi hadi. lou5ra! || Non,| pas| celle-ci.| L’autre !",
+ "had ddar dayra_b7al l9eSba. || Cette| maison| ressemble à| la casbah."],
+ "hiya dayer_b7al TTebSil. || Elle| ressemble à| l’assiette.","« Elle » : dayra b7al.",
+ "Le Marocain compare volontiers, et avec humour. Ta comparaison ratée fera rire, puis elle fera trouver.",[
+ ('accord',"hiya dayer b7al","Au féminin : hiya dayra b7al."),
+ ('vocabulaire',"kidayer b7al TTebSil","kidayer pose une question : « comment est… ? ». Ici : dayer b7al."),
+ ('negation',"ma TTebSil","Devant un nom, on nie avec machi : machi TTebSil.")])
+F('redire-autrement',["Annonce une deuxième version : b me3na a5our, « autrement dit », ou plus simple, ya3ni, « c’est-à-dire ».","Vérifie ce que tu as compris : 3la 7sab ma fhemt…, « d’après ce que j’ai compris… ».","Demande de l’aide sans attendre : ach kat3ni?, « que veux-tu dire ? » ; kifach katgoulou liha b ddarija?"],
+ "b_me3na_a5our, ma_bghitich. || Autrement dit,| tu ne veux pas.",
+ "Le français écrit « c’est-à-dire » et le dit moins. En darija, ya3ni revient toutes les deux phrases : c’est aussi une façon de garder la parole en cherchant ses mots.",[
+ "b_me3na_a5our, ma_bghitich. || Autrement dit,| tu ne veux pas.",
+ "3la_7sab_ma_fhemt, lbab mesdoud. || D’après ce que j’ai compris,| la porte| est fermée.",
+ "ach_kat3ni b had lkelma? || Que veux-tu dire| par| ce| mot ?",
+ "kifach_katgoulou_liha b ddarija? || Comment dites-vous ça| en| darija ?",
+ "hada houwa chnou_bghit_ngoul! || C’est|1 bien|2 ce que je veux dire !".replace("|| C’est|1 bien","||0,1 C’est bien"),
+ "kanchouf chnou_bghiti_tgoul. || Je vois| ce que tu veux dire.",
+ "5aSSni chwiya dyal ttewDi7. || J’ai besoin| d’un peu| de| précisions.",
+ "bghit n3ebber mezyan b ddarija. || Je veux| m’exprimer| bien| en| darija.",
+ "lgarSoun, wella ila_bghiti_tgoul, sserbay. || Le garçon de café| ou,| si tu préfères,| le serveur.",
+ "ya3ni, daba ma_kayn walou. || C’est-à-dire|2 qu’il n’y a|3 rien|1 maintenant.",
+ "ma_3reftch kifach ngoulha. || Je ne sais pas| comment| le dire.",
+ "3awed liya b kelma 5ra. || Répète-moi ça|2 avec|4 un autre|3 mot.".replace("|| Répète-moi ça","||0,1 Répète-moi ça")],
+ "ach kay3ni nta? || Que| veut dire| toi ?","À quelqu’un : ach kat3ni?",
+ "Gagne du temps à voix haute : ya3ni…, chnou bghit ngoul…. Un silence fait peur, une phrase inachevée invite l’autre à t’aider.",[
+ ('personne',"ach kay3ni nta?","« Tu » : ach kat3ni?"),
+ ('vocabulaire',"b me3na 5ra","L’expression est fixe : b me3na a5our."),
+ ('ordre',"liha katgoulou kifach","La question d’abord : kifach katgoulou liha?")])
+u.dialogue("Le mot perdu","Merzouga, la boutique de Hammou, un soir froid. Sara veut chauffer du lait. Elle connaît le mot « lait », le mot « feu », et même le mot « dromadaire ». Il lui manque un seul mot. Toute la boutique va le chercher avec elle.",[
+ "Sara : salam a 7ammou! bghit… bghit… iwa, w7elt! || Bonjour|1,2 Hammou !| Je veux…| je veux…| voilà,| je suis bloquée !",
+ "Hammou : w7elti? fin? f lbab? || Tu es coincée ?| Où ?| Dans| la porte ?",
+ "Sara : lla, f lkelma! ana mbloukiya. nsit smiytha. || Non,| sur| le mot !| Je suis| bloquée.| J’ai oublié| son nom.",
+ "Hammou : machi mouchkil. weSfiha liya! || Pas de| problème.|2,3 Décris-la-moi !",
+ "Sara : chi_7aja mdewwra, dyal l7did, w yeddha Twila. || Quelque chose| de rond,| en| métal,| et| son manche| est long.",
+ "Hammou : dayra_b7al hadi? hak, m3el9a_kbira! || Elle ressemble à| ça ?| Tiens,| une grande cuillère !",
+ "Brahim : 3reftha: lbanjou! || Je sais :| le banjo !",
+ "Sara : lla, machi lbanjou! chi_7aja bach nse55en l7lib. || Non,| pas| le banjo !| Quelque chose| pour| chauffer| le lait.",
+ "Brahim : ach_kat3ni? ferran? || Que veux-tu dire ?| Un four ?",
+ "Sara : lla, l3ekss! hiya Sghira. || Non,| au contraire !| Elle| est petite.",
+ "Brahim : ferran Sghir! || Un four|1 petit !".replace("| Un four|1 petit","| Un petit four").replace("|| Un four|1 petit","||1 Un petit|0 four"),
+ "L’Hajja : 3la_7sab_ma_fhemt, l3yala bghat berrad. || D’après ce que j’ai compris,| la petite| veut| une théière.".replace("l3yala","sara").replace("la petite","Sara"),
+ "Sara : lberrad dyal atay, a l7ajja. hadi dyal l7lib! ||0,1,2 La théière, c’est pour le thé,|3,4 l’Hajja.| Ça,| c’est pour| le lait !",
+ "Hammou : b_me3na_a5our… berrad dyal l7lib! || Autrement dit…| une théière| à| lait !",
+ "Sara : chnou_bghit_ngoul… aji, ghadi nrsemha lik! || Ce que je veux dire…| viens,|2 je vais|4 te|3 la dessiner !",
+ "Brahim : zwin had rrsem! dayer_b7al chi jmel. || Joli,| ce| dessin !| Il ressemble à|4,5 un chameau.",
+ "L’Hajja : sir_f7alek a brahim! fhemtha. ana 3endi we7da f ddar. || File,|1,2 Brahim !| Moi, je l’ai compris.|4,5 J’en ai| une| à| la maison.".replace("sir_f7alek","skout").replace("File","Tais-toi").replace("| Moi, je l’ai compris","| Je l’ai compris"),
+ "Hammou : hak, a sara. wach hiya hadi? || Tiens,|1,2 Sara.| Est-ce que| c’est| celle-ci ?",
+ "Sara : iyeh! hiya hadi! kifach_katgoulou_liha b ddarija? || Oui !|1,2 C’est elle !| Comment dites-vous ça| en| darija ?",
+ "Hammou : hadi? lkasrouna! || Ça ?| La casserole !",
+ "Sara : lkasrouna?! a nnas… hadi kelma fransawiya! || La casserole ?!|1,2 Mais enfin…| c’est| un mot| français !"],[
+ ("À quoi doit servir l’objet que cherche Sara ?",["À jouer de la musique","À chauffer le lait","À servir le thé"],1,"chi 7aja bach nse55en l7lib."),
+ ("Que voit Brahim dans le dessin de Sara ?",["Un chameau","Une théière","Un four"],0,"dayer b7al chi jmel."),
+ ("Pourquoi Sara est-elle surprise à la fin ?",["L’objet coûte trop cher","Hammou a perdu l’objet","Le mot vient du français"],2,"hadi kelma fransawiya!")])
+u.texte("Le traducteur",[
+ "mouterjim 5eddam m3a wa7ed lmoudir. nhar ljtima3, lmoudir dwa 3echra d d9aye9. || Un traducteur| travaille| pour|3,4 un directeur.| Le jour de| la réunion,| le directeur| a parlé| dix|11 minutes.",
+ "lmouterjim gal: « lla. » || Le traducteur| a dit :| « Non. »",
+ "nnas ma_fehmouch: « 5aSSna chwiya dyal ttewDi7! » || Les gens| n’ont pas compris :| « Il nous faut| un peu| d’|5 éclaircissements ! »",
+ "lmouterjim gal: « b_me3na_a5our, lla, choukran. » || Le traducteur| a dit :| « Autrement dit,| non,| merci. »",
+ "wa7ed rrajel gal: « wach nta mt2ekked? houwa dwa bezzaf! » ||0,1 Un homme| a dit :| « Est-ce que| tu es| sûr ?|6 Il| a parlé| beaucoup ! »",
+ "« iyeh, mt2ekked. lba9i kan 3la jjmal dyalou. » || « Oui,| sûr.| Le reste| portait| sur|6 ses|5 chameaux. »"],[
+ ("Combien de temps le directeur a-t-il parlé ?",["Une minute","Dix minutes","Une heure"],1,"lmoudir dwa 3echra d d9aye9."),
+ ("Que demandent les gens ?",["Un autre directeur","Une pause","Des éclaircissements"],2,"5aSSna chwiya dyal ttewDi7!"),
+ ("De quoi parlait le reste du discours ?",["Des chameaux du directeur","Du prix de la réunion","Du traducteur"],0,"lba9i kan 3la jjmal dyalou.")])
+u.situation("La chose où l’on pose sa tête","L’hôtel est complet, ta chambre est petite, et il manque quelque chose sur ton lit. Tu descends à l’accueil. Le mot, lui, est resté dans l’escalier.","Le réceptionniste",[
+ ('debut',"mer7ba! chnou bghiti? || Bienvenue !| Que| veux-tu ?",[("nsit smiytha. chi_7aja lli kan7eTT 3liha rasi. || J’ai oublié| son nom.| Quelque chose|3,5 sur quoi|4 je pose|6 ma tête.",'trouve'),("bghit chi_7aja_b7al_hadchi. || Je veux| quelque chose comme ça.",'vague')],None),
+ ('vague',"b7al hadchi? hada ghir sserrout dyali! ach_kat3ni? || Comme| ça ?| Ça,| ce n’est que|5 mon|4 trousseau de clés !| Que veux-tu dire ?".replace("sserrout","ssarout").replace("trousseau de clés","clé").replace("|5 mon|4 clé","|5 ma|4 clé"),[("chi_7aja bach nn3es mezyan. || Quelque chose| pour| dormir| bien.",'trouve'),("walou. ghadi nn3es bla biha. || Rien.| Je vais| dormir|3,4 sans.",'fin-nuit')],None),
+ ('trouve',"fhemt! 3la_7sab_ma_fhemt, bghiti lm5edda. || J’ai compris !| D’après ce que j’ai compris,| tu veux| l’oreiller.",[("iyeh, hada houwa chnou_bghit_ngoul! || Oui,|1,2 c’est| ce que je voulais dire !",'fin-bonne'),("lm5edda! ha hiya lkelma. choukran! || L’oreiller !|1,2 Le voilà,| le mot.| Merci !",'fin-bonne')],None),
+ ('fin-bonne',"hak jouj! we7da l rasek, w we7da l lkelma. || Tiens,| deux !| Un| pour| ta tête,|5 et| un| pour| le mot.",[],('reussie',"Tu remontes avec deux oreillers. Tu n’oublieras plus lm5edda.")),
+ ('fin-nuit',"kifma_bghiti. tSbe7_3la_5ir! || Comme tu veux.| Bonne nuit !",[],('maladroite',"Tu dors sur ton sac. La prochaine fois, dis à quoi sert la chose : bach…"))])
+u.unite([('Sara',"cherche un mot, et de quoi chauffer du lait"),('Hammou',"tient la boutique"),('Brahim',"propose des solutions, toutes fausses"),('L’Hajja',"comprend tout, y compris les dessins")],"Contourner un mot",
+ "Au Maroc, personne ne s’étonne qu’un mot manque. On jongle tous les jours entre la darija, l’amazighe, le français et parfois l’espagnol, et beaucoup d’objets portent un nom venu d’ailleurs. Décris, compare, montre, dessine : on t’aidera, souvent à plusieurs, et chacun aura son avis. Le mot trouvé ainsi reste mieux en mémoire. Et si tu hésites, essaie le mot français avec un petit accent : dans la cuisine ou au garage, cela marche plus souvent qu’on ne croit.")

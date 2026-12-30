@@ -1,0 +1,932 @@
+{
+  "id": "b2-88-situation",
+  "titre": "La chose où l’on pose sa tête",
+  "mission": "L’hôtel est complet, ta chambre est petite, et il manque quelque chose sur ton lit. Tu descends à l’accueil. Le mot, lui, est resté dans l’escalier.",
+  "depart": "debut",
+  "noeuds": [
+    {
+      "id": "debut",
+      "personnage": "Le réceptionniste",
+      "replique": {
+        "arabe": "مرحبا! شنو بغيتي؟",
+        "latin": "mer7ba! chnou bghiti?",
+        "francais": "Bienvenue ! Que veux-tu ?",
+        "audio": null,
+        "segments": [
+          {
+            "arabe": "مرحبا",
+            "latin": "mer7ba",
+            "mot_id": null,
+            "nature": "expression",
+            "glose": "bienvenue",
+            "francais_indices": [
+              0
+            ]
+          },
+          {
+            "arabe": "شنو",
+            "latin": "chnou",
+            "mot_id": "a1-01-chnou",
+            "nature": "interrogatif",
+            "glose": "quoi",
+            "francais_indices": [
+              1
+            ]
+          },
+          {
+            "arabe": "بغيتي",
+            "latin": "bghiti",
+            "mot_id": "a1-03-bgha",
+            "nature": "verbe",
+            "parties": [
+              {
+                "arabe": "بغي",
+                "latin": "bghi",
+                "role": "radical"
+              },
+              {
+                "arabe": "تي",
+                "latin": "ti",
+                "role": "suffixe"
+              }
+            ],
+            "glose": "tu veux",
+            "francais_indices": [
+              2
+            ]
+          }
+        ]
+      },
+      "choix": [
+        {
+          "phrase": {
+            "arabe": "نسيت سميتها. شي حاجة اللي كنحطّ عليها راسي.",
+            "latin": "nsit smiytha. chi 7aja lli kan7eTT 3liha rasi.",
+            "francais": "J’ai oublié son nom. Quelque chose sur quoi je pose ma tête.",
+            "audio": null,
+            "segments": [
+              {
+                "arabe": "نسيت",
+                "latin": "nsit",
+                "mot_id": "a2-35-nsa",
+                "nature": "verbe",
+                "glose": "j’ai oublié",
+                "francais_indices": [
+                  0,
+                  1,
+                  2
+                ]
+              },
+              {
+                "arabe": "سميتها",
+                "latin": "smiytha",
+                "mot_id": "a1-01-smiya",
+                "nature": "nom",
+                "parties": [
+                  {
+                    "arabe": "سميت",
+                    "latin": "smiyt",
+                    "role": "radical"
+                  },
+                  {
+                    "arabe": "ها",
+                    "latin": "ha",
+                    "nature": "pronom",
+                    "role": "pronom"
+                  }
+                ],
+                "glose": "son nom, à elle",
+                "francais_indices": [
+                  3,
+                  4
+                ]
+              },
+              {
+                "arabe": "شي حاجة",
+                "latin": "chi 7aja",
+                "mot_id": "a1-03-chi-7aja",
+                "nature": "expression",
+                "glose": "quelque chose",
+                "francais_indices": [
+                  5,
+                  6
+                ]
+              },
+              {
+                "arabe": "اللي",
+                "latin": "lli",
+                "mot_id": null,
+                "nature": "connecteur",
+                "glose": "qui, que",
+                "francais_indices": [
+                  7,
+                  8
+                ]
+              },
+              {
+                "arabe": "كنحطّ",
+                "latin": "kan7eTT",
+                "mot_id": "a2-24-7ett",
+                "nature": "verbe",
+                "parties": [
+                  {
+                    "arabe": "كن",
+                    "latin": "kan",
+                    "role": "prefixe"
+                  },
+                  {
+                    "arabe": "حطّ",
+                    "latin": "7eTT",
+                    "role": "radical"
+                  }
+                ],
+                "glose": "je mets",
+                "francais_indices": [
+                  9,
+                  10
+                ]
+              },
+              {
+                "arabe": "عليها",
+                "latin": "3liha",
+                "mot_id": null,
+                "nature": "preposition",
+                "parties": [
+                  {
+                    "arabe": "علي",
+                    "latin": "3li",
+                    "nature": "preposition",
+                    "role": "preposition"
+                  },
+                  {
+                    "arabe": "ها",
+                    "latin": "ha",
+                    "nature": "pronom",
+                    "role": "pronom"
+                  }
+                ],
+                "glose": "sur elle ; avec 3reD : elle",
+                "francais_indices": [
+                  7,
+                  8
+                ]
+              },
+              {
+                "arabe": "راسي",
+                "latin": "rasi",
+                "mot_id": "a1-09-ras",
+                "nature": "nom",
+                "parties": [
+                  {
+                    "latin": "ras",
+                    "arabe": "راس",
+                    "role": "radical"
+                  },
+                  {
+                    "latin": "i",
+                    "arabe": "ي",
+                    "role": "pronom",
+                    "nature": "pronom"
+                  }
+                ],
+                "glose": "ma tête",
+                "francais_indices": [
+                  11,
+                  12
+                ]
+              }
+            ]
+          },
+          "suivant": "trouve"
+        },
+        {
+          "phrase": {
+            "arabe": "بغيت شي حاجة بحال هادشي.",
+            "latin": "bghit chi 7aja b7al hadchi.",
+            "francais": "Je veux quelque chose comme ça.",
+            "audio": null,
+            "segments": [
+              {
+                "arabe": "بغيت",
+                "latin": "bghit",
+                "mot_id": "a1-03-bgha",
+                "nature": "verbe",
+                "parties": [
+                  {
+                    "arabe": "بغي",
+                    "latin": "bghi",
+                    "role": "radical"
+                  },
+                  {
+                    "arabe": "ت",
+                    "latin": "t",
+                    "role": "suffixe"
+                  }
+                ],
+                "glose": "je veux",
+                "francais_indices": [
+                  0,
+                  1
+                ]
+              },
+              {
+                "arabe": "شي حاجة بحال هادشي",
+                "latin": "chi 7aja b7al hadchi",
+                "mot_id": "b2-88-chi-7aja-b7al-hadchi",
+                "nature": "expression",
+                "glose": "quelque chose comme ça",
+                "francais_indices": [
+                  2,
+                  3,
+                  4,
+                  5
+                ]
+              }
+            ]
+          },
+          "suivant": "vague"
+        }
+      ],
+      "fin": null
+    },
+    {
+      "id": "vague",
+      "personnage": "Le réceptionniste",
+      "replique": {
+        "arabe": "بحال هادشي؟ هادا غير الساروت ديالي! آش كتعني؟",
+        "latin": "b7al hadchi? hada ghir ssarout dyali! ach kat3ni?",
+        "francais": "Comme ça ? Ça, ce n’est que ma clé ! Que veux-tu dire ?",
+        "audio": null,
+        "segments": [
+          {
+            "arabe": "بحال",
+            "latin": "b7al",
+            "mot_id": "a1-15-b7al",
+            "nature": "preposition",
+            "glose": "comme",
+            "francais_indices": [
+              0
+            ]
+          },
+          {
+            "arabe": "هادشي",
+            "latin": "hadchi",
+            "mot_id": "a1-04-hadchi",
+            "nature": "pronom",
+            "glose": "ça, tout ça",
+            "francais_indices": [
+              1
+            ]
+          },
+          {
+            "arabe": "هادا",
+            "latin": "hada",
+            "mot_id": "a1-02-hada",
+            "nature": "pronom",
+            "glose": "celui-ci, c’est",
+            "francais_indices": [
+              2
+            ]
+          },
+          {
+            "arabe": "غير",
+            "latin": "ghir",
+            "mot_id": "a1-04-ghir",
+            "nature": "adverbe",
+            "glose": "seulement",
+            "francais_indices": [
+              3,
+              4,
+              5,
+              6
+            ]
+          },
+          {
+            "arabe": "الساروت",
+            "latin": "ssarout",
+            "mot_id": "a1-07-sarout",
+            "nature": "nom",
+            "parties": [
+              {
+                "arabe": "ال",
+                "latin": "s",
+                "role": "article"
+              },
+              {
+                "arabe": "ساروت",
+                "latin": "sarout",
+                "role": "radical"
+              }
+            ],
+            "glose": "la clé",
+            "francais_indices": [
+              8
+            ]
+          },
+          {
+            "arabe": "ديالي",
+            "latin": "dyali",
+            "mot_id": "a1-02-dyal",
+            "nature": "pronom",
+            "parties": [
+              {
+                "arabe": "ديال",
+                "latin": "dyal",
+                "role": "radical"
+              },
+              {
+                "arabe": "ي",
+                "latin": "i",
+                "role": "pronom"
+              }
+            ],
+            "glose": "à moi : mon, ma",
+            "francais_indices": [
+              7
+            ]
+          },
+          {
+            "arabe": "آش كتعني",
+            "latin": "ach kat3ni",
+            "mot_id": "b2-88-ach-kat3ni",
+            "nature": "expression",
+            "glose": "que veux-tu dire",
+            "francais_indices": [
+              9,
+              10,
+              11
+            ]
+          }
+        ]
+      },
+      "choix": [
+        {
+          "phrase": {
+            "arabe": "شي حاجة باش ننعس مزيان.",
+            "latin": "chi 7aja bach nn3es mezyan.",
+            "francais": "Quelque chose pour dormir bien.",
+            "audio": null,
+            "segments": [
+              {
+                "arabe": "شي حاجة",
+                "latin": "chi 7aja",
+                "mot_id": "a1-03-chi-7aja",
+                "nature": "expression",
+                "glose": "quelque chose",
+                "francais_indices": [
+                  0,
+                  1
+                ]
+              },
+              {
+                "arabe": "باش",
+                "latin": "bach",
+                "mot_id": "a2-20-bach",
+                "nature": "connecteur",
+                "glose": "pour, afin de",
+                "francais_indices": [
+                  2
+                ]
+              },
+              {
+                "arabe": "ننعس",
+                "latin": "nn3es",
+                "mot_id": "a1-09-n3es",
+                "nature": "verbe",
+                "parties": [
+                  {
+                    "arabe": "ن",
+                    "latin": "n",
+                    "role": "prefixe"
+                  },
+                  {
+                    "arabe": "نعس",
+                    "latin": "n3es",
+                    "role": "radical"
+                  }
+                ],
+                "glose": "dormir, avec « je »",
+                "francais_indices": [
+                  3
+                ]
+              },
+              {
+                "arabe": "مزيان",
+                "latin": "mezyan",
+                "mot_id": "a1-01-mezyan",
+                "nature": "adverbe",
+                "glose": "bien",
+                "francais_indices": [
+                  4
+                ]
+              }
+            ]
+          },
+          "suivant": "trouve"
+        },
+        {
+          "phrase": {
+            "arabe": "والو. غادي ننعس بلا بيها.",
+            "latin": "walou. ghadi nn3es bla biha.",
+            "francais": "Rien. Je vais dormir sans.",
+            "audio": null,
+            "segments": [
+              {
+                "arabe": "والو",
+                "latin": "walou",
+                "mot_id": "a1-15-walou",
+                "nature": "pronom",
+                "glose": "rien",
+                "francais_indices": [
+                  0
+                ]
+              },
+              {
+                "arabe": "غادي",
+                "latin": "ghadi",
+                "mot_id": null,
+                "nature": "verbe",
+                "glose": "marque le futur",
+                "francais_indices": [
+                  1,
+                  2
+                ]
+              },
+              {
+                "arabe": "ننعس",
+                "latin": "nn3es",
+                "mot_id": "a1-09-n3es",
+                "nature": "verbe",
+                "parties": [
+                  {
+                    "arabe": "ن",
+                    "latin": "n",
+                    "role": "prefixe"
+                  },
+                  {
+                    "arabe": "نعس",
+                    "latin": "n3es",
+                    "role": "radical"
+                  }
+                ],
+                "glose": "dormir, avec « je »",
+                "francais_indices": [
+                  3
+                ]
+              },
+              {
+                "arabe": "بلا",
+                "latin": "bla",
+                "mot_id": "a1-03-bla",
+                "nature": "preposition",
+                "glose": "sans",
+                "francais_indices": [
+                  4
+                ]
+              },
+              {
+                "arabe": "بيها",
+                "latin": "biha",
+                "mot_id": null,
+                "nature": "preposition",
+                "glose": "avec elle",
+                "francais_indices": [
+                  4
+                ]
+              }
+            ]
+          },
+          "suivant": "fin-nuit"
+        }
+      ],
+      "fin": null
+    },
+    {
+      "id": "trouve",
+      "personnage": "Le réceptionniste",
+      "replique": {
+        "arabe": "فهمت! على حساب ما فهمت، بغيتي المخدّة.",
+        "latin": "fhemt! 3la 7sab ma fhemt, bghiti lm5edda.",
+        "francais": "J’ai compris ! D’après ce que j’ai compris, tu veux l’oreiller.",
+        "audio": null,
+        "segments": [
+          {
+            "arabe": "فهمت",
+            "latin": "fhemt",
+            "mot_id": "a2-29-fhem",
+            "nature": "verbe",
+            "parties": [
+              {
+                "arabe": "فهم",
+                "latin": "fhem",
+                "role": "radical"
+              },
+              {
+                "arabe": "ت",
+                "latin": "t",
+                "role": "suffixe"
+              }
+            ],
+            "glose": "j’ai compris",
+            "francais_indices": [
+              0,
+              1,
+              2
+            ]
+          },
+          {
+            "arabe": "على حساب ما فهمت",
+            "latin": "3la 7sab ma fhemt",
+            "mot_id": "b2-88-3la-7sab-ma-fhemt",
+            "nature": "expression",
+            "glose": "d’après ce que j’ai compris",
+            "francais_indices": [
+              3,
+              4,
+              5,
+              6,
+              7,
+              8,
+              9
+            ]
+          },
+          {
+            "arabe": "بغيتي",
+            "latin": "bghiti",
+            "mot_id": "a1-03-bgha",
+            "nature": "verbe",
+            "parties": [
+              {
+                "arabe": "بغي",
+                "latin": "bghi",
+                "role": "radical"
+              },
+              {
+                "arabe": "تي",
+                "latin": "ti",
+                "role": "suffixe"
+              }
+            ],
+            "glose": "tu veux",
+            "francais_indices": [
+              10,
+              11
+            ]
+          },
+          {
+            "arabe": "المخدّة",
+            "latin": "lm5edda",
+            "mot_id": "a2-21-m5edda",
+            "nature": "nom",
+            "parties": [
+              {
+                "arabe": "ال",
+                "latin": "l",
+                "role": "article"
+              },
+              {
+                "arabe": "مخدّة",
+                "latin": "m5edda",
+                "role": "radical"
+              }
+            ],
+            "glose": "l’oreiller",
+            "francais_indices": [
+              12,
+              13
+            ]
+          }
+        ]
+      },
+      "choix": [
+        {
+          "phrase": {
+            "arabe": "إيه، هادا هو شنو بغيت نڭول!",
+            "latin": "iyeh, hada houwa chnou bghit ngoul!",
+            "francais": "Oui, c’est ce que je voulais dire !",
+            "audio": null,
+            "segments": [
+              {
+                "arabe": "إيه",
+                "latin": "iyeh",
+                "mot_id": "a1-01-iyeh",
+                "nature": "expression",
+                "glose": "oui",
+                "francais_indices": [
+                  0
+                ]
+              },
+              {
+                "arabe": "هادا",
+                "latin": "hada",
+                "mot_id": "a1-02-hada",
+                "nature": "pronom",
+                "glose": "celui-ci, c’est",
+                "francais_indices": [
+                  1,
+                  2
+                ]
+              },
+              {
+                "arabe": "هو",
+                "latin": "houwa",
+                "mot_id": "a1-01-houwa",
+                "nature": "pronom",
+                "glose": "lui, il",
+                "francais_indices": [
+                  1,
+                  2
+                ]
+              },
+              {
+                "arabe": "شنو بغيت نڭول",
+                "latin": "chnou bghit ngoul",
+                "mot_id": "b2-88-chnou-bghiti-tgoul",
+                "nature": "expression",
+                "glose": "ce que je veux dire",
+                "francais_indices": [
+                  3,
+                  4,
+                  5,
+                  6,
+                  7
+                ]
+              }
+            ]
+          },
+          "suivant": "fin-bonne"
+        },
+        {
+          "phrase": {
+            "arabe": "المخدّة! ها هي الكلمة. شكرا!",
+            "latin": "lm5edda! ha hiya lkelma. choukran!",
+            "francais": "L’oreiller ! Le voilà, le mot. Merci !",
+            "audio": null,
+            "segments": [
+              {
+                "arabe": "المخدّة",
+                "latin": "lm5edda",
+                "mot_id": "a2-21-m5edda",
+                "nature": "nom",
+                "parties": [
+                  {
+                    "arabe": "ال",
+                    "latin": "l",
+                    "role": "article"
+                  },
+                  {
+                    "arabe": "مخدّة",
+                    "latin": "m5edda",
+                    "role": "radical"
+                  }
+                ],
+                "glose": "l’oreiller",
+                "francais_indices": [
+                  0,
+                  1
+                ]
+              },
+              {
+                "arabe": "ها",
+                "latin": "ha",
+                "mot_id": null,
+                "nature": "expression",
+                "glose": "voici",
+                "francais_indices": [
+                  2,
+                  3
+                ]
+              },
+              {
+                "arabe": "هي",
+                "latin": "hiya",
+                "mot_id": "a1-01-hiya",
+                "nature": "pronom",
+                "glose": "elle",
+                "francais_indices": [
+                  2,
+                  3
+                ]
+              },
+              {
+                "arabe": "الكلمة",
+                "latin": "lkelma",
+                "mot_id": "a2-29-kelma",
+                "nature": "nom",
+                "parties": [
+                  {
+                    "arabe": "ال",
+                    "latin": "l",
+                    "role": "article"
+                  },
+                  {
+                    "arabe": "كلمة",
+                    "latin": "kelma",
+                    "role": "radical"
+                  }
+                ],
+                "glose": "le mot",
+                "francais_indices": [
+                  4,
+                  5
+                ]
+              },
+              {
+                "arabe": "شكرا",
+                "latin": "choukran",
+                "mot_id": "a1-01-choukran",
+                "nature": "expression",
+                "glose": "merci",
+                "francais_indices": [
+                  6
+                ]
+              }
+            ]
+          },
+          "suivant": "fin-bonne"
+        }
+      ],
+      "fin": null
+    },
+    {
+      "id": "fin-bonne",
+      "personnage": "Le réceptionniste",
+      "replique": {
+        "arabe": "هاك جوج! وحدة ل راسك، و وحدة ل الكلمة.",
+        "latin": "hak jouj! we7da l rasek, w we7da l lkelma.",
+        "francais": "Tiens, deux ! Un pour ta tête, et un pour le mot.",
+        "audio": null,
+        "segments": [
+          {
+            "arabe": "هاك",
+            "latin": "hak",
+            "mot_id": null,
+            "nature": "expression",
+            "glose": "tiens, voici",
+            "francais_indices": [
+              0
+            ]
+          },
+          {
+            "arabe": "جوج",
+            "latin": "jouj",
+            "mot_id": "a1-04-jouj",
+            "nature": "nombre",
+            "glose": "deux",
+            "francais_indices": [
+              1
+            ]
+          },
+          {
+            "arabe": "وحدة",
+            "latin": "we7da",
+            "mot_id": null,
+            "nature": "pronom",
+            "glose": "une, l’une",
+            "francais_indices": [
+              2
+            ]
+          },
+          {
+            "arabe": "ل",
+            "latin": "l",
+            "mot_id": null,
+            "nature": "preposition",
+            "glose": "à",
+            "francais_indices": [
+              3
+            ]
+          },
+          {
+            "arabe": "راسك",
+            "latin": "rasek",
+            "mot_id": "a1-09-ras",
+            "nature": "nom",
+            "parties": [
+              {
+                "arabe": "راس",
+                "latin": "ras",
+                "role": "radical"
+              },
+              {
+                "arabe": "ك",
+                "latin": "ek",
+                "nature": "pronom",
+                "role": "pronom"
+              }
+            ],
+            "glose": "ta tête",
+            "francais_indices": [
+              4,
+              5
+            ]
+          },
+          {
+            "arabe": "و",
+            "latin": "w",
+            "mot_id": "a1-01-w",
+            "nature": "connecteur",
+            "glose": "et",
+            "francais_indices": [
+              6
+            ]
+          },
+          {
+            "arabe": "وحدة",
+            "latin": "we7da",
+            "mot_id": null,
+            "nature": "pronom",
+            "glose": "une, l’une",
+            "francais_indices": [
+              7
+            ]
+          },
+          {
+            "arabe": "ل",
+            "latin": "l",
+            "mot_id": null,
+            "nature": "preposition",
+            "glose": "à",
+            "francais_indices": [
+              8
+            ]
+          },
+          {
+            "arabe": "الكلمة",
+            "latin": "lkelma",
+            "mot_id": "a2-29-kelma",
+            "nature": "nom",
+            "parties": [
+              {
+                "arabe": "ال",
+                "latin": "l",
+                "role": "article"
+              },
+              {
+                "arabe": "كلمة",
+                "latin": "kelma",
+                "role": "radical"
+              }
+            ],
+            "glose": "le mot",
+            "francais_indices": [
+              9,
+              10
+            ]
+          }
+        ]
+      },
+      "choix": [],
+      "fin": {
+        "type": "reussie",
+        "explication": "Tu remontes avec deux oreillers. Tu n’oublieras plus lm5edda."
+      }
+    },
+    {
+      "id": "fin-nuit",
+      "personnage": "Le réceptionniste",
+      "replique": {
+        "arabe": "كيفما بغيتي. تصبح على خير!",
+        "latin": "kifma bghiti. tSbe7 3la 5ir!",
+        "francais": "Comme tu veux. Bonne nuit !",
+        "audio": null,
+        "segments": [
+          {
+            "arabe": "كيفما بغيتي",
+            "latin": "kifma bghiti",
+            "mot_id": "b1-62-kifma-bghiti",
+            "nature": "expression",
+            "glose": "comme tu veux",
+            "francais_indices": [
+              0,
+              1,
+              2
+            ]
+          },
+          {
+            "arabe": "تصبح على خير",
+            "latin": "tSbe7 3la 5ir",
+            "mot_id": "a2-21-tsbe7",
+            "nature": "expression",
+            "glose": "bonne nuit, à un homme",
+            "francais_indices": [
+              3,
+              4
+            ]
+          }
+        ]
+      },
+      "choix": [],
+      "fin": {
+        "type": "maladroite",
+        "explication": "Tu dors sur ton sac. La prochaine fois, dis à quoi sert la chose : bach…"
+      }
+    }
+  ],
+  "source": {
+    "type": "modele",
+    "ref": null
+  },
+  "doute": null,
+  "review_status": "a_relire"
+}
