@@ -18,6 +18,13 @@ def reflechi(pres):
 u=Unite('b2-76-histoire-familiale',('b2-76',)); u.theme='famille'
 N=u.nom
 u.defs('''
+ma_ttferr9ouch ; ما تتفرّقوش ; verbe ; tferre9 ; - ; ne vous séparez pas
+nsibti ; نسيبتي ; nom ; nsib ; - ; ma belle-mère
+tzadit ; تزاديت ; verbe ; a2-33-tzadit ; - ; je suis né, je suis née
+wer9a ; ورقة ; nom ; a1-16-wer9a ; - ; une feuille
+b9a ; بقا ; verbe ; a2-18-b9it ; - ; il est resté
+jeddatek ; جداتك ; nom ; a1-02-jeddi ; - ; ta grand-mère
+ssiyda ; السيدة ; nom ; - ; - ; la dame
 nsibtek ; نسيبتك ; nom ; nsib ; - ; ta belle-mère
 tjawezti ; تجاوزتي ; verbe ; - ; tjawez.تجاوز.r+ti.تي.s ; tu as dépassé
 5iT ; خيط ; nom ; b1-56-5it ; - ; un fil
@@ -147,7 +154,7 @@ u.verbe('semma','semma','سمّى',['nommer, donner un nom ou un surnom à'],('a
  "semmina weldna 3la jeddou. || Nous avons nommé| notre fils| comme| son grand-père.",
  "chnou ghadi_tsemmiw lbent? || Comment| allez-vous appeler| la petite ?",
  "jeddi semma koul jmel b smiya. || Mon grand-père| a donné un nom à| chaque| chameau.".replace("koul jmel b smiya","jjmel « 3antar »").replace("| a donné un nom à| chaque| chameau","| a appelé| le chameau| « Antar »"),
- "ma_semminach lweld ba9i. || Nous n’avons pas encore donné de nom| au garçon| -.".replace("|| Nous n’avons pas encore donné de nom| au garçon| -","||0,2 Nous n’avons pas encore nommé|1 le garçon"),
+ "ba9i ma_semminach lweld. || Nous n’avons pas encore donné de nom| au garçon| -.".replace("|| Nous n’avons pas encore donné de nom| au garçon| -","||0,1 Nous n’avons pas encore nommé|2 le garçon"),
  "3lach katsemmih jmel? || Pourquoi| l’appelles-tu| « chameau » ?",
  "hna kansemmiw lmazouzi « l3ziz ». || Ici,| nous appelons| le petit dernier| « le chéri ».",
  "jedda semmatni zahra. || Grand-mère| m’a appelée| Zahra.",
@@ -159,5 +166,5 @@ u.verbe('tferre9','tferre9','تفرّق',['se disperser, se séparer'],('a2-26-p
  "melli mat jeddi, lwlad tferr9ou. || Quand| est mort| mon grand-père,| les enfants| se sont dispersés.".replace("| est mort| mon grand-père","|2 mon grand-père|1 est mort"),
  "3lach tferre9tou? || Pourquoi| vous êtes-vous séparés ?",
  "ma_bghinach ntferr9ou. || Nous ne voulons pas| nous séparer.",
- "nnas kaytferr9ou men_be3d l3ers. || Les gens| se dispersent| après| la noce.",
+ "nnas kaytferr9ou men_be3d{après#preposition} l3ers. || Les gens| se dispersent| après| la noce.",
  "tferre9t m3a 5ouya f lma7eTTa. || Je me suis séparé| de| mon frère| à| la gare."])

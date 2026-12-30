@@ -712,8 +712,8 @@
         "review_status": "a_relire"
       },
       {
-        "arabe": "هادا فيلم رومانسي: تيليلا كتزوّج مع الجار.",
-        "latin": "hada film roumansi: tilila katzewwej m3a jjar.",
+        "arabe": "هادا فيلم رومانسي: تيليلا كتتزوّج مع الجار.",
+        "latin": "hada film roumansi: tilila kattzewwej m3a jjar.",
         "francais": "C’est un film romantique : Tilila se marie avec le voisin.",
         "audio": null,
         "segments": [
@@ -760,8 +760,8 @@
             ]
           },
           {
-            "arabe": "كتزوّج",
-            "latin": "katzewwej",
+            "arabe": "كتتزوّج",
+            "latin": "kattzewwej",
             "mot_id": "b1-49-tzewwej",
             "nature": "verbe",
             "glose": "elle se marie",
@@ -2785,8 +2785,8 @@
       },
       {
         "nature": "accord",
-        "erreur": "lli 3ejbetni ttemtil",
-        "explication": "Après lli, le verbe reste au masculin : lli 3jebni."
+        "erreur": "lli 3ejbatni houwa…",
+        "explication": "Quand lli veut dire « ce qui », le verbe reste au masculin : lli 3jebni. Après un nom féminin, il s’accorde : nnihaya hiya lli 3ejbatni."
       }
     ],
     "source": {
@@ -2801,8 +2801,8 @@
     "notion_id": "notion-vaut-la-peine",
     "regle": [
       "Pour recommander : lfilm kaysta7e99 ttferrej fih, « le film mérite que tu le regardes ».",
-      "kaysta7e99 est suivi d’un verbe conjugué, sans kat- : ttferrej, avec « tu ».",
-      "Pour déconseiller : ma kaysta7e99ch, ou ma fih ma yetchaf."
+      "Après kaysta7e99 : un nom, ou un verbe conjugué sans kat-. ttferrej, avec « tu » ; à une femme, ttferrji.",
+      "Pour déconseiller : ma kaysta7e99ch, ou ma fih ma yetchaf. À l’oral, on dit souvent kaystahel : lfilm kaystahel ttferrej fih."
     ],
     "schema": {
       "arabe": "هاد الفيلم كيستحقّ تتفرّج فيه.",
@@ -2859,19 +2859,7 @@
           "latin": "ttferrej",
           "mot_id": "a2-30-tferrej",
           "nature": "verbe",
-          "parties": [
-            {
-              "arabe": "ت",
-              "latin": "t",
-              "role": "prefixe"
-            },
-            {
-              "arabe": "تفرّج",
-              "latin": "tferrej",
-              "role": "radical"
-            }
-          ],
-          "glose": "regarder, avec « elle »",
+          "glose": "regarder, avec « tu »",
           "francais_indices": [
             5,
             6,
@@ -2963,19 +2951,7 @@
             "latin": "ttferrej",
             "mot_id": "a2-30-tferrej",
             "nature": "verbe",
-            "parties": [
-              {
-                "arabe": "ت",
-                "latin": "t",
-                "role": "prefixe"
-              },
-              {
-                "arabe": "تفرّج",
-                "latin": "tferrej",
-                "role": "radical"
-              }
-            ],
-            "glose": "regarder, avec « elle »",
+            "glose": "regarder, avec « tu »",
             "francais_indices": [
               5,
               6,
@@ -3160,9 +3136,9 @@
         "review_status": "a_relire"
       },
       {
-        "arabe": "واش كيستحقّ نمشيو ل السينما عليه؟",
-        "latin": "wach kaysta7e99 nmchiw l ssinima 3lih?",
-        "francais": "Est-ce que ça vaut la peine d’aller au cinéma pour lui ?",
+        "arabe": "واش كيستحقّ نمشيو نشوفوه؟",
+        "latin": "wach kaysta7e99 nmchiw nchoufouh?",
+        "francais": "Est-ce que ça vaut la peine d’aller le voir ?",
         "audio": null,
         "segments": [
           {
@@ -3201,59 +3177,32 @@
             ]
           },
           {
-            "arabe": "ل",
-            "latin": "l",
-            "mot_id": null,
-            "nature": "preposition",
-            "glose": "à",
-            "francais_indices": [
-              8
-            ]
-          },
-          {
-            "arabe": "السينما",
-            "latin": "ssinima",
-            "mot_id": "a1-15-sinima",
-            "nature": "nom",
+            "arabe": "نشوفوه",
+            "latin": "nchoufouh",
+            "mot_id": "a1-02-chaf",
+            "nature": "verbe",
             "parties": [
               {
-                "arabe": "ال",
-                "latin": "s",
-                "role": "article"
+                "latin": "nchouf",
+                "arabe": "نشوف",
+                "role": "radical"
               },
               {
-                "arabe": "سينما",
-                "latin": "sinima",
-                "role": "radical"
+                "latin": "ou",
+                "arabe": "و",
+                "role": "suffixe"
+              },
+              {
+                "latin": "h",
+                "arabe": "ه",
+                "role": "pronom",
+                "nature": "pronom"
               }
             ],
-            "glose": "le cinéma",
+            "glose": "le voir, avec « nous »",
             "francais_indices": [
+              8,
               9
-            ]
-          },
-          {
-            "arabe": "عليه",
-            "latin": "3lih",
-            "mot_id": null,
-            "nature": "preposition",
-            "parties": [
-              {
-                "arabe": "عل",
-                "latin": "3l",
-                "role": "radical"
-              },
-              {
-                "arabe": "يه",
-                "latin": "ih",
-                "nature": "pronom",
-                "role": "pronom"
-              }
-            ],
-            "glose": "sur lui ; ici : le",
-            "francais_indices": [
-              10,
-              11
             ]
           }
         ],
@@ -3688,8 +3637,8 @@
         "review_status": "a_relire"
       },
       {
-        "arabe": "سمع الناقد، ولكن شوف ب عينيك.",
-        "latin": "sme3 nna9id, walakin chouf b 3inik.",
+        "arabe": "سمع ل الناقد، ولكن شوف ب عينيك.",
+        "latin": "sme3 l nna9id, walakin chouf b 3inik.",
         "francais": "Écoute le critique, mais regarde avec tes yeux.",
         "audio": null,
         "segments": [
@@ -3698,9 +3647,20 @@
             "latin": "sme3",
             "mot_id": "a2-21-sme3t",
             "nature": "verbe",
-            "glose": "il a entendu",
+            "glose": "écoute",
             "francais_indices": [
               0
+            ]
+          },
+          {
+            "arabe": "ل",
+            "latin": "l",
+            "mot_id": null,
+            "nature": "preposition",
+            "glose": "à",
+            "francais_indices": [
+              1,
+              2
             ]
           },
           {

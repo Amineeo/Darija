@@ -3,6 +3,12 @@ from comp import *
 u=Unite('b2-75-cinema',('b2-75',)); u.theme='culture'
 N=u.nom
 u.defs('''
+ttferrej ; تتفرّج ; verbe ; a2-30-tferrej ; - ; regarder, avec « tu »
+ttferrji ; تتفرّجي ; verbe ; a2-30-tferrej ; - ; regarder, avec « tu », à une femme
+nchoufou ; نشوفو ; verbe ; a1-02-chaf ; nchouf.نشوف.r+ou.و.o ; le voir, avec « je »
+nchoufouh ; نشوفوه ; verbe ; a1-02-chaf ; nchouf.نشوف.r+ou.و.s+h.ه.o ; le voir, avec « nous »
+kaystahel ; كيستاهل ; verbe ; - ; - ; il mérite, il vaut la peine
+katstahel ; كتستاهل ; verbe ; - ; - ; elle mérite, elle vaut la peine
 l3ibat ; لعيبات ; nom ; - ; - ; des petits jouets
 tchehhit ; تشهّيت ; verbe ; - ; tchehhi.تشهّي.r+t.ت.s ; j’ai envie
 ssoum3a ; السمعة ; nom ; b2-64-soum3a ; - ; la réputation
@@ -18,7 +24,7 @@ n7arbou ; نحاربو ; verbe ; - ; n7arb.نحارب.r+ou.و.s ; combattre, ave
 lmezyana ; المزيانة ; adjectif ; a1-01-mezyan ; - ; bonne
 ndaf3ou ; ندافعو ; verbe ; - ; ndaf3.ندافع.r+ou.و.s ; défendre, avec « nous »
 7ou9ou9 ; حقوق ; nom ; b2-68-7ou9ou9 ; - ; des droits
-ma_9addinch ; ما قادرينش ; adjectif ; - ; - ; qui n’ont pas les moyens
+ma_gaddinch ; ما ڭادّينش ; adjectif ; - ; - ; qui ne peuvent pas
 lblayS ; البلايص ; nom ; a1-05-blasa ; - ; les endroits
 chchitat ; الشيتات ; nom ; - ; - ; les brosses
 Sed9ou ; صدقو ; verbe ; b2-73-sde9 ; Sed9.صدق.r+ou.و.s ; ils se sont révélés
@@ -45,8 +51,8 @@ ddikour ; الديكور ; nom ; dikour ; - ; le décor
 koumbars ; كومبارس ; nom ; kombars ; - ; un figurant
 lkoumbars ; الكومبارس ; nom ; kombars ; - ; le figurant
 ttSwir ; التصوير ; nom ; tswir ; - ; le tournage
-7re9ti_liya_lfilm ; حرقتي ليّا الفيلم ; expression ; 7re9-lfilm ; - ; tu m’as gâché la fin du film
-ma_t7re9ch_liya_lfilm ; ما تحرقش ليّا الفيلم ; expression ; 7re9-lfilm ; - ; ne me raconte pas la fin du film
+7re9ti_liya_lfilm ; حرقتي ليا الفيلم ; expression ; 7re9-lfilm ; - ; tu m’as gâché la fin du film
+ma_t7re9ch_liya_lfilm ; ما تحرقش ليا الفيلم ; expression ; 7re9-lfilm ; - ; ne me raconte pas la fin du film
 ma_ghadich_n7re9_lik_lfilm ; ما غاديش نحرق ليك الفيلم ; expression ; 7re9-lfilm ; - ; je ne vais pas te gâcher la fin du film
 chewwe9tini ; شوّقتيني ; verbe ; chewwe9tini ; - ; tu m’as donné envie
 chewwe9ni ; شوّقني ; verbe ; chewwe9tini ; - ; il m’a donné envie
@@ -91,7 +97,7 @@ nchriw ; نشريو ; verbe ; a1-04-chra ; - ; acheter, avec « nous »
 Sewwerni ; صوّرني ; verbe ; sewwer ; Sewwer.صوّر.r+ni.ني.o ; photographie-moi
 ddina ; دّينا ; verbe ; - ; - ; nous avons emmené
 l9esba ; القصبة ; nom ; a2-36-9esba ; - ; la casbah
-katzewwej ; كتزوّج ; verbe ; b1-49-tzewwej ; - ; elle se marie
+kattzewwej ; كتتزوّج ; verbe ; b1-49-tzewwej ; - ; elle se marie
 kay7lem ; كيحلم ; verbe ; b1-59-kan7lem ; - ; il rêve
 ma_kaydir ; ما كيدير ; verbe ; a1-01-dar ; - ; il ne fait (rien)
 5ellani ; خلّاني ; verbe ; b2-74-5ella ; 5ella.خلّا.r+ni.ني.o ; il m’a fait, il m’a laissé
@@ -105,8 +111,8 @@ miyyet ; ميّت ; adjectif ; b2-70-mout ; - ; mort
 chafetni ; شافتني ; verbe ; a1-02-chaf ; chafet.شافت.r+ni.ني.o ; elle m’a vu
 ghanttSewwer ; غانتّصوّر ; verbe ; - ; - ; je vais prendre des photos
 ttaSmim ; التصميم ; nom ; - ; - ; le design
-ysta7el ; يستاهل ; verbe ; - ; - ; il mérite
-ma_ysta7elch ; ما يستاهلش ; verbe ; - ; - ; il ne mérite pas
+ystahel ; يستاهل ; verbe ; - ; - ; il mérite
+ma_ystahelch ; ما يستاهلش ; verbe ; - ; - ; il ne mérite pas
 ghatn3es ; غاتنعس ; verbe ; a1-09-n3es ; - ; tu vas dormir
 ma_kaybghinich ; ما كيبغينيش ; verbe ; a1-03-bgha ; - ; il ne m’aime pas
 9etlou ; قتلو ; verbe ; - ; 9etl.قتل.r+ou.و.o ; il l’a tué
@@ -114,7 +120,7 @@ ma_kaybghinich ; ما كيبغينيش ; verbe ; a1-03-bgha ; - ; il ne m’aime
 tadakir ; تذاكر ; nom ; - ; - ; des billets
 lghabi ; الغبي ; adjectif ; - ; - ; stupide
 ''')
-u.verbe('sewwer','Sewwer','صوّر',['filmer, tourner (un film) ; photographier'],('a1-14-telephone',0,0),([('3eyyeT','Sewwer'),('3eyyT','Sewwr')],[('عيّط','صوّر')]),conj(['filme','filmes','filme','filmons','filmez','filment'],'filmé','filmer'),'regulier','sentences.csv:7851','La source donne ttSewwer ; les autres formes suivent le modèle de 3eyyeT.',[
+u.verbe('sewwer','Sewwer','صوّر',['filmer, tourner (un film) ; photographier'],('a1-14-telephone',0,0),([('3eyyeT','Sewwer'),('3eyyT','Sewwr')],[('عيّط','صوّر')]),conj(['filme','filmes','filme','filmons','filmez','filment'],'filmé','filmer'),'regulier',None,'Formes d’après le modèle de 3eyyeT.',[
  "hicham Sewwer lfilm f warzazat. || Hicham| a tourné| le film| à| Ouarzazate.",
  "chnou katSewwer? || Qu’est-ce que| tu filmes ?",
  "kanSewwrou f SSe7ra. || Nous tournons| dans| le désert.",

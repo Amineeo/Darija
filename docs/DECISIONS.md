@@ -794,6 +794,21 @@ Plan accepté par l'utilisateur le 27 décembre 2026.
 | Enregistrement écarté : « kan 3ndha mawhiba lmosi9a… » | la forme du mot n'est pas sûre |
 | Mots « serpent » et « effrayé » non recréés | déjà enseignés ou entendus dans l'unité 34 |
 
+## Unités B2 75 et 76
+
+Écrites sans plan préalable, à la demande de l'utilisateur.
+
+| Décision | Raison |
+|---|---|
+| Six notions ajoutées à `content/grammaire.json` : dire de quoi parle un film (`kayhDer 3la`), dire ce qui a plu (`lli 3jebni houwa…`), recommander (`kaysta7e99`) ; plus-que-parfait (`kan mcha`), parenté enchaînée (`bent weld 3emmi`), écart d'âge (`kber menni b 3amayn`) | chaque unité enseigne trois notions |
+| `kaysta7e99` enseigné, `kaystahel` signalé comme courant à l'oral et accepté | les deux existent ; le premier est déjà un verbe de l'unité 64 |
+| `kbir 3liya b 3amayn` signalé et accepté à côté de `kber menni b 3amayn` | attesté dans la source, même sens |
+| `chbeh` toujours suivi de `l` ; la forme sans `l` reste acceptée à la saisie | règle de l'unité 58 |
+| `3gouza` accompagné de `nsibti` et `7mati`, avec une note | le mot veut aussi dire « vieille femme » et peut vexer |
+| `7re9ti liya lfilm` gardé, `3liya` signalé | tournure courante, sans attestation dans la source |
+| Aucun film, acteur ou réalisateur réel | personnages inventés, comme dans l'unité 74 |
+| Enregistrements écartés : « mafih maytchaf », « ba3 o chra », « lwalida o lwalid… », « mnin twladna hna… », « 9dr ngad zaja… » | le son et le texte ne concordent pas, ou le sens est douteux |
+
 ## « Mon cahier » par unité
 
 | Décision | Raison |

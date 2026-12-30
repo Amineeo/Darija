@@ -210,8 +210,8 @@
       "id": "mange",
       "personnage": "Lalla Fetna",
       "replique": {
-        "arabe": "حتى أنا! ڭلس حدايا. شكون كتشبه ف العائلة؟",
-        "latin": "7tta ana! gles 7daya. chkoun katchbeh f l3a2ila?",
+        "arabe": "حتى أنا! ڭلس حدايا. ل من كتشبه ف العائلة؟",
+        "latin": "7tta ana! gles 7daya. l men katchbeh f l3a2ila?",
         "francais": "Moi aussi ! Assieds-toi à côté de moi. À qui ressembles-tu dans la famille ?",
         "audio": null,
         "segments": [
@@ -282,13 +282,22 @@
             ]
           },
           {
-            "arabe": "شكون",
-            "latin": "chkoun",
-            "mot_id": "a1-01-chkoun",
-            "nature": "interrogatif",
+            "arabe": "ل",
+            "latin": "l",
+            "mot_id": null,
+            "nature": "preposition",
+            "glose": "à",
+            "francais_indices": [
+              7
+            ]
+          },
+          {
+            "arabe": "من",
+            "latin": "men",
+            "mot_id": "a1-01-men",
+            "nature": "preposition",
             "glose": "qui",
             "francais_indices": [
-              7,
               8
             ]
           },
@@ -340,8 +349,8 @@
       "choix": [
         {
           "phrase": {
-            "arabe": "كنشبه جدي.",
-            "latin": "kanchbeh jeddi.",
+            "arabe": "كنشبه ل جدي.",
+            "latin": "kanchbeh l jeddi.",
             "francais": "Je ressemble à mon grand-père.",
             "audio": null,
             "segments": [
@@ -353,7 +362,16 @@
                 "glose": "je ressemble",
                 "francais_indices": [
                   0,
-                  1,
+                  1
+                ]
+              },
+              {
+                "arabe": "ل",
+                "latin": "l",
+                "mot_id": null,
+                "nature": "preposition",
+                "glose": "à",
+                "francais_indices": [
                   2
                 ]
               },
@@ -416,8 +434,8 @@
       "id": "ressemble",
       "personnage": "Lalla Fetna",
       "replique": {
-        "arabe": "مزيان! كتشبه ولد بنت خالتي!",
-        "latin": "mezyan! katchbeh weld bent 5alti!",
+        "arabe": "مزيان! كتشبه ل ولد بنت خالتي!",
+        "latin": "mezyan! katchbeh l weld bent 5alti!",
         "francais": "Très bien ! Tu ressembles au fils de la fille de ma tante !",
         "audio": null,
         "segments": [
@@ -444,13 +462,22 @@
             ]
           },
           {
+            "arabe": "ل",
+            "latin": "l",
+            "mot_id": null,
+            "nature": "preposition",
+            "glose": "à",
+            "francais_indices": [
+              4
+            ]
+          },
+          {
             "arabe": "ولد",
             "latin": "weld",
             "mot_id": "a1-02-weld",
             "nature": "nom",
             "glose": "le fils de",
             "francais_indices": [
-              4,
               5,
               6
             ]
@@ -689,8 +716,8 @@
       "id": "froid",
       "personnage": "Lalla Fetna",
       "replique": {
-        "arabe": "ما عرفتيش؟ سوّل الوالدين ديالك!",
-        "latin": "ma 3reftich? sewwel lwalidin dyalek!",
+        "arabe": "ما عرفتيش؟ سوّل والديك!",
+        "latin": "ma 3reftich? sewwel walidik!",
         "francais": "Tu ne sais pas ? Demande à tes parents !",
         "audio": null,
         "segments": [
@@ -719,48 +746,27 @@
             ]
           },
           {
-            "arabe": "الوالدين",
-            "latin": "lwalidin",
+            "arabe": "والديك",
+            "latin": "walidik",
             "mot_id": "b1-49-walidin",
             "nature": "nom",
             "parties": [
               {
-                "arabe": "ال",
-                "latin": "l",
-                "nature": "article",
-                "role": "article"
-              },
-              {
-                "arabe": "والدين",
-                "latin": "walidin",
-                "role": "radical"
-              }
-            ],
-            "glose": "les parents",
-            "francais_indices": [
-              7
-            ]
-          },
-          {
-            "arabe": "ديالك",
-            "latin": "dyalek",
-            "mot_id": "a1-02-dyal",
-            "nature": "pronom",
-            "parties": [
-              {
-                "arabe": "ديال",
-                "latin": "dyal",
+                "arabe": "والدي",
+                "latin": "walidi",
                 "role": "radical"
               },
               {
                 "arabe": "ك",
-                "latin": "ek",
+                "latin": "k",
+                "nature": "pronom",
                 "role": "pronom"
               }
             ],
-            "glose": "à toi : ton, ta",
+            "glose": "tes parents",
             "francais_indices": [
-              6
+              6,
+              7
             ]
           }
         ]
@@ -1581,7 +1587,7 @@
       "choix": [],
       "fin": {
         "type": "maladroite",
-        "explication": "Lalla Fetna a encore quatre-vingts ans d’histoires. Reste un peu : kanchbeh jeddi, et la conversation part toute seule."
+        "explication": "Lalla Fetna a encore quatre-vingts ans d’histoires. Reste un peu : kanchbeh l jeddi, et la conversation part toute seule."
       }
     }
   ],
