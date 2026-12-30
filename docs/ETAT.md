@@ -222,7 +222,7 @@
   - chacune : 3 fiches, 5 leçons, 55 exercices, dialogue, texte, mise en situation ; 40 enregistrements réels, comparés à leur texte par transcription automatique ;
   - relues une fois par `relecteur-darija`, puis corrigées ; 14,98 % de mots sans enregistrement (322 sur 2 149) : **la limite reste atteinte, la paire suivante doit faire entendre presque tous ses mots** ;
   - Parcours 77 et 78, puis parcours de suivi avec 78 unités : aucun défaut mesuré ; écrans contrôlés en clair et en sombre.
-- Unités B2 79 « La parentalité » (20 mots et expressions, verbes `wa3ed`, `tserref`) et 80 « L'urbanisme » (21 mots et expressions, verbes `bna`, `hdem`), écrites le 30 décembre 2026, en attente de l'accord de l'utilisateur pour la fusion :
+- Unités B2 79 « La parentalité » (20 mots et expressions, verbes `wa3ed`, `tserref`) et 80 « L'urbanisme » (21 mots et expressions, verbes `bna`, `hdem`), écrites le 30 décembre 2026 et fusionnées le même jour, avec l'accord de l'utilisateur :
   - chacune : 3 fiches, 5 leçons, 55 exercices, dialogue, texte, mise en situation ; 36 et 33 enregistrements réels, comparés à leur texte par transcription automatique ;
   - relues une fois par `relecteur-darija`, puis corrigées ; 14,98 % de mots sans enregistrement (328 sur 2 190) : **la limite reste atteinte, la paire suivante doit faire entendre presque tous ses mots** ;
   - Parcours 79 et 80, puis parcours de suivi avec 80 unités : aucun défaut mesuré ; écrans contrôlés en clair et en sombre ;
