@@ -95,7 +95,7 @@
     "choix": [
       "Mon exposé porte sur le chameau.",
       "Mon chameau est sur la dune.",
-      "Mon offre concerne un chameau."
+      "Mon chameau n’aime pas les exposés."
     ],
     "bonne": 0
   },
@@ -346,7 +346,7 @@
     "id": "b2-87-l1-ex4",
     "type": "ordre",
     "consigne": "Remettre les mots dans l’ordre",
-    "explication": "Le directeur, va, dire, un petit mot.",
+    "explication": "Le directeur, va, faire, un discours.",
     "cibles": [
       {
         "sorte": "mot",
@@ -361,9 +361,9 @@
     "doute": null,
     "review_status": "a_relire",
     "phrase": {
-      "arabe": "المدير غادي يڭول كلمة.",
-      "latin": "lmoudir ghadi ygoul kalima.",
-      "francais": "Le directeur va dire un petit mot.",
+      "arabe": "المدير غادي يلقي كلمة.",
+      "latin": "lmoudir ghadi yel9i kalima.",
+      "francais": "Le directeur va faire un discours.",
       "audio": null,
       "segments": [
         {
@@ -400,23 +400,11 @@
           ]
         },
         {
-          "arabe": "يڭول",
-          "latin": "ygoul",
-          "mot_id": "a1-14-goul",
+          "arabe": "يلقي",
+          "latin": "yel9i",
+          "mot_id": null,
           "nature": "verbe",
-          "parties": [
-            {
-              "arabe": "ي",
-              "latin": "y",
-              "role": "prefixe"
-            },
-            {
-              "arabe": "ڭول",
-              "latin": "goul",
-              "role": "radical"
-            }
-          ],
-          "glose": "dire, avec « il »",
+          "glose": "prononcer, avec « il »",
           "francais_indices": [
             3
           ]
@@ -429,8 +417,7 @@
           "glose": "un discours",
           "francais_indices": [
             4,
-            5,
-            6
+            5
           ]
         }
       ]
@@ -1532,6 +1519,67 @@
         ]
       },
       {
+        "arabe": "فيه عشرة د دقايق.",
+        "latin": "fih 3echra d d9aye9.",
+        "francais": "Il dure dix minutes.",
+        "audio": null,
+        "segments": [
+          {
+            "arabe": "فيه",
+            "latin": "fih",
+            "mot_id": "a2-22-fih",
+            "nature": "preposition",
+            "parties": [
+              {
+                "arabe": "في",
+                "latin": "fi",
+                "nature": "preposition",
+                "role": "radical"
+              },
+              {
+                "arabe": "ه",
+                "latin": "h",
+                "nature": "pronom",
+                "role": "pronom"
+              }
+            ],
+            "glose": "dedans ; dans lui",
+            "francais_indices": [
+              0,
+              1
+            ]
+          },
+          {
+            "arabe": "عشرة",
+            "latin": "3echra",
+            "mot_id": "a1-04-3echra",
+            "nature": "nombre",
+            "glose": "dix",
+            "francais_indices": [
+              2
+            ]
+          },
+          {
+            "arabe": "د",
+            "latin": "d",
+            "mot_id": "a1-02-dyal",
+            "nature": "preposition",
+            "glose": "de : forme courte de dyal",
+            "francais_indices": []
+          },
+          {
+            "arabe": "دقايق",
+            "latin": "d9aye9",
+            "mot_id": "a1-10-d9i9a",
+            "nature": "nom",
+            "glose": "minutes",
+            "francais_indices": [
+              3
+            ]
+          }
+        ]
+      },
+      {
         "arabe": "غير عشرة د دقايق.",
         "latin": "ghir 3echra d d9aye9.",
         "francais": "Seulement dix minutes.",
@@ -1972,7 +2020,7 @@
     "id": "b2-87-l2-ex4",
     "type": "ordre",
     "consigne": "Remettre les mots dans l’ordre",
-    "explication": "À la fin, je réponds, aux, questions.",
+    "explication": "À la fin, je vais, répondre, aux, questions.",
     "cibles": [
       {
         "sorte": "notion",
@@ -1987,9 +2035,9 @@
     "doute": null,
     "review_status": "a_relire",
     "phrase": {
-      "arabe": "ف اللخر، نجاوب على الأسئلة.",
-      "latin": "f lle5er, njaweb 3la l2as2ila.",
-      "francais": "À la fin, je réponds aux questions.",
+      "arabe": "ف اللخر، غادي نجاوب على الأسئلة.",
+      "latin": "f lle5er, ghadi njaweb 3la l2as2ila.",
+      "francais": "À la fin, je vais répondre aux questions.",
       "audio": null,
       "segments": [
         {
@@ -2002,6 +2050,17 @@
             0,
             1,
             2
+          ]
+        },
+        {
+          "arabe": "غادي",
+          "latin": "ghadi",
+          "mot_id": null,
+          "nature": "verbe",
+          "glose": "marque le futur",
+          "francais_indices": [
+            3,
+            4
           ]
         },
         {
@@ -2023,8 +2082,7 @@
           ],
           "glose": "répondre, avec « je »",
           "francais_indices": [
-            3,
-            4
+            5
           ]
         },
         {
@@ -2034,7 +2092,7 @@
           "nature": "preposition",
           "glose": "sur, à",
           "francais_indices": [
-            5
+            6
           ]
         },
         {
@@ -2057,7 +2115,7 @@
           ],
           "glose": "les questions",
           "francais_indices": [
-            6
+            7
           ]
         }
       ]
@@ -2067,6 +2125,7 @@
         1,
         2,
         3,
+        4,
         0
       ]
     ]
@@ -2711,81 +2770,6 @@
             ]
           }
         ]
-      },
-      {
-        "arabe": "ف اللول، نهضر على الما.",
-        "latin": "f llewwel, nhDer 3la lma.",
-        "francais": "D’abord, je parle de l’eau.",
-        "audio": null,
-        "segments": [
-          {
-            "arabe": "ف اللول",
-            "latin": "f llewwel",
-            "mot_id": null,
-            "nature": "expression",
-            "glose": "d’abord, au début",
-            "francais_indices": [
-              0,
-              1
-            ]
-          },
-          {
-            "arabe": "نهضر",
-            "latin": "nhDer",
-            "mot_id": "a1-01-hder",
-            "nature": "verbe",
-            "parties": [
-              {
-                "arabe": "ن",
-                "latin": "n",
-                "role": "prefixe"
-              },
-              {
-                "arabe": "هضر",
-                "latin": "hDer",
-                "role": "radical"
-              }
-            ],
-            "glose": "parler, avec « je »",
-            "francais_indices": [
-              2,
-              3
-            ]
-          },
-          {
-            "arabe": "على",
-            "latin": "3la",
-            "mot_id": "a1-05-3la",
-            "nature": "preposition",
-            "glose": "sur, à",
-            "francais_indices": [
-              4
-            ]
-          },
-          {
-            "arabe": "الما",
-            "latin": "lma",
-            "mot_id": "a1-03-lma",
-            "nature": "nom",
-            "parties": [
-              {
-                "arabe": "ال",
-                "latin": "l",
-                "role": "article"
-              },
-              {
-                "arabe": "ما",
-                "latin": "ma",
-                "role": "radical"
-              }
-            ],
-            "glose": "l’eau, de l’eau",
-            "francais_indices": [
-              5,
-              6
-            ]
-          }
-        ]
       }
     ]
   },
@@ -3062,8 +3046,8 @@
         ]
       },
       {
-        "arabe": "الإحصائيات اللي كتڭول هادشي.",
-        "latin": "l2i7Sa2iyat lli katgoul hadchi.",
+        "arabe": "الإحصائيات هي اللي كتڭول هادشي.",
+        "latin": "l2i7Sa2iyat hiya lli katgoul hadchi.",
         "francais": "Ce sont les statistiques qui disent ça.",
         "audio": null,
         "segments": [
@@ -3086,6 +3070,19 @@
               }
             ],
             "glose": "les statistiques",
+            "francais_indices": [
+              0,
+              1,
+              2,
+              3
+            ]
+          },
+          {
+            "arabe": "هي",
+            "latin": "hiya",
+            "mot_id": "a1-01-hiya",
+            "nature": "pronom",
+            "glose": "elle",
             "francais_indices": [
               0,
               1,
@@ -3146,13 +3143,13 @@
     "doute": null,
     "review_status": "a_relire",
     "phrase": {
-      "arabe": "كما كتلاحضو، الجمل كبر.",
+      "arabe": "كيما كتلاحظو، الجمل كبر.",
       "latin": "kima katla7Dou, jjmel kber.",
       "francais": "Comme vous le remarquez, le chameau a grandi.",
       "audio": null,
       "segments": [
         {
-          "arabe": "كما",
+          "arabe": "كيما",
           "latin": "kima",
           "mot_id": "b1-38-kima",
           "nature": "connecteur",
@@ -3162,7 +3159,7 @@
           ]
         },
         {
-          "arabe": "كتلاحضو",
+          "arabe": "كتلاحظو",
           "latin": "katla7Dou",
           "mot_id": "b2-87-la7ed",
           "nature": "verbe",
@@ -3288,13 +3285,13 @@
     "personne": "1s",
     "polarite": "affirmatif",
     "phrase": {
-      "arabe": "لاحضت شي حاجة غريبة.",
+      "arabe": "لاحظت شي حاجة غريبة.",
       "latin": "la7eDt chi 7aja ghriba.",
       "francais": "J’ai remarqué quelque chose d’étrange.",
       "audio": null,
       "segments": [
         {
-          "arabe": "لاحضت",
+          "arabe": "لاحظت",
           "latin": "la7eDt",
           "mot_id": "b2-87-la7ed",
           "nature": "verbe",
@@ -3591,13 +3588,13 @@
     "doute": null,
     "review_status": "a_relire",
     "depart": {
-      "arabe": "كما كتلاحض، ليكران كحل.",
+      "arabe": "كيما كتلاحظ، ليكران كحل.",
       "latin": "kima katla7eD, likran k7el.",
       "francais": "Comme tu le remarques, l’écran est noir.",
       "audio": null,
       "segments": [
         {
-          "arabe": "كما",
+          "arabe": "كيما",
           "latin": "kima",
           "mot_id": "b1-38-kima",
           "nature": "connecteur",
@@ -3607,7 +3604,7 @@
           ]
         },
         {
-          "arabe": "كتلاحض",
+          "arabe": "كتلاحظ",
           "latin": "katla7eD",
           "mot_id": "b2-87-la7ed",
           "nature": "verbe",
@@ -3644,13 +3641,13 @@
     },
     "reponses": [
       {
-        "arabe": "كما كتلاحضو، ليكران كحل.",
+        "arabe": "كيما كتلاحظو، ليكران كحل.",
         "latin": "kima katla7Dou, likran k7el.",
         "francais": "Comme vous le remarquez, l’écran est noir.",
         "audio": null,
         "segments": [
           {
-            "arabe": "كما",
+            "arabe": "كيما",
             "latin": "kima",
             "mot_id": "b1-38-kima",
             "nature": "connecteur",
@@ -3660,7 +3657,7 @@
             ]
           },
           {
-            "arabe": "كتلاحضو",
+            "arabe": "كتلاحظو",
             "latin": "katla7Dou",
             "mot_id": "b2-87-la7ed",
             "nature": "verbe",
@@ -3763,6 +3760,69 @@
             "glose": "la photo",
             "francais_indices": [
               2
+            ]
+          }
+        ]
+      },
+      {
+        "arabe": "شوفو هاد التصويرة، عافاكم.",
+        "latin": "choufou had ttSwira, 3afakoum.",
+        "francais": "Regardez cette image, s’il vous plaît.",
+        "audio": null,
+        "segments": [
+          {
+            "arabe": "شوفو",
+            "latin": "choufou",
+            "mot_id": "a1-02-chaf",
+            "nature": "verbe",
+            "glose": "regardez",
+            "francais_indices": [
+              0
+            ]
+          },
+          {
+            "arabe": "هاد",
+            "latin": "had",
+            "mot_id": null,
+            "nature": "pronom",
+            "glose": "ce, cette",
+            "francais_indices": [
+              1
+            ]
+          },
+          {
+            "arabe": "التصويرة",
+            "latin": "ttSwira",
+            "mot_id": "a1-02-tswira",
+            "nature": "nom",
+            "parties": [
+              {
+                "arabe": "ال",
+                "latin": "t",
+                "role": "article"
+              },
+              {
+                "arabe": "تصويرة",
+                "latin": "tSwira",
+                "role": "radical"
+              }
+            ],
+            "glose": "la photo",
+            "francais_indices": [
+              2
+            ]
+          },
+          {
+            "arabe": "عافاكم",
+            "latin": "3afakoum",
+            "mot_id": "a1-03-3afak",
+            "nature": "expression",
+            "glose": "s’il vous plaît",
+            "francais_indices": [
+              3,
+              4,
+              5,
+              6
             ]
           }
         ]
@@ -4097,7 +4157,7 @@
     "enonce": "Le professeur montre deux photos de dunes, presque identiques : « wach la7eDti lfer9? » Réponds : « Oui, j’ai remarqué la différence. »",
     "reponses": [
       {
-        "arabe": "إيه، لاحضت الفرق.",
+        "arabe": "إيه، لاحظت الفرق.",
         "latin": "iyeh, la7eDt lfer9.",
         "francais": "Oui, j’ai remarqué la différence.",
         "audio": null,
@@ -4113,7 +4173,7 @@
             ]
           },
           {
-            "arabe": "لاحضت",
+            "arabe": "لاحظت",
             "latin": "la7eDt",
             "mot_id": "b2-87-la7ed",
             "nature": "verbe",
@@ -4150,9 +4210,9 @@
         ]
       },
       {
-        "arabe": "إيه، لاحضتو.",
+        "arabe": "إيه، لاحظتو.",
         "latin": "iyeh, la7eDtou.",
-        "francais": "Oui, je l’ai remarqué.",
+        "francais": "Oui, je l’ai remarquée.",
         "audio": null,
         "segments": [
           {
@@ -4166,7 +4226,7 @@
             ]
           },
           {
-            "arabe": "لاحضتو",
+            "arabe": "لاحظتو",
             "latin": "la7eDtou",
             "mot_id": "b2-87-la7ed",
             "nature": "verbe",
@@ -5014,6 +5074,57 @@
         ]
       },
       {
+        "arabe": "سؤال زوين! ولكن ما عرفتش.",
+        "latin": "sou2al zwin! walakin ma 3reftch.",
+        "francais": "Belle question ! Mais je ne sais pas.",
+        "audio": null,
+        "segments": [
+          {
+            "arabe": "سؤال",
+            "latin": "sou2al",
+            "mot_id": "a2-29-sou2al",
+            "nature": "nom",
+            "glose": "question",
+            "francais_indices": [
+              1
+            ]
+          },
+          {
+            "arabe": "زوين",
+            "latin": "zwin",
+            "mot_id": "a1-11-zwin",
+            "nature": "adjectif",
+            "glose": "beau",
+            "francais_indices": [
+              0
+            ]
+          },
+          {
+            "arabe": "ولكن",
+            "latin": "walakin",
+            "mot_id": "a1-02-walakin",
+            "nature": "connecteur",
+            "glose": "mais",
+            "francais_indices": [
+              2
+            ]
+          },
+          {
+            "arabe": "ما عرفتش",
+            "latin": "ma 3reftch",
+            "mot_id": "a1-10-3ref",
+            "nature": "verbe",
+            "glose": "je ne sais pas, je ne connais pas",
+            "francais_indices": [
+              3,
+              4,
+              5,
+              6
+            ]
+          }
+        ]
+      },
+      {
         "arabe": "سؤال مزيان! ولكن ما عرفت.",
         "latin": "sou2al mezyan! walakin ma 3reft.",
         "francais": "Bonne question ! Mais je ne sais pas.",
@@ -5105,6 +5216,167 @@
               }
             ],
             "glose": "parle",
+            "francais_indices": [
+              0
+            ]
+          },
+          {
+            "arabe": "بالجهد",
+            "latin": "b jjehd",
+            "mot_id": "b2-87-b-jjehd",
+            "nature": "expression",
+            "glose": "fort, à voix haute",
+            "francais_indices": [
+              1,
+              2
+            ]
+          },
+          {
+            "arabe": "عافاك",
+            "latin": "3afak",
+            "mot_id": "a1-03-3afak",
+            "nature": "expression",
+            "glose": "s’il te plaît",
+            "francais_indices": [
+              3,
+              4,
+              5,
+              6
+            ]
+          }
+        ]
+      },
+      {
+        "arabe": "هضر شوية بالجهد، عافاك.",
+        "latin": "hDer chwiya b jjehd, 3afak.",
+        "francais": "Parle un peu plus fort, s’il te plaît.",
+        "audio": null,
+        "segments": [
+          {
+            "arabe": "هضر",
+            "latin": "hDer",
+            "mot_id": "a1-01-hder",
+            "nature": "verbe",
+            "parties": [
+              {
+                "arabe": "هضر",
+                "latin": "hDer",
+                "role": "radical"
+              }
+            ],
+            "glose": "parle",
+            "francais_indices": [
+              0
+            ]
+          },
+          {
+            "arabe": "شوية",
+            "latin": "chwiya",
+            "mot_id": "a1-01-chwiya",
+            "nature": "adverbe",
+            "glose": "un peu",
+            "francais_indices": [
+              1,
+              2,
+              3,
+              4
+            ]
+          },
+          {
+            "arabe": "بالجهد",
+            "latin": "b jjehd",
+            "mot_id": "b2-87-b-jjehd",
+            "nature": "expression",
+            "glose": "fort, à voix haute",
+            "francais_indices": [
+              1,
+              2,
+              3,
+              4
+            ]
+          },
+          {
+            "arabe": "عافاك",
+            "latin": "3afak",
+            "mot_id": "a1-03-3afak",
+            "nature": "expression",
+            "glose": "s’il te plaît",
+            "francais_indices": [
+              5,
+              6,
+              7,
+              8
+            ]
+          }
+        ]
+      },
+      {
+        "arabe": "علّي صوتك، عافاك.",
+        "latin": "3elli Soutek, 3afak.",
+        "francais": "Monte la voix, s’il te plaît.",
+        "audio": null,
+        "segments": [
+          {
+            "arabe": "علّي",
+            "latin": "3elli",
+            "mot_id": null,
+            "nature": "verbe",
+            "glose": "monte, augmente",
+            "francais_indices": [
+              0
+            ]
+          },
+          {
+            "arabe": "صوتك",
+            "latin": "Soutek",
+            "mot_id": "a1-14-sout",
+            "nature": "nom",
+            "parties": [
+              {
+                "arabe": "صوت",
+                "latin": "Sout",
+                "role": "radical"
+              },
+              {
+                "arabe": "ك",
+                "latin": "ek",
+                "nature": "pronom",
+                "role": "pronom"
+              }
+            ],
+            "glose": "ta voix",
+            "francais_indices": [
+              1,
+              2
+            ]
+          },
+          {
+            "arabe": "عافاك",
+            "latin": "3afak",
+            "mot_id": "a1-03-3afak",
+            "nature": "expression",
+            "glose": "s’il te plaît",
+            "francais_indices": [
+              3,
+              4,
+              5,
+              6
+            ]
+          }
+        ]
+      },
+      {
+        "arabe": "هضري بالجهد، عافاك.",
+        "latin": "hDeri b jjehd, 3afak.",
+        "francais": "Parle plus fort, s’il te plaît.",
+        "audio": null,
+        "segments": [
+          {
+            "arabe": "هضري",
+            "latin": "hDeri",
+            "mot_id": "a1-01-hder",
+            "nature": "verbe",
+            "glose": "parle, à une femme",
             "francais_indices": [
               0
             ]
@@ -5698,9 +5970,9 @@
         ]
       },
       {
-        "arabe": "إيه، مهتمّ ب التاريخ بزاف.",
-        "latin": "iyeh, mouhtamm b ttari5 bezzaf.",
-        "francais": "Oui, intéressé par l’histoire, beaucoup.",
+        "arabe": "إيه، مهتمّ ب التاريخ.",
+        "latin": "iyeh, mouhtamm b ttari5.",
+        "francais": "Oui, intéressé par l’histoire.",
         "audio": null,
         "segments": [
           {
@@ -5755,6 +6027,128 @@
               3,
               4
             ]
+          }
+        ]
+      },
+      {
+        "arabe": "إيه، مهتمّة ب التاريخ.",
+        "latin": "iyeh, mouhtamma b ttari5.",
+        "francais": "Oui, intéressée par l’histoire.",
+        "audio": null,
+        "segments": [
+          {
+            "arabe": "إيه",
+            "latin": "iyeh",
+            "mot_id": "a1-01-iyeh",
+            "nature": "expression",
+            "glose": "oui",
+            "francais_indices": [
+              0
+            ]
+          },
+          {
+            "arabe": "مهتمّة",
+            "latin": "mouhtamma",
+            "mot_id": "b2-87-mouhtamm",
+            "nature": "adjectif",
+            "glose": "intéressée",
+            "francais_indices": [
+              1
+            ]
+          },
+          {
+            "arabe": "ب",
+            "latin": "b",
+            "mot_id": null,
+            "nature": "preposition",
+            "glose": "avec, de",
+            "francais_indices": [
+              2
+            ]
+          },
+          {
+            "arabe": "التاريخ",
+            "latin": "ttari5",
+            "mot_id": "a2-29-tari5",
+            "nature": "nom",
+            "parties": [
+              {
+                "arabe": "ال",
+                "latin": "t",
+                "role": "article"
+              },
+              {
+                "arabe": "تاريخ",
+                "latin": "tari5",
+                "role": "radical"
+              }
+            ],
+            "glose": "l’histoire",
+            "francais_indices": [
+              3,
+              4
+            ]
+          }
+        ]
+      },
+      {
+        "arabe": "إيه، مهتمّ ب التاريخ بزاف.",
+        "latin": "iyeh, mouhtamm b ttari5 bezzaf.",
+        "francais": "Oui, très intéressé par l’histoire.",
+        "audio": null,
+        "segments": [
+          {
+            "arabe": "إيه",
+            "latin": "iyeh",
+            "mot_id": "a1-01-iyeh",
+            "nature": "expression",
+            "glose": "oui",
+            "francais_indices": [
+              0
+            ]
+          },
+          {
+            "arabe": "مهتمّ",
+            "latin": "mouhtamm",
+            "mot_id": "b2-87-mouhtamm",
+            "nature": "adjectif",
+            "glose": "intéressé",
+            "francais_indices": [
+              2
+            ]
+          },
+          {
+            "arabe": "ب",
+            "latin": "b",
+            "mot_id": null,
+            "nature": "preposition",
+            "glose": "avec, de",
+            "francais_indices": [
+              3
+            ]
+          },
+          {
+            "arabe": "التاريخ",
+            "latin": "ttari5",
+            "mot_id": "a2-29-tari5",
+            "nature": "nom",
+            "parties": [
+              {
+                "arabe": "ال",
+                "latin": "t",
+                "role": "article"
+              },
+              {
+                "arabe": "تاريخ",
+                "latin": "tari5",
+                "role": "radical"
+              }
+            ],
+            "glose": "l’histoire",
+            "francais_indices": [
+              4,
+              5
+            ]
           },
           {
             "arabe": "بزاف",
@@ -5763,7 +6157,7 @@
             "nature": "adverbe",
             "glose": "beaucoup, très",
             "francais_indices": [
-              5
+              1
             ]
           }
         ]
@@ -6381,6 +6775,61 @@
         ]
       },
       {
+        "arabe": "شكرا ليكم على وقتكم.",
+        "latin": "choukran likoum 3la we9tkoum.",
+        "francais": "Merci à vous pour votre temps.",
+        "audio": null,
+        "segments": [
+          {
+            "arabe": "شكرا",
+            "latin": "choukran",
+            "mot_id": "a1-01-choukran",
+            "nature": "expression",
+            "glose": "merci",
+            "francais_indices": [
+              0
+            ]
+          },
+          {
+            "arabe": "ليكم",
+            "latin": "likoum",
+            "mot_id": "a1-14-liya",
+            "nature": "preposition",
+            "parties": [
+              {
+                "arabe": "لي",
+                "latin": "li",
+                "nature": "preposition",
+                "role": "preposition"
+              },
+              {
+                "arabe": "كم",
+                "latin": "koum",
+                "nature": "pronom",
+                "role": "pronom"
+              }
+            ],
+            "glose": "à vous",
+            "francais_indices": [
+              1,
+              2
+            ]
+          },
+          {
+            "arabe": "على وقتكم",
+            "latin": "3la we9tkoum",
+            "mot_id": "b2-87-3la-we9tek",
+            "nature": "expression",
+            "glose": "pour votre temps",
+            "francais_indices": [
+              3,
+              4,
+              5
+            ]
+          }
+        ]
+      },
+      {
         "arabe": "كنشكركم على وقتكم.",
         "latin": "kanchkerkoum 3la we9tkoum.",
         "francais": "Je vous remercie pour votre temps.",
@@ -6485,12 +6934,12 @@
     },
     "doute": null,
     "review_status": "a_relire",
-    "enonce": "Micro en main, tu vois ta voisine, ton épicier et ton chauffeur de taxi au premier rang. Dis : « Je remercie tous les gens. »",
+    "enonce": "Micro en main, tu vois ta voisine, ton épicier et ton chauffeur de taxi au premier rang. Dis : « Je remercie tout le monde. »",
     "reponses": [
       {
         "arabe": "كنشكر الناس كاملين.",
         "latin": "kanchker nnas kamlin.",
-        "francais": "Je remercie tous les gens.",
+        "francais": "Je remercie tout le monde.",
         "audio": null,
         "segments": [
           {
@@ -6523,6 +6972,7 @@
             ],
             "glose": "les gens",
             "francais_indices": [
+              2,
               3,
               4
             ]
@@ -6534,7 +6984,9 @@
             "nature": "adjectif",
             "glose": "tous, entiers",
             "francais_indices": [
-              2
+              2,
+              3,
+              4
             ]
           }
         ]
@@ -6542,7 +6994,7 @@
       {
         "arabe": "كنشكر ڭاع الناس.",
         "latin": "kanchker ga3 nnas.",
-        "francais": "Je remercie tous les gens.",
+        "francais": "Je remercie tout le monde.",
         "audio": null,
         "segments": [
           {
@@ -6563,7 +7015,9 @@
             "nature": "adjectif",
             "glose": "tous, toutes",
             "francais_indices": [
-              2
+              2,
+              3,
+              4
             ]
           },
           {
@@ -6585,6 +7039,7 @@
             ],
             "glose": "les gens",
             "francais_indices": [
+              2,
               3,
               4
             ]
@@ -6594,7 +7049,7 @@
       {
         "arabe": "بغيت نشكر الناس كاملين.",
         "latin": "bghit nchker nnas kamlin.",
-        "francais": "Je veux remercier tous les gens.",
+        "francais": "Je veux remercier tout le monde.",
         "audio": null,
         "segments": [
           {
@@ -6649,6 +7104,7 @@
             ],
             "glose": "les gens",
             "francais_indices": [
+              3,
               4,
               5
             ]
@@ -6660,7 +7116,9 @@
             "nature": "adjectif",
             "glose": "tous, entiers",
             "francais_indices": [
-              3
+              3,
+              4,
+              5
             ]
           }
         ]

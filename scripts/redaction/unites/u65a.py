@@ -9,8 +9,8 @@ N('Tari9a','طريقة','tari9a','manière','la manière')
 N('chaja3a','شجاعة','chaja3a','courage','le courage')
 N('9oudra','قدرة','9oudra','capacité','la capacité')
 N('maw9if','موقف','maw9if','position','la position')
-N('moula7aDa','مولاحضة','mola7ada','remarque','la remarque')
-N('moula7aDat','مولاحضات','mola7ada','remarques','les remarques')
+N('moula7aDa','مولاحظة','mola7ada','remarque','la remarque')
+N('moula7aDat','مولاحظات','mola7ada','remarques','les remarques')
 u.defs('''
 koun ; كون ; connecteur ; - ; - ; si (irréel)
 koun_ghir ; كون غير ; connecteur ; koun-ghir ; - ; si seulement

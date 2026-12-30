@@ -38,17 +38,16 @@ b_jjehd ; بالجهد ; expression ; b-jjehd ; - ; fort, à voix haute
 3la_we9tkoum ; على وقتكم ; expression ; 3la-we9tek ; - ; pour votre temps
 f_llewwel ; ف اللول ; expression ; - ; - ; d’abord, au début
 f_lle5er ; ف اللخر ; expression ; - ; - ; à la fin
-kima ; كما ; connecteur ; b1-38-kima ; - ; comme
+kima ; كيما ; connecteur ; b1-38-kima ; - ; comme
 kan3erfouk ; كنعرفوك ; verbe ; a1-10-3ref ; kan3erfou.كنعرفو.r+k.ك.o ; nous te connaissons
 myat ; مية ; nombre ; - ; - ; cent
 kaycherbouh ; كيشربوه ; verbe ; a1-03-chreb ; kaycherbou.كيشربو.r+h.ه.o ; ils le boivent
-ma_la7eDt ; ما لاحضت ; verbe ; la7ed ; - ; je n’ai … remarqué (avec walou)
-sswaye3 ; السوايع ; nom ; a1-06-sa3a ; s.ال.a+swaye3.سوايع.r ; les heures
+ma_la7eDt ; ما لاحظت ; verbe ; la7ed ; - ; je n’ai … remarqué (avec walou)
 7akem ; حاكم ; adjectif ; b2-71-7kem ; - ; dominant, qui domine
 DDyouf ; الضيوف ; nom ; - ; D.ال.a+Dyouf.ضيوف.r ; les invités
 chafawiyan ; شفويا ; adverbe ; - ; - ; à l’oral (mot soigné)
 ghanel9i ; غنلقي ; verbe ; - ; gha.غ.p+nel9i.نلقي.r ; je vais prononcer
-ghatla7eD ; غتلاحض ; verbe ; la7ed ; gha.غ.p+tla7eD.تلاحض.r ; tu vas remarquer
+ghatla7eD ; غتلاحظ ; verbe ; la7ed ; gha.غ.p+tla7eD.تلاحظ.r ; tu vas remarquer
 l2ajwiba ; الأجوبة ; nom ; a2-29-jawab ; l.ال.a+2ajwiba.أجوبة.r ; les réponses
 lmatch ; الماتش ; nom ; a1-15-match ; l.ال.a+match.ماتش.r ; le match
 lmertabTa ; المرتبطة ; adjectif ; - ; l.ال.a+mertabTa.مرتبطة.r ; liées
@@ -62,6 +61,12 @@ ttferrija ; التفرّيجة ; nom ; a2-30-tferrej ; t.ال.a+tferrija.تفر�
 werrat ; ورّات ; verbe ; a1-10-werrini ; - ; elle a montré
 west ; وسط ; preposition ; a2-22-west ; - ; au milieu de
 yew9e3 ; يوقع ; verbe ; a2-18-w9e3 ; - ; arriver, se produire, avec « il »
+kat7afeD ; كتحافظ ; verbe ; b1-48-7afed ; - ; tu gardes
+moumkin ; ممكن ; adjectif ; a1-14-momkin ; - ; possible
+yel9i ; يلقي ; verbe ; - ; - ; prononcer, avec « il »
+swaye3 ; سوايع ; nom ; a1-06-sa3a ; - ; heures
+3elli ; علّي ; verbe ; - ; - ; monte, augmente
+ma_3endouch_3ala9a ; ما عندوش علاقة ; expression ; 3endou-3ala9a ; - ; il n’a pas de rapport
 litrou ; ليترو ; nom ; - ; - ; litre
 jmeli ; جملي ; nom ; a2-20-jmel ; jmel.جمل.r+i.ي.o ; mon chameau
 mcha_DDou ; مشا الضو ; expression ; b1-38-mcha-dou ; - ; le courant est coupé
@@ -70,13 +75,13 @@ rasou ; راسو ; nom ; a1-09-ras ; ras.راس.r+ou.و.o ; sa tête, à lui
 9eddamkoum ; قدّامكم ; preposition ; a1-05-9eddam ; 9eddam.قدّام.P+koum.كم.o ; devant vous
 femm ; فمّ ; nom ; - ; - ; la bouche de
 kanchkerkoum ; كنشكركم ; verbe ; chker ; kanchker.كنشكر.r+koum.كم.o ; je vous remercie
-kanchkrek ; كنشكرك ; verbe ; chker ; kanchkr.كنشكر.r+ek.ك.o ; je te remercie
+kanchekrek ; كنشكرك ; verbe ; chker ; kanchekr.كنشكر.r+ek.ك.o ; je te remercie
 kayfesser ; كيفسّر ; verbe ; b1-62-fesser ; - ; il explique
 njibou ; نجيبو ; verbe ; a2-17-jab ; njib.نجيب.r+ou.و.o ; l’apporter, avec « je »
 tlata ; تلاتة ; nombre ; - ; - ; trois
 dwa ; دوا ; verbe ; b1-61-dwa ; - ; il a parlé
 lbab ; الباب ; nom ; a1-07-bab ; l.ال.a+bab.باب.r ; la porte
-katla7Dou ; كتلاحضو ; verbe ; la7ed ; - ; vous remarquez
+katla7Dou ; كتلاحظو ; verbe ; la7ed ; - ; vous remarquez
 katsem3ouni ; كتسمعوني ; verbe ; a2-30-sme3 ; katsem3ou.كتسمعو.r+ni.ني.o ; vous m’entendez
 katbanch ; كتبانش ; verbe ; b1-39-ban ; - ; (forme fausse)
 ma_katbanch ; ما كتبانش ; verbe ; b1-39-ban ; - ; elle ne se voit pas
@@ -86,7 +91,7 @@ sme3tek ; سمعتك ; verbe ; a2-30-sme3 ; sme3t.سمعت.r+ek.ك.o ; je t’ai
 b7alek ; بحالك ; preposition ; a1-15-b7al ; b7al.بحال.r+ek.ك.o ; comme toi
 hDeri ; هضري ; verbe ; a1-01-hder ; - ; parle, à une femme
 ''')
-u.verbe('la7ed','la7eD','لاحض',['remarquer'],('b1-44-entretien',0,0),([('jaweb','la7eD'),('jawb','la7D')],[('جاوب','لاحض')]),conj(['remarque','remarques','remarque','remarquons','remarquez','remarquent'],'remarqué','remarquer'),'regulier','sentences.csv:7944','La source donne « ghatla7eD » et « la7eDt » ; les autres formes suivent le modèle de jaweb.',[
+u.verbe('la7ed','la7eD','لاحظ',['remarquer'],('b1-44-entretien',0,0),([('jaweb','la7eD'),('jawb','la7D')],[('جاوب','لاحظ')]),conj(['remarque','remarques','remarque','remarquons','remarquez','remarquent'],'remarqué','remarquer'),'regulier','sentences.csv:7944','La source donne « ghatla7eD » et « la7eDt » ; les autres formes suivent le modèle de jaweb.',[
  "wach katla7eD lfer9? || Est-ce que| tu remarques| la différence ?",
  "la7eDt chi 7aja ghriba. || J’ai remarqué|1,2 quelque chose| d’étrange.",
  "kima katla7Dou, jjmel kber. || Comme| vous le remarquez,| le chameau| a grandi.",
@@ -96,7 +101,7 @@ u.verbe('la7ed','la7eD','لاحض',['remarquer'],('b1-44-entretien',0,0),([('jaw
  "la7Dou ttSwira mezyan! || Observez|2 bien|1 la photo !",
  "mmi katla7eD koulchi. || Ma mère| remarque| tout."])
 u.verbe('chker','chker','شكر',['remercier'],('a2-28-travail',0,0),([('kteb','chker'),('ketb','chekr')],[('كتب','شكر')]),conj(['remercie','remercies','remercie','remercions','remerciez','remercient'],'remercié','remercier'),'regulier','sentences.csv:5082','La source donne « kanchker » ; les autres formes suivent le modèle de kteb.',[
- "kanchker nnas kamlin. || Je remercie| les gens,| tous.".replace("| les gens,| tous","|2 tous|1 les gens"),
+ "kanchker nnas kamlin. || Je remercie| les gens,| tous.".replace("| les gens,| tous","|1,2 tout le monde"),
  "chkerti l7ajja? || Tu as remercié| l’Hajja ?",
  "lmou7aDir chker jjemhour. || Le conférencier| a remercié| le public.",
  "ma_chkernach lgarSoun. || Nous n’avons pas remercié| le serveur.".replace("lgarSoun","sserbay"),

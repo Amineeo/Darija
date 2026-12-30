@@ -364,7 +364,7 @@
           "phrase": {
             "arabe": "شي حاجة باش ننعس مزيان.",
             "latin": "chi 7aja bach nn3es mezyan.",
-            "francais": "Quelque chose pour dormir bien.",
+            "francais": "Quelque chose pour bien dormir.",
             "audio": null,
             "segments": [
               {
@@ -407,7 +407,8 @@
                 ],
                 "glose": "dormir, avec « je »",
                 "francais_indices": [
-                  3
+                  3,
+                  4
                 ]
               },
               {
@@ -417,6 +418,7 @@
                 "nature": "adverbe",
                 "glose": "bien",
                 "francais_indices": [
+                  3,
                   4
                 ]
               }
@@ -507,7 +509,7 @@
       "replique": {
         "arabe": "فهمت! على حساب ما فهمت، بغيتي المخدّة.",
         "latin": "fhemt! 3la 7sab ma fhemt, bghiti lm5edda.",
-        "francais": "J’ai compris ! D’après ce que j’ai compris, tu veux l’oreiller.",
+        "francais": "J’ai compris ! D’après ce que j’ai compris, tu veux un oreiller.",
         "audio": null,
         "segments": [
           {
@@ -601,8 +603,8 @@
       "choix": [
         {
           "phrase": {
-            "arabe": "إيه، هادا هو شنو بغيت نڭول!",
-            "latin": "iyeh, hada houwa chnou bghit ngoul!",
+            "arabe": "إيه، هادشي اللي بغيت نڭول!",
+            "latin": "iyeh, hadchi lli bghit ngoul!",
             "francais": "Oui, c’est ce que je voulais dire !",
             "audio": null,
             "segments": [
@@ -617,38 +619,60 @@
                 ]
               },
               {
-                "arabe": "هادا",
-                "latin": "hada",
-                "mot_id": "a1-02-hada",
+                "arabe": "هادشي اللي",
+                "latin": "hadchi lli",
+                "mot_id": "a2-17-hadchi-lli",
                 "nature": "pronom",
-                "glose": "celui-ci, c’est",
+                "glose": "ce que, ce qui",
                 "francais_indices": [
                   1,
-                  2
-                ]
-              },
-              {
-                "arabe": "هو",
-                "latin": "houwa",
-                "mot_id": "a1-01-houwa",
-                "nature": "pronom",
-                "glose": "lui, il",
-                "francais_indices": [
-                  1,
-                  2
-                ]
-              },
-              {
-                "arabe": "شنو بغيت نڭول",
-                "latin": "chnou bghit ngoul",
-                "mot_id": "b2-88-chnou-bghiti-tgoul",
-                "nature": "expression",
-                "glose": "ce que je veux dire",
-                "francais_indices": [
+                  2,
                   3,
-                  4,
+                  4
+                ]
+              },
+              {
+                "arabe": "بغيت",
+                "latin": "bghit",
+                "mot_id": "a1-03-bgha",
+                "nature": "verbe",
+                "parties": [
+                  {
+                    "arabe": "بغي",
+                    "latin": "bghi",
+                    "role": "radical"
+                  },
+                  {
+                    "arabe": "ت",
+                    "latin": "t",
+                    "role": "suffixe"
+                  }
+                ],
+                "glose": "je veux",
+                "francais_indices": [
                   5,
-                  6,
+                  6
+                ]
+              },
+              {
+                "arabe": "نڭول",
+                "latin": "ngoul",
+                "mot_id": "a1-14-goul",
+                "nature": "verbe",
+                "parties": [
+                  {
+                    "arabe": "ن",
+                    "latin": "n",
+                    "role": "prefixe"
+                  },
+                  {
+                    "arabe": "ڭول",
+                    "latin": "goul",
+                    "role": "radical"
+                  }
+                ],
+                "glose": "dire, avec « je »",
+                "francais_indices": [
                   7
                 ]
               }

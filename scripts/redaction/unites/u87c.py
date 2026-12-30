@@ -5,14 +5,14 @@ F('annoncer-plan',["Dis d’abord de quoi tu parles : l3erD dyali 3la…, ou gha
  "En français, un plan se devine parfois. À l’oral, en darija comme ailleurs, le public ne peut pas tourner la page : annonce chaque étape, même la plus évidente.",[
  "f_llewwel, ghadi nhDer 3la lma. || D’abord,| je vais| parler| de| l’eau.",
  "taniyan, ghadi nhDer 3la rremla. || Deuxièmement,| je vais| parler| du| sable.",
- "w f_lle5er, njaweb 3la l2as2ila. || Et| à la fin,| je réponds| aux| questions.",
+ "w f_lle5er, ghadi njaweb 3la l2as2ila. || Et| à la fin,| je vais| répondre| aux| questions.",
  "l3erD dyali 3la atay. ||1 Mon|0 exposé| porte sur| le thé.",
  "bghit n3erref_b_rasi. || Je voudrais| me présenter.",
  "lmoudda dyal l3erD: 3echra d d9aye9. || La durée| de| l’exposé :| dix|5 minutes.",
  "yallah nebdaw! || Allez,| on commence !",
  "daba, lmouhimm: lflous. || Maintenant,| l’important :| l’argent.",
  "dert chwiya dyal lba7t. || J’ai fait| un peu| de| recherche.",
- "wa5a_hakkak, wSelt l wa7ed nnatija. || Quand même,| je suis arrivé| à|3,4 un résultat.",
+ "wa5a_hakkak, wSelt l wa7ed nnatija. || Malgré tout,| je suis arrivé| à|3,4 un résultat.",
  "matalan, jjmel kaychreb bezzaf. || Par exemple,| le chameau| boit| beaucoup.",
  "salit. choukran 3la_we9tkoum! || J’ai fini.| Merci| pour votre temps !"],
  "ghadi hDer{(forme_fausse)#verbe-} 3la jjmel. || Je vais| parler| du| chameau.","Après ghadi, « je » garde son n- : ghadi nhDer.",
@@ -25,24 +25,24 @@ F('montrer-public',["Guide les yeux du public : kima katla7Dou, « comme vous le
  "Le français dit « comme vous le voyez » à tout le monde. En darija, l’adresse change : katla7eD à une personne, katla7Dou à un public.",[
  "kima katla7Dou, likran k7el. || Comme| vous le remarquez,| l’écran| est noir.",
  "choufou had ttSwira. || Regardez| cette| image.",
- "ghadi tla7Dou lfer9. ||0 Vous allez|1 remarquer| la différence.",
+ "wach katla7eD lfer9? || Est-ce que| tu remarques| la différence ?",
  "sme7ou_liya nchir l wa7ed lmouchkil. || Permettez-moi| de signaler|3,4 un problème.",
  "l2i7Sa2iyat katgoul bezzaf. || Les statistiques| en disent| long.",
  "chwiya dyal tterkiz, 3afakoum! || Un peu| de| concentration,| s’il vous plaît !",
  "wach katsem3ouni mezyan? || Est-ce que| vous m’entendez| bien ?",
  "ttSwira ma_katbanch mezyan. || L’image| ne se voit pas| bien.",
  "hadi hiya nnatija. ||1 C’est|0 ça,|2 le résultat.",
- "fiha chi ktichafat jdad. || Il y a là| quelques|3 nouvelles|2 découvertes.",
+ "fiha chi ktichafat jdida. || Il y a là| quelques|3 nouvelles|2 découvertes.",
  "nehDer b_jjehd? || Je parle| plus fort ?".replace("nehDer","nhDer"),
  "hada houwa lmouhimm! ||1 C’est|0 ça,|2 l’important !"],
  "kima katla7eD, a nnas. || Comme| tu le remarques,|2,3 vous tous.","À plusieurs : kima katla7Dou.",
  "Laisse deux secondes après choufou. Le public ne peut pas regarder l’image et t’écouter en même temps.",[
  ('personne',"katla7eD, devant un public","À plusieurs : katla7Dou."),
- ('accord',"l2i7Sa2iyat kaygoulou","Des choses au pluriel prennent souvent le féminin singulier : katgoul."),
+ ('accord',"l2i7Sa2iyat kaygoul","Des choses au pluriel prennent souvent le féminin singulier : katgoul."),
  ('vocabulaire',"nchir 3la hadchi","nchir se construit avec l : nchir l hadchi.")])
 F('repondre-question',["Remercie d’abord : sou2al mezyan!, ou choukran 3la ssou2al. Tu gagnes le temps de réfléchir.","Vérifie que tu as compris : ila fhemt mezyan, katsewwel 3la….","Si tu ne sais pas, dis-le simplement : ma 3reftch, ou ma 3endich ljawab daba. Puis promets de chercher : ghadi n9elleb."],
  "sou2al mezyan! walakin ma_3reftch. || Bonne question !| Mais| je ne sais pas.".replace("|| Bonne question !| Mais","||1 Bonne|0 question !|2 Mais"),
- "Répondre se dit jaweb 3la : on répond « sur » une question. Le français dit « répondre à ».",[
+ "On répond d’habitude « sur » une question : jaweb 3la. À une personne, pas de 3la : njawbek, « je te réponds ».",[
  "sou2al mezyan! walakin ma_3reftch. ||1 Bonne|0 question !|2 Mais|3 je ne sais pas.",
  "choukran 3la ssou2al. || Merci| pour| la question.",
  "ila fhemt mezyan, katsewwel 3la ttaman. || Si| j’ai| bien|1 compris,|3 tu demandes|5 le prix.".replace("|| Si| j’ai| bien|1 compris","|| Si|1 j’ai|2 bien|1 compris"),
@@ -55,9 +55,9 @@ F('repondre-question',["Remercie d’abord : sou2al mezyan!, ou choukran 3la sso
  "hDer b_jjehd, 3afak. || Parle| plus fort,| s’il te plaît.",
  "7tta ana, kantsa2el b7alek. ||1 Moi|0 aussi,|2 je me le demande,| comme toi.",
  "n9der njawbek men_be3d? || Je peux| te répondre| après ?"],
- "jawebt ssou2al. || J’ai répondu à| la question.","On répond « sur » une question : jawebt 3la ssou2al.",
+ "jawebt ssou2al. || J’ai répondu à| la question.","On répond d’habitude « sur » une question : jawebt 3la ssou2al.",
  "« Je ne sais pas » n’a jamais gâché un exposé. Une réponse inventée, si.",[
- ('vocabulaire',"jawebt ssou2al","Avec une chose, ajoute 3la : jawebt 3la ssou2al."),
+ ('vocabulaire',"jawebt ssou2al","Avec une question, ajoute 3la : jawebt 3la ssou2al."),
  ('negation',"ma 3endi ljawab","Il manque -ch : ma 3endich ljawab."),
  ('vocabulaire',"ssou2al dyalek 5ayeb","À éviter, même si c’est vrai. Dis : sou2al S3ib!")])
 u.dialogue("L’exposé de Sara","Merzouga, dans la salle de l’association. Sara fait son premier exposé en darija, devant tout le village. Elle a préparé dix minutes, douze diapositives et un sujet facile : le chameau. Le chameau, lui, attend dehors.",[
@@ -88,18 +88,18 @@ u.dialogue("L’exposé de Sara","Merzouga, dans la salle de l’association. Sa
 u.texte("Trois minutes",[
  "f wa7ed nnadwa, lmou7aDir gal: « l3erD dyali fih tlata d d9aye9. » || Dans|1,2 une conférence,| l’orateur| a dit :|6 « Mon|5 exposé| dure| trois|10 minutes. »",
  "dwa 3la lba7t dyalou, 3la l2i7Sa2iyat, w 3la wa7ed lktichaf jdid. || Il a parlé| de|3 sa|2 recherche,| de| statistiques| et| d’|8,9 une découverte| nouvelle.",
- "men_be3d tlata d sswaye3, nnas mchaw. b9a ghir wa7ed rrajel. || Après| trois|3 heures,| les gens| étaient partis.| Il restait| seulement|8,9 un homme.",
+ "men_be3d tlata d swaye3, nnas mchaw. b9a ghir wa7ed rrajel. || Après| trois|3 heures,| les gens| étaient partis.| Il restait| seulement|8,9 un homme.",
  "lmou7aDir fre7: « choukran! wach nta mouhtamm b lba7t dyali? » || L’orateur| s’est réjoui :| « Merci !| Est-ce que| tu es| intéressé| par|8 ma|7 recherche ? »",
  "rrajel gal: « lla. ana l3essas. kantsenna nsedd lbab. » || L’homme| a dit :| « Non.| Je suis| le gardien.| J’attends| de fermer| la porte. »",
  "lmou7aDir gal: « lbab? 3endi 3lih wa7ed l3erD! » || L’orateur| a dit :| « La porte ?| J’ai|5,6 un exposé|4 là-dessus ! »"],[
- ("Combien de temps l’orateur parle-t-il vraiment ?",["Trois minutes","Trente minutes","Trois heures"],2,"men be3d tlata d sswaye3, nnas mchaw."),
+ ("Combien de temps l’orateur parle-t-il vraiment ?",["Trois minutes","Trente minutes","Trois heures"],2,"men be3d tlata d swaye3, nnas mchaw."),
  ("Pourquoi le dernier homme est-il resté ?",["Il veut fermer la porte","Il a une question","Il s’est endormi"],0,"ana l3essas. kantsenna nsedd lbab."),
  ("Que comprend-on à la fin ?",["L’orateur s’excuse","L’orateur va recommencer à parler","Le gardien fait un exposé"],1,"3endi 3lih wa7ed l3erD!")])
 u.situation("La question du premier rang","Tu viens de finir ton exposé sur le thé. Tout le monde applaudit. Un monsieur du premier rang garde les bras croisés, puis lève la main.","Le monsieur",[
  ('debut',"3endi sou2al: chkoun gal lik had lma3louma? || J’ai| une question :| qui|3,4 t’a donné| cette| information ?",[("sou2al mezyan! dert chwiya dyal lba7t. ||1 Bonne|0 question !|2 J’ai fait|3 un peu|4 de|5 recherche.",'suite'),("had ssou2al ma_3endou_3ala9a b lmawDou3. || Cette| question| n’a pas de rapport| avec| le sujet.",'fache')],None),
- ('fache',"ma_3endou_3ala9a? ana sme3tek sa3a kamla! || Pas de rapport ?| Moi,| je t’ai écouté|3,4 une heure entière !",[("3endek SSe77, sme7_liya. choukran 3la ssou2al! || Tu as|1 raison,| pardon.| Merci| pour| la question !".replace("3endek SSe77, sme7_liya. choukran 3la ssou2al! || Tu as|1 raison,| pardon.| Merci| pour| la question","3endek_SSe77, sme7_liya. choukran 3la ssou2al! || Tu as raison,| pardon.| Merci| pour| la question"),'suite'),("lmoudda salat. bslama! || Le temps| est écoulé.| Au revoir !",'fin-froid')],None),
+ ('fache',"ma_3endou_3ala9a? ana sme3tek sa3a kamla! || Pas de rapport ?| Moi,| je t’ai écouté|3,4 une heure entière !",[("3endek SSe77, sme7_liya. choukran 3la ssou2al! || Tu as|1 raison,| pardon.| Merci| pour| la question !".replace("3endek SSe77, sme7_liya. choukran 3la ssou2al! || Tu as|1 raison,| pardon.| Merci| pour| la question","3endek_SSe77, sme7_liya. choukran 3la ssou2al! || Tu as raison,| pardon.| Merci| pour| la question"),'suite'),("lwe9t sala. bslama! || Le temps| est écoulé.| Au revoir !",'fin-froid')],None),
  ('suite',"mezyan. w lmouhimm f atay, chnou houwa? || Bien.| Et| l’important,| dans| le thé,|5,6 c’est quoi ?",[("nnas lli kaycherbouh m3ak! || Les gens| qui| le boivent| avec toi !",'fin-ami'),("ma_3endich ljawab daba. ghadi n9elleb! || Je n’ai pas| la réponse| maintenant.| Je vais| chercher !",'fin-ami')],None),
- ('fin-ami',"hada houwa ljawab! aji, atay 3liya. ||1 Voilà|2 la réponse !|3 Viens,|4 le thé|5 est pour moi.",[],('reussie',"Le monsieur décroise les bras. C’est le marchand de thé du village, et il a encore douze questions.")),
- ('fin-froid',"3erD bla as2ila, b7al atay bla nne3na3. || Un exposé| sans| questions,| c’est comme| un thé| sans| menthe.",[],('maladroite',"Il remet son chapeau et sort. La prochaine fois, remercie d’abord : cela te laisse le temps de réfléchir."))])
+ ('fin-ami',"hada houwa ljawab! aji, atay 3liya. ||1 Voilà|2 la réponse !|3 Viens,|4,5 c’est moi qui offre le thé.",[],('reussie',"Le monsieur décroise les bras. C’est le marchand de thé du village, et il a encore douze questions.")),
+ ('fin-froid',"3erD bla as2ila, b7al atay bla ne3na3. || Un exposé| sans| questions,| c’est comme| un thé| sans| menthe.",[],('maladroite',"Il remet son chapeau et sort. La prochaine fois, remercie d’abord : cela te laisse le temps de réfléchir."))])
 u.unite([('Sara',"fait son premier exposé en darija"),('Hammou',"assistant improvisé"),('Brahim',"premier rang, pose les questions"),('L’Hajja',"cherche son pain")],"Parler devant les autres",
  "À l’école, au travail ou dans une association, un exposé mélange souvent les langues : des mots d’arabe standard pour le plan, des mots français pour l’écran, et la darija pour tout le reste. Personne n’attend un discours parfait. Commence par saluer, dis ton nom et ton sujet, regarde les gens, et parle plus lentement que d’habitude. Si un mot te manque, montre l’image. Et si quelqu’un dans la salle commente à voix haute, ce n’est pas forcément une interruption : souvent, c’est qu’il t’écoute.")

@@ -498,53 +498,40 @@
         },
         {
           "phrase": {
-            "arabe": "المدّة سالات. بسلامة!",
-            "latin": "lmoudda salat. bslama!",
+            "arabe": "الوقت سالا. بسلامة!",
+            "latin": "lwe9t sala. bslama!",
             "francais": "Le temps est écoulé. Au revoir !",
             "audio": null,
             "segments": [
               {
-                "arabe": "المدّة",
-                "latin": "lmoudda",
-                "mot_id": "a2-33-mouda",
+                "arabe": "الوقت",
+                "latin": "lwe9t",
+                "mot_id": "a1-12-we9t",
                 "nature": "nom",
                 "parties": [
                   {
                     "arabe": "ال",
                     "latin": "l",
-                    "nature": "article",
                     "role": "article"
                   },
                   {
-                    "arabe": "مدّة",
-                    "latin": "moudda",
+                    "arabe": "وقت",
+                    "latin": "we9t",
                     "role": "radical"
                   }
                 ],
-                "glose": "la durée",
+                "glose": "le temps",
                 "francais_indices": [
                   0,
                   1
                 ]
               },
               {
-                "arabe": "سالات",
-                "latin": "salat",
+                "arabe": "سالا",
+                "latin": "sala",
                 "mot_id": "a1-06-sala",
                 "nature": "verbe",
-                "parties": [
-                  {
-                    "arabe": "سالا",
-                    "latin": "sala",
-                    "role": "radical"
-                  },
-                  {
-                    "arabe": "ت",
-                    "latin": "t",
-                    "role": "suffixe"
-                  }
-                ],
-                "glose": "elle est finie",
+                "glose": "il a fini",
                 "francais_indices": [
                   2,
                   3
@@ -862,7 +849,7 @@
       "replique": {
         "arabe": "هادا هو الجواب! أجي، أتاي عليا.",
         "latin": "hada houwa ljawab! aji, atay 3liya.",
-        "francais": "Voilà la réponse ! Viens, le thé est pour moi.",
+        "francais": "Voilà la réponse ! Viens, c’est moi qui offre le thé.",
         "audio": null,
         "segments": [
           {
@@ -932,7 +919,12 @@
             "glose": "thé",
             "francais_indices": [
               4,
-              5
+              5,
+              6,
+              7,
+              8,
+              9,
+              10
             ]
           },
           {
@@ -955,9 +947,13 @@
             ],
             "glose": "sur moi ; ici : me",
             "francais_indices": [
+              4,
+              5,
               6,
               7,
-              8
+              8,
+              9,
+              10
             ]
           }
         ]
@@ -972,8 +968,8 @@
       "id": "fin-froid",
       "personnage": "Le monsieur",
       "replique": {
-        "arabe": "عرض بلا أسئلة، بحال أتاي بلا النعناع.",
-        "latin": "3erD bla as2ila, b7al atay bla nne3na3.",
+        "arabe": "عرض بلا أسئلة، بحال أتاي بلا نعناع.",
+        "latin": "3erD bla as2ila, b7al atay bla ne3na3.",
         "francais": "Un exposé sans questions, c’est comme un thé sans menthe.",
         "audio": null,
         "segments": [
@@ -1042,23 +1038,11 @@
             ]
           },
           {
-            "arabe": "النعناع",
-            "latin": "nne3na3",
+            "arabe": "نعناع",
+            "latin": "ne3na3",
             "mot_id": "a1-03-ne3na3",
             "nature": "nom",
-            "parties": [
-              {
-                "arabe": "ال",
-                "latin": "n",
-                "role": "article"
-              },
-              {
-                "arabe": "نعناع",
-                "latin": "ne3na3",
-                "role": "radical"
-              }
-            ],
-            "glose": "la menthe",
+            "glose": "menthe",
             "francais_indices": [
               10
             ]

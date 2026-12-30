@@ -19,7 +19,7 @@ n3ebber ; نعبّر ; verbe ; kay3ebber ; - ; m’exprimer, avec « je »
 kay3ebber ; كيعبّر ; verbe ; kay3ebber ; - ; il s’exprime, il exprime
 kan3ebber ; كنعبّر ; verbe ; kay3ebber ; - ; je m’exprime, j’exprime
 kay3ebbrou ; كيعبّرو ; verbe ; kay3ebber ; - ; ils expriment
-l3ekss ; العكس ; nom ; l3ekss ; l.ال.a+3ekss.عكس.r ; le contraire
+l3eks ; العكس ; nom ; l3eks ; l.ال.a+3eks.عكس.r ; le contraire
 mt2ekked ; متأكّد ; adjectif ; mt2ekked ; - ; sûr, certain
 mt2ekkda ; متأكّدة ; adjectif ; mt2ekked ; - ; sûre, certaine
 chnou_bghiti_tgoul ; شنو بغيتي تڭول ; expression ; chnou-bghiti-tgoul ; - ; ce que tu veux dire
@@ -43,12 +43,11 @@ dwa ; دوا ; verbe ; b1-61-dwa ; - ; il a parlé
 lgarSoun ; الڭارصون ; nom ; - ; l.ال.a+garSoun.ڭارصون.r ; le garçon de café
 nse55en ; نسخّن ; verbe ; - ; - ; chauffer, avec « je »
 nwSefha ; نوصفها ; verbe ; wsef ; nwSef.نوصف.r+ha.ها.o ; la décrire, avec « je »
-tte3leb ; التعلب ; nom ; - ; t.ال.a+te3leb.تعلب.r ; le renard
+te3leb ; تعلب ; nom ; - ; - ; un renard
 katsta3melha ; كتستعملها ; verbe ; b1-46-kayttsta3mel ; katsta3mel.كتستعمل.r+ha.ها.o ; tu l’utilises
-7elm ; حلم ; nom ; a2-26-7oulm ; - ; un rêve
-7re9tha ; حرقتها ; verbe ; b1-57-7re9 ; 7re9t.حرقت.r+ha.ها.o ; je l’ai brûlée
+7re9tou ; حرقتو ; verbe ; b1-57-7re9 ; 7re9t.حرقت.r+ou.و.o ; je l’ai brûlé
 Trifat ; طريفات ; nom ; - ; - ; des petits morceaux
-chou5S ; شخص ; nom ; - ; - ; personne, individu
+cha5S ; شخص ; nom ; - ; - ; personne, individu
 ghay3awnouni ; غيعاونوني ; verbe ; a2-25-3awen ; gha.غ.p+y3awnou.يعاونو.r+ni.ني.o ; ils vont m’aider
 ghaybdaw ; غيبداو ; verbe ; a1-12-kanbda ; gha.غ.p+ybdaw.يبداو.r ; ils vont commencer
 lbnat ; البنات ; nom ; a1-02-bent ; l.ال.a+bnat.بنات.r ; les filles
@@ -57,6 +56,14 @@ nerbe7 ; نربح ; verbe ; - ; - ; gagner, avec « je »
 nermi ; نرمي ; verbe ; - ; - ; jeter, avec « je »
 sswaye3 ; السوايع ; nom ; a1-06-sa3a ; s.ال.a+swaye3.سوايع.r ; les heures
 yjerrouh ; يجرّوه ; verbe ; - ; yjerrou.يجرّو.r+h.ه.o ; le tirer, avec « ils »
+annahou ; أنّه ; connecteur ; - ; - ; que c’est
+lfaransiya ; الفرنسية ; nom ; - ; l.ال.a+faransiya.فرنسية.r ; le français
+bel3eks ; بالعكس ; expression ; b1-39-bel3eks ; - ; au contraire
+haki ; هاكي ; expression ; - ; - ; tiens, à une femme
+ma_mt2ekkdach ; ما متأكّداش ; adjectif ; mt2ekked ; - ; pas sûre
+3a9li ; عقلي ; nom ; - ; - ; mon esprit, ma tête
+w7elt ; وحلت ; verbe ; w7el ; - ; je suis coincé, bloqué
+w7elti ; وحلتي ; verbe ; w7el ; - ; tu es coincé, bloqué
 kayt7ell ; كيتحلّ ; verbe ; a1-07-7ell ; - ; il s’ouvre
 fiha ; فيها ; preposition ; a2-22-fih ; - ; dedans ; ici : elle a
 bghat ; بغات ; verbe ; a1-03-bgha ; - ; elle veut
@@ -66,7 +73,7 @@ u.verbe('wsef','wSef','وصف',['décrire'],('a1-16-bilan',1,1),([('wSel','wSef'
  "wSef lina ddar dyalek. || Décris-nous|1 -|3 ta|2 maison.".replace("|| Décris-nous|1 -","||0,1 Décris-nous"),
  "wSeft lih TTri9. || Je lui ai décrit|2 la route.".replace("|| Je lui ai décrit","||0,1 Je lui ai décrit"),
  "wach t9der twSef lmouchkil? || Est-ce que| tu peux| décrire| le problème ?",
- "ma_weSfatch jjellaba mezyan. || Elle n’a pas décrit|2 bien|1 la djellaba.",
+ "ma_weSfatch jjellaba mezyan. ||0,2 Elle n’a pas bien décrit|1 la djellaba.",
  "lguide kaywSef l9eSba. || Le guide| décrit| la casbah.".replace("lguide","l3essas").replace("Le guide","Le gardien"),
  "ghadi nwSef lik wa7ed lblaSa. ||0 Je vais|1 décrire|2 pour toi|3,4 un endroit.",
  "wSefti cheffar l lboulis? || Tu as décrit| le voleur| à| la police ?".replace("cheffar l","chcheffar l"),

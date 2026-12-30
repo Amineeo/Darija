@@ -3,17 +3,41 @@
   "titre": "Le traducteur",
   "phrases": [
     {
-      "arabe": "مترجم خدّام مع واحد المدير. نهار الاجتماع، المدير دوا عشرة د دقايق.",
-      "latin": "mouterjim 5eddam m3a wa7ed lmoudir. nhar ljtima3, lmoudir dwa 3echra d d9aye9.",
+      "arabe": "واحد المترجم خدّام مع واحد المدير. نهار الاجتماع، المدير دوا عشرة د دقايق.",
+      "latin": "wa7ed lmouterjim 5eddam m3a wa7ed lmoudir. nhar ljtima3, lmoudir dwa 3echra d d9aye9.",
       "francais": "Un traducteur travaille pour un directeur. Le jour de la réunion, le directeur a parlé dix minutes.",
       "audio": null,
       "segments": [
         {
-          "arabe": "مترجم",
-          "latin": "mouterjim",
+          "arabe": "واحد",
+          "latin": "wa7ed",
+          "mot_id": "a1-14-wa7ed",
+          "nature": "nombre",
+          "glose": "un",
+          "francais_indices": [
+            0,
+            1
+          ]
+        },
+        {
+          "arabe": "المترجم",
+          "latin": "lmouterjim",
           "mot_id": "b2-88-mouterjim",
           "nature": "nom",
-          "glose": "un traducteur, un interprète",
+          "parties": [
+            {
+              "latin": "l",
+              "arabe": "ال",
+              "role": "article",
+              "nature": "article"
+            },
+            {
+              "latin": "mouterjim",
+              "arabe": "مترجم",
+              "role": "radical"
+            }
+          ],
+          "glose": "le traducteur, l’interprète",
           "francais_indices": [
             0,
             1
@@ -444,7 +468,7 @@
     {
       "arabe": "واحد الراجل ڭال: « واش نتا متأكّد؟ هو دوا بزاف! »",
       "latin": "wa7ed rrajel gal: « wach nta mt2ekked? houwa dwa bezzaf! »",
-      "francais": "Un homme a dit : « Est-ce que tu es sûr ? Il a parlé beaucoup ! »",
+      "francais": "Un homme a dit : « Est-ce que tu es sûr ? Il a beaucoup parlé ! »",
       "audio": null,
       "segments": [
         {
@@ -542,7 +566,8 @@
           "glose": "il a parlé",
           "francais_indices": [
             10,
-            11
+            11,
+            12
           ]
         },
         {
@@ -552,6 +577,8 @@
           "nature": "adverbe",
           "glose": "beaucoup, très",
           "francais_indices": [
+            10,
+            11,
             12
           ]
         }

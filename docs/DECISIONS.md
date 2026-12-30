@@ -873,6 +873,18 @@ Plan accepté par l'utilisateur le 27 décembre 2026.
 | Habitudes présentées avec `ghaliban`, `be3D lmerrat` | des tendances, pas des lois |
 | Écoute 962 écartée ; 758 et 1160 écrites `s7abni`, `kays7abni` | le texte suit ce que l'on entend |
 
+## Unités B2 87 et 88
+
+| Décision | Raison |
+|---|---|
+| `la7eD` et `moula7aDa` écrits avec ظ | graphie de la source, même son `D` |
+| `kalima` (discours) signalée comme mot soigné, de même que `mouhtamm`, `kantsa2el`, `ktichaf` | mots d'école et de médias, avec leur équivalent de tous les jours quand il existe |
+| `jaweb 3la` une question, mais `njawbek` une personne | les deux emplois sont dans la source |
+| `ma 3endou 3ala9a` sans -ch, avec une note | -ch peut tomber ici, pas devant un nom défini |
+| `l3eks` = le contraire ; « au contraire ! » se dit `bel3eks`, déjà enseigné | seule forme de la source pour ce sens |
+| « C'est ce que je veux dire » : `hadchi lli bghit ngoul` | `hada houwa chnou…` calque le français |
+| Une casserole : `kasrouna` | forme de la source, sans le `o` interdit |
+
 ## « Mon cahier » par unité
 
 | Décision | Raison |
