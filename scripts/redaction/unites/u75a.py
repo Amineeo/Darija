@@ -3,6 +3,25 @@ from comp import *
 u=Unite('b2-75-cinema',('b2-75',)); u.theme='culture'
 N=u.nom
 u.defs('''
+l3ibat ; لعيبات ; nom ; - ; - ; des petits jouets
+tchehhit ; تشهّيت ; verbe ; - ; tchehhi.تشهّي.r+t.ت.s ; j’ai envie
+ssoum3a ; السمعة ; nom ; b2-64-soum3a ; - ; la réputation
+tt7essen ; تتحسّن ; verbe ; b1-55-t7essen ; t.ت.a+t7essen.تحسّن.r ; s’améliorer, avec « elle »
+kan3elmek ; كنعلمك ; verbe ; - ; kan3elm.كنعلم.r+ek.ك.o ; je te préviens
+moul_lbikala ; مول البيكالا ; expression ; - ; - ; l’homme au vélo
+majal ; مجال ; nom ; b1-44-majal ; - ; un domaine
+mousta9balna ; مستقبلنا ; nom ; - ; - ; notre avenir
+ntab3ou ; نتابعو ; verbe ; - ; ntab3.نتابع.r+ou.و.s ; continuer, suivre, avec « nous »
+l5outouwat ; الخطوات ; nom ; - ; - ; les pas
+5elliwna ; خلّيونا ; verbe ; a1-14-5elli ; 5elliw.خلّيو.r+na.نا.o ; laissez-nous
+n7arbou ; نحاربو ; verbe ; - ; n7arb.نحارب.r+ou.و.s ; combattre, avec « nous »
+lmezyana ; المزيانة ; adjectif ; a1-01-mezyan ; - ; bonne
+ndaf3ou ; ندافعو ; verbe ; - ; ndaf3.ندافع.r+ou.و.s ; défendre, avec « nous »
+7ou9ou9 ; حقوق ; nom ; b2-68-7ou9ou9 ; - ; des droits
+ma_9addinch ; ما قادرينش ; adjectif ; - ; - ; qui n’ont pas les moyens
+lblayS ; البلايص ; nom ; a1-05-blasa ; - ; les endroits
+chchitat ; الشيتات ; nom ; - ; - ; les brosses
+Sed9ou ; صدقو ; verbe ; b2-73-sde9 ; Sed9.صدق.r+ou.و.s ; ils se sont révélés
 moumettil ; ممثّل ; nom ; moumettil ; - ; un acteur
 lmoumettil ; الممثّل ; nom ; moumettil ; - ; l’acteur
 moumettila ; ممثّلة ; nom ; moumettil ; - ; une actrice
@@ -18,13 +37,13 @@ najm ; نجم ; nom ; najm ; - ; une star
 nnajm ; النجم ; nom ; najm ; - ; la star
 sinima2i ; سينمائي ; adjectif ; - ; - ; de cinéma
 film_wata2i9i ; فيلم وثائقي ; expression ; wata2i9i ; - ; un documentaire
-rromansiya ; الرومانسية ; adjectif ; rromansi ; - ; romantiques
+rroumansiya ; الرومانسية ; adjectif ; rromansi ; - ; romantiques
 stoudyou ; ستوديو ; nom ; stoudyou ; - ; un studio
 sstoudyou ; الستوديو ; nom ; stoudyou ; - ; le studio
 dikour ; ديكور ; nom ; dikour ; - ; un décor
 ddikour ; الديكور ; nom ; dikour ; - ; le décor
-kombars ; كومبارس ; nom ; kombars ; - ; un figurant
-lkombars ; الكومبارس ; nom ; kombars ; - ; le figurant
+koumbars ; كومبارس ; nom ; kombars ; - ; un figurant
+lkoumbars ; الكومبارس ; nom ; kombars ; - ; le figurant
 ttSwir ; التصوير ; nom ; tswir ; - ; le tournage
 7re9ti_liya_lfilm ; حرقتي ليّا الفيلم ; expression ; 7re9-lfilm ; - ; tu m’as gâché la fin du film
 ma_t7re9ch_liya_lfilm ; ما تحرقش ليّا الفيلم ; expression ; 7re9-lfilm ; - ; ne me raconte pas la fin du film
@@ -45,7 +64,7 @@ mou2ettira ; مؤثّرة ; adjectif ; mou2ettir ; - ; émouvante
 ddewr_llewwel ; الدور اللوّل ; expression ; dewr-llewwel ; - ; le premier rôle
 baTal ; بطل ; nom ; a2-31-batal ; - ; un héros
 lbaTal ; البطل ; nom ; a2-31-batal ; - ; le héros
-romansi ; رومانسي ; adjectif ; rromansi ; - ; romantique
+roumansi ; رومانسي ; adjectif ; rromansi ; - ; romantique
 hicham ; هشام ; nom ; - ; - ; Hicham
 zineb ; زينب ; nom ; - ; - ; Zineb
 warzazat ; ورزازات ; nom ; - ; - ; Ouarzazate
@@ -90,7 +109,7 @@ ysta7el ; يستاهل ; verbe ; - ; - ; il mérite
 ma_ysta7elch ; ما يستاهلش ; verbe ; - ; - ; il ne mérite pas
 ghatn3es ; غاتنعس ; verbe ; a1-09-n3es ; - ; tu vas dormir
 ma_kaybghinich ; ما كيبغينيش ; verbe ; a1-03-bgha ; - ; il ne m’aime pas
-9etlou ; قتلو ; verbe ; - ; 9tel.قتل.r+ou.و.o ; il l’a tué
+9etlou ; قتلو ; verbe ; - ; 9etl.قتل.r+ou.و.o ; il l’a tué
 5le3tini ; خلعتيني ; verbe ; b2-73-5le3 ; 5le3ti.خلعتي.r+ni.ني.o ; tu m’as fait peur
 tadakir ; تذاكر ; nom ; - ; - ; des billets
 lghabi ; الغبي ; adjectif ; - ; - ; stupide
@@ -109,7 +128,7 @@ u.verbe('mettel','mettel','مثّل',['jouer la comédie, jouer (dans un film)']
  "adam mettel f film. || Adam| a joué| dans| un film.",
  "kanmettel f lmasra7. || Je joue| au| théâtre.",
  "wach mettelti m3a tilila? || Est-ce que| tu as joué| avec| Tilila ?",
- "ma_kanmettelch, ana ghir kombars. || Je ne joue pas la comédie,| moi,| je suis seulement| figurant.",
+ "ma_kanmettelch, ana ghir koumbars. || Je ne joue pas la comédie,| moi,| je suis seulement| figurant.",
  "tilila mettlat ddewr_llewwel. || Tilila| a joué| le premier rôle.",
  "ghadi_nmettel f film jdid. || Je vais jouer| dans| un film| nouveau.".replace("| un film| nouveau","|3 un nouveau |2film"),
  "lmoumettilin mettlou mezyan. || Les acteurs| ont joué| bien.".replace("| ont joué| bien","|1,2 ont bien joué")])

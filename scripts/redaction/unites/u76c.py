@@ -17,8 +17,8 @@ F('plus-que-parfait',["Pour dire « était déjà parti » : kan, puis le verbe 
  "jedda kanet kebbat atay melli d5elna. || Grand-mère|1,2 avait servi| le thé| quand| nous sommes entrés."],
  "melli jit, kan kaymchi. || Quand| je suis arrivé,|2,3 il était parti.","kan kaymchi veut dire « il allait ». « Il était parti » : kan mcha.",
  "Quand l’ordre est clair, le passé simple suffit : mcha 9bel ma nji. kan sert surtout quand on revient en arrière dans le récit.",[
- ('conjugaison',"kan n mchaw","kan suit la personne : kanou mchaw."),
- ('conjugaison',"kount kannsa, pour « j’avais oublié »","Pas de présent : kount nsit."),
+ ('temps',"kan n mchaw","kan suit la personne : kanou mchaw."),
+ ('temps',"kount kannsa, pour « j’avais oublié »","Pas de présent : kount nsit."),
  ('ordre',"mcha kan","kan vient d’abord : kan mcha.")])
 F('chaine-parente',["Pour nommer un parent éloigné, on enchaîne les noms : weld 5alti, « le fils de ma tante », mon cousin.","Seul le dernier mot porte le possessif : bent weld 3emmi, « la fille du fils de mon oncle ».","Pas d’article ni de dyal au milieu : mrat 5ouya, « la femme de mon frère »."],
  "hadi bent weld 3emmi. || C’est| la fille| du fils| de mon oncle.".replace("| la fille| du fils| de mon oncle","| la fille du| fils de| mon oncle"),
@@ -37,7 +37,7 @@ F('chaine-parente',["Pour nommer un parent éloigné, on enchaîne les noms : we
  "ana weld weld l7sen. || Je suis| le fils du| fils de| Lahcen."],
  "hadi lbent dyal lweld 3emmi. || C’est| la fille| de| le fils de| mon oncle.".replace("| de| le fils de| mon oncle","|2,3 du fils de|4 mon oncle"),"Pas d’article ni de dyal : bent weld 3emmi.",
  "Avec un ami ou un prénom étranger, dyal est possible : lbent dyal Sa7bi. Dans la famille, on enchaîne.",[
- ('article',"lweld 5alti","Pas d’article sur le premier nom : weld 5alti."),
+ ('ordre',"lweld 5alti","Pas d’article sur le premier nom : weld 5alti."),
  ('accord',"weldi 5alti","Le possessif va à la fin : weld 5alti."),
  ('vocabulaire',"5ali pour tous les oncles","Frère de la mère : 5ali. Frère du père : 3emmi.")])
 F('ecart-age',["Pour comparer deux âges : kber men, « plus âgé que » ; Sgher men, « plus jeune que ».","L’écart vient après b : kber menni b 3amayn, « plus âgé que moi de deux ans ».","Le même âge : f nefs l3mer. L’aîné : lkbir ; le petit dernier : lmazouzi."],
@@ -57,7 +57,7 @@ F('ecart-age',["Pour comparer deux âges : kber men, « plus âgé que » ; Sghe
  "jjmel kber men 7fidi! || Le chameau| est plus âgé| que| mon petit-fils !"],
  "5ouya kber menni 3la 3amayn. || Mon frère| est plus âgé| que moi| de| deux ans.","L’écart vient avec b : kber menni b 3amayn.",
  "kber 3liya veut dire « il est trop grand pour moi », pour un vêtement. Pour l’âge, garde men.",[
- ('preposition',"kber 3liya b 3amayn","Pour comparer : men, donc menni."),
+ ('vocabulaire',"kber 3liya b 3amayn","Pour comparer : men, donc menni."),
  ('vocabulaire',"kbir menni","« Plus âgé » : kber. kbir veut dire « grand, âgé »."),
  ('accord',"kbera menni, pour « elle »","kber ne change pas : 5ti kber menni.")])
 

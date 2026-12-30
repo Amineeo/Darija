@@ -1,0 +1,1594 @@
+{
+  "id": "b2-76-situation",
+  "titre": "Tu es de quelle famille ?",
+  "mission": "À un mariage près de Ouarzazate, lalla Fetna, quatre-vingts ans, te fait asseoir près d’elle. Elle est sûre de te connaître. Réponds-lui, et parle-lui des tiens.",
+  "depart": "debut",
+  "noeuds": [
+    {
+      "id": "debut",
+      "personnage": "Lalla Fetna",
+      "replique": {
+        "arabe": "سلام! من إينا عائلة نتا؟",
+        "latin": "salam! men ina 3a2ila nta?",
+        "francais": "Bonjour ! De quelle famille es-tu ?",
+        "audio": null,
+        "segments": [
+          {
+            "arabe": "سلام",
+            "latin": "salam",
+            "mot_id": "a1-01-salam",
+            "nature": "expression",
+            "glose": "salut",
+            "francais_indices": [
+              0
+            ]
+          },
+          {
+            "arabe": "من",
+            "latin": "men",
+            "mot_id": "a1-01-men",
+            "nature": "preposition",
+            "glose": "de",
+            "francais_indices": [
+              1,
+              2
+            ]
+          },
+          {
+            "arabe": "إينا",
+            "latin": "ina",
+            "mot_id": "a1-15-ina",
+            "nature": "interrogatif",
+            "glose": "quel, quelle",
+            "francais_indices": [
+              1,
+              2
+            ]
+          },
+          {
+            "arabe": "عائلة",
+            "latin": "3a2ila",
+            "mot_id": "a1-02-3a2ila",
+            "nature": "nom",
+            "glose": "une famille",
+            "francais_indices": [
+              3
+            ]
+          },
+          {
+            "arabe": "نتا",
+            "latin": "nta",
+            "mot_id": "a1-01-nta",
+            "nature": "pronom",
+            "glose": "toi, à un homme",
+            "francais_indices": [
+              4
+            ]
+          }
+        ]
+      },
+      "choix": [
+        {
+          "phrase": {
+            "arabe": "أنا صاحب خو العريس.",
+            "latin": "ana Sa7eb 5ou l3ris.",
+            "francais": "Je suis un ami du frère du marié.",
+            "audio": null,
+            "segments": [
+              {
+                "arabe": "أنا",
+                "latin": "ana",
+                "mot_id": "a1-01-ana",
+                "nature": "pronom",
+                "glose": "moi, je",
+                "francais_indices": [
+                  0,
+                  1
+                ]
+              },
+              {
+                "arabe": "صاحب",
+                "latin": "Sa7eb",
+                "mot_id": "a1-01-sa7eb",
+                "nature": "nom",
+                "glose": "ami",
+                "francais_indices": [
+                  2,
+                  3,
+                  4
+                ]
+              },
+              {
+                "arabe": "خو",
+                "latin": "5ou",
+                "mot_id": "a1-02-5ouya",
+                "nature": "nom",
+                "glose": "le frère de",
+                "francais_indices": [
+                  5,
+                  6
+                ]
+              },
+              {
+                "arabe": "العريس",
+                "latin": "l3ris",
+                "mot_id": "a2-25-3ris",
+                "nature": "nom",
+                "parties": [
+                  {
+                    "arabe": "ال",
+                    "latin": "l",
+                    "nature": "article",
+                    "role": "article"
+                  },
+                  {
+                    "arabe": "عريس",
+                    "latin": "3ris",
+                    "role": "radical"
+                  }
+                ],
+                "glose": "le marié",
+                "francais_indices": [
+                  7
+                ]
+              }
+            ]
+          },
+          "suivant": "ressemble"
+        },
+        {
+          "phrase": {
+            "arabe": "جيت غير ناكل.",
+            "latin": "jit ghir nakoul.",
+            "francais": "Je suis venu seulement manger.",
+            "audio": null,
+            "segments": [
+              {
+                "arabe": "جيت",
+                "latin": "jit",
+                "mot_id": "a1-05-ja",
+                "nature": "verbe",
+                "parties": [
+                  {
+                    "arabe": "جي",
+                    "latin": "ji",
+                    "role": "radical"
+                  },
+                  {
+                    "arabe": "ت",
+                    "latin": "t",
+                    "role": "suffixe"
+                  }
+                ],
+                "glose": "je suis venu",
+                "francais_indices": [
+                  0,
+                  1,
+                  2
+                ]
+              },
+              {
+                "arabe": "غير",
+                "latin": "ghir",
+                "mot_id": "a1-04-ghir",
+                "nature": "adverbe",
+                "glose": "seulement",
+                "francais_indices": [
+                  3
+                ]
+              },
+              {
+                "arabe": "ناكل",
+                "latin": "nakoul",
+                "mot_id": "a1-04-kla",
+                "nature": "verbe",
+                "parties": [
+                  {
+                    "arabe": "ن",
+                    "latin": "n",
+                    "role": "prefixe"
+                  },
+                  {
+                    "arabe": "اكل",
+                    "latin": "akoul",
+                    "role": "radical"
+                  }
+                ],
+                "glose": "manger, avec « je »",
+                "francais_indices": [
+                  4
+                ]
+              }
+            ]
+          },
+          "suivant": "mange"
+        }
+      ],
+      "fin": null
+    },
+    {
+      "id": "mange",
+      "personnage": "Lalla Fetna",
+      "replique": {
+        "arabe": "حتى أنا! ڭلس حدايا. شكون كتشبه ف العائلة؟",
+        "latin": "7tta ana! gles 7daya. chkoun katchbeh f l3a2ila?",
+        "francais": "Moi aussi ! Assieds-toi à côté de moi. À qui ressembles-tu dans la famille ?",
+        "audio": null,
+        "segments": [
+          {
+            "arabe": "حتى",
+            "latin": "7tta",
+            "mot_id": "a1-03-7tta",
+            "nature": "adverbe",
+            "glose": "aussi",
+            "francais_indices": [
+              0,
+              1
+            ]
+          },
+          {
+            "arabe": "أنا",
+            "latin": "ana",
+            "mot_id": "a1-01-ana",
+            "nature": "pronom",
+            "glose": "moi, je",
+            "francais_indices": [
+              0,
+              1
+            ]
+          },
+          {
+            "arabe": "ڭلس",
+            "latin": "gles",
+            "mot_id": "a2-18-gles",
+            "nature": "verbe",
+            "parties": [
+              {
+                "arabe": "ڭلس",
+                "latin": "gles",
+                "role": "radical"
+              }
+            ],
+            "glose": "s’asseoir, ordre",
+            "francais_indices": [
+              2
+            ]
+          },
+          {
+            "arabe": "حدايا",
+            "latin": "7daya",
+            "mot_id": "a2-22-7daya",
+            "nature": "preposition",
+            "parties": [
+              {
+                "arabe": "حدا",
+                "latin": "7da",
+                "nature": "preposition",
+                "role": "radical"
+              },
+              {
+                "arabe": "يا",
+                "latin": "ya",
+                "nature": "pronom",
+                "role": "pronom"
+              }
+            ],
+            "glose": "à côté de moi",
+            "francais_indices": [
+              3,
+              4,
+              5,
+              6
+            ]
+          },
+          {
+            "arabe": "شكون",
+            "latin": "chkoun",
+            "mot_id": "a1-01-chkoun",
+            "nature": "interrogatif",
+            "glose": "qui",
+            "francais_indices": [
+              7,
+              8
+            ]
+          },
+          {
+            "arabe": "كتشبه",
+            "latin": "katchbeh",
+            "mot_id": "b1-58-chbeh",
+            "nature": "verbe",
+            "glose": "elle ressemble",
+            "francais_indices": [
+              9
+            ]
+          },
+          {
+            "arabe": "ف",
+            "latin": "f",
+            "mot_id": "a1-01-f",
+            "nature": "preposition",
+            "glose": "dans",
+            "francais_indices": [
+              10
+            ]
+          },
+          {
+            "arabe": "العائلة",
+            "latin": "l3a2ila",
+            "mot_id": "a1-02-3a2ila",
+            "nature": "nom",
+            "parties": [
+              {
+                "arabe": "ال",
+                "latin": "l",
+                "role": "article"
+              },
+              {
+                "arabe": "عائلة",
+                "latin": "3a2ila",
+                "role": "radical"
+              }
+            ],
+            "glose": "la famille",
+            "francais_indices": [
+              11,
+              12
+            ]
+          }
+        ]
+      },
+      "choix": [
+        {
+          "phrase": {
+            "arabe": "كنشبه جدي.",
+            "latin": "kanchbeh jeddi.",
+            "francais": "Je ressemble à mon grand-père.",
+            "audio": null,
+            "segments": [
+              {
+                "arabe": "كنشبه",
+                "latin": "kanchbeh",
+                "mot_id": "b1-58-chbeh",
+                "nature": "verbe",
+                "glose": "je ressemble",
+                "francais_indices": [
+                  0,
+                  1,
+                  2
+                ]
+              },
+              {
+                "arabe": "جدي",
+                "latin": "jeddi",
+                "mot_id": "a1-02-jeddi",
+                "nature": "nom",
+                "parties": [
+                  {
+                    "arabe": "جد",
+                    "latin": "jedd",
+                    "role": "radical"
+                  },
+                  {
+                    "arabe": "ي",
+                    "latin": "i",
+                    "nature": "pronom",
+                    "role": "pronom"
+                  }
+                ],
+                "glose": "mon grand-père",
+                "francais_indices": [
+                  3,
+                  4
+                ]
+              }
+            ]
+          },
+          "suivant": "grandpere"
+        },
+        {
+          "phrase": {
+            "arabe": "ما عرفتش.",
+            "latin": "ma 3reftch.",
+            "francais": "Je ne sais pas.",
+            "audio": "a1-10/ecoute-3.mp3",
+            "segments": [
+              {
+                "arabe": "ما عرفتش",
+                "latin": "ma 3reftch",
+                "mot_id": "a1-10-3ref",
+                "nature": "verbe",
+                "glose": "je ne sais pas, je ne connais pas",
+                "francais_indices": [
+                  0,
+                  1,
+                  2,
+                  3
+                ]
+              }
+            ]
+          },
+          "suivant": "froid"
+        }
+      ],
+      "fin": null
+    },
+    {
+      "id": "ressemble",
+      "personnage": "Lalla Fetna",
+      "replique": {
+        "arabe": "مزيان! كتشبه ولد بنت خالتي!",
+        "latin": "mezyan! katchbeh weld bent 5alti!",
+        "francais": "Très bien ! Tu ressembles au fils de la fille de ma tante !",
+        "audio": null,
+        "segments": [
+          {
+            "arabe": "مزيان",
+            "latin": "mezyan",
+            "mot_id": "a1-01-mezyan",
+            "nature": "adverbe",
+            "glose": "bien",
+            "francais_indices": [
+              0,
+              1
+            ]
+          },
+          {
+            "arabe": "كتشبه",
+            "latin": "katchbeh",
+            "mot_id": "b1-58-chbeh",
+            "nature": "verbe",
+            "glose": "tu ressembles à",
+            "francais_indices": [
+              2,
+              3
+            ]
+          },
+          {
+            "arabe": "ولد",
+            "latin": "weld",
+            "mot_id": "a1-02-weld",
+            "nature": "nom",
+            "glose": "le fils de",
+            "francais_indices": [
+              4,
+              5,
+              6
+            ]
+          },
+          {
+            "arabe": "بنت",
+            "latin": "bent",
+            "mot_id": "a1-02-bent",
+            "nature": "nom",
+            "glose": "la fille de",
+            "francais_indices": [
+              7,
+              8,
+              9
+            ]
+          },
+          {
+            "arabe": "خالتي",
+            "latin": "5alti",
+            "mot_id": "a1-02-5ali",
+            "nature": "nom",
+            "parties": [
+              {
+                "arabe": "خالت",
+                "latin": "5alt",
+                "role": "radical"
+              },
+              {
+                "arabe": "ي",
+                "latin": "i",
+                "nature": "pronom",
+                "role": "pronom"
+              }
+            ],
+            "glose": "ma tante, sœur de la mère",
+            "francais_indices": [
+              10,
+              11
+            ]
+          }
+        ]
+      },
+      "choix": [
+        {
+          "phrase": {
+            "arabe": "يمكن أ لالّة! جدي تزاد هنا.",
+            "latin": "yemken a lalla! jeddi tzad hna.",
+            "francais": "Peut-être, madame ! Mon grand-père est né ici.",
+            "audio": null,
+            "segments": [
+              {
+                "arabe": "يمكن",
+                "latin": "yemken",
+                "mot_id": "a1-13-yemken",
+                "nature": "adverbe",
+                "glose": "peut-être",
+                "francais_indices": [
+                  0
+                ]
+              },
+              {
+                "arabe": "أ",
+                "latin": "a",
+                "mot_id": null,
+                "nature": "expression",
+                "glose": "ô, pour appeler",
+                "francais_indices": [
+                  1
+                ]
+              },
+              {
+                "arabe": "لالّة",
+                "latin": "lalla",
+                "mot_id": "b2-69-lalla",
+                "nature": "nom",
+                "glose": "madame",
+                "francais_indices": [
+                  1
+                ]
+              },
+              {
+                "arabe": "جدي",
+                "latin": "jeddi",
+                "mot_id": "a1-02-jeddi",
+                "nature": "nom",
+                "parties": [
+                  {
+                    "arabe": "جد",
+                    "latin": "jedd",
+                    "role": "radical"
+                  },
+                  {
+                    "arabe": "ي",
+                    "latin": "i",
+                    "nature": "pronom",
+                    "role": "pronom"
+                  }
+                ],
+                "glose": "mon grand-père",
+                "francais_indices": [
+                  2,
+                  3
+                ]
+              },
+              {
+                "arabe": "تزاد",
+                "latin": "tzad",
+                "mot_id": null,
+                "nature": "verbe",
+                "glose": "il est né",
+                "francais_indices": [
+                  4,
+                  5
+                ]
+              },
+              {
+                "arabe": "هنا",
+                "latin": "hna",
+                "mot_id": "a1-01-hna",
+                "nature": "adverbe",
+                "glose": "ici",
+                "francais_indices": [
+                  6
+                ]
+              }
+            ]
+          },
+          "suivant": "grandpere"
+        },
+        {
+          "phrase": {
+            "arabe": "لا أ لالّة، عائلتي ماشي من هنا.",
+            "latin": "la a lalla, 3a2ilti machi men hna.",
+            "francais": "Non, madame, ma famille n’est pas d’ici.",
+            "audio": null,
+            "segments": [
+              {
+                "arabe": "لا",
+                "latin": "la",
+                "mot_id": null,
+                "nature": "adverbe",
+                "glose": "non",
+                "francais_indices": [
+                  0
+                ]
+              },
+              {
+                "arabe": "أ",
+                "latin": "a",
+                "mot_id": null,
+                "nature": "expression",
+                "glose": "ô, pour appeler",
+                "francais_indices": [
+                  1
+                ]
+              },
+              {
+                "arabe": "لالّة",
+                "latin": "lalla",
+                "mot_id": "b2-69-lalla",
+                "nature": "nom",
+                "glose": "madame",
+                "francais_indices": [
+                  1
+                ]
+              },
+              {
+                "arabe": "عائلتي",
+                "latin": "3a2ilti",
+                "mot_id": "a1-02-3a2ila",
+                "nature": "nom",
+                "parties": [
+                  {
+                    "arabe": "عائل",
+                    "latin": "3a2il",
+                    "role": "radical"
+                  },
+                  {
+                    "arabe": "ت",
+                    "latin": "t",
+                    "role": "suffixe"
+                  },
+                  {
+                    "arabe": "ي",
+                    "latin": "i",
+                    "nature": "pronom",
+                    "role": "pronom"
+                  }
+                ],
+                "glose": "ma famille",
+                "francais_indices": [
+                  2,
+                  3
+                ]
+              },
+              {
+                "arabe": "ماشي",
+                "latin": "machi",
+                "mot_id": "a1-01-machi",
+                "nature": "negation",
+                "glose": "ne… pas",
+                "francais_indices": [
+                  4,
+                  5,
+                  6
+                ]
+              },
+              {
+                "arabe": "من",
+                "latin": "men",
+                "mot_id": "a1-01-men",
+                "nature": "preposition",
+                "glose": "de",
+                "francais_indices": [
+                  7
+                ]
+              },
+              {
+                "arabe": "هنا",
+                "latin": "hna",
+                "mot_id": "a1-01-hna",
+                "nature": "adverbe",
+                "glose": "ici",
+                "francais_indices": [
+                  8
+                ]
+              }
+            ]
+          },
+          "suivant": "grandpere"
+        }
+      ],
+      "fin": null
+    },
+    {
+      "id": "froid",
+      "personnage": "Lalla Fetna",
+      "replique": {
+        "arabe": "ما عرفتيش؟ سوّل الوالدين ديالك!",
+        "latin": "ma 3reftich? sewwel lwalidin dyalek!",
+        "francais": "Tu ne sais pas ? Demande à tes parents !",
+        "audio": null,
+        "segments": [
+          {
+            "arabe": "ما عرفتيش",
+            "latin": "ma 3reftich",
+            "mot_id": "a1-10-3ref",
+            "nature": "verbe",
+            "glose": "tu n’as pas su",
+            "francais_indices": [
+              0,
+              1,
+              2,
+              3
+            ]
+          },
+          {
+            "arabe": "سوّل",
+            "latin": "sewwel",
+            "mot_id": "a1-10-sewwel",
+            "nature": "verbe",
+            "glose": "demande",
+            "francais_indices": [
+              4,
+              5
+            ]
+          },
+          {
+            "arabe": "الوالدين",
+            "latin": "lwalidin",
+            "mot_id": "b1-49-walidin",
+            "nature": "nom",
+            "parties": [
+              {
+                "arabe": "ال",
+                "latin": "l",
+                "nature": "article",
+                "role": "article"
+              },
+              {
+                "arabe": "والدين",
+                "latin": "walidin",
+                "role": "radical"
+              }
+            ],
+            "glose": "les parents",
+            "francais_indices": [
+              7
+            ]
+          },
+          {
+            "arabe": "ديالك",
+            "latin": "dyalek",
+            "mot_id": "a1-02-dyal",
+            "nature": "pronom",
+            "parties": [
+              {
+                "arabe": "ديال",
+                "latin": "dyal",
+                "role": "radical"
+              },
+              {
+                "arabe": "ك",
+                "latin": "ek",
+                "role": "pronom"
+              }
+            ],
+            "glose": "à toi : ton, ta",
+            "francais_indices": [
+              6
+            ]
+          }
+        ]
+      },
+      "choix": [
+        {
+          "phrase": {
+            "arabe": "عندك الصحّ! غادي نعيّط ل ماما.",
+            "latin": "3endek SSe7! ghadi n3eyyeT l mama.",
+            "francais": "Tu as raison ! Je vais appeler ma mère.",
+            "audio": null,
+            "segments": [
+              {
+                "arabe": "عندك",
+                "latin": "3endek",
+                "mot_id": "a1-02-3endi",
+                "nature": "expression",
+                "parties": [
+                  {
+                    "arabe": "عند",
+                    "latin": "3end",
+                    "role": "radical"
+                  },
+                  {
+                    "arabe": "ك",
+                    "latin": "ek",
+                    "role": "pronom"
+                  }
+                ],
+                "glose": "tu as",
+                "francais_indices": [
+                  0,
+                  1
+                ]
+              },
+              {
+                "arabe": "الصحّ",
+                "latin": "SSe7",
+                "mot_id": null,
+                "nature": "nom",
+                "glose": "la raison, le vrai",
+                "francais_indices": [
+                  2
+                ]
+              },
+              {
+                "arabe": "غادي نعيّط",
+                "latin": "ghadi n3eyyeT",
+                "mot_id": "a1-14-3eyyet",
+                "nature": "verbe",
+                "glose": "je vais appeler",
+                "francais_indices": [
+                  3,
+                  4,
+                  5
+                ]
+              },
+              {
+                "arabe": "ل",
+                "latin": "l",
+                "mot_id": null,
+                "nature": "preposition",
+                "glose": "à",
+                "francais_indices": [
+                  3,
+                  4,
+                  5
+                ]
+              },
+              {
+                "arabe": "ماما",
+                "latin": "mama",
+                "mot_id": "a1-02-mama",
+                "nature": "nom",
+                "glose": "ma mère",
+                "francais_indices": [
+                  6,
+                  7
+                ]
+              }
+            ]
+          },
+          "suivant": "grandpere"
+        },
+        {
+          "phrase": {
+            "arabe": "واخا، بسلامة.",
+            "latin": "wa5a, bslama.",
+            "francais": "D’accord, au revoir.",
+            "audio": null,
+            "segments": [
+              {
+                "arabe": "واخا",
+                "latin": "wa5a",
+                "mot_id": "a1-03-wa5a",
+                "nature": "expression",
+                "glose": "d’accord",
+                "francais_indices": [
+                  0,
+                  1
+                ]
+              },
+              {
+                "arabe": "بسلامة",
+                "latin": "bslama",
+                "mot_id": "a1-01-bslama",
+                "nature": "expression",
+                "glose": "au revoir",
+                "francais_indices": [
+                  2,
+                  3
+                ]
+              }
+            ]
+          },
+          "suivant": "fin-froid"
+        }
+      ],
+      "fin": null
+    },
+    {
+      "id": "grandpere",
+      "personnage": "Lalla Fetna",
+      "replique": {
+        "arabe": "و فين تربّا جدّك؟",
+        "latin": "w fin trebba jeddek?",
+        "francais": "Et où ton grand-père a-t-il grandi ?",
+        "audio": null,
+        "segments": [
+          {
+            "arabe": "و",
+            "latin": "w",
+            "mot_id": "a1-01-w",
+            "nature": "connecteur",
+            "glose": "et",
+            "francais_indices": [
+              0
+            ]
+          },
+          {
+            "arabe": "فين",
+            "latin": "fin",
+            "mot_id": "a1-02-fin",
+            "nature": "interrogatif",
+            "glose": "où",
+            "francais_indices": [
+              1
+            ]
+          },
+          {
+            "arabe": "تربّا",
+            "latin": "trebba",
+            "mot_id": "b2-76-trebbit",
+            "nature": "verbe",
+            "glose": "il a été élevé, il a grandi",
+            "francais_indices": [
+              4,
+              5
+            ]
+          },
+          {
+            "arabe": "جدّك",
+            "latin": "jeddek",
+            "mot_id": "a1-02-jeddi",
+            "nature": "nom",
+            "parties": [
+              {
+                "latin": "jedd",
+                "arabe": "جدّ",
+                "role": "radical"
+              },
+              {
+                "latin": "ek",
+                "arabe": "ك",
+                "role": "pronom",
+                "nature": "pronom"
+              }
+            ],
+            "glose": "ton grand-père",
+            "francais_indices": [
+              2,
+              3
+            ]
+          }
+        ]
+      },
+      "choix": [
+        {
+          "phrase": {
+            "arabe": "جدي تربّا عند خالتو، حيت كان يتيم.",
+            "latin": "jeddi trebba 3end 5altou, 7it kan yatim.",
+            "francais": "Mon grand-père a été élevé chez sa tante, parce qu’il était orphelin.",
+            "audio": null,
+            "segments": [
+              {
+                "arabe": "جدي",
+                "latin": "jeddi",
+                "mot_id": "a1-02-jeddi",
+                "nature": "nom",
+                "parties": [
+                  {
+                    "arabe": "جد",
+                    "latin": "jedd",
+                    "role": "radical"
+                  },
+                  {
+                    "arabe": "ي",
+                    "latin": "i",
+                    "nature": "pronom",
+                    "role": "pronom"
+                  }
+                ],
+                "glose": "mon grand-père",
+                "francais_indices": [
+                  0,
+                  1
+                ]
+              },
+              {
+                "arabe": "تربّا",
+                "latin": "trebba",
+                "mot_id": "b2-76-trebbit",
+                "nature": "verbe",
+                "glose": "il a été élevé, il a grandi",
+                "francais_indices": [
+                  2,
+                  3,
+                  4
+                ]
+              },
+              {
+                "arabe": "عند",
+                "latin": "3end",
+                "mot_id": null,
+                "nature": "preposition",
+                "glose": "chez",
+                "francais_indices": [
+                  5
+                ]
+              },
+              {
+                "arabe": "خالتو",
+                "latin": "5altou",
+                "mot_id": "a1-02-5ali",
+                "nature": "nom",
+                "parties": [
+                  {
+                    "latin": "5alt",
+                    "arabe": "خالت",
+                    "role": "radical"
+                  },
+                  {
+                    "latin": "ou",
+                    "arabe": "و",
+                    "role": "pronom",
+                    "nature": "pronom"
+                  }
+                ],
+                "glose": "sa tante",
+                "francais_indices": [
+                  6,
+                  7
+                ]
+              },
+              {
+                "arabe": "حيت",
+                "latin": "7it",
+                "mot_id": "a1-06-7it",
+                "nature": "connecteur",
+                "glose": "parce que",
+                "francais_indices": [
+                  8,
+                  9
+                ]
+              },
+              {
+                "arabe": "كان",
+                "latin": "kan",
+                "mot_id": "a1-02-kan",
+                "nature": "verbe",
+                "parties": [
+                  {
+                    "arabe": "كان",
+                    "latin": "kan",
+                    "role": "radical"
+                  }
+                ],
+                "glose": "il était",
+                "francais_indices": [
+                  10,
+                  11
+                ]
+              },
+              {
+                "arabe": "يتيم",
+                "latin": "yatim",
+                "mot_id": "b2-76-yatim",
+                "nature": "adjectif",
+                "glose": "orphelin",
+                "francais_indices": [
+                  12
+                ]
+              }
+            ]
+          },
+          "suivant": "fratrie"
+        },
+        {
+          "phrase": {
+            "arabe": "جدي كان عسكري، ديما مسافر.",
+            "latin": "jeddi kan 3eskri, dima msafer.",
+            "francais": "Mon grand-père était soldat, toujours en voyage.",
+            "audio": null,
+            "segments": [
+              {
+                "arabe": "جدي",
+                "latin": "jeddi",
+                "mot_id": "a1-02-jeddi",
+                "nature": "nom",
+                "parties": [
+                  {
+                    "arabe": "جد",
+                    "latin": "jedd",
+                    "role": "radical"
+                  },
+                  {
+                    "arabe": "ي",
+                    "latin": "i",
+                    "nature": "pronom",
+                    "role": "pronom"
+                  }
+                ],
+                "glose": "mon grand-père",
+                "francais_indices": [
+                  0,
+                  1
+                ]
+              },
+              {
+                "arabe": "كان",
+                "latin": "kan",
+                "mot_id": "a1-02-kan",
+                "nature": "verbe",
+                "parties": [
+                  {
+                    "arabe": "كان",
+                    "latin": "kan",
+                    "role": "radical"
+                  }
+                ],
+                "glose": "il était",
+                "francais_indices": [
+                  2
+                ]
+              },
+              {
+                "arabe": "عسكري",
+                "latin": "3eskri",
+                "mot_id": "b2-76-3eskri",
+                "nature": "nom",
+                "glose": "un soldat",
+                "francais_indices": [
+                  3
+                ]
+              },
+              {
+                "arabe": "ديما",
+                "latin": "dima",
+                "mot_id": "a1-02-dima",
+                "nature": "adverbe",
+                "glose": "tout le temps",
+                "francais_indices": [
+                  4
+                ]
+              },
+              {
+                "arabe": "مسافر",
+                "latin": "msafer",
+                "mot_id": "a1-16-msafer",
+                "nature": "adjectif",
+                "glose": "en voyage",
+                "francais_indices": [
+                  5,
+                  6
+                ]
+              }
+            ]
+          },
+          "suivant": "fratrie"
+        }
+      ],
+      "fin": null
+    },
+    {
+      "id": "fratrie",
+      "personnage": "Lalla Fetna",
+      "replique": {
+        "arabe": "الله يرحم الوالدين! و واش عندك خوت؟",
+        "latin": "llah yr7em lwalidin! w wach 3endek 5out?",
+        "francais": "Que Dieu bénisse tes parents ! Et est-ce que tu as des frères et sœurs ?",
+        "audio": null,
+        "segments": [
+          {
+            "arabe": "الله يرحم الوالدين",
+            "latin": "llah yr7em lwalidin",
+            "mot_id": "b1-48-llah-yr7em-lwalidin",
+            "nature": "expression",
+            "glose": "que Dieu bénisse tes parents",
+            "francais_indices": [
+              0,
+              1,
+              2,
+              3,
+              4
+            ]
+          },
+          {
+            "arabe": "و",
+            "latin": "w",
+            "mot_id": "a1-01-w",
+            "nature": "connecteur",
+            "glose": "et",
+            "francais_indices": [
+              5
+            ]
+          },
+          {
+            "arabe": "واش",
+            "latin": "wach",
+            "mot_id": "a1-01-wach",
+            "nature": "interrogatif",
+            "glose": "est-ce que",
+            "francais_indices": [
+              6,
+              7
+            ]
+          },
+          {
+            "arabe": "عندك",
+            "latin": "3endek",
+            "mot_id": "a1-02-3endi",
+            "nature": "expression",
+            "parties": [
+              {
+                "arabe": "عند",
+                "latin": "3end",
+                "role": "radical"
+              },
+              {
+                "arabe": "ك",
+                "latin": "ek",
+                "role": "pronom"
+              }
+            ],
+            "glose": "tu as",
+            "francais_indices": [
+              8,
+              9
+            ]
+          },
+          {
+            "arabe": "خوت",
+            "latin": "5out",
+            "mot_id": "a1-02-5out",
+            "nature": "nom",
+            "glose": "frères et sœurs",
+            "francais_indices": [
+              10,
+              11,
+              12,
+              13
+            ]
+          }
+        ]
+      },
+      "choix": [
+        {
+          "phrase": {
+            "arabe": "إيه، عندي خويا، كبر منّي ب عامين.",
+            "latin": "iyeh, 3endi 5ouya, kber menni b 3amayn.",
+            "francais": "Oui, j’ai un frère, plus âgé que moi de deux ans.",
+            "audio": null,
+            "segments": [
+              {
+                "arabe": "إيه",
+                "latin": "iyeh",
+                "mot_id": "a1-01-iyeh",
+                "nature": "expression",
+                "glose": "oui",
+                "francais_indices": [
+                  0
+                ]
+              },
+              {
+                "arabe": "عندي",
+                "latin": "3endi",
+                "mot_id": "a1-02-3endi",
+                "nature": "expression",
+                "parties": [
+                  {
+                    "arabe": "عند",
+                    "latin": "3end",
+                    "role": "radical"
+                  },
+                  {
+                    "arabe": "ي",
+                    "latin": "i",
+                    "role": "pronom"
+                  }
+                ],
+                "glose": "j’ai",
+                "francais_indices": [
+                  1,
+                  2
+                ]
+              },
+              {
+                "arabe": "خويا",
+                "latin": "5ouya",
+                "mot_id": "a1-02-5ouya",
+                "nature": "nom",
+                "parties": [
+                  {
+                    "arabe": "خو",
+                    "latin": "5ou",
+                    "role": "radical"
+                  },
+                  {
+                    "arabe": "يا",
+                    "latin": "ya",
+                    "nature": "pronom",
+                    "role": "pronom"
+                  }
+                ],
+                "glose": "mon frère",
+                "francais_indices": [
+                  3,
+                  4
+                ]
+              },
+              {
+                "arabe": "كبر",
+                "latin": "kber",
+                "mot_id": "a2-19-kber",
+                "nature": "adjectif",
+                "glose": "plus grand",
+                "francais_indices": [
+                  5,
+                  6
+                ]
+              },
+              {
+                "arabe": "منّي",
+                "latin": "menni",
+                "mot_id": "a1-01-men",
+                "nature": "preposition",
+                "parties": [
+                  {
+                    "arabe": "منّ",
+                    "latin": "menn",
+                    "nature": "preposition",
+                    "role": "radical"
+                  },
+                  {
+                    "arabe": "ي",
+                    "latin": "i",
+                    "nature": "pronom",
+                    "role": "pronom"
+                  }
+                ],
+                "glose": "que moi, de moi",
+                "francais_indices": [
+                  7,
+                  8
+                ]
+              },
+              {
+                "arabe": "ب",
+                "latin": "b",
+                "mot_id": null,
+                "nature": "preposition",
+                "glose": "avec, de",
+                "francais_indices": [
+                  9
+                ]
+              },
+              {
+                "arabe": "عامين",
+                "latin": "3amayn",
+                "mot_id": "a2-26-3amayn",
+                "nature": "nombre",
+                "glose": "deux ans",
+                "francais_indices": [
+                  10,
+                  11
+                ]
+              }
+            ]
+          },
+          "suivant": "fin-ami"
+        },
+        {
+          "phrase": {
+            "arabe": "إيه، و أنا المازوزي!",
+            "latin": "iyeh, w ana lmazouzi!",
+            "francais": "Oui, et je suis le petit dernier !",
+            "audio": null,
+            "segments": [
+              {
+                "arabe": "إيه",
+                "latin": "iyeh",
+                "mot_id": "a1-01-iyeh",
+                "nature": "expression",
+                "glose": "oui",
+                "francais_indices": [
+                  0
+                ]
+              },
+              {
+                "arabe": "و",
+                "latin": "w",
+                "mot_id": "a1-01-w",
+                "nature": "connecteur",
+                "glose": "et",
+                "francais_indices": [
+                  1
+                ]
+              },
+              {
+                "arabe": "أنا",
+                "latin": "ana",
+                "mot_id": "a1-01-ana",
+                "nature": "pronom",
+                "glose": "moi, je",
+                "francais_indices": [
+                  2,
+                  3
+                ]
+              },
+              {
+                "arabe": "المازوزي",
+                "latin": "lmazouzi",
+                "mot_id": "b2-76-mazouzi",
+                "nature": "nom",
+                "glose": "le petit dernier",
+                "francais_indices": [
+                  4,
+                  5,
+                  6
+                ]
+              }
+            ]
+          },
+          "suivant": "fin-ami"
+        }
+      ],
+      "fin": null
+    },
+    {
+      "id": "fin-ami",
+      "personnage": "Lalla Fetna",
+      "replique": {
+        "arabe": "مزيان! دابا نتا من العائلة. كل!",
+        "latin": "mezyan! daba nta men l3a2ila. koul!",
+        "francais": "Très bien ! Maintenant, tu es de la famille. Mange !",
+        "audio": null,
+        "segments": [
+          {
+            "arabe": "مزيان",
+            "latin": "mezyan",
+            "mot_id": "a1-01-mezyan",
+            "nature": "adverbe",
+            "glose": "bien",
+            "francais_indices": [
+              0,
+              1
+            ]
+          },
+          {
+            "arabe": "دابا",
+            "latin": "daba",
+            "mot_id": "a1-02-daba",
+            "nature": "adverbe",
+            "glose": "maintenant",
+            "francais_indices": [
+              2
+            ]
+          },
+          {
+            "arabe": "نتا",
+            "latin": "nta",
+            "mot_id": "a1-01-nta",
+            "nature": "pronom",
+            "glose": "toi, à un homme",
+            "francais_indices": [
+              3,
+              4
+            ]
+          },
+          {
+            "arabe": "من",
+            "latin": "men",
+            "mot_id": "a1-01-men",
+            "nature": "preposition",
+            "glose": "de",
+            "francais_indices": [
+              5
+            ]
+          },
+          {
+            "arabe": "العائلة",
+            "latin": "l3a2ila",
+            "mot_id": "a1-02-3a2ila",
+            "nature": "nom",
+            "parties": [
+              {
+                "arabe": "ال",
+                "latin": "l",
+                "role": "article"
+              },
+              {
+                "arabe": "عائلة",
+                "latin": "3a2ila",
+                "role": "radical"
+              }
+            ],
+            "glose": "la famille",
+            "francais_indices": [
+              6,
+              7
+            ]
+          },
+          {
+            "arabe": "كل",
+            "latin": "koul",
+            "mot_id": "a1-04-kla",
+            "nature": "verbe",
+            "glose": "mange",
+            "francais_indices": [
+              8
+            ]
+          }
+        ]
+      },
+      "choix": [],
+      "fin": {
+        "type": "reussie",
+        "explication": "Lalla Fetna te sert une deuxième assiette et te présente comme son neveu. Sur les photos, tu seras au milieu."
+      }
+    },
+    {
+      "id": "fin-froid",
+      "personnage": "Lalla Fetna",
+      "replique": {
+        "arabe": "بسلامة! و سوّل جدّك!",
+        "latin": "bslama! w sewwel jeddek!",
+        "francais": "Au revoir ! Et demande à ton grand-père !",
+        "audio": null,
+        "segments": [
+          {
+            "arabe": "بسلامة",
+            "latin": "bslama",
+            "mot_id": "a1-01-bslama",
+            "nature": "expression",
+            "glose": "au revoir",
+            "francais_indices": [
+              0,
+              1
+            ]
+          },
+          {
+            "arabe": "و",
+            "latin": "w",
+            "mot_id": "a1-01-w",
+            "nature": "connecteur",
+            "glose": "et",
+            "francais_indices": [
+              2
+            ]
+          },
+          {
+            "arabe": "سوّل",
+            "latin": "sewwel",
+            "mot_id": "a1-10-sewwel",
+            "nature": "verbe",
+            "glose": "demande",
+            "francais_indices": [
+              3,
+              4
+            ]
+          },
+          {
+            "arabe": "جدّك",
+            "latin": "jeddek",
+            "mot_id": "a1-02-jeddi",
+            "nature": "nom",
+            "parties": [
+              {
+                "latin": "jedd",
+                "arabe": "جدّ",
+                "role": "radical"
+              },
+              {
+                "latin": "ek",
+                "arabe": "ك",
+                "role": "pronom",
+                "nature": "pronom"
+              }
+            ],
+            "glose": "ton grand-père",
+            "francais_indices": [
+              5,
+              6
+            ]
+          }
+        ]
+      },
+      "choix": [],
+      "fin": {
+        "type": "maladroite",
+        "explication": "Lalla Fetna a encore quatre-vingts ans d’histoires. Reste un peu : kanchbeh jeddi, et la conversation part toute seule."
+      }
+    }
+  ],
+  "source": {
+    "type": "modele",
+    "ref": null
+  },
+  "doute": null,
+  "review_status": "a_relire"
+}

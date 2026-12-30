@@ -5,7 +5,7 @@ def E(*a,**k):
 C="Choisir la bonne traduction"; W="Écrire la phrase en darija"; R="Répondre en darija"; O="Remettre les mots dans l’ordre"; Q="Choisir la bonne réponse"
 A="Relier chaque mot à son sens"
 # 1
-E(1,'qcm',C,'n:plus-que-parfait','conjugaison',"kan, puis le passé : ce qui était déjà fait.",p="melli wSelt, kanou mchaw. || Quand| je suis arrivé,|2,3 ils étaient partis.",c=["Quand je suis arrivé, ils partaient.","Quand je suis arrivé, ils étaient partis.","Quand j’arriverai, ils partiront."],b=1)
+E(1,'qcm',C,'n:plus-que-parfait','temps',"kan, puis le passé : ce qui était déjà fait.",p="melli wSelt, kanou mchaw. || Quand| je suis arrivé,|2,3 ils étaient partis.",c=["Quand je suis arrivé, ils partaient.","Quand je suis arrivé, ils étaient partis.","Quand j’arriverai, ils partiront."],b=1)
 E(1,'trou',"Compléter : l’arbre généalogique",'chejrat-l3a2ila','vocabulaire',"Des racines, des branches, et des cousins partout.",p="adam rsem chejrat_l3a2ila. || Adam| a dessiné| l’arbre généalogique.",s=2,d=['rDa_lwalidin','3am_lboun'])
 E(1,'transformation',"Même phrase, avec « elle » (ma grand-mère)",'n:plus-que-parfait','personne',"kan et le verbe changent tous les deux.",p="jeddi kan mat. || Mon grand-père|1,2 était mort.",r=["jeddati kanet matet. || Ma grand-mère|1,2 était morte.","jedda kanet matet. || Grand-mère|1,2 était morte."])
 E(1,'ordre',O,'n:plus-que-parfait','ordre',"Qui, kan, le verbe au passé, puis 9bel.",p="jeddi kan mat 9bel l2isti9lal. || Mon grand-père|1,2 était mort| avant| l’indépendance.",o=[[1,2,0,3,4],[3,4,0,1,2]])
@@ -13,7 +13,7 @@ E(1,'association',A,'chejrat-l3a2ila 3eskri isti9lal 7fid b1-48-jdoud','vocabula
 E(1,'trou',"Compléter : soldat",'3eskri','vocabulaire',"Sur la photo, il porte un uniforme.",p="jedd baba kan 3eskri. || Le grand-père de| mon père| était| soldat.",s=3,d=['twam','yatim'])
 E(1,'trou',"Compléter : mon petit-fils",'7fid','vocabulaire',"Le fils de mon fils, ou de ma fille.",p="7fidi bda lmedraSa lyoum. || Mon petit-fils| a commencé| l’école| aujourd’hui.",s=0,d=['nsibi','3gouzti'])
 E(1,'saisie',W,'isti9lal','vocabulaire',"tzad, 9bel, puis l2isti9lal.",e="On te demande l’âge de ton grand-père. Personne ne le sait au juste. Dis : « Mon grand-père est né avant l’indépendance. » (il est né : tzad)",r=["jeddi tzad 9bel l2isti9lal. || Mon grand-père| est né| avant| l’indépendance.","jeddi twled 9bel l2isti9lal. || Mon grand-père| est né| avant| l’indépendance.","jeddi kan tzad 9bel l2isti9lal. || Mon grand-père|1,2 était né| avant| l’indépendance."])
-E(1,'saisie',W,'n:plus-que-parfait','conjugaison',"kount, puis nsit.",e="Lalla Fetna attend, et son nom t’échappe. Plus tard, avoue à Salma : « J’avais oublié son nom. » (j’ai oublié : nsit ; son nom, à elle : smiytha)",r=["kount nsit smiytha. ||0,1 J’avais oublié| son nom.","ana kount nsit smiytha. || Moi,|1,2 j’avais oublié| son nom."])
+E(1,'saisie',W,'n:plus-que-parfait','temps',"kount, puis nsit.",e="Lalla Fetna attend, et son nom t’échappe. Plus tard, avoue à Salma : « J’avais oublié son nom. » (j’ai oublié : nsit ; son nom, à elle : smiytha)",r=["kount nsit smiytha. ||0,1 J’avais oublié| son nom.","ana kount nsit smiytha. || Moi,|1,2 j’avais oublié| son nom."])
 E(1,'replique',Q,'7fid','vocabulaire',"Répondre à une grand-mère fière.",x="Dans le train, une dame te montre quarante-deux photos du même bébé. Elle attend, les yeux brillants.",c=[("hada 7fidek? tbarkellah! || C’est| ton petit-fils ?| Que Dieu le protège !",True,"Oui. Prépare-toi : il y a une deuxième pochette."),("hada 3eskri. || C’est| un soldat.",False,"Avec une tétine ?"),("kan mat 9bel l2isti9lal. ||0,1 Il était mort| avant| l’indépendance.",False,"Relis la phrase, puis présente tes excuses.")])
 E(1,'saisie',R,'3eskri','vocabulaire',"jeddi kan 3eskri.",e="Jedda te demande : « chnou kan kaydir jeddek? » Réponds : « Mon grand-père était soldat. »",r=["jeddi kan 3eskri. || Mon grand-père| était| soldat.","kan 3eskri. || Il était| soldat.","houwa kan 3eskri. || Lui,| il était| soldat."])
 u.lecon(1,"Une feuille ne suffit pas","raconter ce qui s’était passé avant.",(0,4),['chejrat-l3a2ila 3eskri','isti9lal 7fid'],"Repère kan et le verbe qui le suit : à quel temps est ce verbe ?",'plus-que-parfait-p-1 plus-que-parfait-p-2 plus-que-parfait-p-3',
@@ -27,9 +27,9 @@ E(2,'association',A,'twam wert tsal7ou 9bila mazouzi','vocabulaire',"Une histoir
 E(2,'trou',"Compléter : des jumeaux",'twam','vocabulaire',"Deux d’un coup.",p="3emmi w baba twam. || Mon oncle| et| mon père| sont jumeaux.",s=3,d=['3eskri','yatim'])
 E(2,'conjugaison',"Conjuguer « se disperser » au passé, avec « elle »",'tferre9/passe','personne',"« Elle » au passé : -at.",v=('tferre9','passe','3sf','affirmatif'),p="l3a2ila tferr9at f 3am_lboun. || La famille| s’est dispersée| pendant| l’année de la famine.")
 E(2,'saisie',W,'mazouzi','vocabulaire',"ana, puis lmazouzi.",e="Tes frères t’accusent d’avoir toujours eu la plus grosse part de gâteau. Explique : « Je suis le petit dernier. »",r=["ana lmazouzi. || Je suis| le petit dernier.","ana houwa lmazouzi. || Moi,| je suis| le petit dernier.","ana lmazouziya. || Je suis| la petite dernière.","ana hiya lmazouziya. || Moi,| je suis| la petite dernière."])
-E(2,'saisie',W,'n:ecart-age','preposition',"Sgher, menni, puis b.",e="On vous prend pour des jumelles, ta sœur et toi. Précise : « Ma sœur est plus jeune que moi d’un an. » (plus jeune : Sgher)",r=["5ti Sgher menni b 3am. || Ma sœur| est plus jeune| que moi| d’| un an."])
+E(2,'saisie',W,'n:ecart-age','vocabulaire',"Sgher, menni, puis b.",e="On vous prend pour des jumelles, ta sœur et toi. Précise : « Ma sœur est plus jeune que moi d’un an. » (plus jeune : Sgher)",r=["5ti Sgher menni b 3am. || Ma sœur| est plus jeune| que moi| d’| un an."])
 E(2,'replique',Q,'tsal7ou','vocabulaire',"Annoncer une bonne nouvelle.",x="Tes deux oncles ne se parlaient plus depuis l’histoire du chameau. Ce matin, tu les as vus partager un thé.",c=[("tferr9ou men_be3d l3ers. || Ils se sont séparés| après| la noce.",False,"C’est le contraire que tu viens de voir."),("3mami tSal7ou! l7emdoullah! || Mes oncles| se sont réconciliés !| Dieu merci !",True,"Oui. Reste à savoir qui garde le chameau."),("ana lmazouzi. || Je suis| le petit dernier.",False,"Vrai ou faux, cela n’explique pas le thé.")])
-E(2,'saisie',R,'n:ecart-age','preposition',"kber menni, puis b 3amayn.",e="Lalla Fetna te demande : « ch7al kber mennek 5ouk? » Réponds : « Il est plus âgé que moi de deux ans. »",r=["kber menni b 3amayn. || Il est plus âgé| que moi| de| deux ans.","houwa kber menni b 3amayn. || Lui,| il est plus âgé| que moi| de| deux ans.","5ouya kber menni b 3amayn. || Mon frère| est plus âgé| que moi| de| deux ans.","b 3amayn. || De| deux ans."])
+E(2,'saisie',R,'n:ecart-age','vocabulaire',"kber menni, puis b 3amayn.",e="Lalla Fetna te demande : « ch7al kber mennek 5ouk? » Réponds : « Il est plus âgé que moi de deux ans. »",r=["kber menni b 3amayn. || Il est plus âgé| que moi| de| deux ans.","houwa kber menni b 3amayn. || Lui,| il est plus âgé| que moi| de| deux ans.","5ouya kber menni b 3amayn. || Mon frère| est plus âgé| que moi| de| deux ans.","b 3amayn. || De| deux ans."])
 u.lecon(2,"Les jumeaux et le chameau","comparer des âges, et raconter une brouille.",(4,7),['twam mazouzi wert','tsal7ou 9bila tferre9'],"Cherche l’écart d’âge : quel petit mot le précède ?",'ecart-age-p-1 ecart-age-p-2 ecart-age-p-6',
  ("« Plus âgé que moi de deux ans » se dit :",["kbir 3liya b 3amayn","kber menni b 3amayn","kber menni 3la 3amayn"],1,"kber, men, puis b pour l’écart."),'ecart-age',"Présenter tes frères et sœurs.")
 # 3
@@ -63,7 +63,7 @@ u.lecon(4,"L’homme au milieu de la photo","raconter une enfance et une sépara
 # 5
 E(5,'qcm',C,'rda-lwalidin','vocabulaire',"7sen men : mieux que.",p="rDa_lwalidin 7sen men lflous. || La bénédiction des parents|1,2 vaut mieux que| l’argent.",c=["La bénédiction des parents vaut mieux que l’argent.","Les parents ont besoin d’argent.","Les parents aiment recevoir des cadeaux."],b=0)
 E(5,'trou',"Compléter : de génération en génération",'men-jil-l-jil','vocabulaire',"jil : une génération.",p="had l9iSSa kaddouz men_jil_l_jil. || Cette| histoire| passe| de génération en génération.",s=3,d=['chejrat_l3a2ila','rDa_lwalidin'])
-E(5,'transformation',"Reculer d’un cran : « j’avais oublié »",'n:plus-que-parfait','conjugaison',"kount devant, et le verbe ne bouge pas.",p="nsit lwSiya. || J’ai oublié| la dernière volonté.",r=["kount nsit lwSiya. ||0,1 J’avais oublié| la dernière volonté.","ana kount nsit lwSiya. || Moi,|1,2 j’avais oublié| la dernière volonté."])
+E(5,'transformation',"Reculer d’un cran : « j’avais oublié »",'n:plus-que-parfait','temps',"kount devant, et le verbe ne bouge pas.",p="nsit lwSiya. || J’ai oublié| la dernière volonté.",r=["kount nsit lwSiya. ||0,1 J’avais oublié| la dernière volonté.","ana kount nsit lwSiya. || Moi,|1,2 j’avais oublié| la dernière volonté."])
 E(5,'ordre',O,'wsiya','ordre',"Quand ils ont trouvé, ils s’étaient déjà disputés.",p="melli l9aw lwSiya, kanou t5aSmou. || Quand| ils ont trouvé| le testament,|3,4 ils s’étaient disputés.",o=[[3,4,0,1,2]])
 E(5,'association',A,'men-jil-l-jil rda-lwalidin wsiya lli-5ella-ma-mat a2-36-dikra','vocabulaire',"Ce qui reste quand les gens sont partis.",a=[('men-jil-l-jil','de génération en génération'),('rda-lwalidin','bénédiction des parents'),('wsiya','dernière volonté'),('lli-5ella-ma-mat','qui laisse un enfant ne meurt pas'),('a2-36-dikra','souvenir')])
 E(5,'trou',"Compléter : qui laisse un enfant ne meurt pas",'lli-5ella-ma-mat','vocabulaire',"Même nez, même rire, même mauvaise foi.",p="nta katchbeh{tu_ressembles_à} jeddek. lli_5ella_ma_mat! || Tu| ressembles à| ton grand-père.| Qui laisse un enfant ne meurt pas !",s=3,d=['men_jil_l_jil','llah_yr7emha'])
@@ -91,19 +91,29 @@ for r,t in [
 (7023,"ana twledt f agadir. || Moi,| je suis né| à| Agadir."),
 (7759,"b7al had lyoum twledt. || Comme| ce| jour,| je suis né.".replace("|| Comme| ce| jour,| je suis né","||0,1,2 Un jour comme celui-ci,|3 je suis né")),
 (2423,"katchbehi l 5ti. || Tu ressembles| à| ma sœur."),
-(2475,"7asna mmet karim. || Hasna| est la mère de| Karim."),
 (8289,"3endi 5ouya w jouj 5watat. || J’ai| un frère| et| deux| sœurs."),
-(5272,"smiytou feTna, 9iSSa Twila. || Il s’appelle| Fetna,| c’est une histoire| longue."),
-(6783,"lwalida w lwalid mTell9in. || Ma mère| et| mon père| sont divorcés."),
 (6792,"5ouya SSghir kay9ra. ||1 Mon petit |0frère| étudie."),
-(3844,"mora l7erb l3alamiya llewla. || Après| la guerre|3 première |2mondiale.".replace("| la guerre|3 première |2mondiale","|3 la première |1guerre |2mondiale")),
+(3844,"moura l7erb l3alamiya llewla. || Après| la guerre|3 première |2mondiale.".replace("| la guerre|3 première |2mondiale","|3 la première |1guerre |2mondiale")),
 (2640,"ghadi_njerreb ntfekker mnin kount Sghir. || Je vais essayer de| me souvenir de| quand| j’étais| petit."),
-(9225,"dewwez TTofoula dyalou f 2ifri9ya. || Il a passé|2 son |1enfance| en| Afrique."),
+(9225,"dewwez TToufoula dyalou f 2ifri9ya. || Il a passé|2 son |1enfance| en| Afrique."),
 (7401,"ch7al men 3am w nta mzewwej? || Combien| d’| années|3,4 es-tu resté|5 marié ?".replace("|| Combien| d’| années|3,4 es-tu resté|5 marié","||0,1,2 Depuis combien d’années|3,4 es-tu|5 marié")),
 (2197,"lwalid kan hna. || Mon père| était| ici."),
 (9229,"3emmi msafer. || Mon oncle| est en voyage."),
 (2173,"ch7al d nnas 3endek f 3a2iltek? || Combien| de| personnes| as-tu| dans| ta famille ?"),
 (9688,"ba9i Sghir. || Il est encore| petit."),
 (2491,"jit m3a ddar. || Je suis venu| avec| ma famille."),
-(6400,"mnin twledna hna, S3ib nmchiw l blad 5ra. || Quand| nous sommes nés| ici,| c’est difficile| d’aller| dans|7 un autre |6pays."),
+(6608,"5aSSna nmchiw 3end nsibtek. || Nous devons| aller| chez| ta belle-mère."),
+(9312,"tjawezti l7oudoud dyalek. || Tu as dépassé|2 tes |1limites."),
+(9270,"chchta 5iT men ssma. || La pluie :| un fil| qui descend du| ciel."),
+(6265,"rah zwin b7al hakka, 5fif w Tayeb. || C’est| bon| comme| ça,| léger| et| bien cuit."),
+(8847,"ma_3endich m3a lmakla l7arra. || Je n’aime pas trop|1,2 la nourriture| épicée."),
+(10967,"hreb lih. || Il s’est enfui|1 et lui a échappé."),
+(8821,"bach yserre7 l9wades. || Pour| déboucher| les tuyaux."),
+(1588,"ma_kanDennch annahou mouchkil dyal l3mer, hadi mas2ala dyal l3e9liya. || Je ne pense pas| que ce soit| un problème| d’| âge,| c’est| une question| de| mentalité."),
+(4256,"ana me7taja l rajel 7a9i9i lli ymken lih y3tani b chchrik dyalou. || Moi,| j’ai besoin| d’| un homme| vrai| qui|6,7 peut| prendre soin| de|11 sa |10partenaire."),
+(3587,"ewa ya3ni ghadi ne7tajou nser9ou flous men lbanka. || Bon,| c’est-à-dire| que nous allons| avoir besoin de| voler| de l’argent| à| la banque."),
+(4605,"l2aghlabiya dyal nnas l9dam ma_kay3erfouch ach lyoum, w ma_ghadich yla7Dou, w dakchi kima kan l7al. || La majorité| des| gens| âgés| ne savent pas|5,6 quel jour on est,| et| ils ne vont pas| le remarquer,| et| cela,| quelle que| soit| la situation."),
+(2790,"ne9der ngadd zzaja, tta houwa, ila bghiti. || Je peux| arranger| le verre,|3,4 aussi,| si| tu veux."),
+(279,"3lach kounna niya bezzaf? || Pourquoi| étions-nous| si naïfs|3 à ce point ?"),
+(2770,"tSabt b lmerD lfaranSi lli kayban melli kayb9aw rejlik ytmelmlou. || J’ai été touché| par| la maladie| française| qui| se voit| quand| n’arrêtent pas|8 tes jambes| de gigoter."),
 ]: ec(r,t)

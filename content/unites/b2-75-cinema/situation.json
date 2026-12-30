@@ -1,0 +1,1465 @@
+{
+  "id": "b2-75-situation",
+  "titre": "Devant le cinéma",
+  "mission": "Zineb hésite devant la caisse. Tu sors tout juste de la salle. Donne-lui ton avis sur le film… sans lui raconter la fin.",
+  "depart": "debut",
+  "noeuds": [
+    {
+      "id": "debut",
+      "personnage": "Zineb",
+      "replique": {
+        "arabe": "سلام! واش شفتي هاد الفيلم؟ على أش كيهضر؟",
+        "latin": "salam! wach chefti had lfilm? 3la ach kayhDer?",
+        "francais": "Bonjour ! Est-ce que tu as vu ce film ? De quoi parle-t-il ?",
+        "audio": null,
+        "segments": [
+          {
+            "arabe": "سلام",
+            "latin": "salam",
+            "mot_id": "a1-01-salam",
+            "nature": "expression",
+            "glose": "salut",
+            "francais_indices": [
+              0
+            ]
+          },
+          {
+            "arabe": "واش",
+            "latin": "wach",
+            "mot_id": "a1-01-wach",
+            "nature": "interrogatif",
+            "glose": "est-ce que",
+            "francais_indices": [
+              1,
+              2
+            ]
+          },
+          {
+            "arabe": "شفتي",
+            "latin": "chefti",
+            "mot_id": "a1-02-chaf",
+            "nature": "verbe",
+            "parties": [
+              {
+                "arabe": "شف",
+                "latin": "chef",
+                "role": "radical"
+              },
+              {
+                "arabe": "تي",
+                "latin": "ti",
+                "role": "suffixe"
+              }
+            ],
+            "glose": "tu as vu",
+            "francais_indices": [
+              3,
+              4,
+              5
+            ]
+          },
+          {
+            "arabe": "هاد",
+            "latin": "had",
+            "mot_id": null,
+            "nature": "pronom",
+            "glose": "ce, cette",
+            "francais_indices": [
+              6
+            ]
+          },
+          {
+            "arabe": "الفيلم",
+            "latin": "lfilm",
+            "mot_id": "a1-15-film",
+            "nature": "nom",
+            "parties": [
+              {
+                "arabe": "ال",
+                "latin": "l",
+                "role": "article"
+              },
+              {
+                "arabe": "فيلم",
+                "latin": "film",
+                "role": "radical"
+              }
+            ],
+            "glose": "le film",
+            "francais_indices": [
+              7
+            ]
+          },
+          {
+            "arabe": "على",
+            "latin": "3la",
+            "mot_id": "a1-05-3la",
+            "nature": "preposition",
+            "glose": "sur, à",
+            "francais_indices": [
+              8
+            ]
+          },
+          {
+            "arabe": "أش",
+            "latin": "ach",
+            "mot_id": "a1-01-chnou",
+            "nature": "interrogatif",
+            "glose": "quoi",
+            "francais_indices": [
+              9
+            ]
+          },
+          {
+            "arabe": "كيهضر",
+            "latin": "kayhDer",
+            "mot_id": "a1-01-hder",
+            "nature": "verbe",
+            "parties": [
+              {
+                "arabe": "كي",
+                "latin": "kay",
+                "role": "prefixe"
+              },
+              {
+                "arabe": "هضر",
+                "latin": "hDer",
+                "role": "radical"
+              }
+            ],
+            "glose": "il parle",
+            "francais_indices": [
+              10
+            ]
+          }
+        ]
+      },
+      "choix": [
+        {
+          "phrase": {
+            "arabe": "إيه! كيهضر على واحد الجمل ف الصحرا.",
+            "latin": "iyeh! kayhDer 3la wa7ed jjmel f SSe7ra.",
+            "francais": "Oui ! Il parle d’un chameau dans le désert.",
+            "audio": null,
+            "segments": [
+              {
+                "arabe": "إيه",
+                "latin": "iyeh",
+                "mot_id": "a1-01-iyeh",
+                "nature": "expression",
+                "glose": "oui",
+                "francais_indices": [
+                  0
+                ]
+              },
+              {
+                "arabe": "كيهضر",
+                "latin": "kayhDer",
+                "mot_id": "a1-01-hder",
+                "nature": "verbe",
+                "parties": [
+                  {
+                    "arabe": "كي",
+                    "latin": "kay",
+                    "role": "prefixe"
+                  },
+                  {
+                    "arabe": "هضر",
+                    "latin": "hDer",
+                    "role": "radical"
+                  }
+                ],
+                "glose": "il parle",
+                "francais_indices": [
+                  1,
+                  2
+                ]
+              },
+              {
+                "arabe": "على",
+                "latin": "3la",
+                "mot_id": "a1-05-3la",
+                "nature": "preposition",
+                "glose": "sur, à",
+                "francais_indices": [
+                  3
+                ]
+              },
+              {
+                "arabe": "واحد",
+                "latin": "wa7ed",
+                "mot_id": "a1-14-wa7ed",
+                "nature": "nombre",
+                "glose": "un",
+                "francais_indices": [
+                  4,
+                  5
+                ]
+              },
+              {
+                "arabe": "الجمل",
+                "latin": "jjmel",
+                "mot_id": "a2-20-jmel",
+                "nature": "nom",
+                "glose": "le chameau",
+                "francais_indices": [
+                  4,
+                  5
+                ]
+              },
+              {
+                "arabe": "ف",
+                "latin": "f",
+                "mot_id": "a1-01-f",
+                "nature": "preposition",
+                "glose": "dans",
+                "francais_indices": [
+                  6
+                ]
+              },
+              {
+                "arabe": "الصحرا",
+                "latin": "SSe7ra",
+                "mot_id": "a2-20-se7ra",
+                "nature": "nom",
+                "parties": [
+                  {
+                    "arabe": "ال",
+                    "latin": "S",
+                    "role": "article"
+                  },
+                  {
+                    "arabe": "صحرا",
+                    "latin": "Se7ra",
+                    "role": "radical"
+                  }
+                ],
+                "glose": "le désert",
+                "francais_indices": [
+                  7,
+                  8
+                ]
+              }
+            ]
+          },
+          "suivant": "sujet"
+        },
+        {
+          "phrase": {
+            "arabe": "ما فيه ما يتشاف. دّاني النعاس.",
+            "latin": "ma fih ma yetchaf. ddani nn3as.",
+            "francais": "Il ne vaut rien. Je me suis endormi.",
+            "audio": null,
+            "segments": [
+              {
+                "arabe": "ما فيه ما يتشاف",
+                "latin": "ma fih ma yetchaf",
+                "mot_id": "b2-75-ma-fih-ma-yetchaf",
+                "nature": "expression",
+                "glose": "il n’y a rien à voir dedans",
+                "francais_indices": [
+                  0,
+                  1,
+                  2,
+                  3
+                ]
+              },
+              {
+                "arabe": "دّاني النعاس",
+                "latin": "ddani nn3as",
+                "mot_id": "b2-75-ddani-nn3as",
+                "nature": "expression",
+                "glose": "je me suis endormi",
+                "francais_indices": [
+                  4,
+                  5,
+                  6,
+                  7
+                ]
+              }
+            ]
+          },
+          "suivant": "froid"
+        }
+      ],
+      "fin": null
+    },
+    {
+      "id": "froid",
+      "personnage": "Zineb",
+      "replique": {
+        "arabe": "بالصحّ؟ هادا فيلم ديال خويا!",
+        "latin": "beSSe77? hada film dyal 5ouya!",
+        "francais": "Vraiment ? C’est le film de mon frère !",
+        "audio": null,
+        "segments": [
+          {
+            "arabe": "بالصحّ",
+            "latin": "beSSe77",
+            "mot_id": "b2-65-besse77",
+            "nature": "adverbe",
+            "glose": "vraiment, c’est vrai",
+            "francais_indices": [
+              0
+            ]
+          },
+          {
+            "arabe": "هادا",
+            "latin": "hada",
+            "mot_id": "a1-02-hada",
+            "nature": "pronom",
+            "glose": "celui-ci, c’est",
+            "francais_indices": [
+              1,
+              2
+            ]
+          },
+          {
+            "arabe": "فيلم",
+            "latin": "film",
+            "mot_id": "a1-15-film",
+            "nature": "nom",
+            "glose": "film",
+            "francais_indices": [
+              3,
+              4
+            ]
+          },
+          {
+            "arabe": "ديال",
+            "latin": "dyal",
+            "mot_id": "a1-02-dyal",
+            "nature": "preposition",
+            "glose": "de",
+            "francais_indices": [
+              5
+            ]
+          },
+          {
+            "arabe": "خويا",
+            "latin": "5ouya",
+            "mot_id": "a1-02-5ouya",
+            "nature": "nom",
+            "parties": [
+              {
+                "arabe": "خو",
+                "latin": "5ou",
+                "role": "radical"
+              },
+              {
+                "arabe": "يا",
+                "latin": "ya",
+                "nature": "pronom",
+                "role": "pronom"
+              }
+            ],
+            "glose": "mon frère",
+            "francais_indices": [
+              6,
+              7
+            ]
+          }
+        ]
+      },
+      "choix": [
+        {
+          "phrase": {
+            "arabe": "سمح ليا! كنت عيّان. اللي عجبني هو الديكور!",
+            "latin": "sme7 liya! kount 3eyyan. lli 3jebni houwa ddikour!",
+            "francais": "Pardon ! J’étais fatigué. Ce qui m’a plu, c’est le décor !",
+            "audio": null,
+            "segments": [
+              {
+                "arabe": "سمح ليا",
+                "latin": "sme7 liya",
+                "mot_id": null,
+                "nature": "expression",
+                "glose": "pardon, à un homme",
+                "francais_indices": [
+                  0
+                ]
+              },
+              {
+                "arabe": "كنت",
+                "latin": "kount",
+                "mot_id": "a1-02-kan",
+                "nature": "verbe",
+                "parties": [
+                  {
+                    "arabe": "كن",
+                    "latin": "koun",
+                    "role": "radical"
+                  },
+                  {
+                    "arabe": "ت",
+                    "latin": "t",
+                    "role": "suffixe"
+                  }
+                ],
+                "glose": "j’étais",
+                "francais_indices": [
+                  1,
+                  2
+                ]
+              },
+              {
+                "arabe": "عيّان",
+                "latin": "3eyyan",
+                "mot_id": "a1-09-3eyyan",
+                "nature": "adjectif",
+                "glose": "fatigué",
+                "francais_indices": [
+                  3
+                ]
+              },
+              {
+                "arabe": "اللي",
+                "latin": "lli",
+                "mot_id": null,
+                "nature": "connecteur",
+                "glose": "qui, que",
+                "francais_indices": [
+                  4,
+                  5
+                ]
+              },
+              {
+                "arabe": "عجبني",
+                "latin": "3jebni",
+                "mot_id": null,
+                "nature": "verbe",
+                "parties": [
+                  {
+                    "arabe": "عجب",
+                    "latin": "3jeb",
+                    "role": "radical"
+                  },
+                  {
+                    "arabe": "ني",
+                    "latin": "ni",
+                    "nature": "pronom",
+                    "role": "pronom"
+                  }
+                ],
+                "glose": "il m’a plu : j’ai aimé",
+                "francais_indices": [
+                  6,
+                  7,
+                  8
+                ]
+              },
+              {
+                "arabe": "هو",
+                "latin": "houwa",
+                "mot_id": "a1-01-houwa",
+                "nature": "pronom",
+                "glose": "lui, il",
+                "francais_indices": [
+                  9,
+                  10
+                ]
+              },
+              {
+                "arabe": "الديكور",
+                "latin": "ddikour",
+                "mot_id": "b2-75-dikour",
+                "nature": "nom",
+                "glose": "le décor",
+                "francais_indices": [
+                  11,
+                  12
+                ]
+              }
+            ]
+          },
+          "suivant": "sujet"
+        },
+        {
+          "phrase": {
+            "arabe": "فين الباب؟",
+            "latin": "fin lbab?",
+            "francais": "Où est la porte ?",
+            "audio": null,
+            "segments": [
+              {
+                "arabe": "فين",
+                "latin": "fin",
+                "mot_id": "a1-02-fin",
+                "nature": "interrogatif",
+                "glose": "où",
+                "francais_indices": [
+                  0,
+                  1
+                ]
+              },
+              {
+                "arabe": "الباب",
+                "latin": "lbab",
+                "mot_id": "a1-07-bab",
+                "nature": "nom",
+                "parties": [
+                  {
+                    "arabe": "ال",
+                    "latin": "l",
+                    "role": "article"
+                  },
+                  {
+                    "arabe": "باب",
+                    "latin": "bab",
+                    "role": "radical"
+                  }
+                ],
+                "glose": "la porte",
+                "francais_indices": [
+                  2,
+                  3
+                ]
+              }
+            ]
+          },
+          "suivant": "fin-froid"
+        }
+      ],
+      "fin": null
+    },
+    {
+      "id": "sujet",
+      "personnage": "Zineb",
+      "replique": {
+        "arabe": "زوين! و شنو عجبك كتر؟",
+        "latin": "zwin! w chnou 3ejbek kter?",
+        "francais": "C’est beau ! Et qu’est-ce qui t’a plu le plus ?",
+        "audio": null,
+        "segments": [
+          {
+            "arabe": "زوين",
+            "latin": "zwin",
+            "mot_id": "a1-11-zwin",
+            "nature": "adjectif",
+            "glose": "beau",
+            "francais_indices": [
+              0,
+              1,
+              2
+            ]
+          },
+          {
+            "arabe": "و",
+            "latin": "w",
+            "mot_id": "a1-01-w",
+            "nature": "connecteur",
+            "glose": "et",
+            "francais_indices": [
+              3
+            ]
+          },
+          {
+            "arabe": "شنو",
+            "latin": "chnou",
+            "mot_id": "a1-01-chnou",
+            "nature": "interrogatif",
+            "glose": "quoi",
+            "francais_indices": [
+              4,
+              5,
+              6
+            ]
+          },
+          {
+            "arabe": "عجبك",
+            "latin": "3ejbek",
+            "mot_id": null,
+            "nature": "verbe",
+            "parties": [
+              {
+                "arabe": "عجب",
+                "latin": "3ejb",
+                "role": "radical"
+              },
+              {
+                "arabe": "ك",
+                "latin": "ek",
+                "nature": "pronom",
+                "role": "pronom"
+              }
+            ],
+            "glose": "il t’a plu",
+            "francais_indices": [
+              7,
+              8,
+              9
+            ]
+          },
+          {
+            "arabe": "كتر",
+            "latin": "kter",
+            "mot_id": "a1-15-kter",
+            "nature": "adverbe",
+            "glose": "plus, davantage",
+            "francais_indices": [
+              10,
+              11
+            ]
+          }
+        ]
+      },
+      "choix": [
+        {
+          "phrase": {
+            "arabe": "اللي عجبني كتر هو التمثيل.",
+            "latin": "lli 3jebni kter houwa ttemtil.",
+            "francais": "Ce qui m’a plu le plus, c’est le jeu des acteurs.",
+            "audio": null,
+            "segments": [
+              {
+                "arabe": "اللي",
+                "latin": "lli",
+                "mot_id": null,
+                "nature": "connecteur",
+                "glose": "qui, que",
+                "francais_indices": [
+                  0,
+                  1
+                ]
+              },
+              {
+                "arabe": "عجبني",
+                "latin": "3jebni",
+                "mot_id": null,
+                "nature": "verbe",
+                "parties": [
+                  {
+                    "arabe": "عجب",
+                    "latin": "3jeb",
+                    "role": "radical"
+                  },
+                  {
+                    "arabe": "ني",
+                    "latin": "ni",
+                    "nature": "pronom",
+                    "role": "pronom"
+                  }
+                ],
+                "glose": "il m’a plu : j’ai aimé",
+                "francais_indices": [
+                  2,
+                  3,
+                  4
+                ]
+              },
+              {
+                "arabe": "كتر",
+                "latin": "kter",
+                "mot_id": "a1-15-kter",
+                "nature": "adverbe",
+                "glose": "plus, davantage",
+                "francais_indices": [
+                  5,
+                  6
+                ]
+              },
+              {
+                "arabe": "هو",
+                "latin": "houwa",
+                "mot_id": "a1-01-houwa",
+                "nature": "pronom",
+                "glose": "lui, il",
+                "francais_indices": [
+                  7,
+                  8
+                ]
+              },
+              {
+                "arabe": "التمثيل",
+                "latin": "ttemtil",
+                "mot_id": "b2-75-temtil",
+                "nature": "nom",
+                "glose": "le jeu des acteurs",
+                "francais_indices": [
+                  9,
+                  10,
+                  11,
+                  12
+                ]
+              }
+            ]
+          },
+          "suivant": "fin-film"
+        },
+        {
+          "phrase": {
+            "arabe": "اللي عجبني هي النهاية: مؤثّرة بزاف!",
+            "latin": "lli 3jebni hiya nnihaya: mou2ettira bezzaf!",
+            "francais": "Ce qui m’a plu, c’est la fin : très émouvante !",
+            "audio": null,
+            "segments": [
+              {
+                "arabe": "اللي",
+                "latin": "lli",
+                "mot_id": null,
+                "nature": "connecteur",
+                "glose": "qui, que",
+                "francais_indices": [
+                  0,
+                  1
+                ]
+              },
+              {
+                "arabe": "عجبني",
+                "latin": "3jebni",
+                "mot_id": null,
+                "nature": "verbe",
+                "parties": [
+                  {
+                    "arabe": "عجب",
+                    "latin": "3jeb",
+                    "role": "radical"
+                  },
+                  {
+                    "arabe": "ني",
+                    "latin": "ni",
+                    "nature": "pronom",
+                    "role": "pronom"
+                  }
+                ],
+                "glose": "il m’a plu : j’ai aimé",
+                "francais_indices": [
+                  2,
+                  3,
+                  4
+                ]
+              },
+              {
+                "arabe": "هي",
+                "latin": "hiya",
+                "mot_id": "a1-01-hiya",
+                "nature": "pronom",
+                "glose": "elle",
+                "francais_indices": [
+                  5,
+                  6
+                ]
+              },
+              {
+                "arabe": "النهاية",
+                "latin": "nnihaya",
+                "mot_id": "b1-38-nihaya",
+                "nature": "nom",
+                "parties": [
+                  {
+                    "arabe": "ال",
+                    "latin": "n",
+                    "nature": "article",
+                    "role": "article"
+                  },
+                  {
+                    "arabe": "نهاية",
+                    "latin": "nihaya",
+                    "role": "radical"
+                  }
+                ],
+                "glose": "la fin",
+                "francais_indices": [
+                  7,
+                  8
+                ]
+              },
+              {
+                "arabe": "مؤثّرة",
+                "latin": "mou2ettira",
+                "mot_id": "b2-75-mou2ettir",
+                "nature": "adjectif",
+                "glose": "émouvante",
+                "francais_indices": [
+                  10
+                ]
+              },
+              {
+                "arabe": "بزاف",
+                "latin": "bezzaf",
+                "mot_id": "a1-03-bezzaf",
+                "nature": "adverbe",
+                "glose": "beaucoup, très",
+                "francais_indices": [
+                  9
+                ]
+              }
+            ]
+          },
+          "suivant": "fin-film"
+        }
+      ],
+      "fin": null
+    },
+    {
+      "id": "fin-film",
+      "personnage": "Zineb",
+      "replique": {
+        "arabe": "و كيفاش كيسالي الفيلم؟",
+        "latin": "w kifach kaysali lfilm?",
+        "francais": "Et comment finit le film ?",
+        "audio": null,
+        "segments": [
+          {
+            "arabe": "و",
+            "latin": "w",
+            "mot_id": "a1-01-w",
+            "nature": "connecteur",
+            "glose": "et",
+            "francais_indices": [
+              0
+            ]
+          },
+          {
+            "arabe": "كيفاش",
+            "latin": "kifach",
+            "mot_id": "a1-10-kifach",
+            "nature": "interrogatif",
+            "glose": "comment",
+            "francais_indices": [
+              1
+            ]
+          },
+          {
+            "arabe": "كيسالي",
+            "latin": "kaysali",
+            "mot_id": "a1-06-sala",
+            "nature": "verbe",
+            "parties": [
+              {
+                "arabe": "كي",
+                "latin": "kay",
+                "role": "prefixe"
+              },
+              {
+                "arabe": "سالي",
+                "latin": "sali",
+                "role": "radical"
+              }
+            ],
+            "glose": "il finit",
+            "francais_indices": [
+              2
+            ]
+          },
+          {
+            "arabe": "الفيلم",
+            "latin": "lfilm",
+            "mot_id": "a1-15-film",
+            "nature": "nom",
+            "parties": [
+              {
+                "arabe": "ال",
+                "latin": "l",
+                "role": "article"
+              },
+              {
+                "arabe": "فيلم",
+                "latin": "film",
+                "role": "radical"
+              }
+            ],
+            "glose": "le film",
+            "francais_indices": [
+              3,
+              4
+            ]
+          }
+        ]
+      },
+      "choix": [
+        {
+          "phrase": {
+            "arabe": "لا، ما غاديش نحرق ليك الفيلم!",
+            "latin": "la, ma ghadich n7re9 lik lfilm!",
+            "francais": "Non, je ne vais pas te gâcher la fin !",
+            "audio": null,
+            "segments": [
+              {
+                "arabe": "لا",
+                "latin": "la",
+                "mot_id": null,
+                "nature": "adverbe",
+                "glose": "non",
+                "francais_indices": [
+                  0
+                ]
+              },
+              {
+                "arabe": "ما غاديش نحرق ليك الفيلم",
+                "latin": "ma ghadich n7re9 lik lfilm",
+                "mot_id": "b2-75-7re9-lfilm",
+                "nature": "expression",
+                "glose": "je ne vais pas te gâcher la fin du film",
+                "francais_indices": [
+                  1,
+                  2,
+                  3,
+                  4,
+                  5,
+                  6,
+                  7,
+                  8
+                ]
+              }
+            ]
+          },
+          "suivant": "merci"
+        },
+        {
+          "phrase": {
+            "arabe": "الجمل كيموت!",
+            "latin": "jjmel kaymout!",
+            "francais": "Le chameau meurt !",
+            "audio": null,
+            "segments": [
+              {
+                "arabe": "الجمل",
+                "latin": "jjmel",
+                "mot_id": "a2-20-jmel",
+                "nature": "nom",
+                "glose": "le chameau",
+                "francais_indices": [
+                  0,
+                  1
+                ]
+              },
+              {
+                "arabe": "كيموت",
+                "latin": "kaymout",
+                "mot_id": "b2-70-mout",
+                "nature": "verbe",
+                "glose": "il meurt",
+                "francais_indices": [
+                  2
+                ]
+              }
+            ]
+          },
+          "suivant": "brule"
+        }
+      ],
+      "fin": null
+    },
+    {
+      "id": "brule",
+      "personnage": "Zineb",
+      "replique": {
+        "arabe": "ناري! حرقتي ليّا الفيلم!",
+        "latin": "nari! 7re9ti liya lfilm!",
+        "francais": "Oh non ! Tu m’as gâché la fin !",
+        "audio": null,
+        "segments": [
+          {
+            "arabe": "ناري",
+            "latin": "nari",
+            "mot_id": "a2-35-nari",
+            "nature": "expression",
+            "glose": "oh non !",
+            "francais_indices": [
+              0,
+              1
+            ]
+          },
+          {
+            "arabe": "حرقتي ليّا الفيلم",
+            "latin": "7re9ti liya lfilm",
+            "mot_id": "b2-75-7re9-lfilm",
+            "nature": "expression",
+            "glose": "tu m’as gâché la fin du film",
+            "francais_indices": [
+              2,
+              3,
+              4,
+              5,
+              6,
+              7
+            ]
+          }
+        ]
+      },
+      "choix": [
+        {
+          "phrase": {
+            "arabe": "كنضحك معاك! الجمل كيتزوّج!",
+            "latin": "kanD7ek m3ak! jjmel kaytzewwej!",
+            "francais": "Je plaisante avec toi ! Le chameau se marie !",
+            "audio": null,
+            "segments": [
+              {
+                "arabe": "كنضحك",
+                "latin": "kanD7ek",
+                "mot_id": "b1-51-d7ek",
+                "nature": "verbe",
+                "glose": "je ris",
+                "francais_indices": [
+                  0,
+                  1
+                ]
+              },
+              {
+                "arabe": "معاك",
+                "latin": "m3ak",
+                "mot_id": "a1-02-m3a",
+                "nature": "preposition",
+                "parties": [
+                  {
+                    "arabe": "معا",
+                    "latin": "m3a",
+                    "nature": "preposition",
+                    "role": "radical"
+                  },
+                  {
+                    "arabe": "ك",
+                    "latin": "k",
+                    "nature": "pronom",
+                    "role": "pronom"
+                  }
+                ],
+                "glose": "avec toi",
+                "francais_indices": [
+                  2,
+                  3
+                ]
+              },
+              {
+                "arabe": "الجمل",
+                "latin": "jjmel",
+                "mot_id": "a2-20-jmel",
+                "nature": "nom",
+                "glose": "le chameau",
+                "francais_indices": [
+                  4,
+                  5
+                ]
+              },
+              {
+                "arabe": "كيتزوّج",
+                "latin": "kaytzewwej",
+                "mot_id": "b1-49-tzewwej",
+                "nature": "verbe",
+                "glose": "il se marie",
+                "francais_indices": [
+                  6,
+                  7
+                ]
+              }
+            ]
+          },
+          "suivant": "fin-ami"
+        },
+        {
+          "phrase": {
+            "arabe": "سمح ليا! ما درتوش بالعاني!",
+            "latin": "sme7 liya! ma dertouch bel3ani!",
+            "francais": "Pardon ! Je ne l’ai pas fait exprès !",
+            "audio": null,
+            "segments": [
+              {
+                "arabe": "سمح ليا",
+                "latin": "sme7 liya",
+                "mot_id": null,
+                "nature": "expression",
+                "glose": "pardon, à un homme",
+                "francais_indices": [
+                  0
+                ]
+              },
+              {
+                "arabe": "ما درتوش",
+                "latin": "ma dertouch",
+                "mot_id": "a1-01-dar",
+                "nature": "verbe",
+                "glose": "je ne l’ai pas fait",
+                "francais_indices": [
+                  1,
+                  2,
+                  3,
+                  4,
+                  5,
+                  6
+                ]
+              },
+              {
+                "arabe": "بالعاني",
+                "latin": "bel3ani",
+                "mot_id": "b1-42-bel3ani",
+                "nature": "adverbe",
+                "glose": "exprès",
+                "francais_indices": [
+                  7
+                ]
+              }
+            ]
+          },
+          "suivant": "fin-ami"
+        }
+      ],
+      "fin": null
+    },
+    {
+      "id": "merci",
+      "personnage": "Zineb",
+      "replique": {
+        "arabe": "شكرا! واش كيستحقّ التيكي؟",
+        "latin": "choukran! wach kaysta7e99 ttiki?",
+        "francais": "Merci ! Est-ce qu’il vaut le ticket ?",
+        "audio": null,
+        "segments": [
+          {
+            "arabe": "شكرا",
+            "latin": "choukran",
+            "mot_id": "a1-01-choukran",
+            "nature": "expression",
+            "glose": "merci",
+            "francais_indices": [
+              0
+            ]
+          },
+          {
+            "arabe": "واش",
+            "latin": "wach",
+            "mot_id": "a1-01-wach",
+            "nature": "interrogatif",
+            "glose": "est-ce que",
+            "francais_indices": [
+              1,
+              2
+            ]
+          },
+          {
+            "arabe": "كيستحقّ",
+            "latin": "kaysta7e99",
+            "mot_id": "b2-64-sta7e99",
+            "nature": "verbe",
+            "glose": "il mérite",
+            "francais_indices": [
+              3,
+              4
+            ]
+          },
+          {
+            "arabe": "التيكي",
+            "latin": "ttiki",
+            "mot_id": "a2-30-tiki",
+            "nature": "nom",
+            "parties": [
+              {
+                "arabe": "ال",
+                "latin": "t",
+                "role": "article"
+              },
+              {
+                "arabe": "تيكي",
+                "latin": "tiki",
+                "role": "radical"
+              }
+            ],
+            "glose": "le ticket",
+            "francais_indices": [
+              5,
+              6
+            ]
+          }
+        ]
+      },
+      "choix": [
+        {
+          "phrase": {
+            "arabe": "إيه، كيستحقّ تتفرّج فيه!",
+            "latin": "iyeh, kaysta7e99 ttferrej fih!",
+            "francais": "Oui, il vaut la peine d’être regardé !",
+            "audio": null,
+            "segments": [
+              {
+                "arabe": "إيه",
+                "latin": "iyeh",
+                "mot_id": "a1-01-iyeh",
+                "nature": "expression",
+                "glose": "oui",
+                "francais_indices": [
+                  0
+                ]
+              },
+              {
+                "arabe": "كيستحقّ",
+                "latin": "kaysta7e99",
+                "mot_id": "b2-64-sta7e99",
+                "nature": "verbe",
+                "glose": "il mérite",
+                "francais_indices": [
+                  1,
+                  2,
+                  3,
+                  4
+                ]
+              },
+              {
+                "arabe": "تتفرّج",
+                "latin": "ttferrej",
+                "mot_id": "a2-30-tferrej",
+                "nature": "verbe",
+                "parties": [
+                  {
+                    "arabe": "ت",
+                    "latin": "t",
+                    "role": "prefixe"
+                  },
+                  {
+                    "arabe": "تفرّج",
+                    "latin": "tferrej",
+                    "role": "radical"
+                  }
+                ],
+                "glose": "regarder, avec « elle »",
+                "francais_indices": [
+                  5,
+                  6,
+                  7
+                ]
+              },
+              {
+                "arabe": "فيه",
+                "latin": "fih",
+                "mot_id": "a2-22-fih",
+                "nature": "preposition",
+                "parties": [
+                  {
+                    "arabe": "في",
+                    "latin": "fi",
+                    "nature": "preposition",
+                    "role": "radical"
+                  },
+                  {
+                    "arabe": "ه",
+                    "latin": "h",
+                    "nature": "pronom",
+                    "role": "pronom"
+                  }
+                ],
+                "glose": "dedans ; dans lui",
+                "francais_indices": [
+                  5,
+                  6,
+                  7
+                ]
+              }
+            ]
+          },
+          "suivant": "fin-ami"
+        },
+        {
+          "phrase": {
+            "arabe": "طويل شوية، ولكن كيستحقّ.",
+            "latin": "Twil chwiya, walakin kaysta7e99.",
+            "francais": "Un peu long, mais il en vaut la peine.",
+            "audio": null,
+            "segments": [
+              {
+                "arabe": "طويل",
+                "latin": "Twil",
+                "mot_id": "a1-11-twil",
+                "nature": "adjectif",
+                "glose": "long",
+                "francais_indices": [
+                  2
+                ]
+              },
+              {
+                "arabe": "شوية",
+                "latin": "chwiya",
+                "mot_id": "a1-01-chwiya",
+                "nature": "adverbe",
+                "glose": "un peu",
+                "francais_indices": [
+                  0,
+                  1
+                ]
+              },
+              {
+                "arabe": "ولكن",
+                "latin": "walakin",
+                "mot_id": "a1-02-walakin",
+                "nature": "connecteur",
+                "glose": "mais",
+                "francais_indices": [
+                  3
+                ]
+              },
+              {
+                "arabe": "كيستحقّ",
+                "latin": "kaysta7e99",
+                "mot_id": "b2-64-sta7e99",
+                "nature": "verbe",
+                "glose": "il mérite",
+                "francais_indices": [
+                  4,
+                  5,
+                  6,
+                  7,
+                  8
+                ]
+              }
+            ]
+          },
+          "suivant": "fin-ami"
+        }
+      ],
+      "fin": null
+    },
+    {
+      "id": "fin-ami",
+      "personnage": "Zineb",
+      "replique": {
+        "arabe": "شوّقتيني! يلاه، غادي نشري التيكي!",
+        "latin": "chewwe9tini! yallah, ghadi nchri ttiki!",
+        "francais": "Tu m’as donné envie ! Allez, je vais acheter le ticket !",
+        "audio": null,
+        "segments": [
+          {
+            "arabe": "شوّقتيني",
+            "latin": "chewwe9tini",
+            "mot_id": "b2-75-chewwe9tini",
+            "nature": "verbe",
+            "glose": "tu m’as donné envie",
+            "francais_indices": [
+              0,
+              1,
+              2,
+              3,
+              4
+            ]
+          },
+          {
+            "arabe": "يلاه",
+            "latin": "yallah",
+            "mot_id": "a1-13-yallah",
+            "nature": "expression",
+            "glose": "allons-y, allez",
+            "francais_indices": [
+              5
+            ]
+          },
+          {
+            "arabe": "غادي نشري",
+            "latin": "ghadi nchri",
+            "mot_id": "a1-04-chra",
+            "nature": "verbe",
+            "glose": "acheter, futur, avec « je »",
+            "francais_indices": [
+              6,
+              7,
+              8
+            ]
+          },
+          {
+            "arabe": "التيكي",
+            "latin": "ttiki",
+            "mot_id": "a2-30-tiki",
+            "nature": "nom",
+            "parties": [
+              {
+                "arabe": "ال",
+                "latin": "t",
+                "role": "article"
+              },
+              {
+                "arabe": "تيكي",
+                "latin": "tiki",
+                "role": "radical"
+              }
+            ],
+            "glose": "le ticket",
+            "francais_indices": [
+              9,
+              10
+            ]
+          }
+        ]
+      },
+      "choix": [],
+      "fin": {
+        "type": "reussie",
+        "explication": "Zineb entre dans la salle avec un paquet de mouchoirs. Tu as donné ton avis, et la surprise est sauve, ou presque."
+      }
+    },
+    {
+      "id": "fin-froid",
+      "personnage": "Zineb",
+      "replique": {
+        "arabe": "الباب من هنا. بسلامة!",
+        "latin": "lbab men hna. bslama!",
+        "francais": "La porte est par ici. Au revoir !",
+        "audio": null,
+        "segments": [
+          {
+            "arabe": "الباب",
+            "latin": "lbab",
+            "mot_id": "a1-07-bab",
+            "nature": "nom",
+            "parties": [
+              {
+                "arabe": "ال",
+                "latin": "l",
+                "role": "article"
+              },
+              {
+                "arabe": "باب",
+                "latin": "bab",
+                "role": "radical"
+              }
+            ],
+            "glose": "la porte",
+            "francais_indices": [
+              0,
+              1
+            ]
+          },
+          {
+            "arabe": "من",
+            "latin": "men",
+            "mot_id": "a1-01-men",
+            "nature": "preposition",
+            "glose": "de",
+            "francais_indices": [
+              2,
+              3
+            ]
+          },
+          {
+            "arabe": "هنا",
+            "latin": "hna",
+            "mot_id": "a1-01-hna",
+            "nature": "adverbe",
+            "glose": "ici",
+            "francais_indices": [
+              4
+            ]
+          },
+          {
+            "arabe": "بسلامة",
+            "latin": "bslama",
+            "mot_id": "a1-01-bslama",
+            "nature": "expression",
+            "glose": "au revoir",
+            "francais_indices": [
+              5,
+              6
+            ]
+          }
+        ]
+      },
+      "choix": [],
+      "fin": {
+        "type": "maladroite",
+        "explication": "Le film de son frère, et tu t’es endormi… Commence plutôt par ce qui t’a plu : lli 3jebni houwa…"
+      }
+    }
+  ],
+  "source": {
+    "type": "modele",
+    "ref": null
+  },
+  "doute": null,
+  "review_status": "a_relire"
+}

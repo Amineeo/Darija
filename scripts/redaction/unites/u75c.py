@@ -9,7 +9,7 @@ F('parler-dun-film',["Pour dire le sujet : lfilm kayhDer 3la…, « le film parl
  "3la ach kayhDer lfilm? ||0 De|1 quoi|2 parle|3 le film ?",
  "lfilm kay7ki 3la wa7ed ddouwar f jjbel. || Le film| raconte l’histoire| d’|3,4 un village| dans| la montagne.",
  "lbaTal kaymettel m3a tilila. || Le héros| joue| avec| Tilila.",
- "hada film romansi: tilila katzewwej m3a jjaR.".replace("jjaR","jjar").replace("katzewwej","katzewwej")+" || C’est| un film| romantique :| Tilila| se marie| avec| le voisin.",
+ "hada film roumansi: tilila katzewwej m3a jjaR.".replace("jjaR","jjar").replace("katzewwej","katzewwej")+" || C’est| un film| romantique :| Tilila| se marie| avec| le voisin.",
  "had l9iSSa 7a9i9iya, w9e3at f 3am tes3in. || Cette| histoire| est vraie,| elle s’est passée|4,5,6 en 90.".replace("w9e3at f 3am tes3in","w9e3at hna").replace("|4,5,6 en 90","| ici"),
  "lfilm kaybda f lma7eTTa, w kaysali f lma7eTTa. || Le film| commence| à| la gare| et| finit| à| la gare.",
  "lbaTal kay7lem bezzaf, walakin ma_kaydir walou. || Le héros| rêve| beaucoup,| mais|4,5 il ne fait rien.",
@@ -17,8 +17,8 @@ F('parler-dun-film',["Pour dire le sujet : lfilm kayhDer 3la…, « le film parl
  "hada film_wata2i9i, kayhDer 3la lma. || C’est| un documentaire,| il parle| de| l’eau."],
  "lfilm kayhDer men jjmel. || Le film| parle| de| le chameau.".replace("| de| le chameau","|2,3 du chameau"),"« Parler de » : kayhDer 3la, pas men.",
  "kayhDer m3a veut dire « parler avec » : lbaTal kayhDer m3a jjmel, « le héros parle avec le chameau ». Une petite préposition, et c’est un autre film.",[
- ('preposition',"lfilm kayhDer dyal…","Le sujet du film vient avec 3la."),
- ('conjugaison',"l9iSSa kayhDer 3la…","l9iSSa est féminin : kathDer."),
+ ('vocabulaire',"lfilm kayhDer dyal…","Le sujet du film vient avec 3la."),
+ ('temps',"l9iSSa kayhDer 3la…","l9iSSa est féminin : kathDer."),
  ('ordre',"tout raconter, la fin comprise","Garde la fin pour toi : ma ghadich n7re9 lik lfilm.")])
 F('lli-3jebni',["Pour dire ce qui t’a plu : lli 3jebni, « ce qui m’a plu », puis houwa ou hiya, puis le nom.","houwa ou hiya s’accorde avec le nom qui suit : lli 3jebni houwa ttemtil, lli 3jebni hiya l9iSSa.","Ce qui ne t’a pas plu : lli ma 3jebnich. On commence souvent par le bon, puis walakin."],
  "lli 3jebni f lfilm houwa ttemtil. ||0 Ce qui|1 m’a plu| dans| le film,|4 c’est|5 le jeu des acteurs.",
@@ -58,14 +58,14 @@ F('vaut-la-peine',["Pour recommander : lfilm kaysta7e99 ttferrej fih, « le film
  "had lfilm kaysta7e99 kattferrej fih. || Ce| film|2 vaut la peine|3,4 d’être regardé.","Après kaysta7e99, le verbe perd kat- : ttferrej fih.",
  "ma kayswach, « il ne vaut pas », est plus dur : lfilm ma kayswach derhem. À garder pour les amis, pas pour le réalisateur.",[
  ('accord',"l9iSSa kaysta7e99","l9iSSa est féminin : katsta7e99."),
- ('conjugaison',"kaysta7e99 kattferrej","Forme courte après kaysta7e99 : ttferrej."),
- ('preposition',"kaysta7e99 ttferrej, sans fih","On dit tferrej f : fih reprend le film.")])
+ ('temps',"kaysta7e99 kattferrej","Forme courte après kaysta7e99 : ttferrej."),
+ ('vocabulaire',"kaysta7e99 ttferrej, sans fih","On dit tferrej f : fih reprend le film.")])
 
 u.dialogue("Silence, le chameau tourne","Un studio de cinéma, près de Ouarzazate. Adam a trouvé un petit travail et ne l’a dit à personne. Salma le croise, vêtu d’une longue robe blanche.",[
  "Salma : a adam, chnou had lkeswa? fin ghadi? ||0,1 Adam,| c’est quoi,| cette| tenue ?| Où| vas-tu ?",
  "Adam : l sstoudyou! l9it 5edma f film. ana moumettil! || Au| studio !| J’ai trouvé| du travail| dans| un film.| Je suis| acteur !",
  "Salma : moumettil? wach 3endek ddewr_llewwel? || Acteur ?| Est-ce que| tu as| le premier rôle ?",
- "Adam : ta9riban… ana kombars. || Presque…| Je suis| figurant.",
+ "Adam : ta9riban… ana koumbars. || Presque…| Je suis| figurant.",
  "Hicham : mer7ba_bikoum! ana hicham, lmou5rij. lfilm kayhDer 3la wa7ed lbaTal f SSe7ra. || Bienvenue à vous !| Je suis| Hicham,| le réalisateur.| Le film| parle| d’|7,8 un héros| dans| le désert.",
  "Salma : zwin! wach l9iSSa 7a9i9iya? || C’est beau !| Est-ce que| l’histoire| est vraie ?",
  "Hicham : la, walakin ddikour zwin. yallah, nebdaw ttSwir! || Non,| mais| le décor| est beau.| Allez,| commençons| le tournage !",
@@ -82,7 +82,7 @@ u.dialogue("Silence, le chameau tourne","Un studio de cinéma, près de Ouarzaza
  "Adam : w ana? wach ghadi_nban f lfilm? || Et| moi ?| Est-ce qu’| on va me voir| dans| le film ?",
  "Hicham : iyeh… chwiya. ghir rejlik. || Oui…| un peu.| Seulement| tes pieds.",
  "Adam : rejliya? sme3ti a salma? rejliya nnajm! || Mes pieds ?| Tu as entendu,|2,3 Salma ?| Mes pieds| sont la star !".replace("rejliya nnajm! ||","rejliya njoum! ||").replace("| sont la star","| sont des stars")],[
- ("Que fait Adam au studio ?",["Il est figurant","Il a le premier rôle","Il vend des tickets"],0,"ta9riban… ana kombars."),
+ ("Que fait Adam au studio ?",["Il est figurant","Il a le premier rôle","Il vend des tickets"],0,"ta9riban… ana koumbars."),
  ("Pourquoi Hicham dit-il « baraka! » ?",["Adam a oublié sa robe","Le chameau est parti","Adam met trop de temps à mourir"],2,"5emsa dyal d9aye9, w nta ba9i katmout! baraka!"),
  ("Que verra-t-on d’Adam dans le film ?",["Son visage","Ses pieds","Son dos"],1,"iyeh… chwiya. ghir rejlik.")])
 u.texte("La première du film",[
@@ -91,7 +91,7 @@ u.texte("La première du film",[
  "lfilm bda, w jjmel kan f koul le9Ta. || Le film| a commencé,| et| le chameau| était| dans| chaque| scène.",
  "men_be3d sa3a{une_heure}, adam ddah_nn3as. || Au bout d’| une heure,| Adam| s’est endormi.",
  "melli fa9, salma galet lih: « cheft rejlik! kanou zwinin! » || Quand| il s’est réveillé,| Salma|3,4 lui a dit :| « J’ai vu| tes pieds !| Ils étaient| beaux ! »",
- "lyoum, nna9id kteb f jjarida: « ssinaryou 3adi, walakin jjmel moumettil kbir! » || Aujourd’hui,| le critique| a écrit| dans| le journal :| « Le scénario| est ordinaire,| mais| le chameau|9 est un grand |8acteur ! »"],[
+ "lyoum, nna9id kteb f jjarida: « ssinaryou 3adi, walakin jjmel moumettil kbir! » || Aujourd’hui,| le critique| a écrit| dans| le journal :| « Le scénario| est ordinaire,| mais| le chameau|10 est un grand |9acteur ! »"],[
  ("Que fait Adam au bout d’une heure ?",["Il sort","Il s’endort","Il pleure"],1,"adam ddah nn3as."),
  ("Où voit-on le chameau ?",["Dans chaque scène","Seulement au début","Seulement sur l’affiche"],0,"jjmel kan f koul le9Ta."),
  ("Que pense le critique du scénario ?",["Il est excellent","Il est émouvant","Il est ordinaire"],2,"ssinaryou 3adi, walakin jjmel moumettil kbir!")])

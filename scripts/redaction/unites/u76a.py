@@ -18,6 +18,27 @@ def reflechi(pres):
 u=Unite('b2-76-histoire-familiale',('b2-76',)); u.theme='famille'
 N=u.nom
 u.defs('''
+nsibtek ; نسيبتك ; nom ; nsib ; - ; ta belle-mère
+tjawezti ; تجاوزتي ; verbe ; - ; tjawez.تجاوز.r+ti.تي.s ; tu as dépassé
+5iT ; خيط ; nom ; b1-56-5it ; - ; un fil
+yserre7 ; يسرّح ; verbe ; - ; y.ي.a+serre7.سرّح.r ; déboucher
+l9wades ; القوادس ; nom ; b1-52-9adous ; - ; les tuyaux
+annahou ; أنّه ; connecteur ; - ; - ; que
+mas2ala ; مسألة ; nom ; - ; - ; une question, une affaire
+me7taja ; محتاجة ; adjectif ; a2-33-kan7taj ; - ; qui a besoin, au féminin
+y3tani ; يعتني ; verbe ; - ; y.ي.a+3tani.عتني.r ; prendre soin
+chchrik ; الشريك ; nom ; b2-66-chrik ; - ; le partenaire
+ne7tajou ; نحتاجو ; verbe ; a2-33-kan7taj ; ne7taj.نحتاج.r+ou.و.s ; avoir besoin, avec « nous »
+nser9ou ; نسرقو ; verbe ; - ; nser9.نسرق.r+ou.و.s ; voler, avec « nous »
+ma_kay3erfouch ; ما كيعرفوش ; verbe ; - ; - ; ils ne savent pas
+yla7Dou ; يلاحظو ; verbe ; - ; yla7D.يلاحظ.r+ou.و.s ; remarquer, avec « ils »
+ma_ghadich ; ما غاديش ; verbe ; - ; - ; ne va pas
+ngadd ; نقادّ ; verbe ; b1-57-9add ; - ; arranger, avec « je »
+zzaja ; الزاجة ; nom ; b1-57-zaj ; - ; la vitre, le verre
+tSabt ; تصابت ; verbe ; - ; tSab.تصاب.r+t.ت.s ; j’ai été touché
+lfaranSi ; الفرنسي ; adjectif ; - ; - ; français
+ytmelmlou ; يتململو ; verbe ; - ; ytmelml.يتململ.r+ou.و.s ; gigoter, avec « ils »
+kayb9aw ; كيبقاو ; verbe ; - ; kayb9a.كيبقا.r+w.و.s ; ils restent, ils n’arrêtent pas
 7fidi ; حفيدي ; nom ; 7fid ; 7fid.حفيد.r+i.ي.o ; mon petit-fils
 7fid ; حفيد ; nom ; 7fid ; - ; un petit-fils
 7fadi ; حفادي ; nom ; 7fid ; 7fad.حفاد.r+i.ي.o ; mes petits-enfants
@@ -115,11 +136,11 @@ katchbehi ; كتشبهي ; verbe ; b1-58-chbeh ; - ; tu ressembles, à une femme
 7asna ; حسنا ; nom ; - ; - ; Hasna
 mmet ; مّت ; nom ; - ; - ; la mère de
 5watat ; خواتات ; nom ; a1-02-5ti ; - ; des sœurs
-mora ; مورا ; preposition ; - ; - ; après
+moura ; مورا ; preposition ; - ; - ; après
 l3alamiya ; العالمية ; adjectif ; - ; - ; mondiale
 ghadi_njerreb ; غادي نجرّب ; verbe ; a1-11-jerreb ; - ; je vais essayer
 ntfekker ; نتفكّر ; verbe ; - ; - ; me souvenir, avec « je »
-TTofoula ; الطفولة ; nom ; - ; - ; l’enfance
+TToufoula ; الطفولة ; nom ; - ; - ; l’enfance
 wlad ; ولاد ; nom ; a1-02-weld ; - ; les enfants de
 ''')
 u.verbe('semma','semma','سمّى',['nommer, donner un nom ou un surnom à'],('a2-36-bilan',1,0),([('well','semm')],[('ولّ','سمّ')]),conj(['nomme','nommes','nomme','nommons','nommez','nomment'],'nommé','nommer'),'defectueux','sentences.csv:5281','La source donne nsemmiwha ; les autres formes suivent le modèle de wella.',[
