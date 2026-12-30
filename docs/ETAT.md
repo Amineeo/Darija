@@ -232,7 +232,7 @@
   - relues une fois par `relecteur-darija`, puis corrigées ; 14,96 % de mots sans enregistrement (334 sur 2 232) : **la limite reste atteinte, la paire suivante doit faire entendre presque tous ses mots** ;
   - Parcours 81 et 82, puis parcours de suivi avec 82 unités : aucun défaut mesuré ; écrans contrôlés en clair et en sombre ;
   - vu à l'écran : « dar » (il a mis) sans la couleur du verbe dans le texte de la 82, corrigé après les parcours.
-- Unités B2 83 « Les variantes régionales » (19 mots et expressions, verbes `nTe9`, `tkellem`) et 84 « Le mélange darija-français » (18 mots et expressions, verbes `rizerva`, `stressa`), écrites le 30 décembre 2026, en attente de l'accord de l'utilisateur pour la fusion :
+- Unités B2 83 « Les variantes régionales » (19 mots et expressions, verbes `nTe9`, `tkellem`) et 84 « Le mélange darija-français » (18 mots et expressions, verbes `rizerva`, `stressa`), écrites le 30 décembre 2026 et fusionnées le même jour, avec l'accord de l'utilisateur :
   - chacune : 3 fiches, 5 leçons, 55 exercices, dialogue, texte, mise en situation ; 25 et 27 enregistrements réels, comparés à leur texte par transcription automatique ;
   - relues une fois par `relecteur-darija`, puis corrigées ; 14,98 % de mots sans enregistrement (340 sur 2 269) : **la limite reste atteinte, la paire suivante doit faire entendre presque tous ses mots** ;
   - toutes les notions de `content/grammaire.json` ont maintenant leur fiche ; le test de la carte des notions vérifie l'état « à venir » en retirant une fiche ;
