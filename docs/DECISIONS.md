@@ -833,6 +833,19 @@ Plan accepté par l'utilisateur le 27 décembre 2026.
 | `b7al` devant un nom, `b7al ila` devant une phrase entière | les deux exemples qui faisaient l'inverse ont été récrits |
 | `traks`, `lpark`, `lfilaj` écrits sans `x`, `c` seul ni `v` | translittération du cours ; les graphies françaises sont acceptées en réponse |
 
+## Unités B2 81 et 82
+
+| Décision | Raison |
+|---|---|
+| `hada we9tou` / `hada we9tha` : `hada` ne change pas, seule la fin change | le démonstratif suit `we9t`, masculin, et non la chose nommée |
+| `men ktert ma` + verbe conjugué, avec la précision « ce `ma` ne nie rien » | sinon l'apprenant y lit une négation |
+| `rreb3a` pour quatre heures | `larb3a` se comprend « mercredi » |
+| `chi zerbiya tkoun Sghira` est le modèle ; la forme avec `lli` n'est pas une faute | la source contient les deux |
+| Note sur `zzerri3a` : souvent des graines de tournesol à grignoter | premier sens entendu au café |
+| `moubtadi2`, `nadir`, `taSmim` gardés avec leur registre ou une forme plus simple | mots soignés, mais attestés |
+| Genre de `SSouf` non affirmé | aucune source ne le tranche |
+| Textes d'écoute 3166, 3636, 4553 repris d'après le son | la version arabe de la source s'en écartait ou l'on avait coupé la phrase |
+
 ## « Mon cahier » par unité
 
 | Décision | Raison |
