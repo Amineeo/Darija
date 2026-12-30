@@ -51,8 +51,8 @@ kenza ; كنزة ; nom ; - ; - ; Kenza
 traktour ; تراكتور ; nom ; - ; - ; un tracteur
 ttraktour ; التراكتور ; nom ; - ; - ; le tracteur
 we9tou ; وقتو ; nom ; - ; we9t.وقت.r+ou.و.o ; son moment
-we9tha ; وقتها ; nom ; - ; we9t.وقت.r+ha.ها.o ; son moment (au féminin)
-men_ktert ; من كثرة ; expression ; - ; - ; à force de
+we9tha ; وقتها ; nom ; - ; we9t.وقت.r+ha.ها.o ; son moment (d’une chose au féminin)
+men_ktert ; من كترة ; expression ; - ; - ; à force de
 yTib ; يطيب ; verbe ; - ; - ; mûrir, avec « il »
 tTib ; تطيب ; verbe ; - ; - ; mûrir, avec « elle »
 Tab ; طاب ; verbe ; - ; - ; il est mûr
@@ -124,6 +124,7 @@ ntbadlou ; نتبادلو ; verbe ; - ; - ; faire des échanges, avec « nous »
 nel9aw ; نلقاو ; verbe ; a2-22-l9a ; - ; trouver, avec « nous »
 ttewSila ; التوصيلة ; nom ; - ; - ; la livraison
 lmounasiba ; المناسبة ; adjectif ; - ; - ; qui convient (soutenu)
+b_ktert ; بكترة ; expression ; - ; - ; à force de
 ila_kanou ; إلا كانوا ; expression ; - ; - ; s’ils étaient (ici : s’ils se sont)
 tte7dou ; تّحدو ; verbe ; - ; - ; ils se sont unis
 TTaba9a ; الطبقة ; nom ; - ; - ; la classe (sociale)

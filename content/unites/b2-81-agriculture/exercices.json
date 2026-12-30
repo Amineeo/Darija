@@ -350,7 +350,13 @@
         }
       ]
     },
-    "autres_ordres": []
+    "autres_ordres": [
+      [
+        0,
+        2,
+        1
+      ]
+    ]
   },
   {
     "id": "b2-81-l1-ex5",
@@ -706,6 +712,122 @@
             "francais_indices": [
               3,
               4
+            ]
+          },
+          {
+            "arabe": "تطيح",
+            "latin": "tTi7",
+            "mot_id": "a1-13-ta7",
+            "nature": "verbe",
+            "glose": "tomber, avec « elle »",
+            "francais_indices": [
+              5
+            ]
+          }
+        ]
+      },
+      {
+        "arabe": "كنتسنّاو تطيح الشتا.",
+        "latin": "kantsennaw tTi7 chchta.",
+        "francais": "Nous attendons que la pluie tombe.",
+        "audio": null,
+        "segments": [
+          {
+            "arabe": "كنتسنّاو",
+            "latin": "kantsennaw",
+            "mot_id": "a1-14-tsenna",
+            "nature": "verbe",
+            "glose": "nous attendons",
+            "francais_indices": [
+              0,
+              1,
+              2
+            ]
+          },
+          {
+            "arabe": "تطيح",
+            "latin": "tTi7",
+            "mot_id": "a1-13-ta7",
+            "nature": "verbe",
+            "glose": "tomber, avec « elle »",
+            "francais_indices": [
+              5
+            ]
+          },
+          {
+            "arabe": "الشتا",
+            "latin": "chchta",
+            "mot_id": "a1-13-chta",
+            "nature": "nom",
+            "parties": [
+              {
+                "arabe": "ال",
+                "latin": "ch",
+                "role": "article"
+              },
+              {
+                "arabe": "شتا",
+                "latin": "chta",
+                "role": "radical"
+              }
+            ],
+            "glose": "la pluie",
+            "francais_indices": [
+              3,
+              4
+            ]
+          }
+        ]
+      },
+      {
+        "arabe": "كنتسنّاو الشتا حتى تطيح.",
+        "latin": "kantsennaw chchta 7tta tTi7.",
+        "francais": "Nous attendons que la pluie tombe.",
+        "audio": null,
+        "segments": [
+          {
+            "arabe": "كنتسنّاو",
+            "latin": "kantsennaw",
+            "mot_id": "a1-14-tsenna",
+            "nature": "verbe",
+            "glose": "nous attendons",
+            "francais_indices": [
+              0,
+              1,
+              2
+            ]
+          },
+          {
+            "arabe": "الشتا",
+            "latin": "chchta",
+            "mot_id": "a1-13-chta",
+            "nature": "nom",
+            "parties": [
+              {
+                "arabe": "ال",
+                "latin": "ch",
+                "role": "article"
+              },
+              {
+                "arabe": "شتا",
+                "latin": "chta",
+                "role": "radical"
+              }
+            ],
+            "glose": "la pluie",
+            "francais_indices": [
+              3,
+              4
+            ]
+          },
+          {
+            "arabe": "حتى",
+            "latin": "7tta",
+            "mot_id": null,
+            "nature": "connecteur",
+            "glose": "jusqu’à ce que",
+            "francais_indices": [
+              5
             ]
           },
           {
@@ -1221,9 +1343,9 @@
     "doute": null,
     "review_status": "a_relire",
     "phrase": {
-      "arabe": "شريت الزرّيعة من السوق.",
-      "latin": "chrit zzerri3a men ssou9.",
-      "francais": "J’ai acheté les graines au marché.",
+      "arabe": "شريت الزرّيعة ديال الڭمح من السوق.",
+      "latin": "chrit zzerri3a dyal lgme7 men ssou9.",
+      "francais": "J’ai acheté les graines de blé au marché.",
       "audio": null,
       "segments": [
         {
@@ -1250,13 +1372,46 @@
           ]
         },
         {
+          "arabe": "ديال",
+          "latin": "dyal",
+          "mot_id": "a1-02-dyal",
+          "nature": "preposition",
+          "glose": "de",
+          "francais_indices": [
+            5
+          ]
+        },
+        {
+          "arabe": "الڭمح",
+          "latin": "lgme7",
+          "mot_id": "a2-34-gme7",
+          "nature": "nom",
+          "parties": [
+            {
+              "arabe": "ال",
+              "latin": "l",
+              "nature": "article",
+              "role": "article"
+            },
+            {
+              "arabe": "ڭمح",
+              "latin": "gme7",
+              "role": "radical"
+            }
+          ],
+          "glose": "le blé",
+          "francais_indices": [
+            6
+          ]
+        },
+        {
           "arabe": "من",
           "latin": "men",
           "mot_id": "a1-01-men",
           "nature": "preposition",
           "glose": "de",
           "francais_indices": [
-            5
+            7
           ]
         },
         {
@@ -1278,7 +1433,7 @@
           ],
           "glose": "le souk",
           "francais_indices": [
-            6
+            8
           ]
         }
       ]
@@ -1299,7 +1454,7 @@
     "id": "b2-81-l2-ex3",
     "type": "transformation",
     "consigne": "Même phrase, pour les petits pois",
-    "explication": "jjelbana est féminin : hadi, et we9tha.",
+    "explication": "jjelbana est féminin : la fin change, we9tha.",
     "cibles": [
       {
         "sorte": "notion",
@@ -1373,8 +1528,8 @@
     },
     "reponses": [
       {
-        "arabe": "الجلبانة، هادي وقتها.",
-        "latin": "jjelbana, hadi we9tha.",
+        "arabe": "الجلبانة، هادا وقتها.",
+        "latin": "jjelbana, hada we9tha.",
         "francais": "Les petits pois, c’est la saison.",
         "audio": null,
         "segments": [
@@ -1391,11 +1546,11 @@
             ]
           },
           {
-            "arabe": "هادي",
-            "latin": "hadi",
-            "mot_id": "a1-02-hadi",
+            "arabe": "هادا",
+            "latin": "hada",
+            "mot_id": "a1-02-hada",
             "nature": "pronom",
-            "glose": "celle-ci, c’est",
+            "glose": "celui-ci, c’est",
             "francais_indices": [
               3,
               4,
@@ -1421,7 +1576,7 @@
                 "nature": "pronom"
               }
             ],
-            "glose": "son moment (au féminin)",
+            "glose": "son moment (d’une chose au féminin)",
             "francais_indices": [
               3,
               4,
@@ -1868,6 +2023,132 @@
             ]
           }
         ]
+      },
+      {
+        "arabe": "هادا الوقت ديال الحصاد!",
+        "latin": "hada lwe9t dyal l7Sad!",
+        "francais": "C’est le moment de la moisson !",
+        "audio": null,
+        "segments": [
+          {
+            "arabe": "هادا",
+            "latin": "hada",
+            "mot_id": "a1-02-hada",
+            "nature": "pronom",
+            "glose": "celui-ci, c’est",
+            "francais_indices": [
+              0,
+              1
+            ]
+          },
+          {
+            "arabe": "الوقت",
+            "latin": "lwe9t",
+            "mot_id": "a1-12-we9t",
+            "nature": "nom",
+            "parties": [
+              {
+                "arabe": "ال",
+                "latin": "l",
+                "role": "article"
+              },
+              {
+                "arabe": "وقت",
+                "latin": "we9t",
+                "role": "radical"
+              }
+            ],
+            "glose": "le temps",
+            "francais_indices": [
+              2,
+              3
+            ]
+          },
+          {
+            "arabe": "ديال",
+            "latin": "dyal",
+            "mot_id": "a1-02-dyal",
+            "nature": "preposition",
+            "glose": "de",
+            "francais_indices": [
+              4
+            ]
+          },
+          {
+            "arabe": "الحصاد",
+            "latin": "l7Sad",
+            "mot_id": "b2-81-7sad",
+            "nature": "nom",
+            "glose": "la moisson",
+            "francais_indices": [
+              5,
+              6
+            ]
+          }
+        ]
+      },
+      {
+        "arabe": "هادا الوقت د الحصاد!",
+        "latin": "hada lwe9t d l7Sad!",
+        "francais": "C’est le moment de la moisson !",
+        "audio": null,
+        "segments": [
+          {
+            "arabe": "هادا",
+            "latin": "hada",
+            "mot_id": "a1-02-hada",
+            "nature": "pronom",
+            "glose": "celui-ci, c’est",
+            "francais_indices": [
+              0,
+              1
+            ]
+          },
+          {
+            "arabe": "الوقت",
+            "latin": "lwe9t",
+            "mot_id": "a1-12-we9t",
+            "nature": "nom",
+            "parties": [
+              {
+                "arabe": "ال",
+                "latin": "l",
+                "role": "article"
+              },
+              {
+                "arabe": "وقت",
+                "latin": "we9t",
+                "role": "radical"
+              }
+            ],
+            "glose": "le temps",
+            "francais_indices": [
+              2,
+              3
+            ]
+          },
+          {
+            "arabe": "د",
+            "latin": "d",
+            "mot_id": "a1-02-dyal",
+            "nature": "preposition",
+            "glose": "de : forme courte de dyal",
+            "francais_indices": [
+              4
+            ]
+          },
+          {
+            "arabe": "الحصاد",
+            "latin": "l7Sad",
+            "mot_id": "b2-81-7sad",
+            "nature": "nom",
+            "glose": "la moisson",
+            "francais_indices": [
+              5,
+              6
+            ]
+          }
+        ]
       }
     ]
   },
@@ -2191,9 +2472,9 @@
       },
       {
         "phrase": {
-          "arabe": "شريت الزرّيعة من السوق.",
-          "latin": "chrit zzerri3a men ssou9.",
-          "francais": "J’ai acheté les graines au marché.",
+          "arabe": "شريت الزرّيعة ديال الڭمح من السوق.",
+          "latin": "chrit zzerri3a dyal lgme7 men ssou9.",
+          "francais": "J’ai acheté les graines de blé au marché.",
           "audio": null,
           "segments": [
             {
@@ -2220,13 +2501,46 @@
               ]
             },
             {
+              "arabe": "ديال",
+              "latin": "dyal",
+              "mot_id": "a1-02-dyal",
+              "nature": "preposition",
+              "glose": "de",
+              "francais_indices": [
+                5
+              ]
+            },
+            {
+              "arabe": "الڭمح",
+              "latin": "lgme7",
+              "mot_id": "a2-34-gme7",
+              "nature": "nom",
+              "parties": [
+                {
+                  "arabe": "ال",
+                  "latin": "l",
+                  "nature": "article",
+                  "role": "article"
+                },
+                {
+                  "arabe": "ڭمح",
+                  "latin": "gme7",
+                  "role": "radical"
+                }
+              ],
+              "glose": "le blé",
+              "francais_indices": [
+                6
+              ]
+            },
+            {
               "arabe": "من",
               "latin": "men",
               "mot_id": "a1-01-men",
               "nature": "preposition",
               "glose": "de",
               "francais_indices": [
-                5
+                7
               ]
             },
             {
@@ -2248,7 +2562,7 @@
               ],
               "glose": "le souk",
               "francais_indices": [
-                6
+                8
               ]
             }
           ]
@@ -2276,7 +2590,7 @@
     },
     "doute": null,
     "review_status": "a_relire",
-    "enonce": "Un ami veut venir aider : « imta ghadi t7eSdou lgme7? » Réponds : « Nous allons le faire le mois prochain » avec le verbe moissonner : « Nous allons moissonner le mois prochain. »",
+    "enonce": "Un ami veut venir aider : « imta ghadi t7eSdou lgme7? » Réponds : « Nous allons moissonner le mois prochain. »",
     "reponses": [
       {
         "arabe": "غادي نحصدو الشهر الجاي.",
@@ -3205,7 +3519,7 @@
     },
     "doute": null,
     "review_status": "a_relire",
-    "enonce": "Dix vaches, immobiles, fixent la même planche. Explique : « Les vaches attendent que la porte s’ouvre. » (s’ouvrir : yt7ell ; en darija, lbger se dit au singulier)",
+    "enonce": "Dix vaches, immobiles, fixent la même planche. Explique : « Les vaches attendent que la porte s’ouvre. » (s’ouvrir : yt7ell ; avec lbger, le verbe est souvent au singulier)",
     "reponses": [
       {
         "arabe": "البقر كيتسنّا الباب يتحلّ.",
@@ -3655,7 +3969,7 @@
     "id": "b2-81-l3-ex11",
     "type": "saisie",
     "consigne": "Répondre en darija",
-    "explication": "bghit, lbger, yakoul, puis ddra.",
+    "explication": "l, « à », puis lbger.",
     "cibles": [
       {
         "sorte": "mot",
@@ -4111,13 +4425,13 @@
     },
     "reponses": [
       {
-        "arabe": "من كثرة الصهد، الخضرة يبسات.",
+        "arabe": "من كترة الصهد، الخضرة يبسات.",
         "latin": "men ktert SSehd, l5ouDra yebsat.",
         "francais": "À force de chaleur, les légumes ont séché.",
         "audio": null,
         "segments": [
           {
-            "arabe": "من كثرة",
+            "arabe": "من كترة",
             "latin": "men ktert",
             "mot_id": null,
             "nature": "expression",
@@ -4187,7 +4501,7 @@
         ]
       },
       {
-        "arabe": "الخضرة يبسات من كثرة الصهد.",
+        "arabe": "الخضرة يبسات من كترة الصهد.",
         "latin": "l5ouDra yebsat men ktert SSehd.",
         "francais": "Les légumes ont séché à force de chaleur.",
         "audio": null,
@@ -4227,7 +4541,7 @@
             ]
           },
           {
-            "arabe": "من كثرة",
+            "arabe": "من كترة",
             "latin": "men ktert",
             "mot_id": null,
             "nature": "expression",
@@ -4283,13 +4597,13 @@
     "doute": null,
     "review_status": "a_relire",
     "phrase": {
-      "arabe": "من كثرة ما سقا، الما دخل ل الدار!",
+      "arabe": "من كترة ما سقا، الما دخل ل الدار!",
       "latin": "men ktert ma s9a, lma d5el l ddar!",
       "francais": "À force d’arroser, l’eau est entrée dans la maison !",
       "audio": null,
       "segments": [
         {
-          "arabe": "من كثرة",
+          "arabe": "من كترة",
           "latin": "men ktert",
           "mot_id": null,
           "nature": "expression",
@@ -4389,7 +4703,17 @@
         }
       ]
     },
-    "autres_ordres": []
+    "autres_ordres": [
+      [
+        3,
+        4,
+        5,
+        6,
+        0,
+        1,
+        2
+      ]
+    ]
   },
   {
     "id": "b2-81-l4-ex5",
@@ -4952,13 +5276,13 @@
     "enonce": "On t’a cherché toute la soirée. Avoue : « À force de fatigue, j’ai dormi dans le verger. » (la fatigue : l3ya ; j’ai dormi : n3est)",
     "reponses": [
       {
-        "arabe": "من كثرة العيا، نعست ف الجنان.",
+        "arabe": "من كترة العيا، نعست ف الجنان.",
         "latin": "men ktert l3ya, n3est f jjnan.",
         "francais": "À force de fatigue, j’ai dormi dans le verger.",
         "audio": null,
         "segments": [
           {
-            "arabe": "من كثرة",
+            "arabe": "من كترة",
             "latin": "men ktert",
             "mot_id": null,
             "nature": "expression",
@@ -5027,7 +5351,82 @@
         ]
       },
       {
-        "arabe": "نعست ف الجنان من كثرة العيا.",
+        "arabe": "بكترة العيا، نعست ف الجنان.",
+        "latin": "b ktert l3ya, n3est f jjnan.",
+        "francais": "À force de fatigue, j’ai dormi dans le verger.",
+        "audio": null,
+        "segments": [
+          {
+            "arabe": "بكترة",
+            "latin": "b ktert",
+            "mot_id": null,
+            "nature": "expression",
+            "glose": "à force de",
+            "francais_indices": [
+              0,
+              1,
+              2
+            ]
+          },
+          {
+            "arabe": "العيا",
+            "latin": "l3ya",
+            "mot_id": null,
+            "nature": "nom",
+            "glose": "la fatigue",
+            "francais_indices": [
+              3
+            ]
+          },
+          {
+            "arabe": "نعست",
+            "latin": "n3est",
+            "mot_id": "a1-09-n3es",
+            "nature": "verbe",
+            "parties": [
+              {
+                "arabe": "نعس",
+                "latin": "n3es",
+                "role": "radical"
+              },
+              {
+                "arabe": "ت",
+                "latin": "t",
+                "role": "suffixe"
+              }
+            ],
+            "glose": "j’ai dormi",
+            "francais_indices": [
+              4,
+              5,
+              6
+            ]
+          },
+          {
+            "arabe": "ف",
+            "latin": "f",
+            "mot_id": "a1-01-f",
+            "nature": "preposition",
+            "glose": "dans",
+            "francais_indices": [
+              7
+            ]
+          },
+          {
+            "arabe": "الجنان",
+            "latin": "jjnan",
+            "mot_id": "b2-81-jnan",
+            "nature": "nom",
+            "glose": "le verger",
+            "francais_indices": [
+              8,
+              9
+            ]
+          }
+        ]
+      },
+      {
+        "arabe": "نعست ف الجنان من كترة العيا.",
         "latin": "n3est f jjnan men ktert l3ya.",
         "francais": "J’ai dormi dans le verger à force de fatigue.",
         "audio": null,
@@ -5078,7 +5477,7 @@
             ]
           },
           {
-            "arabe": "من كثرة",
+            "arabe": "من كترة",
             "latin": "men ktert",
             "mot_id": null,
             "nature": "expression",
@@ -5245,13 +5644,13 @@
       },
       {
         "phrase": {
-          "arabe": "من كثرة الصهد، الخضرة يبسات.",
+          "arabe": "من كترة الصهد، الخضرة يبسات.",
           "latin": "men ktert SSehd, l5ouDra yebsat.",
           "francais": "À force de chaleur, les légumes ont séché.",
           "audio": null,
           "segments": [
             {
-              "arabe": "من كثرة",
+              "arabe": "من كترة",
               "latin": "men ktert",
               "mot_id": null,
               "nature": "expression",
@@ -5348,7 +5747,7 @@
       {
         "arabe": "العنب حلو بزاف!",
         "latin": "l3neb 7lou bezzaf!",
-        "francais": "Le raisin est sucré, très !",
+        "francais": "Le raisin est très sucré !",
         "audio": null,
         "segments": [
           {
@@ -5369,8 +5768,7 @@
             "nature": "adjectif",
             "glose": "sucré",
             "francais_indices": [
-              2,
-              3
+              4
             ]
           },
           {
@@ -5380,7 +5778,8 @@
             "nature": "adverbe",
             "glose": "beaucoup, très",
             "francais_indices": [
-              4
+              2,
+              3
             ]
           }
         ]
@@ -5726,13 +6125,13 @@
     "doute": null,
     "review_status": "a_relire",
     "phrase": {
-      "arabe": "من كثرة الغلّة، ما لقيناش فين نحطّوها.",
+      "arabe": "من كترة الغلّة، ما لقيناش فين نحطّوها.",
       "latin": "men ktert lghella, ma l9inach fin n7eTTouha.",
       "francais": "Tellement il y a de récolte, nous n’avons pas trouvé où la mettre.",
       "audio": null,
       "segments": [
         {
-          "arabe": "من كثرة",
+          "arabe": "من كترة",
           "latin": "men ktert",
           "mot_id": null,
           "nature": "expression",
@@ -6144,6 +6543,60 @@
               3,
               4,
               5
+            ]
+          }
+        ]
+      },
+      {
+        "arabe": "المشماش، جا وقتو!",
+        "latin": "lmechmach, ja we9tou!",
+        "francais": "Les abricots, leur saison est arrivée !",
+        "audio": null,
+        "segments": [
+          {
+            "arabe": "المشماش",
+            "latin": "lmechmach",
+            "mot_id": "b2-81-mechmach",
+            "nature": "nom",
+            "glose": "l’abricot, les abricots",
+            "francais_indices": [
+              0,
+              1
+            ]
+          },
+          {
+            "arabe": "جا",
+            "latin": "ja",
+            "mot_id": "a1-10-fin-ja",
+            "nature": "verbe",
+            "glose": "il est arrivé",
+            "francais_indices": [
+              4,
+              5
+            ]
+          },
+          {
+            "arabe": "وقتو",
+            "latin": "we9tou",
+            "mot_id": null,
+            "nature": "nom",
+            "parties": [
+              {
+                "latin": "we9t",
+                "arabe": "وقت",
+                "role": "radical"
+              },
+              {
+                "latin": "ou",
+                "arabe": "و",
+                "role": "pronom",
+                "nature": "pronom"
+              }
+            ],
+            "glose": "son moment",
+            "francais_indices": [
+              2,
+              3
             ]
           }
         ]
@@ -6603,13 +7056,13 @@
     "enonce": "Ton amie s’inquiète : « 3lach t3eTTelti? » Réponds : « Tellement il y a de pluie, la route est bloquée. » (bloquée : mesdouda)",
     "reponses": [
       {
-        "arabe": "من كثرة الشتا، الطريق مسدودة.",
+        "arabe": "من كترة الشتا، الطريق مسدودة.",
         "latin": "men ktert chchta, TTri9 mesdouda.",
         "francais": "Tellement il y a de pluie, la route est bloquée.",
         "audio": null,
         "segments": [
           {
-            "arabe": "من كثرة",
+            "arabe": "من كترة",
             "latin": "men ktert",
             "mot_id": null,
             "nature": "expression",
@@ -6693,7 +7146,97 @@
         ]
       },
       {
-        "arabe": "الطريق مسدودة من كثرة الشتا.",
+        "arabe": "بكترة الشتا، الطريق مسدودة.",
+        "latin": "b ktert chchta, TTri9 mesdouda.",
+        "francais": "Tellement il y a de pluie, la route est bloquée.",
+        "audio": null,
+        "segments": [
+          {
+            "arabe": "بكترة",
+            "latin": "b ktert",
+            "mot_id": null,
+            "nature": "expression",
+            "glose": "à force de",
+            "francais_indices": [
+              0,
+              1,
+              2,
+              3,
+              4
+            ]
+          },
+          {
+            "arabe": "الشتا",
+            "latin": "chchta",
+            "mot_id": "a1-13-chta",
+            "nature": "nom",
+            "parties": [
+              {
+                "arabe": "ال",
+                "latin": "ch",
+                "role": "article"
+              },
+              {
+                "arabe": "شتا",
+                "latin": "chta",
+                "role": "radical"
+              }
+            ],
+            "glose": "la pluie",
+            "francais_indices": [
+              5
+            ]
+          },
+          {
+            "arabe": "الطريق",
+            "latin": "TTri9",
+            "mot_id": "a1-10-tri9",
+            "nature": "nom",
+            "parties": [
+              {
+                "arabe": "ال",
+                "latin": "T",
+                "role": "article"
+              },
+              {
+                "arabe": "طريق",
+                "latin": "Tri9",
+                "role": "radical"
+              }
+            ],
+            "glose": "le chemin",
+            "francais_indices": [
+              6,
+              7
+            ]
+          },
+          {
+            "arabe": "مسدودة",
+            "latin": "mesdouda",
+            "mot_id": "a2-35-mesdoud",
+            "nature": "adjectif",
+            "parties": [
+              {
+                "arabe": "مسدود",
+                "latin": "mesdoud",
+                "role": "radical"
+              },
+              {
+                "arabe": "ة",
+                "latin": "a",
+                "role": "suffixe"
+              }
+            ],
+            "glose": "fermée, bloquée",
+            "francais_indices": [
+              8,
+              9
+            ]
+          }
+        ]
+      },
+      {
+        "arabe": "الطريق مسدودة من كترة الشتا.",
         "latin": "TTri9 mesdouda men ktert chchta.",
         "francais": "La route est bloquée tellement il y a de pluie.",
         "audio": null,
@@ -6745,7 +7288,7 @@
             ]
           },
           {
-            "arabe": "من كثرة",
+            "arabe": "من كترة",
             "latin": "men ktert",
             "mot_id": null,
             "nature": "expression",

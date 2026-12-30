@@ -346,8 +346,8 @@
       "personnage": "Kenza"
     },
     {
-      "arabe": "نوبتي ف الأربعا. هنا، كل واحد و نوبتو.",
-      "latin": "noubti f larb3a. hna, koul wa7ed w noubtou.",
+      "arabe": "نوبتي ف الربعة. هنا، كل واحد و نوبتو.",
+      "latin": "noubti f rreb3a. hna, koul wa7ed w noubtou.",
       "francais": "Mon tour est à quatre heures. Ici, chacun à son tour.",
       "audio": null,
       "segments": [
@@ -387,10 +387,22 @@
           ]
         },
         {
-          "arabe": "الأربعا",
-          "latin": "larb3a",
-          "mot_id": null,
-          "nature": "nom",
+          "arabe": "الربعة",
+          "latin": "rreb3a",
+          "mot_id": "a1-04-reb3a",
+          "nature": "nombre",
+          "parties": [
+            {
+              "arabe": "ال",
+              "latin": "r",
+              "role": "article"
+            },
+            {
+              "arabe": "ربعة",
+              "latin": "reb3a",
+              "role": "radical"
+            }
+          ],
           "glose": "quatre heures",
           "francais_indices": [
             4,
@@ -893,8 +905,8 @@
       "personnage": "Kenza"
     },
     {
-      "arabe": "شوفيها: ڭالسة تحت الشجرة. هادا وقت نجمع الحوايج.",
-      "latin": "choufiha: galsa te7t chchejra. hada we9t njme3 l7wayej.",
+      "arabe": "شوفيها: ڭالسة تحت الشجرة. هادا الوقت باش نجمع الحوايج.",
+      "latin": "choufiha: galsa te7t chchejra. hada lwe9t bach njme3 l7wayej.",
       "francais": "Regarde-la : elle est assise sous l’arbre. C’est le moment de ramasser le linge.",
       "audio": null,
       "segments": [
@@ -978,14 +990,35 @@
           ]
         },
         {
-          "arabe": "وقت",
-          "latin": "we9t",
+          "arabe": "الوقت",
+          "latin": "lwe9t",
           "mot_id": "a1-12-we9t",
           "nature": "nom",
-          "glose": "temps, moment",
+          "parties": [
+            {
+              "arabe": "ال",
+              "latin": "l",
+              "role": "article"
+            },
+            {
+              "arabe": "وقت",
+              "latin": "we9t",
+              "role": "radical"
+            }
+          ],
+          "glose": "le temps",
           "francais_indices": [
             9,
-            10,
+            10
+          ]
+        },
+        {
+          "arabe": "باش",
+          "latin": "bach",
+          "mot_id": "a2-20-bach",
+          "nature": "connecteur",
+          "glose": "pour, afin de",
+          "francais_indices": [
             11
           ]
         },
@@ -1006,7 +1039,7 @@
               "role": "radical"
             }
           ],
-          "glose": "ranger, faire les bagages, avec « je »",
+          "glose": "je ramasse",
           "francais_indices": [
             12
           ]
@@ -1403,13 +1436,13 @@
       "personnage": "Idir"
     },
     {
-      "arabe": "من كثرة الريحة، النحل هرب ل الجنان ديالي!",
+      "arabe": "من كترة الريحة، النحل هرب ل الجنان ديالي!",
       "latin": "men ktert rri7a, nne7l hreb l jjnan dyali!",
       "francais": "À force de parfum, les abeilles se sont enfuies vers mon verger !",
       "audio": null,
       "segments": [
         {
-          "arabe": "من كثرة",
+          "arabe": "من كترة",
           "latin": "men ktert",
           "mot_id": null,
           "nature": "expression",
@@ -1968,7 +2001,7 @@
           "latin": "ma b9ach",
           "mot_id": "b1-40-b9a",
           "nature": "verbe",
-          "glose": "il ne reste plus",
+          "glose": "il ne… plus",
           "francais_indices": [
             2,
             4
