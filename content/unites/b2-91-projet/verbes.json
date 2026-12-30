@@ -1676,9 +1676,9 @@
     ],
     "phrases": [
       {
-        "arabe": "أنا نتكلّف ب المطعم، و نتا عيّط على صحاب.",
-        "latin": "ana ntkellef b lmeT3am, w nta 3eyyeT 3la S7ab.",
-        "francais": "Moi, je m’occupe du restaurant, et toi, appelle les amis.",
+        "arabe": "أنا نتكلّف ب المطعم، و نتا عيّط على صحابك.",
+        "latin": "ana ntkellef b lmeT3am, w nta 3eyyeT 3la S7abek.",
+        "francais": "Moi, je m’occupe du restaurant, et toi, appelle tes amis.",
         "audio": null,
         "segments": [
           {
@@ -1765,11 +1765,24 @@
             ]
           },
           {
-            "arabe": "صحاب",
-            "latin": "S7ab",
+            "arabe": "صحابك",
+            "latin": "S7abek",
             "mot_id": "a1-01-sa7eb",
             "nature": "nom",
-            "glose": "amis",
+            "parties": [
+              {
+                "arabe": "صحاب",
+                "latin": "S7ab",
+                "role": "radical"
+              },
+              {
+                "arabe": "ك",
+                "latin": "ek",
+                "nature": "pronom",
+                "role": "pronom"
+              }
+            ],
+            "glose": "tes amis",
             "francais_indices": [
               9,
               10
@@ -2007,17 +2020,17 @@
         "review_status": "a_relire"
       },
       {
-        "arabe": "ما نتكلّفش ب الفلوس، عافاك.",
-        "latin": "ma ntkellefch b lflous, 3afak.",
+        "arabe": "ما كنتكلّفش ب الفلوس، عافاك.",
+        "latin": "ma kantkellefch b lflous, 3afak.",
         "francais": "Je ne m’occupe pas de l’argent, s’il te plaît.",
         "audio": null,
         "segments": [
           {
-            "arabe": "ما نتكلّفش",
-            "latin": "ma ntkellefch",
+            "arabe": "ما كنتكلّفش",
+            "latin": "ma kantkellefch",
             "mot_id": "b2-91-tkellef",
             "nature": "verbe",
-            "glose": "ne pas m’occuper, avec « je »",
+            "glose": "je ne m’occupe pas",
             "francais_indices": [
               0,
               1,
@@ -2346,7 +2359,7 @@
     "francais": [
       "organiser"
     ],
-    "arabe": "نضّم",
+    "arabe": "نظّم",
     "latin": "neDDem",
     "modele": "regulier",
     "temps_absents": [],
@@ -2355,7 +2368,7 @@
         "temps": "passe",
         "personne": "1s",
         "polarite": "affirmatif",
-        "arabe": "نضّمت",
+        "arabe": "نظّمت",
         "latin": "neDDemt",
         "parties": [
           {
@@ -2373,7 +2386,7 @@
         "temps": "passe",
         "personne": "1s",
         "polarite": "negatif",
-        "arabe": "ما نضّمتش",
+        "arabe": "ما نظّمتش",
         "latin": "ma neDDemtch",
         "parties": [
           {
@@ -2399,7 +2412,7 @@
         "temps": "passe",
         "personne": "2sm",
         "polarite": "affirmatif",
-        "arabe": "نضّمتي",
+        "arabe": "نظّمتي",
         "latin": "neDDemti",
         "parties": [
           {
@@ -2417,7 +2430,7 @@
         "temps": "passe",
         "personne": "2sm",
         "polarite": "negatif",
-        "arabe": "ما نضّمتيش",
+        "arabe": "ما نظّمتيش",
         "latin": "ma neDDemtich",
         "parties": [
           {
@@ -2443,7 +2456,7 @@
         "temps": "passe",
         "personne": "2sf",
         "polarite": "affirmatif",
-        "arabe": "نضّمتي",
+        "arabe": "نظّمتي",
         "latin": "neDDemti",
         "parties": [
           {
@@ -2461,7 +2474,7 @@
         "temps": "passe",
         "personne": "2sf",
         "polarite": "negatif",
-        "arabe": "ما نضّمتيش",
+        "arabe": "ما نظّمتيش",
         "latin": "ma neDDemtich",
         "parties": [
           {
@@ -2487,7 +2500,7 @@
         "temps": "passe",
         "personne": "3sm",
         "polarite": "affirmatif",
-        "arabe": "نضّم",
+        "arabe": "نظّم",
         "latin": "neDDem",
         "parties": [
           {
@@ -2501,7 +2514,7 @@
         "temps": "passe",
         "personne": "3sm",
         "polarite": "negatif",
-        "arabe": "ما نضّمش",
+        "arabe": "ما نظّمش",
         "latin": "ma neDDemch",
         "parties": [
           {
@@ -2523,7 +2536,7 @@
         "temps": "passe",
         "personne": "3sf",
         "polarite": "affirmatif",
-        "arabe": "نضّمات",
+        "arabe": "نظّمات",
         "latin": "neDDmat",
         "parties": [
           {
@@ -2541,7 +2554,7 @@
         "temps": "passe",
         "personne": "3sf",
         "polarite": "negatif",
-        "arabe": "ما نضّماتش",
+        "arabe": "ما نظّماتش",
         "latin": "ma neDDmatch",
         "parties": [
           {
@@ -2567,7 +2580,7 @@
         "temps": "passe",
         "personne": "1p",
         "polarite": "affirmatif",
-        "arabe": "نضّمنا",
+        "arabe": "نظّمنا",
         "latin": "neDDemna",
         "parties": [
           {
@@ -2585,7 +2598,7 @@
         "temps": "passe",
         "personne": "1p",
         "polarite": "negatif",
-        "arabe": "ما نضّمناش",
+        "arabe": "ما نظّمناش",
         "latin": "ma neDDemnach",
         "parties": [
           {
@@ -2611,7 +2624,7 @@
         "temps": "passe",
         "personne": "2p",
         "polarite": "affirmatif",
-        "arabe": "نضّمتو",
+        "arabe": "نظّمتو",
         "latin": "neDDemtou",
         "parties": [
           {
@@ -2629,7 +2642,7 @@
         "temps": "passe",
         "personne": "2p",
         "polarite": "negatif",
-        "arabe": "ما نضّمتوش",
+        "arabe": "ما نظّمتوش",
         "latin": "ma neDDemtouch",
         "parties": [
           {
@@ -2655,7 +2668,7 @@
         "temps": "passe",
         "personne": "3p",
         "polarite": "affirmatif",
-        "arabe": "نضّمو",
+        "arabe": "نظّمو",
         "latin": "neDDmou",
         "parties": [
           {
@@ -2673,7 +2686,7 @@
         "temps": "passe",
         "personne": "3p",
         "polarite": "negatif",
-        "arabe": "ما نضّموش",
+        "arabe": "ما نظّموش",
         "latin": "ma neDDmouch",
         "parties": [
           {
@@ -2699,7 +2712,7 @@
         "temps": "present",
         "personne": "1s",
         "polarite": "affirmatif",
-        "arabe": "كننضّم",
+        "arabe": "كننظّم",
         "latin": "kanneDDem",
         "parties": [
           {
@@ -2717,7 +2730,7 @@
         "temps": "present",
         "personne": "1s",
         "polarite": "negatif",
-        "arabe": "ما كننضّمش",
+        "arabe": "ما كننظّمش",
         "latin": "ma kanneDDemch",
         "parties": [
           {
@@ -2743,7 +2756,7 @@
         "temps": "present",
         "personne": "2sm",
         "polarite": "affirmatif",
-        "arabe": "كتنضّم",
+        "arabe": "كتنظّم",
         "latin": "katneDDem",
         "parties": [
           {
@@ -2761,7 +2774,7 @@
         "temps": "present",
         "personne": "2sm",
         "polarite": "negatif",
-        "arabe": "ما كتنضّمش",
+        "arabe": "ما كتنظّمش",
         "latin": "ma katneDDemch",
         "parties": [
           {
@@ -2787,7 +2800,7 @@
         "temps": "present",
         "personne": "2sf",
         "polarite": "affirmatif",
-        "arabe": "كتنضّمي",
+        "arabe": "كتنظّمي",
         "latin": "katneDDmi",
         "parties": [
           {
@@ -2809,7 +2822,7 @@
         "temps": "present",
         "personne": "2sf",
         "polarite": "negatif",
-        "arabe": "ما كتنضّميش",
+        "arabe": "ما كتنظّميش",
         "latin": "ma katneDDmich",
         "parties": [
           {
@@ -2839,7 +2852,7 @@
         "temps": "present",
         "personne": "3sm",
         "polarite": "affirmatif",
-        "arabe": "كينضّم",
+        "arabe": "كينظّم",
         "latin": "kayneDDem",
         "parties": [
           {
@@ -2857,7 +2870,7 @@
         "temps": "present",
         "personne": "3sm",
         "polarite": "negatif",
-        "arabe": "ما كينضّمش",
+        "arabe": "ما كينظّمش",
         "latin": "ma kayneDDemch",
         "parties": [
           {
@@ -2883,7 +2896,7 @@
         "temps": "present",
         "personne": "3sf",
         "polarite": "affirmatif",
-        "arabe": "كتنضّم",
+        "arabe": "كتنظّم",
         "latin": "katneDDem",
         "parties": [
           {
@@ -2901,7 +2914,7 @@
         "temps": "present",
         "personne": "3sf",
         "polarite": "negatif",
-        "arabe": "ما كتنضّمش",
+        "arabe": "ما كتنظّمش",
         "latin": "ma katneDDemch",
         "parties": [
           {
@@ -2927,7 +2940,7 @@
         "temps": "present",
         "personne": "1p",
         "polarite": "affirmatif",
-        "arabe": "كننضّمو",
+        "arabe": "كننظّمو",
         "latin": "kanneDDmou",
         "parties": [
           {
@@ -2949,7 +2962,7 @@
         "temps": "present",
         "personne": "1p",
         "polarite": "negatif",
-        "arabe": "ما كننضّموش",
+        "arabe": "ما كننظّموش",
         "latin": "ma kanneDDmouch",
         "parties": [
           {
@@ -2979,7 +2992,7 @@
         "temps": "present",
         "personne": "2p",
         "polarite": "affirmatif",
-        "arabe": "كتنضّمو",
+        "arabe": "كتنظّمو",
         "latin": "katneDDmou",
         "parties": [
           {
@@ -3001,7 +3014,7 @@
         "temps": "present",
         "personne": "2p",
         "polarite": "negatif",
-        "arabe": "ما كتنضّموش",
+        "arabe": "ما كتنظّموش",
         "latin": "ma katneDDmouch",
         "parties": [
           {
@@ -3031,7 +3044,7 @@
         "temps": "present",
         "personne": "3p",
         "polarite": "affirmatif",
-        "arabe": "كينضّمو",
+        "arabe": "كينظّمو",
         "latin": "kayneDDmou",
         "parties": [
           {
@@ -3053,7 +3066,7 @@
         "temps": "present",
         "personne": "3p",
         "polarite": "negatif",
-        "arabe": "ما كينضّموش",
+        "arabe": "ما كينظّموش",
         "latin": "ma kayneDDmouch",
         "parties": [
           {
@@ -3083,7 +3096,7 @@
         "temps": "forme_courte",
         "personne": "1s",
         "polarite": "affirmatif",
-        "arabe": "ننضّم",
+        "arabe": "ننظّم",
         "latin": "nneDDem",
         "parties": [
           {
@@ -3101,7 +3114,7 @@
         "temps": "forme_courte",
         "personne": "1s",
         "polarite": "negatif",
-        "arabe": "ما ننضّمش",
+        "arabe": "ما ننظّمش",
         "latin": "ma nneDDemch",
         "parties": [
           {
@@ -3127,7 +3140,7 @@
         "temps": "forme_courte",
         "personne": "2sm",
         "polarite": "affirmatif",
-        "arabe": "تنضّم",
+        "arabe": "تنظّم",
         "latin": "tneDDem",
         "parties": [
           {
@@ -3145,7 +3158,7 @@
         "temps": "forme_courte",
         "personne": "2sm",
         "polarite": "negatif",
-        "arabe": "ما تنضّمش",
+        "arabe": "ما تنظّمش",
         "latin": "ma tneDDemch",
         "parties": [
           {
@@ -3171,7 +3184,7 @@
         "temps": "forme_courte",
         "personne": "2sf",
         "polarite": "affirmatif",
-        "arabe": "تنضّمي",
+        "arabe": "تنظّمي",
         "latin": "tneDDmi",
         "parties": [
           {
@@ -3193,7 +3206,7 @@
         "temps": "forme_courte",
         "personne": "2sf",
         "polarite": "negatif",
-        "arabe": "ما تنضّميش",
+        "arabe": "ما تنظّميش",
         "latin": "ma tneDDmich",
         "parties": [
           {
@@ -3223,7 +3236,7 @@
         "temps": "forme_courte",
         "personne": "3sm",
         "polarite": "affirmatif",
-        "arabe": "ينضّم",
+        "arabe": "ينظّم",
         "latin": "yneDDem",
         "parties": [
           {
@@ -3241,7 +3254,7 @@
         "temps": "forme_courte",
         "personne": "3sm",
         "polarite": "negatif",
-        "arabe": "ما ينضّمش",
+        "arabe": "ما ينظّمش",
         "latin": "ma yneDDemch",
         "parties": [
           {
@@ -3267,7 +3280,7 @@
         "temps": "forme_courte",
         "personne": "3sf",
         "polarite": "affirmatif",
-        "arabe": "تنضّم",
+        "arabe": "تنظّم",
         "latin": "tneDDem",
         "parties": [
           {
@@ -3285,7 +3298,7 @@
         "temps": "forme_courte",
         "personne": "3sf",
         "polarite": "negatif",
-        "arabe": "ما تنضّمش",
+        "arabe": "ما تنظّمش",
         "latin": "ma tneDDemch",
         "parties": [
           {
@@ -3311,7 +3324,7 @@
         "temps": "forme_courte",
         "personne": "1p",
         "polarite": "affirmatif",
-        "arabe": "ننضّمو",
+        "arabe": "ننظّمو",
         "latin": "nneDDmou",
         "parties": [
           {
@@ -3333,7 +3346,7 @@
         "temps": "forme_courte",
         "personne": "1p",
         "polarite": "negatif",
-        "arabe": "ما ننضّموش",
+        "arabe": "ما ننظّموش",
         "latin": "ma nneDDmouch",
         "parties": [
           {
@@ -3363,7 +3376,7 @@
         "temps": "forme_courte",
         "personne": "2p",
         "polarite": "affirmatif",
-        "arabe": "تنضّمو",
+        "arabe": "تنظّمو",
         "latin": "tneDDmou",
         "parties": [
           {
@@ -3385,7 +3398,7 @@
         "temps": "forme_courte",
         "personne": "2p",
         "polarite": "negatif",
-        "arabe": "ما تنضّموش",
+        "arabe": "ما تنظّموش",
         "latin": "ma tneDDmouch",
         "parties": [
           {
@@ -3415,7 +3428,7 @@
         "temps": "forme_courte",
         "personne": "3p",
         "polarite": "affirmatif",
-        "arabe": "ينضّمو",
+        "arabe": "ينظّمو",
         "latin": "yneDDmou",
         "parties": [
           {
@@ -3437,7 +3450,7 @@
         "temps": "forme_courte",
         "personne": "3p",
         "polarite": "negatif",
-        "arabe": "ما ينضّموش",
+        "arabe": "ما ينظّموش",
         "latin": "ma yneDDmouch",
         "parties": [
           {
@@ -3467,7 +3480,7 @@
         "temps": "futur",
         "personne": "1s",
         "polarite": "affirmatif",
-        "arabe": "غادي ننضّم",
+        "arabe": "غادي ننظّم",
         "latin": "ghadi nneDDem",
         "parties": [
           {
@@ -3489,7 +3502,7 @@
         "temps": "futur",
         "personne": "1s",
         "polarite": "negatif",
-        "arabe": "ما غاديش ننضّم",
+        "arabe": "ما غاديش ننظّم",
         "latin": "ma ghadich nneDDem",
         "parties": [
           {
@@ -3515,7 +3528,7 @@
         "temps": "futur",
         "personne": "2sm",
         "polarite": "affirmatif",
-        "arabe": "غادي تنضّم",
+        "arabe": "غادي تنظّم",
         "latin": "ghadi tneDDem",
         "parties": [
           {
@@ -3537,7 +3550,7 @@
         "temps": "futur",
         "personne": "2sm",
         "polarite": "negatif",
-        "arabe": "ما غاديش تنضّم",
+        "arabe": "ما غاديش تنظّم",
         "latin": "ma ghadich tneDDem",
         "parties": [
           {
@@ -3563,7 +3576,7 @@
         "temps": "futur",
         "personne": "2sf",
         "polarite": "affirmatif",
-        "arabe": "غادي تنضّمي",
+        "arabe": "غادي تنظّمي",
         "latin": "ghadi tneDDmi",
         "parties": [
           {
@@ -3589,7 +3602,7 @@
         "temps": "futur",
         "personne": "2sf",
         "polarite": "negatif",
-        "arabe": "ما غاديش تنضّمي",
+        "arabe": "ما غاديش تنظّمي",
         "latin": "ma ghadich tneDDmi",
         "parties": [
           {
@@ -3619,7 +3632,7 @@
         "temps": "futur",
         "personne": "3sm",
         "polarite": "affirmatif",
-        "arabe": "غادي ينضّم",
+        "arabe": "غادي ينظّم",
         "latin": "ghadi yneDDem",
         "parties": [
           {
@@ -3641,7 +3654,7 @@
         "temps": "futur",
         "personne": "3sm",
         "polarite": "negatif",
-        "arabe": "ما غاديش ينضّم",
+        "arabe": "ما غاديش ينظّم",
         "latin": "ma ghadich yneDDem",
         "parties": [
           {
@@ -3667,7 +3680,7 @@
         "temps": "futur",
         "personne": "3sf",
         "polarite": "affirmatif",
-        "arabe": "غادي تنضّم",
+        "arabe": "غادي تنظّم",
         "latin": "ghadi tneDDem",
         "parties": [
           {
@@ -3689,7 +3702,7 @@
         "temps": "futur",
         "personne": "3sf",
         "polarite": "negatif",
-        "arabe": "ما غاديش تنضّم",
+        "arabe": "ما غاديش تنظّم",
         "latin": "ma ghadich tneDDem",
         "parties": [
           {
@@ -3715,7 +3728,7 @@
         "temps": "futur",
         "personne": "1p",
         "polarite": "affirmatif",
-        "arabe": "غادي ننضّمو",
+        "arabe": "غادي ننظّمو",
         "latin": "ghadi nneDDmou",
         "parties": [
           {
@@ -3741,7 +3754,7 @@
         "temps": "futur",
         "personne": "1p",
         "polarite": "negatif",
-        "arabe": "ما غاديش ننضّمو",
+        "arabe": "ما غاديش ننظّمو",
         "latin": "ma ghadich nneDDmou",
         "parties": [
           {
@@ -3771,7 +3784,7 @@
         "temps": "futur",
         "personne": "2p",
         "polarite": "affirmatif",
-        "arabe": "غادي تنضّمو",
+        "arabe": "غادي تنظّمو",
         "latin": "ghadi tneDDmou",
         "parties": [
           {
@@ -3797,7 +3810,7 @@
         "temps": "futur",
         "personne": "2p",
         "polarite": "negatif",
-        "arabe": "ما غاديش تنضّمو",
+        "arabe": "ما غاديش تنظّمو",
         "latin": "ma ghadich tneDDmou",
         "parties": [
           {
@@ -3827,7 +3840,7 @@
         "temps": "futur",
         "personne": "3p",
         "polarite": "affirmatif",
-        "arabe": "غادي ينضّمو",
+        "arabe": "غادي ينظّمو",
         "latin": "ghadi yneDDmou",
         "parties": [
           {
@@ -3853,7 +3866,7 @@
         "temps": "futur",
         "personne": "3p",
         "polarite": "negatif",
-        "arabe": "ما غاديش ينضّمو",
+        "arabe": "ما غاديش ينظّمو",
         "latin": "ma ghadich yneDDmou",
         "parties": [
           {
@@ -3883,7 +3896,7 @@
         "temps": "imperatif",
         "personne": "2sm",
         "polarite": "affirmatif",
-        "arabe": "نضّم",
+        "arabe": "نظّم",
         "latin": "neDDem",
         "parties": [
           {
@@ -3897,7 +3910,7 @@
         "temps": "imperatif",
         "personne": "2sm",
         "polarite": "negatif",
-        "arabe": "ما تنضّمش",
+        "arabe": "ما تنظّمش",
         "latin": "ma tneDDemch",
         "parties": [
           {
@@ -3923,7 +3936,7 @@
         "temps": "imperatif",
         "personne": "2sf",
         "polarite": "affirmatif",
-        "arabe": "نضّمي",
+        "arabe": "نظّمي",
         "latin": "neDDmi",
         "parties": [
           {
@@ -3941,7 +3954,7 @@
         "temps": "imperatif",
         "personne": "2sf",
         "polarite": "negatif",
-        "arabe": "ما تنضّميش",
+        "arabe": "ما تنظّميش",
         "latin": "ma tneDDmich",
         "parties": [
           {
@@ -3971,7 +3984,7 @@
         "temps": "imperatif",
         "personne": "2p",
         "polarite": "affirmatif",
-        "arabe": "نضّمو",
+        "arabe": "نظّمو",
         "latin": "neDDmou",
         "parties": [
           {
@@ -3989,7 +4002,7 @@
         "temps": "imperatif",
         "personne": "2p",
         "polarite": "negatif",
-        "arabe": "ما تنضّموش",
+        "arabe": "ما تنظّموش",
         "latin": "ma tneDDmouch",
         "parties": [
           {
@@ -4018,13 +4031,13 @@
     ],
     "phrases": [
       {
-        "arabe": "نضّم وقتك!",
+        "arabe": "نظّم وقتك!",
         "latin": "neDDem we9tek!",
         "francais": "Organise ton temps !",
         "audio": null,
         "segments": [
           {
-            "arabe": "نضّم",
+            "arabe": "نظّم",
             "latin": "neDDem",
             "mot_id": "b2-91-neddem",
             "nature": "verbe",
@@ -4067,13 +4080,13 @@
         "review_status": "a_relire"
       },
       {
-        "arabe": "نضّمنا واحد الحفلة ف الدوّار.",
+        "arabe": "نظّمنا واحد الحفلة ف الدوّار.",
         "latin": "neDDemna wa7ed l7efla f ddouwar.",
         "francais": "Nous avons organisé une fête au village.",
         "audio": null,
         "segments": [
           {
-            "arabe": "نضّمنا",
+            "arabe": "نظّمنا",
             "latin": "neDDemna",
             "mot_id": "b2-91-neddem",
             "nature": "verbe",
@@ -4161,13 +4174,13 @@
         "review_status": "a_relire"
       },
       {
-        "arabe": "كننضّم الكتوبة ديالي ب اللون.",
+        "arabe": "كننظّم الكتوبة ديالي ب اللون.",
         "latin": "kanneDDem lktouba dyali b lloun.",
         "francais": "J’organise mes livres par couleur.",
         "audio": null,
         "segments": [
           {
-            "arabe": "كننضّم",
+            "arabe": "كننظّم",
             "latin": "kanneDDem",
             "mot_id": "b2-91-neddem",
             "nature": "verbe",
@@ -4264,7 +4277,7 @@
         "review_status": "a_relire"
       },
       {
-        "arabe": "شكون نضّم هاد اللقاء؟",
+        "arabe": "شكون نظّم هاد اللقاء؟",
         "latin": "chkoun neDDem had lli9a2?",
         "francais": "Qui a organisé cette réunion ?",
         "audio": null,
@@ -4280,7 +4293,7 @@
             ]
           },
           {
-            "arabe": "نضّم",
+            "arabe": "نظّم",
             "latin": "neDDem",
             "mot_id": "b2-91-neddem",
             "nature": "verbe",
@@ -4320,7 +4333,7 @@
         "review_status": "a_relire"
       },
       {
-        "arabe": "غادي تنضّم ختي العرس.",
+        "arabe": "غادي تنظّم ختي العرس.",
         "latin": "ghadi tneDDem 5ti l3ers.",
         "francais": "Ma sœur va organiser le mariage.",
         "audio": null,
@@ -4337,7 +4350,7 @@
             ]
           },
           {
-            "arabe": "تنضّم",
+            "arabe": "تنظّم",
             "latin": "tneDDem",
             "mot_id": "b2-91-neddem",
             "nature": "verbe",
@@ -4405,13 +4418,13 @@
         "review_status": "a_relire"
       },
       {
-        "arabe": "نضّمو الخدمة بعدا.",
+        "arabe": "نظّمو الخدمة بعدا.",
         "latin": "neDDmou l5edma b3da.",
         "francais": "Organisez le travail d’abord.",
         "audio": null,
         "segments": [
           {
-            "arabe": "نضّمو",
+            "arabe": "نظّمو",
             "latin": "neDDmou",
             "mot_id": "b2-91-neddem",
             "nature": "verbe",
@@ -4464,13 +4477,13 @@
         "review_status": "a_relire"
       },
       {
-        "arabe": "كينضّمو ماتش كل نهار الحد.",
+        "arabe": "كينظّمو ماتش كل نهار الحد.",
         "latin": "kayneDDmou maTch koul nhar l7edd.",
         "francais": "Ils organisent un match chaque dimanche.",
         "audio": null,
         "segments": [
           {
-            "arabe": "كينضّمو",
+            "arabe": "كينظّمو",
             "latin": "kayneDDmou",
             "mot_id": "b2-91-neddem",
             "nature": "verbe",
@@ -4521,13 +4534,13 @@
         "review_status": "a_relire"
       },
       {
-        "arabe": "ما نضّمتش الوراق مازال.",
+        "arabe": "ما نظّمتش الوراق مازال.",
         "latin": "ma neDDemtch lwra9 mazal.",
         "francais": "Je n’ai pas encore organisé les papiers.",
         "audio": null,
         "segments": [
           {
-            "arabe": "ما نضّمتش",
+            "arabe": "ما نظّمتش",
             "latin": "ma neDDemtch",
             "mot_id": "b2-91-neddem",
             "nature": "verbe",

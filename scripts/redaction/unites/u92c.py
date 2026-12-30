@@ -10,14 +10,14 @@ F('changer-sujet',["Accroche-toi à un mot de l’autre : fekkertini…, « tu m
  "nrej3ou{revenir,_avec_«_nous_»#verbe@a2-18-rje3} l lmawDou3 dyalna. || Revenons|1 à|3 notre|2 sujet.",
  "hDerna f bezzaf dyal lmawaDi3. || Nous avons parlé| de|2,3 beaucoup de| sujets.",
  "fekkertini f wa7ed nnhar f kaza. || Tu me rappelles|1,2,3 un jour|4 à| Casablanca.".replace("|| Tu me rappelles|1,2,3 un jour|4 à| Casablanca.","||0,1 Tu me rappelles|2,3 un jour|4 à|5 Casablanca."),
- "3la jjmel: wach kla? ||0,1 À propos du chameau :| est-ce qu’|3 il a mangé ?",
+ "bl_mounasaba, wach jjmel kla? || Au fait,| est-ce que| le chameau| a mangé ?",
  "nsit chnou kount bghit ngoul! || J’ai oublié| ce que|2,3 je voulais| dire !",
  "7na bdina b jjaw, w salina b ssiyasa. || Nous,| nous avons commencé| par| le temps,| et| nous avons fini| par| la politique.",
  "wach kat9der_thDer f koulchi? || Est-ce que| tu peux parler| de| tout ?",
  "kimma_kan_l7al, lmakla wajda! || De toute façon,| le repas| est prêt !"],
  "fekkertini, 5aSSni kanmchi. || Tu me fais penser,| je dois| partir.","Après 5aSSni, le verbe vient sans ka- : 5aSSni nmchi.",
  "Changer de sujet n’est pas fuir. Dans une longue soirée, on quitte une histoire, puis on y revient une heure plus tard, au même mot.",[
- ('temps',"katfekkerni, pour « tu me fais penser »","Pour une idée qui vient de surgir : fekkertini, au passé."),
+ ('temps',"katfekkerni, pour « tu me fais penser »","Pour une idée qui vient de surgir : fekkertini, au passé. katfekkerni f… existe aussi : « tu me rappelles… »."),
  ('vocabulaire',"3la koul l7al","Deux formules à ne pas mélanger : 3la koul 7al, ou kimma kan l7al."),
  ('accord',"nrej3 l lmawDou3, à plusieurs","À plusieurs, -ou : nrej3ou.")])
 F('mesurer-chemin',["Avant : f lbdaya, « au début », avec kount + kan- : ma kount kanfhem walou, « je ne comprenais rien ».","Maintenant : daba kan-, « maintenant, je… » : daba kan9der nhDer.","Entre les deux : chwiya bchwiya, « petit à petit », et mazal kan-, « je … encore »."],
@@ -36,7 +36,7 @@ F('mesurer-chemin',["Avant : f lbdaya, « au début », avec kount + kan- : ma k
  "f lbdaya kan S3ib, daba sahel. || Au| début,| c’était| difficile,| maintenant,| c’est facile.",
  "ba9i_3a9el, melli goulti: « ana jmel »? || Tu te souviens,| quand| tu as dit :| « Je suis| un chameau » ?"],
  "f lbdaya, kanfhem walou. || Au| début,| je comprends| rien.","Pour le décor au passé, il faut kount, et la négation : ma kount kanfhem walou.",
- "wellit kan- dit le changement en un seul verbe : wellit kanfhem, « je me suis mis à comprendre, je comprends désormais ».",[
+ "wellit kan- dit le changement en un seul verbe : wellit kanfhem, « je me suis mis à comprendre, je comprends désormais ». Après awwel merra, on entend les deux : nchoufek, ou kanchoufek.",[
  ('temps',"f lbdaya, ma kanfhem walou","Au passé : ma kount kanfhem walou."),
  ('negation',"mazal ma kanghleT","« Je me trompe encore » n’a pas de négation : mazal kanghleT."),
  ('vocabulaire',"ma b9itch kanfhem, pour « je comprends enfin »","ma b9itch veut dire « ne… plus ». Pour le progrès : wellit kanfhem.")])
@@ -91,7 +91,7 @@ u.texte("Le cahier dans l’avion",[
  "men_be3d, bezzaf d lketba, bezzaf d ghelTat, w chwiya d atay. || Ensuite,|1,2 beaucoup d’|3 écriture,|4,5 beaucoup d’|6 erreurs,|7 et|8,9 un peu de|10 thé.",
  "f lle5er, b9at Sef7a we7da. ma_fiha walou. ||0,1 À la fin,|2 il restait|3,4 une page.|5 Il n’y avait|6 rien dessus.",
  "lmra lli 7daha sewwlatha: « chnou katketbi? » || La femme| qui était| à côté d’elle| lui a demandé :| « Qu’est-ce que| tu écris ? »",
- "sara De7kat: « ddarija dyali. w had SSef7a dyalek. kteb{écris,_ordre#verbe@a2-28-kteb}: salam! » || Sara| a ri :|3 « Ma|2 darija.| Et| cette| page| est à toi.| Écris :| salam ! »"],[
+ "sara De7kat: « ddarija dyali. w had SSef7a dyalek. ketbi: salam! » || Sara| a ri :|3 « Ma|2 darija.| Et| cette| page| est à toi.| Écris :| salam ! »"],[
  ("Qu’y a-t-il sur la première page du cahier ?",["Un dessin de chameau","Une adresse","Un seul mot"],2,"kanet ghir kelma we7da: « salam »."),
  ("Que reste-t-il à la fin du cahier ?",["Une page vide","Une photo","Un billet d’avion"],0,"b9at Sef7a we7da. ma fiha walou."),
  ("Que fait Sara de cette page ?",["Elle la déchire","Elle l’offre à sa voisine","Elle y écrit une recette"],1,"had SSef7a dyalek.")])

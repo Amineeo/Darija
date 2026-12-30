@@ -254,8 +254,8 @@
   - unité 89 : quatre enregistrements où l'on n'entendait pas clairement le « t » de ta- ont été remplacés ou retirés ; les autres exemples en ta- suivent la source, sans certitude à l'oreille pour chacun ;
   - Parcours 89 et 90, puis parcours de suivi avec 90 unités : aucun défaut mesuré ; écrans contrôlés en clair et en sombre.
 - Unités B2 91 (le projet personnel) et 92 (bilan B2), les deux dernières du parcours, écrites le 30 décembre 2026, en attente de l'accord de l'utilisateur pour la fusion :
-  - chacune : 3 fiches, 5 leçons, 55 exercices, dialogue, texte, mise en situation ; @N91 et @N92 enregistrements réels, comparés à leur texte par transcription automatique ;
-  - relues une fois par `relecteur-darija`, puis corrigées ; @PCT ;
+  - chacune : 3 fiches, 5 leçons, 55 exercices, dialogue, texte, mise en situation ; 25 et 26 enregistrements réels, comparés à leur texte par transcription automatique ;
+  - relues une fois par `relecteur-darija`, puis corrigées ; 14,73 % de mots sans enregistrement (354 sur 2 404) ;
   - unité 90 : la traduction d'une écoute est corrigée (« ensemble », et non « entre nous ») ;
 - Recherche accélérée le 29 décembre 2026, après la fusion des unités 69 et 70 : le test qui cherche tous les mots a dépassé 30 secondes sur le serveur (31,2), et « Vérifier » a échoué sur `main` ; la publication, elle, a réussi. `src/domaine/recherche.ts` écarte d'abord les fiches en une seule lecture et s'arrête aux phrases affichées ; 3 849 recherches comparées avant et après, toutes identiques ; le test passe de 19,5 à 8 secondes ici. Fusionné le 29 décembre 2026, avec l'accord de l'utilisateur.
 - Consignes « J'observe » des unités 1 à 48 comparées une à une aux phrases affichées, le 28 décembre 2026 : 23 réécrites, dans les unités 20, 23, 26, 28, 29, 30, 33, 34, 42 et 48 ; elles demandaient une chose absente de l'écran, souvent tirée du dialogue. Fusionné le 28 décembre 2026, avec l'accord de l'utilisateur.

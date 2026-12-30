@@ -20,6 +20,7 @@ f_l9arib_l3ajil ; ف القريب العاجل ; expression ; f-l9arib-l3ajil ; 
 7eDD_sa3id ; حظّ سعيد ; expression ; 7edd-sa3id ; - ; bonne chance
 aji_zourni ; أجي زورني ; expression ; aji-zourni ; - ; viens me voir
 ajiw_zourouni ; أجيو زوروني ; expression ; aji-zourni ; - ; venez me voir
+aji_w_zourni ; أجي و زورني ; expression ; aji-zourni ; - ; viens me voir
 aji_zourna ; أجي زورنا ; expression ; aji-zourni ; - ; viens nous voir
 aji_zourina ; أجي زورينا ; expression ; aji-zourni ; - ; viens nous voir, à une femme
 Sada9a ; صداقة ; nom ; sada9a ; - ; une amitié
@@ -37,6 +38,9 @@ lmawaDi3 ; المواضيع ; nom ; lmawadi3 ; - ; les sujets
 rasek ; راسك ; nom ; a1-09-ras ; ras.راس.r+ek.ك.o ; toi-même, ta tête
 liyam ; الليام ; nom ; - ; - ; les jours
 De7kou ; ضحكو ; verbe ; b1-51-d7ek ; - ; ils ont ri
+trej3i ; ترجعي ; verbe ; a2-18-rje3 ; - ; revenir, avec « tu », à une femme
+Tiyyeb ; طيّب ; verbe ; a1-08-tiyyeb ; - ; cuisine, ordre
+ketbi ; كتبي ; verbe ; a1-14-kteb ; - ; écris, à une femme
 De7kou_3liya ; ضحكو عليّ ; expression ; b1-51-d7ek ; - ; ils ont ri de moi
 kont_kanghleT ; كنت كنغلط ; expression ; - ; - ; je me trompais
 nerje3 ; نرجع ; verbe ; a2-18-rje3 ; - ; revenir, avec « je »
@@ -61,7 +65,6 @@ nbedlou ; نبدّلو ; verbe ; a2-21-beddel ; - ; changer, avec « nous »
 De7kna ; ضحكنا ; verbe ; b1-51-d7ek ; - ; nous avons ri
 tlefna ; تلفنا ; verbe ; a1-10-tleft ; - ; nous nous sommes perdus
 mouhimma ; مهمّة ; adjectif ; b1-39-mouhimm ; - ; importante
-trje3i ; ترجعي ; verbe ; a2-18-rje3 ; - ; revenir, avec « tu », à une femme
 7ellat ; حلّات ; verbe ; a1-07-7ell ; - ; elle a ouvert
 ghelTati ; غلطاتي ; nom ; - ; ghelTat.غلطات.r+i.ي.o ; mes erreurs
 tebday ; تبداي ; verbe ; b1-41-bda ; - ; commencer, avec « tu », à une femme
