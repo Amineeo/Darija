@@ -1,0 +1,106 @@
+from u79b import *
+F=u.fiche
+F('trop-petit-pour',["Pour dire « trop petit pour… » : Sghir 3la. lina Sghira 3la ttilifoun, « Lina est trop petite pour le téléphone ».","mazal ou ba9i ajoute l’idée d’attendre : mazal Sghira 3la ttilifoun, « elle est encore trop petite ».","L’adjectif s’accorde : Sghir, Sghira, Sghar. Dans l’autre sens : kbir 3la, « trop grand pour »."],
+ "lina mazal Sghira 3la ttilifoun. || Lina| est encore| trop petite| pour| le téléphone.",
+ "Le français a deux mots, « trop » et « pour ». La darija n’en a qu’un : 3la, « sur ».",[
+ "lina mazal Sghira 3la ttilifoun. || Lina| est encore| trop petite| pour| le téléphone.",
+ "weldi Sghir 3la had lfilm. || Mon fils| est trop petit| pour| ce| film.",
+ "ddrari Sghar 3la l9ahwa. || Les enfants| sont trop petits| pour| le café.",
+ "nta kbir 3la lbibroun! || Tu es| trop grand| pour| le biberon !",
+ "rayan ba9i Sghir 3la l5edma. || Rayan| est encore| trop petit| pour| le travail.",
+ "benti mazal Sghira 3la lmdrasa. || Ma fille| est encore| trop petite| pour| l’école.",
+ "had lpikala kbira 3lik. || Ce| vélo| est trop grand| pour toi.",
+ "wach rayan Sghir 3la ssafar? || Est-ce que| Rayan| est trop petit| pour| le voyage ?",
+ "ma_kaynch chi wa7ed kbir 3la lle3b! || Il n’y a|1,2 personne| de trop grand| pour| le jeu !",
+ "ana kbira 3la nini_ya_moumou, a mmi! || Je suis| trop grande| pour| « dors, bébé »,|4,5 maman !",
+ "wladi Sghar 3la l5ouf. || Mes enfants| sont trop petits| pour| la peur.",
+ "had ssebbaT Sghir 3liya. || Ces| chaussures| sont trop petites| pour moi."],
+ "lina Sghira bezzaf 3la ttilifoun. || Lina| est|2 trop |1petite| pour| le téléphone.","3la suffit : Sghira 3la ttilifoun.",
+ "Pour « trop », sans « pour » : Sghir bezzaf. « Il est trop petit. »",[
+ ('vocabulaire',"Sghir l ttilifoun","« Trop petit pour » : 3la, et non l."),
+ ('accord',"lina Sghir 3la…","Lina est une fille : Sghira 3la…"),
+ ('ordre',"3la ttilifoun Sghira","D’abord l’adjectif, puis 3la et la chose.")])
+F('permettre',["Pour autoriser : mesmou7 l, puis la personne. mesmou7 lik telfaza, « tu as droit à la télévision ».","Avec un verbe, sans ka- : mesmou7 lik tl3eb, « tu as le droit de jouer ».","Pour interdire : ma mesmou7ch, ou mamnou3. ma mesmou7ch lik ttilifoun."],
+ "ma_mesmou7ch lik ttilifoun f llil. ||0,1 Tu n’as pas droit| au téléphone| la| nuit.",
+ "Le français dit « tu as le droit ». La darija dit « c’est permis à toi ».",[
+ "ma_mesmou7ch lik ttilifoun f llil. ||0,1 Tu n’as pas droit| au téléphone| la| nuit.",
+ "mesmou7 lik tl3eb neSS sa3a. ||0,1 Tu as le droit de| jouer|3,4 une demi-heure.",
+ "wach mesmou7 liya n5rej? || Est-ce que|1,2 j’ai le droit de| sortir ?",
+ "mesmou7 lihoum yn3esou m3eTTlin nhar ssebt. ||0,1 Ils ont le droit de| se coucher| tard| le jour| du samedi.",
+ "f darna, mamnou3 lghwat. || Dans| notre maison,| interdits| les cris.",
+ "ma_mesmou7ch lina lmeska f lmdrasa. ||0,1 Nous n’avons pas droit| au chewing-gum| à| l’école.",
+ "mesmou7 likoum koulchi, 7it lyoum l3id! ||0,1 Vous avez droit| à tout,| parce que| aujourd’hui,| c’est la fête !",
+ "chkoun gal lik mesmou7? || Qui|1,2 t’a dit| que c’était permis ?",
+ "ma_mesmou7ch lih y7ell lbab bou7dou. ||0,1 Il n’a pas le droit d’| ouvrir| la porte| tout seul.",
+ "3end jeddi, koulchi mesmou7! || Chez| mon grand-père,| tout| est permis !",
+ "wach mesmou7 l lmoudir yn3es f l5edma? || Est-ce que| c’est permis| au| directeur| de dormir| au| travail ?",
+ "mesmou7 liya nghleT. ||0,1 J’ai le droit de| me tromper."],
+ "mesmou7 lik katl3eb. ||0,1 Tu as le droit de| jouer.","Après mesmou7 lik, pas de ka- : mesmou7 lik tl3eb.",
+ "Pour un droit au sens de la loi, garde 3endek l7e99 : 3endek l7e99 tchki, « tu as le droit de te plaindre ».",[
+ ('temps',"mesmou7 lik katl3eb","Pas de ka- : mesmou7 lik tl3eb."),
+ ('personne',"mesmou7 liya, pour « tu as le droit »","« Toi » : lik."),
+ ('negation',"la mesmou7","« Ce n’est pas permis » : ma mesmou7ch.")])
+F('pas-avant',["Pour poser une condition à un enfant : ma kayn…, 7tta… ma kayn tilifoun 7tta tkemmel ttmarin, « pas de téléphone avant d’avoir fini les exercices ».","Après 7tta, le verbe est sans ka-, et il porte la personne : 7tta tkemmel, 7tta ykemmel, 7tta nkemmlou.","On nomme la chose sans article : ma kayn tilifoun, ma kayn 7elwa."],
+ "ma_kayn tilifoun 7tta tkemmel ttmarin. || Pas de| téléphone| avant| d’avoir fini| les exercices.",
+ "Le français dit « pas avant ». La darija dit « il n’y a pas, jusqu’à ce que ».",[
+ "ma_kayn tilifoun 7tta tkemmel ttmarin. || Pas de| téléphone| avant| d’avoir fini| les exercices.",
+ "ma_kayn telfaza 7tta tfTer. || Pas de| télévision| avant| d’avoir pris ton petit déjeuner.",
+ "ma_kayn 7elwa 7tta takoul l5ouDra. || Pas de| gâteau| avant| d’avoir mangé| les légumes.",
+ "ma_kayn l3eb 7tta ykemmel rayan. || Pas de| jeu| avant|4 que Rayan|3 ait fini.",
+ "ma_ghadich n5erjou 7tta tlebsou. ||0,1 Nous ne sortirons pas| avant| que vous soyez habillés.",
+ "ma_kayn nn3as 7tta nsem3ou l7jaya! || Pas de| sommeil| avant| d’avoir entendu| l’histoire !",
+ "ma_kayn walou 7tta tgoul « 3afak ». || Il n’y a| rien| avant| que tu dises| « s’il te plaît ».",
+ "ma_kayn lb7er 7tta nchoufou nnou9aT. || Pas de| mer| avant| d’avoir vu| les notes.",
+ "wa5a. walakin ma_kayn 9ahwa lik 7tta nkemmlou lle3b! || D’accord.| Mais| pas de| café| pour toi| avant| que nous ayons fini| le jeu !",
+ "ma_kayn 7jaya 7tta tghesslou snankoum. || Pas d’| histoire| avant| que vous laviez| vos dents.",
+ "ma_kayn pikala 7tta tkber chwiya. || Pas de| vélo| avant| d’avoir grandi| un peu.",
+ "ma_kayn tilifoun 7tta l l3cha. || Pas de| téléphone|2,3 jusqu’au|4 dîner."],
+ "ma_kayn tilifoun 7tta katkemmel ttmarin. || Pas de| téléphone| avant| d’avoir fini| les exercices.","Après 7tta, « jusqu’à ce que », pas de ka- : 7tta tkemmel.",
+ "Entre adultes, la formule est sèche. Avec un ami, dis plutôt : nkemmel, w men be3d nchoufou.",[
+ ('temps',"7tta katkemmel","Pas de ka- après 7tta : 7tta tkemmel."),
+ ('personne',"7tta ykemmel, pour « avant que tu finisses »","« Toi » : 7tta tkemmel."),
+ ('ordre',"7tta tkemmel, tilifoun ma kayn","La règle d’abord : ma kayn tilifoun, puis 7tta.")])
+u.dialogue("Les yeux carrés","Un parc à Ouarzazate, un mercredi. Salma garde son neveu Rayan, six ans. Sur le même banc, Karim surveille sa fille Lina. Plus ou moins : il regarde surtout son téléphone.",[
+ "Salma : rayan! nzel men temma! sme7_liya, fih_SSda3. || Rayan !| Descends| de| là !| Excuse-moi,| il est turbulent.",
+ "Karim : 5ellih 3la_ra7tou. 7tta lina fiha_SSda3. || Laisse-le| à son aise.|3 Lina|2 aussi| est turbulente.",
+ "Salma : ch7al f 3merha? || Quel âge| a|-elle ?".replace("|| Quel âge| a|-elle ?","||0,1,2 Quel âge a-t-elle ?"),
+ "Karim : seb3_snin. w bghat tilifoun! || Sept ans.| Et| elle veut| un téléphone !",
+ "Salma : tilifoun? mazal Sghira 3la ttilifoun! || Un téléphone ?| Elle est encore| trop petite| pour| le téléphone !",
+ "Karim : hadchi lli gelt liha. walakin kat7ma9 3la rrousoum_lmouta7arrika. || C’est| ce que|2,3 je lui ai dit.| Mais|5,6 elle est folle| des dessins animés.",
+ "Salma : 3endna l9anoun sahel: ma_kayn tilifoun 7tta ykemmel ttmarin. || Chez nous,| la règle| est simple :| pas de| téléphone| avant| qu’il ait fini| les exercices.",
+ "Karim : w kaysme3 lik? || Et|1,2 il t’écoute ?",
+ "Salma : la! kaygoul liya: « 5alti, w nti? » || Non !|1,2 Il me dit :| « Tata,| et| toi ? »",
+ "Karim : hhh! 3endou l7e99!".replace("hhh! ","") + " ||0,1 Il a raison !",
+ "Lina : baba! wach mesmou7 lik ttilifoun f lpark? || Papa !| Est-ce que|2,3 tu as droit| au téléphone| au| parc ?",
+ "Karim : la7Da a benti… ghir l5edma. || Un instant,|1,2 ma fille…| C’est juste| le travail.",
+ "Lina : l5edma? fiha lmouch! || Le travail ?| Il y a dedans| un chat !",
+ "Salma : a karim! hadou rousoum_mouta7arrika! ||0,1 Karim !| Ce sont| des dessins animés !",
+ "Karim : ghir jouj dyal d9aye9… || Juste| deux|2,3 minutes…",
+ "Lina : nta gelti: ma_kayn tilifoun 7tta nkemmlou lle3b! ||0,1 Tu as dit :| pas de| téléphone| avant| que nous ayons fini| le jeu !",
+ "Karim : Safi, 3endek l7e99. dertou f jjib. || C’est bon,|1,2 tu as raison.| Je l’ai mis| dans| la poche.",
+ "Lina : katwa3edni? || Tu me promets ?",
+ "Karim : kanwa3dek! || Je te promets !",
+ "Rayan : 5alti, chouf 3inih: mrebb3in! || Tata,| regarde| ses yeux :| ils sont carrés !",
+ "Salma : yallah, nl3bou kamlin m3a_b3Diyatna! || Allez,| jouons| tous| ensemble !"],[
+ ("Pourquoi Lina n’a-t-elle pas de téléphone ?",["Elle l’a perdu","Elle est encore trop petite","Elle n’en veut pas"],1,"tilifoun? mazal Sghira 3la ttilifoun!"),
+ ("Que regarde Karim sur son téléphone ?",["Un message de son directeur","La météo","Des dessins animés"],2,"a karim! hadou rousoum mouta7arrika!"),
+ ("Que promet Karim ?",["De laisser son téléphone","D’acheter un vélo","De rentrer tôt"],0,"Safi, 3endek l7e99. dertou f jjib.")])
+u.texte("Nini ya moumou",[
+ "f llila llewla, lbebe dyal driss bka 7tta l SSba7. ||0 Pendant|2 la première|1 nuit,|3 le bébé|4 de| Driss| a pleuré|7,8 jusqu’|9 au matin.",
+ "driss beddel likouch, w 3emmer lbibroun, w ghenna « nini_ya_moumou ». || Driss| a changé| la couche,| et| il a rempli| le biberon,| et| il a chanté| « Dors, bébé ».",
+ "walou! lbebe kayD7ek, w baba kaybki. || Rien à faire !| Le bébé| rit,| et| papa| pleure.",
+ "f ttlata d SSba7, 3eyyeT l mmou: « a mmi, chnou ndir? » || À| trois heures| du| matin,| il a appelé|5,6 sa mère :|7,8 « Maman,| qu’est-ce que| je fais ? »",
+ "galt lih: « Sber a weldi. ghedda ykber, w ghadi_twe77ech had llila. » ||0,1 Elle lui a dit :| « Patiente,|3,4 mon fils.| Demain,| il grandira,| et|9 cette|10 nuit|8 te manquera. »",
+ "daba weldou 3endou 3echrin 3am, kay5rej f llil, w driss ba9i ma_kayn3esch: kaytsennah! || Maintenant,| son fils| a| vingt| ans,| il sort| la| nuit,| et| Driss|10,11 ne dort toujours pas :|12 il l’attend !"],[
+ ("Que fait Driss pour calmer le bébé ?",["Il sort dans la rue","Il change la couche et chante","Il allume la télévision"],1,"driss beddel likouch, w 3emmer lbibroun, w ghenna « nini ya moumou »."),
+ ("Que lui conseille sa mère ?",["De patienter","D’appeler le médecin","De dormir au salon"],0,"Sber a weldi."),
+ ("Pourquoi Driss ne dort-il toujours pas ?",["Il a un autre bébé","Il travaille la nuit","Il attend son fils"],2,"kaytsennah!")])
+u.situation("Le père épuisé","Au café, ton ami Omar élève seul son fils de cinq ans. Il a des cernes, et une compote sur la manche. Il te demande ton avis. Réponds sans le juger.","Omar",[
+ ('debut',"weldi ma_bghach yn3es bla tilifoun. chnou ndir? || Mon fils| ne veut pas| dormir| sans| téléphone.| Qu’est-ce que| je fais ?",[("mazal Sghir 3la ttilifoun f llil. chnou katdirou 9bel nn3as? || Il est encore| trop petit| pour| le téléphone| la| nuit.| Qu’est-ce que| vous faites| avant| le sommeil ?",'routine'),("weldek mfechchech! || Ton fils| est gâté !",'blesse')],None),
+ ('blesse',"mfechchech? ana bou7di, a Sa7bi. || Gâté ?| Je suis| tout seul,|3,4 mon ami.",[("sme7_liya. 3endek l7e99, machi sahel. || Pardon.|1,2 Tu as raison,| ce n’est pas| facile.",'routine'),("5aSSek t3a9bou! || Tu dois| le punir !",'fin-froid')],None),
+ ('routine',"kanchoufou rrousoum_lmouta7arrika, w men_be3d kaybki. || Nous regardons| les dessins animés,| et| ensuite,| il pleure.",[("goul lih: ma_kayn tilifoun 7tta tghessel snanek. ||0,1 Dis-lui :| pas de| téléphone| avant| d’avoir lavé| tes dents.",'regle'),("7ki lih chi 7jaya f_blaSt ttilifoun. ||0,1 Raconte-lui| une| histoire| au lieu du| téléphone.",'regle')],None),
+ ('regle',"fikra mezyana. w ila bka? ||1 Bonne |0idée.| Et| s’| il pleure ?",[("Sber m3ah. l2aTfal kay7tajou lwe9t. || Patiente| avec lui.| Les enfants| ont besoin| de temps.",'fin-oui'),("wa3dou b chi 7aja: ghedda nmchiw l lpark. || Promets-lui|1,2,3 quelque chose :| demain,| nous irons| au| parc.",'fin-oui')],None),
+ ('fin-oui',"choukran a Sa7bi. lyoum, chi wa7ed fhemni! || Merci,|1,2 mon ami.| Aujourd’hui,|4,5 quelqu’un| m’a compris !",[],('reussie',"Omar rit, et essuie enfin sa manche. Le soir, il t’écrit : « Trois histoires, zéro téléphone. Je dors debout. »")),
+ ('fin-froid',"Safi… nhDrou f chi 7aja 5ra. || Bon…| parlons| de|2,3,4 autre chose.".strip().replace("|| Bon…| parlons| de|2,3,4 autre chose","|| Bon…| parlons| de|3,4,5 autre chose"),[],('maladroite',"Il regarde sa tasse. Un parent fatigué n’a pas besoin d’un juge : la prochaine fois, commence par une question."))])
+u.unite([('Salma',"tante sévère, en théorie"),('Karim',"père attentif, entre deux vidéos"),('Lina',"sept ans, connaît la loi par cœur"),('Rayan',"six ans, observe et dénonce")],"Élever un enfant, une affaire de famille",
+ "Au Maroc, l’enfant est souvent l’affaire de tous : grands-parents, tantes et voisins le nourrissent, le grondent et le gâtent, parfois dans la même minute. Un inconnu peut lui caresser la tête ou lui offrir un bonbon, sans que personne ne s’étonne. Les règles changent : on discute des écrans, des punitions, du partage des tâches entre le père et la mère. La vieille berceuse, elle, ne change pas : « nini ya moumou, 7tta yTib 3chana », dors, bébé, jusqu’à ce que notre dîner soit cuit. Pour donner ton avis, attends qu’on te le demande.")

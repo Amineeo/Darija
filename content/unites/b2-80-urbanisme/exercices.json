@@ -1,0 +1,7517 @@
+[
+  {
+    "id": "b2-80-l1-ex1",
+    "type": "qcm",
+    "consigne": "Choisir la bonne traduction",
+    "explication": "hna fin kan : c’est ici qu’il y avait.",
+    "cibles": [
+      {
+        "sorte": "notion",
+        "id": "notion-ici-il-y-avait"
+      }
+    ],
+    "erreur_visee": "vocabulaire",
+    "source": {
+      "type": "modele",
+      "ref": null
+    },
+    "doute": null,
+    "review_status": "a_relire",
+    "phrase": {
+      "arabe": "هنا فين كان الحمّام، دابا پاركينڭ.",
+      "latin": "hna fin kan l7emmam, daba parking.",
+      "francais": "C’est ici qu’était le hammam, maintenant, c’est un parking.",
+      "audio": null,
+      "segments": [
+        {
+          "arabe": "هنا فين",
+          "latin": "hna fin",
+          "mot_id": null,
+          "nature": "adverbe",
+          "glose": "c’est ici que",
+          "francais_indices": [
+            0,
+            1,
+            2,
+            3
+          ]
+        },
+        {
+          "arabe": "كان",
+          "latin": "kan",
+          "mot_id": "a1-02-kan",
+          "nature": "verbe",
+          "parties": [
+            {
+              "arabe": "كان",
+              "latin": "kan",
+              "role": "radical"
+            }
+          ],
+          "glose": "il était",
+          "francais_indices": [
+            4
+          ]
+        },
+        {
+          "arabe": "الحمّام",
+          "latin": "l7emmam",
+          "mot_id": "a1-07-7emmam",
+          "nature": "nom",
+          "parties": [
+            {
+              "arabe": "ال",
+              "latin": "l",
+              "role": "article"
+            },
+            {
+              "arabe": "حمّام",
+              "latin": "7emmam",
+              "role": "radical"
+            }
+          ],
+          "glose": "la salle de bains",
+          "francais_indices": [
+            5,
+            6
+          ]
+        },
+        {
+          "arabe": "دابا",
+          "latin": "daba",
+          "mot_id": "a1-02-daba",
+          "nature": "adverbe",
+          "glose": "maintenant",
+          "francais_indices": [
+            7
+          ]
+        },
+        {
+          "arabe": "پاركينڭ",
+          "latin": "parking",
+          "mot_id": null,
+          "nature": "nom",
+          "glose": "un parking",
+          "francais_indices": [
+            8,
+            9,
+            10,
+            11
+          ]
+        }
+      ]
+    },
+    "choix": [
+      "Le hammam a son propre parking.",
+      "C’est ici qu’était le hammam, maintenant c’est un parking.",
+      "Le parking est derrière le hammam."
+    ],
+    "bonne": 1
+  },
+  {
+    "id": "b2-80-l1-ex2",
+    "type": "trou",
+    "consigne": "Compléter : le quartier",
+    "explication": "Le mot des plans et des adresses.",
+    "cibles": [
+      {
+        "sorte": "mot",
+        "id": "b2-80-7ay"
+      }
+    ],
+    "erreur_visee": "vocabulaire",
+    "source": {
+      "type": "modele",
+      "ref": null
+    },
+    "doute": null,
+    "review_status": "a_relire",
+    "phrase": {
+      "arabe": "ساكنين ف واحد الحيّ جديد.",
+      "latin": "saknin f wa7ed l7ay jdid.",
+      "francais": "Nous habitons dans un nouveau quartier.",
+      "audio": null,
+      "segments": [
+        {
+          "arabe": "ساكنين",
+          "latin": "saknin",
+          "mot_id": null,
+          "nature": "adjectif",
+          "glose": "qui habitent, installés",
+          "francais_indices": [
+            0,
+            1
+          ]
+        },
+        {
+          "arabe": "ف",
+          "latin": "f",
+          "mot_id": "a1-01-f",
+          "nature": "preposition",
+          "glose": "dans",
+          "francais_indices": [
+            2
+          ]
+        },
+        {
+          "arabe": "واحد",
+          "latin": "wa7ed",
+          "mot_id": "a1-14-wa7ed",
+          "nature": "nombre",
+          "glose": "un",
+          "francais_indices": [
+            3
+          ]
+        },
+        {
+          "arabe": "الحيّ",
+          "latin": "l7ay",
+          "mot_id": "b2-80-7ay",
+          "nature": "nom",
+          "glose": "le quartier",
+          "francais_indices": [
+            5
+          ]
+        },
+        {
+          "arabe": "جديد",
+          "latin": "jdid",
+          "mot_id": "a1-07-jdid",
+          "nature": "adjectif",
+          "glose": "neuf, nouveau",
+          "francais_indices": [
+            4
+          ]
+        }
+      ]
+    },
+    "segment": 3,
+    "distracteurs": [
+      {
+        "arabe": "الپارك",
+        "latin": "lpark"
+      },
+      {
+        "arabe": "المتحف",
+        "latin": "lmat7af"
+      }
+    ]
+  },
+  {
+    "id": "b2-80-l1-ex3",
+    "type": "transformation",
+    "consigne": "Même phrase, au passé : le cinéma a disparu",
+    "explication": "ssinima est féminin : kanet.",
+    "cibles": [
+      {
+        "sorte": "notion",
+        "id": "notion-ici-il-y-avait"
+      }
+    ],
+    "erreur_visee": "accord",
+    "source": {
+      "type": "modele",
+      "ref": null
+    },
+    "doute": null,
+    "review_status": "a_relire",
+    "depart": {
+      "arabe": "هنا فين كاينة السينما.",
+      "latin": "hna fin kayna ssinima.",
+      "francais": "C’est ici que se trouve le cinéma.",
+      "audio": null,
+      "segments": [
+        {
+          "arabe": "هنا فين",
+          "latin": "hna fin",
+          "mot_id": null,
+          "nature": "adverbe",
+          "glose": "c’est ici que",
+          "francais_indices": [
+            0,
+            1,
+            2,
+            3
+          ]
+        },
+        {
+          "arabe": "كاينة",
+          "latin": "kayna",
+          "mot_id": "a1-07-kayn",
+          "nature": "expression",
+          "glose": "il y a, pour un nom féminin",
+          "francais_indices": [
+            4,
+            5
+          ]
+        },
+        {
+          "arabe": "السينما",
+          "latin": "ssinima",
+          "mot_id": "a1-15-sinima",
+          "nature": "nom",
+          "parties": [
+            {
+              "arabe": "ال",
+              "latin": "s",
+              "role": "article"
+            },
+            {
+              "arabe": "سينما",
+              "latin": "sinima",
+              "role": "radical"
+            }
+          ],
+          "glose": "le cinéma",
+          "francais_indices": [
+            6,
+            7
+          ]
+        }
+      ]
+    },
+    "reponses": [
+      {
+        "arabe": "هنا فين كانت السينما.",
+        "latin": "hna fin kanet ssinima.",
+        "francais": "C’est ici qu’était le cinéma.",
+        "audio": null,
+        "segments": [
+          {
+            "arabe": "هنا فين",
+            "latin": "hna fin",
+            "mot_id": null,
+            "nature": "adverbe",
+            "glose": "c’est ici que",
+            "francais_indices": [
+              0,
+              1,
+              2,
+              3
+            ]
+          },
+          {
+            "arabe": "كانت",
+            "latin": "kanet",
+            "mot_id": "a1-02-kan",
+            "nature": "verbe",
+            "glose": "elle était",
+            "francais_indices": [
+              4
+            ]
+          },
+          {
+            "arabe": "السينما",
+            "latin": "ssinima",
+            "mot_id": "a1-15-sinima",
+            "nature": "nom",
+            "parties": [
+              {
+                "arabe": "ال",
+                "latin": "s",
+                "role": "article"
+              },
+              {
+                "arabe": "سينما",
+                "latin": "sinima",
+                "role": "radical"
+              }
+            ],
+            "glose": "le cinéma",
+            "francais_indices": [
+              5,
+              6
+            ]
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "b2-80-l1-ex4",
+    "type": "ordre",
+    "consigne": "Remettre les mots dans l’ordre",
+    "explication": "hna fin, puis kanet, puis la chose.",
+    "cibles": [
+      {
+        "sorte": "notion",
+        "id": "notion-ici-il-y-avait"
+      }
+    ],
+    "erreur_visee": "ordre",
+    "source": {
+      "type": "modele",
+      "ref": null
+    },
+    "doute": null,
+    "review_status": "a_relire",
+    "phrase": {
+      "arabe": "هنا فين كانت الدار ديال جدي.",
+      "latin": "hna fin kanet ddar dyal jeddi.",
+      "francais": "C’est ici qu’était la maison de mon grand-père.",
+      "audio": null,
+      "segments": [
+        {
+          "arabe": "هنا فين",
+          "latin": "hna fin",
+          "mot_id": null,
+          "nature": "adverbe",
+          "glose": "c’est ici que",
+          "francais_indices": [
+            0,
+            1,
+            2,
+            3
+          ]
+        },
+        {
+          "arabe": "كانت",
+          "latin": "kanet",
+          "mot_id": "a1-02-kan",
+          "nature": "verbe",
+          "glose": "elle était",
+          "francais_indices": [
+            4
+          ]
+        },
+        {
+          "arabe": "الدار",
+          "latin": "ddar",
+          "mot_id": "a1-02-ddar",
+          "nature": "nom",
+          "parties": [
+            {
+              "arabe": "ال",
+              "latin": "d",
+              "role": "article"
+            },
+            {
+              "arabe": "دار",
+              "latin": "dar",
+              "role": "radical"
+            }
+          ],
+          "glose": "la maison",
+          "francais_indices": [
+            5,
+            6
+          ]
+        },
+        {
+          "arabe": "ديال",
+          "latin": "dyal",
+          "mot_id": "a1-02-dyal",
+          "nature": "preposition",
+          "glose": "de",
+          "francais_indices": [
+            7
+          ]
+        },
+        {
+          "arabe": "جدي",
+          "latin": "jeddi",
+          "mot_id": "a1-02-jeddi",
+          "nature": "nom",
+          "parties": [
+            {
+              "arabe": "جد",
+              "latin": "jedd",
+              "role": "radical"
+            },
+            {
+              "arabe": "ي",
+              "latin": "i",
+              "nature": "pronom",
+              "role": "pronom"
+            }
+          ],
+          "glose": "mon grand-père",
+          "francais_indices": [
+            8,
+            9
+          ]
+        }
+      ]
+    },
+    "autres_ordres": []
+  },
+  {
+    "id": "b2-80-l1-ex5",
+    "type": "association",
+    "consigne": "Relier chaque mot à son sens",
+    "explication": "Pour ne pas se perdre. Ou se perdre avec précision.",
+    "cibles": [
+      {
+        "sorte": "mot",
+        "id": "b2-80-7ay"
+      },
+      {
+        "sorte": "mot",
+        "id": "b2-80-ma3alim"
+      },
+      {
+        "sorte": "mot",
+        "id": "b2-80-nawa7i"
+      },
+      {
+        "sorte": "mot",
+        "id": "b2-80-stasyoun"
+      },
+      {
+        "sorte": "mot",
+        "id": "b2-80-mat7af"
+      }
+    ],
+    "erreur_visee": "vocabulaire",
+    "source": {
+      "type": "modele",
+      "ref": null
+    },
+    "doute": null,
+    "review_status": "a_relire",
+    "paires": [
+      {
+        "mot_id": "b2-80-7ay",
+        "francais": "quartier"
+      },
+      {
+        "mot_id": "b2-80-ma3alim",
+        "francais": "monuments, repères"
+      },
+      {
+        "mot_id": "b2-80-nawa7i",
+        "francais": "environs"
+      },
+      {
+        "mot_id": "b2-80-stasyoun",
+        "francais": "gare, station"
+      },
+      {
+        "mot_id": "b2-80-mat7af",
+        "francais": "musée"
+      }
+    ]
+  },
+  {
+    "id": "b2-80-l1-ex6",
+    "type": "trou",
+    "consigne": "Compléter : la gare",
+    "explication": "On y arrive en avance, le train en retard.",
+    "cibles": [
+      {
+        "sorte": "mot",
+        "id": "b2-80-stasyoun"
+      }
+    ],
+    "erreur_visee": "vocabulaire",
+    "source": {
+      "type": "modele",
+      "ref": null
+    },
+    "doute": null,
+    "review_status": "a_relire",
+    "phrase": {
+      "arabe": "سطاسيون قريب من هنا.",
+      "latin": "sTasyoun 9rib men hna.",
+      "francais": "La gare est près d’ici.",
+      "audio": null,
+      "segments": [
+        {
+          "arabe": "سطاسيون",
+          "latin": "sTasyoun",
+          "mot_id": "b2-80-stasyoun",
+          "nature": "nom",
+          "glose": "la gare, la station",
+          "francais_indices": [
+            0,
+            1
+          ]
+        },
+        {
+          "arabe": "قريب",
+          "latin": "9rib",
+          "mot_id": "a1-05-9rib",
+          "nature": "adverbe",
+          "glose": "bientôt, presque",
+          "francais_indices": [
+            2,
+            3
+          ]
+        },
+        {
+          "arabe": "من",
+          "latin": "men",
+          "mot_id": "a1-01-men",
+          "nature": "preposition",
+          "glose": "de",
+          "francais_indices": [
+            4
+          ]
+        },
+        {
+          "arabe": "هنا",
+          "latin": "hna",
+          "mot_id": "a1-01-hna",
+          "nature": "adverbe",
+          "glose": "ici",
+          "francais_indices": [
+            5
+          ]
+        }
+      ]
+    },
+    "segment": 0,
+    "distracteurs": [
+      {
+        "arabe": "المتحف",
+        "latin": "lmat7af"
+      },
+      {
+        "arabe": "الحديقة",
+        "latin": "l7adi9a"
+      }
+    ]
+  },
+  {
+    "id": "b2-80-l1-ex7",
+    "type": "trou",
+    "consigne": "Compléter : monuments",
+    "explication": "Ce que l’on photographie en premier.",
+    "cibles": [
+      {
+        "sorte": "mot",
+        "id": "b2-80-ma3alim"
+      }
+    ],
+    "erreur_visee": "vocabulaire",
+    "source": {
+      "type": "modele",
+      "ref": null
+    },
+    "doute": null,
+    "review_status": "a_relire",
+    "phrase": {
+      "arabe": "القصبة من المعالم د المدينة.",
+      "latin": "l9eSba men lma3alim d lmdina.",
+      "francais": "La casbah est l’un des monuments de la ville.",
+      "audio": null,
+      "segments": [
+        {
+          "arabe": "القصبة",
+          "latin": "l9eSba",
+          "mot_id": "a2-36-9esba",
+          "nature": "nom",
+          "parties": [
+            {
+              "arabe": "ال",
+              "latin": "l",
+              "nature": "article",
+              "role": "article"
+            },
+            {
+              "arabe": "قصبة",
+              "latin": "9eSba",
+              "role": "radical"
+            }
+          ],
+          "glose": "la casbah",
+          "francais_indices": [
+            0,
+            1
+          ]
+        },
+        {
+          "arabe": "من",
+          "latin": "men",
+          "mot_id": "a1-01-men",
+          "nature": "preposition",
+          "glose": "de",
+          "francais_indices": [
+            2,
+            3,
+            4,
+            5
+          ]
+        },
+        {
+          "arabe": "المعالم",
+          "latin": "lma3alim",
+          "mot_id": "b2-80-ma3alim",
+          "nature": "nom",
+          "glose": "les monuments, les repères",
+          "francais_indices": [
+            6
+          ]
+        },
+        {
+          "arabe": "د",
+          "latin": "d",
+          "mot_id": "a1-02-dyal",
+          "nature": "preposition",
+          "glose": "de : forme courte de dyal",
+          "francais_indices": [
+            7
+          ]
+        },
+        {
+          "arabe": "المدينة",
+          "latin": "lmdina",
+          "mot_id": "a1-05-mdina",
+          "nature": "nom",
+          "parties": [
+            {
+              "arabe": "ال",
+              "latin": "l",
+              "role": "article"
+            },
+            {
+              "arabe": "مدينة",
+              "latin": "mdina",
+              "role": "radical"
+            }
+          ],
+          "glose": "la médina, la ville",
+          "francais_indices": [
+            8,
+            9
+          ]
+        }
+      ]
+    },
+    "segment": 2,
+    "distracteurs": [
+      {
+        "arabe": "النواحي",
+        "latin": "nnawa7i"
+      },
+      {
+        "arabe": "الماتريال",
+        "latin": "lmatiryal"
+      }
+    ]
+  },
+  {
+    "id": "b2-80-l1-ex8",
+    "type": "saisie",
+    "consigne": "Écrire la phrase en darija",
+    "explication": "hna fin, kanet, puis ssinima.",
+    "cibles": [
+      {
+        "sorte": "notion",
+        "id": "notion-ici-il-y-avait"
+      }
+    ],
+    "erreur_visee": "accord",
+    "source": {
+      "type": "modele",
+      "ref": null
+    },
+    "doute": null,
+    "review_status": "a_relire",
+    "enonce": "Ton neveu te demande pourquoi tu soupires devant un parking. Explique : « C’est ici qu’était le cinéma. »",
+    "reponses": [
+      {
+        "arabe": "هنا فين كانت السينما.",
+        "latin": "hna fin kanet ssinima.",
+        "francais": "C’est ici qu’était le cinéma.",
+        "audio": null,
+        "segments": [
+          {
+            "arabe": "هنا فين",
+            "latin": "hna fin",
+            "mot_id": null,
+            "nature": "adverbe",
+            "glose": "c’est ici que",
+            "francais_indices": [
+              0,
+              1,
+              2,
+              3
+            ]
+          },
+          {
+            "arabe": "كانت",
+            "latin": "kanet",
+            "mot_id": "a1-02-kan",
+            "nature": "verbe",
+            "glose": "elle était",
+            "francais_indices": [
+              4
+            ]
+          },
+          {
+            "arabe": "السينما",
+            "latin": "ssinima",
+            "mot_id": "a1-15-sinima",
+            "nature": "nom",
+            "parties": [
+              {
+                "arabe": "ال",
+                "latin": "s",
+                "role": "article"
+              },
+              {
+                "arabe": "سينما",
+                "latin": "sinima",
+                "role": "radical"
+              }
+            ],
+            "glose": "le cinéma",
+            "francais_indices": [
+              5,
+              6
+            ]
+          }
+        ]
+      },
+      {
+        "arabe": "هنا كانت السينما.",
+        "latin": "hna kanet ssinima.",
+        "francais": "Ici, il y avait le cinéma.",
+        "audio": null,
+        "segments": [
+          {
+            "arabe": "هنا",
+            "latin": "hna",
+            "mot_id": "a1-01-hna",
+            "nature": "adverbe",
+            "glose": "ici",
+            "francais_indices": [
+              0
+            ]
+          },
+          {
+            "arabe": "كانت",
+            "latin": "kanet",
+            "mot_id": "a1-02-kan",
+            "nature": "verbe",
+            "glose": "elle était",
+            "francais_indices": [
+              1,
+              2,
+              3
+            ]
+          },
+          {
+            "arabe": "السينما",
+            "latin": "ssinima",
+            "mot_id": "a1-15-sinima",
+            "nature": "nom",
+            "parties": [
+              {
+                "arabe": "ال",
+                "latin": "s",
+                "role": "article"
+              },
+              {
+                "arabe": "سينما",
+                "latin": "sinima",
+                "role": "radical"
+              }
+            ],
+            "glose": "le cinéma",
+            "francais_indices": [
+              4,
+              5
+            ]
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "b2-80-l1-ex9",
+    "type": "saisie",
+    "consigne": "Écrire la phrase en darija",
+    "explication": "fin, puis sTasyoun ou lma7eTTa.",
+    "cibles": [
+      {
+        "sorte": "mot",
+        "id": "b2-80-stasyoun"
+      }
+    ],
+    "erreur_visee": "vocabulaire",
+    "source": {
+      "type": "modele",
+      "ref": null
+    },
+    "doute": null,
+    "review_status": "a_relire",
+    "enonce": "Tu descends du taxi, ta valise a perdu une roue. Demande à un passant : « Où est la gare ? »",
+    "reponses": [
+      {
+        "arabe": "فين سطاسيون؟",
+        "latin": "fin sTasyoun?",
+        "francais": "Où est la gare ?",
+        "audio": null,
+        "segments": [
+          {
+            "arabe": "فين",
+            "latin": "fin",
+            "mot_id": "a1-02-fin",
+            "nature": "interrogatif",
+            "glose": "où",
+            "francais_indices": [
+              0,
+              1
+            ]
+          },
+          {
+            "arabe": "سطاسيون",
+            "latin": "sTasyoun",
+            "mot_id": "b2-80-stasyoun",
+            "nature": "nom",
+            "glose": "la gare, la station",
+            "francais_indices": [
+              2,
+              3
+            ]
+          }
+        ]
+      },
+      {
+        "arabe": "فين كاينة سطاسيون؟",
+        "latin": "fin kayna sTasyoun?",
+        "francais": "Où est la gare ?",
+        "audio": null,
+        "segments": [
+          {
+            "arabe": "فين",
+            "latin": "fin",
+            "mot_id": "a1-02-fin",
+            "nature": "interrogatif",
+            "glose": "où",
+            "francais_indices": [
+              0
+            ]
+          },
+          {
+            "arabe": "كاينة",
+            "latin": "kayna",
+            "mot_id": "a1-07-kayn",
+            "nature": "expression",
+            "glose": "il y a, pour un nom féminin",
+            "francais_indices": [
+              1
+            ]
+          },
+          {
+            "arabe": "سطاسيون",
+            "latin": "sTasyoun",
+            "mot_id": "b2-80-stasyoun",
+            "nature": "nom",
+            "glose": "la gare, la station",
+            "francais_indices": [
+              2,
+              3
+            ]
+          }
+        ]
+      },
+      {
+        "arabe": "فين المحطة؟",
+        "latin": "fin lma7eTTa?",
+        "francais": "Où est la gare ?",
+        "audio": null,
+        "segments": [
+          {
+            "arabe": "فين",
+            "latin": "fin",
+            "mot_id": "a1-02-fin",
+            "nature": "interrogatif",
+            "glose": "où",
+            "francais_indices": [
+              0,
+              1
+            ]
+          },
+          {
+            "arabe": "المحطة",
+            "latin": "lma7eTTa",
+            "mot_id": "a1-05-ma7etta",
+            "nature": "nom",
+            "parties": [
+              {
+                "arabe": "ال",
+                "latin": "l",
+                "role": "article"
+              },
+              {
+                "arabe": "محطة",
+                "latin": "ma7eTTa",
+                "role": "radical"
+              }
+            ],
+            "glose": "la gare",
+            "francais_indices": [
+              2,
+              3
+            ]
+          }
+        ]
+      },
+      {
+        "arabe": "فين كاينة المحطة؟",
+        "latin": "fin kayna lma7eTTa?",
+        "francais": "Où est la gare ?",
+        "audio": null,
+        "segments": [
+          {
+            "arabe": "فين",
+            "latin": "fin",
+            "mot_id": "a1-02-fin",
+            "nature": "interrogatif",
+            "glose": "où",
+            "francais_indices": [
+              0
+            ]
+          },
+          {
+            "arabe": "كاينة",
+            "latin": "kayna",
+            "mot_id": "a1-07-kayn",
+            "nature": "expression",
+            "glose": "il y a, pour un nom féminin",
+            "francais_indices": [
+              1
+            ]
+          },
+          {
+            "arabe": "المحطة",
+            "latin": "lma7eTTa",
+            "mot_id": "a1-05-ma7etta",
+            "nature": "nom",
+            "parties": [
+              {
+                "arabe": "ال",
+                "latin": "l",
+                "role": "article"
+              },
+              {
+                "arabe": "محطة",
+                "latin": "ma7eTTa",
+                "role": "radical"
+              }
+            ],
+            "glose": "la gare",
+            "francais_indices": [
+              2,
+              3
+            ]
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "b2-80-l1-ex10",
+    "type": "replique",
+    "consigne": "Choisir la bonne réponse",
+    "explication": "Guider quelqu’un vers le bon endroit.",
+    "cibles": [
+      {
+        "sorte": "mot",
+        "id": "b2-80-mat7af"
+      }
+    ],
+    "erreur_visee": "vocabulaire",
+    "source": {
+      "type": "modele",
+      "ref": null
+    },
+    "doute": null,
+    "review_status": "a_relire",
+    "contexte": "Une touriste, plan à l’envers, cherche le musée. Tu es juste devant.",
+    "choix": [
+      {
+        "phrase": {
+          "arabe": "نتي تلفتي ف النواحي.",
+          "latin": "nti tlefti f nnawa7i.",
+          "francais": "Tu t’es perdue dans les environs.",
+          "audio": null,
+          "segments": [
+            {
+              "arabe": "نتي",
+              "latin": "nti",
+              "mot_id": "a1-01-nti",
+              "nature": "pronom",
+              "glose": "toi, à une femme",
+              "francais_indices": [
+                0,
+                1,
+                2,
+                3
+              ]
+            },
+            {
+              "arabe": "تلفتي",
+              "latin": "tlefti",
+              "mot_id": "a1-10-tleft",
+              "nature": "verbe",
+              "glose": "tu t’es perdu",
+              "francais_indices": [
+                0,
+                1,
+                2,
+                3
+              ]
+            },
+            {
+              "arabe": "ف",
+              "latin": "f",
+              "mot_id": "a1-01-f",
+              "nature": "preposition",
+              "glose": "dans",
+              "francais_indices": [
+                4
+              ]
+            },
+            {
+              "arabe": "النواحي",
+              "latin": "nnawa7i",
+              "mot_id": "b2-80-nawa7i",
+              "nature": "nom",
+              "glose": "les environs",
+              "francais_indices": [
+                5,
+                6
+              ]
+            }
+          ]
+        },
+        "correcte": false,
+        "explication": "C’est peut-être vrai, mais ça ne l’aide pas."
+      },
+      {
+        "phrase": {
+          "arabe": "هنا فين كان المتحف.",
+          "latin": "hna fin kan lmat7af.",
+          "francais": "C’est ici qu’était le musée.",
+          "audio": null,
+          "segments": [
+            {
+              "arabe": "هنا فين",
+              "latin": "hna fin",
+              "mot_id": null,
+              "nature": "adverbe",
+              "glose": "c’est ici que",
+              "francais_indices": [
+                0,
+                1,
+                2,
+                3
+              ]
+            },
+            {
+              "arabe": "كان",
+              "latin": "kan",
+              "mot_id": "a1-02-kan",
+              "nature": "verbe",
+              "parties": [
+                {
+                  "arabe": "كان",
+                  "latin": "kan",
+                  "role": "radical"
+                }
+              ],
+              "glose": "il était",
+              "francais_indices": [
+                4
+              ]
+            },
+            {
+              "arabe": "المتحف",
+              "latin": "lmat7af",
+              "mot_id": "b2-80-mat7af",
+              "nature": "nom",
+              "glose": "le musée",
+              "francais_indices": [
+                5,
+                6
+              ]
+            }
+          ]
+        },
+        "correcte": false,
+        "explication": "Il est toujours là, derrière toi !"
+      },
+      {
+        "phrase": {
+          "arabe": "ها المتحف، قدامك!",
+          "latin": "ha lmat7af, 9eddamek!",
+          "francais": "Voilà le musée, devant toi !",
+          "audio": null,
+          "segments": [
+            {
+              "arabe": "ها",
+              "latin": "ha",
+              "mot_id": null,
+              "nature": "adverbe",
+              "glose": "voilà",
+              "francais_indices": [
+                0
+              ]
+            },
+            {
+              "arabe": "المتحف",
+              "latin": "lmat7af",
+              "mot_id": "b2-80-mat7af",
+              "nature": "nom",
+              "glose": "le musée",
+              "francais_indices": [
+                1,
+                2
+              ]
+            },
+            {
+              "arabe": "قدامك",
+              "latin": "9eddamek",
+              "mot_id": "a2-22-9eddami",
+              "nature": "preposition",
+              "parties": [
+                {
+                  "arabe": "قدام",
+                  "latin": "9eddam",
+                  "nature": "preposition",
+                  "role": "radical"
+                },
+                {
+                  "arabe": "ك",
+                  "latin": "ek",
+                  "nature": "pronom",
+                  "role": "pronom"
+                }
+              ],
+              "glose": "devant toi",
+              "francais_indices": [
+                3,
+                4
+              ]
+            }
+          ]
+        },
+        "correcte": true,
+        "explication": "Oui. Retourne aussi son plan, par gentillesse."
+      }
+    ]
+  },
+  {
+    "id": "b2-80-l1-ex11",
+    "type": "saisie",
+    "consigne": "Répondre en darija",
+    "explication": "sken, f, wa7ed l7ay jdid.",
+    "cibles": [
+      {
+        "sorte": "mot",
+        "id": "b2-80-7ay"
+      }
+    ],
+    "erreur_visee": "vocabulaire",
+    "source": {
+      "type": "modele",
+      "ref": null
+    },
+    "doute": null,
+    "review_status": "a_relire",
+    "enonce": "Le chauffeur demande : « fin saken daba? » Réponds : « J’habite dans un nouveau quartier. » (j’habite : kansken)",
+    "reponses": [
+      {
+        "arabe": "كنسكن ف واحد الحيّ جديد.",
+        "latin": "kansken f wa7ed l7ay jdid.",
+        "francais": "J’habite dans un nouveau quartier.",
+        "audio": null,
+        "segments": [
+          {
+            "arabe": "كنسكن",
+            "latin": "kansken",
+            "mot_id": "a1-07-sken",
+            "nature": "verbe",
+            "parties": [
+              {
+                "arabe": "كن",
+                "latin": "kan",
+                "role": "prefixe"
+              },
+              {
+                "arabe": "سكن",
+                "latin": "sken",
+                "role": "radical"
+              }
+            ],
+            "glose": "j’habite",
+            "francais_indices": [
+              0,
+              1
+            ]
+          },
+          {
+            "arabe": "ف",
+            "latin": "f",
+            "mot_id": "a1-01-f",
+            "nature": "preposition",
+            "glose": "dans",
+            "francais_indices": [
+              2
+            ]
+          },
+          {
+            "arabe": "واحد",
+            "latin": "wa7ed",
+            "mot_id": "a1-14-wa7ed",
+            "nature": "nombre",
+            "glose": "un",
+            "francais_indices": [
+              3
+            ]
+          },
+          {
+            "arabe": "الحيّ",
+            "latin": "l7ay",
+            "mot_id": "b2-80-7ay",
+            "nature": "nom",
+            "glose": "le quartier",
+            "francais_indices": [
+              5
+            ]
+          },
+          {
+            "arabe": "جديد",
+            "latin": "jdid",
+            "mot_id": "a1-07-jdid",
+            "nature": "adjectif",
+            "glose": "neuf, nouveau",
+            "francais_indices": [
+              4
+            ]
+          }
+        ]
+      },
+      {
+        "arabe": "كنسكن ف حيّ جديد.",
+        "latin": "kansken f 7ay jdid.",
+        "francais": "J’habite dans un nouveau quartier.",
+        "audio": null,
+        "segments": [
+          {
+            "arabe": "كنسكن",
+            "latin": "kansken",
+            "mot_id": "a1-07-sken",
+            "nature": "verbe",
+            "parties": [
+              {
+                "arabe": "كن",
+                "latin": "kan",
+                "role": "prefixe"
+              },
+              {
+                "arabe": "سكن",
+                "latin": "sken",
+                "role": "radical"
+              }
+            ],
+            "glose": "j’habite",
+            "francais_indices": [
+              0,
+              1
+            ]
+          },
+          {
+            "arabe": "ف",
+            "latin": "f",
+            "mot_id": "a1-01-f",
+            "nature": "preposition",
+            "glose": "dans",
+            "francais_indices": [
+              2
+            ]
+          },
+          {
+            "arabe": "حيّ",
+            "latin": "7ay",
+            "mot_id": "b2-80-7ay",
+            "nature": "nom",
+            "glose": "un quartier",
+            "francais_indices": [
+              5
+            ]
+          },
+          {
+            "arabe": "جديد",
+            "latin": "jdid",
+            "mot_id": "a1-07-jdid",
+            "nature": "adjectif",
+            "glose": "neuf, nouveau",
+            "francais_indices": [
+              3,
+              4
+            ]
+          }
+        ]
+      },
+      {
+        "arabe": "ساكن ف واحد الحيّ جديد.",
+        "latin": "saken f wa7ed l7ay jdid.",
+        "francais": "J’habite dans un nouveau quartier.",
+        "audio": null,
+        "segments": [
+          {
+            "arabe": "ساكن",
+            "latin": "saken",
+            "mot_id": "a1-07-saken",
+            "nature": "adjectif",
+            "glose": "j’habite, tu habites, il habite",
+            "francais_indices": [
+              0,
+              1
+            ]
+          },
+          {
+            "arabe": "ف",
+            "latin": "f",
+            "mot_id": "a1-01-f",
+            "nature": "preposition",
+            "glose": "dans",
+            "francais_indices": [
+              2
+            ]
+          },
+          {
+            "arabe": "واحد",
+            "latin": "wa7ed",
+            "mot_id": "a1-14-wa7ed",
+            "nature": "nombre",
+            "glose": "un",
+            "francais_indices": [
+              3
+            ]
+          },
+          {
+            "arabe": "الحيّ",
+            "latin": "l7ay",
+            "mot_id": "b2-80-7ay",
+            "nature": "nom",
+            "glose": "le quartier",
+            "francais_indices": [
+              5
+            ]
+          },
+          {
+            "arabe": "جديد",
+            "latin": "jdid",
+            "mot_id": "a1-07-jdid",
+            "nature": "adjectif",
+            "glose": "neuf, nouveau",
+            "francais_indices": [
+              4
+            ]
+          }
+        ]
+      },
+      {
+        "arabe": "ساكنة ف واحد الحيّ جديد.",
+        "latin": "sakna f wa7ed l7ay jdid.",
+        "francais": "J’habite dans un nouveau quartier.",
+        "audio": null,
+        "segments": [
+          {
+            "arabe": "ساكنة",
+            "latin": "sakna",
+            "mot_id": "a1-07-saken",
+            "nature": "adjectif",
+            "glose": "habite, pour une femme",
+            "francais_indices": [
+              0,
+              1
+            ]
+          },
+          {
+            "arabe": "ف",
+            "latin": "f",
+            "mot_id": "a1-01-f",
+            "nature": "preposition",
+            "glose": "dans",
+            "francais_indices": [
+              2
+            ]
+          },
+          {
+            "arabe": "واحد",
+            "latin": "wa7ed",
+            "mot_id": "a1-14-wa7ed",
+            "nature": "nombre",
+            "glose": "un",
+            "francais_indices": [
+              3
+            ]
+          },
+          {
+            "arabe": "الحيّ",
+            "latin": "l7ay",
+            "mot_id": "b2-80-7ay",
+            "nature": "nom",
+            "glose": "le quartier",
+            "francais_indices": [
+              5
+            ]
+          },
+          {
+            "arabe": "جديد",
+            "latin": "jdid",
+            "mot_id": "a1-07-jdid",
+            "nature": "adjectif",
+            "glose": "neuf, nouveau",
+            "francais_indices": [
+              4
+            ]
+          }
+        ]
+      },
+      {
+        "arabe": "ساكن ف حيّ جديد.",
+        "latin": "saken f 7ay jdid.",
+        "francais": "J’habite dans un nouveau quartier.",
+        "audio": null,
+        "segments": [
+          {
+            "arabe": "ساكن",
+            "latin": "saken",
+            "mot_id": "a1-07-saken",
+            "nature": "adjectif",
+            "glose": "j’habite, tu habites, il habite",
+            "francais_indices": [
+              0,
+              1
+            ]
+          },
+          {
+            "arabe": "ف",
+            "latin": "f",
+            "mot_id": "a1-01-f",
+            "nature": "preposition",
+            "glose": "dans",
+            "francais_indices": [
+              2
+            ]
+          },
+          {
+            "arabe": "حيّ",
+            "latin": "7ay",
+            "mot_id": "b2-80-7ay",
+            "nature": "nom",
+            "glose": "un quartier",
+            "francais_indices": [
+              5
+            ]
+          },
+          {
+            "arabe": "جديد",
+            "latin": "jdid",
+            "mot_id": "a1-07-jdid",
+            "nature": "adjectif",
+            "glose": "neuf, nouveau",
+            "francais_indices": [
+              3,
+              4
+            ]
+          }
+        ]
+      },
+      {
+        "arabe": "ساكنة ف حيّ جديد.",
+        "latin": "sakna f 7ay jdid.",
+        "francais": "J’habite dans un nouveau quartier.",
+        "audio": null,
+        "segments": [
+          {
+            "arabe": "ساكنة",
+            "latin": "sakna",
+            "mot_id": "a1-07-saken",
+            "nature": "adjectif",
+            "glose": "habite, pour une femme",
+            "francais_indices": [
+              0,
+              1
+            ]
+          },
+          {
+            "arabe": "ف",
+            "latin": "f",
+            "mot_id": "a1-01-f",
+            "nature": "preposition",
+            "glose": "dans",
+            "francais_indices": [
+              2
+            ]
+          },
+          {
+            "arabe": "حيّ",
+            "latin": "7ay",
+            "mot_id": "b2-80-7ay",
+            "nature": "nom",
+            "glose": "un quartier",
+            "francais_indices": [
+              5
+            ]
+          },
+          {
+            "arabe": "جديد",
+            "latin": "jdid",
+            "mot_id": "a1-07-jdid",
+            "nature": "adjectif",
+            "glose": "neuf, nouveau",
+            "francais_indices": [
+              3,
+              4
+            ]
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "b2-80-l2-ex1",
+    "type": "qcm",
+    "consigne": "Choisir la bonne traduction",
+    "explication": "zze7am : l’embouteillage ; chchari3 : l’avenue.",
+    "cibles": [
+      {
+        "sorte": "mot",
+        "id": "b2-80-ze7am"
+      }
+    ],
+    "erreur_visee": "vocabulaire",
+    "source": {
+      "type": "modele",
+      "ref": null
+    },
+    "doute": null,
+    "review_status": "a_relire",
+    "phrase": {
+      "arabe": "كاين الزحام بزاف ف الشارع.",
+      "latin": "kayn zze7am bezzaf f chchari3.",
+      "francais": "Il y a beaucoup d’embouteillages dans l’avenue.",
+      "audio": null,
+      "segments": [
+        {
+          "arabe": "كاين",
+          "latin": "kayn",
+          "mot_id": "a1-07-kayn",
+          "nature": "expression",
+          "glose": "il y a",
+          "francais_indices": [
+            0,
+            1,
+            2
+          ]
+        },
+        {
+          "arabe": "الزحام",
+          "latin": "zze7am",
+          "mot_id": "b2-80-ze7am",
+          "nature": "nom",
+          "glose": "la foule, les embouteillages",
+          "francais_indices": [
+            5
+          ]
+        },
+        {
+          "arabe": "بزاف",
+          "latin": "bezzaf",
+          "mot_id": "a1-03-bezzaf",
+          "nature": "adverbe",
+          "glose": "beaucoup, très",
+          "francais_indices": [
+            3,
+            4
+          ]
+        },
+        {
+          "arabe": "ف",
+          "latin": "f",
+          "mot_id": "a1-01-f",
+          "nature": "preposition",
+          "glose": "dans",
+          "francais_indices": [
+            6
+          ]
+        },
+        {
+          "arabe": "الشارع",
+          "latin": "chchari3",
+          "mot_id": null,
+          "nature": "nom",
+          "glose": "l’avenue",
+          "francais_indices": [
+            7,
+            8
+          ]
+        }
+      ]
+    },
+    "choix": [
+      "L’avenue est fermée aujourd’hui.",
+      "Il n’y a personne dans l’avenue.",
+      "Il y a beaucoup d’embouteillages dans l’avenue."
+    ],
+    "bonne": 2
+  },
+  {
+    "id": "b2-80-l2-ex2",
+    "type": "trou",
+    "consigne": "Compléter : la pelleteuse",
+    "explication": "Le seul réveil que l’on n’éteint pas.",
+    "cibles": [
+      {
+        "sorte": "mot",
+        "id": "b2-80-trax"
+      }
+    ],
+    "erreur_visee": "vocabulaire",
+    "source": {
+      "type": "modele",
+      "ref": null
+    },
+    "doute": null,
+    "review_status": "a_relire",
+    "phrase": {
+      "arabe": "التراكس كيفيّقنا ف السبعة.",
+      "latin": "ttraks kayfiyye9na f sseb3a.",
+      "francais": "La pelleteuse nous réveille à sept heures.",
+      "audio": null,
+      "segments": [
+        {
+          "arabe": "التراكس",
+          "latin": "ttraks",
+          "mot_id": "b2-80-trax",
+          "nature": "nom",
+          "glose": "la pelleteuse",
+          "francais_indices": [
+            0,
+            1
+          ]
+        },
+        {
+          "arabe": "كيفيّقنا",
+          "latin": "kayfiyye9na",
+          "mot_id": null,
+          "nature": "verbe",
+          "parties": [
+            {
+              "latin": "kayfiyye9",
+              "arabe": "كيفيّق",
+              "role": "radical"
+            },
+            {
+              "latin": "na",
+              "arabe": "نا",
+              "role": "pronom",
+              "nature": "pronom"
+            }
+          ],
+          "glose": "il nous réveille",
+          "francais_indices": [
+            2,
+            3
+          ]
+        },
+        {
+          "arabe": "ف",
+          "latin": "f",
+          "mot_id": "a1-01-f",
+          "nature": "preposition",
+          "glose": "dans",
+          "francais_indices": [
+            4
+          ]
+        },
+        {
+          "arabe": "السبعة",
+          "latin": "sseb3a",
+          "mot_id": "a1-04-seb3a",
+          "nature": "nombre",
+          "parties": [
+            {
+              "arabe": "ال",
+              "latin": "s",
+              "role": "article"
+            },
+            {
+              "arabe": "سبعة",
+              "latin": "seb3a",
+              "role": "radical"
+            }
+          ],
+          "glose": "sept heures",
+          "francais_indices": [
+            5,
+            6
+          ]
+        }
+      ]
+    },
+    "segment": 0,
+    "distracteurs": [
+      {
+        "arabe": "الحديقة",
+        "latin": "l7adi9a"
+      },
+      {
+        "arabe": "الفيلاج",
+        "latin": "lfilaj"
+      }
+    ]
+  },
+  {
+    "id": "b2-80-l2-ex3",
+    "type": "transformation",
+    "consigne": "Relier les deux phrases avec « l daraja anna »",
+    "explication": "Le connecteur se glisse entre les deux.",
+    "cibles": [
+      {
+        "sorte": "notion",
+        "id": "notion-tellement-que"
+      }
+    ],
+    "erreur_visee": "ordre",
+    "source": {
+      "type": "modele",
+      "ref": null
+    },
+    "doute": null,
+    "review_status": "a_relire",
+    "depart": {
+      "arabe": "المدينة تبدّلات. ما عرفتش دارنا.",
+      "latin": "lmdina tbeddlat. ma 3reftch darna.",
+      "francais": "La ville a changé. Je n’ai pas reconnu notre maison.",
+      "audio": null,
+      "segments": [
+        {
+          "arabe": "المدينة",
+          "latin": "lmdina",
+          "mot_id": "a1-05-mdina",
+          "nature": "nom",
+          "parties": [
+            {
+              "arabe": "ال",
+              "latin": "l",
+              "role": "article"
+            },
+            {
+              "arabe": "مدينة",
+              "latin": "mdina",
+              "role": "radical"
+            }
+          ],
+          "glose": "la médina, la ville",
+          "francais_indices": [
+            0,
+            1
+          ]
+        },
+        {
+          "arabe": "تبدّلات",
+          "latin": "tbeddlat",
+          "mot_id": "b1-37-tbeddel",
+          "nature": "verbe",
+          "glose": "elle a changé",
+          "francais_indices": [
+            2,
+            3
+          ]
+        },
+        {
+          "arabe": "ما عرفتش",
+          "latin": "ma 3reftch",
+          "mot_id": "a1-10-3ref",
+          "nature": "verbe",
+          "glose": "je ne sais pas, je ne connais pas",
+          "francais_indices": [
+            4,
+            5,
+            6,
+            7,
+            8
+          ]
+        },
+        {
+          "arabe": "دارنا",
+          "latin": "darna",
+          "mot_id": "a1-02-ddar",
+          "nature": "nom",
+          "parties": [
+            {
+              "arabe": "دار",
+              "latin": "dar",
+              "role": "radical"
+            },
+            {
+              "arabe": "نا",
+              "latin": "na",
+              "nature": "pronom",
+              "role": "pronom"
+            }
+          ],
+          "glose": "notre maison",
+          "francais_indices": [
+            9,
+            10
+          ]
+        }
+      ]
+    },
+    "reponses": [
+      {
+        "arabe": "المدينة تبدّلات لدرجة أنّ ما عرفتش دارنا.",
+        "latin": "lmdina tbeddlat l daraja anna ma 3reftch darna.",
+        "francais": "La ville a changé au point que je n’ai pas reconnu notre maison.",
+        "audio": null,
+        "segments": [
+          {
+            "arabe": "المدينة",
+            "latin": "lmdina",
+            "mot_id": "a1-05-mdina",
+            "nature": "nom",
+            "parties": [
+              {
+                "arabe": "ال",
+                "latin": "l",
+                "role": "article"
+              },
+              {
+                "arabe": "مدينة",
+                "latin": "mdina",
+                "role": "radical"
+              }
+            ],
+            "glose": "la médina, la ville",
+            "francais_indices": [
+              0,
+              1
+            ]
+          },
+          {
+            "arabe": "تبدّلات",
+            "latin": "tbeddlat",
+            "mot_id": "b1-37-tbeddel",
+            "nature": "verbe",
+            "glose": "elle a changé",
+            "francais_indices": [
+              2,
+              3
+            ]
+          },
+          {
+            "arabe": "لدرجة أنّ",
+            "latin": "l daraja anna",
+            "mot_id": null,
+            "nature": "connecteur",
+            "glose": "au point que",
+            "francais_indices": [
+              4,
+              5,
+              6
+            ]
+          },
+          {
+            "arabe": "ما عرفتش",
+            "latin": "ma 3reftch",
+            "mot_id": "a1-10-3ref",
+            "nature": "verbe",
+            "glose": "je ne sais pas, je ne connais pas",
+            "francais_indices": [
+              7,
+              8,
+              9,
+              10,
+              11
+            ]
+          },
+          {
+            "arabe": "دارنا",
+            "latin": "darna",
+            "mot_id": "a1-02-ddar",
+            "nature": "nom",
+            "parties": [
+              {
+                "arabe": "دار",
+                "latin": "dar",
+                "role": "radical"
+              },
+              {
+                "arabe": "نا",
+                "latin": "na",
+                "nature": "pronom",
+                "role": "pronom"
+              }
+            ],
+            "glose": "notre maison",
+            "francais_indices": [
+              12,
+              13
+            ]
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "b2-80-l2-ex4",
+    "type": "ordre",
+    "consigne": "Remettre les mots dans l’ordre",
+    "explication": "L’adjectif d’abord, la conséquence ensuite.",
+    "cibles": [
+      {
+        "sorte": "notion",
+        "id": "notion-tellement-que"
+      }
+    ],
+    "erreur_visee": "ordre",
+    "source": {
+      "type": "modele",
+      "ref": null
+    },
+    "doute": null,
+    "review_status": "a_relire",
+    "phrase": {
+      "arabe": "المدينة كبيرة لدرجة أنّ كنتلف كل نهار.",
+      "latin": "lmdina kbira l daraja anna kantlef koul nhar.",
+      "francais": "La ville est grande au point que je me perds chaque jour.",
+      "audio": null,
+      "segments": [
+        {
+          "arabe": "المدينة",
+          "latin": "lmdina",
+          "mot_id": "a1-05-mdina",
+          "nature": "nom",
+          "parties": [
+            {
+              "arabe": "ال",
+              "latin": "l",
+              "role": "article"
+            },
+            {
+              "arabe": "مدينة",
+              "latin": "mdina",
+              "role": "radical"
+            }
+          ],
+          "glose": "la médina, la ville",
+          "francais_indices": [
+            0,
+            1
+          ]
+        },
+        {
+          "arabe": "كبيرة",
+          "latin": "kbira",
+          "mot_id": "a1-02-kbir",
+          "nature": "adjectif",
+          "parties": [
+            {
+              "arabe": "كبير",
+              "latin": "kbir",
+              "role": "radical"
+            },
+            {
+              "arabe": "ة",
+              "latin": "a",
+              "role": "suffixe"
+            }
+          ],
+          "glose": "grande",
+          "francais_indices": [
+            2,
+            3
+          ]
+        },
+        {
+          "arabe": "لدرجة أنّ",
+          "latin": "l daraja anna",
+          "mot_id": null,
+          "nature": "connecteur",
+          "glose": "au point que",
+          "francais_indices": [
+            4,
+            5,
+            6
+          ]
+        },
+        {
+          "arabe": "كنتلف",
+          "latin": "kantlef",
+          "mot_id": null,
+          "nature": "verbe",
+          "glose": "je me perds",
+          "francais_indices": [
+            7,
+            8,
+            9
+          ]
+        },
+        {
+          "arabe": "كل",
+          "latin": "koul",
+          "mot_id": null,
+          "nature": "adjectif",
+          "glose": "chaque",
+          "francais_indices": [
+            10
+          ]
+        },
+        {
+          "arabe": "نهار",
+          "latin": "nhar",
+          "mot_id": "a1-06-nhar",
+          "nature": "nom",
+          "glose": "jour",
+          "francais_indices": [
+            11
+          ]
+        }
+      ]
+    },
+    "autres_ordres": []
+  },
+  {
+    "id": "b2-80-l2-ex5",
+    "type": "association",
+    "consigne": "Relier chaque mot à son sens",
+    "explication": "Lundi matin, sept heures.",
+    "cibles": [
+      {
+        "sorte": "mot",
+        "id": "b2-80-trax"
+      },
+      {
+        "sorte": "mot",
+        "id": "b2-80-chanti"
+      },
+      {
+        "sorte": "mot",
+        "id": "b2-80-ze7am"
+      },
+      {
+        "sorte": "mot",
+        "id": "b2-80-5erba"
+      },
+      {
+        "sorte": "mot",
+        "id": "a2-21-sda3"
+      }
+    ],
+    "erreur_visee": "vocabulaire",
+    "source": {
+      "type": "modele",
+      "ref": null
+    },
+    "doute": null,
+    "review_status": "a_relire",
+    "paires": [
+      {
+        "mot_id": "b2-80-trax",
+        "francais": "pelleteuse"
+      },
+      {
+        "mot_id": "b2-80-chanti",
+        "francais": "chaussée ; chantier"
+      },
+      {
+        "mot_id": "b2-80-ze7am",
+        "francais": "embouteillage"
+      },
+      {
+        "mot_id": "b2-80-5erba",
+        "francais": "ruine"
+      },
+      {
+        "mot_id": "a2-21-sda3",
+        "francais": "bruit"
+      }
+    ]
+  },
+  {
+    "id": "b2-80-l2-ex6",
+    "type": "trou",
+    "consigne": "Compléter : la chaussée",
+    "explication": "Regarde à gauche, à droite, puis encore à gauche.",
+    "cibles": [
+      {
+        "sorte": "mot",
+        "id": "b2-80-chanti"
+      }
+    ],
+    "erreur_visee": "vocabulaire",
+    "source": {
+      "type": "modele",
+      "ref": null
+    },
+    "doute": null,
+    "review_status": "a_relire",
+    "phrase": {
+      "arabe": "قطع الشانطي ب شوية!",
+      "latin": "9Te3 chchanTi b chwiya!",
+      "francais": "Traverse la chaussée doucement !",
+      "audio": null,
+      "segments": [
+        {
+          "arabe": "قطع",
+          "latin": "9Te3",
+          "mot_id": null,
+          "nature": "verbe",
+          "glose": "traverse",
+          "francais_indices": [
+            0
+          ]
+        },
+        {
+          "arabe": "الشانطي",
+          "latin": "chchanTi",
+          "mot_id": "b2-80-chanti",
+          "nature": "nom",
+          "glose": "la chaussée ; le chantier",
+          "francais_indices": [
+            1,
+            2
+          ]
+        },
+        {
+          "arabe": "ب",
+          "latin": "b",
+          "mot_id": null,
+          "nature": "preposition",
+          "glose": "avec, de",
+          "francais_indices": [
+            3
+          ]
+        },
+        {
+          "arabe": "شوية",
+          "latin": "chwiya",
+          "mot_id": "a1-01-chwiya",
+          "nature": "adverbe",
+          "glose": "un peu",
+          "francais_indices": [
+            3
+          ]
+        }
+      ]
+    },
+    "segment": 1,
+    "distracteurs": [
+      {
+        "arabe": "الخربة",
+        "latin": "l5erba"
+      },
+      {
+        "arabe": "المعالم",
+        "latin": "lma3alim"
+      }
+    ]
+  },
+  {
+    "id": "b2-80-l2-ex7",
+    "type": "conjugaison",
+    "consigne": "Conjuguer « démolir » au passé, avec « ils »",
+    "explication": "Au passé, « ils » : -ou.",
+    "cibles": [
+      {
+        "sorte": "conjugaison",
+        "id": "b2-80-hdem",
+        "temps": "passe"
+      }
+    ],
+    "erreur_visee": "personne",
+    "source": {
+      "type": "modele",
+      "ref": null
+    },
+    "doute": null,
+    "review_status": "a_relire",
+    "verbe_id": "b2-80-hdem",
+    "temps": "passe",
+    "personne": "3p",
+    "polarite": "affirmatif",
+    "phrase": {
+      "arabe": "هدمو السينما القديمة.",
+      "latin": "hedmou ssinima l9dima.",
+      "francais": "Ils ont démoli l’ancien cinéma.",
+      "audio": null,
+      "segments": [
+        {
+          "arabe": "هدمو",
+          "latin": "hedmou",
+          "mot_id": "b2-80-hdem",
+          "nature": "verbe",
+          "glose": "ils ont démoli",
+          "francais_indices": [
+            0,
+            1,
+            2
+          ]
+        },
+        {
+          "arabe": "السينما",
+          "latin": "ssinima",
+          "mot_id": "a1-15-sinima",
+          "nature": "nom",
+          "parties": [
+            {
+              "arabe": "ال",
+              "latin": "s",
+              "role": "article"
+            },
+            {
+              "arabe": "سينما",
+              "latin": "sinima",
+              "role": "radical"
+            }
+          ],
+          "glose": "le cinéma",
+          "francais_indices": [
+            5
+          ]
+        },
+        {
+          "arabe": "القديمة",
+          "latin": "l9dima",
+          "mot_id": "a1-07-9dim",
+          "nature": "adjectif",
+          "parties": [
+            {
+              "arabe": "ال",
+              "latin": "l",
+              "role": "article"
+            },
+            {
+              "arabe": "قديمة",
+              "latin": "9dima",
+              "role": "radical"
+            }
+          ],
+          "glose": "la vieille",
+          "francais_indices": [
+            3,
+            4
+          ]
+        }
+      ]
+    }
+  },
+  {
+    "id": "b2-80-l2-ex8",
+    "type": "saisie",
+    "consigne": "Écrire la phrase en darija",
+    "explication": "b7al ila, 3aychin, f, puis chanTi.",
+    "cibles": [
+      {
+        "sorte": "notion",
+        "id": "notion-comme-si"
+      }
+    ],
+    "erreur_visee": "vocabulaire",
+    "source": {
+      "type": "modele",
+      "ref": null
+    },
+    "doute": null,
+    "review_status": "a_relire",
+    "enonce": "La poussière est entrée jusque dans le thé. Soupire : « C’est comme si on vivait dans un chantier ! » (vivant, au pluriel : 3aychin)",
+    "reponses": [
+      {
+        "arabe": "بحال إلا عايشين ف شانطي!",
+        "latin": "b7al ila 3aychin f chanTi!",
+        "francais": "C’est comme si on vivait dans un chantier !",
+        "audio": null,
+        "segments": [
+          {
+            "arabe": "بحال إلا",
+            "latin": "b7al ila",
+            "mot_id": "b1-37-b7al-ila",
+            "nature": "connecteur",
+            "glose": "comme si",
+            "francais_indices": [
+              0,
+              1,
+              2,
+              3
+            ]
+          },
+          {
+            "arabe": "عايشين",
+            "latin": "3aychin",
+            "mot_id": null,
+            "nature": "adjectif",
+            "glose": "vivant, au pluriel",
+            "francais_indices": [
+              4,
+              5
+            ]
+          },
+          {
+            "arabe": "ف",
+            "latin": "f",
+            "mot_id": "a1-01-f",
+            "nature": "preposition",
+            "glose": "dans",
+            "francais_indices": [
+              6
+            ]
+          },
+          {
+            "arabe": "شانطي",
+            "latin": "chanTi",
+            "mot_id": "b2-80-chanti",
+            "nature": "nom",
+            "glose": "un chantier ; une chaussée",
+            "francais_indices": [
+              7,
+              8
+            ]
+          }
+        ]
+      },
+      {
+        "arabe": "حنا بحال إلا عايشين ف شانطي!",
+        "latin": "7na b7al ila 3aychin f chanTi!",
+        "francais": "C’est comme si nous vivions dans un chantier !",
+        "audio": null,
+        "segments": [
+          {
+            "arabe": "حنا",
+            "latin": "7na",
+            "mot_id": null,
+            "nature": "pronom",
+            "glose": "nous",
+            "francais_indices": [
+              4
+            ]
+          },
+          {
+            "arabe": "بحال إلا",
+            "latin": "b7al ila",
+            "mot_id": "b1-37-b7al-ila",
+            "nature": "connecteur",
+            "glose": "comme si",
+            "francais_indices": [
+              0,
+              1,
+              2,
+              3
+            ]
+          },
+          {
+            "arabe": "عايشين",
+            "latin": "3aychin",
+            "mot_id": null,
+            "nature": "adjectif",
+            "glose": "vivant, au pluriel",
+            "francais_indices": [
+              5
+            ]
+          },
+          {
+            "arabe": "ف",
+            "latin": "f",
+            "mot_id": "a1-01-f",
+            "nature": "preposition",
+            "glose": "dans",
+            "francais_indices": [
+              6
+            ]
+          },
+          {
+            "arabe": "شانطي",
+            "latin": "chanTi",
+            "mot_id": "b2-80-chanti",
+            "nature": "nom",
+            "glose": "un chantier ; une chaussée",
+            "francais_indices": [
+              7,
+              8
+            ]
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "b2-80-l2-ex9",
+    "type": "saisie",
+    "consigne": "Écrire la phrase en darija",
+    "explication": "kayn zze7am, puis bezzaf.",
+    "cibles": [
+      {
+        "sorte": "mot",
+        "id": "b2-80-ze7am"
+      }
+    ],
+    "erreur_visee": "vocabulaire",
+    "source": {
+      "type": "modele",
+      "ref": null
+    },
+    "doute": null,
+    "review_status": "a_relire",
+    "enonce": "Tu as une demi-heure de retard. Pour une fois, c’est vrai. Écris : « Il y a beaucoup d’embouteillages. »",
+    "reponses": [
+      {
+        "arabe": "كاين الزحام بزاف.",
+        "latin": "kayn zze7am bezzaf.",
+        "francais": "Il y a beaucoup d’embouteillages.",
+        "audio": null,
+        "segments": [
+          {
+            "arabe": "كاين",
+            "latin": "kayn",
+            "mot_id": "a1-07-kayn",
+            "nature": "expression",
+            "glose": "il y a",
+            "francais_indices": [
+              0,
+              1,
+              2
+            ]
+          },
+          {
+            "arabe": "الزحام",
+            "latin": "zze7am",
+            "mot_id": "b2-80-ze7am",
+            "nature": "nom",
+            "glose": "la foule, les embouteillages",
+            "francais_indices": [
+              5
+            ]
+          },
+          {
+            "arabe": "بزاف",
+            "latin": "bezzaf",
+            "mot_id": "a1-03-bezzaf",
+            "nature": "adverbe",
+            "glose": "beaucoup, très",
+            "francais_indices": [
+              3,
+              4
+            ]
+          }
+        ]
+      },
+      {
+        "arabe": "كاين بزاف ديال الزحام.",
+        "latin": "kayn bezzaf dyal zze7am.",
+        "francais": "Il y a beaucoup d’embouteillages.",
+        "audio": null,
+        "segments": [
+          {
+            "arabe": "كاين",
+            "latin": "kayn",
+            "mot_id": "a1-07-kayn",
+            "nature": "expression",
+            "glose": "il y a",
+            "francais_indices": [
+              0,
+              1,
+              2
+            ]
+          },
+          {
+            "arabe": "بزاف",
+            "latin": "bezzaf",
+            "mot_id": "a1-03-bezzaf",
+            "nature": "adverbe",
+            "glose": "beaucoup, très",
+            "francais_indices": [
+              3,
+              4
+            ]
+          },
+          {
+            "arabe": "ديال",
+            "latin": "dyal",
+            "mot_id": "a1-02-dyal",
+            "nature": "preposition",
+            "glose": "de",
+            "francais_indices": [
+              3,
+              4
+            ]
+          },
+          {
+            "arabe": "الزحام",
+            "latin": "zze7am",
+            "mot_id": "b2-80-ze7am",
+            "nature": "nom",
+            "glose": "la foule, les embouteillages",
+            "francais_indices": [
+              5
+            ]
+          }
+        ]
+      },
+      {
+        "arabe": "كاين بزاف د الزحام.",
+        "latin": "kayn bezzaf d zze7am.",
+        "francais": "Il y a beaucoup d’embouteillages.",
+        "audio": null,
+        "segments": [
+          {
+            "arabe": "كاين",
+            "latin": "kayn",
+            "mot_id": "a1-07-kayn",
+            "nature": "expression",
+            "glose": "il y a",
+            "francais_indices": [
+              0,
+              1,
+              2
+            ]
+          },
+          {
+            "arabe": "بزاف",
+            "latin": "bezzaf",
+            "mot_id": "a1-03-bezzaf",
+            "nature": "adverbe",
+            "glose": "beaucoup, très",
+            "francais_indices": [
+              3,
+              4
+            ]
+          },
+          {
+            "arabe": "د",
+            "latin": "d",
+            "mot_id": "a1-02-dyal",
+            "nature": "preposition",
+            "glose": "de : forme courte de dyal",
+            "francais_indices": [
+              3,
+              4
+            ]
+          },
+          {
+            "arabe": "الزحام",
+            "latin": "zze7am",
+            "mot_id": "b2-80-ze7am",
+            "nature": "nom",
+            "glose": "la foule, les embouteillages",
+            "francais_indices": [
+              5
+            ]
+          }
+        ]
+      },
+      {
+        "arabe": "الزحام بزاف.",
+        "latin": "zze7am bezzaf.",
+        "francais": "Il y a beaucoup d’embouteillages.",
+        "audio": null,
+        "segments": [
+          {
+            "arabe": "الزحام",
+            "latin": "zze7am",
+            "mot_id": "b2-80-ze7am",
+            "nature": "nom",
+            "glose": "la foule, les embouteillages",
+            "francais_indices": [
+              5
+            ]
+          },
+          {
+            "arabe": "بزاف",
+            "latin": "bezzaf",
+            "mot_id": "a1-03-bezzaf",
+            "nature": "adverbe",
+            "glose": "beaucoup, très",
+            "francais_indices": [
+              0,
+              1,
+              2,
+              3,
+              4
+            ]
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "b2-80-l2-ex10",
+    "type": "replique",
+    "consigne": "Choisir la bonne réponse",
+    "explication": "Se plaindre avec le sourire.",
+    "cibles": [
+      {
+        "sorte": "mot",
+        "id": "b2-80-trax"
+      }
+    ],
+    "erreur_visee": "vocabulaire",
+    "source": {
+      "type": "modele",
+      "ref": null
+    },
+    "doute": null,
+    "review_status": "a_relire",
+    "contexte": "Sept heures. Ta tasse danse toute seule sur la table. Ton voisin de palier ouvre sa porte, hagard.",
+    "choix": [
+      {
+        "phrase": {
+          "arabe": "الصباح الخير! التراكس فاق قبلنا.",
+          "latin": "SSba7 l5ir! ttraks fa9 9belna.",
+          "francais": "Bonjour ! La pelleteuse s’est réveillée avant nous.",
+          "audio": null,
+          "segments": [
+            {
+              "arabe": "الصباح",
+              "latin": "SSba7",
+              "mot_id": "a1-06-sba7",
+              "nature": "nom",
+              "parties": [
+                {
+                  "arabe": "ال",
+                  "latin": "S",
+                  "role": "article"
+                },
+                {
+                  "arabe": "صباح",
+                  "latin": "Sba7",
+                  "role": "radical"
+                }
+              ],
+              "glose": "le matin",
+              "francais_indices": [
+                0
+              ]
+            },
+            {
+              "arabe": "الخير",
+              "latin": "l5ir",
+              "mot_id": null,
+              "nature": "nom",
+              "glose": "le bien",
+              "francais_indices": [
+                0
+              ]
+            },
+            {
+              "arabe": "التراكس",
+              "latin": "ttraks",
+              "mot_id": "b2-80-trax",
+              "nature": "nom",
+              "glose": "la pelleteuse",
+              "francais_indices": [
+                1,
+                2
+              ]
+            },
+            {
+              "arabe": "فاق",
+              "latin": "fa9",
+              "mot_id": "a1-12-fa9",
+              "nature": "verbe",
+              "glose": "il s’est réveillé",
+              "francais_indices": [
+                3,
+                4,
+                5
+              ]
+            },
+            {
+              "arabe": "قبلنا",
+              "latin": "9belna",
+              "mot_id": null,
+              "nature": "preposition",
+              "parties": [
+                {
+                  "latin": "9bel",
+                  "arabe": "قبل",
+                  "role": "radical"
+                },
+                {
+                  "latin": "na",
+                  "arabe": "نا",
+                  "role": "pronom",
+                  "nature": "pronom"
+                }
+              ],
+              "glose": "avant nous",
+              "francais_indices": [
+                6,
+                7
+              ]
+            }
+          ]
+        },
+        "correcte": true,
+        "explication": "Oui. Il rit, et vous partagez le café qui reste."
+      },
+      {
+        "phrase": {
+          "arabe": "نتا اللي هدمتي الحيط؟",
+          "latin": "nta lli hedmti l7iT?",
+          "francais": "C’est toi qui as démoli le mur ?",
+          "audio": null,
+          "segments": [
+            {
+              "arabe": "نتا",
+              "latin": "nta",
+              "mot_id": "a1-01-nta",
+              "nature": "pronom",
+              "glose": "toi, à un homme",
+              "francais_indices": [
+                0,
+                1,
+                2,
+                3
+              ]
+            },
+            {
+              "arabe": "اللي",
+              "latin": "lli",
+              "mot_id": null,
+              "nature": "connecteur",
+              "glose": "qui, que",
+              "francais_indices": [
+                0,
+                1,
+                2,
+                3
+              ]
+            },
+            {
+              "arabe": "هدمتي",
+              "latin": "hedmti",
+              "mot_id": "b2-80-hdem",
+              "nature": "verbe",
+              "glose": "tu as démoli",
+              "francais_indices": [
+                4,
+                5
+              ]
+            },
+            {
+              "arabe": "الحيط",
+              "latin": "l7iT",
+              "mot_id": "a2-22-7it",
+              "nature": "nom",
+              "parties": [
+                {
+                  "arabe": "ال",
+                  "latin": "l",
+                  "role": "article"
+                },
+                {
+                  "arabe": "حيط",
+                  "latin": "7iT",
+                  "role": "radical"
+                }
+              ],
+              "glose": "le mur",
+              "francais_indices": [
+                6,
+                7
+              ]
+            }
+          ]
+        },
+        "correcte": false,
+        "explication": "En pyjama ? Peu probable."
+      },
+      {
+        "phrase": {
+          "arabe": "الحديقة زوينة هاد الصباح.",
+          "latin": "l7adi9a zwina had SSba7.",
+          "francais": "Le jardin public est beau ce matin.",
+          "audio": null,
+          "segments": [
+            {
+              "arabe": "الحديقة",
+              "latin": "l7adi9a",
+              "mot_id": "b2-80-7adi9a",
+              "nature": "nom",
+              "glose": "le jardin public",
+              "francais_indices": [
+                0,
+                1,
+                2
+              ]
+            },
+            {
+              "arabe": "زوينة",
+              "latin": "zwina",
+              "mot_id": "a1-11-zwin",
+              "nature": "adjectif",
+              "parties": [
+                {
+                  "arabe": "زوين",
+                  "latin": "zwin",
+                  "role": "radical"
+                },
+                {
+                  "arabe": "ة",
+                  "latin": "a",
+                  "role": "suffixe"
+                }
+              ],
+              "glose": "belle",
+              "francais_indices": [
+                3,
+                4
+              ]
+            },
+            {
+              "arabe": "هاد",
+              "latin": "had",
+              "mot_id": null,
+              "nature": "pronom",
+              "glose": "ce, cette",
+              "francais_indices": [
+                5
+              ]
+            },
+            {
+              "arabe": "الصباح",
+              "latin": "SSba7",
+              "mot_id": "a1-06-sba7",
+              "nature": "nom",
+              "parties": [
+                {
+                  "arabe": "ال",
+                  "latin": "S",
+                  "role": "article"
+                },
+                {
+                  "arabe": "صباح",
+                  "latin": "Sba7",
+                  "role": "radical"
+                }
+              ],
+              "glose": "le matin",
+              "francais_indices": [
+                6
+              ]
+            }
+          ]
+        },
+        "correcte": false,
+        "explication": "Il n’y a pas de jardin. Pas encore."
+      }
+    ]
+  },
+  {
+    "id": "b2-80-l2-ex11",
+    "type": "saisie",
+    "consigne": "Répondre en darija",
+    "explication": "kbira, l daraja anna, puis kantlef.",
+    "cibles": [
+      {
+        "sorte": "notion",
+        "id": "notion-tellement-que"
+      }
+    ],
+    "erreur_visee": "vocabulaire",
+    "source": {
+      "type": "modele",
+      "ref": null
+    },
+    "doute": null,
+    "review_status": "a_relire",
+    "enonce": "On te demande : « kif jatek lmdina? » Réponds : « Elle est grande au point que je me perds. » (je me perds : kantlef)",
+    "reponses": [
+      {
+        "arabe": "كبيرة لدرجة أنّ كنتلف.",
+        "latin": "kbira l daraja anna kantlef.",
+        "francais": "Elle est grande au point que je me perds.",
+        "audio": null,
+        "segments": [
+          {
+            "arabe": "كبيرة",
+            "latin": "kbira",
+            "mot_id": "a1-02-kbir",
+            "nature": "adjectif",
+            "parties": [
+              {
+                "arabe": "كبير",
+                "latin": "kbir",
+                "role": "radical"
+              },
+              {
+                "arabe": "ة",
+                "latin": "a",
+                "role": "suffixe"
+              }
+            ],
+            "glose": "grande",
+            "francais_indices": [
+              0,
+              1,
+              2
+            ]
+          },
+          {
+            "arabe": "لدرجة أنّ",
+            "latin": "l daraja anna",
+            "mot_id": null,
+            "nature": "connecteur",
+            "glose": "au point que",
+            "francais_indices": [
+              3,
+              4,
+              5
+            ]
+          },
+          {
+            "arabe": "كنتلف",
+            "latin": "kantlef",
+            "mot_id": null,
+            "nature": "verbe",
+            "glose": "je me perds",
+            "francais_indices": [
+              6,
+              7,
+              8
+            ]
+          }
+        ]
+      },
+      {
+        "arabe": "كبيرة بزاف حتى كنتلف.",
+        "latin": "kbira bezzaf 7tta kantlef.",
+        "francais": "Elle est tellement grande que je me perds.",
+        "audio": null,
+        "segments": [
+          {
+            "arabe": "كبيرة",
+            "latin": "kbira",
+            "mot_id": "a1-02-kbir",
+            "nature": "adjectif",
+            "parties": [
+              {
+                "arabe": "كبير",
+                "latin": "kbir",
+                "role": "radical"
+              },
+              {
+                "arabe": "ة",
+                "latin": "a",
+                "role": "suffixe"
+              }
+            ],
+            "glose": "grande",
+            "francais_indices": [
+              3
+            ]
+          },
+          {
+            "arabe": "بزاف",
+            "latin": "bezzaf",
+            "mot_id": "a1-03-bezzaf",
+            "nature": "adverbe",
+            "glose": "beaucoup, très",
+            "francais_indices": [
+              0,
+              1,
+              2
+            ]
+          },
+          {
+            "arabe": "حتى",
+            "latin": "7tta",
+            "mot_id": "a1-03-7tta",
+            "nature": "adverbe",
+            "glose": "aussi",
+            "francais_indices": [
+              4
+            ]
+          },
+          {
+            "arabe": "كنتلف",
+            "latin": "kantlef",
+            "mot_id": null,
+            "nature": "verbe",
+            "glose": "je me perds",
+            "francais_indices": [
+              5,
+              6,
+              7
+            ]
+          }
+        ]
+      },
+      {
+        "arabe": "المدينة كبيرة لدرجة أنّ كنتلف.",
+        "latin": "lmdina kbira l daraja anna kantlef.",
+        "francais": "La ville est grande au point que je me perds.",
+        "audio": null,
+        "segments": [
+          {
+            "arabe": "المدينة",
+            "latin": "lmdina",
+            "mot_id": "a1-05-mdina",
+            "nature": "nom",
+            "parties": [
+              {
+                "arabe": "ال",
+                "latin": "l",
+                "role": "article"
+              },
+              {
+                "arabe": "مدينة",
+                "latin": "mdina",
+                "role": "radical"
+              }
+            ],
+            "glose": "la médina, la ville",
+            "francais_indices": [
+              0,
+              1
+            ]
+          },
+          {
+            "arabe": "كبيرة",
+            "latin": "kbira",
+            "mot_id": "a1-02-kbir",
+            "nature": "adjectif",
+            "parties": [
+              {
+                "arabe": "كبير",
+                "latin": "kbir",
+                "role": "radical"
+              },
+              {
+                "arabe": "ة",
+                "latin": "a",
+                "role": "suffixe"
+              }
+            ],
+            "glose": "grande",
+            "francais_indices": [
+              2,
+              3
+            ]
+          },
+          {
+            "arabe": "لدرجة أنّ",
+            "latin": "l daraja anna",
+            "mot_id": null,
+            "nature": "connecteur",
+            "glose": "au point que",
+            "francais_indices": [
+              4,
+              5,
+              6
+            ]
+          },
+          {
+            "arabe": "كنتلف",
+            "latin": "kantlef",
+            "mot_id": null,
+            "nature": "verbe",
+            "glose": "je me perds",
+            "francais_indices": [
+              7,
+              8,
+              9
+            ]
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "b2-80-l3-ex1",
+    "type": "qcm",
+    "consigne": "Choisir la bonne traduction",
+    "explication": "tta25ir : le retard ; 3adiya : normale.",
+    "cibles": [
+      {
+        "sorte": "mot",
+        "id": "b2-80-ta25ir"
+      }
+    ],
+    "erreur_visee": "vocabulaire",
+    "source": {
+      "type": "modele",
+      "ref": null
+    },
+    "doute": null,
+    "review_status": "a_relire",
+    "phrase": {
+      "arabe": "التأخير ف البني حاجة عادية.",
+      "latin": "tta25ir f lbni 7aja 3adiya.",
+      "francais": "Le retard dans la construction est une chose normale.",
+      "audio": null,
+      "segments": [
+        {
+          "arabe": "التأخير",
+          "latin": "tta25ir",
+          "mot_id": "b2-80-ta25ir",
+          "nature": "nom",
+          "glose": "le retard",
+          "francais_indices": [
+            0,
+            1
+          ]
+        },
+        {
+          "arabe": "ف",
+          "latin": "f",
+          "mot_id": "a1-01-f",
+          "nature": "preposition",
+          "glose": "dans",
+          "francais_indices": [
+            2
+          ]
+        },
+        {
+          "arabe": "البني",
+          "latin": "lbni",
+          "mot_id": "b2-80-bni",
+          "nature": "nom",
+          "glose": "la construction, le bâti",
+          "francais_indices": [
+            3,
+            4
+          ]
+        },
+        {
+          "arabe": "حاجة",
+          "latin": "7aja",
+          "mot_id": null,
+          "nature": "nom",
+          "glose": "chose",
+          "francais_indices": [
+            5,
+            6,
+            7
+          ]
+        },
+        {
+          "arabe": "عادية",
+          "latin": "3adiya",
+          "mot_id": "b1-39-3adi",
+          "nature": "adjectif",
+          "glose": "normale",
+          "francais_indices": [
+            8
+          ]
+        }
+      ]
+    },
+    "choix": [
+      "Le retard dans la construction est normal.",
+      "Le bâtiment est fini depuis longtemps.",
+      "La construction coûte cher."
+    ],
+    "bonne": 0
+  },
+  {
+    "id": "b2-80-l3-ex2",
+    "type": "trou",
+    "consigne": "Compléter : les matériaux",
+    "explication": "Sable, briques et factures.",
+    "cibles": [
+      {
+        "sorte": "mot",
+        "id": "b2-80-matiryal"
+      }
+    ],
+    "erreur_visee": "vocabulaire",
+    "source": {
+      "type": "modele",
+      "ref": null
+    },
+    "doute": null,
+    "review_status": "a_relire",
+    "phrase": {
+      "arabe": "الماتريال غلى هاد العام.",
+      "latin": "lmatiryal ghla had l3am.",
+      "francais": "Les matériaux ont augmenté cette année.",
+      "audio": null,
+      "segments": [
+        {
+          "arabe": "الماتريال",
+          "latin": "lmatiryal",
+          "mot_id": "b2-80-matiryal",
+          "nature": "nom",
+          "glose": "les matériaux",
+          "francais_indices": [
+            0,
+            1
+          ]
+        },
+        {
+          "arabe": "غلى",
+          "latin": "ghla",
+          "mot_id": "a1-04-ghali",
+          "nature": "adjectif",
+          "glose": "plus cher (que), invariable",
+          "francais_indices": [
+            2,
+            3
+          ]
+        },
+        {
+          "arabe": "هاد",
+          "latin": "had",
+          "mot_id": null,
+          "nature": "pronom",
+          "glose": "ce, cette",
+          "francais_indices": [
+            4
+          ]
+        },
+        {
+          "arabe": "العام",
+          "latin": "l3am",
+          "mot_id": "a2-20-3am-jay",
+          "nature": "nom",
+          "parties": [
+            {
+              "arabe": "ال",
+              "latin": "l",
+              "nature": "article",
+              "role": "article"
+            },
+            {
+              "arabe": "عام",
+              "latin": "3am",
+              "role": "radical"
+            }
+          ],
+          "glose": "l’année",
+          "francais_indices": [
+            5
+          ]
+        }
+      ]
+    },
+    "segment": 0,
+    "distracteurs": [
+      {
+        "arabe": "المتحف",
+        "latin": "lmat7af"
+      },
+      {
+        "arabe": "الزحام",
+        "latin": "zze7am"
+      }
+    ]
+  },
+  {
+    "id": "b2-80-l3-ex3",
+    "type": "conjugaison",
+    "consigne": "Conjuguer « construire » au présent, avec « ils »",
+    "explication": "kay- au début, -iw à la fin.",
+    "cibles": [
+      {
+        "sorte": "conjugaison",
+        "id": "b2-80-bna",
+        "temps": "present"
+      }
+    ],
+    "erreur_visee": "personne",
+    "source": {
+      "type": "modele",
+      "ref": null
+    },
+    "doute": null,
+    "review_status": "a_relire",
+    "verbe_id": "b2-80-bna",
+    "temps": "present",
+    "personne": "3p",
+    "polarite": "affirmatif",
+    "phrase": {
+      "arabe": "شنو كيبنيو حدا المدرسة؟",
+      "latin": "chnou kaybniw 7da lmdrasa?",
+      "francais": "Qu’est-ce qu’ils construisent à côté de l’école ?",
+      "audio": null,
+      "segments": [
+        {
+          "arabe": "شنو",
+          "latin": "chnou",
+          "mot_id": "a1-01-chnou",
+          "nature": "interrogatif",
+          "glose": "quoi",
+          "francais_indices": [
+            0,
+            1,
+            2
+          ]
+        },
+        {
+          "arabe": "كيبنيو",
+          "latin": "kaybniw",
+          "mot_id": "b2-80-bna",
+          "nature": "verbe",
+          "glose": "ils construisent",
+          "francais_indices": [
+            3,
+            4
+          ]
+        },
+        {
+          "arabe": "حدا",
+          "latin": "7da",
+          "mot_id": "a1-05-7da",
+          "nature": "preposition",
+          "glose": "à côté de",
+          "francais_indices": [
+            5,
+            6,
+            7
+          ]
+        },
+        {
+          "arabe": "المدرسة",
+          "latin": "lmdrasa",
+          "mot_id": "a1-10-mdrasa",
+          "nature": "nom",
+          "parties": [
+            {
+              "arabe": "ال",
+              "latin": "l",
+              "role": "article"
+            },
+            {
+              "arabe": "مدرسة",
+              "latin": "mdrasa",
+              "role": "radical"
+            }
+          ],
+          "glose": "l’école",
+          "francais_indices": [
+            8,
+            9
+          ]
+        }
+      ]
+    }
+  },
+  {
+    "id": "b2-80-l3-ex4",
+    "type": "ordre",
+    "consigne": "Remettre les mots dans l’ordre",
+    "explication": "Le futur, le verbe, la chose, puis le jour.",
+    "cibles": [
+      {
+        "sorte": "mot",
+        "id": "b2-80-hdem"
+      }
+    ],
+    "erreur_visee": "ordre",
+    "source": {
+      "type": "modele",
+      "ref": null
+    },
+    "doute": null,
+    "review_status": "a_relire",
+    "phrase": {
+      "arabe": "غادي يهدمو الخربة نهار التنين.",
+      "latin": "ghadi yhedmou l5erba nhar ttnin.",
+      "francais": "Ils vont démolir la ruine lundi.",
+      "audio": null,
+      "segments": [
+        {
+          "arabe": "غادي",
+          "latin": "ghadi",
+          "mot_id": null,
+          "nature": "verbe",
+          "glose": "marque le futur",
+          "francais_indices": [
+            0,
+            1,
+            2
+          ]
+        },
+        {
+          "arabe": "يهدمو",
+          "latin": "yhedmou",
+          "mot_id": "b2-80-hdem",
+          "nature": "verbe",
+          "glose": "démolir, avec « ils »",
+          "francais_indices": [
+            0,
+            1,
+            2
+          ]
+        },
+        {
+          "arabe": "الخربة",
+          "latin": "l5erba",
+          "mot_id": "b2-80-5erba",
+          "nature": "nom",
+          "glose": "la ruine",
+          "francais_indices": [
+            3,
+            4
+          ]
+        },
+        {
+          "arabe": "نهار",
+          "latin": "nhar",
+          "mot_id": "a1-06-nhar",
+          "nature": "nom",
+          "glose": "jour",
+          "francais_indices": [
+            5
+          ]
+        },
+        {
+          "arabe": "التنين",
+          "latin": "ttnin",
+          "mot_id": "a1-06-tnin",
+          "nature": "nom",
+          "parties": [
+            {
+              "arabe": "ال",
+              "latin": "t",
+              "role": "article"
+            },
+            {
+              "arabe": "تنين",
+              "latin": "tnin",
+              "role": "radical"
+            }
+          ],
+          "glose": "lundi",
+          "francais_indices": [
+            5
+          ]
+        }
+      ]
+    },
+    "autres_ordres": []
+  },
+  {
+    "id": "b2-80-l3-ex5",
+    "type": "association",
+    "consigne": "Relier chaque mot à son sens",
+    "explication": "La réunion de chantier.",
+    "cibles": [
+      {
+        "sorte": "mot",
+        "id": "b2-80-bni"
+      },
+      {
+        "sorte": "mot",
+        "id": "b2-80-matiryal"
+      },
+      {
+        "sorte": "mot",
+        "id": "b2-80-ta25ir"
+      },
+      {
+        "sorte": "mot",
+        "id": "b2-80-handasa-mi3mariya"
+      },
+      {
+        "sorte": "mot",
+        "id": "a2-21-itaj"
+      }
+    ],
+    "erreur_visee": "vocabulaire",
+    "source": {
+      "type": "modele",
+      "ref": null
+    },
+    "doute": null,
+    "review_status": "a_relire",
+    "paires": [
+      {
+        "mot_id": "b2-80-bni",
+        "francais": "construction"
+      },
+      {
+        "mot_id": "b2-80-matiryal",
+        "francais": "matériaux"
+      },
+      {
+        "mot_id": "b2-80-ta25ir",
+        "francais": "retard"
+      },
+      {
+        "mot_id": "b2-80-handasa-mi3mariya",
+        "francais": "architecture"
+      },
+      {
+        "mot_id": "a2-21-itaj",
+        "francais": "étage"
+      }
+    ]
+  },
+  {
+    "id": "b2-80-l3-ex6",
+    "type": "trou",
+    "consigne": "Compléter : l’architecture",
+    "explication": "Zineb dessine des maisons. Elle cherche encore la sienne.",
+    "cibles": [
+      {
+        "sorte": "mot",
+        "id": "b2-80-handasa-mi3mariya"
+      }
+    ],
+    "erreur_visee": "vocabulaire",
+    "source": {
+      "type": "modele",
+      "ref": null
+    },
+    "doute": null,
+    "review_status": "a_relire",
+    "phrase": {
+      "arabe": "زينب كتقرا الهندسة المعمارية.",
+      "latin": "zineb kat9ra lhandasa lmi3mariya.",
+      "francais": "Zineb étudie l’architecture.",
+      "audio": null,
+      "segments": [
+        {
+          "arabe": "زينب",
+          "latin": "zineb",
+          "mot_id": null,
+          "nature": "nom",
+          "glose": "Zineb",
+          "francais_indices": [
+            0
+          ]
+        },
+        {
+          "arabe": "كتقرا",
+          "latin": "kat9ra",
+          "mot_id": "a1-12-kan9ra",
+          "nature": "verbe",
+          "parties": [
+            {
+              "arabe": "كت",
+              "latin": "kat",
+              "role": "prefixe"
+            },
+            {
+              "arabe": "قرا",
+              "latin": "9ra",
+              "role": "radical"
+            }
+          ],
+          "glose": "elle lit",
+          "francais_indices": [
+            1
+          ]
+        },
+        {
+          "arabe": "الهندسة المعمارية",
+          "latin": "lhandasa lmi3mariya",
+          "mot_id": "b2-80-handasa-mi3mariya",
+          "nature": "expression",
+          "glose": "l’architecture",
+          "francais_indices": [
+            2,
+            3
+          ]
+        }
+      ]
+    },
+    "segment": 2,
+    "distracteurs": [
+      {
+        "arabe": "فضاء مفتوح",
+        "latin": "faDa2 meftou7"
+      },
+      {
+        "arabe": "المعالم",
+        "latin": "lma3alim"
+      }
+    ]
+  },
+  {
+    "id": "b2-80-l3-ex7",
+    "type": "transformation",
+    "consigne": "Même phrase, avec « je »",
+    "explication": "« Je » au passé : -it.",
+    "cibles": [
+      {
+        "sorte": "mot",
+        "id": "b2-80-bna"
+      }
+    ],
+    "erreur_visee": "personne",
+    "source": {
+      "type": "modele",
+      "ref": null
+    },
+    "doute": null,
+    "review_status": "a_relire",
+    "depart": {
+      "arabe": "جدي بنا هاد الدار.",
+      "latin": "jeddi bna had ddar.",
+      "francais": "Mon grand-père a construit cette maison.",
+      "audio": null,
+      "segments": [
+        {
+          "arabe": "جدي",
+          "latin": "jeddi",
+          "mot_id": "a1-02-jeddi",
+          "nature": "nom",
+          "parties": [
+            {
+              "arabe": "جد",
+              "latin": "jedd",
+              "role": "radical"
+            },
+            {
+              "arabe": "ي",
+              "latin": "i",
+              "nature": "pronom",
+              "role": "pronom"
+            }
+          ],
+          "glose": "mon grand-père",
+          "francais_indices": [
+            0,
+            1
+          ]
+        },
+        {
+          "arabe": "بنا",
+          "latin": "bna",
+          "mot_id": "b2-80-bna",
+          "nature": "verbe",
+          "glose": "il a construit",
+          "francais_indices": [
+            2,
+            3
+          ]
+        },
+        {
+          "arabe": "هاد",
+          "latin": "had",
+          "mot_id": null,
+          "nature": "pronom",
+          "glose": "ce, cette",
+          "francais_indices": [
+            4
+          ]
+        },
+        {
+          "arabe": "الدار",
+          "latin": "ddar",
+          "mot_id": "a1-02-ddar",
+          "nature": "nom",
+          "parties": [
+            {
+              "arabe": "ال",
+              "latin": "d",
+              "role": "article"
+            },
+            {
+              "arabe": "دار",
+              "latin": "dar",
+              "role": "radical"
+            }
+          ],
+          "glose": "la maison",
+          "francais_indices": [
+            5
+          ]
+        }
+      ]
+    },
+    "reponses": [
+      {
+        "arabe": "أنا بنيت هاد الدار.",
+        "latin": "ana bnit had ddar.",
+        "francais": "Moi, j’ai construit cette maison.",
+        "audio": null,
+        "segments": [
+          {
+            "arabe": "أنا",
+            "latin": "ana",
+            "mot_id": "a1-01-ana",
+            "nature": "pronom",
+            "glose": "moi, je",
+            "francais_indices": [
+              0
+            ]
+          },
+          {
+            "arabe": "بنيت",
+            "latin": "bnit",
+            "mot_id": "b2-80-bna",
+            "nature": "verbe",
+            "glose": "j’ai construit",
+            "francais_indices": [
+              1,
+              2,
+              3
+            ]
+          },
+          {
+            "arabe": "هاد",
+            "latin": "had",
+            "mot_id": null,
+            "nature": "pronom",
+            "glose": "ce, cette",
+            "francais_indices": [
+              4
+            ]
+          },
+          {
+            "arabe": "الدار",
+            "latin": "ddar",
+            "mot_id": "a1-02-ddar",
+            "nature": "nom",
+            "parties": [
+              {
+                "arabe": "ال",
+                "latin": "d",
+                "role": "article"
+              },
+              {
+                "arabe": "دار",
+                "latin": "dar",
+                "role": "radical"
+              }
+            ],
+            "glose": "la maison",
+            "francais_indices": [
+              5
+            ]
+          }
+        ]
+      },
+      {
+        "arabe": "بنيت هاد الدار.",
+        "latin": "bnit had ddar.",
+        "francais": "J’ai construit cette maison.",
+        "audio": null,
+        "segments": [
+          {
+            "arabe": "بنيت",
+            "latin": "bnit",
+            "mot_id": "b2-80-bna",
+            "nature": "verbe",
+            "glose": "j’ai construit",
+            "francais_indices": [
+              0,
+              1,
+              2
+            ]
+          },
+          {
+            "arabe": "هاد",
+            "latin": "had",
+            "mot_id": null,
+            "nature": "pronom",
+            "glose": "ce, cette",
+            "francais_indices": [
+              3
+            ]
+          },
+          {
+            "arabe": "الدار",
+            "latin": "ddar",
+            "mot_id": "a1-02-ddar",
+            "nature": "nom",
+            "parties": [
+              {
+                "arabe": "ال",
+                "latin": "d",
+                "role": "article"
+              },
+              {
+                "arabe": "دار",
+                "latin": "dar",
+                "role": "radical"
+              }
+            ],
+            "glose": "la maison",
+            "francais_indices": [
+              4
+            ]
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "b2-80-l3-ex8",
+    "type": "saisie",
+    "consigne": "Écrire la phrase en darija",
+    "explication": "chnou, kaybniw, puis hna.",
+    "cibles": [
+      {
+        "sorte": "mot",
+        "id": "b2-80-bna"
+      }
+    ],
+    "erreur_visee": "vocabulaire",
+    "source": {
+      "type": "modele",
+      "ref": null
+    },
+    "doute": null,
+    "review_status": "a_relire",
+    "enonce": "Derrière la palissade, ça tape, ça scie, ça chante. Demande au gardien : « Qu’est-ce qu’on construit ici ? » (mot à mot : ils construisent)",
+    "reponses": [
+      {
+        "arabe": "شنو كيبنيو هنا؟",
+        "latin": "chnou kaybniw hna?",
+        "francais": "Qu’est-ce qu’on construit ici ?",
+        "audio": null,
+        "segments": [
+          {
+            "arabe": "شنو",
+            "latin": "chnou",
+            "mot_id": "a1-01-chnou",
+            "nature": "interrogatif",
+            "glose": "quoi",
+            "francais_indices": [
+              0,
+              1,
+              2
+            ]
+          },
+          {
+            "arabe": "كيبنيو",
+            "latin": "kaybniw",
+            "mot_id": "b2-80-bna",
+            "nature": "verbe",
+            "glose": "ils construisent",
+            "francais_indices": [
+              3,
+              4
+            ]
+          },
+          {
+            "arabe": "هنا",
+            "latin": "hna",
+            "mot_id": "a1-01-hna",
+            "nature": "adverbe",
+            "glose": "ici",
+            "francais_indices": [
+              5
+            ]
+          }
+        ]
+      },
+      {
+        "arabe": "أش كيبنيو هنا؟",
+        "latin": "ach kaybniw hna?",
+        "francais": "Qu’est-ce qu’on construit ici ?",
+        "audio": null,
+        "segments": [
+          {
+            "arabe": "أش",
+            "latin": "ach",
+            "mot_id": "a1-01-chnou",
+            "nature": "interrogatif",
+            "glose": "quoi",
+            "francais_indices": [
+              0,
+              1,
+              2
+            ]
+          },
+          {
+            "arabe": "كيبنيو",
+            "latin": "kaybniw",
+            "mot_id": "b2-80-bna",
+            "nature": "verbe",
+            "glose": "ils construisent",
+            "francais_indices": [
+              3,
+              4
+            ]
+          },
+          {
+            "arabe": "هنا",
+            "latin": "hna",
+            "mot_id": "a1-01-hna",
+            "nature": "adverbe",
+            "glose": "ici",
+            "francais_indices": [
+              5
+            ]
+          }
+        ]
+      },
+      {
+        "arabe": "شنو كيبنيو دابا هنا؟",
+        "latin": "chnou kaybniw daba hna?",
+        "francais": "Qu’est-ce qu’on construit ici maintenant ?",
+        "audio": null,
+        "segments": [
+          {
+            "arabe": "شنو",
+            "latin": "chnou",
+            "mot_id": "a1-01-chnou",
+            "nature": "interrogatif",
+            "glose": "quoi",
+            "francais_indices": [
+              0,
+              1,
+              2
+            ]
+          },
+          {
+            "arabe": "كيبنيو",
+            "latin": "kaybniw",
+            "mot_id": "b2-80-bna",
+            "nature": "verbe",
+            "glose": "ils construisent",
+            "francais_indices": [
+              3,
+              4
+            ]
+          },
+          {
+            "arabe": "دابا",
+            "latin": "daba",
+            "mot_id": "a1-02-daba",
+            "nature": "adverbe",
+            "glose": "maintenant",
+            "francais_indices": [
+              6
+            ]
+          },
+          {
+            "arabe": "هنا",
+            "latin": "hna",
+            "mot_id": "a1-01-hna",
+            "nature": "adverbe",
+            "glose": "ici",
+            "francais_indices": [
+              5
+            ]
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "b2-80-l3-ex9",
+    "type": "saisie",
+    "consigne": "Écrire la phrase en darija",
+    "explication": "lmatiryal, puis mazal ma weSel.",
+    "cibles": [
+      {
+        "sorte": "mot",
+        "id": "b2-80-matiryal"
+      }
+    ],
+    "erreur_visee": "vocabulaire",
+    "source": {
+      "type": "modele",
+      "ref": null
+    },
+    "doute": null,
+    "review_status": "a_relire",
+    "enonce": "Ta cuisine n’a plus de mur depuis dix jours. Explique à ta mère : « Les matériaux ne sont toujours pas arrivés. » (arrivé : weSel)",
+    "reponses": [
+      {
+        "arabe": "الماتريال مازال ما وصل.",
+        "latin": "lmatiryal mazal ma weSel.",
+        "francais": "Les matériaux ne sont toujours pas arrivés.",
+        "audio": null,
+        "segments": [
+          {
+            "arabe": "الماتريال",
+            "latin": "lmatiryal",
+            "mot_id": "b2-80-matiryal",
+            "nature": "nom",
+            "glose": "les matériaux",
+            "francais_indices": [
+              0,
+              1
+            ]
+          },
+          {
+            "arabe": "مازال",
+            "latin": "mazal",
+            "mot_id": "a1-13-mazal",
+            "nature": "adverbe",
+            "glose": "encore, pas encore",
+            "francais_indices": [
+              2,
+              3,
+              4,
+              5
+            ]
+          },
+          {
+            "arabe": "ما وصل",
+            "latin": "ma weSel",
+            "mot_id": null,
+            "nature": "verbe",
+            "glose": "il n’est pas arrivé",
+            "francais_indices": [
+              6
+            ]
+          }
+        ]
+      },
+      {
+        "arabe": "مازال ما وصل الماتريال.",
+        "latin": "mazal ma weSel lmatiryal.",
+        "francais": "Ils ne sont toujours pas arrivés, les matériaux.",
+        "audio": null,
+        "segments": [
+          {
+            "arabe": "مازال",
+            "latin": "mazal",
+            "mot_id": "a1-13-mazal",
+            "nature": "adverbe",
+            "glose": "encore, pas encore",
+            "francais_indices": [
+              0,
+              1,
+              2,
+              3,
+              4,
+              5
+            ]
+          },
+          {
+            "arabe": "ما وصل",
+            "latin": "ma weSel",
+            "mot_id": null,
+            "nature": "verbe",
+            "glose": "il n’est pas arrivé",
+            "francais_indices": [
+              0,
+              1,
+              2,
+              3,
+              4,
+              5
+            ]
+          },
+          {
+            "arabe": "الماتريال",
+            "latin": "lmatiryal",
+            "mot_id": "b2-80-matiryal",
+            "nature": "nom",
+            "glose": "les matériaux",
+            "francais_indices": [
+              6,
+              7
+            ]
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "b2-80-l3-ex10",
+    "type": "replique",
+    "consigne": "Choisir la bonne réponse",
+    "explication": "Garder son calme devant une date.",
+    "cibles": [
+      {
+        "sorte": "mot",
+        "id": "b2-80-ta25ir"
+      }
+    ],
+    "erreur_visee": "vocabulaire",
+    "source": {
+      "type": "modele",
+      "ref": null
+    },
+    "doute": null,
+    "review_status": "a_relire",
+    "contexte": "Omar regarde le mur à moitié monté et te dit : « jouj simanat, w nsaliw! » C’est la sixième fois.",
+    "choix": [
+      {
+        "phrase": {
+          "arabe": "ماشي مشكل. هادا البني؟",
+          "latin": "machi mouchkil. hada lbni?",
+          "francais": "Pas de problème. C’est ça, la construction ?",
+          "audio": null,
+          "segments": [
+            {
+              "arabe": "ماشي",
+              "latin": "machi",
+              "mot_id": "a1-01-machi",
+              "nature": "negation",
+              "glose": "ne… pas",
+              "francais_indices": [
+                0,
+                1,
+                2
+              ]
+            },
+            {
+              "arabe": "مشكل",
+              "latin": "mouchkil",
+              "mot_id": "a1-14-mouchkil",
+              "nature": "nom",
+              "glose": "problème",
+              "francais_indices": [
+                0,
+                1,
+                2
+              ]
+            },
+            {
+              "arabe": "هادا",
+              "latin": "hada",
+              "mot_id": "a1-02-hada",
+              "nature": "pronom",
+              "glose": "celui-ci, c’est",
+              "francais_indices": [
+                3,
+                4,
+                5
+              ]
+            },
+            {
+              "arabe": "البني",
+              "latin": "lbni",
+              "mot_id": "b2-80-bni",
+              "nature": "nom",
+              "glose": "la construction, le bâti",
+              "francais_indices": [
+                6,
+                7
+              ]
+            }
+          ]
+        },
+        "correcte": false,
+        "explication": "Il montre le mur avec fierté. Mauvaise question."
+      },
+      {
+        "phrase": {
+          "arabe": "واخا. نجي نشوف من بعد جوج سيمانات.",
+          "latin": "wa5a. nji nchouf men be3d jouj simanat.",
+          "francais": "D’accord. Je viendrai voir dans deux semaines.",
+          "audio": null,
+          "segments": [
+            {
+              "arabe": "واخا",
+              "latin": "wa5a",
+              "mot_id": "a1-03-wa5a",
+              "nature": "expression",
+              "glose": "d’accord",
+              "francais_indices": [
+                0,
+                1
+              ]
+            },
+            {
+              "arabe": "نجي",
+              "latin": "nji",
+              "mot_id": "a1-05-ja",
+              "nature": "verbe",
+              "parties": [
+                {
+                  "arabe": "ن",
+                  "latin": "n",
+                  "role": "prefixe"
+                },
+                {
+                  "arabe": "جي",
+                  "latin": "ji",
+                  "role": "radical"
+                }
+              ],
+              "glose": "venir, avec « je »",
+              "francais_indices": [
+                2,
+                3
+              ]
+            },
+            {
+              "arabe": "نشوف",
+              "latin": "nchouf",
+              "mot_id": "a1-02-chaf",
+              "nature": "verbe",
+              "parties": [
+                {
+                  "arabe": "ن",
+                  "latin": "n",
+                  "role": "prefixe"
+                },
+                {
+                  "arabe": "شوف",
+                  "latin": "chouf",
+                  "role": "radical"
+                }
+              ],
+              "glose": "voir, avec « je »",
+              "francais_indices": [
+                4
+              ]
+            },
+            {
+              "arabe": "من بعد",
+              "latin": "men be3d",
+              "mot_id": "a1-05-men-be3d",
+              "nature": "adverbe",
+              "glose": "après, ensuite",
+              "francais_indices": [
+                5
+              ]
+            },
+            {
+              "arabe": "جوج",
+              "latin": "jouj",
+              "mot_id": "a1-04-jouj",
+              "nature": "nombre",
+              "glose": "deux",
+              "francais_indices": [
+                6
+              ]
+            },
+            {
+              "arabe": "سيمانات",
+              "latin": "simanat",
+              "mot_id": null,
+              "nature": "nom",
+              "glose": "semaines",
+              "francais_indices": [
+                7
+              ]
+            }
+          ]
+        },
+        "correcte": true,
+        "explication": "Oui. Poli, et daté. Prends quand même une chaise."
+      },
+      {
+        "phrase": {
+          "arabe": "هنا فين كان الحيط.",
+          "latin": "hna fin kan l7iT.",
+          "francais": "C’est ici qu’était le mur.",
+          "audio": null,
+          "segments": [
+            {
+              "arabe": "هنا فين",
+              "latin": "hna fin",
+              "mot_id": null,
+              "nature": "adverbe",
+              "glose": "c’est ici que",
+              "francais_indices": [
+                0,
+                1,
+                2,
+                3
+              ]
+            },
+            {
+              "arabe": "كان",
+              "latin": "kan",
+              "mot_id": "a1-02-kan",
+              "nature": "verbe",
+              "parties": [
+                {
+                  "arabe": "كان",
+                  "latin": "kan",
+                  "role": "radical"
+                }
+              ],
+              "glose": "il était",
+              "francais_indices": [
+                4
+              ]
+            },
+            {
+              "arabe": "الحيط",
+              "latin": "l7iT",
+              "mot_id": "a2-22-7it",
+              "nature": "nom",
+              "parties": [
+                {
+                  "arabe": "ال",
+                  "latin": "l",
+                  "role": "article"
+                },
+                {
+                  "arabe": "حيط",
+                  "latin": "7iT",
+                  "role": "radical"
+                }
+              ],
+              "glose": "le mur",
+              "francais_indices": [
+                5,
+                6
+              ]
+            }
+          ]
+        },
+        "correcte": false,
+        "explication": "Il n’a jamais été fini : pas de nostalgie trop tôt."
+      }
+    ]
+  },
+  {
+    "id": "b2-80-l3-ex11",
+    "type": "saisie",
+    "consigne": "Répondre en darija",
+    "explication": "kan9ra, puis lhandasa lmi3mariya.",
+    "cibles": [
+      {
+        "sorte": "mot",
+        "id": "b2-80-handasa-mi3mariya"
+      }
+    ],
+    "erreur_visee": "vocabulaire",
+    "source": {
+      "type": "modele",
+      "ref": null
+    },
+    "doute": null,
+    "review_status": "a_relire",
+    "enonce": "Un voisin te demande : « chnou kat9ra? » Réponds : « J’étudie l’architecture. » (j’étudie : kan9ra)",
+    "reponses": [
+      {
+        "arabe": "كنقرا الهندسة المعمارية.",
+        "latin": "kan9ra lhandasa lmi3mariya.",
+        "francais": "J’étudie l’architecture.",
+        "audio": null,
+        "segments": [
+          {
+            "arabe": "كنقرا",
+            "latin": "kan9ra",
+            "mot_id": "a1-12-kan9ra",
+            "nature": "verbe",
+            "parties": [
+              {
+                "arabe": "كن",
+                "latin": "kan",
+                "role": "prefixe"
+              },
+              {
+                "arabe": "قرا",
+                "latin": "9ra",
+                "role": "radical"
+              }
+            ],
+            "glose": "je lis",
+            "francais_indices": [
+              0,
+              1
+            ]
+          },
+          {
+            "arabe": "الهندسة المعمارية",
+            "latin": "lhandasa lmi3mariya",
+            "mot_id": "b2-80-handasa-mi3mariya",
+            "nature": "expression",
+            "glose": "l’architecture",
+            "francais_indices": [
+              2,
+              3
+            ]
+          }
+        ]
+      },
+      {
+        "arabe": "أنا كنقرا الهندسة المعمارية.",
+        "latin": "ana kan9ra lhandasa lmi3mariya.",
+        "francais": "Moi, j’étudie l’architecture.",
+        "audio": null,
+        "segments": [
+          {
+            "arabe": "أنا",
+            "latin": "ana",
+            "mot_id": "a1-01-ana",
+            "nature": "pronom",
+            "glose": "moi, je",
+            "francais_indices": [
+              0
+            ]
+          },
+          {
+            "arabe": "كنقرا",
+            "latin": "kan9ra",
+            "mot_id": "a1-12-kan9ra",
+            "nature": "verbe",
+            "parties": [
+              {
+                "arabe": "كن",
+                "latin": "kan",
+                "role": "prefixe"
+              },
+              {
+                "arabe": "قرا",
+                "latin": "9ra",
+                "role": "radical"
+              }
+            ],
+            "glose": "je lis",
+            "francais_indices": [
+              1,
+              2
+            ]
+          },
+          {
+            "arabe": "الهندسة المعمارية",
+            "latin": "lhandasa lmi3mariya",
+            "mot_id": "b2-80-handasa-mi3mariya",
+            "nature": "expression",
+            "glose": "l’architecture",
+            "francais_indices": [
+              3,
+              4
+            ]
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "b2-80-l4-ex1",
+    "type": "qcm",
+    "consigne": "Choisir la bonne traduction",
+    "explication": "mDewwi : éclairé ; 7tta l SSba7 : jusqu’au matin.",
+    "cibles": [
+      {
+        "sorte": "mot",
+        "id": "b2-80-mdewwi"
+      }
+    ],
+    "erreur_visee": "vocabulaire",
+    "source": {
+      "type": "modele",
+      "ref": null
+    },
+    "doute": null,
+    "review_status": "a_relire",
+    "phrase": {
+      "arabe": "الشارع مضوّي حتى ل الصباح.",
+      "latin": "chchari3 mDewwi 7tta l SSba7.",
+      "francais": "L’avenue est éclairée jusqu’au matin.",
+      "audio": null,
+      "segments": [
+        {
+          "arabe": "الشارع",
+          "latin": "chchari3",
+          "mot_id": null,
+          "nature": "nom",
+          "glose": "l’avenue",
+          "francais_indices": [
+            0,
+            1
+          ]
+        },
+        {
+          "arabe": "مضوّي",
+          "latin": "mDewwi",
+          "mot_id": "b2-80-mdewwi",
+          "nature": "adjectif",
+          "glose": "éclairé",
+          "francais_indices": [
+            2,
+            3
+          ]
+        },
+        {
+          "arabe": "حتى",
+          "latin": "7tta",
+          "mot_id": "a1-03-7tta",
+          "nature": "adverbe",
+          "glose": "aussi",
+          "francais_indices": [
+            4
+          ]
+        },
+        {
+          "arabe": "ل",
+          "latin": "l",
+          "mot_id": null,
+          "nature": "preposition",
+          "glose": "à",
+          "francais_indices": [
+            4
+          ]
+        },
+        {
+          "arabe": "الصباح",
+          "latin": "SSba7",
+          "mot_id": "a1-06-sba7",
+          "nature": "nom",
+          "parties": [
+            {
+              "arabe": "ال",
+              "latin": "S",
+              "role": "article"
+            },
+            {
+              "arabe": "صباح",
+              "latin": "Sba7",
+              "role": "radical"
+            }
+          ],
+          "glose": "le matin",
+          "francais_indices": [
+            5,
+            6
+          ]
+        }
+      ]
+    },
+    "choix": [
+      "L’avenue ouvre le matin.",
+      "L’avenue est éclairée jusqu’au matin.",
+      "Il fait noir dans l’avenue."
+    ],
+    "bonne": 1
+  },
+  {
+    "id": "b2-80-l4-ex2",
+    "type": "trou",
+    "consigne": "Compléter : un espace ouvert",
+    "explication": "Du vide, de l’air, et bientôt douze ballons.",
+    "cibles": [
+      {
+        "sorte": "mot",
+        "id": "b2-80-fada2-meftou7"
+      }
+    ],
+    "erreur_visee": "vocabulaire",
+    "source": {
+      "type": "modele",
+      "ref": null
+    },
+    "doute": null,
+    "review_status": "a_relire",
+    "phrase": {
+      "arabe": "بغينا فضاء مفتوح ل الدراري.",
+      "latin": "bghina faDa2 meftou7 l ddrari.",
+      "francais": "Nous voulons un espace ouvert pour les enfants.",
+      "audio": null,
+      "segments": [
+        {
+          "arabe": "بغينا",
+          "latin": "bghina",
+          "mot_id": "a1-03-bgha",
+          "nature": "verbe",
+          "parties": [
+            {
+              "arabe": "بغي",
+              "latin": "bghi",
+              "role": "radical"
+            },
+            {
+              "arabe": "نا",
+              "latin": "na",
+              "role": "suffixe"
+            }
+          ],
+          "glose": "nous voulons",
+          "francais_indices": [
+            0,
+            1
+          ]
+        },
+        {
+          "arabe": "فضاء مفتوح",
+          "latin": "faDa2 meftou7",
+          "mot_id": "b2-80-fada2-meftou7",
+          "nature": "expression",
+          "glose": "un espace ouvert",
+          "francais_indices": [
+            2,
+            3,
+            4
+          ]
+        },
+        {
+          "arabe": "ل",
+          "latin": "l",
+          "mot_id": null,
+          "nature": "preposition",
+          "glose": "à",
+          "francais_indices": [
+            5
+          ]
+        },
+        {
+          "arabe": "الدراري",
+          "latin": "ddrari",
+          "mot_id": "a2-22-drari",
+          "nature": "nom",
+          "parties": [
+            {
+              "arabe": "ال",
+              "latin": "d",
+              "role": "article"
+            },
+            {
+              "arabe": "دراري",
+              "latin": "drari",
+              "role": "radical"
+            }
+          ],
+          "glose": "les enfants, les garçons",
+          "francais_indices": [
+            6,
+            7
+          ]
+        }
+      ]
+    },
+    "segment": 1,
+    "distracteurs": [
+      {
+        "arabe": "الهندسة المعمارية",
+        "latin": "lhandasa lmi3mariya"
+      },
+      {
+        "arabe": "التأخير",
+        "latin": "tta25ir"
+      }
+    ]
+  },
+  {
+    "id": "b2-80-l4-ex3",
+    "type": "transformation",
+    "consigne": "Même phrase, pour la ville",
+    "explication": "lmdina est féminin : mDewwya.",
+    "cibles": [
+      {
+        "sorte": "mot",
+        "id": "b2-80-mdewwi"
+      }
+    ],
+    "erreur_visee": "accord",
+    "source": {
+      "type": "modele",
+      "ref": null
+    },
+    "doute": null,
+    "review_status": "a_relire",
+    "depart": {
+      "arabe": "الشارع مضوّي.",
+      "latin": "chchari3 mDewwi.",
+      "francais": "L’avenue est éclairée.",
+      "audio": null,
+      "segments": [
+        {
+          "arabe": "الشارع",
+          "latin": "chchari3",
+          "mot_id": null,
+          "nature": "nom",
+          "glose": "l’avenue",
+          "francais_indices": [
+            0,
+            1
+          ]
+        },
+        {
+          "arabe": "مضوّي",
+          "latin": "mDewwi",
+          "mot_id": "b2-80-mdewwi",
+          "nature": "adjectif",
+          "glose": "éclairé",
+          "francais_indices": [
+            2,
+            3
+          ]
+        }
+      ]
+    },
+    "reponses": [
+      {
+        "arabe": "المدينة مضوّية.",
+        "latin": "lmdina mDewwya.",
+        "francais": "La ville est éclairée.",
+        "audio": null,
+        "segments": [
+          {
+            "arabe": "المدينة",
+            "latin": "lmdina",
+            "mot_id": "a1-05-mdina",
+            "nature": "nom",
+            "parties": [
+              {
+                "arabe": "ال",
+                "latin": "l",
+                "role": "article"
+              },
+              {
+                "arabe": "مدينة",
+                "latin": "mdina",
+                "role": "radical"
+              }
+            ],
+            "glose": "la médina, la ville",
+            "francais_indices": [
+              0,
+              1
+            ]
+          },
+          {
+            "arabe": "مضوّية",
+            "latin": "mDewwya",
+            "mot_id": "b2-80-mdewwi",
+            "nature": "adjectif",
+            "glose": "éclairée",
+            "francais_indices": [
+              2,
+              3
+            ]
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "b2-80-l4-ex4",
+    "type": "ordre",
+    "consigne": "Remettre les mots dans l’ordre",
+    "explication": "Le conseil et son adjectif, puis la décision.",
+    "cibles": [
+      {
+        "sorte": "mot",
+        "id": "b2-80-baladi"
+      }
+    ],
+    "erreur_visee": "ordre",
+    "source": {
+      "type": "modele",
+      "ref": null
+    },
+    "doute": null,
+    "review_status": "a_relire",
+    "phrase": {
+      "arabe": "المجلس البلدي قرّر يزرع الشجر.",
+      "latin": "lmejles lbaladi 9errer yzre3 chchjer.",
+      "francais": "Le conseil municipal a décidé de planter des arbres.",
+      "audio": null,
+      "segments": [
+        {
+          "arabe": "المجلس",
+          "latin": "lmejles",
+          "mot_id": null,
+          "nature": "nom",
+          "glose": "le conseil",
+          "francais_indices": [
+            0,
+            1
+          ]
+        },
+        {
+          "arabe": "البلدي",
+          "latin": "lbaladi",
+          "mot_id": "b2-80-baladi",
+          "nature": "adjectif",
+          "glose": "municipal",
+          "francais_indices": [
+            2
+          ]
+        },
+        {
+          "arabe": "قرّر",
+          "latin": "9errer",
+          "mot_id": "a2-20-9errert",
+          "nature": "verbe",
+          "glose": "décide",
+          "francais_indices": [
+            3,
+            4,
+            5
+          ]
+        },
+        {
+          "arabe": "يزرع",
+          "latin": "yzre3",
+          "mot_id": null,
+          "nature": "verbe",
+          "glose": "planter, avec « il »",
+          "francais_indices": [
+            6
+          ]
+        },
+        {
+          "arabe": "الشجر",
+          "latin": "chchjer",
+          "mot_id": "a2-22-chejra",
+          "nature": "nom",
+          "parties": [
+            {
+              "arabe": "ال",
+              "latin": "ch",
+              "nature": "article",
+              "role": "article"
+            },
+            {
+              "arabe": "شجر",
+              "latin": "chjer",
+              "role": "radical"
+            }
+          ],
+          "glose": "les arbres",
+          "francais_indices": [
+            7,
+            8
+          ]
+        }
+      ]
+    },
+    "autres_ordres": []
+  },
+  {
+    "id": "b2-80-l4-ex5",
+    "type": "association",
+    "consigne": "Relier chaque mot à son sens",
+    "explication": "Quatre façons de prendre l’air, et une de voter.",
+    "cibles": [
+      {
+        "sorte": "mot",
+        "id": "b2-80-7adi9a"
+      },
+      {
+        "sorte": "mot",
+        "id": "b2-80-park"
+      },
+      {
+        "sorte": "mot",
+        "id": "b2-80-montazah"
+      },
+      {
+        "sorte": "mot",
+        "id": "b2-80-fada2-meftou7"
+      },
+      {
+        "sorte": "mot",
+        "id": "b2-80-baladi"
+      }
+    ],
+    "erreur_visee": "vocabulaire",
+    "source": {
+      "type": "modele",
+      "ref": null
+    },
+    "doute": null,
+    "review_status": "a_relire",
+    "paires": [
+      {
+        "mot_id": "b2-80-7adi9a",
+        "francais": "jardin public"
+      },
+      {
+        "mot_id": "b2-80-park",
+        "francais": "parc (familier)"
+      },
+      {
+        "mot_id": "b2-80-montazah",
+        "francais": "parc de promenade"
+      },
+      {
+        "mot_id": "b2-80-fada2-meftou7",
+        "francais": "espace ouvert"
+      },
+      {
+        "mot_id": "b2-80-baladi",
+        "francais": "municipal"
+      }
+    ]
+  },
+  {
+    "id": "b2-80-l4-ex6",
+    "type": "trou",
+    "consigne": "Compléter : le jardin public",
+    "explication": "Ses bancs connaissent tous les secrets du quartier.",
+    "cibles": [
+      {
+        "sorte": "mot",
+        "id": "b2-80-7adi9a"
+      }
+    ],
+    "erreur_visee": "vocabulaire",
+    "source": {
+      "type": "modele",
+      "ref": null
+    },
+    "doute": null,
+    "review_status": "a_relire",
+    "phrase": {
+      "arabe": "الحديقة كتسدّ مع المغرب.",
+      "latin": "l7adi9a katsedd m3a lmeghreb.",
+      "francais": "Le jardin public ferme au coucher du soleil.",
+      "audio": null,
+      "segments": [
+        {
+          "arabe": "الحديقة",
+          "latin": "l7adi9a",
+          "mot_id": "b2-80-7adi9a",
+          "nature": "nom",
+          "glose": "le jardin public",
+          "francais_indices": [
+            0,
+            1,
+            2
+          ]
+        },
+        {
+          "arabe": "كتسدّ",
+          "latin": "katsedd",
+          "mot_id": "a2-21-sedd",
+          "nature": "verbe",
+          "parties": [
+            {
+              "arabe": "كت",
+              "latin": "kat",
+              "role": "prefixe"
+            },
+            {
+              "arabe": "سدّ",
+              "latin": "sedd",
+              "role": "radical"
+            }
+          ],
+          "glose": "elle ferme",
+          "francais_indices": [
+            3
+          ]
+        },
+        {
+          "arabe": "مع",
+          "latin": "m3a",
+          "mot_id": "a1-02-m3a",
+          "nature": "preposition",
+          "glose": "avec",
+          "francais_indices": [
+            4,
+            5,
+            6,
+            7
+          ]
+        },
+        {
+          "arabe": "المغرب",
+          "latin": "lmeghreb",
+          "mot_id": null,
+          "nature": "nom",
+          "parties": [
+            {
+              "arabe": "ال",
+              "latin": "l",
+              "nature": "article",
+              "role": "article"
+            },
+            {
+              "arabe": "مغرب",
+              "latin": "meghreb",
+              "role": "radical"
+            }
+          ],
+          "glose": "le coucher du soleil",
+          "francais_indices": [
+            4,
+            5,
+            6,
+            7
+          ]
+        }
+      ]
+    },
+    "segment": 0,
+    "distracteurs": [
+      {
+        "arabe": "التراكس",
+        "latin": "ttraks"
+      },
+      {
+        "arabe": "الفيلاج",
+        "latin": "lfilaj"
+      }
+    ]
+  },
+  {
+    "id": "b2-80-l4-ex7",
+    "type": "trou",
+    "consigne": "Compléter : municipal",
+    "explication": "L’adjectif de la mairie, à ne pas confondre avec beldi.",
+    "cibles": [
+      {
+        "sorte": "mot",
+        "id": "b2-80-baladi"
+      }
+    ],
+    "erreur_visee": "vocabulaire",
+    "source": {
+      "type": "modele",
+      "ref": null
+    },
+    "doute": null,
+    "review_status": "a_relire",
+    "phrase": {
+      "arabe": "المجلس البلدي قرّر يزرع الشجر.",
+      "latin": "lmejles lbaladi 9errer yzre3 chchjer.",
+      "francais": "Le conseil municipal a décidé de planter des arbres.",
+      "audio": null,
+      "segments": [
+        {
+          "arabe": "المجلس",
+          "latin": "lmejles",
+          "mot_id": null,
+          "nature": "nom",
+          "glose": "le conseil",
+          "francais_indices": [
+            0,
+            1
+          ]
+        },
+        {
+          "arabe": "البلدي",
+          "latin": "lbaladi",
+          "mot_id": "b2-80-baladi",
+          "nature": "adjectif",
+          "glose": "municipal",
+          "francais_indices": [
+            2
+          ]
+        },
+        {
+          "arabe": "قرّر",
+          "latin": "9errer",
+          "mot_id": "a2-20-9errert",
+          "nature": "verbe",
+          "glose": "décide",
+          "francais_indices": [
+            3,
+            4,
+            5
+          ]
+        },
+        {
+          "arabe": "يزرع",
+          "latin": "yzre3",
+          "mot_id": null,
+          "nature": "verbe",
+          "glose": "planter, avec « il »",
+          "francais_indices": [
+            6
+          ]
+        },
+        {
+          "arabe": "الشجر",
+          "latin": "chchjer",
+          "mot_id": "a2-22-chejra",
+          "nature": "nom",
+          "parties": [
+            {
+              "arabe": "ال",
+              "latin": "ch",
+              "nature": "article",
+              "role": "article"
+            },
+            {
+              "arabe": "شجر",
+              "latin": "chjer",
+              "role": "radical"
+            }
+          ],
+          "glose": "les arbres",
+          "francais_indices": [
+            7,
+            8
+          ]
+        }
+      ]
+    },
+    "segment": 1,
+    "distracteurs": [
+      {
+        "arabe": "مضوّي",
+        "latin": "mDewwi"
+      },
+      {
+        "arabe": "البني",
+        "latin": "lbni"
+      }
+    ]
+  },
+  {
+    "id": "b2-80-l4-ex8",
+    "type": "saisie",
+    "consigne": "Écrire la phrase en darija",
+    "explication": "ddrari, kayl3bou, f, puis lpark.",
+    "cibles": [
+      {
+        "sorte": "mot",
+        "id": "b2-80-park"
+      }
+    ],
+    "erreur_visee": "vocabulaire",
+    "source": {
+      "type": "modele",
+      "ref": null
+    },
+    "doute": null,
+    "review_status": "a_relire",
+    "enonce": "La maison est calme. Trop calme. Rassure ta sœur : « Les enfants jouent au parc. » (ils jouent : kayl3bou)",
+    "reponses": [
+      {
+        "arabe": "الدراري كيلعبو ف الپارك.",
+        "latin": "ddrari kayl3bou f lpark.",
+        "francais": "Les enfants jouent au parc.",
+        "audio": null,
+        "segments": [
+          {
+            "arabe": "الدراري",
+            "latin": "ddrari",
+            "mot_id": "a2-22-drari",
+            "nature": "nom",
+            "parties": [
+              {
+                "arabe": "ال",
+                "latin": "d",
+                "role": "article"
+              },
+              {
+                "arabe": "دراري",
+                "latin": "drari",
+                "role": "radical"
+              }
+            ],
+            "glose": "les enfants, les garçons",
+            "francais_indices": [
+              0,
+              1
+            ]
+          },
+          {
+            "arabe": "كيلعبو",
+            "latin": "kayl3bou",
+            "mot_id": "a1-15-l3eb",
+            "nature": "verbe",
+            "parties": [
+              {
+                "arabe": "كي",
+                "latin": "kay",
+                "role": "prefixe"
+              },
+              {
+                "arabe": "لعب",
+                "latin": "l3b",
+                "role": "radical"
+              },
+              {
+                "arabe": "و",
+                "latin": "ou",
+                "role": "suffixe"
+              }
+            ],
+            "glose": "ils jouent",
+            "francais_indices": [
+              2
+            ]
+          },
+          {
+            "arabe": "ف",
+            "latin": "f",
+            "mot_id": "a1-01-f",
+            "nature": "preposition",
+            "glose": "dans",
+            "francais_indices": [
+              3
+            ]
+          },
+          {
+            "arabe": "الپارك",
+            "latin": "lpark",
+            "mot_id": "b2-80-park",
+            "nature": "nom",
+            "glose": "le parc",
+            "francais_indices": [
+              4
+            ]
+          }
+        ]
+      },
+      {
+        "arabe": "الدراري ف الپارك، كيلعبو.",
+        "latin": "ddrari f lpark, kayl3bou.",
+        "francais": "Les enfants sont au parc, ils jouent.",
+        "audio": null,
+        "segments": [
+          {
+            "arabe": "الدراري",
+            "latin": "ddrari",
+            "mot_id": "a2-22-drari",
+            "nature": "nom",
+            "parties": [
+              {
+                "arabe": "ال",
+                "latin": "d",
+                "role": "article"
+              },
+              {
+                "arabe": "دراري",
+                "latin": "drari",
+                "role": "radical"
+              }
+            ],
+            "glose": "les enfants, les garçons",
+            "francais_indices": [
+              0,
+              1
+            ]
+          },
+          {
+            "arabe": "ف",
+            "latin": "f",
+            "mot_id": "a1-01-f",
+            "nature": "preposition",
+            "glose": "dans",
+            "francais_indices": [
+              2,
+              3
+            ]
+          },
+          {
+            "arabe": "الپارك",
+            "latin": "lpark",
+            "mot_id": "b2-80-park",
+            "nature": "nom",
+            "glose": "le parc",
+            "francais_indices": [
+              4
+            ]
+          },
+          {
+            "arabe": "كيلعبو",
+            "latin": "kayl3bou",
+            "mot_id": "a1-15-l3eb",
+            "nature": "verbe",
+            "parties": [
+              {
+                "arabe": "كي",
+                "latin": "kay",
+                "role": "prefixe"
+              },
+              {
+                "arabe": "لعب",
+                "latin": "l3b",
+                "role": "radical"
+              },
+              {
+                "arabe": "و",
+                "latin": "ou",
+                "role": "suffixe"
+              }
+            ],
+            "glose": "ils jouent",
+            "francais_indices": [
+              5,
+              6
+            ]
+          }
+        ]
+      },
+      {
+        "arabe": "الدراري كيلعبو ف الحديقة.",
+        "latin": "ddrari kayl3bou f l7adi9a.",
+        "francais": "Les enfants jouent au jardin public.",
+        "audio": null,
+        "segments": [
+          {
+            "arabe": "الدراري",
+            "latin": "ddrari",
+            "mot_id": "a2-22-drari",
+            "nature": "nom",
+            "parties": [
+              {
+                "arabe": "ال",
+                "latin": "d",
+                "role": "article"
+              },
+              {
+                "arabe": "دراري",
+                "latin": "drari",
+                "role": "radical"
+              }
+            ],
+            "glose": "les enfants, les garçons",
+            "francais_indices": [
+              0,
+              1
+            ]
+          },
+          {
+            "arabe": "كيلعبو",
+            "latin": "kayl3bou",
+            "mot_id": "a1-15-l3eb",
+            "nature": "verbe",
+            "parties": [
+              {
+                "arabe": "كي",
+                "latin": "kay",
+                "role": "prefixe"
+              },
+              {
+                "arabe": "لعب",
+                "latin": "l3b",
+                "role": "radical"
+              },
+              {
+                "arabe": "و",
+                "latin": "ou",
+                "role": "suffixe"
+              }
+            ],
+            "glose": "ils jouent",
+            "francais_indices": [
+              2
+            ]
+          },
+          {
+            "arabe": "ف",
+            "latin": "f",
+            "mot_id": "a1-01-f",
+            "nature": "preposition",
+            "glose": "dans",
+            "francais_indices": [
+              3
+            ]
+          },
+          {
+            "arabe": "الحديقة",
+            "latin": "l7adi9a",
+            "mot_id": "b2-80-7adi9a",
+            "nature": "nom",
+            "glose": "le jardin public",
+            "francais_indices": [
+              4,
+              5
+            ]
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "b2-80-l4-ex9",
+    "type": "saisie",
+    "consigne": "Écrire la phrase en darija",
+    "explication": "bghina, faDa2 meftou7, l, puis ddrari.",
+    "cibles": [
+      {
+        "sorte": "mot",
+        "id": "b2-80-fada2-meftou7"
+      }
+    ],
+    "erreur_visee": "vocabulaire",
+    "source": {
+      "type": "modele",
+      "ref": null
+    },
+    "doute": null,
+    "review_status": "a_relire",
+    "enonce": "À la réunion de quartier, on propose un deuxième parking. Lève la main : « Nous voulons un espace ouvert pour les enfants. » (nous voulons : bghina)",
+    "reponses": [
+      {
+        "arabe": "بغينا فضاء مفتوح ل الدراري.",
+        "latin": "bghina faDa2 meftou7 l ddrari.",
+        "francais": "Nous voulons un espace ouvert pour les enfants.",
+        "audio": null,
+        "segments": [
+          {
+            "arabe": "بغينا",
+            "latin": "bghina",
+            "mot_id": "a1-03-bgha",
+            "nature": "verbe",
+            "parties": [
+              {
+                "arabe": "بغي",
+                "latin": "bghi",
+                "role": "radical"
+              },
+              {
+                "arabe": "نا",
+                "latin": "na",
+                "role": "suffixe"
+              }
+            ],
+            "glose": "nous voulons",
+            "francais_indices": [
+              0,
+              1
+            ]
+          },
+          {
+            "arabe": "فضاء مفتوح",
+            "latin": "faDa2 meftou7",
+            "mot_id": "b2-80-fada2-meftou7",
+            "nature": "expression",
+            "glose": "un espace ouvert",
+            "francais_indices": [
+              2,
+              3,
+              4
+            ]
+          },
+          {
+            "arabe": "ل",
+            "latin": "l",
+            "mot_id": null,
+            "nature": "preposition",
+            "glose": "à",
+            "francais_indices": [
+              5
+            ]
+          },
+          {
+            "arabe": "الدراري",
+            "latin": "ddrari",
+            "mot_id": "a2-22-drari",
+            "nature": "nom",
+            "parties": [
+              {
+                "arabe": "ال",
+                "latin": "d",
+                "role": "article"
+              },
+              {
+                "arabe": "دراري",
+                "latin": "drari",
+                "role": "radical"
+              }
+            ],
+            "glose": "les enfants, les garçons",
+            "francais_indices": [
+              6,
+              7
+            ]
+          }
+        ]
+      },
+      {
+        "arabe": "بغينا پارك ل الدراري.",
+        "latin": "bghina park l ddrari.",
+        "francais": "Nous voulons un parc pour les enfants.",
+        "audio": null,
+        "segments": [
+          {
+            "arabe": "بغينا",
+            "latin": "bghina",
+            "mot_id": "a1-03-bgha",
+            "nature": "verbe",
+            "parties": [
+              {
+                "arabe": "بغي",
+                "latin": "bghi",
+                "role": "radical"
+              },
+              {
+                "arabe": "نا",
+                "latin": "na",
+                "role": "suffixe"
+              }
+            ],
+            "glose": "nous voulons",
+            "francais_indices": [
+              0,
+              1
+            ]
+          },
+          {
+            "arabe": "پارك",
+            "latin": "park",
+            "mot_id": "b2-80-park",
+            "nature": "nom",
+            "glose": "un parc",
+            "francais_indices": [
+              2,
+              3
+            ]
+          },
+          {
+            "arabe": "ل",
+            "latin": "l",
+            "mot_id": null,
+            "nature": "preposition",
+            "glose": "à",
+            "francais_indices": [
+              4
+            ]
+          },
+          {
+            "arabe": "الدراري",
+            "latin": "ddrari",
+            "mot_id": "a2-22-drari",
+            "nature": "nom",
+            "parties": [
+              {
+                "arabe": "ال",
+                "latin": "d",
+                "role": "article"
+              },
+              {
+                "arabe": "دراري",
+                "latin": "drari",
+                "role": "radical"
+              }
+            ],
+            "glose": "les enfants, les garçons",
+            "francais_indices": [
+              5,
+              6
+            ]
+          }
+        ]
+      },
+      {
+        "arabe": "بغينا واحد الفضاء المفتوح ل الدراري.",
+        "latin": "bghina wa7ed lfaDa2 lmeftou7 l ddrari.",
+        "francais": "Nous voulons un espace ouvert pour les enfants.",
+        "audio": null,
+        "segments": [
+          {
+            "arabe": "بغينا",
+            "latin": "bghina",
+            "mot_id": "a1-03-bgha",
+            "nature": "verbe",
+            "parties": [
+              {
+                "arabe": "بغي",
+                "latin": "bghi",
+                "role": "radical"
+              },
+              {
+                "arabe": "نا",
+                "latin": "na",
+                "role": "suffixe"
+              }
+            ],
+            "glose": "nous voulons",
+            "francais_indices": [
+              0,
+              1
+            ]
+          },
+          {
+            "arabe": "واحد",
+            "latin": "wa7ed",
+            "mot_id": "a1-14-wa7ed",
+            "nature": "nombre",
+            "glose": "un",
+            "francais_indices": [
+              2,
+              3,
+              4
+            ]
+          },
+          {
+            "arabe": "الفضاء المفتوح",
+            "latin": "lfaDa2 lmeftou7",
+            "mot_id": "b2-80-fada2-meftou7",
+            "nature": "expression",
+            "glose": "l’espace ouvert",
+            "francais_indices": [
+              2,
+              3,
+              4
+            ]
+          },
+          {
+            "arabe": "ل",
+            "latin": "l",
+            "mot_id": null,
+            "nature": "preposition",
+            "glose": "à",
+            "francais_indices": [
+              5
+            ]
+          },
+          {
+            "arabe": "الدراري",
+            "latin": "ddrari",
+            "mot_id": "a2-22-drari",
+            "nature": "nom",
+            "parties": [
+              {
+                "arabe": "ال",
+                "latin": "d",
+                "role": "article"
+              },
+              {
+                "arabe": "دراري",
+                "latin": "drari",
+                "role": "radical"
+              }
+            ],
+            "glose": "les enfants, les garçons",
+            "francais_indices": [
+              6,
+              7
+            ]
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "b2-80-l4-ex10",
+    "type": "replique",
+    "consigne": "Choisir la bonne réponse",
+    "explication": "Proposer un rendez-vous que l’on peut trouver.",
+    "cibles": [
+      {
+        "sorte": "mot",
+        "id": "b2-80-montazah"
+      }
+    ],
+    "erreur_visee": "vocabulaire",
+    "source": {
+      "type": "modele",
+      "ref": null
+    },
+    "doute": null,
+    "review_status": "a_relire",
+    "contexte": "Ton amie arrive en ville pour la première fois. Elle t’écrit : « fin ntla9aw? »",
+    "choix": [
+      {
+        "phrase": {
+          "arabe": "حدا النخلة اللي ما بقاتش.",
+          "latin": "7da nne5la lli ma b9atch.",
+          "francais": "Près du palmier qui n’existe plus.",
+          "audio": null,
+          "segments": [
+            {
+              "arabe": "حدا",
+              "latin": "7da",
+              "mot_id": "a1-05-7da",
+              "nature": "preposition",
+              "glose": "à côté de",
+              "francais_indices": [
+                0,
+                1
+              ]
+            },
+            {
+              "arabe": "النخلة",
+              "latin": "nne5la",
+              "mot_id": null,
+              "nature": "nom",
+              "glose": "le palmier",
+              "francais_indices": [
+                2
+              ]
+            },
+            {
+              "arabe": "اللي",
+              "latin": "lli",
+              "mot_id": null,
+              "nature": "connecteur",
+              "glose": "qui, que",
+              "francais_indices": [
+                3
+              ]
+            },
+            {
+              "arabe": "ما بقاتش",
+              "latin": "ma b9atch",
+              "mot_id": "a2-36-ma-b9itch",
+              "nature": "verbe",
+              "glose": "elle ne… plus",
+              "francais_indices": [
+                4,
+                5,
+                6
+              ]
+            }
+          ]
+        },
+        "correcte": false,
+        "explication": "Ba Lahcen comprendrait. Pas elle."
+      },
+      {
+        "phrase": {
+          "arabe": "ف شي بلاصة ف المدينة.",
+          "latin": "f chi blaSa f lmdina.",
+          "francais": "À un endroit de la ville.",
+          "audio": null,
+          "segments": [
+            {
+              "arabe": "ف",
+              "latin": "f",
+              "mot_id": "a1-01-f",
+              "nature": "preposition",
+              "glose": "dans",
+              "francais_indices": [
+                0
+              ]
+            },
+            {
+              "arabe": "شي",
+              "latin": "chi",
+              "mot_id": null,
+              "nature": "article",
+              "glose": "un certain, du",
+              "francais_indices": [
+                1
+              ]
+            },
+            {
+              "arabe": "بلاصة",
+              "latin": "blaSa",
+              "mot_id": "a1-05-blasa",
+              "nature": "nom",
+              "glose": "place, endroit",
+              "francais_indices": [
+                2
+              ]
+            },
+            {
+              "arabe": "ف",
+              "latin": "f",
+              "mot_id": "a1-01-f",
+              "nature": "preposition",
+              "glose": "dans",
+              "francais_indices": [
+                3
+              ]
+            },
+            {
+              "arabe": "المدينة",
+              "latin": "lmdina",
+              "mot_id": "a1-05-mdina",
+              "nature": "nom",
+              "parties": [
+                {
+                  "arabe": "ال",
+                  "latin": "l",
+                  "role": "article"
+                },
+                {
+                  "arabe": "مدينة",
+                  "latin": "mdina",
+                  "role": "radical"
+                }
+              ],
+              "glose": "la médina, la ville",
+              "francais_indices": [
+                4,
+                5
+              ]
+            }
+          ]
+        },
+        "correcte": false,
+        "explication": "Elle a deux heures devant elle, pas deux semaines."
+      },
+      {
+        "phrase": {
+          "arabe": "ف المنتزه، حدا الباب.",
+          "latin": "f lmountazah, 7da lbab.",
+          "francais": "Au parc, près de la porte.",
+          "audio": null,
+          "segments": [
+            {
+              "arabe": "ف",
+              "latin": "f",
+              "mot_id": "a1-01-f",
+              "nature": "preposition",
+              "glose": "dans",
+              "francais_indices": [
+                0
+              ]
+            },
+            {
+              "arabe": "المنتزه",
+              "latin": "lmountazah",
+              "mot_id": "b2-80-montazah",
+              "nature": "nom",
+              "glose": "le parc de promenade",
+              "francais_indices": [
+                1
+              ]
+            },
+            {
+              "arabe": "حدا",
+              "latin": "7da",
+              "mot_id": "a1-05-7da",
+              "nature": "preposition",
+              "glose": "à côté de",
+              "francais_indices": [
+                2,
+                3
+              ]
+            },
+            {
+              "arabe": "الباب",
+              "latin": "lbab",
+              "mot_id": "a1-07-bab",
+              "nature": "nom",
+              "parties": [
+                {
+                  "arabe": "ال",
+                  "latin": "l",
+                  "role": "article"
+                },
+                {
+                  "arabe": "باب",
+                  "latin": "bab",
+                  "role": "radical"
+                }
+              ],
+              "glose": "la porte",
+              "francais_indices": [
+                4,
+                5
+              ]
+            }
+          ]
+        },
+        "correcte": true,
+        "explication": "Oui. Un lieu, un repère : personne ne se perd."
+      }
+    ]
+  },
+  {
+    "id": "b2-80-l4-ex11",
+    "type": "saisie",
+    "consigne": "Répondre en darija",
+    "explication": "hna fin, kan, puis ssou9.",
+    "cibles": [
+      {
+        "sorte": "notion",
+        "id": "notion-ici-il-y-avait"
+      }
+    ],
+    "erreur_visee": "vocabulaire",
+    "source": {
+      "type": "modele",
+      "ref": null
+    },
+    "doute": null,
+    "review_status": "a_relire",
+    "enonce": "Ta fille montre l’immeuble neuf : « chnou kan hna? » Réponds : « C’est ici qu’était le marché. »",
+    "reponses": [
+      {
+        "arabe": "هنا فين كان السوق.",
+        "latin": "hna fin kan ssou9.",
+        "francais": "C’est ici qu’était le marché.",
+        "audio": null,
+        "segments": [
+          {
+            "arabe": "هنا فين",
+            "latin": "hna fin",
+            "mot_id": null,
+            "nature": "adverbe",
+            "glose": "c’est ici que",
+            "francais_indices": [
+              0,
+              1,
+              2,
+              3
+            ]
+          },
+          {
+            "arabe": "كان",
+            "latin": "kan",
+            "mot_id": "a1-02-kan",
+            "nature": "verbe",
+            "parties": [
+              {
+                "arabe": "كان",
+                "latin": "kan",
+                "role": "radical"
+              }
+            ],
+            "glose": "il était",
+            "francais_indices": [
+              4
+            ]
+          },
+          {
+            "arabe": "السوق",
+            "latin": "ssou9",
+            "mot_id": "a1-04-sou9",
+            "nature": "nom",
+            "parties": [
+              {
+                "arabe": "ال",
+                "latin": "s",
+                "role": "article"
+              },
+              {
+                "arabe": "سوق",
+                "latin": "sou9",
+                "role": "radical"
+              }
+            ],
+            "glose": "le souk",
+            "francais_indices": [
+              5,
+              6
+            ]
+          }
+        ]
+      },
+      {
+        "arabe": "هنا كان السوق.",
+        "latin": "hna kan ssou9.",
+        "francais": "Ici, il y avait le marché.",
+        "audio": null,
+        "segments": [
+          {
+            "arabe": "هنا",
+            "latin": "hna",
+            "mot_id": "a1-01-hna",
+            "nature": "adverbe",
+            "glose": "ici",
+            "francais_indices": [
+              0
+            ]
+          },
+          {
+            "arabe": "كان",
+            "latin": "kan",
+            "mot_id": "a1-02-kan",
+            "nature": "verbe",
+            "parties": [
+              {
+                "arabe": "كان",
+                "latin": "kan",
+                "role": "radical"
+              }
+            ],
+            "glose": "il était",
+            "francais_indices": [
+              1,
+              2,
+              3
+            ]
+          },
+          {
+            "arabe": "السوق",
+            "latin": "ssou9",
+            "mot_id": "a1-04-sou9",
+            "nature": "nom",
+            "parties": [
+              {
+                "arabe": "ال",
+                "latin": "s",
+                "role": "article"
+              },
+              {
+                "arabe": "سوق",
+                "latin": "sou9",
+                "role": "radical"
+              }
+            ],
+            "glose": "le souk",
+            "francais_indices": [
+              4,
+              5
+            ]
+          }
+        ]
+      },
+      {
+        "arabe": "كان السوق.",
+        "latin": "kan ssou9.",
+        "francais": "Il y avait le marché.",
+        "audio": null,
+        "segments": [
+          {
+            "arabe": "كان",
+            "latin": "kan",
+            "mot_id": "a1-02-kan",
+            "nature": "verbe",
+            "parties": [
+              {
+                "arabe": "كان",
+                "latin": "kan",
+                "role": "radical"
+              }
+            ],
+            "glose": "il était",
+            "francais_indices": [
+              0,
+              1,
+              2
+            ]
+          },
+          {
+            "arabe": "السوق",
+            "latin": "ssou9",
+            "mot_id": "a1-04-sou9",
+            "nature": "nom",
+            "parties": [
+              {
+                "arabe": "ال",
+                "latin": "s",
+                "role": "article"
+              },
+              {
+                "arabe": "سوق",
+                "latin": "sou9",
+                "role": "radical"
+              }
+            ],
+            "glose": "le souk",
+            "francais_indices": [
+              3,
+              4
+            ]
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "b2-80-l5-ex1",
+    "type": "qcm",
+    "consigne": "Choisir la bonne traduction",
+    "explication": "wella : est devenu ; Sghira : petite.",
+    "cibles": [
+      {
+        "sorte": "mot",
+        "id": "b2-80-filaj"
+      }
+    ],
+    "erreur_visee": "vocabulaire",
+    "source": {
+      "type": "modele",
+      "ref": null
+    },
+    "doute": null,
+    "review_status": "a_relire",
+    "phrase": {
+      "arabe": "الفيلاج ولا مدينة صغيرة.",
+      "latin": "lfilaj wella mdina Sghira.",
+      "francais": "Le village est devenu une petite ville.",
+      "audio": null,
+      "segments": [
+        {
+          "arabe": "الفيلاج",
+          "latin": "lfilaj",
+          "mot_id": "b2-80-filaj",
+          "nature": "nom",
+          "glose": "le village",
+          "francais_indices": [
+            0,
+            1
+          ]
+        },
+        {
+          "arabe": "ولا",
+          "latin": "wella",
+          "mot_id": "a1-03-wella",
+          "nature": "connecteur",
+          "glose": "ou",
+          "francais_indices": [
+            2,
+            3
+          ]
+        },
+        {
+          "arabe": "مدينة",
+          "latin": "mdina",
+          "mot_id": "a1-05-mdina",
+          "nature": "nom",
+          "glose": "ville",
+          "francais_indices": [
+            6
+          ]
+        },
+        {
+          "arabe": "صغيرة",
+          "latin": "Sghira",
+          "mot_id": "a1-02-sghir",
+          "nature": "adjectif",
+          "parties": [
+            {
+              "arabe": "صغير",
+              "latin": "Sghir",
+              "role": "radical"
+            },
+            {
+              "arabe": "ة",
+              "latin": "a",
+              "role": "suffixe"
+            }
+          ],
+          "glose": "petite, jeune",
+          "francais_indices": [
+            4,
+            5
+          ]
+        }
+      ]
+    },
+    "choix": [
+      "Le village est devenu une petite ville.",
+      "Le village est loin de la ville.",
+      "La ville a deux villages."
+    ],
+    "bonne": 0
+  },
+  {
+    "id": "b2-80-l5-ex2",
+    "type": "trou",
+    "consigne": "Compléter : la colline",
+    "explication": "On y monte pour la vue, on y reste pour reprendre son souffle.",
+    "cibles": [
+      {
+        "sorte": "mot",
+        "id": "b2-80-hadaba"
+      }
+    ],
+    "erreur_visee": "vocabulaire",
+    "source": {
+      "type": "modele",
+      "ref": null
+    },
+    "doute": null,
+    "review_status": "a_relire",
+    "phrase": {
+      "arabe": "من الهضبة، كتبان المدينة كاملة.",
+      "latin": "men lhaDaba, katban lmdina kamla.",
+      "francais": "De la colline, on voit la ville entière.",
+      "audio": null,
+      "segments": [
+        {
+          "arabe": "من",
+          "latin": "men",
+          "mot_id": "a1-01-men",
+          "nature": "preposition",
+          "glose": "de",
+          "francais_indices": [
+            0
+          ]
+        },
+        {
+          "arabe": "الهضبة",
+          "latin": "lhaDaba",
+          "mot_id": "b2-80-hadaba",
+          "nature": "nom",
+          "glose": "la colline, le plateau",
+          "francais_indices": [
+            1,
+            2
+          ]
+        },
+        {
+          "arabe": "كتبان",
+          "latin": "katban",
+          "mot_id": "b1-39-ban",
+          "nature": "verbe",
+          "glose": "elle semble",
+          "francais_indices": [
+            3,
+            4
+          ]
+        },
+        {
+          "arabe": "المدينة",
+          "latin": "lmdina",
+          "mot_id": "a1-05-mdina",
+          "nature": "nom",
+          "parties": [
+            {
+              "arabe": "ال",
+              "latin": "l",
+              "role": "article"
+            },
+            {
+              "arabe": "مدينة",
+              "latin": "mdina",
+              "role": "radical"
+            }
+          ],
+          "glose": "la médina, la ville",
+          "francais_indices": [
+            5,
+            6
+          ]
+        },
+        {
+          "arabe": "كاملة",
+          "latin": "kamla",
+          "mot_id": "a2-21-kamel",
+          "nature": "adjectif",
+          "parties": [
+            {
+              "arabe": "كامل",
+              "latin": "kaml",
+              "role": "radical"
+            },
+            {
+              "arabe": "ة",
+              "latin": "a",
+              "role": "suffixe"
+            }
+          ],
+          "glose": "entière, toute",
+          "francais_indices": [
+            7
+          ]
+        }
+      ]
+    },
+    "segment": 1,
+    "distracteurs": [
+      {
+        "arabe": "الماتريال",
+        "latin": "lmatiryal"
+      },
+      {
+        "arabe": "الخربة",
+        "latin": "l5erba"
+      }
+    ]
+  },
+  {
+    "id": "b2-80-l5-ex3",
+    "type": "transformation",
+    "consigne": "Même phrase, pour comparer : « comme si… »",
+    "explication": "b7al ila se met devant toute la phrase.",
+    "cibles": [
+      {
+        "sorte": "notion",
+        "id": "notion-comme-si"
+      }
+    ],
+    "erreur_visee": "vocabulaire",
+    "source": {
+      "type": "modele",
+      "ref": null
+    },
+    "doute": null,
+    "review_status": "a_relire",
+    "depart": {
+      "arabe": "حنا عايشين ف شانطي.",
+      "latin": "7na 3aychin f chanTi.",
+      "francais": "Nous vivons dans un chantier.",
+      "audio": null,
+      "segments": [
+        {
+          "arabe": "حنا",
+          "latin": "7na",
+          "mot_id": null,
+          "nature": "pronom",
+          "glose": "nous",
+          "francais_indices": [
+            0
+          ]
+        },
+        {
+          "arabe": "عايشين",
+          "latin": "3aychin",
+          "mot_id": null,
+          "nature": "adjectif",
+          "glose": "vivant, au pluriel",
+          "francais_indices": [
+            1
+          ]
+        },
+        {
+          "arabe": "ف",
+          "latin": "f",
+          "mot_id": "a1-01-f",
+          "nature": "preposition",
+          "glose": "dans",
+          "francais_indices": [
+            2
+          ]
+        },
+        {
+          "arabe": "شانطي",
+          "latin": "chanTi",
+          "mot_id": "b2-80-chanti",
+          "nature": "nom",
+          "glose": "un chantier ; une chaussée",
+          "francais_indices": [
+            3,
+            4
+          ]
+        }
+      ]
+    },
+    "reponses": [
+      {
+        "arabe": "حنا بحال إلا عايشين ف شانطي.",
+        "latin": "7na b7al ila 3aychin f chanTi.",
+        "francais": "C’est comme si nous vivions dans un chantier.",
+        "audio": null,
+        "segments": [
+          {
+            "arabe": "حنا",
+            "latin": "7na",
+            "mot_id": null,
+            "nature": "pronom",
+            "glose": "nous",
+            "francais_indices": [
+              4
+            ]
+          },
+          {
+            "arabe": "بحال إلا",
+            "latin": "b7al ila",
+            "mot_id": "b1-37-b7al-ila",
+            "nature": "connecteur",
+            "glose": "comme si",
+            "francais_indices": [
+              0,
+              1,
+              2,
+              3
+            ]
+          },
+          {
+            "arabe": "عايشين",
+            "latin": "3aychin",
+            "mot_id": null,
+            "nature": "adjectif",
+            "glose": "vivant, au pluriel",
+            "francais_indices": [
+              5
+            ]
+          },
+          {
+            "arabe": "ف",
+            "latin": "f",
+            "mot_id": "a1-01-f",
+            "nature": "preposition",
+            "glose": "dans",
+            "francais_indices": [
+              6
+            ]
+          },
+          {
+            "arabe": "شانطي",
+            "latin": "chanTi",
+            "mot_id": "b2-80-chanti",
+            "nature": "nom",
+            "glose": "un chantier ; une chaussée",
+            "francais_indices": [
+              7,
+              8
+            ]
+          }
+        ]
+      },
+      {
+        "arabe": "بحال إلا عايشين ف شانطي.",
+        "latin": "b7al ila 3aychin f chanTi.",
+        "francais": "C’est comme si nous vivions dans un chantier.",
+        "audio": null,
+        "segments": [
+          {
+            "arabe": "بحال إلا",
+            "latin": "b7al ila",
+            "mot_id": "b1-37-b7al-ila",
+            "nature": "connecteur",
+            "glose": "comme si",
+            "francais_indices": [
+              0,
+              1,
+              2,
+              3
+            ]
+          },
+          {
+            "arabe": "عايشين",
+            "latin": "3aychin",
+            "mot_id": null,
+            "nature": "adjectif",
+            "glose": "vivant, au pluriel",
+            "francais_indices": [
+              4,
+              5
+            ]
+          },
+          {
+            "arabe": "ف",
+            "latin": "f",
+            "mot_id": "a1-01-f",
+            "nature": "preposition",
+            "glose": "dans",
+            "francais_indices": [
+              6
+            ]
+          },
+          {
+            "arabe": "شانطي",
+            "latin": "chanTi",
+            "mot_id": "b2-80-chanti",
+            "nature": "nom",
+            "glose": "un chantier ; une chaussée",
+            "francais_indices": [
+              7,
+              8
+            ]
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "b2-80-l5-ex4",
+    "type": "ordre",
+    "consigne": "Remettre les mots dans l’ordre",
+    "explication": "Ce que l’on voit, puis b7al ila, puis l’image.",
+    "cibles": [
+      {
+        "sorte": "notion",
+        "id": "notion-comme-si"
+      }
+    ],
+    "erreur_visee": "ordre",
+    "source": {
+      "type": "modele",
+      "ref": null
+    },
+    "doute": null,
+    "review_status": "a_relire",
+    "phrase": {
+      "arabe": "المدينة مضوّية، بحال إلا نهار.",
+      "latin": "lmdina mDewwya, b7al ila nhar.",
+      "francais": "La ville est éclairée comme s’il faisait jour.",
+      "audio": null,
+      "segments": [
+        {
+          "arabe": "المدينة",
+          "latin": "lmdina",
+          "mot_id": "a1-05-mdina",
+          "nature": "nom",
+          "parties": [
+            {
+              "arabe": "ال",
+              "latin": "l",
+              "role": "article"
+            },
+            {
+              "arabe": "مدينة",
+              "latin": "mdina",
+              "role": "radical"
+            }
+          ],
+          "glose": "la médina, la ville",
+          "francais_indices": [
+            0,
+            1
+          ]
+        },
+        {
+          "arabe": "مضوّية",
+          "latin": "mDewwya",
+          "mot_id": "b2-80-mdewwi",
+          "nature": "adjectif",
+          "glose": "éclairée",
+          "francais_indices": [
+            2,
+            3
+          ]
+        },
+        {
+          "arabe": "بحال إلا",
+          "latin": "b7al ila",
+          "mot_id": "b1-37-b7al-ila",
+          "nature": "connecteur",
+          "glose": "comme si",
+          "francais_indices": [
+            4,
+            5
+          ]
+        },
+        {
+          "arabe": "نهار",
+          "latin": "nhar",
+          "mot_id": "a1-06-nhar",
+          "nature": "nom",
+          "glose": "jour",
+          "francais_indices": [
+            6,
+            7,
+            8
+          ]
+        }
+      ]
+    },
+    "autres_ordres": []
+  },
+  {
+    "id": "b2-80-l5-ex5",
+    "type": "association",
+    "consigne": "Relier chaque mot à son sens",
+    "explication": "Vu d’en haut, au coucher du soleil.",
+    "cibles": [
+      {
+        "sorte": "mot",
+        "id": "b2-80-filaj"
+      },
+      {
+        "sorte": "mot",
+        "id": "b2-80-hadaba"
+      },
+      {
+        "sorte": "mot",
+        "id": "b2-80-nawa7i"
+      },
+      {
+        "sorte": "mot",
+        "id": "b2-80-mdewwi"
+      },
+      {
+        "sorte": "mot",
+        "id": "a2-34-douwar"
+      }
+    ],
+    "erreur_visee": "vocabulaire",
+    "source": {
+      "type": "modele",
+      "ref": null
+    },
+    "doute": null,
+    "review_status": "a_relire",
+    "paires": [
+      {
+        "mot_id": "b2-80-filaj",
+        "francais": "village, bourg"
+      },
+      {
+        "mot_id": "b2-80-hadaba",
+        "francais": "colline"
+      },
+      {
+        "mot_id": "b2-80-nawa7i",
+        "francais": "environs"
+      },
+      {
+        "mot_id": "b2-80-mdewwi",
+        "francais": "éclairé"
+      },
+      {
+        "mot_id": "a2-34-douwar",
+        "francais": "hameau"
+      }
+    ]
+  },
+  {
+    "id": "b2-80-l5-ex6",
+    "type": "trou",
+    "consigne": "Compléter : les environs",
+    "explication": "Pas la ville, mais presque.",
+    "cibles": [
+      {
+        "sorte": "mot",
+        "id": "b2-80-nawa7i"
+      }
+    ],
+    "erreur_visee": "vocabulaire",
+    "source": {
+      "type": "modele",
+      "ref": null
+    },
+    "doute": null,
+    "review_status": "a_relire",
+    "phrase": {
+      "arabe": "بابا من النواحي د ورزازات.",
+      "latin": "baba men nnawa7i d warzazat.",
+      "francais": "Mon père est des environs de Ouarzazate.",
+      "audio": null,
+      "segments": [
+        {
+          "arabe": "بابا",
+          "latin": "baba",
+          "mot_id": "a1-02-baba",
+          "nature": "nom",
+          "glose": "mon père",
+          "francais_indices": [
+            0,
+            1
+          ]
+        },
+        {
+          "arabe": "من",
+          "latin": "men",
+          "mot_id": "a1-01-men",
+          "nature": "preposition",
+          "glose": "de",
+          "francais_indices": [
+            2,
+            3
+          ]
+        },
+        {
+          "arabe": "النواحي",
+          "latin": "nnawa7i",
+          "mot_id": "b2-80-nawa7i",
+          "nature": "nom",
+          "glose": "les environs",
+          "francais_indices": [
+            4
+          ]
+        },
+        {
+          "arabe": "د",
+          "latin": "d",
+          "mot_id": "a1-02-dyal",
+          "nature": "preposition",
+          "glose": "de : forme courte de dyal",
+          "francais_indices": [
+            5
+          ]
+        },
+        {
+          "arabe": "ورزازات",
+          "latin": "warzazat",
+          "mot_id": null,
+          "nature": "nom",
+          "glose": "Ouarzazate",
+          "francais_indices": [
+            6
+          ]
+        }
+      ]
+    },
+    "segment": 2,
+    "distracteurs": [
+      {
+        "arabe": "الزحام",
+        "latin": "zze7am"
+      },
+      {
+        "arabe": "الپارك",
+        "latin": "lpark"
+      }
+    ]
+  },
+  {
+    "id": "b2-80-l5-ex7",
+    "type": "conjugaison",
+    "consigne": "Conjuguer « construire » au passé, avec « nous »",
+    "explication": "« Nous » au passé : -ina.",
+    "cibles": [
+      {
+        "sorte": "conjugaison",
+        "id": "b2-80-bna",
+        "temps": "passe"
+      }
+    ],
+    "erreur_visee": "personne",
+    "source": {
+      "type": "modele",
+      "ref": null
+    },
+    "doute": null,
+    "review_status": "a_relire",
+    "verbe_id": "b2-80-bna",
+    "temps": "passe",
+    "personne": "1p",
+    "polarite": "affirmatif",
+    "phrase": {
+      "arabe": "بنينا هنا، حيت البلاصة زوينة.",
+      "latin": "bnina hna, 7it lblaSa zwina.",
+      "francais": "Nous avons construit ici, parce que l’endroit est beau.",
+      "audio": null,
+      "segments": [
+        {
+          "arabe": "بنينا",
+          "latin": "bnina",
+          "mot_id": "b2-80-bna",
+          "nature": "verbe",
+          "glose": "nous avons construit",
+          "francais_indices": [
+            0,
+            1,
+            2
+          ]
+        },
+        {
+          "arabe": "هنا",
+          "latin": "hna",
+          "mot_id": "a1-01-hna",
+          "nature": "adverbe",
+          "glose": "ici",
+          "francais_indices": [
+            3
+          ]
+        },
+        {
+          "arabe": "حيت",
+          "latin": "7it",
+          "mot_id": "a1-06-7it",
+          "nature": "connecteur",
+          "glose": "parce que",
+          "francais_indices": [
+            4,
+            5
+          ]
+        },
+        {
+          "arabe": "البلاصة",
+          "latin": "lblaSa",
+          "mot_id": "a1-05-blasa",
+          "nature": "nom",
+          "parties": [
+            {
+              "arabe": "ال",
+              "latin": "l",
+              "role": "article"
+            },
+            {
+              "arabe": "بلاصة",
+              "latin": "blaSa",
+              "role": "radical"
+            }
+          ],
+          "glose": "la place, l’endroit",
+          "francais_indices": [
+            6,
+            7
+          ]
+        },
+        {
+          "arabe": "زوينة",
+          "latin": "zwina",
+          "mot_id": "a1-11-zwin",
+          "nature": "adjectif",
+          "parties": [
+            {
+              "arabe": "زوين",
+              "latin": "zwin",
+              "role": "radical"
+            },
+            {
+              "arabe": "ة",
+              "latin": "a",
+              "role": "suffixe"
+            }
+          ],
+          "glose": "belle",
+          "francais_indices": [
+            8,
+            9
+          ]
+        }
+      ]
+    }
+  },
+  {
+    "id": "b2-80-l5-ex8",
+    "type": "saisie",
+    "consigne": "Écrire la phrase en darija",
+    "explication": "kathDer, b7al ila, nta, puis lmoudir.",
+    "cibles": [
+      {
+        "sorte": "notion",
+        "id": "notion-comme-si"
+      }
+    ],
+    "erreur_visee": "vocabulaire",
+    "source": {
+      "type": "modele",
+      "ref": null
+    },
+    "doute": null,
+    "review_status": "a_relire",
+    "enonce": "Ton cousin explique au serveur comment faire le thé. Glisse-lui : « Tu parles comme si c’était toi, le directeur. » (tu parles : kathDer)",
+    "reponses": [
+      {
+        "arabe": "كتهضر بحال إلا نتا المدير.",
+        "latin": "kathDer b7al ila nta lmoudir.",
+        "francais": "Tu parles comme si c’était toi, le directeur.",
+        "audio": null,
+        "segments": [
+          {
+            "arabe": "كتهضر",
+            "latin": "kathDer",
+            "mot_id": "a1-01-hder",
+            "nature": "verbe",
+            "parties": [
+              {
+                "arabe": "كت",
+                "latin": "kat",
+                "role": "prefixe"
+              },
+              {
+                "arabe": "هضر",
+                "latin": "hDer",
+                "role": "radical"
+              }
+            ],
+            "glose": "tu parles",
+            "francais_indices": [
+              0,
+              1
+            ]
+          },
+          {
+            "arabe": "بحال إلا",
+            "latin": "b7al ila",
+            "mot_id": "b1-37-b7al-ila",
+            "nature": "connecteur",
+            "glose": "comme si",
+            "francais_indices": [
+              2,
+              3
+            ]
+          },
+          {
+            "arabe": "نتا",
+            "latin": "nta",
+            "mot_id": "a1-01-nta",
+            "nature": "pronom",
+            "glose": "toi, à un homme",
+            "francais_indices": [
+              4,
+              5,
+              6
+            ]
+          },
+          {
+            "arabe": "المدير",
+            "latin": "lmoudir",
+            "mot_id": "a2-28-moudir",
+            "nature": "nom",
+            "parties": [
+              {
+                "arabe": "ال",
+                "latin": "l",
+                "role": "article"
+              },
+              {
+                "arabe": "مدير",
+                "latin": "moudir",
+                "role": "radical"
+              }
+            ],
+            "glose": "le directeur",
+            "francais_indices": [
+              7,
+              8
+            ]
+          }
+        ]
+      },
+      {
+        "arabe": "كتهضر بحال إلا نتا هو المدير.",
+        "latin": "kathDer b7al ila nta houwa lmoudir.",
+        "francais": "Tu parles comme si c’était toi, le directeur.",
+        "audio": null,
+        "segments": [
+          {
+            "arabe": "كتهضر",
+            "latin": "kathDer",
+            "mot_id": "a1-01-hder",
+            "nature": "verbe",
+            "parties": [
+              {
+                "arabe": "كت",
+                "latin": "kat",
+                "role": "prefixe"
+              },
+              {
+                "arabe": "هضر",
+                "latin": "hDer",
+                "role": "radical"
+              }
+            ],
+            "glose": "tu parles",
+            "francais_indices": [
+              0,
+              1
+            ]
+          },
+          {
+            "arabe": "بحال إلا",
+            "latin": "b7al ila",
+            "mot_id": "b1-37-b7al-ila",
+            "nature": "connecteur",
+            "glose": "comme si",
+            "francais_indices": [
+              2,
+              3
+            ]
+          },
+          {
+            "arabe": "نتا",
+            "latin": "nta",
+            "mot_id": "a1-01-nta",
+            "nature": "pronom",
+            "glose": "toi, à un homme",
+            "francais_indices": [
+              4,
+              5,
+              6
+            ]
+          },
+          {
+            "arabe": "هو",
+            "latin": "houwa",
+            "mot_id": "a1-01-houwa",
+            "nature": "pronom",
+            "glose": "lui, il",
+            "francais_indices": [
+              4,
+              5,
+              6
+            ]
+          },
+          {
+            "arabe": "المدير",
+            "latin": "lmoudir",
+            "mot_id": "a2-28-moudir",
+            "nature": "nom",
+            "parties": [
+              {
+                "arabe": "ال",
+                "latin": "l",
+                "role": "article"
+              },
+              {
+                "arabe": "مدير",
+                "latin": "moudir",
+                "role": "radical"
+              }
+            ],
+            "glose": "le directeur",
+            "francais_indices": [
+              7,
+              8
+            ]
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "b2-80-l5-ex9",
+    "type": "saisie",
+    "consigne": "Écrire la phrase en darija",
+    "explication": "ma thedmouch, puis had l9eSba.",
+    "cibles": [
+      {
+        "sorte": "mot",
+        "id": "b2-80-hdem"
+      }
+    ],
+    "erreur_visee": "personne",
+    "source": {
+      "type": "modele",
+      "ref": null
+    },
+    "doute": null,
+    "review_status": "a_relire",
+    "enonce": "Un homme en casque note des chiffres devant la vieille casbah. Dis au groupe : « Ne démolissez pas cette casbah ! » (la casbah : l9eSba)",
+    "reponses": [
+      {
+        "arabe": "ما تهدموش هاد القصبة!",
+        "latin": "ma thedmouch had l9eSba!",
+        "francais": "Ne démolissez pas cette casbah !",
+        "audio": null,
+        "segments": [
+          {
+            "arabe": "ما تهدموش",
+            "latin": "ma thedmouch",
+            "mot_id": "b2-80-hdem",
+            "nature": "verbe",
+            "glose": "ne pas démolir, avec « vous »",
+            "francais_indices": [
+              0,
+              1,
+              2
+            ]
+          },
+          {
+            "arabe": "هاد",
+            "latin": "had",
+            "mot_id": null,
+            "nature": "pronom",
+            "glose": "ce, cette",
+            "francais_indices": [
+              3
+            ]
+          },
+          {
+            "arabe": "القصبة",
+            "latin": "l9eSba",
+            "mot_id": "a2-36-9esba",
+            "nature": "nom",
+            "parties": [
+              {
+                "arabe": "ال",
+                "latin": "l",
+                "nature": "article",
+                "role": "article"
+              },
+              {
+                "arabe": "قصبة",
+                "latin": "9eSba",
+                "role": "radical"
+              }
+            ],
+            "glose": "la casbah",
+            "francais_indices": [
+              4
+            ]
+          }
+        ]
+      },
+      {
+        "arabe": "عافاكم، ما تهدموش هاد القصبة!",
+        "latin": "3afakoum, ma thedmouch had l9eSba!",
+        "francais": "S’il vous plaît, ne démolissez pas cette casbah !",
+        "audio": null,
+        "segments": [
+          {
+            "arabe": "عافاكم",
+            "latin": "3afakoum",
+            "mot_id": "a1-03-3afak",
+            "nature": "expression",
+            "glose": "s’il vous plaît",
+            "francais_indices": [
+              0,
+              1,
+              2,
+              3
+            ]
+          },
+          {
+            "arabe": "ما تهدموش",
+            "latin": "ma thedmouch",
+            "mot_id": "b2-80-hdem",
+            "nature": "verbe",
+            "glose": "ne pas démolir, avec « vous »",
+            "francais_indices": [
+              4,
+              5,
+              6
+            ]
+          },
+          {
+            "arabe": "هاد",
+            "latin": "had",
+            "mot_id": null,
+            "nature": "pronom",
+            "glose": "ce, cette",
+            "francais_indices": [
+              7
+            ]
+          },
+          {
+            "arabe": "القصبة",
+            "latin": "l9eSba",
+            "mot_id": "a2-36-9esba",
+            "nature": "nom",
+            "parties": [
+              {
+                "arabe": "ال",
+                "latin": "l",
+                "nature": "article",
+                "role": "article"
+              },
+              {
+                "arabe": "قصبة",
+                "latin": "9eSba",
+                "role": "radical"
+              }
+            ],
+            "glose": "la casbah",
+            "francais_indices": [
+              8
+            ]
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "b2-80-l5-ex10",
+    "type": "replique",
+    "consigne": "Choisir la bonne réponse",
+    "explication": "Donner un avis nuancé, sans blesser.",
+    "cibles": [
+      {
+        "sorte": "mot",
+        "id": "b2-80-5erba"
+      }
+    ],
+    "erreur_visee": "vocabulaire",
+    "source": {
+      "type": "modele",
+      "ref": null
+    },
+    "doute": null,
+    "review_status": "a_relire",
+    "contexte": "Hassan montre la vieille maison de son enfance, à moitié tombée : « nhedmouha wella nSle7ouha? »",
+    "choix": [
+      {
+        "phrase": {
+          "arabe": "هاد الخربة؟",
+          "latin": "had l5erba?",
+          "francais": "Cette ruine ?",
+          "audio": null,
+          "segments": [
+            {
+              "arabe": "هاد",
+              "latin": "had",
+              "mot_id": null,
+              "nature": "pronom",
+              "glose": "ce, cette",
+              "francais_indices": [
+                0
+              ]
+            },
+            {
+              "arabe": "الخربة",
+              "latin": "l5erba",
+              "mot_id": "b2-80-5erba",
+              "nature": "nom",
+              "glose": "la ruine",
+              "francais_indices": [
+                1
+              ]
+            }
+          ]
+        },
+        "correcte": false,
+        "explication": "Il y est né. Le mot pique."
+      },
+      {
+        "phrase": {
+          "arabe": "صلحها، إلا تقدر. هنا فين كبرتي!",
+          "latin": "Sle7ha, ila t9der. hna fin kberti!",
+          "francais": "Répare-la, si tu peux. C’est ici que tu as grandi !",
+          "audio": null,
+          "segments": [
+            {
+              "arabe": "صلحها",
+              "latin": "Sle7ha",
+              "mot_id": "b1-57-sle7",
+              "nature": "verbe",
+              "parties": [
+                {
+                  "arabe": "صلح",
+                  "latin": "Sle7",
+                  "role": "radical"
+                },
+                {
+                  "arabe": "ها",
+                  "latin": "ha",
+                  "nature": "pronom",
+                  "role": "pronom"
+                }
+              ],
+              "glose": "répare-la, il l’a réparée",
+              "francais_indices": [
+                0
+              ]
+            },
+            {
+              "arabe": "إلا",
+              "latin": "ila",
+              "mot_id": "a1-13-ila",
+              "nature": "connecteur",
+              "glose": "si",
+              "francais_indices": [
+                1
+              ]
+            },
+            {
+              "arabe": "تقدر",
+              "latin": "t9der",
+              "mot_id": "a1-14-n9der",
+              "nature": "verbe",
+              "parties": [
+                {
+                  "arabe": "ت",
+                  "latin": "t",
+                  "role": "prefixe"
+                },
+                {
+                  "arabe": "قدر",
+                  "latin": "9der",
+                  "role": "radical"
+                }
+              ],
+              "glose": "tu peux",
+              "francais_indices": [
+                2,
+                3
+              ]
+            },
+            {
+              "arabe": "هنا فين",
+              "latin": "hna fin",
+              "mot_id": null,
+              "nature": "adverbe",
+              "glose": "c’est ici que",
+              "francais_indices": [
+                4,
+                5,
+                6,
+                7
+              ]
+            },
+            {
+              "arabe": "كبرتي",
+              "latin": "kberti",
+              "mot_id": "b1-37-kber",
+              "nature": "verbe",
+              "glose": "tu as grandi",
+              "francais_indices": [
+                8,
+                9,
+                10
+              ]
+            }
+          ]
+        },
+        "correcte": true,
+        "explication": "Oui. Un avis, et une raison qui lui ressemble."
+      },
+      {
+        "phrase": {
+          "arabe": "بني پاركينڭ!",
+          "latin": "bni parking!",
+          "francais": "Construis un parking !",
+          "audio": null,
+          "segments": [
+            {
+              "arabe": "بني",
+              "latin": "bni",
+              "mot_id": "b2-80-bna",
+              "nature": "verbe",
+              "glose": "construire, ordre, avec « tu »",
+              "francais_indices": [
+                0
+              ]
+            },
+            {
+              "arabe": "پاركينڭ",
+              "latin": "parking",
+              "mot_id": null,
+              "nature": "nom",
+              "glose": "un parking",
+              "francais_indices": [
+                1,
+                2
+              ]
+            }
+          ]
+        },
+        "correcte": false,
+        "explication": "Un parking à souvenirs ? Non."
+      }
+    ]
+  },
+  {
+    "id": "b2-80-l5-ex11",
+    "type": "saisie",
+    "consigne": "Répondre en darija",
+    "explication": "lfilaj, wella, puis mdina Sghira.",
+    "cibles": [
+      {
+        "sorte": "mot",
+        "id": "b2-80-filaj"
+      }
+    ],
+    "erreur_visee": "vocabulaire",
+    "source": {
+      "type": "modele",
+      "ref": null
+    },
+    "doute": null,
+    "review_status": "a_relire",
+    "enonce": "Au retour, on te demande : « kif lfilaj? » Réponds : « Le village est devenu une petite ville. » (est devenu : wella)",
+    "reponses": [
+      {
+        "arabe": "الفيلاج ولا مدينة صغيرة.",
+        "latin": "lfilaj wella mdina Sghira.",
+        "francais": "Le village est devenu une petite ville.",
+        "audio": null,
+        "segments": [
+          {
+            "arabe": "الفيلاج",
+            "latin": "lfilaj",
+            "mot_id": "b2-80-filaj",
+            "nature": "nom",
+            "glose": "le village",
+            "francais_indices": [
+              0,
+              1
+            ]
+          },
+          {
+            "arabe": "ولا",
+            "latin": "wella",
+            "mot_id": "a1-03-wella",
+            "nature": "connecteur",
+            "glose": "ou",
+            "francais_indices": [
+              2,
+              3
+            ]
+          },
+          {
+            "arabe": "مدينة",
+            "latin": "mdina",
+            "mot_id": "a1-05-mdina",
+            "nature": "nom",
+            "glose": "ville",
+            "francais_indices": [
+              6
+            ]
+          },
+          {
+            "arabe": "صغيرة",
+            "latin": "Sghira",
+            "mot_id": "a1-02-sghir",
+            "nature": "adjectif",
+            "parties": [
+              {
+                "arabe": "صغير",
+                "latin": "Sghir",
+                "role": "radical"
+              },
+              {
+                "arabe": "ة",
+                "latin": "a",
+                "role": "suffixe"
+              }
+            ],
+            "glose": "petite, jeune",
+            "francais_indices": [
+              4,
+              5
+            ]
+          }
+        ]
+      },
+      {
+        "arabe": "ولا مدينة صغيرة.",
+        "latin": "wella mdina Sghira.",
+        "francais": "Il est devenu une petite ville.",
+        "audio": null,
+        "segments": [
+          {
+            "arabe": "ولا",
+            "latin": "wella",
+            "mot_id": "a1-03-wella",
+            "nature": "connecteur",
+            "glose": "ou",
+            "francais_indices": [
+              0,
+              1,
+              2
+            ]
+          },
+          {
+            "arabe": "مدينة",
+            "latin": "mdina",
+            "mot_id": "a1-05-mdina",
+            "nature": "nom",
+            "glose": "ville",
+            "francais_indices": [
+              5
+            ]
+          },
+          {
+            "arabe": "صغيرة",
+            "latin": "Sghira",
+            "mot_id": "a1-02-sghir",
+            "nature": "adjectif",
+            "parties": [
+              {
+                "arabe": "صغير",
+                "latin": "Sghir",
+                "role": "radical"
+              },
+              {
+                "arabe": "ة",
+                "latin": "a",
+                "role": "suffixe"
+              }
+            ],
+            "glose": "petite, jeune",
+            "francais_indices": [
+              3,
+              4
+            ]
+          }
+        ]
+      },
+      {
+        "arabe": "الفيلاج ولا بحال شي مدينة صغيرة.",
+        "latin": "lfilaj wella b7al chi mdina Sghira.",
+        "francais": "Le village est devenu comme une petite ville.",
+        "audio": null,
+        "segments": [
+          {
+            "arabe": "الفيلاج",
+            "latin": "lfilaj",
+            "mot_id": "b2-80-filaj",
+            "nature": "nom",
+            "glose": "le village",
+            "francais_indices": [
+              0,
+              1
+            ]
+          },
+          {
+            "arabe": "ولا",
+            "latin": "wella",
+            "mot_id": "a1-03-wella",
+            "nature": "connecteur",
+            "glose": "ou",
+            "francais_indices": [
+              2,
+              3
+            ]
+          },
+          {
+            "arabe": "بحال",
+            "latin": "b7al",
+            "mot_id": "a1-15-b7al",
+            "nature": "preposition",
+            "glose": "comme",
+            "francais_indices": [
+              4
+            ]
+          },
+          {
+            "arabe": "شي",
+            "latin": "chi",
+            "mot_id": null,
+            "nature": "article",
+            "glose": "un certain, du",
+            "francais_indices": [
+              5
+            ]
+          },
+          {
+            "arabe": "مدينة",
+            "latin": "mdina",
+            "mot_id": "a1-05-mdina",
+            "nature": "nom",
+            "glose": "ville",
+            "francais_indices": [
+              7
+            ]
+          },
+          {
+            "arabe": "صغيرة",
+            "latin": "Sghira",
+            "mot_id": "a1-02-sghir",
+            "nature": "adjectif",
+            "parties": [
+              {
+                "arabe": "صغير",
+                "latin": "Sghir",
+                "role": "radical"
+              },
+              {
+                "arabe": "ة",
+                "latin": "a",
+                "role": "suffixe"
+              }
+            ],
+            "glose": "petite, jeune",
+            "francais_indices": [
+              6
+            ]
+          }
+        ]
+      }
+    ]
+  }
+]

@@ -1,0 +1,1316 @@
+{
+  "id": "b2-80-situation",
+  "titre": "L’ancien marché",
+  "mission": "Chez Hassan, l’épicier, une affiche annonce la démolition de l’ancien marché. Il est ravi. Toi, tu hésites. Discute, sans te fâcher.",
+  "depart": "debut",
+  "noeuds": [
+    {
+      "id": "debut",
+      "personnage": "Hassan",
+      "replique": {
+        "arabe": "شفتي؟ غادي يهدمو السوق القديم! الحمد لله!",
+        "latin": "chefti? ghadi yhedmou ssou9 l9dim! l7emdoullah!",
+        "francais": "Tu as vu ? On va démolir l’ancien marché ! Dieu merci !",
+        "audio": null,
+        "segments": [
+          {
+            "arabe": "شفتي",
+            "latin": "chefti",
+            "mot_id": "a1-02-chaf",
+            "nature": "verbe",
+            "parties": [
+              {
+                "arabe": "شف",
+                "latin": "chef",
+                "role": "radical"
+              },
+              {
+                "arabe": "تي",
+                "latin": "ti",
+                "role": "suffixe"
+              }
+            ],
+            "glose": "tu as vu",
+            "francais_indices": [
+              0,
+              1,
+              2
+            ]
+          },
+          {
+            "arabe": "غادي",
+            "latin": "ghadi",
+            "mot_id": null,
+            "nature": "verbe",
+            "glose": "marque le futur",
+            "francais_indices": [
+              3,
+              4,
+              5
+            ]
+          },
+          {
+            "arabe": "يهدمو",
+            "latin": "yhedmou",
+            "mot_id": "b2-80-hdem",
+            "nature": "verbe",
+            "glose": "démolir, avec « ils »",
+            "francais_indices": [
+              3,
+              4,
+              5
+            ]
+          },
+          {
+            "arabe": "السوق",
+            "latin": "ssou9",
+            "mot_id": "a1-04-sou9",
+            "nature": "nom",
+            "parties": [
+              {
+                "arabe": "ال",
+                "latin": "s",
+                "role": "article"
+              },
+              {
+                "arabe": "سوق",
+                "latin": "sou9",
+                "role": "radical"
+              }
+            ],
+            "glose": "le souk",
+            "francais_indices": [
+              8
+            ]
+          },
+          {
+            "arabe": "القديم",
+            "latin": "l9dim",
+            "mot_id": "a1-07-9dim",
+            "nature": "adjectif",
+            "parties": [
+              {
+                "arabe": "ال",
+                "latin": "l",
+                "nature": "article",
+                "role": "article"
+              },
+              {
+                "arabe": "قديم",
+                "latin": "9dim",
+                "role": "radical"
+              }
+            ],
+            "glose": "l’ancien, le vieux",
+            "francais_indices": [
+              6,
+              7
+            ]
+          },
+          {
+            "arabe": "الحمد لله",
+            "latin": "l7emdoullah",
+            "mot_id": "a1-01-l7emdoullah",
+            "nature": "expression",
+            "glose": "Dieu merci",
+            "francais_indices": [
+              9,
+              10
+            ]
+          }
+        ]
+      },
+      "choix": [
+        {
+          "phrase": {
+            "arabe": "و شنو غادي يبنيو ف بلاصتو؟",
+            "latin": "w chnou ghadi ybniw f blaStou?",
+            "francais": "Et qu’est-ce qu’on va construire à sa place ?",
+            "audio": null,
+            "segments": [
+              {
+                "arabe": "و",
+                "latin": "w",
+                "mot_id": "a1-01-w",
+                "nature": "connecteur",
+                "glose": "et",
+                "francais_indices": [
+                  0
+                ]
+              },
+              {
+                "arabe": "شنو",
+                "latin": "chnou",
+                "mot_id": "a1-01-chnou",
+                "nature": "interrogatif",
+                "glose": "quoi",
+                "francais_indices": [
+                  1,
+                  2,
+                  3
+                ]
+              },
+              {
+                "arabe": "غادي",
+                "latin": "ghadi",
+                "mot_id": null,
+                "nature": "verbe",
+                "glose": "marque le futur",
+                "francais_indices": [
+                  4,
+                  5,
+                  6
+                ]
+              },
+              {
+                "arabe": "يبنيو",
+                "latin": "ybniw",
+                "mot_id": "b2-80-bna",
+                "nature": "verbe",
+                "glose": "construire, avec « ils »",
+                "francais_indices": [
+                  4,
+                  5,
+                  6
+                ]
+              },
+              {
+                "arabe": "ف بلاصتو",
+                "latin": "f blaStou",
+                "mot_id": null,
+                "nature": "preposition",
+                "glose": "à sa place",
+                "francais_indices": [
+                  7,
+                  8,
+                  9
+                ]
+              }
+            ]
+          },
+          "suivant": "projet"
+        },
+        {
+          "phrase": {
+            "arabe": "حرام عليكم! ما كتفهم والو!",
+            "latin": "7ram 3likoum! ma katfhem walou!",
+            "francais": "C’est honteux ! Tu n’y comprends rien !",
+            "audio": null,
+            "segments": [
+              {
+                "arabe": "حرام",
+                "latin": "7ram",
+                "mot_id": null,
+                "nature": "nom",
+                "glose": "ce qui est mal, interdit",
+                "francais_indices": [
+                  0,
+                  1,
+                  2
+                ]
+              },
+              {
+                "arabe": "عليكم",
+                "latin": "3likoum",
+                "mot_id": null,
+                "nature": "preposition",
+                "parties": [
+                  {
+                    "arabe": "علي",
+                    "latin": "3li",
+                    "nature": "preposition",
+                    "role": "preposition"
+                  },
+                  {
+                    "arabe": "كم",
+                    "latin": "koum",
+                    "nature": "pronom",
+                    "role": "pronom"
+                  }
+                ],
+                "glose": "sur vous ; avec mebrouk : à vous",
+                "francais_indices": [
+                  0,
+                  1,
+                  2
+                ]
+              },
+              {
+                "arabe": "ما كتفهم",
+                "latin": "ma katfhem",
+                "mot_id": "a2-29-fhem",
+                "nature": "verbe",
+                "glose": "tu ne comprends pas",
+                "francais_indices": [
+                  3,
+                  4,
+                  5,
+                  6,
+                  7
+                ]
+              },
+              {
+                "arabe": "والو",
+                "latin": "walou",
+                "mot_id": "a1-15-walou",
+                "nature": "pronom",
+                "glose": "rien",
+                "francais_indices": [
+                  3,
+                  4,
+                  5,
+                  6,
+                  7
+                ]
+              }
+            ]
+          },
+          "suivant": "fache"
+        }
+      ],
+      "fin": null
+    },
+    {
+      "id": "fache",
+      "personnage": "Hassan",
+      "replique": {
+        "arabe": "ما كنفهمش؟ أنا عايش هنا، أ صاحبي.",
+        "latin": "ma kanfhemch? ana 3ayech hna, a Sa7bi.",
+        "francais": "Je ne comprends pas ? Moi, je vis ici, mon ami.",
+        "audio": null,
+        "segments": [
+          {
+            "arabe": "ما كنفهمش",
+            "latin": "ma kanfhemch",
+            "mot_id": "a2-29-fhem",
+            "nature": "verbe",
+            "glose": "je ne comprends pas",
+            "francais_indices": [
+              0,
+              1,
+              2,
+              3
+            ]
+          },
+          {
+            "arabe": "أنا",
+            "latin": "ana",
+            "mot_id": "a1-01-ana",
+            "nature": "pronom",
+            "glose": "moi, je",
+            "francais_indices": [
+              4
+            ]
+          },
+          {
+            "arabe": "عايش",
+            "latin": "3ayech",
+            "mot_id": "b1-38-3ach",
+            "nature": "adjectif",
+            "glose": "qui vit",
+            "francais_indices": [
+              5,
+              6
+            ]
+          },
+          {
+            "arabe": "هنا",
+            "latin": "hna",
+            "mot_id": "a1-01-hna",
+            "nature": "adverbe",
+            "glose": "ici",
+            "francais_indices": [
+              7
+            ]
+          },
+          {
+            "arabe": "أ",
+            "latin": "a",
+            "mot_id": null,
+            "nature": "expression",
+            "glose": "ô, pour appeler",
+            "francais_indices": [
+              8,
+              9
+            ]
+          },
+          {
+            "arabe": "صاحبي",
+            "latin": "Sa7bi",
+            "mot_id": "a1-01-sa7eb",
+            "nature": "nom",
+            "parties": [
+              {
+                "arabe": "صاحب",
+                "latin": "Sa7b",
+                "role": "radical"
+              },
+              {
+                "arabe": "ي",
+                "latin": "i",
+                "nature": "pronom",
+                "role": "pronom"
+              }
+            ],
+            "glose": "mon ami",
+            "francais_indices": [
+              8,
+              9
+            ]
+          }
+        ]
+      },
+      "choix": [
+        {
+          "phrase": {
+            "arabe": "عندك الحقّ، سمح ليا. شنو غادي يبنيو؟",
+            "latin": "3endek l7e99, sme7 liya. chnou ghadi ybniw?",
+            "francais": "Tu as raison, pardon. Qu’est-ce qu’on va construire ?",
+            "audio": null,
+            "segments": [
+              {
+                "arabe": "عندك",
+                "latin": "3endek",
+                "mot_id": "a1-02-3endi",
+                "nature": "expression",
+                "parties": [
+                  {
+                    "arabe": "عند",
+                    "latin": "3end",
+                    "role": "radical"
+                  },
+                  {
+                    "arabe": "ك",
+                    "latin": "ek",
+                    "role": "pronom"
+                  }
+                ],
+                "glose": "tu as",
+                "francais_indices": [
+                  0,
+                  1,
+                  2
+                ]
+              },
+              {
+                "arabe": "الحقّ",
+                "latin": "l7e99",
+                "mot_id": null,
+                "nature": "nom",
+                "glose": "la raison, le droit",
+                "francais_indices": [
+                  0,
+                  1,
+                  2
+                ]
+              },
+              {
+                "arabe": "سمح ليا",
+                "latin": "sme7 liya",
+                "mot_id": null,
+                "nature": "expression",
+                "glose": "pardon, à un homme",
+                "francais_indices": [
+                  3
+                ]
+              },
+              {
+                "arabe": "شنو",
+                "latin": "chnou",
+                "mot_id": "a1-01-chnou",
+                "nature": "interrogatif",
+                "glose": "quoi",
+                "francais_indices": [
+                  4,
+                  5,
+                  6
+                ]
+              },
+              {
+                "arabe": "غادي",
+                "latin": "ghadi",
+                "mot_id": null,
+                "nature": "verbe",
+                "glose": "marque le futur",
+                "francais_indices": [
+                  7,
+                  8,
+                  9
+                ]
+              },
+              {
+                "arabe": "يبنيو",
+                "latin": "ybniw",
+                "mot_id": "b2-80-bna",
+                "nature": "verbe",
+                "glose": "construire, avec « ils »",
+                "francais_indices": [
+                  7,
+                  8,
+                  9
+                ]
+              }
+            ]
+          },
+          "suivant": "projet"
+        },
+        {
+          "phrase": {
+            "arabe": "واخا، بسلامة.",
+            "latin": "wa5a, bslama.",
+            "francais": "Bon, au revoir.",
+            "audio": null,
+            "segments": [
+              {
+                "arabe": "واخا",
+                "latin": "wa5a",
+                "mot_id": "a1-03-wa5a",
+                "nature": "expression",
+                "glose": "d’accord",
+                "francais_indices": [
+                  0
+                ]
+              },
+              {
+                "arabe": "بسلامة",
+                "latin": "bslama",
+                "mot_id": "a1-01-bslama",
+                "nature": "expression",
+                "glose": "au revoir",
+                "francais_indices": [
+                  1,
+                  2
+                ]
+              }
+            ]
+          },
+          "suivant": "fin-froid"
+        }
+      ],
+      "fin": null
+    },
+    {
+      "id": "projet",
+      "personnage": "Hassan",
+      "replique": {
+        "arabe": "عمارة كبيرة، ب پاركينڭ. السوق ولا خربة!",
+        "latin": "3imara kbira, b parking. ssou9 wella 5erba!",
+        "francais": "Un grand immeuble, avec un parking. Le marché est devenu une ruine !",
+        "audio": null,
+        "segments": [
+          {
+            "arabe": "عمارة",
+            "latin": "3imara",
+            "mot_id": null,
+            "nature": "nom",
+            "glose": "un immeuble",
+            "francais_indices": [
+              2
+            ]
+          },
+          {
+            "arabe": "كبيرة",
+            "latin": "kbira",
+            "mot_id": "a1-02-kbir",
+            "nature": "adjectif",
+            "parties": [
+              {
+                "arabe": "كبير",
+                "latin": "kbir",
+                "role": "radical"
+              },
+              {
+                "arabe": "ة",
+                "latin": "a",
+                "role": "suffixe"
+              }
+            ],
+            "glose": "grande",
+            "francais_indices": [
+              0,
+              1
+            ]
+          },
+          {
+            "arabe": "ب",
+            "latin": "b",
+            "mot_id": null,
+            "nature": "preposition",
+            "glose": "avec, de",
+            "francais_indices": [
+              3
+            ]
+          },
+          {
+            "arabe": "پاركينڭ",
+            "latin": "parking",
+            "mot_id": null,
+            "nature": "nom",
+            "glose": "un parking",
+            "francais_indices": [
+              4,
+              5
+            ]
+          },
+          {
+            "arabe": "السوق",
+            "latin": "ssou9",
+            "mot_id": "a1-04-sou9",
+            "nature": "nom",
+            "parties": [
+              {
+                "arabe": "ال",
+                "latin": "s",
+                "role": "article"
+              },
+              {
+                "arabe": "سوق",
+                "latin": "sou9",
+                "role": "radical"
+              }
+            ],
+            "glose": "le souk",
+            "francais_indices": [
+              6,
+              7
+            ]
+          },
+          {
+            "arabe": "ولا",
+            "latin": "wella",
+            "mot_id": "a1-03-wella",
+            "nature": "connecteur",
+            "glose": "ou",
+            "francais_indices": [
+              8,
+              9
+            ]
+          },
+          {
+            "arabe": "خربة",
+            "latin": "5erba",
+            "mot_id": "b2-80-5erba",
+            "nature": "nom",
+            "glose": "une ruine",
+            "francais_indices": [
+              10,
+              11
+            ]
+          }
+        ]
+      },
+      "choix": [
+        {
+          "phrase": {
+            "arabe": "بصّح، خاصّو يتّصلح. ولكن هنا فين كان جدي كيبيع.",
+            "latin": "bSSe7, 5aSSou yttSle7. walakin hna fin kan jeddi kaybi3.",
+            "francais": "C’est vrai, il faut le réparer. Mais c’est ici que mon grand-père vendait.",
+            "audio": null,
+            "segments": [
+              {
+                "arabe": "بصّح",
+                "latin": "bSSe7",
+                "mot_id": "a1-15-bsse7",
+                "nature": "adverbe",
+                "glose": "vraiment, c’est vrai",
+                "francais_indices": [
+                  0,
+                  1,
+                  2
+                ]
+              },
+              {
+                "arabe": "خاصّو",
+                "latin": "5aSSou",
+                "mot_id": "a1-16-5assni",
+                "nature": "verbe",
+                "parties": [
+                  {
+                    "arabe": "خاصّ",
+                    "latin": "5aSS",
+                    "role": "radical"
+                  },
+                  {
+                    "arabe": "و",
+                    "latin": "ou",
+                    "nature": "pronom",
+                    "role": "pronom"
+                  }
+                ],
+                "glose": "il lui faut, il lui manque",
+                "francais_indices": [
+                  3,
+                  4
+                ]
+              },
+              {
+                "arabe": "يتّصلح",
+                "latin": "yttSle7",
+                "mot_id": null,
+                "nature": "verbe",
+                "glose": "être réparé",
+                "francais_indices": [
+                  5,
+                  6
+                ]
+              },
+              {
+                "arabe": "ولكن",
+                "latin": "walakin",
+                "mot_id": "a1-02-walakin",
+                "nature": "connecteur",
+                "glose": "mais",
+                "francais_indices": [
+                  7
+                ]
+              },
+              {
+                "arabe": "هنا فين",
+                "latin": "hna fin",
+                "mot_id": null,
+                "nature": "adverbe",
+                "glose": "c’est ici que",
+                "francais_indices": [
+                  8,
+                  9,
+                  10,
+                  11
+                ]
+              },
+              {
+                "arabe": "كان",
+                "latin": "kan",
+                "mot_id": "a1-02-kan",
+                "nature": "verbe",
+                "parties": [
+                  {
+                    "arabe": "كان",
+                    "latin": "kan",
+                    "role": "radical"
+                  }
+                ],
+                "glose": "il était",
+                "francais_indices": [
+                  14
+                ]
+              },
+              {
+                "arabe": "جدي",
+                "latin": "jeddi",
+                "mot_id": "a1-02-jeddi",
+                "nature": "nom",
+                "parties": [
+                  {
+                    "arabe": "جد",
+                    "latin": "jedd",
+                    "role": "radical"
+                  },
+                  {
+                    "arabe": "ي",
+                    "latin": "i",
+                    "nature": "pronom",
+                    "role": "pronom"
+                  }
+                ],
+                "glose": "mon grand-père",
+                "francais_indices": [
+                  12,
+                  13
+                ]
+              },
+              {
+                "arabe": "كيبيع",
+                "latin": "kaybi3",
+                "mot_id": "a2-19-ba3",
+                "nature": "verbe",
+                "parties": [
+                  {
+                    "arabe": "كي",
+                    "latin": "kay",
+                    "role": "prefixe"
+                  },
+                  {
+                    "arabe": "بيع",
+                    "latin": "bi3",
+                    "role": "radical"
+                  }
+                ],
+                "glose": "il vend",
+                "francais_indices": [
+                  14
+                ]
+              }
+            ]
+          },
+          "suivant": "souvenir"
+        },
+        {
+          "phrase": {
+            "arabe": "و الپارك؟ الدراري فين غادي يلعبو؟",
+            "latin": "w lpark? ddrari fin ghadi yl3bou?",
+            "francais": "Et le parc ? Les enfants, où vont-ils jouer ?",
+            "audio": null,
+            "segments": [
+              {
+                "arabe": "و",
+                "latin": "w",
+                "mot_id": "a1-01-w",
+                "nature": "connecteur",
+                "glose": "et",
+                "francais_indices": [
+                  0
+                ]
+              },
+              {
+                "arabe": "الپارك",
+                "latin": "lpark",
+                "mot_id": "b2-80-park",
+                "nature": "nom",
+                "glose": "le parc",
+                "francais_indices": [
+                  1,
+                  2
+                ]
+              },
+              {
+                "arabe": "الدراري",
+                "latin": "ddrari",
+                "mot_id": "a2-22-drari",
+                "nature": "nom",
+                "parties": [
+                  {
+                    "arabe": "ال",
+                    "latin": "d",
+                    "role": "article"
+                  },
+                  {
+                    "arabe": "دراري",
+                    "latin": "drari",
+                    "role": "radical"
+                  }
+                ],
+                "glose": "les enfants, les garçons",
+                "francais_indices": [
+                  3,
+                  4
+                ]
+              },
+              {
+                "arabe": "فين",
+                "latin": "fin",
+                "mot_id": "a1-02-fin",
+                "nature": "interrogatif",
+                "glose": "où",
+                "francais_indices": [
+                  5
+                ]
+              },
+              {
+                "arabe": "غادي",
+                "latin": "ghadi",
+                "mot_id": null,
+                "nature": "verbe",
+                "glose": "marque le futur",
+                "francais_indices": [
+                  6,
+                  7
+                ]
+              },
+              {
+                "arabe": "يلعبو",
+                "latin": "yl3bou",
+                "mot_id": "a1-15-l3eb",
+                "nature": "verbe",
+                "glose": "jouer, avec « ils »",
+                "francais_indices": [
+                  6,
+                  7
+                ]
+              }
+            ]
+          },
+          "suivant": "souvenir"
+        }
+      ],
+      "fin": null
+    },
+    {
+      "id": "souvenir",
+      "personnage": "Hassan",
+      "replique": {
+        "arabe": "هادشي بصّح. حتى أنا كبرت هنا.",
+        "latin": "hadchi bSSe7. 7tta ana kbert hna.",
+        "francais": "C’est vrai. Moi aussi, j’ai grandi ici.",
+        "audio": null,
+        "segments": [
+          {
+            "arabe": "هادشي",
+            "latin": "hadchi",
+            "mot_id": "a1-04-hadchi",
+            "nature": "pronom",
+            "glose": "ça, tout ça",
+            "francais_indices": [
+              0,
+              1
+            ]
+          },
+          {
+            "arabe": "بصّح",
+            "latin": "bSSe7",
+            "mot_id": "a1-15-bsse7",
+            "nature": "adverbe",
+            "glose": "vraiment, c’est vrai",
+            "francais_indices": [
+              2
+            ]
+          },
+          {
+            "arabe": "حتى",
+            "latin": "7tta",
+            "mot_id": "a1-03-7tta",
+            "nature": "adverbe",
+            "glose": "aussi",
+            "francais_indices": [
+              3,
+              4
+            ]
+          },
+          {
+            "arabe": "أنا",
+            "latin": "ana",
+            "mot_id": "a1-01-ana",
+            "nature": "pronom",
+            "glose": "moi, je",
+            "francais_indices": [
+              3,
+              4
+            ]
+          },
+          {
+            "arabe": "كبرت",
+            "latin": "kbert",
+            "mot_id": "a2-34-kbert",
+            "nature": "verbe",
+            "parties": [
+              {
+                "arabe": "كبر",
+                "latin": "kber",
+                "role": "radical"
+              },
+              {
+                "arabe": "ت",
+                "latin": "t",
+                "role": "suffixe"
+              }
+            ],
+            "glose": "j’ai grandi",
+            "francais_indices": [
+              5,
+              6,
+              7
+            ]
+          },
+          {
+            "arabe": "هنا",
+            "latin": "hna",
+            "mot_id": "a1-01-hna",
+            "nature": "adverbe",
+            "glose": "ici",
+            "francais_indices": [
+              8
+            ]
+          }
+        ]
+      },
+      "choix": [
+        {
+          "phrase": {
+            "arabe": "نهضرو مع المجلس: يصلحو السوق، و يبنيو پاركينڭ بعيد.",
+            "latin": "nhDrou m3a lmejles: ySle7ou ssou9, w ybniw parking b3id.",
+            "francais": "Parlons au conseil : qu’ils réparent le marché, et qu’ils construisent le parking plus loin.",
+            "audio": null,
+            "segments": [
+              {
+                "arabe": "نهضرو",
+                "latin": "nhDrou",
+                "mot_id": "a1-01-hder",
+                "nature": "verbe",
+                "parties": [
+                  {
+                    "arabe": "ن",
+                    "latin": "n",
+                    "role": "prefixe"
+                  },
+                  {
+                    "arabe": "هضر",
+                    "latin": "hDr",
+                    "role": "radical"
+                  },
+                  {
+                    "arabe": "و",
+                    "latin": "ou",
+                    "role": "suffixe"
+                  }
+                ],
+                "glose": "parler, avec « nous »",
+                "francais_indices": [
+                  0
+                ]
+              },
+              {
+                "arabe": "مع",
+                "latin": "m3a",
+                "mot_id": "a1-02-m3a",
+                "nature": "preposition",
+                "glose": "avec",
+                "francais_indices": [
+                  1
+                ]
+              },
+              {
+                "arabe": "المجلس",
+                "latin": "lmejles",
+                "mot_id": null,
+                "nature": "nom",
+                "glose": "le conseil",
+                "francais_indices": [
+                  2
+                ]
+              },
+              {
+                "arabe": "يصلحو",
+                "latin": "ySle7ou",
+                "mot_id": "b1-57-sle7",
+                "nature": "verbe",
+                "parties": [
+                  {
+                    "arabe": "ي",
+                    "latin": "y",
+                    "role": "prefixe"
+                  },
+                  {
+                    "arabe": "صلح",
+                    "latin": "Sle7",
+                    "role": "radical"
+                  },
+                  {
+                    "arabe": "و",
+                    "latin": "ou",
+                    "nature": "pronom",
+                    "role": "pronom"
+                  }
+                ],
+                "glose": "le réparer, avec « il »",
+                "francais_indices": [
+                  3,
+                  4,
+                  5
+                ]
+              },
+              {
+                "arabe": "السوق",
+                "latin": "ssou9",
+                "mot_id": "a1-04-sou9",
+                "nature": "nom",
+                "parties": [
+                  {
+                    "arabe": "ال",
+                    "latin": "s",
+                    "role": "article"
+                  },
+                  {
+                    "arabe": "سوق",
+                    "latin": "sou9",
+                    "role": "radical"
+                  }
+                ],
+                "glose": "le souk",
+                "francais_indices": [
+                  6,
+                  7
+                ]
+              },
+              {
+                "arabe": "و",
+                "latin": "w",
+                "mot_id": "a1-01-w",
+                "nature": "connecteur",
+                "glose": "et",
+                "francais_indices": [
+                  8
+                ]
+              },
+              {
+                "arabe": "يبنيو",
+                "latin": "ybniw",
+                "mot_id": "b2-80-bna",
+                "nature": "verbe",
+                "glose": "construire, avec « ils »",
+                "francais_indices": [
+                  9,
+                  10,
+                  11
+                ]
+              },
+              {
+                "arabe": "پاركينڭ",
+                "latin": "parking",
+                "mot_id": null,
+                "nature": "nom",
+                "glose": "un parking",
+                "francais_indices": [
+                  12,
+                  13
+                ]
+              },
+              {
+                "arabe": "بعيد",
+                "latin": "b3id",
+                "mot_id": "a1-05-b3id",
+                "nature": "adjectif",
+                "glose": "loin",
+                "francais_indices": [
+                  14,
+                  15
+                ]
+              }
+            ]
+          },
+          "suivant": "fin-ami"
+        },
+        {
+          "phrase": {
+            "arabe": "يلاه نصوّرو السوق قبل ما يهدموه.",
+            "latin": "yallah nSewwrou ssou9 9bel ma yhedmouh.",
+            "francais": "Allez, photographions le marché avant qu’ils ne le démolissent.",
+            "audio": null,
+            "segments": [
+              {
+                "arabe": "يلاه",
+                "latin": "yallah",
+                "mot_id": "a1-13-yallah",
+                "nature": "expression",
+                "glose": "allons-y, allez",
+                "francais_indices": [
+                  0
+                ]
+              },
+              {
+                "arabe": "نصوّرو",
+                "latin": "nSewwrou",
+                "mot_id": null,
+                "nature": "verbe",
+                "parties": [
+                  {
+                    "arabe": "ن",
+                    "latin": "n",
+                    "role": "prefixe"
+                  },
+                  {
+                    "arabe": "صوّر",
+                    "latin": "Sewwr",
+                    "role": "radical"
+                  },
+                  {
+                    "arabe": "و",
+                    "latin": "ou",
+                    "role": "suffixe"
+                  }
+                ],
+                "glose": "filmer, avec « nous »",
+                "francais_indices": [
+                  1
+                ]
+              },
+              {
+                "arabe": "السوق",
+                "latin": "ssou9",
+                "mot_id": "a1-04-sou9",
+                "nature": "nom",
+                "parties": [
+                  {
+                    "arabe": "ال",
+                    "latin": "s",
+                    "role": "article"
+                  },
+                  {
+                    "arabe": "سوق",
+                    "latin": "sou9",
+                    "role": "radical"
+                  }
+                ],
+                "glose": "le souk",
+                "francais_indices": [
+                  2,
+                  3
+                ]
+              },
+              {
+                "arabe": "قبل ما",
+                "latin": "9bel ma",
+                "mot_id": "a1-12-9bel",
+                "nature": "connecteur",
+                "glose": "avant de",
+                "francais_indices": [
+                  4,
+                  5
+                ]
+              },
+              {
+                "arabe": "يهدموه",
+                "latin": "yhedmouh",
+                "mot_id": "b2-80-hdem",
+                "nature": "verbe",
+                "parties": [
+                  {
+                    "latin": "yhedmou",
+                    "arabe": "يهدمو",
+                    "role": "radical"
+                  },
+                  {
+                    "latin": "h",
+                    "arabe": "ه",
+                    "role": "pronom",
+                    "nature": "pronom"
+                  }
+                ],
+                "glose": "le démolir, avec « ils »",
+                "francais_indices": [
+                  6,
+                  7,
+                  8,
+                  9
+                ]
+              }
+            ]
+          },
+          "suivant": "fin-ami"
+        }
+      ],
+      "fin": null
+    },
+    {
+      "id": "fin-ami",
+      "personnage": "Hassan",
+      "replique": {
+        "arabe": "فكرة مزيانة! ڭلس، نشربو أتاي.",
+        "latin": "fikra mezyana! gles, nchrebou atay.",
+        "francais": "Bonne idée ! Assieds-toi, nous allons boire un thé.",
+        "audio": null,
+        "segments": [
+          {
+            "arabe": "فكرة",
+            "latin": "fikra",
+            "mot_id": "a1-15-fikra",
+            "nature": "nom",
+            "glose": "idée",
+            "francais_indices": [
+              1
+            ]
+          },
+          {
+            "arabe": "مزيانة",
+            "latin": "mezyana",
+            "mot_id": "a1-01-mezyan",
+            "nature": "adjectif",
+            "parties": [
+              {
+                "arabe": "مزيان",
+                "latin": "mezyan",
+                "role": "radical"
+              },
+              {
+                "arabe": "ة",
+                "latin": "a",
+                "role": "suffixe"
+              }
+            ],
+            "glose": "bonne",
+            "francais_indices": [
+              0
+            ]
+          },
+          {
+            "arabe": "ڭلس",
+            "latin": "gles",
+            "mot_id": "a2-18-gles",
+            "nature": "verbe",
+            "parties": [
+              {
+                "arabe": "ڭلس",
+                "latin": "gles",
+                "role": "radical"
+              }
+            ],
+            "glose": "s’asseoir, ordre",
+            "francais_indices": [
+              2
+            ]
+          },
+          {
+            "arabe": "نشربو",
+            "latin": "nchrebou",
+            "mot_id": "a1-03-chreb",
+            "nature": "verbe",
+            "glose": "boire, avec « nous »",
+            "francais_indices": [
+              3,
+              4,
+              5
+            ]
+          },
+          {
+            "arabe": "أتاي",
+            "latin": "atay",
+            "mot_id": "a1-03-atay",
+            "nature": "nom",
+            "glose": "thé",
+            "francais_indices": [
+              6,
+              7
+            ]
+          }
+        ]
+      },
+      "choix": [],
+      "fin": {
+        "type": "reussie",
+        "explication": "Hassan retourne l’affiche et note au dos : « 1. Les photos. 2. Le conseil. » Puis il ajoute : « 3. Du sucre. »"
+      }
+    },
+    {
+      "id": "fin-froid",
+      "personnage": "Hassan",
+      "replique": {
+        "arabe": "بسلامة.",
+        "latin": "bslama.",
+        "francais": "Au revoir.",
+        "audio": "a1-01/bslama.mp3",
+        "segments": [
+          {
+            "arabe": "بسلامة",
+            "latin": "bslama",
+            "mot_id": "a1-01-bslama",
+            "nature": "expression",
+            "glose": "au revoir",
+            "francais_indices": [
+              0,
+              1
+            ]
+          }
+        ]
+      },
+      "choix": [],
+      "fin": {
+        "type": "maladroite",
+        "explication": "Il retourne à sa caisse. Il vit ici : la prochaine fois, commence par lui demander ce qu’il en pense."
+      }
+    }
+  ],
+  "source": {
+    "type": "modele",
+    "ref": null
+  },
+  "doute": null,
+  "review_status": "a_relire"
+}
