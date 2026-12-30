@@ -96,6 +96,7 @@ jibi ; جيبي ; verbe ; a2-17-jab ; - ; apporte, à une femme
 ntfahmou ; نتفاهمو ; verbe ; b1-52-tfahem ; - ; nous comprendre
 rah ; راه ; expression ; a2-22-rah ; - ; c’est (j’insiste)
 ma_t7lefch ; ما تحلفش ; verbe ; 7lef ; - ; ne jure pas
+s7ab ; سحاب ; verbe ; - ; - ; (forme incomplète)
 s7abni ; سحابني ; expression ; s7ab-liya ; - ; je croyais (à tort)
 kays7abni ; كيسحابني ; expression ; s7ab-liya ; - ; je croyais (à tort)
 kays7ab_lihoum ; كيسحاب ليهم ; expression ; s7ab-liya ; - ; ils croient (à tort)
