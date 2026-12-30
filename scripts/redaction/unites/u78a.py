@@ -72,7 +72,7 @@ tjawebni ; تجاوبني ; verbe ; b1-44-jaweb ; tjaweb.تجاوب.r+ni.ني.o 
 ttefkir ; التفكير ; nom ; - ; - ; le fait de penser, les pensées
 tzreb ; تزرب ; verbe ; - ; - ; te presser
 y3ebber ; يعبّر ; verbe ; kay3ebber ; - ; exprimer, avec « il »
-kat3jebna ; كتعجبنا ; verbe ; a1-03-kay3jebni ; kat3jeb.كتعجب.r+na.نا.o ; elle nous plaît
+kat3jebna ; كتعجبنا ; verbe ; - ; kat3jeb.كتعجب.r+na.نا.o ; elle nous plaît
 ma_katbanch ; ما كتبانش ; verbe ; b1-39-ban ; - ; tu ne sembles pas
 ye5SSek ; يخصّك ; verbe ; - ; ye5SS.يخصّ.r+ek.ك.o ; il te faudra
 yhedden ; يهدّن ; verbe ; - ; - ; calmer, avec « il »
@@ -99,12 +99,9 @@ heddentini ; هدّنتيني ; verbe ; - ; heddenti.هدّنتي.r+ni.ني.o ; 
 nthedden ; نتهدّن ; verbe ; b1-41-thedden ; - ; me calmer
 fanid ; فانيد ; nom ; - ; - ; des comprimés
 ykalmini ; يكالميني ; verbe ; mkalmi ; ykalmi.يكالمي.r+ni.ني.o ; me calmer, avec « il »
-ma_thezzch ; ما تهزّش ; verbe ; b1-57-hezz ; - ; ne porte pas
-lhemm ; الهمّ ; nom ; - ; - ; le souci
 tmechcha ; تمشّا ; verbe ; a1-12-kantmechcha ; - ; promène-toi
 kat7essi ; كتحسّي ; verbe ; a2-23-7ess ; - ; tu te sens, à une femme
 ma_3yitich ; ما عييتيش ; verbe ; - ; - ; tu n’es pas fatigué
-DDegheT ; الضغط ; nom ; b1-41-deght ; - ; la pression
 had_l2iyyam ; هاد الأيّام ; expression ; - ; - ; ces jours-ci
 ''')
 u.verbe('fewwej','fewwej','فوّج',['souffler, se changer les idées'],('b1-53-education',1,0),([('3ellem','fewwej'),('3ellm','fewwj')],[('علّم','فوّج')]),conj(['souffle','souffles','souffle','soufflons','soufflez','soufflent'],'soufflé','souffler'),'regulier',None,'Formes d’après le modèle de 3ellem.',[
