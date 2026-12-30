@@ -15,7 +15,7 @@ F('je-croyais',["s7ab liya… veut dire « je croyais que… », et c’était f
  "s7ab_liya had TTebSil dyalek. || Je croyais que| cette| assiette| était à toi.",
  "s7ab_liya salina, walakin hadi ghir lbdaya. || Je croyais que| nous avions fini,| mais| c’est| seulement| le début.",
  "kanDenn belli 3endek l7e99. || Je pense| que| tu as| raison."],
- "ana S7ab mchiti. || Je| croyais que| tu étais parti.".replace("ana s7ab mchiti","ana s7ab{(forme_fausse)#verbe-=سحاب} mchiti"),"C’est la fin qui porte la personne : s7ab liya mchiti.",
+ "ana s7ab mchiti. || Je| croyais que| tu étais parti.".replace("ana s7ab mchiti","ana s7ab{(forme_fausse)#verbe-=سحاب} mchiti"),"C’est la fin qui porte la personne : s7ab liya mchiti.",
  "Dis-le avec un sourire : s7ab liya reconnaît ton erreur, et l’autre n’a plus à se défendre.",[
  ('affixe',"ana s7ab mchiti","Il manque liya : s7ab liya mchiti."),
  ('personne',"s7ab liya, pour « il croyait »","« Il » : s7ab lih."),
