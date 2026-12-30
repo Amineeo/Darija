@@ -40,7 +40,7 @@ F('relatif-preposition',["« Avec qui, sur lequel, dont… » : en darija, on di
  ('ordre',"m3a lli kanghenni","On place m3a après le verbe, avec un pronom : lli kanghenni m3aha."),
  ('personne',"lpyanou lli kan3zef 3liha","lpyanou est masculin : 3lih."),
  ('vocabulaire',"fin, pour « où » : lblaSa fin… fiha","Choisis : lblaSa fin kaydirou lmehrajan, ou lblaSa lli kaydirou fiha lmehrajan. Pas les deux.")])
-F('mon-prefere',["Pour ton préféré : a7sen, un nom sans article, puis 3endi. a7sen moughenniya 3endi, « ma chanteuse préférée ».","Plus soigné : le nom avec l’article, puis lmoufeDDel dyali. lktab lmoufeDDel dyali, « mon livre préféré ». Au féminin : lmoufeDDla.","Pour nuancer : b nnisba liya, « pour moi » ; 3ziz 3liya, « je l’adore » ; machi dou9i, « ce n’est pas mon goût »."],
+F('mon-prefere',["Pour ton préféré : a7sen, un nom sans article, puis 3endi. a7sen moughenniya 3endi, « ma chanteuse préférée ».","Plus soigné : le nom avec l’article, puis lmoufeDDel dyali. lktab lmoufeDDel dyali, « mon livre préféré ». Au féminin : lmoufeDDla.","Pour nuancer : b nnisba liya, « pour moi » ; 3ziz 3liya, « il m’est cher » ; machi dou9i, « ce n’est pas mon goût »."],
  "a7sen moughenniya 3endi hiya tilila. ||0,1,2 Ma chanteuse préférée,| c’est| Tilila.",
  "Mot à mot : « la meilleure chanteuse chez moi ». Avec 3endi, on donne son goût, pas un classement mondial.",[
  "a7sen moughenniya 3endi hiya tilila. ||0,1,2 Ma chanteuse préférée,| c’est| Tilila.",
