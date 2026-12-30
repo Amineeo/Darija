@@ -227,7 +227,7 @@
   - relues une fois par `relecteur-darija`, puis corrigées ; 14,98 % de mots sans enregistrement (328 sur 2 190) : **la limite reste atteinte, la paire suivante doit faire entendre presque tous ses mots** ;
   - Parcours 79 et 80, puis parcours de suivi avec 80 unités : aucun défaut mesuré ; écrans contrôlés en clair et en sombre ;
   - vu à l'écran : « ma » de négation coloré comme un connecteur dans deux phrases de la 80, corrigé après les parcours.
-- Unités B2 81 « L'agriculture » (21 mots et expressions, verbes `s9a`, `7sed`) et 82 « L'artisanat » (21 mots et expressions, verbes `nsej`, `sne3`), écrites le 30 décembre 2026, en attente de l'accord de l'utilisateur pour la fusion :
+- Unités B2 81 « L'agriculture » (21 mots et expressions, verbes `s9a`, `7sed`) et 82 « L'artisanat » (21 mots et expressions, verbes `nsej`, `sne3`), écrites le 30 décembre 2026 et fusionnées le même jour, avec l'accord de l'utilisateur :
   - chacune : 3 fiches, 5 leçons, 55 exercices, dialogue, texte, mise en situation ; 31 et 32 enregistrements réels, comparés à leur texte par transcription automatique ;
   - relues une fois par `relecteur-darija`, puis corrigées ; 14,96 % de mots sans enregistrement (334 sur 2 232) : **la limite reste atteinte, la paire suivante doit faire entendre presque tous ses mots** ;
   - Parcours 81 et 82, puis parcours de suivi avec 82 unités : aucun défaut mesuré ; écrans contrôlés en clair et en sombre ;
