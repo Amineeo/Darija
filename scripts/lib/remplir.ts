@@ -3,21 +3,25 @@ import type { Forme } from '../../src/domaine/epreuves.ts';
 
 type Jouable = Exclude<Forme, { type: 'carte' | 'repeter' }>;
 
+/** Rangs des jetons qui recomposent la phrase ; « b » et « b liddin » peuvent s'y trouver ensemble. */
+export function suiteDeJetons(jetons: string[], reste: string, pris: number[] = []): number[] | null {
+  if (!reste) return pris;
+  for (const [i, j] of jetons.entries()) {
+    if (pris.includes(i) || !(reste === j || reste.startsWith(`${j} `))) continue;
+    const suite = suiteDeJetons(jetons, reste.slice(j.length + 1), [...pris, i]);
+    if (suite) return suite;
+  }
+  return null;
+}
+
 /** Donne la réponse à l'écran, juste ou volontairement fausse, sans la valider. */
 export async function remplir(page: Page, forme: Jouable, rater: boolean): Promise<void> {
   if (forme.type === 'choix') {
     await page.locator('main button[aria-pressed]').nth(rater ? (forme.bonne + 1) % forme.options.length : forme.bonne).click();
   } else if (forme.type === 'ordre') {
     const jetons = page.locator('main section .flex-wrap > button');
-    const pris = new Set<number>();
-    let reste = forme.solutions[0] ?? '';
-    while (reste) {
-      const i = forme.jetons.findIndex((j, k) => !pris.has(k) && (reste === j.latin || reste.startsWith(`${j.latin} `)));
-      const jeton = forme.jetons[i];
-      if (!jeton) throw new Error(`ordre injouable : ${reste}`);
-      pris.add(i);
-      reste = reste.slice(jeton.latin.length + 1);
-    }
+    const pris = suiteDeJetons(forme.jetons.map((j) => j.latin), forme.solutions[0] ?? '');
+    if (!pris) throw new Error(`ordre injouable : ${forme.solutions[0] ?? ''}`);
     for (const i of rater ? [...pris].reverse() : pris) await jetons.nth(i).click();
   } else if (forme.type === 'dicter') {
     await page.getByRole('textbox').fill(rater ? 'zzz' : forme.phrase.latin);
