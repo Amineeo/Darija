@@ -71,7 +71,7 @@ ma_d5elch ; ما دخلش ; verbe ; - ; - ; il n’est pas entré
 ma_weSel ; ما وصل ; verbe ; - ; - ; il n’est pas arrivé
 sanae ; سناء ; nom ; - ; - ; Sanae
 lmouhandisa ; المهندسة ; nom ; a2-28-mouhandis ; - ; l’ingénieure
-kayblaSi ; كيبلاصي ; verbe ; - ; - ; il se gare
+ma_kayblaSi ; ما كيبلاصي ; verbe ; - ; - ; il ne se gare pas
 f_blaStou ; ف بلاصتو ; preposition ; - ; - ; à sa place
 7ram ; حرام ; nom ; - ; - ; ce qui est mal, interdit
 ma_katfhem ; ما كتفهم ; verbe ; a2-29-fhem ; - ; tu ne comprends pas
@@ -120,7 +120,7 @@ hadi ; هادي ; adverbe ; - ; - ; il y a, cela fait
 katban ; كتبان ; verbe ; - ; - ; on la voit
 l7emmam ; الحمّام ; nom ; - ; - ; le hammam
 ssa3a ; الساعة ; nom ; - ; - ; la montre, l’horloge
-sken ; سكن ; verbe ; - ; - ; il a habité
+ma_sken ; ما سكن ; verbe ; - ; - ; il n’a pas habité
 bghaw ; بغاو ; verbe ; - ; - ; ils ont voulu
 kat9ra ; كتقرا ; verbe ; - ; - ; elle étudie
 ma_3reftch ; ما عرفتش ; verbe ; - ; - ; je n’ai pas reconnu

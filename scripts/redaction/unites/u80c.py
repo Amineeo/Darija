@@ -27,7 +27,7 @@ F('comme-si',["Pour comparer avec une chose irréelle : b7al ila, « comme si »
  "kaymchi b7al_ila mezroub. || Il marche| comme s’| il était pressé.",
  "kayhDer b7al_ila houwa lmoudir. || Il parle| comme si| c’était lui,| le directeur.",
  "b7al_ila ma_w9e3 walou! || Comme si|1,2 rien ne s’était passé !",
- "katDe7ki b7al_ila katsme3ni. || Tu ris| comme si| tu m’entendais.".replace("katDe7ki b7al_ila katsme3ni. || Tu ris| comme si| tu m’entendais","ddar 5awya, b7al_ila 7tta_wa7ed ma sken fiha. || La maison| est vide,| comme si| personne|4,5 n’y avait vécu|6 -").replace("|4,5 n’y avait vécu|6 -","|4,5,6 n’y avait habité"),
+ "katDe7ki b7al_ila katsme3ni. || Tu ris| comme si| tu m’entendais.".replace("katDe7ki b7al_ila katsme3ni. || Tu ris| comme si| tu m’entendais","ddar 5awya, b7al_ila 7tta_wa7ed ma_sken fiha. || La maison| est vide,| comme si| personne|4,5 n’y avait vécu|6 -").replace("|4,5 n’y avait vécu|6 -","|4,5 n’y avait habité"),
  "kan7ess b7al_ila rje3t Sghir. || Je me sens| comme si| j’étais redevenu| petit.",
  "had l7ay jdid, b7al_ila machi f lmeghrib. || Ce| quartier| est neuf,| comme si|4 on n’était pas|5 au|6 Maroc.",
  "kaychouf fiyya b7al_ila ma_3refnich. ||0,1 Il me regarde| comme s’| il ne m’avait pas reconnu.",
@@ -91,7 +91,7 @@ u.texte("La place numéro sept",[
  "galou lih: « 3afak a l7ajj, tsenna b3id. » gal lihoum: « wa5a. nkemmel atay. » ||0,1 On lui a dit :| « S’il te plaît,|3,4 hadj,| attends| plus loin. »|7,8 Il leur a dit :| « D’accord.| Je finis| mon thé. »",
  "kemmel atay men_be3d telt_iyam! jjiran jabou lih l7elwa w lkrasa. || Il a fini| son thé| après| trois jours !| Les voisins|5,6 lui ont apporté| des gâteaux| et| des chaises.",
  "lmouhandisa beddlat lblan: daba nne5la 3endha blaSa, nnemra seb3a. || L’ingénieure| a changé| le plan :| maintenant,| le palmier| a| une place,| la numéro| sept.",
- "7tta_wa7ed ma kayblaSi temma. ghir ba_l7sen, m3a lkoursi dyalou. || Personne|1,2 ne se gare| là.| Seulement| ba Lahcen,| avec|8 sa |7chaise."],[
+ "7tta_wa7ed ma_kayblaSi temma. ghir ba_l7sen, m3a lkoursi dyalou. || Personne| ne se gare| là.| Seulement| ba Lahcen,| avec|7 sa |6chaise."],[
  ("Que fait ba Lahcen sous le palmier ?",["Il dort","Il boit son thé","Il plante des fleurs"],1,"ba l7sen kan gales te7t nne5la, w kaychreb atay."),
  ("Combien de temps dure son thé ?",["Trois jours","Une heure","Une semaine"],0,"kemmel atay men be3d telt_iyam!"),
  ("Que décide l’ingénieure ?",["D’arrêter le parking","De couper l’arbre","De donner une place au palmier"],2,"daba nne5la 3endha blaSa, nnemra seb3a.")])
