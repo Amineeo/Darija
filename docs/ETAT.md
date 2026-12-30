@@ -248,7 +248,7 @@
   - relues une fois par `relecteur-darija`, puis corrigées ; 14,74 % de mots sans enregistrement (345 sur 2 340) : la limite reste proche ;
   - `moula7aDa` (unité 65) écrit maintenant مولاحظة, comme `la7eD` لاحظ ;
   - Parcours 87 et 88, puis parcours de suivi avec 88 unités : aucun défaut mesuré ; écrans contrôlés en clair et en sombre.
-- Unités B2 89 (les accents) et 90 (la conversation à plusieurs), écrites le 30 décembre 2026, en attente de l'accord de l'utilisateur pour la fusion :
+- Unités B2 89 (les accents) et 90 (la conversation à plusieurs), écrites le 30 décembre 2026 et fusionnées le même jour, avec l'accord de l'utilisateur :
   - chacune : 3 fiches, 5 leçons, 55 exercices, dialogue, texte, mise en situation ; 26 et 27 enregistrements réels, comparés à leur texte par transcription automatique ;
   - relues une fois par `relecteur-darija`, puis corrigées ; 14,84 % de mots sans enregistrement (352 sur 2 372) : la limite reste proche ;
   - unité 89 : quatre enregistrements où l'on n'entendait pas clairement le « t » de ta- ont été remplacés ou retirés ; les autres exemples en ta- suivent la source, sans certitude à l'oreille pour chacun ;
