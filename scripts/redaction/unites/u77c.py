@@ -76,7 +76,7 @@ u.dialogue("La glace qui se boit","Chez l’Hajj Brahim, investisseur à Ouarzaz
  "L7ajj : w lmounafasa? || Et| la concurrence ?",
  "Salma : ma_kaynach lmounafasa! 7tta_wa7ed ma_bgha yghamer. || Il n’y a pas de| concurrence !|2,3 Personne n’a voulu| prendre le risque.",
  "L7ajj : w ma_sewweltouch 3lach? || Et| vous n’avez pas demandé| pourquoi ?",
- "Adam : blati, jebna lik laglas! jerreb, fabor! || Attends,| nous t’avons apporté|2 -|3 une glace !| Goûte,| c’est gratuit !".replace("| nous t’avons apporté|2 -|3 une glace","|1,2 nous t’avons apporté|3 une glace"),
+ "Adam : blati, jebna lik laglas! jerreb, fabour! || Attends,| nous t’avons apporté|2 -|3 une glace !| Goûte,| c’est gratuit !".replace("| nous t’avons apporté|2 -|3 une glace","|1,2 nous t’avons apporté|3 une glace"),
  "L7ajj : hadi machi laglas a weldi. hadi 7rira! || Ça,| ce n’est pas| de la glace,|3,4 mon fils.| C’est| de la harira !",
  "Salma : dabet… koul_ma t3eTTel jjmel, koul_ma dabet. || Elle a fondu…| Plus|3 le chameau|2 a tardé,|4 plus|5 elle a fondu.",
  "Adam : hada mentouj jdid a l7ajj: laglas lli kattchreb! || C’est|2 un nouveau|1 produit,|3,4 Hajj :| la glace| qui| se boit !",
@@ -88,18 +88,18 @@ u.dialogue("La glace qui se boit","Chez l’Hajj Brahim, investisseur à Ouarzaz
  ("Que veut l’Hajj à la fin ?",["Investir","Acheter le chameau","Deux verres"],2,"la. bghit jouj dyal lkisan!")])
 u.texte("Le premier client",[
  "kenza bdat b 9erD Sghir w tellaja 9dima. || Kenza| a commencé| avec|4 un petit|3 emprunt|5 et|7 un vieux|6 réfrigérateur.",
- "f chchher llewwel ja klyan wa7ed: jarha, w dda laglas fabor. ||0 Pendant|2 le premier|1 mois,|3 il est venu|5 un seul|4 client :| son voisin,| et| il a emporté| une glace| gratuitement.",
+ "f chchher llewwel ja klyan wa7ed: jarha, w dda laglas fabour. ||0 Pendant|2 le premier|1 mois,|3 il est venu|5 un seul|4 client :| son voisin,| et| il a emporté| une glace| gratuitement.",
  "nnas galou liha: « rejje3_lflous l lbanka, had lmechrou3 ma_ghadich yenje7. » || Les gens|1,2 lui ont dit :| « Rends l’argent| à| la banque,| ce| projet| ne va pas| réussir. »",
  "walakin kenza kanet kattSennet l lklyan: koul_ma sem3at, koul_ma t3ellmat. || Mais| Kenza|2,3 écoutait|4,5 les clients :| plus| elle a écouté,| plus| elle a appris.",
  "f SSif, dart laglas b atay w ne3na3, w ja koulchi, 7tta lmounafisin! || En| été,| elle a fait| de la glace| au| thé| et| à la menthe,| et|10 tout le monde|9 est venu,|11 même|12 les concurrents !",
- "daba 3endha tlata dyal lma7ellat, w jarha ba9i kayakoul fabor: houwa llewwel lli ghamer! || Maintenant,| elle a| trois|3,4 boutiques,| et| son voisin|7,8 mange encore| gratuitement :|10 c’est lui|11 le premier| qui| a pris le risque !"],[
+ "daba 3endha tlata dyal lma7ellat, w jarha ba9i kayakoul fabour: houwa llewwel lli ghamer! || Maintenant,| elle a| trois|3,4 boutiques,| et| son voisin|7,8 mange encore| gratuitement :|10 c’est lui|11 le premier| qui| a pris le risque !"],[
  ("Avec quoi Kenza a-t-elle commencé ?",["Un emprunt et un vieux réfrigérateur","Un chameau et une tente","L’argent de son voisin"],0,"kenza bdat b 9erD Sghir w tellaja 9dima."),
  ("Comment a-t-elle appris son métier ?",["À l’école","Dans un livre","En écoutant les clients"],2,"koul ma sem3at, koul ma t3ellmat."),
  ("Pourquoi le voisin mange-t-il encore gratuitement ?",["Il est pauvre","Il a été le premier à prendre le risque","Il travaille chez elle"],1,"houwa llewwel lli ghamer!")])
 u.situation("Deux minutes pour convaincre","À Ouarzazate, lalla Kenza cherche un projet où investir. Elle a deux minutes, et une boule de glace dans la main. Présente-lui ton idée.","Lalla Kenza",[
  ('debut',"salam! 3endi jouj dyal d9aye9. chnou hiya lfikra dyalek? || Bonjour !| J’ai| deux|3,4 minutes.|5,6 Quelle est|8 ton |7idée ?",[("lfikra hiya n7ell wa7ed lma7ell Sghir f lmdina. || L’idée,| c’est| que j’ouvre|3 un|5 petit|4 local|6 en| ville.",'argent'),("bghit nrbe7 melyar! || Je veux| gagner| un milliard !",'melyar')],None),
  ('melyar',"melyar?! w chnou ghadi_tbi3? || Un milliard ?!| Et| que| vas-tu vendre ?",[("ghadi_nbi3 atay w 7elwa l ssouyya7. || Je vais vendre| du thé| et| des gâteaux| aux| touristes.",'argent'),("ma_3reftch. || Je ne sais pas.",'froid')],None),
- ('froid',"ma_3reftich? w 3lach ghadi_nstetmer? || Tu ne sais pas ?| Et| pourquoi| vais-je investir ?",[("3Tini forSa, 3endi fikra 5ra! || Donne-moi| une chance,| j’ai|3 une autre|2 idée !".replace("|3 une autre|2 idée","|4 une autre|3 idée").replace("| j’ai|4","|2 j’ai|4"),'argent'),("3endek l7e99. bslama. ||0,1 Tu as raison.| Au revoir.",'fin-froid')],None),
+ ('froid',"ma_3reftich? w 3lach ghadi_nstetmer? || Tu ne sais pas ?| Et| pourquoi| vais-je investir ?",[("3Tini fourSa, 3endi fikra 5ra! || Donne-moi| une chance,| j’ai|3 une autre|2 idée !".replace("|3 une autre|2 idée","|4 une autre|3 idée").replace("| j’ai|4","|2 j’ai|4"),'argent'),("3endek l7e99. bslama. ||0,1 Tu as raison.| Au revoir.",'fin-froid')],None),
  ('argent',"mezyan. w ch7al 5aSSek? || Bien.| Et| combien| te faut-il ?",[("5aSSni 3echr_alaf derhem, w ghadi_nrejje3_lflous f 3am. || Il me faut| dix mille| dirhams,| et| je rendrai l’argent| en| un an.",'client'),("ngoulou 3echr_alaf derhem. || Disons| dix mille| dirhams.",'client')],None),
  ('client',"w ila ma_jawch lklyan? || Et| si|3 les clients|2 ne viennent pas ?",[("ghadi_nsewwel nnas chnou bghaw, w nbeddel lmentouj. || Je demanderai| aux gens| ce qu’| ils veulent,| et| je changerai de| produit.",'fin-oui'),("ma_kaynch mouchkil: ana mou9awil, kanghamer! ||0,1 Pas de problème :| je suis| entrepreneur,| je prends des risques !",'fin-oui')],None),
  ('fin-oui',"had lheDra 3ejbatni. ghadi_nstetmer m3ak! || Ces| paroles| m’ont plu.| Je vais investir| avec toi !",[],('reussie',"Lalla Kenza te serre la main avec celle qui tenait la glace. L’accord est signé, et collant.")),

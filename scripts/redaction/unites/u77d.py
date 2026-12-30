@@ -34,17 +34,17 @@ u.lecon(2,"Pas un milliard, d’accord","calculer un bénéfice à voix haute.",
  ("« Disons que nous en vendons cinquante » se dit :",["kangoulou b3na 5emsin","ngoulou ghadi b3na 5emsin","ngoulou b3na 5emsin"],2,"ngoulou, puis le passé : b3na."),'disons-que',"Calculer ce que rapporteraient cent glaces.")
 # 3
 E(3,'qcm',C,'koumanda','vocabulaire',"hahiya : la voici.",p="hahiya lkoumanda dyalek! || Voici|2 votre |1commande !",c=["Où est votre commande ?","Annulez votre commande !","Voici votre commande !"],b=2)
-E(3,'trou',"Compléter : je sers",'kanserbi','vocabulaire',"Le geste, et le sourire.",p="kanserbi lklyan b DDe7ka. || Je sers| les clients| avec| le sourire.",s=0,d=['fabor','l5adamat'])
+E(3,'trou',"Compléter : je sers",'kanserbi','vocabulaire',"Le geste, et le sourire.",p="kanserbi lklyan b DDe7ka. || Je sers| les clients| avec| le sourire.",s=0,d=['fabour','l5adamat'])
 E(3,'transformation',"Dire « l’idée est de servir les gens » (nous)",'n:presenter-projet','temps',"nserbiw : sans ka-, et avec -w pour « nous ».",p="bghina nserbiw nnas. || Nous voulons| servir| les gens.",r=["lfikra hiya nserbiw nnas. || L’idée,| c’est| de servir| les gens.","lfikra dyalna hiya nserbiw nnas. ||1 Notre |0idée,| c’est| de servir| les gens."])
 E(3,'ordre',O,'n:presenter-projet','ordre',"Le chameau d’abord, puis houwa lli.",p="jjmel houwa lli ghadi_yjib lkoumandat. || Le chameau,| c’est lui| qui| apportera| les commandes.",o=[])
-E(3,'association',A,'koumanda kanserbi mouwaddaf 5idma fabor','vocabulaire',"La journée d’une boutique.",a=[('koumanda','commande'),('kanserbi','je sers'),('mouwaddaf','employé'),('5idma','service'),('fabor','gratuit')])
-E(3,'trou',"Compléter : gratuit",'fabor','vocabulaire',"Le mot qui fait venir toute la rue.",p="jerreb, fabor! || Goûte,| c’est gratuit !",s=1,d=['lkoumanda','kanserbi'])
+E(3,'association',A,'koumanda kanserbi mouwaddaf 5idma fabour','vocabulaire',"La journée d’une boutique.",a=[('koumanda','commande'),('kanserbi','je sers'),('mouwaddaf','employé'),('5idma','service'),('fabour','gratuit')])
+E(3,'trou',"Compléter : gratuit",'fabour','vocabulaire',"Le mot qui fait venir toute la rue.",p="jerreb, fabour! || Goûte,| c’est gratuit !",s=1,d=['lkoumanda','kanserbi'])
 E(3,'trou',"Compléter : nos services",'5idma','vocabulaire',"Le pluriel de 5idma.",p="l5adamat dyalna zwinin w r5aS. ||1 Nos |0services| sont beaux| et| pas chers.",s=0,d=['lmouwaDDafin','lkoumanda'])
 E(3,'saisie',W,'mouwaddaf','vocabulaire',"3endna, jouj dyal, puis lmouwaDDafin.",e="Un client impressionné te demande la taille de ton entreprise. Bombe le torse : « Nous avons deux employés. »",r=["3endna jouj dyal lmouwaDDafin. || Nous avons| deux|2,3 employés.","3endna jouj mouwaDDafin. || Nous avons| deux| employés.","3endna jouj d lmouwaDDafin. || Nous avons| deux|2,3 employés."])
-E(3,'saisie',W,'fabor','vocabulaire',"laglas est féminin : hadi.",e="Personne ne s’arrête devant ton chameau. Crie : « Cette glace est gratuite ! »",r=["had laglas fabor! || Cette| glace| est gratuite !","laglas fabor! || La glace| est gratuite !"])
-E(3,'replique',Q,'kanserbi','vocabulaire',"Rassurer un client pressé.",x="Un touriste attend sa glace depuis vingt minutes. Au loin, le chameau broute un palmier.",c=[("ch7al 3endek d lmouwaDDafin? || Combien| as-tu| d’| employés ?",False,"Il n’est pas venu t’embaucher."),("Sber chwiya, lkoumanda jaya! || Patiente| un peu,| la commande| arrive !",True,"Oui. Au pas, mais elle arrive."),("jjmel fabor! || Le chameau| est gratuit !",False,"Ne donne pas ton seul livreur.")])
+E(3,'saisie',W,'fabour','vocabulaire',"laglas est féminin : hadi.",e="Personne ne s’arrête devant ton chameau. Crie : « Cette glace est gratuite ! »",r=["had laglas fabour! || Cette| glace| est gratuite !","laglas fabour! || La glace| est gratuite !"])
+E(3,'replique',Q,'kanserbi','vocabulaire',"Rassurer un client pressé.",x="Un touriste attend sa glace depuis vingt minutes. Au loin, le chameau broute un palmier.",c=[("ch7al 3endek d lmouwaDDafin? || Combien| as-tu| d’| employés ?",False,"Il n’est pas venu t’embaucher."),("Sber chwiya, lkoumanda jaya! || Patiente| un peu,| la commande| arrive !",True,"Oui. Au pas, mais elle arrive."),("jjmel fabour! || Le chameau| est gratuit !",False,"Ne donne pas ton seul livreur.")])
 E(3,'saisie',R,'koumanda','vocabulaire',"jjmel, ghadi yjib, puis lkoumanda.",e="Le client demande : « chkoun ghadi yjib lkoumanda? » Réponds : « Le chameau apportera la commande. »",r=["jjmel ghadi_yjib lkoumanda. || Le chameau| apportera| la commande.","jjmel houwa lli ghadi_yjib lkoumanda. || Le chameau,| c’est lui| qui| apportera| la commande.","jjmel. || Le chameau.","ghadi_yjibha jjmel. ||1 Le chameau |0l’apportera."])
-u.lecon(3,"Un livreur à quatre pattes","expliquer comment on sert les clients.",(11,14),['koumanda kanserbi fabor','mouwaddaf 5idma'],"Dans chaque phrase, qui fait le travail ?",'presenter-projet-p-5 presenter-projet-p-7 presenter-projet-p-9',
+u.lecon(3,"Un livreur à quatre pattes","expliquer comment on sert les clients.",(11,14),['koumanda kanserbi fabour','mouwaddaf 5idma'],"Dans chaque phrase, qui fait le travail ?",'presenter-projet-p-5 presenter-projet-p-7 presenter-projet-p-9',
  ("« C’est le chameau qui apportera les commandes » se dit :",["jjmel houwa lli ghadi yjib lkoumandat","jjmel hiya lli ghadi tjib lkoumandat","houwa jjmel ghadi yjib lli lkoumandat"],0,"jjmel est masculin : houwa lli, puis le verbe."),'presenter-projet',"Expliquer comment la commande arrive.")
 # 4
 E(4,'qcm',C,'mounafasa','vocabulaire',"kbira : grande, forte.",p="kayna mounafasa kbira f had lmajal. || Il y a|2 une forte|1 concurrence|3 dans|4 ce|5 domaine.",c=["Il y a une forte concurrence dans ce domaine.","Il y a beaucoup d’employés dans ce domaine.","Il y a un grand local dans ce quartier."],b=0)
@@ -52,7 +52,7 @@ E(4,'trou',"Compléter : un produit",'mentouj','vocabulaire',"Ce que l’on fabr
 E(4,'transformation',"Relier les deux : « plus… plus… »",'n:plus-plus','ordre',"koul ma devant chaque partie.",p="5demt, w t3ellemt. || J’ai travaillé,| et| j’ai appris.",r=["koul_ma 5demt, koul_ma t3ellemt. || Plus| j’ai travaillé,| plus| j’ai appris.","koul_ma 5demt kter, koul_ma t3ellemt kter. ||0,2 Plus|1 j’ai travaillé,|3,5 plus|4 j’ai appris."])
 E(4,'ordre',O,'n:plus-plus','ordre',"La chaleur d’abord, les ventes ensuite.",p="koul_ma kan SShed, koul_ma kanbi3ou kter. || Plus| il fait| chaud,|3,5 plus|4 nous vendons.",o=[])
 E(4,'association',A,'mentouj mounafasa moustatmir forsa a2-26-ras-lmal','vocabulaire',"Les mots de l’Hajj.",a=[('mentouj','produit'),('mounafasa','concurrence'),('moustatmir','investisseur'),('forsa','occasion à saisir'),('a2-26-ras-lmal','argent de départ')])
-E(4,'trou',"Compléter : une chance",'forsa','vocabulaire',"Celle que l’on demande, et que l’on saisit.",p="3Tiwna forSa! || Donnez-nous| une chance !",s=1,d=['mentouj','mounafasa'])
+E(4,'trou',"Compléter : une chance",'forsa','vocabulaire',"Celle que l’on demande, et que l’on saisit.",p="3Tiwna fourSa! || Donnez-nous| une chance !",s=1,d=['mentouj','mounafasa'])
 E(4,'conjugaison',"Conjuguer « investir » au futur, avec « je »",'stetmer/futur','personne',"ghadi, puis n-.",v=('stetmer','futur','1s','affirmatif'),p="had lheDra 3ejbatni. ghadi_nstetmer m3ak! || Ces| paroles| m’ont plu.| Je vais investir| avec toi !")
 E(4,'saisie',W,'n:plus-plus','ordre',"koul ma kanrbe7, koul ma, puis kanSref.",e="Tu regardes ton compte à la fin du mois. Avoue : « Plus je gagne, plus je dépense ! » (je dépense : kanSref)",r=["koul_ma kanrbe7, koul_ma kanSref! || Plus| je gagne,| plus| je dépense !","koul_ma rbe7t, koul_ma Sreft! || Plus| j’ai gagné,| plus| j’ai dépensé !","koul_ma kanrbe7 kter, koul_ma kanSref kter! ||0,2 Plus|1 je gagne,|3,5 plus|4 je dépense !"])
 E(4,'saisie',W,'moustatmir','vocabulaire',"kan9elleb 3la, puis moustatmir.",e="Au café, tu parles fort exprès, au cas où. Annonce : « Je cherche un investisseur. » (je cherche : kan9elleb 3la)",r=["kan9elleb 3la moustatmir. ||0,1 Je cherche| un investisseur.","ana kan9elleb 3la moustatmir. || Moi,|1,2 je cherche| un investisseur.","kan9elleb 3la chi moustatmir. ||0,1 Je cherche| un| investisseur."])
@@ -62,7 +62,7 @@ u.lecon(4,"Personne n’a voulu essayer","parler de la concurrence, et chercher 
  ("« Plus j’ai travaillé, plus j’ai appris » se dit :",["kter 5demt, kter t3ellemt","koul ma 5demt, koul ma t3ellemt","5demt koul ma t3ellemt"],1,"koul ma ouvre chacune des deux parties."),'plus-plus',"Dire ce qui fait vendre plus de glaces.")
 # 5
 E(5,'qcm',C,'mou2assasa','vocabulaire',"kat3awen : elle aide.",p="kayna mou2assasa kat3awen lmou9awilin SSghar. || Il existe| un établissement| qui aide|4 les petits|3 entrepreneurs.",c=["Les petits entrepreneurs cherchent une école.","Il existe un établissement qui vend des boutiques.","Il existe un établissement qui aide les petits entrepreneurs."],b=2)
-E(5,'trou',"Compléter : le commerce",'tijara','vocabulaire',"Acheter, vendre, et boire le thé entre les deux.",p="ttijara f demmou. || Il a le commerce| dans| le sang.",s=0,d=['mou2assasa','lforSa'])
+E(5,'trou',"Compléter : le commerce",'tijara','vocabulaire',"Acheter, vendre, et boire le thé entre les deux.",p="ttijara f demmou. || Il a le commerce| dans| le sang.",s=0,d=['mou2assasa','lfourSa'])
 E(5,'conjugaison',"Conjuguer « risquer » au présent négatif, avec « il »",'ghamer/present','negation',"ma, kayghamer, puis -ch.",v=('ghamer','present','3sm','negatif'),p="had lmoustatmir ma_kayghamerch. || Cet| investisseur| ne prend pas de risques.")
 E(5,'ordre',O,'lklyan-3endou-l7e99','ordre',"L’expression, puis 7tta melli.",p="lklyan_dima_3endou_l7e99, 7tta melli kayghleT. || Le client a toujours raison,|1,2 même quand| il se trompe.",o=[[1,2,3,0]])
 E(5,'association',A,'tijara mou2assasa lklyan-3endou-l7e99 b2-66-chrik b2-66-saf9a','vocabulaire',"De la rue au bureau.",a=[('tijara','commerce'),('mou2assasa','établissement'),('lklyan-3endou-l7e99','le client a toujours raison'),('b2-66-chrik','associé'),('b2-66-saf9a','affaire conclue')])
@@ -72,11 +72,11 @@ E(5,'saisie',W,'ghamer','negation',"3emrou, puis ma ghamer.",e="Ton grand-père 
 E(5,'saisie',W,'stetmer','vocabulaire',"bghit nstetmer f, had, puis lmechrou3.",e="Tu goûtes une glace au thé, et ta vie bascule. Pose ta cuillère : « Je veux investir dans ce projet. »",r=["bghit nstetmer f had lmechrou3. || Je veux| investir| dans| ce| projet.","ana bghit nstetmer f had lmechrou3. || Moi,| je veux| investir| dans| ce| projet.","ghadi_nstetmer f had lmechrou3. || Je vais investir| dans| ce| projet."])
 E(5,'replique',Q,'lklyan-3endou-l7e99','vocabulaire',"Garder son calme, et le client.",x="Un client te rend un bol vide. Il dit que la glace était trop froide.",c=[("lklyan_dima_3endou_l7e99! || Le client a toujours raison !",True,"Oui. Propose-lui la harira, la prochaine fois."),("had lmou2assasa kbira. || Cet| établissement| est grand.",False,"Ce n’est pas la question, et tu n’as qu’un chameau."),("3Tini 9erD. || Donne-moi| un prêt.",False,"Il ne veut même pas payer la glace.")])
 E(5,'saisie',R,'ghamer','personne',"kanghamer : ka-, puis n-.",e="Lalla Kenza te demande : « w ila ma jawch lklyan? » Réponds d’un ton assuré : « Je suis entrepreneur, je prends des risques ! » (au féminin : mou9awila)",r=["ana mou9awil, kanghamer! || Je suis| entrepreneur,| je prends des risques !","ana mou9awila, kanghamer! || Je suis| entrepreneuse,| je prends des risques !","ana mou9awil, w kanghamer! || Je suis| entrepreneur,| et| je prends des risques !","ana mou9awila, w kanghamer! || Je suis| entrepreneuse,| et| je prends des risques !"])
-u.lecon(5,"Deux verres pour l’Hajj","défendre son projet jusqu’au bout.",(17,21),['tijara mou2assasa ghamer','lklyan-3endou-l7e99'],"Que se passe-t-il quand la première partie de la phrase augmente ?",'plus-plus-p-8 plus-plus-p-11 plus-plus-p-12',
+u.lecon(5,"Deux verres pour l’Hajj","défendre son projet jusqu’au bout.",(17,20),['tijara mou2assasa ghamer','lklyan-3endou-l7e99'],"Que se passe-t-il quand la première partie de la phrase augmente ?",'plus-plus-p-8 plus-plus-p-11 plus-plus-p-12',
  ("Un client exagère. Le commerçant patient se dit :",["ngoulou melyar","rejje3 lflous l lbanka","lklyan dima 3endou l7e99"],2,"Le client a toujours raison, surtout avant d’avoir payé."),'plus-plus',"Convaincre lalla Kenza en trois phrases.",True)
 ec=u.ec
 for r,t in [
-(4412,"SifeTha liya, ana me7taj lklyan! || Envoie-la| -moi,|2,3 j’ai besoin de| clients !"),
+(4412,"SifeTha liya, ana me7taj lklyan! ||0,1 Envoie-la-moi,|2,3 j’ai besoin de| clients !"),
 (3491,"wach kat9Sed kaynin 3echra dyal lklyan wella m3eTTlin? || Est-ce que| tu veux dire| qu’il y a| dix|4,5 clients| ou| qu’ils sont en retard ?"),
 (4046,"kif kan9oulou, lklyan_dima_3endou_l7e99. || Comme| on dit,| le client a toujours raison."),
 (5884,"n9edrou nmchiw ndwiw m3a moulat lma7ell, w nchoufou ach t9der t9eddem. || Nous pouvons| aller| parler| avec| la patronne| de la boutique,| et| voir| ce qu’| elle peut| proposer."),
@@ -93,12 +93,12 @@ for r,t in [
 (3125,"ila kan nniDam 9dim w fat 3lih lwe9t, hada rah mouchkil dyal lmouwaDDafin 3endek, yak? || Si|2 le système|1 est| ancien|4,5,6,7 et dépassé,| c’est|9 -| un problème| pour|12,13 tes employés,| non ?".replace("| c’est|9 -| un problème","|8,9 c’est| un problème").replace("|12,13 tes employés","|13 tes |12employés").replace("| non ?","|14 non ?")),
 (5242,"kan5dem moudir mechrou3 f charika kbira. || Je travaille| comme chef| de projet| dans|5 une grande|4 entreprise."),
 (209,"yallah nne99zou w n7taflou b rrbe7 dyalna. || Allons,| sautons| et| fêtons| -|6 notre |5victoire !".replace("| -|6 notre |5victoire","|4,6 notre |5victoire")),
-(4614,"katgoul belli l5adamat dyalha fabor, walakin ma_mt2ekkedch chnou kat9Sed. || Elle dit| que|3 ses |2services| sont gratuits,| mais| je ne suis pas sûr de| ce qu’| elle veut dire."),
-(5033,"kay3jebni mnin kay3Tiwna makla fabor. || J’aime| quand| ils nous donnent|4 gratuitement|3 à manger."),
-(230,"kanet 3endna forSa koun Te7na f lb7er. ||0,1 Nous avions| une chance| si| nous étions tombés| dans| la mer."),
-(585,"lmouhimm, 5ellina n3Tiwha forSa b3da! || Bon,|1,2 donnons-lui| une chance,| au moins !"),
-(9634,"ma_kayna 7tta forSa. || Il n’y a| aucune| chance."),
-(4537,"wach l9iti chi forSa bach tewSel lTemma? || Est-ce que| tu as trouvé| une| occasion| d’| aller| là-bas ?"),
+(4614,"katgoul belli l5adamat dyalha fabour, walakin ma_mt2ekkedch chnou kat9Sed. || Elle dit| que|3 ses |2services| sont gratuits,| mais| je ne suis pas sûr de| ce qu’| elle veut dire."),
+(5033,"kay3jebni mnin kay3Tiwna makla fabour. || J’aime| quand| ils nous donnent|4 gratuitement|3 à manger."),
+(230,"kanet 3endna fourSa koun Te7na f lb7er. ||0,1 Nous avions| une chance| si| nous étions tombés| dans| la mer."),
+(585,"lmouhimm, 5ellina n3Tiwha fourSa b3da! || Bon,|1,2 donnons-lui| une chance,| au moins !"),
+(9634,"ma_kayna 7tta fourSa. || Il n’y a| aucune| chance."),
+(4537,"wach l9iti chi fourSa bach tewSel lTemma? || Est-ce que| tu as trouvé| une| occasion| d’| aller| là-bas ?"),
 (9454,"5da 9erD. || Il a pris| un emprunt."),
 (7684,"3endi lkridi bezzaf. || J’ai|2 beaucoup de|1 dettes."),
 (2655,"hadchi y9der yenje7. nnas lkbar kaykounou 5ayfin bezzaf. || Ça| peut| marcher.|4 Les personnes âgées|3 -|5 ont|7 très|6 peur.".replace("|4 Les personnes âgées|3 -|5 ont","|3,4 Les personnes âgées|5 ont")),
@@ -115,5 +115,5 @@ for r,t in [
 (11031,"kidayer lmentouj had l3am? || Comment est| la récolte| cette| année ?"),
 (3638,"hadi 5edma fchkel. || C’est|2 un drôle de|1 travail."),
 (1436,"3endek bezzaf dyal l2afkar lyoum! || Tu as|1,2 beaucoup d’| idées| aujourd’hui !"),
-(3582,"5elleS kter? || Payer| plus ?"),
+(4489,"ma_3endekch fourSa bach ta5oud kridi men chi mou2assasa 5ayriya? || N’as-tu pas| une chance| de| prendre| un crédit| auprès d’| une| fondation| caritative ?"),
 ]: ec(r,t)

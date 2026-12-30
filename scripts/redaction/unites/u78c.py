@@ -90,7 +90,7 @@ u.texte("Dix minutes chaque matin",[
  "nnhar llewwel b9a saket. galt lih: « ma_5aSSekch thDer daba. » ||1 Le premier|0 jour,|2 il est resté| silencieux.| Elle| lui a dit :|6 « Tu n’es pas obligé de|7 parler|8 maintenant. »".replace("| Elle| lui a dit :","|4,5 Elle lui a dit :"),
  "chwiya b chwiya, bda kay3ebber 3la lmacha3ir dyalou. ||0,1,2 Petit à petit,|3 il a commencé| à exprimer|5 -|7 ses |6émotions.".replace("|5 -|7 ses |6émotions","|5,7 ses |6émotions"),
  "koul SSba7, kaytmechcha 3echra dyal d9aye9, bla tilifoun. || Chaque| matin,| il marche| dix|4,5 minutes,| sans| téléphone.",
- "f l5edma, gal l lmoudir: « f llil, ma_ghadich njaweb. » w lmoudir tfehhem! || Au| travail,| il a dit| au| directeur :| « La| nuit,| je ne répondrai pas. »| Et| le directeur| a compris !",
+ "f l5edma, gal l lmoudir: « f llil, ma_ghadich njaweb. » w lmoudir tfehhem! || Au| travail,| il a dit| au| directeur :| « La| nuit,|7,8 je ne répondrai pas. »| Et| le directeur| a compris !",
  "daba kayn3es mezyan, w nnebta dyalou wellat Twila: kayhDer m3aha koul SSba7! || Maintenant,| il dort| bien,| et|5 sa |4plante| est devenue| grande :| il parle| avec elle| chaque| matin !"],[
  ("Que s’est-il passé le premier jour ?",["Il a beaucoup parlé","Il est parti","Il est resté silencieux"],2,"nnhar llewwel b9a saket."),
  ("Que fait Mehdi chaque matin ?",["Il marche dix minutes","Il appelle son directeur","Il boit trois cafés"],0,"koul SSba7, kaytmechcha 3echra dyal d9aye9, bla tilifoun."),

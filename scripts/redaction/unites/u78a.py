@@ -2,11 +2,12 @@ from comp import *
 u=Unite('b2-78-sante-mentale',('b2-78',)); u.theme='sante'
 N=u.nom
 u.defs('''
+ma_mchit ; ما مشيت ; verbe ; a1-05-mcha ; - ; que je ne suis pas allé
 mstressi ; مستريسي ; adjectif ; mstressi ; - ; stressé
 mstressya ; مستريسية ; adjectif ; mstressi ; - ; stressée
 mstressyin ; مستريسيين ; adjectif ; mstressi ; - ; stressés
-ttwettor ; التوتّر ; nom ; twettor ; - ; la tension, la nervosité
-twettor ; توتّر ; nom ; twettor ; - ; une tension, une nervosité
+ttawattour ; التوتّر ; nom ; tawattour ; - ; la tension, la nervosité
+tawattour ; توتّر ; nom ; tawattour ; - ; une tension, une nervosité
 a3Sabi ; أعصابي ; nom ; a3sab ; a3Sab.أعصاب.r+i.ي.o ; mes nerfs
 a3Sab ; أعصاب ; nom ; a3sab ; - ; les nerfs
 l2a3Sab ; الأعصاب ; nom ; a3sab ; - ; les nerfs
@@ -92,7 +93,7 @@ lfeysbouk ; الفايسبوك ; nom ; b1-47-fisbouk ; - ; Facebook
 m9ell9ek ; مقلّقك ; adjectif ; a2-21-m9elle9 ; m9ell9.مقلّق.r+ek.ك.o ; qui te pèse
 rroumatizm ; الروماتيزم ; nom ; - ; - ; les rhumatismes
 t3alji ; تعالجي ; verbe ; - ; - ; te soigner, à une femme
-annaha ; أنّها ; connecteur ; - ; ann.أنّ.r+ha.ها.o ; qu’elle
+annaha ; أنّها ; connecteur ; - ; anna.أنّ.r+ha.ها.o ; qu’elle
 kay7essou ; كيحسّو ; verbe ; a2-23-7ess ; kay7ess.كيحسّ.r+ou.و.s ; ils ressentent
 hDerti ; هضرتي ; verbe ; a1-01-hder ; hDer.هضر.r+ti.تي.s ; tu as parlé
 heddentini ; هدّنتيني ; verbe ; - ; heddenti.هدّنتي.r+ni.ني.o ; tu m’as calmé

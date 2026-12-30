@@ -2,6 +2,7 @@ from comp import *
 u=Unite('b2-77-entreprendre',('b2-77',)); u.theme='affaires'
 N=u.nom
 u.defs('''
+5ayriya ; خيرية ; adjectif ; - ; - ; caritative, de charité
 laglas ; لاڭلاص ; nom ; laglas ; - ; la glace, les glaces
 klyan ; كليان ; nom ; klyan ; - ; un client
 lklyan ; الكليان ; nom ; klyan ; - ; le client, les clients
@@ -35,7 +36,7 @@ lmouwaDDafin ; الموظّفين ; nom ; mouwaddaf ; - ; les employés
 5idma ; خدمة ; nom ; 5idma ; - ; un service
 5adamat ; خدمات ; nom ; 5idma ; - ; des services
 l5adamat ; الخدمات ; nom ; 5idma ; - ; les services
-fabor ; فابور ; adverbe ; fabor ; - ; gratuit, gratuitement
+fabour ; فابور ; adverbe ; fabour ; - ; gratuit, gratuitement
 mentouj ; منتوج ; nom ; mentouj ; - ; un produit
 lmentouj ; المنتوج ; nom ; mentouj ; - ; le produit
 lmentoujat ; المنتوجات ; nom ; mentouj ; - ; les produits
@@ -44,8 +45,8 @@ lmounafasa ; المنافسة ; nom ; mounafasa ; - ; la concurrence
 moustatmir ; مستتمر ; nom ; moustatmir ; - ; un investisseur
 lmoustatmir ; المستتمر ; nom ; moustatmir ; - ; l’investisseur
 moustatmira ; مستتمرة ; nom ; moustatmir ; - ; une investisseuse
-forSa ; فرصة ; nom ; forsa ; - ; une occasion, une chance
-lforSa ; الفرصة ; nom ; forsa ; - ; l’occasion
+fourSa ; فرصة ; nom ; forsa ; - ; une occasion, une chance
+lfourSa ; الفرصة ; nom ; forsa ; - ; l’occasion
 ttijara ; التجارة ; nom ; tijara ; - ; le commerce
 tijara ; تجارة ; nom ; tijara ; - ; le commerce
 mou2assasa ; مؤسسة ; nom ; mou2assasa ; - ; un établissement, une institution

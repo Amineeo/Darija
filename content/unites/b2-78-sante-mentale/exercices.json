@@ -1,0 +1,7442 @@
+[
+  {
+    "id": "b2-78-l1-ex1",
+    "type": "qcm",
+    "consigne": "Choisir la bonne traduction",
+    "explication": "9bel : avant ; ljtima3 : la réunion.",
+    "cibles": [
+      {
+        "sorte": "mot",
+        "id": "b2-78-mstressi"
+      }
+    ],
+    "erreur_visee": "vocabulaire",
+    "source": {
+      "type": "modele",
+      "ref": null
+    },
+    "doute": null,
+    "review_status": "a_relire",
+    "phrase": {
+      "arabe": "كان مستريسي قبل الاجتماع.",
+      "latin": "kan mstressi 9bel ljtima3.",
+      "francais": "Il était stressé avant la réunion.",
+      "audio": null,
+      "segments": [
+        {
+          "arabe": "كان",
+          "latin": "kan",
+          "mot_id": "a1-02-kan",
+          "nature": "verbe",
+          "parties": [
+            {
+              "arabe": "كان",
+              "latin": "kan",
+              "role": "radical"
+            }
+          ],
+          "glose": "il était",
+          "francais_indices": [
+            0,
+            1,
+            2
+          ]
+        },
+        {
+          "arabe": "مستريسي",
+          "latin": "mstressi",
+          "mot_id": "b2-78-mstressi",
+          "nature": "adjectif",
+          "glose": "stressé",
+          "francais_indices": [
+            0,
+            1,
+            2
+          ]
+        },
+        {
+          "arabe": "قبل",
+          "latin": "9bel",
+          "mot_id": "a1-12-9bel",
+          "nature": "preposition",
+          "glose": "avant",
+          "francais_indices": [
+            3
+          ]
+        },
+        {
+          "arabe": "الاجتماع",
+          "latin": "ljtima3",
+          "mot_id": "a2-28-jtima3",
+          "nature": "nom",
+          "parties": [
+            {
+              "arabe": "ال",
+              "latin": "l",
+              "nature": "article",
+              "role": "article"
+            },
+            {
+              "arabe": "اجتماع",
+              "latin": "jtima3",
+              "role": "radical"
+            }
+          ],
+          "glose": "la réunion",
+          "francais_indices": [
+            4,
+            5
+          ]
+        }
+      ]
+    },
+    "choix": [
+      "Il était stressé avant la réunion.",
+      "Il était absent à la réunion.",
+      "Il est parti avant la réunion."
+    ],
+    "bonne": 0
+  },
+  {
+    "id": "b2-78-l1-ex2",
+    "type": "trou",
+    "consigne": "Compléter : la routine",
+    "explication": "Lundi, mardi, mercredi, et on recommence.",
+    "cibles": [
+      {
+        "sorte": "mot",
+        "id": "b2-78-routin"
+      }
+    ],
+    "erreur_visee": "vocabulaire",
+    "source": {
+      "type": "modele",
+      "ref": null
+    },
+    "doute": null,
+    "review_status": "a_relire",
+    "phrase": {
+      "arabe": "هادي غير الروتين.",
+      "latin": "hadi ghir rroutin.",
+      "francais": "Ce n’est que la routine.",
+      "audio": null,
+      "segments": [
+        {
+          "arabe": "هادي",
+          "latin": "hadi",
+          "mot_id": "a1-02-hadi",
+          "nature": "pronom",
+          "glose": "celle-ci, c’est",
+          "francais_indices": [
+            0,
+            1,
+            2
+          ]
+        },
+        {
+          "arabe": "غير",
+          "latin": "ghir",
+          "mot_id": "a1-04-ghir",
+          "nature": "adverbe",
+          "glose": "seulement",
+          "francais_indices": [
+            3
+          ]
+        },
+        {
+          "arabe": "الروتين",
+          "latin": "rroutin",
+          "mot_id": "b2-78-routin",
+          "nature": "nom",
+          "glose": "la routine",
+          "francais_indices": [
+            4,
+            5
+          ]
+        }
+      ]
+    },
+    "segment": 2,
+    "distracteurs": [
+      {
+        "arabe": "التوتّر",
+        "latin": "ttawattour"
+      },
+      {
+        "arabe": "الأعصاب",
+        "latin": "l2a3Sab"
+      }
+    ]
+  },
+  {
+    "id": "b2-78-l1-ex3",
+    "type": "transformation",
+    "consigne": "Même phrase, à une femme",
+    "explication": "3lik ne bouge pas, l’adjectif s’accorde.",
+    "cibles": [
+      {
+        "sorte": "notion",
+        "id": "notion-remarquer-tact"
+      }
+    ],
+    "erreur_visee": "accord",
+    "source": {
+      "type": "modele",
+      "ref": null
+    },
+    "doute": null,
+    "review_status": "a_relire",
+    "depart": {
+      "arabe": "باين عليك عيّان شوية.",
+      "latin": "bayn 3lik 3eyyan chwiya.",
+      "francais": "Tu as l’air un peu fatigué.",
+      "audio": null,
+      "segments": [
+        {
+          "arabe": "باين",
+          "latin": "bayn",
+          "mot_id": "b1-51-bayn",
+          "nature": "adjectif",
+          "glose": "visible",
+          "francais_indices": [
+            0,
+            1,
+            2,
+            3
+          ]
+        },
+        {
+          "arabe": "عليك",
+          "latin": "3lik",
+          "mot_id": "a1-05-3la",
+          "nature": "preposition",
+          "parties": [
+            {
+              "arabe": "عل",
+              "latin": "3l",
+              "nature": "preposition",
+              "role": "radical"
+            },
+            {
+              "arabe": "يك",
+              "latin": "ik",
+              "nature": "pronom",
+              "role": "pronom"
+            }
+          ],
+          "glose": "sur toi ; ici : toi",
+          "francais_indices": [
+            0,
+            1,
+            2,
+            3
+          ]
+        },
+        {
+          "arabe": "عيّان",
+          "latin": "3eyyan",
+          "mot_id": "a1-09-3eyyan",
+          "nature": "adjectif",
+          "glose": "fatigué",
+          "francais_indices": [
+            6
+          ]
+        },
+        {
+          "arabe": "شوية",
+          "latin": "chwiya",
+          "mot_id": "a1-01-chwiya",
+          "nature": "adverbe",
+          "glose": "un peu",
+          "francais_indices": [
+            4,
+            5
+          ]
+        }
+      ]
+    },
+    "reponses": [
+      {
+        "arabe": "باين عليك عيّانة شوية.",
+        "latin": "bayn 3lik 3eyyana chwiya.",
+        "francais": "Tu as l’air un peu fatiguée.",
+        "audio": null,
+        "segments": [
+          {
+            "arabe": "باين",
+            "latin": "bayn",
+            "mot_id": "b1-51-bayn",
+            "nature": "adjectif",
+            "glose": "visible",
+            "francais_indices": [
+              0,
+              1,
+              2,
+              3
+            ]
+          },
+          {
+            "arabe": "عليك",
+            "latin": "3lik",
+            "mot_id": "a1-05-3la",
+            "nature": "preposition",
+            "parties": [
+              {
+                "arabe": "عل",
+                "latin": "3l",
+                "nature": "preposition",
+                "role": "radical"
+              },
+              {
+                "arabe": "يك",
+                "latin": "ik",
+                "nature": "pronom",
+                "role": "pronom"
+              }
+            ],
+            "glose": "sur toi ; ici : toi",
+            "francais_indices": [
+              0,
+              1,
+              2,
+              3
+            ]
+          },
+          {
+            "arabe": "عيّانة",
+            "latin": "3eyyana",
+            "mot_id": "a1-09-3eyyan",
+            "nature": "adjectif",
+            "parties": [
+              {
+                "arabe": "عيّان",
+                "latin": "3eyyan",
+                "role": "radical"
+              },
+              {
+                "arabe": "ة",
+                "latin": "a",
+                "role": "suffixe"
+              }
+            ],
+            "glose": "fatiguée",
+            "francais_indices": [
+              6
+            ]
+          },
+          {
+            "arabe": "شوية",
+            "latin": "chwiya",
+            "mot_id": "a1-01-chwiya",
+            "nature": "adverbe",
+            "glose": "un peu",
+            "francais_indices": [
+              4,
+              5
+            ]
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "b2-78-l1-ex4",
+    "type": "ordre",
+    "consigne": "Remettre les mots dans l’ordre",
+    "explication": "bayn 3lik, l’adjectif, puis le moment.",
+    "cibles": [
+      {
+        "sorte": "notion",
+        "id": "notion-remarquer-tact"
+      }
+    ],
+    "erreur_visee": "ordre",
+    "source": {
+      "type": "modele",
+      "ref": null
+    },
+    "doute": null,
+    "review_status": "a_relire",
+    "phrase": {
+      "arabe": "باين عليك عيّان هاد الأيّام.",
+      "latin": "bayn 3lik 3eyyan had l2iyyam.",
+      "francais": "Tu as l’air fatigué ces jours-ci.",
+      "audio": null,
+      "segments": [
+        {
+          "arabe": "باين",
+          "latin": "bayn",
+          "mot_id": "b1-51-bayn",
+          "nature": "adjectif",
+          "glose": "visible",
+          "francais_indices": [
+            0,
+            1,
+            2,
+            3
+          ]
+        },
+        {
+          "arabe": "عليك",
+          "latin": "3lik",
+          "mot_id": "a1-05-3la",
+          "nature": "preposition",
+          "parties": [
+            {
+              "arabe": "عل",
+              "latin": "3l",
+              "nature": "preposition",
+              "role": "radical"
+            },
+            {
+              "arabe": "يك",
+              "latin": "ik",
+              "nature": "pronom",
+              "role": "pronom"
+            }
+          ],
+          "glose": "sur toi ; ici : toi",
+          "francais_indices": [
+            0,
+            1,
+            2,
+            3
+          ]
+        },
+        {
+          "arabe": "عيّان",
+          "latin": "3eyyan",
+          "mot_id": "a1-09-3eyyan",
+          "nature": "adjectif",
+          "glose": "fatigué",
+          "francais_indices": [
+            4
+          ]
+        },
+        {
+          "arabe": "هاد الأيّام",
+          "latin": "had l2iyyam",
+          "mot_id": null,
+          "nature": "expression",
+          "glose": "ces jours-ci",
+          "francais_indices": [
+            5,
+            6
+          ]
+        }
+      ]
+    },
+    "autres_ordres": [
+      [
+        3,
+        0,
+        1,
+        2
+      ]
+    ]
+  },
+  {
+    "id": "b2-78-l1-ex5",
+    "type": "association",
+    "consigne": "Relier chaque mot à son sens",
+    "explication": "Ce qui se voit, et ce qui se tait.",
+    "cibles": [
+      {
+        "sorte": "mot",
+        "id": "b2-78-mstressi"
+      },
+      {
+        "sorte": "mot",
+        "id": "b2-78-tawattour"
+      },
+      {
+        "sorte": "mot",
+        "id": "b2-78-a3sab"
+      },
+      {
+        "sorte": "mot",
+        "id": "b2-78-routin"
+      },
+      {
+        "sorte": "mot",
+        "id": "a1-09-3eyyan"
+      }
+    ],
+    "erreur_visee": "vocabulaire",
+    "source": {
+      "type": "modele",
+      "ref": null
+    },
+    "doute": null,
+    "review_status": "a_relire",
+    "paires": [
+      {
+        "mot_id": "b2-78-mstressi",
+        "francais": "stressé"
+      },
+      {
+        "mot_id": "b2-78-tawattour",
+        "francais": "tension"
+      },
+      {
+        "mot_id": "b2-78-a3sab",
+        "francais": "nerfs"
+      },
+      {
+        "mot_id": "b2-78-routin",
+        "francais": "routine"
+      },
+      {
+        "mot_id": "a1-09-3eyyan",
+        "francais": "fatigué"
+      }
+    ]
+  },
+  {
+    "id": "b2-78-l1-ex6",
+    "type": "trou",
+    "consigne": "Compléter : la tension",
+    "explication": "Les épaules montent, les mâchoires se serrent.",
+    "cibles": [
+      {
+        "sorte": "mot",
+        "id": "b2-78-tawattour"
+      }
+    ],
+    "erreur_visee": "vocabulaire",
+    "source": {
+      "type": "modele",
+      "ref": null
+    },
+    "doute": null,
+    "review_status": "a_relire",
+    "phrase": {
+      "arabe": "كنحسّ ب شوية د التوتّر.",
+      "latin": "kan7ess b chwiya d ttawattour.",
+      "francais": "Je ressens un peu de tension.",
+      "audio": null,
+      "segments": [
+        {
+          "arabe": "كنحسّ",
+          "latin": "kan7ess",
+          "mot_id": "a2-23-7ess",
+          "nature": "verbe",
+          "parties": [
+            {
+              "arabe": "كن",
+              "latin": "kan",
+              "role": "prefixe"
+            },
+            {
+              "arabe": "حسّ",
+              "latin": "7ess",
+              "role": "radical"
+            }
+          ],
+          "glose": "je sens, je me sens",
+          "francais_indices": [
+            0,
+            1
+          ]
+        },
+        {
+          "arabe": "ب",
+          "latin": "b",
+          "mot_id": null,
+          "nature": "preposition",
+          "glose": "avec, de",
+          "francais_indices": [
+            2,
+            3
+          ]
+        },
+        {
+          "arabe": "شوية",
+          "latin": "chwiya",
+          "mot_id": "a1-01-chwiya",
+          "nature": "adverbe",
+          "glose": "un peu",
+          "francais_indices": [
+            2,
+            3
+          ]
+        },
+        {
+          "arabe": "د",
+          "latin": "d",
+          "mot_id": "a1-02-dyal",
+          "nature": "preposition",
+          "glose": "de : forme courte de dyal",
+          "francais_indices": [
+            4
+          ]
+        },
+        {
+          "arabe": "التوتّر",
+          "latin": "ttawattour",
+          "mot_id": "b2-78-tawattour",
+          "nature": "nom",
+          "glose": "la tension, la nervosité",
+          "francais_indices": [
+            5
+          ]
+        }
+      ]
+    },
+    "segment": 4,
+    "distracteurs": [
+      {
+        "arabe": "الروتين",
+        "latin": "rroutin"
+      },
+      {
+        "arabe": "الأعصاب",
+        "latin": "l2a3Sab"
+      }
+    ]
+  },
+  {
+    "id": "b2-78-l1-ex7",
+    "type": "trou",
+    "consigne": "Compléter : stressée",
+    "explication": "À une femme : -ya à la fin.",
+    "cibles": [
+      {
+        "sorte": "mot",
+        "id": "b2-78-mstressi"
+      }
+    ],
+    "erreur_visee": "accord",
+    "source": {
+      "type": "modele",
+      "ref": null
+    },
+    "doute": null,
+    "review_status": "a_relire",
+    "phrase": {
+      "arabe": "باين عليك مستريسية.",
+      "latin": "bayn 3lik mstressya.",
+      "francais": "Tu as l’air stressée.",
+      "audio": null,
+      "segments": [
+        {
+          "arabe": "باين",
+          "latin": "bayn",
+          "mot_id": "b1-51-bayn",
+          "nature": "adjectif",
+          "glose": "visible",
+          "francais_indices": [
+            0,
+            1,
+            2,
+            3
+          ]
+        },
+        {
+          "arabe": "عليك",
+          "latin": "3lik",
+          "mot_id": "a1-05-3la",
+          "nature": "preposition",
+          "parties": [
+            {
+              "arabe": "عل",
+              "latin": "3l",
+              "nature": "preposition",
+              "role": "radical"
+            },
+            {
+              "arabe": "يك",
+              "latin": "ik",
+              "nature": "pronom",
+              "role": "pronom"
+            }
+          ],
+          "glose": "sur toi ; ici : toi",
+          "francais_indices": [
+            0,
+            1,
+            2,
+            3
+          ]
+        },
+        {
+          "arabe": "مستريسية",
+          "latin": "mstressya",
+          "mot_id": "b2-78-mstressi",
+          "nature": "adjectif",
+          "glose": "stressée",
+          "francais_indices": [
+            4
+          ]
+        }
+      ]
+    },
+    "segment": 2,
+    "distracteurs": [
+      {
+        "arabe": "مستريسي",
+        "latin": "mstressi"
+      },
+      {
+        "arabe": "التوتّر",
+        "latin": "ttawattour"
+      }
+    ]
+  },
+  {
+    "id": "b2-78-l1-ex8",
+    "type": "saisie",
+    "consigne": "Écrire la phrase en darija",
+    "explication": "bayn 3lik, l’adjectif, puis chwiya.",
+    "cibles": [
+      {
+        "sorte": "notion",
+        "id": "notion-remarquer-tact"
+      }
+    ],
+    "erreur_visee": "vocabulaire",
+    "source": {
+      "type": "modele",
+      "ref": null
+    },
+    "doute": null,
+    "review_status": "a_relire",
+    "enonce": "Ta collègue bâille depuis ce matin. Dis-lui avec douceur : « Tu as l’air un peu fatiguée. » (visible : bayn)",
+    "reponses": [
+      {
+        "arabe": "باين عليك عيّانة شوية.",
+        "latin": "bayn 3lik 3eyyana chwiya.",
+        "francais": "Tu as l’air un peu fatiguée.",
+        "audio": null,
+        "segments": [
+          {
+            "arabe": "باين",
+            "latin": "bayn",
+            "mot_id": "b1-51-bayn",
+            "nature": "adjectif",
+            "glose": "visible",
+            "francais_indices": [
+              0,
+              1,
+              2,
+              3
+            ]
+          },
+          {
+            "arabe": "عليك",
+            "latin": "3lik",
+            "mot_id": "a1-05-3la",
+            "nature": "preposition",
+            "parties": [
+              {
+                "arabe": "عل",
+                "latin": "3l",
+                "nature": "preposition",
+                "role": "radical"
+              },
+              {
+                "arabe": "يك",
+                "latin": "ik",
+                "nature": "pronom",
+                "role": "pronom"
+              }
+            ],
+            "glose": "sur toi ; ici : toi",
+            "francais_indices": [
+              0,
+              1,
+              2,
+              3
+            ]
+          },
+          {
+            "arabe": "عيّانة",
+            "latin": "3eyyana",
+            "mot_id": "a1-09-3eyyan",
+            "nature": "adjectif",
+            "parties": [
+              {
+                "arabe": "عيّان",
+                "latin": "3eyyan",
+                "role": "radical"
+              },
+              {
+                "arabe": "ة",
+                "latin": "a",
+                "role": "suffixe"
+              }
+            ],
+            "glose": "fatiguée",
+            "francais_indices": [
+              6
+            ]
+          },
+          {
+            "arabe": "شوية",
+            "latin": "chwiya",
+            "mot_id": "a1-01-chwiya",
+            "nature": "adverbe",
+            "glose": "un peu",
+            "francais_indices": [
+              4,
+              5
+            ]
+          }
+        ]
+      },
+      {
+        "arabe": "باين عليك شوية عيّانة.",
+        "latin": "bayn 3lik chwiya 3eyyana.",
+        "francais": "Tu as l’air un peu fatiguée.",
+        "audio": null,
+        "segments": [
+          {
+            "arabe": "باين",
+            "latin": "bayn",
+            "mot_id": "b1-51-bayn",
+            "nature": "adjectif",
+            "glose": "visible",
+            "francais_indices": [
+              0,
+              1,
+              2,
+              3
+            ]
+          },
+          {
+            "arabe": "عليك",
+            "latin": "3lik",
+            "mot_id": "a1-05-3la",
+            "nature": "preposition",
+            "parties": [
+              {
+                "arabe": "عل",
+                "latin": "3l",
+                "nature": "preposition",
+                "role": "radical"
+              },
+              {
+                "arabe": "يك",
+                "latin": "ik",
+                "nature": "pronom",
+                "role": "pronom"
+              }
+            ],
+            "glose": "sur toi ; ici : toi",
+            "francais_indices": [
+              0,
+              1,
+              2,
+              3
+            ]
+          },
+          {
+            "arabe": "شوية",
+            "latin": "chwiya",
+            "mot_id": "a1-01-chwiya",
+            "nature": "adverbe",
+            "glose": "un peu",
+            "francais_indices": [
+              4,
+              5
+            ]
+          },
+          {
+            "arabe": "عيّانة",
+            "latin": "3eyyana",
+            "mot_id": "a1-09-3eyyan",
+            "nature": "adjectif",
+            "parties": [
+              {
+                "arabe": "عيّان",
+                "latin": "3eyyan",
+                "role": "radical"
+              },
+              {
+                "arabe": "ة",
+                "latin": "a",
+                "role": "suffixe"
+              }
+            ],
+            "glose": "fatiguée",
+            "francais_indices": [
+              6
+            ]
+          }
+        ]
+      },
+      {
+        "arabe": "كيبان ليا عيّانة شوية.",
+        "latin": "kayban liya 3eyyana chwiya.",
+        "francais": "Il me semble un peu fatiguée.",
+        "audio": null,
+        "segments": [
+          {
+            "arabe": "كيبان ليا",
+            "latin": "kayban liya",
+            "mot_id": null,
+            "nature": "expression",
+            "glose": "il me semble",
+            "francais_indices": [
+              0,
+              1,
+              2
+            ]
+          },
+          {
+            "arabe": "عيّانة",
+            "latin": "3eyyana",
+            "mot_id": "a1-09-3eyyan",
+            "nature": "adjectif",
+            "parties": [
+              {
+                "arabe": "عيّان",
+                "latin": "3eyyan",
+                "role": "radical"
+              },
+              {
+                "arabe": "ة",
+                "latin": "a",
+                "role": "suffixe"
+              }
+            ],
+            "glose": "fatiguée",
+            "francais_indices": [
+              5
+            ]
+          },
+          {
+            "arabe": "شوية",
+            "latin": "chwiya",
+            "mot_id": "a1-01-chwiya",
+            "nature": "adverbe",
+            "glose": "un peu",
+            "francais_indices": [
+              3,
+              4
+            ]
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "b2-78-l1-ex9",
+    "type": "saisie",
+    "consigne": "Écrire la phrase en darija",
+    "explication": "hadi, ghir, puis rroutin.",
+    "cibles": [
+      {
+        "sorte": "mot",
+        "id": "b2-78-routin"
+      }
+    ],
+    "erreur_visee": "vocabulaire",
+    "source": {
+      "type": "modele",
+      "ref": null
+    },
+    "doute": null,
+    "review_status": "a_relire",
+    "enonce": "On te demande pourquoi tu soupires devant l’ascenseur. Réponds : « Ce n’est que la routine. »",
+    "reponses": [
+      {
+        "arabe": "هادي غير الروتين.",
+        "latin": "hadi ghir rroutin.",
+        "francais": "Ce n’est que la routine.",
+        "audio": null,
+        "segments": [
+          {
+            "arabe": "هادي",
+            "latin": "hadi",
+            "mot_id": "a1-02-hadi",
+            "nature": "pronom",
+            "glose": "celle-ci, c’est",
+            "francais_indices": [
+              0,
+              1,
+              2
+            ]
+          },
+          {
+            "arabe": "غير",
+            "latin": "ghir",
+            "mot_id": "a1-04-ghir",
+            "nature": "adverbe",
+            "glose": "seulement",
+            "francais_indices": [
+              3
+            ]
+          },
+          {
+            "arabe": "الروتين",
+            "latin": "rroutin",
+            "mot_id": "b2-78-routin",
+            "nature": "nom",
+            "glose": "la routine",
+            "francais_indices": [
+              4,
+              5
+            ]
+          }
+        ]
+      },
+      {
+        "arabe": "غير الروتين.",
+        "latin": "ghir rroutin.",
+        "francais": "Seulement la routine.",
+        "audio": null,
+        "segments": [
+          {
+            "arabe": "غير",
+            "latin": "ghir",
+            "mot_id": "a1-04-ghir",
+            "nature": "adverbe",
+            "glose": "seulement",
+            "francais_indices": [
+              0
+            ]
+          },
+          {
+            "arabe": "الروتين",
+            "latin": "rroutin",
+            "mot_id": "b2-78-routin",
+            "nature": "nom",
+            "glose": "la routine",
+            "francais_indices": [
+              1,
+              2
+            ]
+          }
+        ]
+      },
+      {
+        "arabe": "هادا غير الروتين.",
+        "latin": "hada ghir rroutin.",
+        "francais": "Ce n’est que la routine.",
+        "audio": null,
+        "segments": [
+          {
+            "arabe": "هادا",
+            "latin": "hada",
+            "mot_id": "a1-02-hada",
+            "nature": "pronom",
+            "glose": "celui-ci, c’est",
+            "francais_indices": [
+              0,
+              1,
+              2
+            ]
+          },
+          {
+            "arabe": "غير",
+            "latin": "ghir",
+            "mot_id": "a1-04-ghir",
+            "nature": "adverbe",
+            "glose": "seulement",
+            "francais_indices": [
+              3
+            ]
+          },
+          {
+            "arabe": "الروتين",
+            "latin": "rroutin",
+            "mot_id": "b2-78-routin",
+            "nature": "nom",
+            "glose": "la routine",
+            "francais_indices": [
+              4,
+              5
+            ]
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "b2-78-l1-ex10",
+    "type": "replique",
+    "consigne": "Choisir la bonne réponse",
+    "explication": "Ouvrir la porte, sans la forcer.",
+    "cibles": [
+      {
+        "sorte": "notion",
+        "id": "notion-remarquer-tact"
+      }
+    ],
+    "erreur_visee": "vocabulaire",
+    "source": {
+      "type": "modele",
+      "ref": null
+    },
+    "doute": null,
+    "review_status": "a_relire",
+    "contexte": "Ton ami répond « labas » à tout. Il vient de saler son café.",
+    "choix": [
+      {
+        "phrase": {
+          "arabe": "واخا ڭلتي لاباس، باين عليك عيّان.",
+          "latin": "wa5a gelti labas, bayn 3lik 3eyyan.",
+          "francais": "Même si tu dis que ça va, tu as l’air fatigué.",
+          "audio": null,
+          "segments": [
+            {
+              "arabe": "واخا",
+              "latin": "wa5a",
+              "mot_id": "a1-03-wa5a",
+              "nature": "expression",
+              "glose": "d’accord",
+              "francais_indices": [
+                0,
+                1
+              ]
+            },
+            {
+              "arabe": "ڭلتي",
+              "latin": "gelti",
+              "mot_id": "b1-38-gal",
+              "nature": "verbe",
+              "parties": [
+                {
+                  "arabe": "ڭل",
+                  "latin": "gel",
+                  "role": "radical"
+                },
+                {
+                  "arabe": "تي",
+                  "latin": "ti",
+                  "role": "suffixe"
+                }
+              ],
+              "glose": "tu as dit",
+              "francais_indices": [
+                2,
+                3
+              ]
+            },
+            {
+              "arabe": "لاباس",
+              "latin": "labas",
+              "mot_id": "a1-01-labas",
+              "nature": "expression",
+              "glose": "ça va",
+              "francais_indices": [
+                4,
+                5,
+                6
+              ]
+            },
+            {
+              "arabe": "باين",
+              "latin": "bayn",
+              "mot_id": "b1-51-bayn",
+              "nature": "adjectif",
+              "glose": "visible",
+              "francais_indices": [
+                7,
+                8,
+                9,
+                10
+              ]
+            },
+            {
+              "arabe": "عليك",
+              "latin": "3lik",
+              "mot_id": "a1-05-3la",
+              "nature": "preposition",
+              "parties": [
+                {
+                  "arabe": "عل",
+                  "latin": "3l",
+                  "nature": "preposition",
+                  "role": "radical"
+                },
+                {
+                  "arabe": "يك",
+                  "latin": "ik",
+                  "nature": "pronom",
+                  "role": "pronom"
+                }
+              ],
+              "glose": "sur toi ; ici : toi",
+              "francais_indices": [
+                7,
+                8,
+                9,
+                10
+              ]
+            },
+            {
+              "arabe": "عيّان",
+              "latin": "3eyyan",
+              "mot_id": "a1-09-3eyyan",
+              "nature": "adjectif",
+              "glose": "fatigué",
+              "francais_indices": [
+                11
+              ]
+            }
+          ]
+        },
+        "correcte": true,
+        "explication": "Oui. Doucement. Et propose-lui un autre café."
+      },
+      {
+        "phrase": {
+          "arabe": "المدير كيغوّت.",
+          "latin": "lmoudir kayghewwet.",
+          "francais": "Le directeur crie.",
+          "audio": null,
+          "segments": [
+            {
+              "arabe": "المدير",
+              "latin": "lmoudir",
+              "mot_id": "a2-28-moudir",
+              "nature": "nom",
+              "parties": [
+                {
+                  "arabe": "ال",
+                  "latin": "l",
+                  "role": "article"
+                },
+                {
+                  "arabe": "مدير",
+                  "latin": "moudir",
+                  "role": "radical"
+                }
+              ],
+              "glose": "le directeur",
+              "francais_indices": [
+                0,
+                1
+              ]
+            },
+            {
+              "arabe": "كيغوّت",
+              "latin": "kayghewwet",
+              "mot_id": "b1-38-kanghewwet",
+              "nature": "verbe",
+              "parties": [
+                {
+                  "arabe": "كي",
+                  "latin": "kay",
+                  "role": "prefixe"
+                },
+                {
+                  "arabe": "غوّت",
+                  "latin": "ghewwet",
+                  "role": "radical"
+                }
+              ],
+              "glose": "il crie",
+              "francais_indices": [
+                2
+              ]
+            }
+          ]
+        },
+        "correcte": false,
+        "explication": "Raison de plus pour parler plus bas."
+      },
+      {
+        "phrase": {
+          "arabe": "نسا عليك!",
+          "latin": "nsa 3lik!",
+          "francais": "Laisse tomber !",
+          "audio": null,
+          "segments": [
+            {
+              "arabe": "نسا عليك",
+              "latin": "nsa 3lik",
+              "mot_id": "b2-78-nsa-3lik",
+              "nature": "expression",
+              "glose": "oublie, laisse tomber",
+              "francais_indices": [
+                0,
+                1
+              ]
+            }
+          ]
+        },
+        "correcte": false,
+        "explication": "Il a justement besoin que quelqu’un ne laisse pas tomber."
+      }
+    ]
+  },
+  {
+    "id": "b2-78-l1-ex11",
+    "type": "saisie",
+    "consigne": "Répondre en darija",
+    "explication": "chwiya mstressi, ou mstressya.",
+    "cibles": [
+      {
+        "sorte": "mot",
+        "id": "b2-78-mstressi"
+      }
+    ],
+    "erreur_visee": "vocabulaire",
+    "source": {
+      "type": "modele",
+      "ref": null
+    },
+    "doute": null,
+    "review_status": "a_relire",
+    "enonce": "Une amie te demande : « wach koulchi mezyan? » Réponds franchement : « Je suis un peu stressé. » (au féminin : mstressya)",
+    "reponses": [
+      {
+        "arabe": "أنا مستريسي شوية.",
+        "latin": "ana mstressi chwiya.",
+        "francais": "Je suis un peu stressé.",
+        "audio": null,
+        "segments": [
+          {
+            "arabe": "أنا",
+            "latin": "ana",
+            "mot_id": "a1-01-ana",
+            "nature": "pronom",
+            "glose": "moi, je",
+            "francais_indices": [
+              0,
+              1
+            ]
+          },
+          {
+            "arabe": "مستريسي",
+            "latin": "mstressi",
+            "mot_id": "b2-78-mstressi",
+            "nature": "adjectif",
+            "glose": "stressé",
+            "francais_indices": [
+              4
+            ]
+          },
+          {
+            "arabe": "شوية",
+            "latin": "chwiya",
+            "mot_id": "a1-01-chwiya",
+            "nature": "adverbe",
+            "glose": "un peu",
+            "francais_indices": [
+              2,
+              3
+            ]
+          }
+        ]
+      },
+      {
+        "arabe": "أنا شوية مستريسي.",
+        "latin": "ana chwiya mstressi.",
+        "francais": "Je suis un peu stressé.",
+        "audio": null,
+        "segments": [
+          {
+            "arabe": "أنا",
+            "latin": "ana",
+            "mot_id": "a1-01-ana",
+            "nature": "pronom",
+            "glose": "moi, je",
+            "francais_indices": [
+              0,
+              1
+            ]
+          },
+          {
+            "arabe": "شوية",
+            "latin": "chwiya",
+            "mot_id": "a1-01-chwiya",
+            "nature": "adverbe",
+            "glose": "un peu",
+            "francais_indices": [
+              2,
+              3
+            ]
+          },
+          {
+            "arabe": "مستريسي",
+            "latin": "mstressi",
+            "mot_id": "b2-78-mstressi",
+            "nature": "adjectif",
+            "glose": "stressé",
+            "francais_indices": [
+              4
+            ]
+          }
+        ]
+      },
+      {
+        "arabe": "أنا مستريسية شوية.",
+        "latin": "ana mstressya chwiya.",
+        "francais": "Je suis un peu stressée.",
+        "audio": null,
+        "segments": [
+          {
+            "arabe": "أنا",
+            "latin": "ana",
+            "mot_id": "a1-01-ana",
+            "nature": "pronom",
+            "glose": "moi, je",
+            "francais_indices": [
+              0,
+              1
+            ]
+          },
+          {
+            "arabe": "مستريسية",
+            "latin": "mstressya",
+            "mot_id": "b2-78-mstressi",
+            "nature": "adjectif",
+            "glose": "stressée",
+            "francais_indices": [
+              4
+            ]
+          },
+          {
+            "arabe": "شوية",
+            "latin": "chwiya",
+            "mot_id": "a1-01-chwiya",
+            "nature": "adverbe",
+            "glose": "un peu",
+            "francais_indices": [
+              2,
+              3
+            ]
+          }
+        ]
+      },
+      {
+        "arabe": "أنا شوية مستريسية.",
+        "latin": "ana chwiya mstressya.",
+        "francais": "Je suis un peu stressée.",
+        "audio": null,
+        "segments": [
+          {
+            "arabe": "أنا",
+            "latin": "ana",
+            "mot_id": "a1-01-ana",
+            "nature": "pronom",
+            "glose": "moi, je",
+            "francais_indices": [
+              0,
+              1
+            ]
+          },
+          {
+            "arabe": "شوية",
+            "latin": "chwiya",
+            "mot_id": "a1-01-chwiya",
+            "nature": "adverbe",
+            "glose": "un peu",
+            "francais_indices": [
+              2,
+              3
+            ]
+          },
+          {
+            "arabe": "مستريسية",
+            "latin": "mstressya",
+            "mot_id": "b2-78-mstressi",
+            "nature": "adjectif",
+            "glose": "stressée",
+            "francais_indices": [
+              4
+            ]
+          }
+        ]
+      },
+      {
+        "arabe": "مستريسي شوية.",
+        "latin": "mstressi chwiya.",
+        "francais": "Un peu stressé.",
+        "audio": null,
+        "segments": [
+          {
+            "arabe": "مستريسي",
+            "latin": "mstressi",
+            "mot_id": "b2-78-mstressi",
+            "nature": "adjectif",
+            "glose": "stressé",
+            "francais_indices": [
+              2
+            ]
+          },
+          {
+            "arabe": "شوية",
+            "latin": "chwiya",
+            "mot_id": "a1-01-chwiya",
+            "nature": "adverbe",
+            "glose": "un peu",
+            "francais_indices": [
+              0,
+              1
+            ]
+          }
+        ]
+      },
+      {
+        "arabe": "مستريسية شوية.",
+        "latin": "mstressya chwiya.",
+        "francais": "Un peu stressée.",
+        "audio": null,
+        "segments": [
+          {
+            "arabe": "مستريسية",
+            "latin": "mstressya",
+            "mot_id": "b2-78-mstressi",
+            "nature": "adjectif",
+            "glose": "stressée",
+            "francais_indices": [
+              2
+            ]
+          },
+          {
+            "arabe": "شوية",
+            "latin": "chwiya",
+            "mot_id": "a1-01-chwiya",
+            "nature": "adverbe",
+            "glose": "un peu",
+            "francais_indices": [
+              0,
+              1
+            ]
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "b2-78-l2-ex1",
+    "type": "qcm",
+    "consigne": "Choisir la bonne traduction",
+    "explication": "nn3es : dormir.",
+    "cibles": [
+      {
+        "sorte": "mot",
+        "id": "b2-78-ma-b9itch-9ader"
+      }
+    ],
+    "erreur_visee": "vocabulaire",
+    "source": {
+      "type": "modele",
+      "ref": null
+    },
+    "doute": null,
+    "review_status": "a_relire",
+    "phrase": {
+      "arabe": "ما بقيتش قادر ننعس.",
+      "latin": "ma b9itch 9ader nn3es.",
+      "francais": "Je n’arrive plus à dormir.",
+      "audio": null,
+      "segments": [
+        {
+          "arabe": "ما بقيتش قادر",
+          "latin": "ma b9itch 9ader",
+          "mot_id": "b2-78-ma-b9itch-9ader",
+          "nature": "expression",
+          "glose": "je n’arrive plus à ; je n’en peux plus",
+          "francais_indices": [
+            0,
+            1,
+            2,
+            3,
+            4
+          ]
+        },
+        {
+          "arabe": "ننعس",
+          "latin": "nn3es",
+          "mot_id": "a1-09-n3es",
+          "nature": "verbe",
+          "parties": [
+            {
+              "arabe": "ن",
+              "latin": "n",
+              "role": "prefixe"
+            },
+            {
+              "arabe": "نعس",
+              "latin": "n3es",
+              "role": "radical"
+            }
+          ],
+          "glose": "dormir, avec « je »",
+          "francais_indices": [
+            5
+          ]
+        }
+      ]
+    },
+    "choix": [
+      "Je ne veux pas dormir.",
+      "Je n’arrive plus à dormir.",
+      "J’ai bien dormi."
+    ],
+    "bonne": 1
+  },
+  {
+    "id": "b2-78-l2-ex2",
+    "type": "trou",
+    "consigne": "Compléter : épuisant",
+    "explication": "De la même famille que 3eyyan.",
+    "cibles": [
+      {
+        "sorte": "mot",
+        "id": "b2-78-kay3eyyi"
+      }
+    ],
+    "erreur_visee": "vocabulaire",
+    "source": {
+      "type": "modele",
+      "ref": null
+    },
+    "doute": null,
+    "review_status": "a_relire",
+    "phrase": {
+      "arabe": "هادشي كيعيّي!",
+      "latin": "hadchi kay3eyyi!",
+      "francais": "Tout ça est épuisant !",
+      "audio": null,
+      "segments": [
+        {
+          "arabe": "هادشي",
+          "latin": "hadchi",
+          "mot_id": "a1-04-hadchi",
+          "nature": "pronom",
+          "glose": "ça, tout ça",
+          "francais_indices": [
+            0,
+            1
+          ]
+        },
+        {
+          "arabe": "كيعيّي",
+          "latin": "kay3eyyi",
+          "mot_id": "b2-78-kay3eyyi",
+          "nature": "adjectif",
+          "glose": "fatigant, épuisant",
+          "francais_indices": [
+            2,
+            3
+          ]
+        }
+      ]
+    },
+    "segment": 1,
+    "distracteurs": [
+      {
+        "arabe": "مكالمي",
+        "latin": "mkalmi"
+      },
+      {
+        "arabe": "الحزن",
+        "latin": "l7ouzn"
+      }
+    ]
+  },
+  {
+    "id": "b2-78-l2-ex3",
+    "type": "transformation",
+    "consigne": "Même phrase, pour « je ne… plus »",
+    "explication": "ma b9itch, et le verbe garde ka-.",
+    "cibles": [
+      {
+        "sorte": "notion",
+        "id": "notion-ne-plus-arriver"
+      }
+    ],
+    "erreur_visee": "temps",
+    "source": {
+      "type": "modele",
+      "ref": null
+    },
+    "doute": null,
+    "review_status": "a_relire",
+    "depart": {
+      "arabe": "كننعس مزيان.",
+      "latin": "kann3es mezyan.",
+      "francais": "Je dors bien.",
+      "audio": null,
+      "segments": [
+        {
+          "arabe": "كننعس",
+          "latin": "kann3es",
+          "mot_id": "a1-09-n3es",
+          "nature": "verbe",
+          "parties": [
+            {
+              "arabe": "كن",
+              "latin": "kan",
+              "role": "prefixe"
+            },
+            {
+              "arabe": "نعس",
+              "latin": "n3es",
+              "role": "radical"
+            }
+          ],
+          "glose": "je dors",
+          "francais_indices": [
+            0,
+            1
+          ]
+        },
+        {
+          "arabe": "مزيان",
+          "latin": "mezyan",
+          "mot_id": "a1-01-mezyan",
+          "nature": "adverbe",
+          "glose": "bien",
+          "francais_indices": [
+            2
+          ]
+        }
+      ]
+    },
+    "reponses": [
+      {
+        "arabe": "ما بقيتش كننعس مزيان.",
+        "latin": "ma b9itch kann3es mezyan.",
+        "francais": "Je ne dors plus bien.",
+        "audio": null,
+        "segments": [
+          {
+            "arabe": "ما بقيتش",
+            "latin": "ma b9itch",
+            "mot_id": "a2-36-ma-b9itch",
+            "nature": "verbe",
+            "glose": "je ne… plus",
+            "francais_indices": [
+              0,
+              1,
+              2,
+              3
+            ]
+          },
+          {
+            "arabe": "كننعس",
+            "latin": "kann3es",
+            "mot_id": "a1-09-n3es",
+            "nature": "verbe",
+            "parties": [
+              {
+                "arabe": "كن",
+                "latin": "kan",
+                "role": "prefixe"
+              },
+              {
+                "arabe": "نعس",
+                "latin": "n3es",
+                "role": "radical"
+              }
+            ],
+            "glose": "je dors",
+            "francais_indices": [
+              0,
+              1,
+              2,
+              3
+            ]
+          },
+          {
+            "arabe": "مزيان",
+            "latin": "mezyan",
+            "mot_id": "a1-01-mezyan",
+            "nature": "adverbe",
+            "glose": "bien",
+            "francais_indices": [
+              4
+            ]
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "b2-78-l2-ex4",
+    "type": "ordre",
+    "consigne": "Remettre les mots dans l’ordre",
+    "explication": "ma b9ach, le verbe, puis 3la.",
+    "cibles": [
+      {
+        "sorte": "notion",
+        "id": "notion-ne-plus-arriver"
+      }
+    ],
+    "erreur_visee": "ordre",
+    "source": {
+      "type": "modele",
+      "ref": null
+    },
+    "doute": null,
+    "review_status": "a_relire",
+    "phrase": {
+      "arabe": "ما بقاش كيجاوب على التيليفون.",
+      "latin": "ma b9ach kayjaweb 3la ttilifoun.",
+      "francais": "Il ne répond plus au téléphone.",
+      "audio": null,
+      "segments": [
+        {
+          "arabe": "ما بقاش",
+          "latin": "ma b9ach",
+          "mot_id": "b1-40-b9a",
+          "nature": "verbe",
+          "glose": "il ne reste plus",
+          "francais_indices": [
+            0,
+            1,
+            2,
+            3
+          ]
+        },
+        {
+          "arabe": "كيجاوب",
+          "latin": "kayjaweb",
+          "mot_id": "b1-44-jaweb",
+          "nature": "verbe",
+          "parties": [
+            {
+              "arabe": "كي",
+              "latin": "kay",
+              "role": "prefixe"
+            },
+            {
+              "arabe": "جاوب",
+              "latin": "jaweb",
+              "role": "radical"
+            }
+          ],
+          "glose": "il répond",
+          "francais_indices": [
+            0,
+            1,
+            2,
+            3
+          ]
+        },
+        {
+          "arabe": "على",
+          "latin": "3la",
+          "mot_id": "a1-05-3la",
+          "nature": "preposition",
+          "glose": "sur, à",
+          "francais_indices": [
+            4
+          ]
+        },
+        {
+          "arabe": "التيليفون",
+          "latin": "ttilifoun",
+          "mot_id": "a1-14-tilifoun",
+          "nature": "nom",
+          "parties": [
+            {
+              "arabe": "ال",
+              "latin": "t",
+              "role": "article"
+            },
+            {
+              "arabe": "تيليفون",
+              "latin": "tilifoun",
+              "role": "radical"
+            }
+          ],
+          "glose": "le téléphone",
+          "francais_indices": [
+            5
+          ]
+        }
+      ]
+    },
+    "autres_ordres": []
+  },
+  {
+    "id": "b2-78-l2-ex5",
+    "type": "association",
+    "consigne": "Relier chaque mot à son sens",
+    "explication": "Du plus lourd au plus léger.",
+    "cibles": [
+      {
+        "sorte": "mot",
+        "id": "b2-78-ma-b9itch-9ader"
+      },
+      {
+        "sorte": "mot",
+        "id": "b2-78-kay3eyyi"
+      },
+      {
+        "sorte": "mot",
+        "id": "b2-78-7ouzn"
+      },
+      {
+        "sorte": "mot",
+        "id": "b2-78-kti2ab"
+      },
+      {
+        "sorte": "mot",
+        "id": "b1-51-kan9elled"
+      }
+    ],
+    "erreur_visee": "vocabulaire",
+    "source": {
+      "type": "modele",
+      "ref": null
+    },
+    "doute": null,
+    "review_status": "a_relire",
+    "paires": [
+      {
+        "mot_id": "b2-78-ma-b9itch-9ader",
+        "francais": "je n’en peux plus"
+      },
+      {
+        "mot_id": "b2-78-kay3eyyi",
+        "francais": "épuisant"
+      },
+      {
+        "mot_id": "b2-78-7ouzn",
+        "francais": "tristesse"
+      },
+      {
+        "mot_id": "b2-78-kti2ab",
+        "francais": "dépression"
+      },
+      {
+        "mot_id": "b1-51-kan9elled",
+        "francais": "j’imite"
+      }
+    ]
+  },
+  {
+    "id": "b2-78-l2-ex6",
+    "type": "trou",
+    "consigne": "Compléter : la tristesse",
+    "explication": "Le nom de ce que ressent celui qui est 7zin.",
+    "cibles": [
+      {
+        "sorte": "mot",
+        "id": "b2-78-7ouzn"
+      }
+    ],
+    "erreur_visee": "vocabulaire",
+    "source": {
+      "type": "modele",
+      "ref": null
+    },
+    "doute": null,
+    "review_status": "a_relire",
+    "phrase": {
+      "arabe": "الحزن كيدوز، ولكن شوية ب شوية.",
+      "latin": "l7ouzn kaydouz, walakin chwiya b chwiya.",
+      "francais": "La tristesse passe, mais petit à petit.",
+      "audio": null,
+      "segments": [
+        {
+          "arabe": "الحزن",
+          "latin": "l7ouzn",
+          "mot_id": "b2-78-7ouzn",
+          "nature": "nom",
+          "glose": "la tristesse",
+          "francais_indices": [
+            0,
+            1
+          ]
+        },
+        {
+          "arabe": "كيدوز",
+          "latin": "kaydouz",
+          "mot_id": "a2-22-daz",
+          "nature": "verbe",
+          "parties": [
+            {
+              "arabe": "كي",
+              "latin": "kay",
+              "role": "prefixe"
+            },
+            {
+              "arabe": "دوز",
+              "latin": "douz",
+              "role": "radical"
+            }
+          ],
+          "glose": "il passe",
+          "francais_indices": [
+            2
+          ]
+        },
+        {
+          "arabe": "ولكن",
+          "latin": "walakin",
+          "mot_id": "a1-02-walakin",
+          "nature": "connecteur",
+          "glose": "mais",
+          "francais_indices": [
+            3
+          ]
+        },
+        {
+          "arabe": "شوية",
+          "latin": "chwiya",
+          "mot_id": "a1-01-chwiya",
+          "nature": "adverbe",
+          "glose": "un peu",
+          "francais_indices": [
+            4,
+            5,
+            6
+          ]
+        },
+        {
+          "arabe": "ب",
+          "latin": "b",
+          "mot_id": null,
+          "nature": "preposition",
+          "glose": "avec, de",
+          "francais_indices": [
+            4,
+            5,
+            6
+          ]
+        },
+        {
+          "arabe": "شوية",
+          "latin": "chwiya",
+          "mot_id": "a1-01-chwiya",
+          "nature": "adverbe",
+          "glose": "un peu",
+          "francais_indices": [
+            4,
+            5,
+            6
+          ]
+        }
+      ]
+    },
+    "segment": 0,
+    "distracteurs": [
+      {
+        "arabe": "الروتين",
+        "latin": "rroutin"
+      },
+      {
+        "arabe": "الفراش",
+        "latin": "lfrach"
+      }
+    ]
+  },
+  {
+    "id": "b2-78-l2-ex7",
+    "type": "trou",
+    "consigne": "Compléter : la dépression",
+    "explication": "Une maladie, pas un défaut.",
+    "cibles": [
+      {
+        "sorte": "mot",
+        "id": "b2-78-kti2ab"
+      }
+    ],
+    "erreur_visee": "vocabulaire",
+    "source": {
+      "type": "modele",
+      "ref": null
+    },
+    "doute": null,
+    "review_status": "a_relire",
+    "phrase": {
+      "arabe": "الاكتئاب ماشي عڭز، هادا مرض.",
+      "latin": "l2ikti2ab machi 3gez, hada merD.",
+      "francais": "La dépression n’est pas de la paresse, c’est une maladie.",
+      "audio": null,
+      "segments": [
+        {
+          "arabe": "الاكتئاب",
+          "latin": "l2ikti2ab",
+          "mot_id": "b2-78-kti2ab",
+          "nature": "nom",
+          "glose": "la dépression",
+          "francais_indices": [
+            0,
+            1
+          ]
+        },
+        {
+          "arabe": "ماشي",
+          "latin": "machi",
+          "mot_id": "a1-01-machi",
+          "nature": "negation",
+          "glose": "ne… pas",
+          "francais_indices": [
+            2,
+            3,
+            4
+          ]
+        },
+        {
+          "arabe": "عڭز",
+          "latin": "3gez",
+          "mot_id": "b1-50-3gezt",
+          "nature": "nom",
+          "glose": "de la paresse",
+          "francais_indices": [
+            5,
+            6,
+            7
+          ]
+        },
+        {
+          "arabe": "هادا",
+          "latin": "hada",
+          "mot_id": "a1-02-hada",
+          "nature": "pronom",
+          "glose": "celui-ci, c’est",
+          "francais_indices": [
+            8,
+            9
+          ]
+        },
+        {
+          "arabe": "مرض",
+          "latin": "merD",
+          "mot_id": "b1-55-merd",
+          "nature": "nom",
+          "glose": "une maladie",
+          "francais_indices": [
+            10,
+            11
+          ]
+        }
+      ]
+    },
+    "segment": 0,
+    "distracteurs": [
+      {
+        "arabe": "التوتّر",
+        "latin": "ttawattour"
+      },
+      {
+        "arabe": "الحزن",
+        "latin": "l7ouzn"
+      }
+    ]
+  },
+  {
+    "id": "b2-78-l2-ex8",
+    "type": "saisie",
+    "consigne": "Écrire la phrase en darija",
+    "explication": "Au féminin : 9adra.",
+    "cibles": [
+      {
+        "sorte": "mot",
+        "id": "b2-78-ma-b9itch-9ader"
+      }
+    ],
+    "erreur_visee": "vocabulaire",
+    "source": {
+      "type": "modele",
+      "ref": null
+    },
+    "doute": null,
+    "review_status": "a_relire",
+    "enonce": "Il est quatre heures du matin, tu comptes les moutons, et ils bâillent aussi. Écris à ton ami : « Je n’arrive plus à dormir. » (au féminin : 9adra)",
+    "reponses": [
+      {
+        "arabe": "ما بقيتش قادر ننعس.",
+        "latin": "ma b9itch 9ader nn3es.",
+        "francais": "Je n’arrive plus à dormir.",
+        "audio": null,
+        "segments": [
+          {
+            "arabe": "ما بقيتش قادر",
+            "latin": "ma b9itch 9ader",
+            "mot_id": "b2-78-ma-b9itch-9ader",
+            "nature": "expression",
+            "glose": "je n’arrive plus à ; je n’en peux plus",
+            "francais_indices": [
+              0,
+              1,
+              2,
+              3,
+              4
+            ]
+          },
+          {
+            "arabe": "ننعس",
+            "latin": "nn3es",
+            "mot_id": "a1-09-n3es",
+            "nature": "verbe",
+            "parties": [
+              {
+                "arabe": "ن",
+                "latin": "n",
+                "role": "prefixe"
+              },
+              {
+                "arabe": "نعس",
+                "latin": "n3es",
+                "role": "radical"
+              }
+            ],
+            "glose": "dormir, avec « je »",
+            "francais_indices": [
+              5
+            ]
+          }
+        ]
+      },
+      {
+        "arabe": "ما بقيتش قادرة ننعس.",
+        "latin": "ma b9itch 9adra nn3es.",
+        "francais": "Je n’arrive plus à dormir.",
+        "audio": null,
+        "segments": [
+          {
+            "arabe": "ما بقيتش قادرة",
+            "latin": "ma b9itch 9adra",
+            "mot_id": "b2-78-ma-b9itch-9ader",
+            "nature": "expression",
+            "glose": "je n’arrive plus à ; je n’en peux plus, dit par une femme",
+            "francais_indices": [
+              0,
+              1,
+              2,
+              3,
+              4
+            ]
+          },
+          {
+            "arabe": "ننعس",
+            "latin": "nn3es",
+            "mot_id": "a1-09-n3es",
+            "nature": "verbe",
+            "parties": [
+              {
+                "arabe": "ن",
+                "latin": "n",
+                "role": "prefixe"
+              },
+              {
+                "arabe": "نعس",
+                "latin": "n3es",
+                "role": "radical"
+              }
+            ],
+            "glose": "dormir, avec « je »",
+            "francais_indices": [
+              5
+            ]
+          }
+        ]
+      },
+      {
+        "arabe": "ما بقيتش كننعس.",
+        "latin": "ma b9itch kann3es.",
+        "francais": "Je ne dors plus.",
+        "audio": null,
+        "segments": [
+          {
+            "arabe": "ما بقيتش",
+            "latin": "ma b9itch",
+            "mot_id": "a2-36-ma-b9itch",
+            "nature": "verbe",
+            "glose": "je ne… plus",
+            "francais_indices": [
+              0,
+              1,
+              2,
+              3
+            ]
+          },
+          {
+            "arabe": "كننعس",
+            "latin": "kann3es",
+            "mot_id": "a1-09-n3es",
+            "nature": "verbe",
+            "parties": [
+              {
+                "arabe": "كن",
+                "latin": "kan",
+                "role": "prefixe"
+              },
+              {
+                "arabe": "نعس",
+                "latin": "n3es",
+                "role": "radical"
+              }
+            ],
+            "glose": "je dors",
+            "francais_indices": [
+              0,
+              1,
+              2,
+              3
+            ]
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "b2-78-l2-ex9",
+    "type": "saisie",
+    "consigne": "Écrire la phrase en darija",
+    "explication": "hadchi, puis kay3eyyi.",
+    "cibles": [
+      {
+        "sorte": "mot",
+        "id": "b2-78-kay3eyyi"
+      }
+    ],
+    "erreur_visee": "vocabulaire",
+    "source": {
+      "type": "modele",
+      "ref": null
+    },
+    "doute": null,
+    "review_status": "a_relire",
+    "enonce": "Ton voisin t’explique ses trois emplois et ses cinq enfants. Compatis : « Tout ça est épuisant ! »",
+    "reponses": [
+      {
+        "arabe": "هادشي كيعيّي!",
+        "latin": "hadchi kay3eyyi!",
+        "francais": "Tout ça est épuisant !",
+        "audio": null,
+        "segments": [
+          {
+            "arabe": "هادشي",
+            "latin": "hadchi",
+            "mot_id": "a1-04-hadchi",
+            "nature": "pronom",
+            "glose": "ça, tout ça",
+            "francais_indices": [
+              0,
+              1
+            ]
+          },
+          {
+            "arabe": "كيعيّي",
+            "latin": "kay3eyyi",
+            "mot_id": "b2-78-kay3eyyi",
+            "nature": "adjectif",
+            "glose": "fatigant, épuisant",
+            "francais_indices": [
+              2,
+              3
+            ]
+          }
+        ]
+      },
+      {
+        "arabe": "هادشي كيعيّي بزاف!",
+        "latin": "hadchi kay3eyyi bezzaf!",
+        "francais": "Tout ça est très épuisant !",
+        "audio": null,
+        "segments": [
+          {
+            "arabe": "هادشي",
+            "latin": "hadchi",
+            "mot_id": "a1-04-hadchi",
+            "nature": "pronom",
+            "glose": "ça, tout ça",
+            "francais_indices": [
+              0,
+              1
+            ]
+          },
+          {
+            "arabe": "كيعيّي",
+            "latin": "kay3eyyi",
+            "mot_id": "b2-78-kay3eyyi",
+            "nature": "adjectif",
+            "glose": "fatigant, épuisant",
+            "francais_indices": [
+              4
+            ]
+          },
+          {
+            "arabe": "بزاف",
+            "latin": "bezzaf",
+            "mot_id": "a1-03-bezzaf",
+            "nature": "adverbe",
+            "glose": "beaucoup, très",
+            "francais_indices": [
+              2,
+              3
+            ]
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "b2-78-l2-ex10",
+    "type": "replique",
+    "consigne": "Choisir la bonne réponse",
+    "explication": "Accueillir un aveu difficile.",
+    "cibles": [
+      {
+        "sorte": "mot",
+        "id": "b2-78-kay3eyyi"
+      }
+    ],
+    "erreur_visee": "vocabulaire",
+    "source": {
+      "type": "modele",
+      "ref": null
+    },
+    "doute": null,
+    "review_status": "a_relire",
+    "contexte": "Mehdi avoue, les yeux baissés, qu’il ne dort plus depuis deux mois.",
+    "choix": [
+      {
+        "phrase": {
+          "arabe": "أنا كننعس مزيان!",
+          "latin": "ana kann3es mezyan!",
+          "francais": "Moi, je dors bien !",
+          "audio": null,
+          "segments": [
+            {
+              "arabe": "أنا",
+              "latin": "ana",
+              "mot_id": "a1-01-ana",
+              "nature": "pronom",
+              "glose": "moi, je",
+              "francais_indices": [
+                0
+              ]
+            },
+            {
+              "arabe": "كننعس",
+              "latin": "kann3es",
+              "mot_id": "a1-09-n3es",
+              "nature": "verbe",
+              "parties": [
+                {
+                  "arabe": "كن",
+                  "latin": "kan",
+                  "role": "prefixe"
+                },
+                {
+                  "arabe": "نعس",
+                  "latin": "n3es",
+                  "role": "radical"
+                }
+              ],
+              "glose": "je dors",
+              "francais_indices": [
+                1,
+                2
+              ]
+            },
+            {
+              "arabe": "مزيان",
+              "latin": "mezyan",
+              "mot_id": "a1-01-mezyan",
+              "nature": "adverbe",
+              "glose": "bien",
+              "francais_indices": [
+                3
+              ]
+            }
+          ]
+        },
+        "correcte": false,
+        "explication": "Tant mieux pour toi. Il parlait de lui."
+      },
+      {
+        "phrase": {
+          "arabe": "نتا معڭاز.",
+          "latin": "nta me3gaz.",
+          "francais": "Tu es paresseux.",
+          "audio": null,
+          "segments": [
+            {
+              "arabe": "نتا",
+              "latin": "nta",
+              "mot_id": "a1-01-nta",
+              "nature": "pronom",
+              "glose": "toi, à un homme",
+              "francais_indices": [
+                0,
+                1
+              ]
+            },
+            {
+              "arabe": "معڭاز",
+              "latin": "me3gaz",
+              "mot_id": null,
+              "nature": "adjectif",
+              "glose": "paresseux",
+              "francais_indices": [
+                2
+              ]
+            }
+          ]
+        },
+        "correcte": false,
+        "explication": "Non. Il est épuisé, ce n’est pas la même chose."
+      },
+      {
+        "phrase": {
+          "arabe": "هادشي كيعيّي. أنا معاك.",
+          "latin": "hadchi kay3eyyi. ana m3ak.",
+          "francais": "Tout ça est épuisant. Je suis avec toi.",
+          "audio": null,
+          "segments": [
+            {
+              "arabe": "هادشي",
+              "latin": "hadchi",
+              "mot_id": "a1-04-hadchi",
+              "nature": "pronom",
+              "glose": "ça, tout ça",
+              "francais_indices": [
+                0,
+                1
+              ]
+            },
+            {
+              "arabe": "كيعيّي",
+              "latin": "kay3eyyi",
+              "mot_id": "b2-78-kay3eyyi",
+              "nature": "adjectif",
+              "glose": "fatigant, épuisant",
+              "francais_indices": [
+                2,
+                3
+              ]
+            },
+            {
+              "arabe": "أنا معاك",
+              "latin": "ana m3ak",
+              "mot_id": "b2-78-ana-m3ak",
+              "nature": "expression",
+              "glose": "je suis avec toi",
+              "francais_indices": [
+                4,
+                5,
+                6,
+                7
+              ]
+            }
+          ]
+        },
+        "correcte": true,
+        "explication": "Oui. Pas de leçon, pas de solution miracle : une présence."
+      }
+    ]
+  },
+  {
+    "id": "b2-78-l2-ex11",
+    "type": "saisie",
+    "consigne": "Répondre en darija",
+    "explication": "ma b9ach, puis kayjaweb.",
+    "cibles": [
+      {
+        "sorte": "notion",
+        "id": "notion-ne-plus-arriver"
+      }
+    ],
+    "erreur_visee": "personne",
+    "source": {
+      "type": "modele",
+      "ref": null
+    },
+    "doute": null,
+    "review_status": "a_relire",
+    "enonce": "Une amie inquiète te demande : « wach hDerti m3a mehdi? » Réponds : « Il ne répond plus au téléphone. »",
+    "reponses": [
+      {
+        "arabe": "ما بقاش كيجاوب على التيليفون.",
+        "latin": "ma b9ach kayjaweb 3la ttilifoun.",
+        "francais": "Il ne répond plus au téléphone.",
+        "audio": null,
+        "segments": [
+          {
+            "arabe": "ما بقاش",
+            "latin": "ma b9ach",
+            "mot_id": "b1-40-b9a",
+            "nature": "verbe",
+            "glose": "il ne reste plus",
+            "francais_indices": [
+              0,
+              1,
+              2,
+              3
+            ]
+          },
+          {
+            "arabe": "كيجاوب",
+            "latin": "kayjaweb",
+            "mot_id": "b1-44-jaweb",
+            "nature": "verbe",
+            "parties": [
+              {
+                "arabe": "كي",
+                "latin": "kay",
+                "role": "prefixe"
+              },
+              {
+                "arabe": "جاوب",
+                "latin": "jaweb",
+                "role": "radical"
+              }
+            ],
+            "glose": "il répond",
+            "francais_indices": [
+              0,
+              1,
+              2,
+              3
+            ]
+          },
+          {
+            "arabe": "على",
+            "latin": "3la",
+            "mot_id": "a1-05-3la",
+            "nature": "preposition",
+            "glose": "sur, à",
+            "francais_indices": [
+              4
+            ]
+          },
+          {
+            "arabe": "التيليفون",
+            "latin": "ttilifoun",
+            "mot_id": "a1-14-tilifoun",
+            "nature": "nom",
+            "parties": [
+              {
+                "arabe": "ال",
+                "latin": "t",
+                "role": "article"
+              },
+              {
+                "arabe": "تيليفون",
+                "latin": "tilifoun",
+                "role": "radical"
+              }
+            ],
+            "glose": "le téléphone",
+            "francais_indices": [
+              5
+            ]
+          }
+        ]
+      },
+      {
+        "arabe": "لا، ما بقاش كيجاوب على التيليفون.",
+        "latin": "la, ma b9ach kayjaweb 3la ttilifoun.",
+        "francais": "Non, il ne répond plus au téléphone.",
+        "audio": null,
+        "segments": [
+          {
+            "arabe": "لا",
+            "latin": "la",
+            "mot_id": null,
+            "nature": "adverbe",
+            "glose": "non",
+            "francais_indices": [
+              0
+            ]
+          },
+          {
+            "arabe": "ما بقاش",
+            "latin": "ma b9ach",
+            "mot_id": "b1-40-b9a",
+            "nature": "verbe",
+            "glose": "il ne reste plus",
+            "francais_indices": [
+              1,
+              2,
+              3,
+              4
+            ]
+          },
+          {
+            "arabe": "كيجاوب",
+            "latin": "kayjaweb",
+            "mot_id": "b1-44-jaweb",
+            "nature": "verbe",
+            "parties": [
+              {
+                "arabe": "كي",
+                "latin": "kay",
+                "role": "prefixe"
+              },
+              {
+                "arabe": "جاوب",
+                "latin": "jaweb",
+                "role": "radical"
+              }
+            ],
+            "glose": "il répond",
+            "francais_indices": [
+              1,
+              2,
+              3,
+              4
+            ]
+          },
+          {
+            "arabe": "على",
+            "latin": "3la",
+            "mot_id": "a1-05-3la",
+            "nature": "preposition",
+            "glose": "sur, à",
+            "francais_indices": [
+              5
+            ]
+          },
+          {
+            "arabe": "التيليفون",
+            "latin": "ttilifoun",
+            "mot_id": "a1-14-tilifoun",
+            "nature": "nom",
+            "parties": [
+              {
+                "arabe": "ال",
+                "latin": "t",
+                "role": "article"
+              },
+              {
+                "arabe": "تيليفون",
+                "latin": "tilifoun",
+                "role": "radical"
+              }
+            ],
+            "glose": "le téléphone",
+            "francais_indices": [
+              6
+            ]
+          }
+        ]
+      },
+      {
+        "arabe": "ما بقاش كيجاوب.",
+        "latin": "ma b9ach kayjaweb.",
+        "francais": "Il ne répond plus.",
+        "audio": null,
+        "segments": [
+          {
+            "arabe": "ما بقاش",
+            "latin": "ma b9ach",
+            "mot_id": "b1-40-b9a",
+            "nature": "verbe",
+            "glose": "il ne reste plus",
+            "francais_indices": [
+              0,
+              1,
+              2,
+              3
+            ]
+          },
+          {
+            "arabe": "كيجاوب",
+            "latin": "kayjaweb",
+            "mot_id": "b1-44-jaweb",
+            "nature": "verbe",
+            "parties": [
+              {
+                "arabe": "كي",
+                "latin": "kay",
+                "role": "prefixe"
+              },
+              {
+                "arabe": "جاوب",
+                "latin": "jaweb",
+                "role": "radical"
+              }
+            ],
+            "glose": "il répond",
+            "francais_indices": [
+              0,
+              1,
+              2,
+              3
+            ]
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "b2-78-l3-ex1",
+    "type": "qcm",
+    "consigne": "Choisir la bonne traduction",
+    "explication": "S3ib 3liya : c’est difficile pour moi.",
+    "cibles": [
+      {
+        "sorte": "mot",
+        "id": "b2-78-macha3ir"
+      }
+    ],
+    "erreur_visee": "vocabulaire",
+    "source": {
+      "type": "modele",
+      "ref": null
+    },
+    "doute": null,
+    "review_status": "a_relire",
+    "phrase": {
+      "arabe": "صعيب عليا نهضر على المشاعر ديالي.",
+      "latin": "S3ib 3liya nhDer 3la lmacha3ir dyali.",
+      "francais": "Il m’est difficile de parler de mes émotions.",
+      "audio": null,
+      "segments": [
+        {
+          "arabe": "صعيب",
+          "latin": "S3ib",
+          "mot_id": "a2-26-s3ib",
+          "nature": "adjectif",
+          "glose": "difficile",
+          "francais_indices": [
+            0,
+            1,
+            2,
+            3
+          ]
+        },
+        {
+          "arabe": "عليا",
+          "latin": "3liya",
+          "mot_id": null,
+          "nature": "preposition",
+          "parties": [
+            {
+              "arabe": "عل",
+              "latin": "3l",
+              "role": "radical"
+            },
+            {
+              "arabe": "يا",
+              "latin": "iya",
+              "nature": "pronom",
+              "role": "pronom"
+            }
+          ],
+          "glose": "sur moi ; ici : me",
+          "francais_indices": [
+            0,
+            1,
+            2,
+            3
+          ]
+        },
+        {
+          "arabe": "نهضر",
+          "latin": "nhDer",
+          "mot_id": "a1-01-hder",
+          "nature": "verbe",
+          "parties": [
+            {
+              "arabe": "ن",
+              "latin": "n",
+              "role": "prefixe"
+            },
+            {
+              "arabe": "هضر",
+              "latin": "hDer",
+              "role": "radical"
+            }
+          ],
+          "glose": "parler, avec « je »",
+          "francais_indices": [
+            4,
+            5
+          ]
+        },
+        {
+          "arabe": "على",
+          "latin": "3la",
+          "mot_id": "a1-05-3la",
+          "nature": "preposition",
+          "glose": "sur, à",
+          "francais_indices": [
+            6
+          ]
+        },
+        {
+          "arabe": "المشاعر",
+          "latin": "lmacha3ir",
+          "mot_id": "b2-78-macha3ir",
+          "nature": "nom",
+          "glose": "les émotions, les sentiments",
+          "francais_indices": [
+            8
+          ]
+        },
+        {
+          "arabe": "ديالي",
+          "latin": "dyali",
+          "mot_id": "a1-02-dyal",
+          "nature": "pronom",
+          "parties": [
+            {
+              "arabe": "ديال",
+              "latin": "dyal",
+              "role": "radical"
+            },
+            {
+              "arabe": "ي",
+              "latin": "i",
+              "role": "pronom"
+            }
+          ],
+          "glose": "à moi : mon, ma",
+          "francais_indices": [
+            7
+          ]
+        }
+      ]
+    },
+    "choix": [
+      "J’aime parler de mes projets.",
+      "Il m’est facile de parler de mon travail.",
+      "Il m’est difficile de parler de mes émotions."
+    ],
+    "bonne": 2
+  },
+  {
+    "id": "b2-78-l3-ex2",
+    "type": "trou",
+    "consigne": "Compléter : je suis avec toi",
+    "explication": "Deux mots qui rassurent.",
+    "cibles": [
+      {
+        "sorte": "mot",
+        "id": "b2-78-ana-m3ak"
+      }
+    ],
+    "erreur_visee": "vocabulaire",
+    "source": {
+      "type": "modele",
+      "ref": null
+    },
+    "doute": null,
+    "review_status": "a_relire",
+    "phrase": {
+      "arabe": "ما تخافش، أنا معاك.",
+      "latin": "ma t5afch, ana m3ak.",
+      "francais": "N’aie pas peur, je suis avec toi.",
+      "audio": null,
+      "segments": [
+        {
+          "arabe": "ما تخافش",
+          "latin": "ma t5afch",
+          "mot_id": "a2-18-5eft",
+          "nature": "verbe",
+          "glose": "n’aie pas peur",
+          "francais_indices": [
+            0,
+            1,
+            2,
+            3
+          ]
+        },
+        {
+          "arabe": "أنا معاك",
+          "latin": "ana m3ak",
+          "mot_id": "b2-78-ana-m3ak",
+          "nature": "expression",
+          "glose": "je suis avec toi",
+          "francais_indices": [
+            4,
+            5,
+            6,
+            7
+          ]
+        }
+      ]
+    },
+    "segment": 1,
+    "distracteurs": [
+      {
+        "arabe": "المشاعر",
+        "latin": "lmacha3ir"
+      },
+      {
+        "arabe": "نسا عليك",
+        "latin": "nsa 3lik"
+      }
+    ]
+  },
+  {
+    "id": "b2-78-l3-ex3",
+    "type": "conjugaison",
+    "consigne": "Conjuguer « comprendre » au présent, avec « je »",
+    "explication": "« Je » : kan-.",
+    "cibles": [
+      {
+        "sorte": "conjugaison",
+        "id": "b2-78-tfehhem",
+        "temps": "present"
+      }
+    ],
+    "erreur_visee": "personne",
+    "source": {
+      "type": "modele",
+      "ref": null
+    },
+    "doute": null,
+    "review_status": "a_relire",
+    "verbe_id": "b2-78-tfehhem",
+    "temps": "present",
+    "personne": "1s",
+    "polarite": "affirmatif",
+    "phrase": {
+      "arabe": "كنتفهّم المشكل ديالك.",
+      "latin": "kantfehhem lmouchkil dyalek.",
+      "francais": "Je comprends ton problème.",
+      "audio": null,
+      "segments": [
+        {
+          "arabe": "كنتفهّم",
+          "latin": "kantfehhem",
+          "mot_id": "b2-78-tfehhem",
+          "nature": "verbe",
+          "glose": "je comprends",
+          "francais_indices": [
+            0,
+            1
+          ]
+        },
+        {
+          "arabe": "المشكل",
+          "latin": "lmouchkil",
+          "mot_id": "a1-14-mouchkil",
+          "nature": "nom",
+          "parties": [
+            {
+              "arabe": "ال",
+              "latin": "l",
+              "role": "article"
+            },
+            {
+              "arabe": "مشكل",
+              "latin": "mouchkil",
+              "role": "radical"
+            }
+          ],
+          "glose": "le problème",
+          "francais_indices": [
+            3
+          ]
+        },
+        {
+          "arabe": "ديالك",
+          "latin": "dyalek",
+          "mot_id": "a1-02-dyal",
+          "nature": "pronom",
+          "parties": [
+            {
+              "arabe": "ديال",
+              "latin": "dyal",
+              "role": "radical"
+            },
+            {
+              "arabe": "ك",
+              "latin": "ek",
+              "role": "pronom"
+            }
+          ],
+          "glose": "à toi : ton, ta",
+          "francais_indices": [
+            2
+          ]
+        }
+      ]
+    }
+  },
+  {
+    "id": "b2-78-l3-ex4",
+    "type": "ordre",
+    "consigne": "Remettre les mots dans l’ordre",
+    "explication": "La condition d’abord, la présence ensuite.",
+    "cibles": [
+      {
+        "sorte": "notion",
+        "id": "notion-proposer-aide"
+      }
+    ],
+    "erreur_visee": "ordre",
+    "source": {
+      "type": "modele",
+      "ref": null
+    },
+    "doute": null,
+    "review_status": "a_relire",
+    "phrase": {
+      "arabe": "إلا بغيتي تهضر، أنا هنا.",
+      "latin": "ila bghiti thDer, ana hna.",
+      "francais": "Si tu veux parler, je suis là.",
+      "audio": null,
+      "segments": [
+        {
+          "arabe": "إلا",
+          "latin": "ila",
+          "mot_id": "a1-13-ila",
+          "nature": "connecteur",
+          "glose": "si",
+          "francais_indices": [
+            0
+          ]
+        },
+        {
+          "arabe": "بغيتي",
+          "latin": "bghiti",
+          "mot_id": "a1-03-bgha",
+          "nature": "verbe",
+          "parties": [
+            {
+              "arabe": "بغي",
+              "latin": "bghi",
+              "role": "radical"
+            },
+            {
+              "arabe": "تي",
+              "latin": "ti",
+              "role": "suffixe"
+            }
+          ],
+          "glose": "tu veux",
+          "francais_indices": [
+            1,
+            2
+          ]
+        },
+        {
+          "arabe": "تهضر",
+          "latin": "thDer",
+          "mot_id": "a1-01-hder",
+          "nature": "verbe",
+          "parties": [
+            {
+              "arabe": "ت",
+              "latin": "t",
+              "role": "prefixe"
+            },
+            {
+              "arabe": "هضر",
+              "latin": "hDer",
+              "role": "radical"
+            }
+          ],
+          "glose": "parler, avec « tu »",
+          "francais_indices": [
+            3
+          ]
+        },
+        {
+          "arabe": "أنا",
+          "latin": "ana",
+          "mot_id": "a1-01-ana",
+          "nature": "pronom",
+          "glose": "moi, je",
+          "francais_indices": [
+            4,
+            5
+          ]
+        },
+        {
+          "arabe": "هنا",
+          "latin": "hna",
+          "mot_id": "a1-01-hna",
+          "nature": "adverbe",
+          "glose": "ici",
+          "francais_indices": [
+            6
+          ]
+        }
+      ]
+    },
+    "autres_ordres": [
+      [
+        3,
+        4,
+        0,
+        1,
+        2
+      ]
+    ]
+  },
+  {
+    "id": "b2-78-l3-ex5",
+    "type": "association",
+    "consigne": "Relier chaque mot à son sens",
+    "explication": "De la tête au cœur.",
+    "cibles": [
+      {
+        "sorte": "mot",
+        "id": "b2-78-macha3ir"
+      },
+      {
+        "sorte": "mot",
+        "id": "b2-78-ana-m3ak"
+      },
+      {
+        "sorte": "mot",
+        "id": "b2-78-machi-bou7dek"
+      },
+      {
+        "sorte": "mot",
+        "id": "b2-78-kay3ebber"
+      },
+      {
+        "sorte": "mot",
+        "id": "b1-51-dmagh"
+      }
+    ],
+    "erreur_visee": "vocabulaire",
+    "source": {
+      "type": "modele",
+      "ref": null
+    },
+    "doute": null,
+    "review_status": "a_relire",
+    "paires": [
+      {
+        "mot_id": "b2-78-macha3ir",
+        "francais": "émotions"
+      },
+      {
+        "mot_id": "b2-78-ana-m3ak",
+        "francais": "je suis avec toi"
+      },
+      {
+        "mot_id": "b2-78-machi-bou7dek",
+        "francais": "tu n’es pas seul"
+      },
+      {
+        "mot_id": "b2-78-kay3ebber",
+        "francais": "il exprime"
+      },
+      {
+        "mot_id": "b1-51-dmagh",
+        "francais": "cerveau"
+      }
+    ]
+  },
+  {
+    "id": "b2-78-l3-ex6",
+    "type": "trou",
+    "consigne": "Compléter : tu n’es pas seul",
+    "explication": "La phrase à dire en premier.",
+    "cibles": [
+      {
+        "sorte": "mot",
+        "id": "b2-78-machi-bou7dek"
+      }
+    ],
+    "erreur_visee": "vocabulaire",
+    "source": {
+      "type": "modele",
+      "ref": null
+    },
+    "doute": null,
+    "review_status": "a_relire",
+    "phrase": {
+      "arabe": "ماشي بوحدك، حنا معاك.",
+      "latin": "machi bou7dek, 7na m3ak.",
+      "francais": "Tu n’es pas seul, nous sommes avec toi.",
+      "audio": null,
+      "segments": [
+        {
+          "arabe": "ماشي بوحدك",
+          "latin": "machi bou7dek",
+          "mot_id": "b2-78-machi-bou7dek",
+          "nature": "expression",
+          "glose": "tu n’es pas seul",
+          "francais_indices": [
+            0,
+            1,
+            2,
+            3,
+            4
+          ]
+        },
+        {
+          "arabe": "حنا",
+          "latin": "7na",
+          "mot_id": null,
+          "nature": "pronom",
+          "glose": "nous",
+          "francais_indices": [
+            5,
+            6
+          ]
+        },
+        {
+          "arabe": "معاك",
+          "latin": "m3ak",
+          "mot_id": "a1-02-m3a",
+          "nature": "preposition",
+          "parties": [
+            {
+              "arabe": "معا",
+              "latin": "m3a",
+              "nature": "preposition",
+              "role": "radical"
+            },
+            {
+              "arabe": "ك",
+              "latin": "k",
+              "nature": "pronom",
+              "role": "pronom"
+            }
+          ],
+          "glose": "avec toi",
+          "francais_indices": [
+            7,
+            8
+          ]
+        }
+      ]
+    },
+    "segment": 0,
+    "distracteurs": [
+      {
+        "arabe": "ما بقيتش قادر",
+        "latin": "ma b9itch 9ader"
+      },
+      {
+        "arabe": "فوّج مع راسك",
+        "latin": "fewwej m3a rasek"
+      }
+    ]
+  },
+  {
+    "id": "b2-78-l3-ex7",
+    "type": "trou",
+    "consigne": "Compléter : exprimer",
+    "explication": "Mettre des mots sur ce que l’on ressent.",
+    "cibles": [
+      {
+        "sorte": "mot",
+        "id": "b2-78-kay3ebber"
+      }
+    ],
+    "erreur_visee": "vocabulaire",
+    "source": {
+      "type": "modele",
+      "ref": null
+    },
+    "doute": null,
+    "review_status": "a_relire",
+    "phrase": {
+      "arabe": "ولدي ما كيعرفش كيفاش يعبّر على الخوف.",
+      "latin": "weldi ma kay3refch kifach y3ebber 3la l5ouf.",
+      "francais": "Mon fils ne sait pas comment exprimer la peur.",
+      "audio": null,
+      "segments": [
+        {
+          "arabe": "ولدي",
+          "latin": "weldi",
+          "mot_id": "a1-02-weld",
+          "nature": "nom",
+          "parties": [
+            {
+              "arabe": "ولد",
+              "latin": "weld",
+              "role": "radical"
+            },
+            {
+              "arabe": "ي",
+              "latin": "i",
+              "nature": "pronom",
+              "role": "pronom"
+            }
+          ],
+          "glose": "mon fils",
+          "francais_indices": [
+            0,
+            1
+          ]
+        },
+        {
+          "arabe": "ما كيعرفش",
+          "latin": "ma kay3refch",
+          "mot_id": "a1-10-3ref",
+          "nature": "verbe",
+          "glose": "il ne sait pas",
+          "francais_indices": [
+            2,
+            3,
+            4
+          ]
+        },
+        {
+          "arabe": "كيفاش",
+          "latin": "kifach",
+          "mot_id": "a1-10-kifach",
+          "nature": "interrogatif",
+          "glose": "comment",
+          "francais_indices": [
+            5
+          ]
+        },
+        {
+          "arabe": "يعبّر",
+          "latin": "y3ebber",
+          "mot_id": "b2-78-kay3ebber",
+          "nature": "verbe",
+          "glose": "exprimer, avec « il »",
+          "francais_indices": [
+            6
+          ]
+        },
+        {
+          "arabe": "على",
+          "latin": "3la",
+          "mot_id": "a1-05-3la",
+          "nature": "preposition",
+          "glose": "sur, à",
+          "francais_indices": [
+            7,
+            8
+          ]
+        },
+        {
+          "arabe": "الخوف",
+          "latin": "l5ouf",
+          "mot_id": "b1-43-5ouf",
+          "nature": "nom",
+          "parties": [
+            {
+              "arabe": "ال",
+              "latin": "l",
+              "nature": "article",
+              "role": "article"
+            },
+            {
+              "arabe": "خوف",
+              "latin": "5ouf",
+              "role": "radical"
+            }
+          ],
+          "glose": "la peur",
+          "francais_indices": [
+            7,
+            8
+          ]
+        }
+      ]
+    },
+    "segment": 3,
+    "distracteurs": [
+      {
+        "arabe": "يجاوب",
+        "latin": "yjaweb"
+      },
+      {
+        "arabe": "ينعس",
+        "latin": "yn3es"
+      }
+    ]
+  },
+  {
+    "id": "b2-78-l3-ex8",
+    "type": "saisie",
+    "consigne": "Écrire la phrase en darija",
+    "explication": "Après bghiti, pas de ka- : thDer.",
+    "cibles": [
+      {
+        "sorte": "notion",
+        "id": "notion-proposer-aide"
+      }
+    ],
+    "erreur_visee": "temps",
+    "source": {
+      "type": "modele",
+      "ref": null
+    },
+    "doute": null,
+    "review_status": "a_relire",
+    "enonce": "Ton ami regarde ses chaussures en silence. Dis simplement : « Si tu veux parler, je suis là. » (là : hna)",
+    "reponses": [
+      {
+        "arabe": "إلا بغيتي تهضر، أنا هنا.",
+        "latin": "ila bghiti thDer, ana hna.",
+        "francais": "Si tu veux parler, je suis là.",
+        "audio": null,
+        "segments": [
+          {
+            "arabe": "إلا",
+            "latin": "ila",
+            "mot_id": "a1-13-ila",
+            "nature": "connecteur",
+            "glose": "si",
+            "francais_indices": [
+              0
+            ]
+          },
+          {
+            "arabe": "بغيتي",
+            "latin": "bghiti",
+            "mot_id": "a1-03-bgha",
+            "nature": "verbe",
+            "parties": [
+              {
+                "arabe": "بغي",
+                "latin": "bghi",
+                "role": "radical"
+              },
+              {
+                "arabe": "تي",
+                "latin": "ti",
+                "role": "suffixe"
+              }
+            ],
+            "glose": "tu veux",
+            "francais_indices": [
+              1,
+              2
+            ]
+          },
+          {
+            "arabe": "تهضر",
+            "latin": "thDer",
+            "mot_id": "a1-01-hder",
+            "nature": "verbe",
+            "parties": [
+              {
+                "arabe": "ت",
+                "latin": "t",
+                "role": "prefixe"
+              },
+              {
+                "arabe": "هضر",
+                "latin": "hDer",
+                "role": "radical"
+              }
+            ],
+            "glose": "parler, avec « tu »",
+            "francais_indices": [
+              3
+            ]
+          },
+          {
+            "arabe": "أنا",
+            "latin": "ana",
+            "mot_id": "a1-01-ana",
+            "nature": "pronom",
+            "glose": "moi, je",
+            "francais_indices": [
+              4,
+              5
+            ]
+          },
+          {
+            "arabe": "هنا",
+            "latin": "hna",
+            "mot_id": "a1-01-hna",
+            "nature": "adverbe",
+            "glose": "ici",
+            "francais_indices": [
+              6
+            ]
+          }
+        ]
+      },
+      {
+        "arabe": "أنا هنا إلا بغيتي تهضر.",
+        "latin": "ana hna ila bghiti thDer.",
+        "francais": "Je suis là si tu veux parler.",
+        "audio": null,
+        "segments": [
+          {
+            "arabe": "أنا",
+            "latin": "ana",
+            "mot_id": "a1-01-ana",
+            "nature": "pronom",
+            "glose": "moi, je",
+            "francais_indices": [
+              0,
+              1
+            ]
+          },
+          {
+            "arabe": "هنا",
+            "latin": "hna",
+            "mot_id": "a1-01-hna",
+            "nature": "adverbe",
+            "glose": "ici",
+            "francais_indices": [
+              2
+            ]
+          },
+          {
+            "arabe": "إلا",
+            "latin": "ila",
+            "mot_id": "a1-13-ila",
+            "nature": "connecteur",
+            "glose": "si",
+            "francais_indices": [
+              3
+            ]
+          },
+          {
+            "arabe": "بغيتي",
+            "latin": "bghiti",
+            "mot_id": "a1-03-bgha",
+            "nature": "verbe",
+            "parties": [
+              {
+                "arabe": "بغي",
+                "latin": "bghi",
+                "role": "radical"
+              },
+              {
+                "arabe": "تي",
+                "latin": "ti",
+                "role": "suffixe"
+              }
+            ],
+            "glose": "tu veux",
+            "francais_indices": [
+              4,
+              5
+            ]
+          },
+          {
+            "arabe": "تهضر",
+            "latin": "thDer",
+            "mot_id": "a1-01-hder",
+            "nature": "verbe",
+            "parties": [
+              {
+                "arabe": "ت",
+                "latin": "t",
+                "role": "prefixe"
+              },
+              {
+                "arabe": "هضر",
+                "latin": "hDer",
+                "role": "radical"
+              }
+            ],
+            "glose": "parler, avec « tu »",
+            "francais_indices": [
+              6
+            ]
+          }
+        ]
+      },
+      {
+        "arabe": "إلا بغيتي تهضري، أنا هنا.",
+        "latin": "ila bghiti thDri, ana hna.",
+        "francais": "Si tu veux parler, je suis là.",
+        "audio": null,
+        "segments": [
+          {
+            "arabe": "إلا",
+            "latin": "ila",
+            "mot_id": "a1-13-ila",
+            "nature": "connecteur",
+            "glose": "si",
+            "francais_indices": [
+              0
+            ]
+          },
+          {
+            "arabe": "بغيتي",
+            "latin": "bghiti",
+            "mot_id": "a1-03-bgha",
+            "nature": "verbe",
+            "parties": [
+              {
+                "arabe": "بغي",
+                "latin": "bghi",
+                "role": "radical"
+              },
+              {
+                "arabe": "تي",
+                "latin": "ti",
+                "role": "suffixe"
+              }
+            ],
+            "glose": "tu veux",
+            "francais_indices": [
+              1,
+              2
+            ]
+          },
+          {
+            "arabe": "تهضري",
+            "latin": "thDri",
+            "mot_id": null,
+            "nature": "verbe",
+            "parties": [
+              {
+                "arabe": "ت",
+                "latin": "t",
+                "role": "prefixe"
+              },
+              {
+                "arabe": "هضر",
+                "latin": "hDr",
+                "role": "radical"
+              },
+              {
+                "arabe": "ي",
+                "latin": "i",
+                "role": "suffixe"
+              }
+            ],
+            "glose": "parler, avec « tu », à une femme",
+            "francais_indices": [
+              3
+            ]
+          },
+          {
+            "arabe": "أنا",
+            "latin": "ana",
+            "mot_id": "a1-01-ana",
+            "nature": "pronom",
+            "glose": "moi, je",
+            "francais_indices": [
+              4,
+              5
+            ]
+          },
+          {
+            "arabe": "هنا",
+            "latin": "hna",
+            "mot_id": "a1-01-hna",
+            "nature": "adverbe",
+            "glose": "ici",
+            "francais_indices": [
+              6
+            ]
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "b2-78-l3-ex9",
+    "type": "saisie",
+    "consigne": "Écrire la phrase en darija",
+    "explication": "machi bou7dek, puis 7na m3ak.",
+    "cibles": [
+      {
+        "sorte": "mot",
+        "id": "b2-78-machi-bou7dek"
+      }
+    ],
+    "erreur_visee": "vocabulaire",
+    "source": {
+      "type": "modele",
+      "ref": null
+    },
+    "doute": null,
+    "review_status": "a_relire",
+    "enonce": "Un voisin vient de perdre son travail. Au nom de tout l’immeuble, dis-lui : « Tu n’es pas seul, nous sommes avec toi. »",
+    "reponses": [
+      {
+        "arabe": "ماشي بوحدك، حنا معاك.",
+        "latin": "machi bou7dek, 7na m3ak.",
+        "francais": "Tu n’es pas seul, nous sommes avec toi.",
+        "audio": null,
+        "segments": [
+          {
+            "arabe": "ماشي بوحدك",
+            "latin": "machi bou7dek",
+            "mot_id": "b2-78-machi-bou7dek",
+            "nature": "expression",
+            "glose": "tu n’es pas seul",
+            "francais_indices": [
+              0,
+              1,
+              2,
+              3,
+              4
+            ]
+          },
+          {
+            "arabe": "حنا",
+            "latin": "7na",
+            "mot_id": null,
+            "nature": "pronom",
+            "glose": "nous",
+            "francais_indices": [
+              5,
+              6
+            ]
+          },
+          {
+            "arabe": "معاك",
+            "latin": "m3ak",
+            "mot_id": "a1-02-m3a",
+            "nature": "preposition",
+            "parties": [
+              {
+                "arabe": "معا",
+                "latin": "m3a",
+                "nature": "preposition",
+                "role": "radical"
+              },
+              {
+                "arabe": "ك",
+                "latin": "k",
+                "nature": "pronom",
+                "role": "pronom"
+              }
+            ],
+            "glose": "avec toi",
+            "francais_indices": [
+              7,
+              8
+            ]
+          }
+        ]
+      },
+      {
+        "arabe": "نتا ماشي بوحدك، حنا معاك.",
+        "latin": "nta machi bou7dek, 7na m3ak.",
+        "francais": "Tu n’es pas seul, nous sommes avec toi.",
+        "audio": null,
+        "segments": [
+          {
+            "arabe": "نتا",
+            "latin": "nta",
+            "mot_id": "a1-01-nta",
+            "nature": "pronom",
+            "glose": "toi, à un homme",
+            "francais_indices": [
+              0,
+              1,
+              2,
+              3,
+              4
+            ]
+          },
+          {
+            "arabe": "ماشي بوحدك",
+            "latin": "machi bou7dek",
+            "mot_id": "b2-78-machi-bou7dek",
+            "nature": "expression",
+            "glose": "tu n’es pas seul",
+            "francais_indices": [
+              0,
+              1,
+              2,
+              3,
+              4
+            ]
+          },
+          {
+            "arabe": "حنا",
+            "latin": "7na",
+            "mot_id": null,
+            "nature": "pronom",
+            "glose": "nous",
+            "francais_indices": [
+              5,
+              6
+            ]
+          },
+          {
+            "arabe": "معاك",
+            "latin": "m3ak",
+            "mot_id": "a1-02-m3a",
+            "nature": "preposition",
+            "parties": [
+              {
+                "arabe": "معا",
+                "latin": "m3a",
+                "nature": "preposition",
+                "role": "radical"
+              },
+              {
+                "arabe": "ك",
+                "latin": "k",
+                "nature": "pronom",
+                "role": "pronom"
+              }
+            ],
+            "glose": "avec toi",
+            "francais_indices": [
+              7,
+              8
+            ]
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "b2-78-l3-ex10",
+    "type": "replique",
+    "consigne": "Choisir la bonne réponse",
+    "explication": "Écouter vaut mieux que conseiller.",
+    "cibles": [
+      {
+        "sorte": "notion",
+        "id": "notion-proposer-aide"
+      }
+    ],
+    "erreur_visee": "vocabulaire",
+    "source": {
+      "type": "modele",
+      "ref": null
+    },
+    "doute": null,
+    "review_status": "a_relire",
+    "contexte": "Ton ami commence : « bSSara7a, ma labasch… », puis s’arrête et tourne sa cuillère.",
+    "choix": [
+      {
+        "phrase": {
+          "arabe": "نسا عليك، كولشي مزيان!",
+          "latin": "nsa 3lik, koulchi mezyan!",
+          "francais": "Laisse tomber, tout va bien !",
+          "audio": null,
+          "segments": [
+            {
+              "arabe": "نسا عليك",
+              "latin": "nsa 3lik",
+              "mot_id": "b2-78-nsa-3lik",
+              "nature": "expression",
+              "glose": "oublie, laisse tomber",
+              "francais_indices": [
+                0,
+                1
+              ]
+            },
+            {
+              "arabe": "كولشي",
+              "latin": "koulchi",
+              "mot_id": "a1-07-koulchi",
+              "nature": "pronom",
+              "glose": "tout",
+              "francais_indices": [
+                2
+              ]
+            },
+            {
+              "arabe": "مزيان",
+              "latin": "mezyan",
+              "mot_id": "a1-01-mezyan",
+              "nature": "adverbe",
+              "glose": "bien",
+              "francais_indices": [
+                3,
+                4
+              ]
+            }
+          ]
+        },
+        "correcte": false,
+        "explication": "Il vient justement de te dire le contraire."
+      },
+      {
+        "phrase": {
+          "arabe": "نقدر غير نسمع ليك.",
+          "latin": "n9der ghir nsme3 lik.",
+          "francais": "Je peux simplement t’écouter.",
+          "audio": null,
+          "segments": [
+            {
+              "arabe": "نقدر",
+              "latin": "n9der",
+              "mot_id": "a1-14-n9der",
+              "nature": "verbe",
+              "glose": "je peux",
+              "francais_indices": [
+                0,
+                1
+              ]
+            },
+            {
+              "arabe": "غير",
+              "latin": "ghir",
+              "mot_id": "a1-04-ghir",
+              "nature": "adverbe",
+              "glose": "seulement",
+              "francais_indices": [
+                2
+              ]
+            },
+            {
+              "arabe": "نسمع",
+              "latin": "nsme3",
+              "mot_id": "a2-30-sme3",
+              "nature": "verbe",
+              "parties": [
+                {
+                  "arabe": "ن",
+                  "latin": "n",
+                  "role": "prefixe"
+                },
+                {
+                  "arabe": "سمع",
+                  "latin": "sme3",
+                  "role": "radical"
+                }
+              ],
+              "glose": "écouter, avec « je »",
+              "francais_indices": [
+                3,
+                4
+              ]
+            },
+            {
+              "arabe": "ليك",
+              "latin": "lik",
+              "mot_id": "a1-14-liya",
+              "nature": "preposition",
+              "parties": [
+                {
+                  "arabe": "ل",
+                  "latin": "l",
+                  "nature": "preposition",
+                  "role": "preposition"
+                },
+                {
+                  "arabe": "يك",
+                  "latin": "ik",
+                  "nature": "pronom",
+                  "role": "pronom"
+                }
+              ],
+              "glose": "à toi, te",
+              "francais_indices": [
+                3,
+                4
+              ]
+            }
+          ]
+        },
+        "correcte": true,
+        "explication": "Oui. Et tu laisses la cuillère tourner."
+      },
+      {
+        "phrase": {
+          "arabe": "الروتين كيعيّي.",
+          "latin": "rroutin kay3eyyi.",
+          "francais": "La routine fatigue.",
+          "audio": null,
+          "segments": [
+            {
+              "arabe": "الروتين",
+              "latin": "rroutin",
+              "mot_id": "b2-78-routin",
+              "nature": "nom",
+              "glose": "la routine",
+              "francais_indices": [
+                0,
+                1
+              ]
+            },
+            {
+              "arabe": "كيعيّي",
+              "latin": "kay3eyyi",
+              "mot_id": "b2-78-kay3eyyi",
+              "nature": "adjectif",
+              "glose": "fatigant, épuisant",
+              "francais_indices": [
+                2
+              ]
+            }
+          ]
+        },
+        "correcte": false,
+        "explication": "C’est vrai, mais il n’a pas fini sa phrase."
+      }
+    ]
+  },
+  {
+    "id": "b2-78-l3-ex11",
+    "type": "saisie",
+    "consigne": "Répondre en darija",
+    "explication": "ma 5aSSekch, puis thDer.",
+    "cibles": [
+      {
+        "sorte": "notion",
+        "id": "notion-proposer-aide"
+      }
+    ],
+    "erreur_visee": "negation",
+    "source": {
+      "type": "modele",
+      "ref": null
+    },
+    "doute": null,
+    "review_status": "a_relire",
+    "enonce": "Mehdi s’excuse : « sme7 liya, ma bghitch nhDer daba. » Rassure-le : « Tu n’es pas obligé de parler maintenant. »",
+    "reponses": [
+      {
+        "arabe": "ما خاصّكش تهضر دابا.",
+        "latin": "ma 5aSSekch thDer daba.",
+        "francais": "Tu n’es pas obligé de parler maintenant.",
+        "audio": null,
+        "segments": [
+          {
+            "arabe": "ما خاصّكش",
+            "latin": "ma 5aSSekch",
+            "mot_id": "a1-16-5assni",
+            "nature": "verbe",
+            "glose": "tu ne dois pas",
+            "francais_indices": [
+              0,
+              1,
+              2,
+              3,
+              4,
+              5
+            ]
+          },
+          {
+            "arabe": "تهضر",
+            "latin": "thDer",
+            "mot_id": "a1-01-hder",
+            "nature": "verbe",
+            "parties": [
+              {
+                "arabe": "ت",
+                "latin": "t",
+                "role": "prefixe"
+              },
+              {
+                "arabe": "هضر",
+                "latin": "hDer",
+                "role": "radical"
+              }
+            ],
+            "glose": "parler, avec « tu »",
+            "francais_indices": [
+              6
+            ]
+          },
+          {
+            "arabe": "دابا",
+            "latin": "daba",
+            "mot_id": "a1-02-daba",
+            "nature": "adverbe",
+            "glose": "maintenant",
+            "francais_indices": [
+              7
+            ]
+          }
+        ]
+      },
+      {
+        "arabe": "ماشي مشكل، ما خاصّكش تهضر دابا.",
+        "latin": "machi mouchkil, ma 5aSSekch thDer daba.",
+        "francais": "Pas de problème, tu n’es pas obligé de parler maintenant.",
+        "audio": null,
+        "segments": [
+          {
+            "arabe": "ماشي",
+            "latin": "machi",
+            "mot_id": "a1-01-machi",
+            "nature": "negation",
+            "glose": "ne… pas",
+            "francais_indices": [
+              0,
+              1,
+              2
+            ]
+          },
+          {
+            "arabe": "مشكل",
+            "latin": "mouchkil",
+            "mot_id": "a1-14-mouchkil",
+            "nature": "nom",
+            "glose": "problème",
+            "francais_indices": [
+              0,
+              1,
+              2
+            ]
+          },
+          {
+            "arabe": "ما خاصّكش",
+            "latin": "ma 5aSSekch",
+            "mot_id": "a1-16-5assni",
+            "nature": "verbe",
+            "glose": "tu ne dois pas",
+            "francais_indices": [
+              3,
+              4,
+              5,
+              6,
+              7,
+              8
+            ]
+          },
+          {
+            "arabe": "تهضر",
+            "latin": "thDer",
+            "mot_id": "a1-01-hder",
+            "nature": "verbe",
+            "parties": [
+              {
+                "arabe": "ت",
+                "latin": "t",
+                "role": "prefixe"
+              },
+              {
+                "arabe": "هضر",
+                "latin": "hDer",
+                "role": "radical"
+              }
+            ],
+            "glose": "parler, avec « tu »",
+            "francais_indices": [
+              9
+            ]
+          },
+          {
+            "arabe": "دابا",
+            "latin": "daba",
+            "mot_id": "a1-02-daba",
+            "nature": "adverbe",
+            "glose": "maintenant",
+            "francais_indices": [
+              10
+            ]
+          }
+        ]
+      },
+      {
+        "arabe": "ما خاصّكش تهضر.",
+        "latin": "ma 5aSSekch thDer.",
+        "francais": "Tu n’es pas obligé de parler.",
+        "audio": null,
+        "segments": [
+          {
+            "arabe": "ما خاصّكش",
+            "latin": "ma 5aSSekch",
+            "mot_id": "a1-16-5assni",
+            "nature": "verbe",
+            "glose": "tu ne dois pas",
+            "francais_indices": [
+              0,
+              1,
+              2,
+              3,
+              4,
+              5
+            ]
+          },
+          {
+            "arabe": "تهضر",
+            "latin": "thDer",
+            "mot_id": "a1-01-hder",
+            "nature": "verbe",
+            "parties": [
+              {
+                "arabe": "ت",
+                "latin": "t",
+                "role": "prefixe"
+              },
+              {
+                "arabe": "هضر",
+                "latin": "hDer",
+                "role": "radical"
+              }
+            ],
+            "glose": "parler, avec « tu »",
+            "francais_indices": [
+              6
+            ]
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "b2-78-l4-ex1",
+    "type": "qcm",
+    "consigne": "Choisir la bonne traduction",
+    "explication": "nmchi m3ak : j’irai avec toi.",
+    "cibles": [
+      {
+        "sorte": "mot",
+        "id": "b2-78-2a5issa2i"
+      }
+    ],
+    "erreur_visee": "vocabulaire",
+    "source": {
+      "type": "modele",
+      "ref": null
+    },
+    "doute": null,
+    "review_status": "a_relire",
+    "phrase": {
+      "arabe": "نمشي معاك عند الأخصائي، إلا بغيتي.",
+      "latin": "nmchi m3ak 3end l2a5iSSa2i, ila bghiti.",
+      "francais": "J’irai avec toi chez le spécialiste, si tu veux.",
+      "audio": null,
+      "segments": [
+        {
+          "arabe": "نمشي",
+          "latin": "nmchi",
+          "mot_id": "a1-05-mcha",
+          "nature": "verbe",
+          "parties": [
+            {
+              "arabe": "ن",
+              "latin": "n",
+              "role": "prefixe"
+            },
+            {
+              "arabe": "مشي",
+              "latin": "mchi",
+              "role": "radical"
+            }
+          ],
+          "glose": "aller, avec « je »",
+          "francais_indices": [
+            0,
+            1
+          ]
+        },
+        {
+          "arabe": "معاك",
+          "latin": "m3ak",
+          "mot_id": "a1-02-m3a",
+          "nature": "preposition",
+          "parties": [
+            {
+              "arabe": "معا",
+              "latin": "m3a",
+              "nature": "preposition",
+              "role": "radical"
+            },
+            {
+              "arabe": "ك",
+              "latin": "k",
+              "nature": "pronom",
+              "role": "pronom"
+            }
+          ],
+          "glose": "avec toi",
+          "francais_indices": [
+            2,
+            3
+          ]
+        },
+        {
+          "arabe": "عند",
+          "latin": "3end",
+          "mot_id": null,
+          "nature": "preposition",
+          "glose": "chez",
+          "francais_indices": [
+            4
+          ]
+        },
+        {
+          "arabe": "الأخصائي",
+          "latin": "l2a5iSSa2i",
+          "mot_id": "b2-78-2a5issa2i",
+          "nature": "nom",
+          "glose": "le spécialiste",
+          "francais_indices": [
+            5,
+            6
+          ]
+        },
+        {
+          "arabe": "إلا",
+          "latin": "ila",
+          "mot_id": "a1-13-ila",
+          "nature": "connecteur",
+          "glose": "si",
+          "francais_indices": [
+            7
+          ]
+        },
+        {
+          "arabe": "بغيتي",
+          "latin": "bghiti",
+          "mot_id": "a1-03-bgha",
+          "nature": "verbe",
+          "parties": [
+            {
+              "arabe": "بغي",
+              "latin": "bghi",
+              "role": "radical"
+            },
+            {
+              "arabe": "تي",
+              "latin": "ti",
+              "role": "suffixe"
+            }
+          ],
+          "glose": "tu veux",
+          "francais_indices": [
+            8,
+            9
+          ]
+        }
+      ]
+    },
+    "choix": [
+      "J’irai avec toi chez le spécialiste, si tu veux.",
+      "Tu dois aller seul chez le spécialiste.",
+      "Le spécialiste viendra chez toi, si tu veux."
+    ],
+    "bonne": 0
+  },
+  {
+    "id": "b2-78-l4-ex2",
+    "type": "trou",
+    "consigne": "Compléter : la psychothérapie",
+    "explication": "On parle, on revient, et peu à peu on avance.",
+    "cibles": [
+      {
+        "sorte": "mot",
+        "id": "b2-78-3ilaj-nefsi"
+      }
+    ],
+    "erreur_visee": "vocabulaire",
+    "source": {
+      "type": "modele",
+      "ref": null
+    },
+    "doute": null,
+    "review_status": "a_relire",
+    "phrase": {
+      "arabe": "العلاج النفسي خاصّو الوقت.",
+      "latin": "l3ilaj nnefsi 5aSSou lwe9t.",
+      "francais": "La psychothérapie demande du temps.",
+      "audio": null,
+      "segments": [
+        {
+          "arabe": "العلاج النفسي",
+          "latin": "l3ilaj nnefsi",
+          "mot_id": "b2-78-3ilaj-nefsi",
+          "nature": "expression",
+          "glose": "la psychothérapie",
+          "francais_indices": [
+            0,
+            1
+          ]
+        },
+        {
+          "arabe": "خاصّو",
+          "latin": "5aSSou",
+          "mot_id": "a1-16-5assni",
+          "nature": "verbe",
+          "parties": [
+            {
+              "arabe": "خاصّ",
+              "latin": "5aSS",
+              "role": "radical"
+            },
+            {
+              "arabe": "و",
+              "latin": "ou",
+              "nature": "pronom",
+              "role": "pronom"
+            }
+          ],
+          "glose": "il lui faut, il lui manque",
+          "francais_indices": [
+            2
+          ]
+        },
+        {
+          "arabe": "الوقت",
+          "latin": "lwe9t",
+          "mot_id": "a1-12-we9t",
+          "nature": "nom",
+          "parties": [
+            {
+              "arabe": "ال",
+              "latin": "l",
+              "role": "article"
+            },
+            {
+              "arabe": "وقت",
+              "latin": "we9t",
+              "role": "radical"
+            }
+          ],
+          "glose": "le temps",
+          "francais_indices": [
+            3,
+            4
+          ]
+        }
+      ]
+    },
+    "segment": 0,
+    "distracteurs": [
+      {
+        "arabe": "التوتّر",
+        "latin": "ttawattour"
+      },
+      {
+        "arabe": "الترفيه",
+        "latin": "tterfih"
+      }
+    ]
+  },
+  {
+    "id": "b2-78-l4-ex3",
+    "type": "transformation",
+    "consigne": "Changer l’ordre en proposition douce (nmchi m3ak)",
+    "explication": "nmchi m3ak, et ila bghiti à la fin.",
+    "cibles": [
+      {
+        "sorte": "notion",
+        "id": "notion-proposer-aide"
+      }
+    ],
+    "erreur_visee": "personne",
+    "source": {
+      "type": "modele",
+      "ref": null
+    },
+    "doute": null,
+    "review_status": "a_relire",
+    "depart": {
+      "arabe": "خاصّك تمشي عند الأخصائي.",
+      "latin": "5aSSek tmchi 3end l2a5iSSa2i.",
+      "francais": "Tu dois aller chez le spécialiste.",
+      "audio": null,
+      "segments": [
+        {
+          "arabe": "خاصّك",
+          "latin": "5aSSek",
+          "mot_id": "a1-16-5assni",
+          "nature": "verbe",
+          "parties": [
+            {
+              "arabe": "خاصّ",
+              "latin": "5aSS",
+              "role": "radical"
+            },
+            {
+              "arabe": "ك",
+              "latin": "ek",
+              "nature": "pronom",
+              "role": "pronom"
+            }
+          ],
+          "glose": "il te faut : tu dois",
+          "francais_indices": [
+            0,
+            1
+          ]
+        },
+        {
+          "arabe": "تمشي",
+          "latin": "tmchi",
+          "mot_id": "a1-05-mcha",
+          "nature": "verbe",
+          "parties": [
+            {
+              "arabe": "ت",
+              "latin": "t",
+              "role": "prefixe"
+            },
+            {
+              "arabe": "مشي",
+              "latin": "mchi",
+              "role": "radical"
+            }
+          ],
+          "glose": "aller, avec « elle »",
+          "francais_indices": [
+            2
+          ]
+        },
+        {
+          "arabe": "عند",
+          "latin": "3end",
+          "mot_id": null,
+          "nature": "preposition",
+          "glose": "chez",
+          "francais_indices": [
+            3
+          ]
+        },
+        {
+          "arabe": "الأخصائي",
+          "latin": "l2a5iSSa2i",
+          "mot_id": "b2-78-2a5issa2i",
+          "nature": "nom",
+          "glose": "le spécialiste",
+          "francais_indices": [
+            4,
+            5
+          ]
+        }
+      ]
+    },
+    "reponses": [
+      {
+        "arabe": "نمشي معاك عند الأخصائي، إلا بغيتي.",
+        "latin": "nmchi m3ak 3end l2a5iSSa2i, ila bghiti.",
+        "francais": "J’irai avec toi chez le spécialiste, si tu veux.",
+        "audio": null,
+        "segments": [
+          {
+            "arabe": "نمشي",
+            "latin": "nmchi",
+            "mot_id": "a1-05-mcha",
+            "nature": "verbe",
+            "parties": [
+              {
+                "arabe": "ن",
+                "latin": "n",
+                "role": "prefixe"
+              },
+              {
+                "arabe": "مشي",
+                "latin": "mchi",
+                "role": "radical"
+              }
+            ],
+            "glose": "aller, avec « je »",
+            "francais_indices": [
+              0,
+              1
+            ]
+          },
+          {
+            "arabe": "معاك",
+            "latin": "m3ak",
+            "mot_id": "a1-02-m3a",
+            "nature": "preposition",
+            "parties": [
+              {
+                "arabe": "معا",
+                "latin": "m3a",
+                "nature": "preposition",
+                "role": "radical"
+              },
+              {
+                "arabe": "ك",
+                "latin": "k",
+                "nature": "pronom",
+                "role": "pronom"
+              }
+            ],
+            "glose": "avec toi",
+            "francais_indices": [
+              2,
+              3
+            ]
+          },
+          {
+            "arabe": "عند",
+            "latin": "3end",
+            "mot_id": null,
+            "nature": "preposition",
+            "glose": "chez",
+            "francais_indices": [
+              4
+            ]
+          },
+          {
+            "arabe": "الأخصائي",
+            "latin": "l2a5iSSa2i",
+            "mot_id": "b2-78-2a5issa2i",
+            "nature": "nom",
+            "glose": "le spécialiste",
+            "francais_indices": [
+              5,
+              6
+            ]
+          },
+          {
+            "arabe": "إلا",
+            "latin": "ila",
+            "mot_id": "a1-13-ila",
+            "nature": "connecteur",
+            "glose": "si",
+            "francais_indices": [
+              7
+            ]
+          },
+          {
+            "arabe": "بغيتي",
+            "latin": "bghiti",
+            "mot_id": "a1-03-bgha",
+            "nature": "verbe",
+            "parties": [
+              {
+                "arabe": "بغي",
+                "latin": "bghi",
+                "role": "radical"
+              },
+              {
+                "arabe": "تي",
+                "latin": "ti",
+                "role": "suffixe"
+              }
+            ],
+            "glose": "tu veux",
+            "francais_indices": [
+              8,
+              9
+            ]
+          }
+        ]
+      },
+      {
+        "arabe": "إلا بغيتي، نمشي معاك عند الأخصائي.",
+        "latin": "ila bghiti, nmchi m3ak 3end l2a5iSSa2i.",
+        "francais": "Si tu veux, j’irai avec toi chez le spécialiste.",
+        "audio": null,
+        "segments": [
+          {
+            "arabe": "إلا",
+            "latin": "ila",
+            "mot_id": "a1-13-ila",
+            "nature": "connecteur",
+            "glose": "si",
+            "francais_indices": [
+              0
+            ]
+          },
+          {
+            "arabe": "بغيتي",
+            "latin": "bghiti",
+            "mot_id": "a1-03-bgha",
+            "nature": "verbe",
+            "parties": [
+              {
+                "arabe": "بغي",
+                "latin": "bghi",
+                "role": "radical"
+              },
+              {
+                "arabe": "تي",
+                "latin": "ti",
+                "role": "suffixe"
+              }
+            ],
+            "glose": "tu veux",
+            "francais_indices": [
+              1,
+              2
+            ]
+          },
+          {
+            "arabe": "نمشي",
+            "latin": "nmchi",
+            "mot_id": "a1-05-mcha",
+            "nature": "verbe",
+            "parties": [
+              {
+                "arabe": "ن",
+                "latin": "n",
+                "role": "prefixe"
+              },
+              {
+                "arabe": "مشي",
+                "latin": "mchi",
+                "role": "radical"
+              }
+            ],
+            "glose": "aller, avec « je »",
+            "francais_indices": [
+              3,
+              4
+            ]
+          },
+          {
+            "arabe": "معاك",
+            "latin": "m3ak",
+            "mot_id": "a1-02-m3a",
+            "nature": "preposition",
+            "parties": [
+              {
+                "arabe": "معا",
+                "latin": "m3a",
+                "nature": "preposition",
+                "role": "radical"
+              },
+              {
+                "arabe": "ك",
+                "latin": "k",
+                "nature": "pronom",
+                "role": "pronom"
+              }
+            ],
+            "glose": "avec toi",
+            "francais_indices": [
+              5,
+              6
+            ]
+          },
+          {
+            "arabe": "عند",
+            "latin": "3end",
+            "mot_id": null,
+            "nature": "preposition",
+            "glose": "chez",
+            "francais_indices": [
+              7
+            ]
+          },
+          {
+            "arabe": "الأخصائي",
+            "latin": "l2a5iSSa2i",
+            "mot_id": "b2-78-2a5issa2i",
+            "nature": "nom",
+            "glose": "le spécialiste",
+            "francais_indices": [
+              8,
+              9
+            ]
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "b2-78-l4-ex4",
+    "type": "ordre",
+    "consigne": "Remettre les mots dans l’ordre",
+    "explication": "Je cherche, quoi, puis entre quoi et quoi.",
+    "cibles": [
+      {
+        "sorte": "mot",
+        "id": "b2-78-tawazoun"
+      }
+    ],
+    "erreur_visee": "ordre",
+    "source": {
+      "type": "modele",
+      "ref": null
+    },
+    "doute": null,
+    "review_status": "a_relire",
+    "phrase": {
+      "arabe": "كنقلّب على التوازن بين الخدمة و الدار.",
+      "latin": "kan9elleb 3la ttawazoun bin l5edma w ddar.",
+      "francais": "Je cherche l’équilibre entre le travail et la maison.",
+      "audio": null,
+      "segments": [
+        {
+          "arabe": "كنقلّب",
+          "latin": "kan9elleb",
+          "mot_id": "a2-27-9elleb",
+          "nature": "verbe",
+          "parties": [
+            {
+              "arabe": "كن",
+              "latin": "kan",
+              "role": "prefixe"
+            },
+            {
+              "arabe": "قلّب",
+              "latin": "9elleb",
+              "role": "radical"
+            }
+          ],
+          "glose": "je cherche",
+          "francais_indices": [
+            0,
+            1
+          ]
+        },
+        {
+          "arabe": "على",
+          "latin": "3la",
+          "mot_id": "a1-05-3la",
+          "nature": "preposition",
+          "glose": "sur, à",
+          "francais_indices": [
+            0,
+            1
+          ]
+        },
+        {
+          "arabe": "التوازن",
+          "latin": "ttawazoun",
+          "mot_id": "b2-78-tawazoun",
+          "nature": "nom",
+          "glose": "l’équilibre",
+          "francais_indices": [
+            2,
+            3
+          ]
+        },
+        {
+          "arabe": "بين",
+          "latin": "bin",
+          "mot_id": "a1-10-bin",
+          "nature": "preposition",
+          "glose": "entre",
+          "francais_indices": [
+            4
+          ]
+        },
+        {
+          "arabe": "الخدمة",
+          "latin": "l5edma",
+          "mot_id": null,
+          "nature": "nom",
+          "parties": [
+            {
+              "arabe": "ال",
+              "latin": "l",
+              "role": "article"
+            },
+            {
+              "arabe": "خدمة",
+              "latin": "5edma",
+              "role": "radical"
+            }
+          ],
+          "glose": "le travail",
+          "francais_indices": [
+            5,
+            6
+          ]
+        },
+        {
+          "arabe": "و",
+          "latin": "w",
+          "mot_id": "a1-01-w",
+          "nature": "connecteur",
+          "glose": "et",
+          "francais_indices": [
+            7
+          ]
+        },
+        {
+          "arabe": "الدار",
+          "latin": "ddar",
+          "mot_id": "a1-02-ddar",
+          "nature": "nom",
+          "parties": [
+            {
+              "arabe": "ال",
+              "latin": "d",
+              "role": "article"
+            },
+            {
+              "arabe": "دار",
+              "latin": "dar",
+              "role": "radical"
+            }
+          ],
+          "glose": "la maison",
+          "francais_indices": [
+            8,
+            9
+          ]
+        }
+      ]
+    },
+    "autres_ordres": [
+      [
+        0,
+        1,
+        2,
+        3,
+        6,
+        5,
+        4
+      ]
+    ]
+  },
+  {
+    "id": "b2-78-l4-ex5",
+    "type": "association",
+    "consigne": "Relier chaque mot à son sens",
+    "explication": "Prendre soin de sa tête, comme de son dos.",
+    "cibles": [
+      {
+        "sorte": "mot",
+        "id": "b2-78-si77a-nefsiya"
+      },
+      {
+        "sorte": "mot",
+        "id": "b2-78-3ilaj-nefsi"
+      },
+      {
+        "sorte": "mot",
+        "id": "b2-78-2a5issa2i"
+      },
+      {
+        "sorte": "mot",
+        "id": "b2-78-tawazoun"
+      },
+      {
+        "sorte": "mot",
+        "id": "a2-23-ra7a"
+      }
+    ],
+    "erreur_visee": "vocabulaire",
+    "source": {
+      "type": "modele",
+      "ref": null
+    },
+    "doute": null,
+    "review_status": "a_relire",
+    "paires": [
+      {
+        "mot_id": "b2-78-si77a-nefsiya",
+        "francais": "santé mentale"
+      },
+      {
+        "mot_id": "b2-78-3ilaj-nefsi",
+        "francais": "psychothérapie"
+      },
+      {
+        "mot_id": "b2-78-2a5issa2i",
+        "francais": "spécialiste"
+      },
+      {
+        "mot_id": "b2-78-tawazoun",
+        "francais": "équilibre"
+      },
+      {
+        "mot_id": "a2-23-ra7a",
+        "francais": "repos"
+      }
+    ]
+  },
+  {
+    "id": "b2-78-l4-ex6",
+    "type": "trou",
+    "consigne": "Compléter : la santé mentale",
+    "explication": "Aussi importante que l’autre.",
+    "cibles": [
+      {
+        "sorte": "mot",
+        "id": "b2-78-si77a-nefsiya"
+      }
+    ],
+    "erreur_visee": "vocabulaire",
+    "source": {
+      "type": "modele",
+      "ref": null
+    },
+    "doute": null,
+    "review_status": "a_relire",
+    "phrase": {
+      "arabe": "الصحّة النفسية مهمّة بحال الصحّة د الجسم.",
+      "latin": "SSi77a nnefsiya mouhimma b7al SSi77a d jjism.",
+      "francais": "La santé mentale est importante comme la santé du corps.",
+      "audio": null,
+      "segments": [
+        {
+          "arabe": "الصحّة النفسية",
+          "latin": "SSi77a nnefsiya",
+          "mot_id": "b2-78-si77a-nefsiya",
+          "nature": "expression",
+          "glose": "la santé mentale",
+          "francais_indices": [
+            0,
+            1,
+            2
+          ]
+        },
+        {
+          "arabe": "مهمّة",
+          "latin": "mouhimma",
+          "mot_id": "b1-39-mouhimm",
+          "nature": "adjectif",
+          "parties": [
+            {
+              "arabe": "مهمّ",
+              "latin": "mouhimm",
+              "role": "radical"
+            },
+            {
+              "arabe": "ة",
+              "latin": "a",
+              "role": "suffixe"
+            }
+          ],
+          "glose": "importante",
+          "francais_indices": [
+            3,
+            4
+          ]
+        },
+        {
+          "arabe": "بحال",
+          "latin": "b7al",
+          "mot_id": "a1-15-b7al",
+          "nature": "preposition",
+          "glose": "comme",
+          "francais_indices": [
+            5
+          ]
+        },
+        {
+          "arabe": "الصحّة",
+          "latin": "SSi77a",
+          "mot_id": null,
+          "nature": "nom",
+          "glose": "la santé",
+          "francais_indices": [
+            6,
+            7
+          ]
+        },
+        {
+          "arabe": "د",
+          "latin": "d",
+          "mot_id": "a1-02-dyal",
+          "nature": "preposition",
+          "glose": "de : forme courte de dyal",
+          "francais_indices": [
+            8
+          ]
+        },
+        {
+          "arabe": "الجسم",
+          "latin": "jjism",
+          "mot_id": "b1-55-jism",
+          "nature": "nom",
+          "parties": [
+            {
+              "arabe": "ال",
+              "latin": "j",
+              "nature": "article",
+              "role": "article"
+            },
+            {
+              "arabe": "جسم",
+              "latin": "jism",
+              "role": "radical"
+            }
+          ],
+          "glose": "le corps",
+          "francais_indices": [
+            9
+          ]
+        }
+      ]
+    },
+    "segment": 0,
+    "distracteurs": [
+      {
+        "arabe": "العلاج النفسي",
+        "latin": "l3ilaj nnefsi"
+      },
+      {
+        "arabe": "فوّج مع راسك",
+        "latin": "fewwej m3a rasek"
+      }
+    ]
+  },
+  {
+    "id": "b2-78-l4-ex7",
+    "type": "trou",
+    "consigne": "Compléter : l’équilibre",
+    "explication": "Ni trop d’un côté, ni trop de l’autre.",
+    "cibles": [
+      {
+        "sorte": "mot",
+        "id": "b2-78-tawazoun"
+      }
+    ],
+    "erreur_visee": "vocabulaire",
+    "source": {
+      "type": "modele",
+      "ref": null
+    },
+    "doute": null,
+    "review_status": "a_relire",
+    "phrase": {
+      "arabe": "كنقلّب على التوازن بين الخدمة و الدار.",
+      "latin": "kan9elleb 3la ttawazoun bin l5edma w ddar.",
+      "francais": "Je cherche l’équilibre entre le travail et la maison.",
+      "audio": null,
+      "segments": [
+        {
+          "arabe": "كنقلّب",
+          "latin": "kan9elleb",
+          "mot_id": "a2-27-9elleb",
+          "nature": "verbe",
+          "parties": [
+            {
+              "arabe": "كن",
+              "latin": "kan",
+              "role": "prefixe"
+            },
+            {
+              "arabe": "قلّب",
+              "latin": "9elleb",
+              "role": "radical"
+            }
+          ],
+          "glose": "je cherche",
+          "francais_indices": [
+            0,
+            1
+          ]
+        },
+        {
+          "arabe": "على",
+          "latin": "3la",
+          "mot_id": "a1-05-3la",
+          "nature": "preposition",
+          "glose": "sur, à",
+          "francais_indices": [
+            0,
+            1
+          ]
+        },
+        {
+          "arabe": "التوازن",
+          "latin": "ttawazoun",
+          "mot_id": "b2-78-tawazoun",
+          "nature": "nom",
+          "glose": "l’équilibre",
+          "francais_indices": [
+            2,
+            3
+          ]
+        },
+        {
+          "arabe": "بين",
+          "latin": "bin",
+          "mot_id": "a1-10-bin",
+          "nature": "preposition",
+          "glose": "entre",
+          "francais_indices": [
+            4
+          ]
+        },
+        {
+          "arabe": "الخدمة",
+          "latin": "l5edma",
+          "mot_id": null,
+          "nature": "nom",
+          "parties": [
+            {
+              "arabe": "ال",
+              "latin": "l",
+              "role": "article"
+            },
+            {
+              "arabe": "خدمة",
+              "latin": "5edma",
+              "role": "radical"
+            }
+          ],
+          "glose": "le travail",
+          "francais_indices": [
+            5,
+            6
+          ]
+        },
+        {
+          "arabe": "و",
+          "latin": "w",
+          "mot_id": "a1-01-w",
+          "nature": "connecteur",
+          "glose": "et",
+          "francais_indices": [
+            7
+          ]
+        },
+        {
+          "arabe": "الدار",
+          "latin": "ddar",
+          "mot_id": "a1-02-ddar",
+          "nature": "nom",
+          "parties": [
+            {
+              "arabe": "ال",
+              "latin": "d",
+              "role": "article"
+            },
+            {
+              "arabe": "دار",
+              "latin": "dar",
+              "role": "radical"
+            }
+          ],
+          "glose": "la maison",
+          "francais_indices": [
+            8,
+            9
+          ]
+        }
+      ]
+    },
+    "segment": 2,
+    "distracteurs": [
+      {
+        "arabe": "الحزن",
+        "latin": "l7ouzn"
+      },
+      {
+        "arabe": "الروتين",
+        "latin": "rroutin"
+      }
+    ]
+  },
+  {
+    "id": "b2-78-l4-ex8",
+    "type": "saisie",
+    "consigne": "Écrire la phrase en darija",
+    "explication": "nmchi m3ak, 3end, puis l2a5iSSa2i.",
+    "cibles": [
+      {
+        "sorte": "mot",
+        "id": "b2-78-2a5issa2i"
+      }
+    ],
+    "erreur_visee": "vocabulaire",
+    "source": {
+      "type": "modele",
+      "ref": null
+    },
+    "doute": null,
+    "review_status": "a_relire",
+    "enonce": "Ton amie a peur d’y aller seule. Propose : « J’irai avec toi chez le spécialiste, si tu veux. » (si tu veux : ila bghiti)",
+    "reponses": [
+      {
+        "arabe": "نمشي معاك عند الأخصائي، إلا بغيتي.",
+        "latin": "nmchi m3ak 3end l2a5iSSa2i, ila bghiti.",
+        "francais": "J’irai avec toi chez le spécialiste, si tu veux.",
+        "audio": null,
+        "segments": [
+          {
+            "arabe": "نمشي",
+            "latin": "nmchi",
+            "mot_id": "a1-05-mcha",
+            "nature": "verbe",
+            "parties": [
+              {
+                "arabe": "ن",
+                "latin": "n",
+                "role": "prefixe"
+              },
+              {
+                "arabe": "مشي",
+                "latin": "mchi",
+                "role": "radical"
+              }
+            ],
+            "glose": "aller, avec « je »",
+            "francais_indices": [
+              0,
+              1
+            ]
+          },
+          {
+            "arabe": "معاك",
+            "latin": "m3ak",
+            "mot_id": "a1-02-m3a",
+            "nature": "preposition",
+            "parties": [
+              {
+                "arabe": "معا",
+                "latin": "m3a",
+                "nature": "preposition",
+                "role": "radical"
+              },
+              {
+                "arabe": "ك",
+                "latin": "k",
+                "nature": "pronom",
+                "role": "pronom"
+              }
+            ],
+            "glose": "avec toi",
+            "francais_indices": [
+              2,
+              3
+            ]
+          },
+          {
+            "arabe": "عند",
+            "latin": "3end",
+            "mot_id": null,
+            "nature": "preposition",
+            "glose": "chez",
+            "francais_indices": [
+              4
+            ]
+          },
+          {
+            "arabe": "الأخصائي",
+            "latin": "l2a5iSSa2i",
+            "mot_id": "b2-78-2a5issa2i",
+            "nature": "nom",
+            "glose": "le spécialiste",
+            "francais_indices": [
+              5,
+              6
+            ]
+          },
+          {
+            "arabe": "إلا",
+            "latin": "ila",
+            "mot_id": "a1-13-ila",
+            "nature": "connecteur",
+            "glose": "si",
+            "francais_indices": [
+              7
+            ]
+          },
+          {
+            "arabe": "بغيتي",
+            "latin": "bghiti",
+            "mot_id": "a1-03-bgha",
+            "nature": "verbe",
+            "parties": [
+              {
+                "arabe": "بغي",
+                "latin": "bghi",
+                "role": "radical"
+              },
+              {
+                "arabe": "تي",
+                "latin": "ti",
+                "role": "suffixe"
+              }
+            ],
+            "glose": "tu veux",
+            "francais_indices": [
+              8,
+              9
+            ]
+          }
+        ]
+      },
+      {
+        "arabe": "غادي نمشي معاك عند الأخصائي، إلا بغيتي.",
+        "latin": "ghadi nmchi m3ak 3end l2a5iSSa2i, ila bghiti.",
+        "francais": "J’irai avec toi chez le spécialiste, si tu veux.",
+        "audio": null,
+        "segments": [
+          {
+            "arabe": "غادي نمشي",
+            "latin": "ghadi nmchi",
+            "mot_id": "a1-05-mcha",
+            "nature": "verbe",
+            "glose": "aller, futur, avec « je »",
+            "francais_indices": [
+              0,
+              1
+            ]
+          },
+          {
+            "arabe": "معاك",
+            "latin": "m3ak",
+            "mot_id": "a1-02-m3a",
+            "nature": "preposition",
+            "parties": [
+              {
+                "arabe": "معا",
+                "latin": "m3a",
+                "nature": "preposition",
+                "role": "radical"
+              },
+              {
+                "arabe": "ك",
+                "latin": "k",
+                "nature": "pronom",
+                "role": "pronom"
+              }
+            ],
+            "glose": "avec toi",
+            "francais_indices": [
+              2,
+              3
+            ]
+          },
+          {
+            "arabe": "عند",
+            "latin": "3end",
+            "mot_id": null,
+            "nature": "preposition",
+            "glose": "chez",
+            "francais_indices": [
+              4
+            ]
+          },
+          {
+            "arabe": "الأخصائي",
+            "latin": "l2a5iSSa2i",
+            "mot_id": "b2-78-2a5issa2i",
+            "nature": "nom",
+            "glose": "le spécialiste",
+            "francais_indices": [
+              5,
+              6
+            ]
+          },
+          {
+            "arabe": "إلا",
+            "latin": "ila",
+            "mot_id": "a1-13-ila",
+            "nature": "connecteur",
+            "glose": "si",
+            "francais_indices": [
+              7
+            ]
+          },
+          {
+            "arabe": "بغيتي",
+            "latin": "bghiti",
+            "mot_id": "a1-03-bgha",
+            "nature": "verbe",
+            "parties": [
+              {
+                "arabe": "بغي",
+                "latin": "bghi",
+                "role": "radical"
+              },
+              {
+                "arabe": "تي",
+                "latin": "ti",
+                "role": "suffixe"
+              }
+            ],
+            "glose": "tu veux",
+            "francais_indices": [
+              8,
+              9
+            ]
+          }
+        ]
+      },
+      {
+        "arabe": "إلا بغيتي، نمشي معاك عند الأخصائي.",
+        "latin": "ila bghiti, nmchi m3ak 3end l2a5iSSa2i.",
+        "francais": "Si tu veux, j’irai avec toi chez le spécialiste.",
+        "audio": null,
+        "segments": [
+          {
+            "arabe": "إلا",
+            "latin": "ila",
+            "mot_id": "a1-13-ila",
+            "nature": "connecteur",
+            "glose": "si",
+            "francais_indices": [
+              0
+            ]
+          },
+          {
+            "arabe": "بغيتي",
+            "latin": "bghiti",
+            "mot_id": "a1-03-bgha",
+            "nature": "verbe",
+            "parties": [
+              {
+                "arabe": "بغي",
+                "latin": "bghi",
+                "role": "radical"
+              },
+              {
+                "arabe": "تي",
+                "latin": "ti",
+                "role": "suffixe"
+              }
+            ],
+            "glose": "tu veux",
+            "francais_indices": [
+              1,
+              2
+            ]
+          },
+          {
+            "arabe": "نمشي",
+            "latin": "nmchi",
+            "mot_id": "a1-05-mcha",
+            "nature": "verbe",
+            "parties": [
+              {
+                "arabe": "ن",
+                "latin": "n",
+                "role": "prefixe"
+              },
+              {
+                "arabe": "مشي",
+                "latin": "mchi",
+                "role": "radical"
+              }
+            ],
+            "glose": "aller, avec « je »",
+            "francais_indices": [
+              3,
+              4
+            ]
+          },
+          {
+            "arabe": "معاك",
+            "latin": "m3ak",
+            "mot_id": "a1-02-m3a",
+            "nature": "preposition",
+            "parties": [
+              {
+                "arabe": "معا",
+                "latin": "m3a",
+                "nature": "preposition",
+                "role": "radical"
+              },
+              {
+                "arabe": "ك",
+                "latin": "k",
+                "nature": "pronom",
+                "role": "pronom"
+              }
+            ],
+            "glose": "avec toi",
+            "francais_indices": [
+              5,
+              6
+            ]
+          },
+          {
+            "arabe": "عند",
+            "latin": "3end",
+            "mot_id": null,
+            "nature": "preposition",
+            "glose": "chez",
+            "francais_indices": [
+              7
+            ]
+          },
+          {
+            "arabe": "الأخصائي",
+            "latin": "l2a5iSSa2i",
+            "mot_id": "b2-78-2a5issa2i",
+            "nature": "nom",
+            "glose": "le spécialiste",
+            "francais_indices": [
+              8,
+              9
+            ]
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "b2-78-l4-ex9",
+    "type": "saisie",
+    "consigne": "Écrire la phrase en darija",
+    "explication": "l3ilaj nnefsi, 5aSSou, puis lwe9t.",
+    "cibles": [
+      {
+        "sorte": "mot",
+        "id": "b2-78-3ilaj-nefsi"
+      }
+    ],
+    "erreur_visee": "vocabulaire",
+    "source": {
+      "type": "modele",
+      "ref": null
+    },
+    "doute": null,
+    "review_status": "a_relire",
+    "enonce": "Après une seule séance, ton cousin s’étonne de ne pas être un homme neuf. Explique-lui : « La psychothérapie demande du temps. » (il demande : 5aSSou)",
+    "reponses": [
+      {
+        "arabe": "العلاج النفسي خاصّو الوقت.",
+        "latin": "l3ilaj nnefsi 5aSSou lwe9t.",
+        "francais": "La psychothérapie demande du temps.",
+        "audio": null,
+        "segments": [
+          {
+            "arabe": "العلاج النفسي",
+            "latin": "l3ilaj nnefsi",
+            "mot_id": "b2-78-3ilaj-nefsi",
+            "nature": "expression",
+            "glose": "la psychothérapie",
+            "francais_indices": [
+              0,
+              1
+            ]
+          },
+          {
+            "arabe": "خاصّو",
+            "latin": "5aSSou",
+            "mot_id": "a1-16-5assni",
+            "nature": "verbe",
+            "parties": [
+              {
+                "arabe": "خاصّ",
+                "latin": "5aSS",
+                "role": "radical"
+              },
+              {
+                "arabe": "و",
+                "latin": "ou",
+                "nature": "pronom",
+                "role": "pronom"
+              }
+            ],
+            "glose": "il lui faut, il lui manque",
+            "francais_indices": [
+              2
+            ]
+          },
+          {
+            "arabe": "الوقت",
+            "latin": "lwe9t",
+            "mot_id": "a1-12-we9t",
+            "nature": "nom",
+            "parties": [
+              {
+                "arabe": "ال",
+                "latin": "l",
+                "role": "article"
+              },
+              {
+                "arabe": "وقت",
+                "latin": "we9t",
+                "role": "radical"
+              }
+            ],
+            "glose": "le temps",
+            "francais_indices": [
+              3,
+              4
+            ]
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "b2-78-l4-ex10",
+    "type": "replique",
+    "consigne": "Choisir la bonne réponse",
+    "explication": "Répondre à la peur du regard des autres.",
+    "cibles": [
+      {
+        "sorte": "mot",
+        "id": "b2-78-2a5issa2i"
+      }
+    ],
+    "erreur_visee": "vocabulaire",
+    "source": {
+      "type": "modele",
+      "ref": null
+    },
+    "doute": null,
+    "review_status": "a_relire",
+    "contexte": "« Un psychologue ? Je ne suis pas fou ! » dit ton ami, en se frottant une dent douloureuse.",
+    "choix": [
+      {
+        "phrase": {
+          "arabe": "الروتين!",
+          "latin": "rroutin!",
+          "francais": "La routine !",
+          "audio": null,
+          "segments": [
+            {
+              "arabe": "الروتين",
+              "latin": "rroutin",
+              "mot_id": "b2-78-routin",
+              "nature": "nom",
+              "glose": "la routine",
+              "francais_indices": [
+                0,
+                1
+              ]
+            }
+          ]
+        },
+        "correcte": false,
+        "explication": "Le mot est joli, mais il ne répond à rien."
+      },
+      {
+        "phrase": {
+          "arabe": "الاكتئاب ماشي عڭز.",
+          "latin": "l2ikti2ab machi 3gez.",
+          "francais": "La dépression n’est pas de la paresse.",
+          "audio": null,
+          "segments": [
+            {
+              "arabe": "الاكتئاب",
+              "latin": "l2ikti2ab",
+              "mot_id": "b2-78-kti2ab",
+              "nature": "nom",
+              "glose": "la dépression",
+              "francais_indices": [
+                0,
+                1
+              ]
+            },
+            {
+              "arabe": "ماشي",
+              "latin": "machi",
+              "mot_id": "a1-01-machi",
+              "nature": "negation",
+              "glose": "ne… pas",
+              "francais_indices": [
+                2,
+                3,
+                4
+              ]
+            },
+            {
+              "arabe": "عڭز",
+              "latin": "3gez",
+              "mot_id": "b1-50-3gezt",
+              "nature": "nom",
+              "glose": "de la paresse",
+              "francais_indices": [
+                5,
+                6,
+                7
+              ]
+            }
+          ]
+        },
+        "correcte": false,
+        "explication": "Vrai, mais il parlait d’être fou, et tu poses un diagnostic."
+      },
+      {
+        "phrase": {
+          "arabe": "و اللي كيمشي عند طبيب السنان، واش حمق؟",
+          "latin": "w lli kaymchi 3end Tbib ssnan, wach 7me9?",
+          "francais": "Et celui qui va chez le dentiste, est-ce qu’il est fou ?",
+          "audio": null,
+          "segments": [
+            {
+              "arabe": "و",
+              "latin": "w",
+              "mot_id": "a1-01-w",
+              "nature": "connecteur",
+              "glose": "et",
+              "francais_indices": [
+                0
+              ]
+            },
+            {
+              "arabe": "اللي",
+              "latin": "lli",
+              "mot_id": null,
+              "nature": "connecteur",
+              "glose": "qui, que",
+              "francais_indices": [
+                1,
+                2
+              ]
+            },
+            {
+              "arabe": "كيمشي",
+              "latin": "kaymchi",
+              "mot_id": "a1-05-mcha",
+              "nature": "verbe",
+              "parties": [
+                {
+                  "arabe": "كي",
+                  "latin": "kay",
+                  "role": "prefixe"
+                },
+                {
+                  "arabe": "مشي",
+                  "latin": "mchi",
+                  "role": "radical"
+                }
+              ],
+              "glose": "il va",
+              "francais_indices": [
+                3
+              ]
+            },
+            {
+              "arabe": "عند",
+              "latin": "3end",
+              "mot_id": null,
+              "nature": "preposition",
+              "glose": "chez",
+              "francais_indices": [
+                4
+              ]
+            },
+            {
+              "arabe": "طبيب السنان",
+              "latin": "Tbib ssnan",
+              "mot_id": "b1-55-tbib-snan",
+              "nature": "expression",
+              "glose": "dentiste",
+              "francais_indices": [
+                5,
+                6
+              ]
+            },
+            {
+              "arabe": "واش",
+              "latin": "wach",
+              "mot_id": "a1-01-wach",
+              "nature": "interrogatif",
+              "glose": "est-ce que",
+              "francais_indices": [
+                7,
+                8
+              ]
+            },
+            {
+              "arabe": "حمق",
+              "latin": "7me9",
+              "mot_id": "b1-51-7me9",
+              "nature": "adjectif",
+              "glose": "fou",
+              "francais_indices": [
+                9,
+                10,
+                11
+              ]
+            }
+          ]
+        },
+        "correcte": true,
+        "explication": "Oui. Et pour la dent, pas besoin d’attendre non plus."
+      }
+    ]
+  },
+  {
+    "id": "b2-78-l4-ex11",
+    "type": "saisie",
+    "consigne": "Répondre en darija",
+    "explication": "kan9elleb 3la, puis ttawazoun.",
+    "cibles": [
+      {
+        "sorte": "mot",
+        "id": "b2-78-tawazoun"
+      }
+    ],
+    "erreur_visee": "vocabulaire",
+    "source": {
+      "type": "modele",
+      "ref": null
+    },
+    "doute": null,
+    "review_status": "a_relire",
+    "enonce": "La psychologue te demande : « 3la ach kat9elleb? » Réponds : « Je cherche l’équilibre. »",
+    "reponses": [
+      {
+        "arabe": "كنقلّب على التوازن.",
+        "latin": "kan9elleb 3la ttawazoun.",
+        "francais": "Je cherche l’équilibre.",
+        "audio": null,
+        "segments": [
+          {
+            "arabe": "كنقلّب",
+            "latin": "kan9elleb",
+            "mot_id": "a2-27-9elleb",
+            "nature": "verbe",
+            "parties": [
+              {
+                "arabe": "كن",
+                "latin": "kan",
+                "role": "prefixe"
+              },
+              {
+                "arabe": "قلّب",
+                "latin": "9elleb",
+                "role": "radical"
+              }
+            ],
+            "glose": "je cherche",
+            "francais_indices": [
+              0,
+              1
+            ]
+          },
+          {
+            "arabe": "على",
+            "latin": "3la",
+            "mot_id": "a1-05-3la",
+            "nature": "preposition",
+            "glose": "sur, à",
+            "francais_indices": [
+              0,
+              1
+            ]
+          },
+          {
+            "arabe": "التوازن",
+            "latin": "ttawazoun",
+            "mot_id": "b2-78-tawazoun",
+            "nature": "nom",
+            "glose": "l’équilibre",
+            "francais_indices": [
+              2,
+              3
+            ]
+          }
+        ]
+      },
+      {
+        "arabe": "أنا كنقلّب على التوازن.",
+        "latin": "ana kan9elleb 3la ttawazoun.",
+        "francais": "Moi, je cherche l’équilibre.",
+        "audio": null,
+        "segments": [
+          {
+            "arabe": "أنا",
+            "latin": "ana",
+            "mot_id": "a1-01-ana",
+            "nature": "pronom",
+            "glose": "moi, je",
+            "francais_indices": [
+              0
+            ]
+          },
+          {
+            "arabe": "كنقلّب",
+            "latin": "kan9elleb",
+            "mot_id": "a2-27-9elleb",
+            "nature": "verbe",
+            "parties": [
+              {
+                "arabe": "كن",
+                "latin": "kan",
+                "role": "prefixe"
+              },
+              {
+                "arabe": "قلّب",
+                "latin": "9elleb",
+                "role": "radical"
+              }
+            ],
+            "glose": "je cherche",
+            "francais_indices": [
+              1,
+              2
+            ]
+          },
+          {
+            "arabe": "على",
+            "latin": "3la",
+            "mot_id": "a1-05-3la",
+            "nature": "preposition",
+            "glose": "sur, à",
+            "francais_indices": [
+              1,
+              2
+            ]
+          },
+          {
+            "arabe": "التوازن",
+            "latin": "ttawazoun",
+            "mot_id": "b2-78-tawazoun",
+            "nature": "nom",
+            "glose": "l’équilibre",
+            "francais_indices": [
+              3,
+              4
+            ]
+          }
+        ]
+      },
+      {
+        "arabe": "على التوازن.",
+        "latin": "3la ttawazoun.",
+        "francais": "L’équilibre.",
+        "audio": null,
+        "segments": [
+          {
+            "arabe": "على",
+            "latin": "3la",
+            "mot_id": "a1-05-3la",
+            "nature": "preposition",
+            "glose": "sur, à",
+            "francais_indices": [
+              0,
+              1
+            ]
+          },
+          {
+            "arabe": "التوازن",
+            "latin": "ttawazoun",
+            "mot_id": "b2-78-tawazoun",
+            "nature": "nom",
+            "glose": "l’équilibre",
+            "francais_indices": [
+              0,
+              1
+            ]
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "b2-78-l5-ex1",
+    "type": "qcm",
+    "consigne": "Choisir la bonne traduction",
+    "explication": "l5edma : le travail.",
+    "cibles": [
+      {
+        "sorte": "mot",
+        "id": "b2-78-nsa-3lik"
+      }
+    ],
+    "erreur_visee": "vocabulaire",
+    "source": {
+      "type": "modele",
+      "ref": null
+    },
+    "doute": null,
+    "review_status": "a_relire",
+    "phrase": {
+      "arabe": "نسا عليك الخدمة اليوم!",
+      "latin": "nsa 3lik l5edma lyoum!",
+      "francais": "Oublie le travail aujourd’hui !",
+      "audio": null,
+      "segments": [
+        {
+          "arabe": "نسا عليك",
+          "latin": "nsa 3lik",
+          "mot_id": "b2-78-nsa-3lik",
+          "nature": "expression",
+          "glose": "oublie, laisse tomber",
+          "francais_indices": [
+            0
+          ]
+        },
+        {
+          "arabe": "الخدمة",
+          "latin": "l5edma",
+          "mot_id": null,
+          "nature": "nom",
+          "parties": [
+            {
+              "arabe": "ال",
+              "latin": "l",
+              "role": "article"
+            },
+            {
+              "arabe": "خدمة",
+              "latin": "5edma",
+              "role": "radical"
+            }
+          ],
+          "glose": "le travail",
+          "francais_indices": [
+            1,
+            2
+          ]
+        },
+        {
+          "arabe": "اليوم",
+          "latin": "lyoum",
+          "mot_id": "a1-06-lyoum",
+          "nature": "adverbe",
+          "glose": "aujourd’hui",
+          "francais_indices": [
+            3
+          ]
+        }
+      ]
+    },
+    "choix": [
+      "Va au travail aujourd’hui !",
+      "Oublie le travail aujourd’hui !",
+      "Tu as oublié ton travail aujourd’hui !"
+    ],
+    "bonne": 1
+  },
+  {
+    "id": "b2-78-l5-ex2",
+    "type": "trou",
+    "consigne": "Compléter : change-toi les idées",
+    "explication": "Un conseil d’ami, le vendredi soir.",
+    "cibles": [
+      {
+        "sorte": "mot",
+        "id": "b2-78-fewwej-m3a-rasek"
+      }
+    ],
+    "erreur_visee": "vocabulaire",
+    "source": {
+      "type": "modele",
+      "ref": null
+    },
+    "doute": null,
+    "review_status": "a_relire",
+    "phrase": {
+      "arabe": "خرج، فوّج مع راسك!",
+      "latin": "5rej, fewwej m3a rasek!",
+      "francais": "Sors, change-toi les idées !",
+      "audio": null,
+      "segments": [
+        {
+          "arabe": "خرج",
+          "latin": "5rej",
+          "mot_id": "a1-13-5rej",
+          "nature": "verbe",
+          "glose": "sors",
+          "francais_indices": [
+            0
+          ]
+        },
+        {
+          "arabe": "فوّج مع راسك",
+          "latin": "fewwej m3a rasek",
+          "mot_id": "b2-78-fewwej-m3a-rasek",
+          "nature": "expression",
+          "glose": "change-toi les idées",
+          "francais_indices": [
+            1,
+            2,
+            3
+          ]
+        }
+      ]
+    },
+    "segment": 1,
+    "distracteurs": [
+      {
+        "arabe": "نبعّد",
+        "latin": "nbe33ed"
+      },
+      {
+        "arabe": "ماشي بوحدك",
+        "latin": "machi bou7dek"
+      }
+    ]
+  },
+  {
+    "id": "b2-78-l5-ex3",
+    "type": "conjugaison",
+    "consigne": "Conjuguer « souffler » au passé, avec « nous »",
+    "explication": "« Nous » au passé : -na.",
+    "cibles": [
+      {
+        "sorte": "conjugaison",
+        "id": "b2-78-fewwej",
+        "temps": "passe"
+      }
+    ],
+    "erreur_visee": "personne",
+    "source": {
+      "type": "modele",
+      "ref": null
+    },
+    "doute": null,
+    "review_status": "a_relire",
+    "verbe_id": "b2-78-fewwej",
+    "temps": "passe",
+    "personne": "1p",
+    "polarite": "affirmatif",
+    "phrase": {
+      "arabe": "مشينا ل البحر، و فوّجنا.",
+      "latin": "mchina l lb7er, w fewwejna.",
+      "francais": "Nous sommes allés à la mer, et nous avons soufflé.",
+      "audio": null,
+      "segments": [
+        {
+          "arabe": "مشينا",
+          "latin": "mchina",
+          "mot_id": "a1-05-mcha",
+          "nature": "verbe",
+          "glose": "nous sommes allés",
+          "francais_indices": [
+            0,
+            1,
+            2
+          ]
+        },
+        {
+          "arabe": "ل",
+          "latin": "l",
+          "mot_id": null,
+          "nature": "preposition",
+          "glose": "à",
+          "francais_indices": [
+            3
+          ]
+        },
+        {
+          "arabe": "البحر",
+          "latin": "lb7er",
+          "mot_id": "a1-05-b7er",
+          "nature": "nom",
+          "parties": [
+            {
+              "arabe": "ال",
+              "latin": "l",
+              "role": "article"
+            },
+            {
+              "arabe": "بحر",
+              "latin": "b7er",
+              "role": "radical"
+            }
+          ],
+          "glose": "la mer, la plage",
+          "francais_indices": [
+            4,
+            5
+          ]
+        },
+        {
+          "arabe": "و",
+          "latin": "w",
+          "mot_id": "a1-01-w",
+          "nature": "connecteur",
+          "glose": "et",
+          "francais_indices": [
+            6
+          ]
+        },
+        {
+          "arabe": "فوّجنا",
+          "latin": "fewwejna",
+          "mot_id": "b2-78-fewwej",
+          "nature": "verbe",
+          "glose": "nous avons soufflé",
+          "francais_indices": [
+            7,
+            8,
+            9
+          ]
+        }
+      ]
+    }
+  },
+  {
+    "id": "b2-78-l5-ex4",
+    "type": "ordre",
+    "consigne": "Remettre les mots dans l’ordre",
+    "explication": "Je veux, m’éloigner, un peu, puis de quoi.",
+    "cibles": [
+      {
+        "sorte": "mot",
+        "id": "b2-78-nbe33ed"
+      }
+    ],
+    "erreur_visee": "ordre",
+    "source": {
+      "type": "modele",
+      "ref": null
+    },
+    "doute": null,
+    "review_status": "a_relire",
+    "phrase": {
+      "arabe": "بغيت نبعّد شوية على التيليفون.",
+      "latin": "bghit nbe33ed chwiya 3la ttilifoun.",
+      "francais": "Je veux m’éloigner un peu du téléphone.",
+      "audio": null,
+      "segments": [
+        {
+          "arabe": "بغيت",
+          "latin": "bghit",
+          "mot_id": "a1-03-bgha",
+          "nature": "verbe",
+          "parties": [
+            {
+              "arabe": "بغي",
+              "latin": "bghi",
+              "role": "radical"
+            },
+            {
+              "arabe": "ت",
+              "latin": "t",
+              "role": "suffixe"
+            }
+          ],
+          "glose": "je veux",
+          "francais_indices": [
+            0,
+            1
+          ]
+        },
+        {
+          "arabe": "نبعّد",
+          "latin": "nbe33ed",
+          "mot_id": "b2-78-nbe33ed",
+          "nature": "verbe",
+          "glose": "m’éloigner, avec « je »",
+          "francais_indices": [
+            2,
+            3
+          ]
+        },
+        {
+          "arabe": "شوية",
+          "latin": "chwiya",
+          "mot_id": "a1-01-chwiya",
+          "nature": "adverbe",
+          "glose": "un peu",
+          "francais_indices": [
+            4,
+            5
+          ]
+        },
+        {
+          "arabe": "على",
+          "latin": "3la",
+          "mot_id": "a1-05-3la",
+          "nature": "preposition",
+          "glose": "sur, à",
+          "francais_indices": [
+            6
+          ]
+        },
+        {
+          "arabe": "التيليفون",
+          "latin": "ttilifoun",
+          "mot_id": "a1-14-tilifoun",
+          "nature": "nom",
+          "parties": [
+            {
+              "arabe": "ال",
+              "latin": "t",
+              "role": "article"
+            },
+            {
+              "arabe": "تيليفون",
+              "latin": "tilifoun",
+              "role": "radical"
+            }
+          ],
+          "glose": "le téléphone",
+          "francais_indices": [
+            7
+          ]
+        }
+      ]
+    },
+    "autres_ordres": [
+      [
+        0,
+        1,
+        3,
+        4,
+        2
+      ]
+    ]
+  },
+  {
+    "id": "b2-78-l5-ex5",
+    "type": "association",
+    "consigne": "Relier chaque mot à son sens",
+    "explication": "De quoi remplir un dimanche.",
+    "cibles": [
+      {
+        "sorte": "mot",
+        "id": "b2-78-fewwej-m3a-rasek"
+      },
+      {
+        "sorte": "mot",
+        "id": "b2-78-nbe33ed"
+      },
+      {
+        "sorte": "mot",
+        "id": "b2-78-nsa-3lik"
+      },
+      {
+        "sorte": "mot",
+        "id": "b2-78-terfih"
+      },
+      {
+        "sorte": "mot",
+        "id": "b2-78-mkalmi"
+      }
+    ],
+    "erreur_visee": "vocabulaire",
+    "source": {
+      "type": "modele",
+      "ref": null
+    },
+    "doute": null,
+    "review_status": "a_relire",
+    "paires": [
+      {
+        "mot_id": "b2-78-fewwej-m3a-rasek",
+        "francais": "change-toi les idées"
+      },
+      {
+        "mot_id": "b2-78-nbe33ed",
+        "francais": "m’éloigner"
+      },
+      {
+        "mot_id": "b2-78-nsa-3lik",
+        "francais": "laisse tomber"
+      },
+      {
+        "mot_id": "b2-78-terfih",
+        "francais": "détente"
+      },
+      {
+        "mot_id": "b2-78-mkalmi",
+        "francais": "calme"
+      }
+    ]
+  },
+  {
+    "id": "b2-78-l5-ex6",
+    "type": "trou",
+    "consigne": "Compléter : calme",
+    "explication": "Une journée sans cris ni sonnerie.",
+    "cibles": [
+      {
+        "sorte": "mot",
+        "id": "b2-78-mkalmi"
+      }
+    ],
+    "erreur_visee": "vocabulaire",
+    "source": {
+      "type": "modele",
+      "ref": null
+    },
+    "doute": null,
+    "review_status": "a_relire",
+    "phrase": {
+      "arabe": "كان نهاري مكالمي.",
+      "latin": "kan nhari mkalmi.",
+      "francais": "Ma journée a été calme.",
+      "audio": "b2-78/ecoute-19.mp3",
+      "segments": [
+        {
+          "arabe": "كان",
+          "latin": "kan",
+          "mot_id": "a1-02-kan",
+          "nature": "verbe",
+          "parties": [
+            {
+              "arabe": "كان",
+              "latin": "kan",
+              "role": "radical"
+            }
+          ],
+          "glose": "il était",
+          "francais_indices": [
+            2,
+            3
+          ]
+        },
+        {
+          "arabe": "نهاري",
+          "latin": "nhari",
+          "mot_id": "a1-06-nhar",
+          "nature": "nom",
+          "parties": [
+            {
+              "arabe": "نهار",
+              "latin": "nhar",
+              "role": "radical"
+            },
+            {
+              "arabe": "ي",
+              "latin": "i",
+              "nature": "pronom",
+              "role": "pronom"
+            }
+          ],
+          "glose": "ma journée",
+          "francais_indices": [
+            0,
+            1
+          ]
+        },
+        {
+          "arabe": "مكالمي",
+          "latin": "mkalmi",
+          "mot_id": "b2-78-mkalmi",
+          "nature": "adjectif",
+          "glose": "calme",
+          "francais_indices": [
+            4
+          ]
+        }
+      ]
+    },
+    "segment": 2,
+    "distracteurs": [
+      {
+        "arabe": "مستريسي",
+        "latin": "mstressi"
+      },
+      {
+        "arabe": "كيعيّي",
+        "latin": "kay3eyyi"
+      }
+    ]
+  },
+  {
+    "id": "b2-78-l5-ex7",
+    "type": "trou",
+    "consigne": "Compléter : la détente",
+    "explication": "Un film, une partie de cartes, une heure à rire.",
+    "cibles": [
+      {
+        "sorte": "mot",
+        "id": "b2-78-terfih"
+      }
+    ],
+    "erreur_visee": "vocabulaire",
+    "source": {
+      "type": "modele",
+      "ref": null
+    },
+    "doute": null,
+    "review_status": "a_relire",
+    "phrase": {
+      "arabe": "الترفيه كيعاون، واخا غير ساعة.",
+      "latin": "tterfih kay3awen, wa5a ghir sa3a.",
+      "francais": "La détente aide, même si c’est seulement une heure.",
+      "audio": null,
+      "segments": [
+        {
+          "arabe": "الترفيه",
+          "latin": "tterfih",
+          "mot_id": "b2-78-terfih",
+          "nature": "nom",
+          "glose": "la détente, la distraction",
+          "francais_indices": [
+            0,
+            1
+          ]
+        },
+        {
+          "arabe": "كيعاون",
+          "latin": "kay3awen",
+          "mot_id": "a2-25-3awen",
+          "nature": "verbe",
+          "glose": "il aide",
+          "francais_indices": [
+            2
+          ]
+        },
+        {
+          "arabe": "واخا",
+          "latin": "wa5a",
+          "mot_id": "a1-03-wa5a",
+          "nature": "expression",
+          "glose": "d’accord",
+          "francais_indices": [
+            3,
+            4
+          ]
+        },
+        {
+          "arabe": "غير",
+          "latin": "ghir",
+          "mot_id": "a1-04-ghir",
+          "nature": "adverbe",
+          "glose": "seulement",
+          "francais_indices": [
+            5,
+            6,
+            7
+          ]
+        },
+        {
+          "arabe": "ساعة",
+          "latin": "sa3a",
+          "mot_id": "a1-06-sa3a",
+          "nature": "nom",
+          "glose": "heure",
+          "francais_indices": [
+            8,
+            9
+          ]
+        }
+      ]
+    },
+    "segment": 0,
+    "distracteurs": [
+      {
+        "arabe": "التوتّر",
+        "latin": "ttawattour"
+      },
+      {
+        "arabe": "الأعصاب",
+        "latin": "l2a3Sab"
+      }
+    ]
+  },
+  {
+    "id": "b2-78-l5-ex8",
+    "type": "saisie",
+    "consigne": "Écrire la phrase en darija",
+    "explication": "nbe33ed, chwiya, puis 3la.",
+    "cibles": [
+      {
+        "sorte": "mot",
+        "id": "b2-78-nbe33ed"
+      }
+    ],
+    "erreur_visee": "vocabulaire",
+    "source": {
+      "type": "modele",
+      "ref": null
+    },
+    "doute": null,
+    "review_status": "a_relire",
+    "enonce": "Ton téléphone vibre pour la centième fois de la journée. Décide : « Je veux m’éloigner un peu du téléphone. »",
+    "reponses": [
+      {
+        "arabe": "بغيت نبعّد شوية على التيليفون.",
+        "latin": "bghit nbe33ed chwiya 3la ttilifoun.",
+        "francais": "Je veux m’éloigner un peu du téléphone.",
+        "audio": null,
+        "segments": [
+          {
+            "arabe": "بغيت",
+            "latin": "bghit",
+            "mot_id": "a1-03-bgha",
+            "nature": "verbe",
+            "parties": [
+              {
+                "arabe": "بغي",
+                "latin": "bghi",
+                "role": "radical"
+              },
+              {
+                "arabe": "ت",
+                "latin": "t",
+                "role": "suffixe"
+              }
+            ],
+            "glose": "je veux",
+            "francais_indices": [
+              0,
+              1
+            ]
+          },
+          {
+            "arabe": "نبعّد",
+            "latin": "nbe33ed",
+            "mot_id": "b2-78-nbe33ed",
+            "nature": "verbe",
+            "glose": "m’éloigner, avec « je »",
+            "francais_indices": [
+              2,
+              3
+            ]
+          },
+          {
+            "arabe": "شوية",
+            "latin": "chwiya",
+            "mot_id": "a1-01-chwiya",
+            "nature": "adverbe",
+            "glose": "un peu",
+            "francais_indices": [
+              4,
+              5
+            ]
+          },
+          {
+            "arabe": "على",
+            "latin": "3la",
+            "mot_id": "a1-05-3la",
+            "nature": "preposition",
+            "glose": "sur, à",
+            "francais_indices": [
+              6
+            ]
+          },
+          {
+            "arabe": "التيليفون",
+            "latin": "ttilifoun",
+            "mot_id": "a1-14-tilifoun",
+            "nature": "nom",
+            "parties": [
+              {
+                "arabe": "ال",
+                "latin": "t",
+                "role": "article"
+              },
+              {
+                "arabe": "تيليفون",
+                "latin": "tilifoun",
+                "role": "radical"
+              }
+            ],
+            "glose": "le téléphone",
+            "francais_indices": [
+              7
+            ]
+          }
+        ]
+      },
+      {
+        "arabe": "بغيت نبعّد على التيليفون شوية.",
+        "latin": "bghit nbe33ed 3la ttilifoun chwiya.",
+        "francais": "Je veux m’éloigner du téléphone un peu.",
+        "audio": null,
+        "segments": [
+          {
+            "arabe": "بغيت",
+            "latin": "bghit",
+            "mot_id": "a1-03-bgha",
+            "nature": "verbe",
+            "parties": [
+              {
+                "arabe": "بغي",
+                "latin": "bghi",
+                "role": "radical"
+              },
+              {
+                "arabe": "ت",
+                "latin": "t",
+                "role": "suffixe"
+              }
+            ],
+            "glose": "je veux",
+            "francais_indices": [
+              0,
+              1
+            ]
+          },
+          {
+            "arabe": "نبعّد",
+            "latin": "nbe33ed",
+            "mot_id": "b2-78-nbe33ed",
+            "nature": "verbe",
+            "glose": "m’éloigner, avec « je »",
+            "francais_indices": [
+              2,
+              3
+            ]
+          },
+          {
+            "arabe": "على",
+            "latin": "3la",
+            "mot_id": "a1-05-3la",
+            "nature": "preposition",
+            "glose": "sur, à",
+            "francais_indices": [
+              4
+            ]
+          },
+          {
+            "arabe": "التيليفون",
+            "latin": "ttilifoun",
+            "mot_id": "a1-14-tilifoun",
+            "nature": "nom",
+            "parties": [
+              {
+                "arabe": "ال",
+                "latin": "t",
+                "role": "article"
+              },
+              {
+                "arabe": "تيليفون",
+                "latin": "tilifoun",
+                "role": "radical"
+              }
+            ],
+            "glose": "le téléphone",
+            "francais_indices": [
+              5
+            ]
+          },
+          {
+            "arabe": "شوية",
+            "latin": "chwiya",
+            "mot_id": "a1-01-chwiya",
+            "nature": "adverbe",
+            "glose": "un peu",
+            "francais_indices": [
+              6,
+              7
+            ]
+          }
+        ]
+      },
+      {
+        "arabe": "بغيت نبعّد على التيليفون.",
+        "latin": "bghit nbe33ed 3la ttilifoun.",
+        "francais": "Je veux m’éloigner du téléphone.",
+        "audio": null,
+        "segments": [
+          {
+            "arabe": "بغيت",
+            "latin": "bghit",
+            "mot_id": "a1-03-bgha",
+            "nature": "verbe",
+            "parties": [
+              {
+                "arabe": "بغي",
+                "latin": "bghi",
+                "role": "radical"
+              },
+              {
+                "arabe": "ت",
+                "latin": "t",
+                "role": "suffixe"
+              }
+            ],
+            "glose": "je veux",
+            "francais_indices": [
+              0,
+              1
+            ]
+          },
+          {
+            "arabe": "نبعّد",
+            "latin": "nbe33ed",
+            "mot_id": "b2-78-nbe33ed",
+            "nature": "verbe",
+            "glose": "m’éloigner, avec « je »",
+            "francais_indices": [
+              2,
+              3
+            ]
+          },
+          {
+            "arabe": "على",
+            "latin": "3la",
+            "mot_id": "a1-05-3la",
+            "nature": "preposition",
+            "glose": "sur, à",
+            "francais_indices": [
+              4
+            ]
+          },
+          {
+            "arabe": "التيليفون",
+            "latin": "ttilifoun",
+            "mot_id": "a1-14-tilifoun",
+            "nature": "nom",
+            "parties": [
+              {
+                "arabe": "ال",
+                "latin": "t",
+                "role": "article"
+              },
+              {
+                "arabe": "تيليفون",
+                "latin": "tilifoun",
+                "role": "radical"
+              }
+            ],
+            "glose": "le téléphone",
+            "francais_indices": [
+              5
+            ]
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "b2-78-l5-ex9",
+    "type": "saisie",
+    "consigne": "Écrire la phrase en darija",
+    "explication": "5aSSni, nfewwej, puis chwiya.",
+    "cibles": [
+      {
+        "sorte": "mot",
+        "id": "b2-78-fewwej"
+      }
+    ],
+    "erreur_visee": "vocabulaire",
+    "source": {
+      "type": "modele",
+      "ref": null
+    },
+    "doute": null,
+    "review_status": "a_relire",
+    "enonce": "Tu travailles depuis dix jours sans pause, et tu viens de dire « allô » à ton miroir. Reconnais : « J’ai besoin de souffler un peu. »",
+    "reponses": [
+      {
+        "arabe": "خاصّني نفوّج شوية.",
+        "latin": "5aSSni nfewwej chwiya.",
+        "francais": "J’ai besoin de souffler un peu.",
+        "audio": null,
+        "segments": [
+          {
+            "arabe": "خاصّني",
+            "latin": "5aSSni",
+            "mot_id": "a1-16-5assni",
+            "nature": "verbe",
+            "parties": [
+              {
+                "arabe": "خاصّ",
+                "latin": "5aSS",
+                "role": "radical"
+              },
+              {
+                "arabe": "ني",
+                "latin": "ni",
+                "nature": "pronom",
+                "role": "pronom"
+              }
+            ],
+            "glose": "il me faut : je dois",
+            "francais_indices": [
+              0,
+              1,
+              2,
+              3
+            ]
+          },
+          {
+            "arabe": "نفوّج",
+            "latin": "nfewwej",
+            "mot_id": "b2-78-fewwej",
+            "nature": "verbe",
+            "glose": "souffler, avec « je »",
+            "francais_indices": [
+              4
+            ]
+          },
+          {
+            "arabe": "شوية",
+            "latin": "chwiya",
+            "mot_id": "a1-01-chwiya",
+            "nature": "adverbe",
+            "glose": "un peu",
+            "francais_indices": [
+              5,
+              6
+            ]
+          }
+        ]
+      },
+      {
+        "arabe": "أنا خاصّني نفوّج شوية.",
+        "latin": "ana 5aSSni nfewwej chwiya.",
+        "francais": "Moi, j’ai besoin de souffler un peu.",
+        "audio": null,
+        "segments": [
+          {
+            "arabe": "أنا",
+            "latin": "ana",
+            "mot_id": "a1-01-ana",
+            "nature": "pronom",
+            "glose": "moi, je",
+            "francais_indices": [
+              0
+            ]
+          },
+          {
+            "arabe": "خاصّني",
+            "latin": "5aSSni",
+            "mot_id": "a1-16-5assni",
+            "nature": "verbe",
+            "parties": [
+              {
+                "arabe": "خاصّ",
+                "latin": "5aSS",
+                "role": "radical"
+              },
+              {
+                "arabe": "ني",
+                "latin": "ni",
+                "nature": "pronom",
+                "role": "pronom"
+              }
+            ],
+            "glose": "il me faut : je dois",
+            "francais_indices": [
+              1,
+              2,
+              3,
+              4
+            ]
+          },
+          {
+            "arabe": "نفوّج",
+            "latin": "nfewwej",
+            "mot_id": "b2-78-fewwej",
+            "nature": "verbe",
+            "glose": "souffler, avec « je »",
+            "francais_indices": [
+              5
+            ]
+          },
+          {
+            "arabe": "شوية",
+            "latin": "chwiya",
+            "mot_id": "a1-01-chwiya",
+            "nature": "adverbe",
+            "glose": "un peu",
+            "francais_indices": [
+              6,
+              7
+            ]
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "b2-78-l5-ex10",
+    "type": "replique",
+    "consigne": "Choisir la bonne réponse",
+    "explication": "Encourager quelqu’un qui ose enfin s’arrêter.",
+    "cibles": [
+      {
+        "sorte": "mot",
+        "id": "b2-78-fewwej-m3a-rasek"
+      }
+    ],
+    "erreur_visee": "vocabulaire",
+    "source": {
+      "type": "modele",
+      "ref": null
+    },
+    "doute": null,
+    "review_status": "a_relire",
+    "contexte": "Mehdi pose son premier jour de congé depuis deux ans. Il demande, inquiet, s’il doit emporter son ordinateur à la plage.",
+    "choix": [
+      {
+        "phrase": {
+          "arabe": "نسا عليك الخدمة، و فوّج مع راسك!",
+          "latin": "nsa 3lik l5edma, w fewwej m3a rasek!",
+          "francais": "Oublie le travail, et change-toi les idées !",
+          "audio": null,
+          "segments": [
+            {
+              "arabe": "نسا عليك",
+              "latin": "nsa 3lik",
+              "mot_id": "b2-78-nsa-3lik",
+              "nature": "expression",
+              "glose": "oublie, laisse tomber",
+              "francais_indices": [
+                0
+              ]
+            },
+            {
+              "arabe": "الخدمة",
+              "latin": "l5edma",
+              "mot_id": null,
+              "nature": "nom",
+              "parties": [
+                {
+                  "arabe": "ال",
+                  "latin": "l",
+                  "role": "article"
+                },
+                {
+                  "arabe": "خدمة",
+                  "latin": "5edma",
+                  "role": "radical"
+                }
+              ],
+              "glose": "le travail",
+              "francais_indices": [
+                1,
+                2
+              ]
+            },
+            {
+              "arabe": "و",
+              "latin": "w",
+              "mot_id": "a1-01-w",
+              "nature": "connecteur",
+              "glose": "et",
+              "francais_indices": [
+                3
+              ]
+            },
+            {
+              "arabe": "فوّج مع راسك",
+              "latin": "fewwej m3a rasek",
+              "mot_id": "b2-78-fewwej-m3a-rasek",
+              "nature": "expression",
+              "glose": "change-toi les idées",
+              "francais_indices": [
+                4,
+                5,
+                6
+              ]
+            }
+          ]
+        },
+        "correcte": true,
+        "explication": "Oui. Le sable et les claviers ne s’entendent pas."
+      },
+      {
+        "phrase": {
+          "arabe": "جاوب المدير دابا!",
+          "latin": "jaweb lmoudir daba!",
+          "francais": "Réponds au directeur maintenant !",
+          "audio": null,
+          "segments": [
+            {
+              "arabe": "جاوب",
+              "latin": "jaweb",
+              "mot_id": "a1-14-jaweb",
+              "nature": "verbe",
+              "glose": "réponds",
+              "francais_indices": [
+                0
+              ]
+            },
+            {
+              "arabe": "المدير",
+              "latin": "lmoudir",
+              "mot_id": "a2-28-moudir",
+              "nature": "nom",
+              "parties": [
+                {
+                  "arabe": "ال",
+                  "latin": "l",
+                  "role": "article"
+                },
+                {
+                  "arabe": "مدير",
+                  "latin": "moudir",
+                  "role": "radical"
+                }
+              ],
+              "glose": "le directeur",
+              "francais_indices": [
+                1,
+                2
+              ]
+            },
+            {
+              "arabe": "دابا",
+              "latin": "daba",
+              "mot_id": "a1-02-daba",
+              "nature": "adverbe",
+              "glose": "maintenant",
+              "francais_indices": [
+                3
+              ]
+            }
+          ]
+        },
+        "correcte": false,
+        "explication": "À la plage ? C’est exactement ce qu’il fuit."
+      },
+      {
+        "phrase": {
+          "arabe": "ما بقيتش قادر.",
+          "latin": "ma b9itch 9ader.",
+          "francais": "Je n’en peux plus.",
+          "audio": null,
+          "segments": [
+            {
+              "arabe": "ما بقيتش قادر",
+              "latin": "ma b9itch 9ader",
+              "mot_id": "b2-78-ma-b9itch-9ader",
+              "nature": "expression",
+              "glose": "je n’arrive plus à ; je n’en peux plus",
+              "francais_indices": [
+                0,
+                1,
+                2,
+                3,
+                4
+              ]
+            }
+          ]
+        },
+        "correcte": false,
+        "explication": "Lui non plus. C’est pour ça qu’il part."
+      }
+    ]
+  },
+  {
+    "id": "b2-78-l5-ex11",
+    "type": "saisie",
+    "consigne": "Répondre en darija",
+    "explication": "nhari, kan, puis mkalmi.",
+    "cibles": [
+      {
+        "sorte": "mot",
+        "id": "b2-78-mkalmi"
+      }
+    ],
+    "erreur_visee": "vocabulaire",
+    "source": {
+      "type": "modele",
+      "ref": null
+    },
+    "doute": null,
+    "review_status": "a_relire",
+    "enonce": "Le soir, on te demande : « kifach daz nharek? » Réponds : « Ma journée a été calme. »",
+    "reponses": [
+      {
+        "arabe": "كان نهاري مكالمي.",
+        "latin": "kan nhari mkalmi.",
+        "francais": "Ma journée a été calme.",
+        "audio": "b2-78/ecoute-19.mp3",
+        "segments": [
+          {
+            "arabe": "كان",
+            "latin": "kan",
+            "mot_id": "a1-02-kan",
+            "nature": "verbe",
+            "parties": [
+              {
+                "arabe": "كان",
+                "latin": "kan",
+                "role": "radical"
+              }
+            ],
+            "glose": "il était",
+            "francais_indices": [
+              2,
+              3
+            ]
+          },
+          {
+            "arabe": "نهاري",
+            "latin": "nhari",
+            "mot_id": "a1-06-nhar",
+            "nature": "nom",
+            "parties": [
+              {
+                "arabe": "نهار",
+                "latin": "nhar",
+                "role": "radical"
+              },
+              {
+                "arabe": "ي",
+                "latin": "i",
+                "nature": "pronom",
+                "role": "pronom"
+              }
+            ],
+            "glose": "ma journée",
+            "francais_indices": [
+              0,
+              1
+            ]
+          },
+          {
+            "arabe": "مكالمي",
+            "latin": "mkalmi",
+            "mot_id": "b2-78-mkalmi",
+            "nature": "adjectif",
+            "glose": "calme",
+            "francais_indices": [
+              4
+            ]
+          }
+        ]
+      },
+      {
+        "arabe": "نهاري كان مكالمي.",
+        "latin": "nhari kan mkalmi.",
+        "francais": "Ma journée a été calme.",
+        "audio": null,
+        "segments": [
+          {
+            "arabe": "نهاري",
+            "latin": "nhari",
+            "mot_id": "a1-06-nhar",
+            "nature": "nom",
+            "parties": [
+              {
+                "arabe": "نهار",
+                "latin": "nhar",
+                "role": "radical"
+              },
+              {
+                "arabe": "ي",
+                "latin": "i",
+                "nature": "pronom",
+                "role": "pronom"
+              }
+            ],
+            "glose": "ma journée",
+            "francais_indices": [
+              0,
+              1
+            ]
+          },
+          {
+            "arabe": "كان",
+            "latin": "kan",
+            "mot_id": "a1-02-kan",
+            "nature": "verbe",
+            "parties": [
+              {
+                "arabe": "كان",
+                "latin": "kan",
+                "role": "radical"
+              }
+            ],
+            "glose": "il était",
+            "francais_indices": [
+              2,
+              3
+            ]
+          },
+          {
+            "arabe": "مكالمي",
+            "latin": "mkalmi",
+            "mot_id": "b2-78-mkalmi",
+            "nature": "adjectif",
+            "glose": "calme",
+            "francais_indices": [
+              4
+            ]
+          }
+        ]
+      },
+      {
+        "arabe": "داز مكالمي.",
+        "latin": "daz mkalmi.",
+        "francais": "Elle s’est passée calmement.",
+        "audio": null,
+        "segments": [
+          {
+            "arabe": "داز",
+            "latin": "daz",
+            "mot_id": "a2-22-daz",
+            "nature": "verbe",
+            "parties": [
+              {
+                "arabe": "داز",
+                "latin": "daz",
+                "role": "radical"
+              }
+            ],
+            "glose": "il est passé",
+            "francais_indices": [
+              0,
+              1,
+              2,
+              3
+            ]
+          },
+          {
+            "arabe": "مكالمي",
+            "latin": "mkalmi",
+            "mot_id": "b2-78-mkalmi",
+            "nature": "adjectif",
+            "glose": "calme",
+            "francais_indices": [
+              4
+            ]
+          }
+        ]
+      },
+      {
+        "arabe": "كان مكالمي.",
+        "latin": "kan mkalmi.",
+        "francais": "Elle a été calme.",
+        "audio": null,
+        "segments": [
+          {
+            "arabe": "كان",
+            "latin": "kan",
+            "mot_id": "a1-02-kan",
+            "nature": "verbe",
+            "parties": [
+              {
+                "arabe": "كان",
+                "latin": "kan",
+                "role": "radical"
+              }
+            ],
+            "glose": "il était",
+            "francais_indices": [
+              0,
+              1,
+              2
+            ]
+          },
+          {
+            "arabe": "مكالمي",
+            "latin": "mkalmi",
+            "mot_id": "b2-78-mkalmi",
+            "nature": "adjectif",
+            "glose": "calme",
+            "francais_indices": [
+              3
+            ]
+          }
+        ]
+      }
+    ]
+  }
+]
