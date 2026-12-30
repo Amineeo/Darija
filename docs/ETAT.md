@@ -238,7 +238,7 @@
   - toutes les notions de `content/grammaire.json` ont maintenant leur fiche ; le test de la carte des notions vérifie l'état « à venir » en retirant une fiche ;
   - Parcours 83 et 84, puis parcours de suivi avec 84 unités : aucun défaut mesuré ; écrans contrôlés en clair et en sombre ;
   - premier parcours de la 83 arrêté par le script lui-même, qui confondait les jetons « b » et « b liddin » : `scripts/lib/remplir.ts` corrigé, avec son test, puis parcours rejoué en entier.
-- Unités B2 85 (le darija des jeunes) et 86 (les malentendus culturels), écrites le 30 décembre 2026, en attente de l'accord de l'utilisateur pour la fusion :
+- Unités B2 85 (le darija des jeunes) et 86 (les malentendus culturels), écrites le 30 décembre 2026 et fusionnées le même jour, avec l'accord de l'utilisateur :
   - chacune : 3 fiches, 5 leçons, 55 exercices, dialogue, texte, mise en situation ; 31 et 29 enregistrements réels, comparés à leur texte par transcription automatique ;
   - relues une fois par `relecteur-darija`, puis corrigées ; 14,83 % de mots sans enregistrement (342 sur 2 306) : la limite reste proche ;
   - bulles des unités 45, 47, 52, 55 et 56 où un identifiant technique suivait la traduction (« mets de côté@… ») : corrigées ;
