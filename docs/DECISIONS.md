@@ -885,6 +885,19 @@ Plan accepté par l'utilisateur le 27 décembre 2026.
 | « C'est ce que je veux dire » : `hadchi lli bghit ngoul` | `hada houwa chnou…` calque le français |
 | Une casserole : `kasrouna` | forme de la source, sans le `o` interdit |
 
+## Unités B2 89 et 90
+
+| Décision | Raison |
+|---|---|
+| Chaque forme entendue (`tanhDer`, `hir`, `hnaya`…) porte une note et sa forme neutre, « pour parler, garde… » | l'utilisateur apprend à les reconnaître, pas à mélanger les parlers |
+| Aucune région n'est attribuée à ta- | la source ne le dit pas |
+| ta- → ka- limité au verbe au présent | le t de `tSennet` ou de `tefhem` n'est pas ce préfixe |
+| `mnin` (quand) : mot séparé de `mnin` (d'où) | deux sens, deux fiches |
+| `m3a be3Diyatna` = « ensemble » ; « entre nous » = `binatna` | sens de la source |
+| `3lach` suivi de « parler » = « de quoi » | sens de la source, signalé par une note |
+| `l7e9 3la` = rejoindre quelqu'un ; `l7e9` + chose = attraper à temps | emplois de la source |
+| « Chacun son tour » : `koul wa7ed b noubtou`, avec `w noubtou` et `b nnouba` en note | tour courant ; formule sans source écrite |
+
 ## « Mon cahier » par unité
 
 | Décision | Raison |

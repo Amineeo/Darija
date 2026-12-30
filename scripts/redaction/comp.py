@@ -261,6 +261,9 @@ def conj(pres,part,inf,elision=False,aux='avoir'):
         i=P[p]; su=S[p]; n=pol=='negatif'
         if t=='present': return f"{su} ne {pres[i]} pas" if n else f"{su} {pres[i]}"
         if t=='passe':
+            if aux=='etre':
+                pa=part+('e' if p in('2sf','3sf') else 's' if i>2 else ''); e=['suis','es','est','sommes','êtes','sont'][i]
+                return f"{su} {'n’' if e[0] in 'eê' else 'ne '}{e} pas {pa}" if n else f"{su} {e} {pa}"
             if n: return (f"{su} n’{AV[i]} pas {part}")
             return f"j’ai {part}" if i==0 else f"{su} {AV[i]} {part}"
         if t=='futur': return f"{su} ne {AL[i]} pas {inf}" if n else f"{su} {AL[i]} {inf}"

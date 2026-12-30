@@ -3,12 +3,12 @@ u=Unite('b2-89-accents',('b2-89',)); u.theme='quotidien'
 u.defs('''
 lahja ; لهجة ; nom ; lahja ; - ; un accent, une façon de parler
 llahja ; اللهجة ; nom ; lahja ; l.ال.a+lahja.لهجة.r ; l’accent
-tanDenn ; تنضنّ ; verbe ; tandenn ; - ; je pense (kanDenn, avec t)
+tanDenn ; تنضنّ ; verbe ; b1-39-denn ; - ; je pense (kanDenn, avec t)
 kanDenn ; كنضنّ ; verbe ; b1-39-denn ; - ; je pense
 tathDer ; تتهضر ; verbe ; a1-01-hder ; - ; tu parles (kathDer, avec t)
 tathDerou ; تتهضرو ; verbe ; a1-01-hder ; - ; vous parlez (kathDerou, avec t)
 tayhDer ; تيهضر ; verbe ; a1-01-hder ; - ; il parle (kayhDer, avec t)
-tanhDer ; تنهضر ; verbe ; a1-01-hder ; - ; je parle (kanhDer, avec t)
+tanhDer ; تنهضر ; verbe ; tanhder ; - ; je parle (kanhDer, avec t)
 tayban ; تيبان ; verbe ; tayballiya ; - ; il semble (kayban, avec t)
 tan5dem ; تنخدم ; verbe ; a1-12-5dem ; - ; je travaille (kan5dem, avec t)
 tansme3 ; تنسمع ; verbe ; a1-14-kansme3 ; - ; j’entends (kansme3, avec t)
@@ -20,7 +20,7 @@ ta_wa7da ; تا وحدة ; expression ; ta-wa7ed ; - ; aucune (7tta wa7da, racco
 ta_7aja ; تا حاجة ; expression ; ta-wa7ed ; - ; rien (7tta 7aja, raccourci)
 ta ; تا ; adverbe ; ta-wa7ed ; - ; aussi, même (7tta, raccourci)
 m3ach ; معاش ; interrogatif ; m3ach ; - ; à quelle heure
-f_ach_men_sa3a ; فاش من ساعة ; expression ; m3ach ; - ; à quelle heure
+f_ach_men_sa3a ; ف آش من ساعة ; expression ; m3ach ; - ; à quelle heure
 hnaya ; هنايا ; adverbe ; hnaya ; - ; ici (hna, rallongé)
 anaya ; أنايا ; pronom ; hnaya ; - ; moi (ana, rallongé)
 ntaya ; نتايا ; pronom ; hnaya ; - ; toi (nta, rallongé)
@@ -30,9 +30,9 @@ ntiya ; نتيا ; pronom ; hnaya ; - ; toi (nti, rallongé), à une femme
 chnahouwa ; شناهو ; interrogatif ; chnahouwa ; - ; quel est, qu’est-ce que
 chnahiya ; شناهي ; interrogatif ; chnahouwa ; - ; quelle est
 ayeh ; أيه ; expression ; ayeh ; - ; oui
-wayeh ; وايّه ; expression ; wayeh ; - ; eh oui, mais oui
+wayeh ; وايه ; expression ; wayeh ; - ; eh oui, mais oui
 aSlan ; أصلا ; adverbe ; aslan ; - ; de toute façon, à la base
-mnin_dert ; منين ضرت ; expression ; mnin-quand ; - ; quand je me suis retourné
+mnin_Dert ; منين ضرت ; expression ; mnin-quand ; - ; quand je me suis retourné
 f7alna ; فحالنا ; expression ; f7alou ; - ; chez nous
 f7ali ; فحالي ; expression ; f7alou ; - ; chez moi
 f7alek ; فحالك ; expression ; f7alou ; - ; chez toi
@@ -54,8 +54,10 @@ ghanweSlou ; غنوصلو ; verbe ; a1-16-wsel ; gha.غ.p+nweSlou.نوصلو.r ;
 ghanmchiw ; غنمشيو ; verbe ; a1-05-mcha ; gha.غ.p+nmchiw.نمشيو.r ; nous allons partir, avec ghadi raccourci
 3reftou ; عرفتو ; verbe ; a1-10-3ref ; 3reft.عرفت.r+ou.و.o ; je l’ai reconnu
 lfer9 ; الفرق ; nom ; - ; l.ال.a+fer9.فرق.r ; la différence
+ghalTa ; غلطة ; nom ; - ; - ; une erreur
+ina_bab ; إينا باب ; expression ; - ; - ; quelle porte
+ma_l9itch ; ما لقيتش ; verbe ; a2-22-l9a ; - ; je n’ai pas trouvé
 ghalaTat ; غلطات ; nom ; - ; - ; des erreurs
-katSennet ; كتصنّت ; verbe ; tsennet ; - ; tu écoutes bien, elle écoute bien
 kantanDenn ; كنتنضنّ ; verbe ; - ; - ; forme fautive : deux débuts
 nDe7ek ; نضحك ; verbe ; b1-51-d7ek ; - ; rire, avec « je »
 tefhem ; تفهم ; verbe ; a2-29-fhem ; - ; comprendre, avec « tu »
@@ -68,7 +70,7 @@ mnin_kaysket ; منين كيسكت ; expression ; mnin-quand ; - ; quand il se t
 mnin_jit ; منين جيت ; expression ; mnin-quand ; - ; quand je suis arrivé
 bnnisba ; بالنسبة ; preposition ; - ; - ; pour, en ce qui concerne
 ghantwaSlou ; غنتواصلو ; verbe ; - ; gha.غ.p+ntwaSlou.نتواصلو.r ; nous allons contacter
-jghimat ; جغيمات ; nom ; - ; - ; des gorgées
+jghmat ; جغمات ; nom ; - ; - ; des gorgées
 l2oumour ; الأمور ; nom ; - ; l.ال.a+2oumour.أمور.r ; les choses, la situation
 lghalib ; الغالب ; nom ; - ; - ; f lghalib : sans doute, le plus souvent
 ma_3emmerhoum ; ما عمّرهم ; expression ; - ; - ; ils n’ont jamais
@@ -77,19 +79,30 @@ tanDe7kou ; تنضحكو ; verbe ; b1-51-d7ek ; - ; nous rions (kanDe7kou, avec 
 tanbkiw ; تنبكيو ; verbe ; b1-51-bka ; - ; nous pleurons (kanbkiw, avec t)
 tansme3ou ; تنسمعو ; verbe ; a2-30-sme3 ; - ; nous entendons (kansme3ou, avec t)
 tatn3es ; تتنعس ; verbe ; a1-09-n3es ; - ; tu dors (katn3es, avec t)
-tgheddiyti ; تغدّيتي ; verbe ; - ; - ; tu as déjeuné
+tghedditi ; تغدّيتي ; verbe ; - ; - ; tu as déjeuné
 ma_3reft ; ما عرفت ; verbe ; a1-10-3ref ; - ; je n’ai (rien) reconnu
 tay5ellini ; تيخلّيني ; verbe ; b2-74-5ella ; - ; il me laisse, il me permet (kay5ellini, avec t)
 5demti ; خدمتي ; nom ; - ; 5demt.خدمت.r+i.ي.o ; mon travail
+tanhDerou ; تنهضرو ; verbe ; tanhder ; - ; nous parlons (kanhDerou, avec t)
+tan9tare7 ; تنقترح ; verbe ; - ; - ; je propose (kan9tare7, avec t)
+tay5le3 ; تيخلع ; verbe ; b1-43-kay5le3 ; - ; ça fait peur (kay5le3, avec t)
+annak ; أنّك ; connecteur ; - ; - ; que tu
+ssiyasa ; السياسة ; nom ; - ; s.ال.a+siyasa.سياسة.r ; la politique
+lbriTaniya ; البريطانية ; adjectif ; - ; - ; britannique
+kayballiya ; كيبالّيا ; expression ; tayballiya ; - ; il me semble (kayban liya, dit vite)
+lahjtek ; لهجتك ; nom ; lahja ; lahjt.لهجت.r+ek.ك.o ; ton accent
+ghi ; غي ; adverbe ; hir ; - ; seulement (ghir, sans r)
+b3ed ; بعد ; adjectif ; - ; - ; plus loin
+9ell ; قلّ ; adverbe ; - ; - ; moins
 wliydi ; وليدي ; nom ; - ; - ; mon petit, mon garçon
 ''')
 W=[('kelma_b_kelma',)]
-u.verbe('tsennet','tSennet','تصنّت',['écouter attentivement, tendre l’oreille'],('b2-78-sante-mentale',1,1),([('tfehhem','tSennet'),('tfehhm','tSennt'),('fehhem','Sennet'),('fehhm','Sennt')],[('تفهّم','تصنّت')]),conj(['écoute bien','écoutes bien','écoute bien','écoutons bien','écoutez bien','écoutent bien'],'bien écouté','bien écouter'),'regulier','sentences.csv:4087','La source donne « kantSennet » ; les autres formes suivent le modèle de tfehhem.',[
+u.verbe('tsennet','tSennet','تصنّت',['écouter attentivement, tendre l’oreille'],('b2-78-sante-mentale',1,1),([('tfehhem','tSennet'),('tfehhm','tSennt'),('fehhem','Sennet'),('fehhm','Sennt')],[('تفهّم','تصنّت')]),conj(['écoute bien','écoutes bien','écoute bien','écoutons bien','écoutez bien','écoutent bien'],'bien écouté','bien écouter'),'regulier','sentences.csv:4087','La source donne « kantSannat » et « tSennet » ; les autres formes suivent le modèle de tfehhem.',[
  "tSennet mezyan l had SSout. || Écoute| bien|3 cette|4 voix.",
  "kantSennet l nnas f ttran. || J’écoute|1,2 les gens| dans| le train.",
- "wach katSennet liya? || Est-ce que|1,2 tu m’écoutes bien ?",
+ "wach kattSennet liya? || Est-ce que|1,2 tu m’écoutes bien ?",
  "tSennetna l lmisaj jouj_merrat. || Nous avons écouté|1,2 le message| deux fois.",
- "jarti katSennet 3la nnas moura lbab. || Ma voisine|1,2 écoute|3 les gens| derrière| la porte.",
+ "jarti kattSennet 3la nnas moura lbab. || Ma voisine|1,2 écoute en cachette|3 les gens,| derrière| la porte.",
  "ila tSennetti, ghadi tefhem. || Si| tu écoutes bien,| tu vas| comprendre.",
  "ma_tSennetch, dakchi 3lach ma_fhemch. ||0 Il n’a pas bien écouté,|1,2 c’est pour ça qu’|3 il n’a pas compris.",
  "ghadi ntSenntou l bba 7ammou. ||0,1 Nous allons bien écouter|3,4 papa Hammou."])

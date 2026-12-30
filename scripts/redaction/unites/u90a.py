@@ -25,15 +25,15 @@ ntouma_bjouj ; نتوما بجوج ; expression ; ntouma ; - ; vous deux
 De7ka ; ضحكة ; nom ; d7ka ; - ; un rire
 DDe7ka ; الضحكة ; nom ; d7ka ; D.ال.a+De7ka.ضحكة.r ; le rire
 f7ali_f7alek ; فحالي فحالك ; expression ; f7ali-f7alek ; - ; moi, c’est pareil que toi
-be3Diyatna ; بعضياتنا ; pronom ; be3diyatna ; - ; nous, les uns les autres (m3a be3Diyatna : entre nous)
+be3Diyatna ; بعضياتنا ; pronom ; be3diyatna ; - ; nous, les uns les autres (m3a be3Diyatna : ensemble)
 be3Diyatkoum ; بعضياتكم ; pronom ; be3diyatna ; - ; vous, les uns les autres
 be3Diyathoum ; بعضياتهم ; pronom ; be3diyatna ; - ; eux, les uns les autres
 jma3a ; جماعة ; nom ; jma3a ; - ; une bande, un groupe d’amis
 jjma3a ; الجماعة ; nom ; jma3a ; j.ال.a+jma3a.جماعة.r ; la bande, le groupe d’amis
-koul_wa7ed_f_noubtou ; كل واحد ف نوبتو ; expression ; koul-wa7ed-f-noubtou ; - ; chacun son tour
-koul_wa7da_f_noubtha ; كل وحدة ف نوبتها ; expression ; koul-wa7ed-f-noubtou ; - ; chacune son tour
+koul_wa7ed_b_noubtou ; كل واحد ب نوبتو ; expression ; koul-wa7ed-b-noubtou ; - ; chacun son tour
+koul_wa7da_b_noubtha ; كل وحدة ب نوبتها ; expression ; koul-wa7ed-b-noubtou ; - ; chacune son tour
 bla_ma_n9aTe3koum ; بلا ما نقاطعكم ; expression ; bla-ma-n9ate3koum ; - ; sans vouloir vous couper
-bla_ma_n9aTe3ek ; بلا ما نقاطعك ; expression ; bla-ma-n9ate3koum ; - ; sans vouloir te couper
+bla_ma_n9aT3ek ; بلا ما نقاطعك ; expression ; bla-ma-n9ate3koum ; - ; sans vouloir te couper
 noubti ; نوبتي ; nom ; a2-33-nouba ; noubt.نوبت.r+i.ي.o ; mon tour
 noubtek ; نوبتك ; nom ; a2-33-nouba ; noubt.نوبت.r+ek.ك.o ; ton tour
 noubtkoum ; نوبتكم ; nom ; a2-33-nouba ; noubt.نوبت.r+koum.كم.o ; votre tour
@@ -69,13 +69,22 @@ hDerou ; هضرو ; verbe ; a1-01-hder ; - ; ils ont parlé
 kayDe77kou ; كيضحّكو ; verbe ; b1-47-kayde77ek ; - ; ils font rire
 kayghli ; كيغلي ; verbe ; - ; - ; il bout
 l5oubz ; الخبز ; nom ; a1-03-5oubz ; l.ال.a+5oubz.خبز.r ; le pain
-lloul ; اللول ; adjectif ; - ; - ; le premier ; d’abord
-ma_ted5elch ; ما تدخلش ; verbe ; d5el ; - ; n’entre pas
-menek ; منّك ; preposition ; - ; - ; de toi
+llewel ; اللول ; adjectif ; - ; - ; le premier ; d’abord
+ma_td5elch ; ما تدخلش ; verbe ; d5el ; - ; n’entre pas
+mennek ; منّك ; preposition ; - ; - ; de toi
 nakoulou ; ناكلو ; verbe ; a1-04-kla ; - ; manger, avec « nous »
 yakoulou ; ياكلو ; verbe ; a1-04-kla ; - ; manger, avec « ils »
 sme3naha ; سمعناها ; verbe ; a2-30-sme3 ; sme3na.سمعنا.r+ha.ها.o ; nous l’avons entendue
 lle5er ; اللخر ; nom ; - ; - ; la fin (f lle5er : à la fin)
+sme3tou ; سمعتو ; verbe ; a2-30-sme3 ; - ; vous avez entendu
+sme3ti ; سمعتي ; verbe ; a2-30-sme3 ; - ; tu as entendu
+galou ; ڭالو ; verbe ; b1-38-gal ; - ; ils ont dit
+ma_3reft ; ما عرفت ; verbe ; a1-10-3ref ; - ; je ne sais pas
+3likoum ; عليكم ; preposition ; - ; - ; sur vous (avec l7e9 : vous)
+3lina ; علينا ; preposition ; - ; - ; sur nous (avec l7e9 : nous)
+bghaw ; بغاو ; verbe ; a1-03-bgha ; - ; ils voulaient
+sme3ou_liya ; سمعو ليا ; expression ; sme3ni ; - ; écoutez-moi
+De7ketha ; ضحكتها ; nom ; d7ka ; De7ket.ضحكت.r+ha.ها.o ; son rire, à elle
 wejed ; وجد ; verbe ; a2-20-wejjed ; - ; il est prêt
 3eyyan ; عيّان ; adjectif ; a1-09-3eyyan ; - ; fatigué
 3eyyana ; عيّانة ; adjectif ; a1-09-3eyyan ; - ; fatiguée
@@ -89,22 +98,22 @@ n9el3ou ; نقلعو ; verbe ; - ; - ; décoller, avec « nous »
 sir_f7alek ; سير فحالك ; expression ; b2-89-f7alou ; - ; va-t’en
 nbeddlou ; نبدّلو ; verbe ; a2-21-beddel ; - ; changer, avec « nous »
 ''')
-W=[('koul_wa7ed_f_noubtou',)]
-u.verbe('d5el','d5el','دخل',['entrer'],('a1-13-meteo',0,1),([('5rej','d5el'),('5erj','de5l')],[('خرج','دخل')]),conj(['entre','entres','entre','entrons','entrez','entrent'],'entré','entrer'),'regulier','sentences.csv:11508','La source donne « kandkhol » et « ndkhol » ; « kand5el » et « kand5oul » s’entendent tous les deux. Les formes suivent le modèle de 5rej.',[
+W=[('koul_wa7ed_b_noubtou',)]
+u.verbe('d5el','d5el','دخل',['entrer'],('a1-13-meteo',0,1),([('5rej','d5el'),('5erj','de5l')],[('خرج','دخل')]),conj(['entre','entres','entre','entrons','entrez','entrent'],'entré','entrer',aux='etre'),'regulier','sentences.csv:11508','La source donne « kandkhol » et « ndkhol » ; « kand5el » et « kand5oul » s’entendent tous les deux. Les formes suivent le modèle de 5rej.',[
  "d5elt f lheDra bla ma nfekker. || Je suis entré| dans| la conversation| sans|4,5 réfléchir.",
  "n9der nd5el? || Je peux| entrer ?",
- "de5lou kamlin f de99a we7da. || Ils sont entrés| tous|2 d’un|4 seul|3 coup.",
- "ma_ted5elch bin 5out! || N’entre pas| entre| des frères !",
+ "de5lou kamlin f de99a we7da. || Ils sont|1 tous|0 entrés|2 d’un|4 seul|3 coup.",
+ "ma_td5elch bin l5out! || N’entre pas| entre| des frères !",
  "7mati dima katd5el f lheDra. || Ma belle-mère|2 entre|1 toujours|3 dans|4 la conversation.",
  "de5li, a l7ajja, lbab me7loul. || Entre,|1,2 l’Hajja,| la porte| est ouverte.",
- "kande5lou l lmedrasa m3a ttmenya. || Nous entrons| à| l’école| vers| huit heures.",
+ "kande5lou l lmedrasa m3a{vers#preposition@a1-02-m3a} ttmenya. || Nous entrons| à| l’école| vers| huit heures.",
  "ghadi yd5el lberd, sedd lbab. ||2 Le froid|0 va|1 entrer,|3 ferme|4 la porte."])
-u.verbe('l7e9','l7e9','لحق',['rejoindre, rattraper (avec 3la)'],('a1-13-meteo',0,1),([('5rej','l7e9'),('5erj','le79')],[('خرج','لحق')]),conj(['rejoins','rejoins','rejoint','rejoignons','rejoignez','rejoignent'],'rejoint','rejoindre'),'regulier','sentences.csv:5599','La source donne « ghayl79 » et « maghayl79och » ; les autres formes suivent le modèle de 5rej.',[
- "l7e9 3lina l l9ahwa! ||0,1 Rejoins-nous|2 au|3 café !",
+u.verbe('l7e9','l7e9','لحق',['rejoindre (avec 3la) ; attraper à temps'],('a1-13-meteo',0,1),([('5rej','l7e9'),('5erj','le79')],[('خرج','لحق')]),conj(['rejoins','rejoins','rejoint','rejoignons','rejoignez','rejoignent'],'rejoint','rejoindre'),'regulier','sentences.csv:5599','La source donne « ghayl79 » et « maghayl79och » ; les autres formes suivent le modèle de 5rej.',[
+ "l7e9{rejoins#verbe@b2-90-l7e9} 3lina l l9ahwa! ||0,1 Rejoins-nous|2 au|3 café !",
  "S7abi ghadi yle79ou 3liya. || Mes amis|1 vont|2,3 me rejoindre.",
  "l7e9t 3lihoum f lma7eTTa. ||0,1 Je les ai rejoints|2 à|3 la gare.",
- "sirou, ghadi nl7e9 3likoum. || Allez-y,|1 je vais|2,3 vous rejoindre.",
- "ma_le79atch 3la ttran. ||0,1 Elle n’a pas rattrapé|2 le train.",
+ "sirou{allez-y,_à_plusieurs#verbe@a1-05-mcha}, ghadi nl7e9 3likoum. || Allez-y,|1 je vais|2,3 vous rejoindre.",
+ "ma_le79atch ttran. || Elle n’a pas eu| le train.",
  "wach l7e9ti 3lihoum? || Est-ce que|1,2 tu les as rejoints ?",
  "dima kanl7e9 3la jjma3a m3eTTel. ||1,2 Je rejoins|0 toujours|3 la bande|4 en retard.",
- "le79ou 3lina, TTajin wejed! ||0,1 Rejoignez-nous,|2 le tajine| est prêt !"])
+ "le79ou{rejoignez#verbe@b2-90-l7e9} 3lina, TTajin wejed! ||0,1 Rejoignez-nous,|2 le tajine| est prêt !"])

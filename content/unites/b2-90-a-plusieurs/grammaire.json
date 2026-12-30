@@ -460,8 +460,8 @@
         "review_status": "a_relire"
       },
       {
-        "arabe": "عافاكم، كل واحد ف نوبتو!",
-        "latin": "3afakoum, koul wa7ed f noubtou!",
+        "arabe": "عافاكم، كل واحد ب نوبتو!",
+        "latin": "3afakoum, koul wa7ed b noubtou!",
         "francais": "S’il vous plaît, chacun son tour !",
         "audio": null,
         "segments": [
@@ -479,9 +479,9 @@
             ]
           },
           {
-            "arabe": "كل واحد ف نوبتو",
-            "latin": "koul wa7ed f noubtou",
-            "mot_id": "b2-90-koul-wa7ed-f-noubtou",
+            "arabe": "كل واحد ب نوبتو",
+            "latin": "koul wa7ed b noubtou",
+            "mot_id": "b2-90-koul-wa7ed-b-noubtou",
             "nature": "expression",
             "glose": "chacun son tour",
             "francais_indices": [
@@ -501,13 +501,13 @@
       },
       {
         "arabe": "بلا ما نقاطعك، الما كيغلي.",
-        "latin": "bla ma n9aTe3ek, lma kayghli.",
+        "latin": "bla ma n9aT3ek, lma kayghli.",
         "francais": "Sans vouloir te couper, l’eau est en train de bouillir.",
         "audio": null,
         "segments": [
           {
             "arabe": "بلا ما نقاطعك",
-            "latin": "bla ma n9aTe3ek",
+            "latin": "bla ma n9aT3ek",
             "mot_id": "b2-90-bla-ma-n9ate3koum",
             "nature": "expression",
             "glose": "sans vouloir te couper",
@@ -575,7 +575,7 @@
             "latin": "d5elt",
             "mot_id": "b2-90-d5el",
             "nature": "verbe",
-            "glose": "j’ai entré",
+            "glose": "je suis entré",
             "francais_indices": [
               0,
               1,
@@ -709,7 +709,7 @@
       {
         "arabe": "بغيت نهضر. نوبتي جات، و الوقت مشا!",
         "latin": "bghit nhDer. noubti jat, w lwe9t mcha!",
-        "francais": "Je veux parler. Mon tour est venu, et le temps est parti !",
+        "francais": "Je veux parler. Mon tour est venu, et il n’y a plus de temps !",
         "audio": null,
         "segments": [
           {
@@ -784,9 +784,9 @@
           {
             "arabe": "جات",
             "latin": "jat",
-            "mot_id": "a1-10-fin-ja",
+            "mot_id": "a1-05-ja",
             "nature": "verbe",
-            "glose": "elle se trouve",
+            "glose": "est venue",
             "francais_indices": [
               5,
               6
@@ -822,7 +822,12 @@
             "glose": "le temps",
             "francais_indices": [
               8,
-              9
+              9,
+              10,
+              11,
+              12,
+              13,
+              14
             ]
           },
           {
@@ -832,8 +837,13 @@
             "nature": "verbe",
             "glose": "il est allé",
             "francais_indices": [
+              8,
+              9,
               10,
-              11
+              11,
+              12,
+              13,
+              14
             ]
           }
         ],
@@ -922,8 +932,8 @@
     "id": "b2-90-fiche-parler-a-plusieurs",
     "notion_id": "notion-parler-a-plusieurs",
     "regle": [
-      "À plusieurs personnes, « vous » se dit ntouma, et le verbe finit en -ou : kathDerou, 3reftou, goulou.",
-      "Pour les réunir : kamlin, « tous » ; ntouma bjouj, « vous deux » ; m3a be3Diyatna, « entre nous ».",
+      "À plusieurs personnes, « vous » se dit ntouma, et le verbe finit en -ou : kathDerou, 3reftou, goulou ; ou en -w après une voyelle : ajiw.",
+      "Pour les réunir : kamlin, « tous » ; ntouma bjouj, « vous deux » ; m3a be3Diyatna, « ensemble ».",
       "À une seule personne, même très respectée, on dit nta ou nti : ntouma compte les têtes, pas les titres."
     ],
     "schema": {
@@ -1053,7 +1063,7 @@
       {
         "arabe": "غادي نكونو تما كاملين.",
         "latin": "ghadi nkounou temma kamlin.",
-        "francais": "Nous serons là-bas tous.",
+        "francais": "Nous serons tous là-bas.",
         "audio": null,
         "segments": [
           {
@@ -1102,7 +1112,7 @@
             "nature": "adverbe",
             "glose": "là-bas",
             "francais_indices": [
-              2
+              3
             ]
           },
           {
@@ -1112,7 +1122,7 @@
             "nature": "adjectif",
             "glose": "tous",
             "francais_indices": [
-              3
+              2
             ]
           }
         ],
@@ -1188,7 +1198,7 @@
       {
         "arabe": "نقدرو نكونو مع بعضياتنا.",
         "latin": "n9edrou nkounou m3a be3Diyatna.",
-        "francais": "Nous pouvons être entre nous.",
+        "francais": "Nous pouvons être ensemble.",
         "audio": null,
         "segments": [
           {
@@ -1236,8 +1246,7 @@
             "nature": "preposition",
             "glose": "avec",
             "francais_indices": [
-              3,
-              4
+              3
             ]
           },
           {
@@ -1245,10 +1254,9 @@
             "latin": "be3Diyatna",
             "mot_id": "b2-90-be3diyatna",
             "nature": "pronom",
-            "glose": "nous, les uns les autres (m3a be3Diyatna : entre nous)",
+            "glose": "nous, les uns les autres (m3a be3Diyatna : ensemble)",
             "francais_indices": [
-              3,
-              4
+              3
             ]
           }
         ],
@@ -1691,19 +1699,7 @@
             "latin": "kathDer",
             "mot_id": "a1-01-hder",
             "nature": "verbe",
-            "parties": [
-              {
-                "arabe": "كت",
-                "latin": "kat",
-                "role": "prefixe"
-              },
-              {
-                "arabe": "هضر",
-                "latin": "hDer",
-                "role": "radical"
-              }
-            ],
-            "glose": "elle parle",
+            "glose": "tu parles",
             "francais_indices": [
               1
             ]
@@ -2366,19 +2362,7 @@
             "latin": "sme3ti",
             "mot_id": "a2-30-sme3",
             "nature": "verbe",
-            "parties": [
-              {
-                "arabe": "سمع",
-                "latin": "sme3",
-                "role": "radical"
-              },
-              {
-                "arabe": "تي",
-                "latin": "ti",
-                "role": "suffixe"
-              }
-            ],
-            "glose": "tu as écouté",
+            "glose": "tu as entendu",
             "francais_indices": [
               3,
               4
@@ -2404,8 +2388,8 @@
         "review_status": "a_relire"
       },
       {
-        "arabe": "حتّى هي كتضحك ب هاد النكتة.",
-        "latin": "7tta hiya katDe7ek b had nnoukta.",
+        "arabe": "حتّى هي كتضحك على هاد النكتة.",
+        "latin": "7tta hiya katDe7ek 3la had nnoukta.",
         "francais": "Elle aussi, elle rit de cette blague.",
         "audio": null,
         "segments": [
@@ -2444,11 +2428,11 @@
             ]
           },
           {
-            "arabe": "ب",
-            "latin": "b",
-            "mot_id": null,
+            "arabe": "على",
+            "latin": "3la",
+            "mot_id": "a1-05-3la",
             "nature": "preposition",
-            "glose": "avec, de",
+            "glose": "sur, à",
             "francais_indices": [
               4
             ]
@@ -2536,7 +2520,7 @@
       },
       {
         "arabe": "سمعت بلّي نتا كتطيّب مزيان. حتّى أنا سمعتها… منّك!",
-        "latin": "sme3t belli nta katTiyyeb mezyan. 7tta ana sme3tha… menek!",
+        "latin": "sme3t belli nta katTiyyeb mezyan. 7tta ana sme3tha… mennek!",
         "francais": "On m’a dit que tu cuisines bien. Moi aussi, je l’ai entendu… de toi !",
         "audio": null,
         "segments": [
@@ -2569,19 +2553,7 @@
             "latin": "katTiyyeb",
             "mot_id": "a1-08-tiyyeb",
             "nature": "verbe",
-            "parties": [
-              {
-                "arabe": "كت",
-                "latin": "kat",
-                "role": "prefixe"
-              },
-              {
-                "arabe": "طيّب",
-                "latin": "Tiyyeb",
-                "role": "radical"
-              }
-            ],
-            "glose": "elle cuisine",
+            "glose": "tu cuisines",
             "francais_indices": [
               6
             ]
@@ -2640,7 +2612,7 @@
           },
           {
             "arabe": "منّك",
-            "latin": "menek",
+            "latin": "mennek",
             "mot_id": null,
             "nature": "preposition",
             "glose": "de toi",

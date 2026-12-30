@@ -1,6 +1,6 @@
 from u89b import *
 F=u.fiche
-F('k-devient-t',["Au présent, beaucoup de Marocains disent ta- au lieu de ka- : tanDenn pour kanDenn, « je pense ».","Cela vaut pour toutes les personnes : tanhDer, tathDer, tayhDer. Une seule lettre change, jamais le sens.","Pour parler, garde ka-. Pour comprendre, remplace le t par un k dans ta tête : tathDer, donc kathDer."],
+F('k-devient-t',["Au présent, beaucoup de Marocains disent ta- au lieu de ka- : tanDenn pour kanDenn, « je pense ».","Cela vaut pour toutes les personnes : tanhDer, tathDer, tayhDer. Une seule lettre change, jamais le sens.","Pour parler, garde ka-. Pour comprendre, remplace ce t par un k : tathDer, donc kathDer. Seulement au présent : le t de tSennet reste un t."],
  "tanDenn 3endek_SSe77. || Je pense| que tu as raison.",
  "En français, l’accent change la musique d’un mot. En darija, il change parfois sa première lettre.",[
  "tanDenn 3endek_SSe77. || Je pense| que tu as raison.",
@@ -11,10 +11,10 @@ F('k-devient-t',["Au présent, beaucoup de Marocains disent ta- au lieu de ka- :
  "tayban mezyan, had lktab. || Il a l’air|1 bien,| ce| livre.",
  "tansme3 lb7er men hna. || J’entends| la mer| d’| ici.",
  "tathDerou 3liya? || Vous parlez| de moi ?",
- "tanDenn ghadi tTi7 chchta. || Je pense|1,2 qu’il va tomber|3 de la pluie.",
+ "tanDenn ghadi tTi7 chchta. || Je pense|1,2,3 qu’il va pleuvoir.",
  "ana tanhDer, w ntouma katDe7kou! || Moi,| je parle,| et| vous,| vous riez !",
  "tayballiya nsit ssarout. || Il me semble que| j’ai oublié| la clé.",
- "gal liya: « tanchouf! » walakin houwa na3es. ||0,1 Il m’a dit :| « Je regarde ! »| Mais| il| dormait."],
+ "gal liya: « tanchouf! » w houwa na3es. ||0,1 Il m’a dit :| « Je regarde ! »| Et| il| dormait !"],
  "kantanDenn 3endek_SSe77. || Je pense| que tu as raison.","ka- ou ta-, jamais les deux : kanDenn, ou tanDenn.",
  "Le ta- s’entend dans beaucoup de régions, et dans une même famille on trouve souvent les deux. Personne ne te reprendra.",[
  ('affixe',"kantanDenn","Un seul début : kanDenn, ou tanDenn."),
@@ -54,8 +54,8 @@ F('mots-rallonges',["Certains petits mots s’allongent d’un -ya : hna, hnaya 
  "aSlan, anaya ma_bghitch. || De toute façon,| moi,| je ne veux pas.",
  "b9ina hnaya hir 5emsa. ||0 Nous ne sommes restés|2 que|3 cinq|1 ici.",
  "ntaya lloul, w ana mourak. || Toi| d’abord,| et| moi| derrière toi.",
- "mnin_jit hnaya, l9it l7lib w ma_l9it l9ahwa! || Quand je suis arrivé| ici,| j’ai trouvé| le lait| et| je n’ai pas trouvé| le café !"],
- "aji l hnaya fin ana. || Viens|1,2 ici| où| je suis.","hnaya suffit : aji hnaya.",
+ "mnin_jit hnaya, l9it l7lib w ma_l9itch l9ahwa! || Quand je suis arrivé| ici,| j’ai trouvé| le lait| et| je n’ai pas trouvé| le café !"],
+ "a l7ajja, ntaya 3refti lme3na. ||0,1 L’Hajja,| toi,| tu connais| le sens.","À une femme : ntiya 3refti lme3na.",
  "Une grand-mère qui dit « aji hnaya, a wliydi » n’a pas un mot de plus que toi : elle a juste plus de temps.",[
  ('accord',"ntaya, à une femme","À une femme : ntiya."),
  ('vocabulaire',"anaya, « nous »","anaya : « moi ». « Nous » : 7na."),
@@ -71,12 +71,12 @@ u.dialogue("L’oreille de Brahim","Merzouga, la terrasse de Hammou. Brahim affi
  "L’Hajja : hadi 5ti! 3emmerha ma_chafet Tanja! || C’est| ma sœur !|2,3 Elle n’a jamais vu| Tanger !",
  "Brahim : aSlan, SSout ma_kanch waDe7… || De toute façon,| le son| n’était pas| clair…",
  "Hammou : jouj ghalaTat! ta_wa7ed ma_ghadi yti9 bik! || Deux| erreurs !| Personne| ne va|4,5 te croire !",
- "Brahim : hir bdina! chnahouwa lmisaj ttalet? ||0,1 On vient de commencer !|2 Quel est|3,4 le troisième message ?",
+ "Brahim : hir jouj! chnahouwa lmisaj ttalet? || Seulement| deux !|2 Quel est|3,4 le troisième message ?",
  "Sara : hada kayzreb bezzaf. tSennet mezyan… || Celui-là|1,2 va très vite.|3 Écoute|4 bien…",
  "Sara : « ayeh, hir sir f7alek, ma_kayn ta_wa7ed hnaya! » || « Oui,|1,2,3 rentre donc chez toi,| il n’y a| personne| ici ! »",
  "Brahim : wili! hada kaybla3 l7rouf kamlin! || Oh là là !| Celui-là| avale|4 toutes|3 les lettres !",
  "Hammou : iwa, mnin houwa? || Alors,| d’où| est-il ?",
- "Brahim : machi men hna! b3id… men wejda, wella kter! ||0,1,2 Pas d’ici !| De loin…| d’| Oujda,| ou| plus loin !",
+ "Brahim : machi men hna! b3id… men wejda, wella b3ed! ||0,1,2 Pas d’ici !| De loin…| d’| Oujda,| ou| plus loin !",
  "Sara : mt2ekked? 3awed tSennet, kelma_b_kelma. || Tu es sûr ?|1,2 Réécoute bien,| mot à mot.",
  "L’Hajja : ana 3reftou, a wliydi. kayhDer hnaya koul nhar. || Moi,| je l’ai reconnu,|2,3 mon petit.| Il parle| ici|6,7 tous les jours.",
  "Sara : a brahim… hada Soutek nta! men lbare7! ||0,1 Brahim…|2 c’est|3,4 ta voix à toi !| D’| hier !",
@@ -91,14 +91,14 @@ u.texte("fin, win, et la gare",[
  "rrajel gal lih: « win? » || L’homme|1,2 lui a dit :| « Où ? »",
  "« lla, machi win. fin! » || « Non,| pas| « win ».| « fin » ! »",
  "« win, wella fin? 3layach kathDer, a wliydi? » || « « win »| ou| « fin » ?| De quoi| parles-tu,|5,6 mon petit ? »",
- "b9aw hnaya sa3a. bjouj bghaw nefs lblaSa, w ta_wa7ed ma_mcha l lma7eTTa. ||0 Ils sont restés|1 ici|2 une heure.| Tous les deux| voulaient| le même| endroit,| et| personne|9 n’est allé| à| la gare."],[
+ "b9aw temma sa3a. bjouj bghaw nefs lblaSa, w ta_wa7ed ma_mcha l lma7eTTa. ||0 Ils sont restés|1 là|2 une heure.| Tous les deux| voulaient| le même| endroit,| et| personne|9 n’est allé| à| la gare."],[
  ("Que cherche l’homme de Casablanca ?",["Son grand-père","La gare","Un hôtel"],1,"fin lma7eTTa?"),
  ("Pourquoi ne se comprennent-ils pas ?",["Ils disent « où » de deux façons","Le vieil homme n’entend pas bien","La gare est fermée"],0,"win, wella fin?"),
  ("Comment finit l’histoire ?",["Ils prennent le train","Ils se fâchent","Personne ne va à la gare"],2,"ta wa7ed ma mcha l lma7eTTa.")])
 u.situation("Le taxi avale ses mots","Six heures du soir. Ton téléphone sonne : c’est le chauffeur du taxi. Il parle vite, très vite. Tu as attrapé un mot sur trois, et ce n’était pas le bon.","Le chauffeur",[
- ('debut',"allou? ntaya fin? ana hnaya, 7da lbab! m3ach ghatji? || Allô ?| Toi,| où es-tu ?| Moi,| je suis ici,| à côté de| la porte !| À quelle heure| vas-tu venir ?",[("3afak, goulha liya kelma_b_kelma. || S’il te plaît,| dis-le|2 moi| mot à mot.",'lent'),("lla, choukran. || Non,| merci.",'part')],None),
- ('lent',"ana. hnaya. 7da. lbab. fhemti? || Moi.| Ici.| À côté de.| La porte.| Tu as compris ?",[("wayeh! ghanji daba. || Eh oui !| Je vais venir| maintenant.",'fin-bonne'),("chnahiya lbab? || Quelle est| la porte ?",'porte')],None),
- ('porte',"lbab lkbira, d louTil! ma_kayn ta_wa7ed hnaya hir ana. ||0 La porte,|1 la grande,|2 de|3 l’hôtel !|4 Il n’y a|5 personne|6 ici|7 sauf|8 moi.",[("Safi, cheftek! ghanji daba. || C’est bon,| je t’ai vu !| Je vais venir| maintenant.",'fin-bonne')],None),
+ ('debut',"allou? ntaya fin? ana hnaya, 7da lbab! m3ach ghatji? || Allô ?| Toi,| où es-tu ?| Moi,| je suis ici,| à côté de| la porte !| À quelle heure| vas-tu venir ?",[("3afak, goulha liya kelma_b_kelma. || S’il te plaît,|1,2 dis-le-moi|3 mot à mot.",'lent'),("lla, choukran. || Non,| merci.",'part')],None),
+ ('lent',"ana. hnaya. 7da. lbab. fhemti? || Moi.| Ici.| À côté de.| La porte.| Tu as compris ?",[("wayeh! ghanji daba. || Eh oui !| J’arrive| tout de suite.",'fin-bonne'),("ina_bab? || Quelle porte ?",'porte')],None),
+ ('porte',"lbab lkbira, d louTil! ma_kayn ta_wa7ed hnaya hir ana. ||0 La porte,|1 la grande,|2 de|3 l’hôtel !|4 Il n’y a|5 personne|6 ici|7 sauf|8 moi.",[("Safi, cheftek! ghanji daba. || C’est bon,| je t’ai vu !| J’arrive| tout de suite.",'fin-bonne')],None),
  ('part',"lla, choukran?! iwa, ghanmchi f7ali! || Non,| merci ?!| Alors,| je vais rentrer| chez moi !",[("lla! sme7_liya, tayballiya ma_fhemtch! || Non !| Excuse-moi,| il me semble que| je n’ai pas compris !",'lent'),("bslama! || Au revoir !",'fin-pied')],None),
  ('fin-bonne',"yallah! w f TTri9, ghadi nhDer bchwiya. || Allons-y !| Et| sur| la route,| je vais| parler| doucement.",[],('reussie',"Il a tenu parole deux minutes. Mais maintenant, tu connais hnaya et m3ach.")),
  ('fin-pied',"bslama, a 5ouya! || Au revoir,|1,2 mon frère !",[],('maladroite',"Il est parti, et l’hôtel est loin. La prochaine fois : goulha liya kelma b kelma."))])
